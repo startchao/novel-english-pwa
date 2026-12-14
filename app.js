@@ -259,7 +259,11 @@
       html += '<div class="book-list">';
       books.forEach(function (c) {
         var b = BOOKS[c.id];
-        if (!b) return;
+        if (!b) {
+          html += '<button type="button" class="book-btn" data-action="retry-books"><span class="book-main"><span class="t font-display">這本書沒有載入成功</span>' +
+            '<span class="z">可能是網路不穩，點這裡重新載入</span></span></button>';
+          return;
+        }
         var st = bookStats(b);
         var pct = b.lessons.length ? (st.passed / b.lessons.length) * 100 : 0;
         html += '<button type="button" class="book-btn" data-action="open-book" data-book="' + esc(b.id) + '">' +
@@ -731,6 +735,10 @@
       case "rv-flip": rvFlipped = !rvFlipped; render(false); break;
       case "rv-good": reviewAnswer(true); render(false); break;
       case "rv-again": reviewAnswer(false); render(false); break;
+      case "retry-books":
+        el.disabled = true;
+        loadMissingBooks().then(function () { render(false); });
+        break;
       case "progress": view = "progress"; ioMsg = ""; render(true); break;
       case "copy-code":
         var box = document.getElementById("exportBox");
@@ -764,15 +772,26 @@
   });
 
   /* ---------- 載入書本 ---------- */
-  function getJSON(url) {
+  function getJSON1(url) {
     return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(url); return r.json(); });
+  }
+  // 失敗時再試一次，第二次加時間參數繞過快取
+  function getJSON(url) {
+    return getJSON1(url).catch(function () {
+      return new Promise(function (ok) { setTimeout(ok, 800); }).then(function () {
+        return getJSON1(url + (url.indexOf("?") < 0 ? "?" : "&") + "t=" + Date.now());
+      });
+    });
+  }
+  function loadMissingBooks() {
+    return Promise.all(CATALOG.filter(function (c) { return !BOOKS[c.id]; }).map(function (c) {
+      return getJSON(c.file).then(function (b) { BOOKS[b.id] = b; }).catch(function () {});
+    }));
   }
   document.getElementById("app").innerHTML = '<p style="padding:2rem 0;text-align:center;color:var(--dim)">載入中…</p>';
   getJSON("books/catalog.json").then(function (cat) {
     CATALOG = cat.books || [];
-    return Promise.all(CATALOG.map(function (c) {
-      return getJSON(c.file).then(function (b) { BOOKS[b.id] = b; }).catch(function () {});
-    }));
+    return loadMissingBooks();
   }).then(function () {
     var needLegacy = Object.keys(store.words).some(function (k) { return store.words[k] === "review" && !store.srs[k] && !BOOKS[k.split(":")[0]]; });
     return needLegacy ? getJSON("books/legacy-words.json").then(function (d) { LEGACY = d || {}; }).catch(function () {}) : null;
