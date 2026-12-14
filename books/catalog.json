@@ -59,6 +59,11 @@
       "id": "intern-brightwave",
       "level": 5,
       "file": "books/intern-brightwave.json"
+    },
+    {
+      "id": "everyday-science",
+      "level": 5,
+      "file": "books/everyday-science.json"
     }
   ]
 }
