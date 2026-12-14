@@ -1,0 +1,3157 @@
+{
+ "id": "did-you-know",
+ "kind": "shorts",
+ "level": 2,
+ "title": "Did You Know?",
+ "titleZh": "好奇冷知識",
+ "author": "原創短文",
+ "levelNote": "L2・國一下・英檢初級・每篇約 160–185 字、5 個生字",
+ "passLine": 0.8,
+ "accent": "#3d8eb9",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "十二篇好玩的冷知識短文：章魚為什麼有三顆心臟、蜂蜜為什麼放不壞、圍棋有多古老、韓文字母是誰發明的……每篇用一個問題開頭，讀完還留一個小問題給你想想。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Why Do Cats Sleep So Much?",
+   "zhTitle": "貓為什麼這麼愛睡？",
+   "topic": "動物",
+   "words": [
+    {
+     "en": "wild",
+     "pos": "adj.",
+     "ipa": "/waɪld/",
+     "zh": "野生的",
+     "exEn": "Wild animals live in the forest.",
+     "exZh": "野生動物住在森林裡。"
+    },
+    {
+     "en": "relative",
+     "pos": "n.",
+     "ipa": "/ˈrelətɪv/",
+     "zh": "親戚；同類",
+     "exEn": "Lions are relatives of house cats.",
+     "exZh": "獅子是家貓的親戚。"
+    },
+    {
+     "en": "hunter",
+     "pos": "n.",
+     "ipa": "/ˈhʌntɚ/",
+     "zh": "獵人；捕食者",
+     "exEn": "An owl is a good hunter at night.",
+     "exZh": "貓頭鷹是夜裡很厲害的獵手。"
+    },
+    {
+     "en": "energy",
+     "pos": "n.",
+     "ipa": "/ˈenɚdʒi/",
+     "zh": "能量；精力",
+     "exEn": "I had no energy after the long run.",
+     "exZh": "跑完長跑後我一點力氣都沒有。"
+    },
+    {
+     "en": "active",
+     "pos": "adj.",
+     "ipa": "/ˈæktɪv/",
+     "zh": "活躍的",
+     "exEn": "My dog is very active in the morning.",
+     "exZh": "我的狗早上非常活潑。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Many cats sleep more than twelve hours a day.",
+     "zh": "很多貓一天會睡超過十二個小時。",
+     "breakdown": [
+      [
+       "more than",
+       "超過"
+      ],
+      [
+       "a day",
+       "一天"
+      ]
+     ]
+    },
+    {
+     "en": "The answer goes back to their wild relatives.",
+     "zh": "答案要追溯到牠們野生的親戚。",
+     "breakdown": [
+      [
+       "go back to",
+       "追溯到"
+      ],
+      [
+       "wild relatives",
+       "野生的親戚"
+      ]
+     ]
+    },
+    {
+     "en": "Cats are often most active early in the morning and in the evening, because many small animals come out at those times.",
+     "zh": "貓常常在一大早和傍晚最活躍，因為很多小動物在那些時間會出來活動。",
+     "breakdown": [
+      [
+       "most active",
+       "最活躍"
+      ],
+      [
+       "early in the morning",
+       "一大早"
+      ],
+      [
+       "come out",
+       "出來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Last Sunday, my cousin's cat slept on the sofa from breakfast to dinner. It woke up only to eat. Was it sick? No. It was just being a cat. Many cats sleep more than twelve hours a day.",
+     "zh": "上星期天，我表姊家的貓從早餐時間一路睡到晚餐時間，牠只有起來吃東西而已。牠生病了嗎？沒有，牠只是在當一隻貓。很多貓一天會睡超過十二個小時。"
+    },
+    {
+     "en": "Why do cats need so much rest? The answer goes back to their wild relatives. Wild cats are hunters. When they hunt, they run fast and jump high for a short time. This uses a lot of energy. After that, they rest for a long time and save energy for the next hunt. Pet cats don't need to hunt for food, but their bodies still follow this old plan.",
+     "zh": "貓為什麼需要這麼多休息？答案要追溯到牠們野生的親戚。野生的貓是獵人。牠們打獵的時候，會在很短的時間內跑得很快、跳得很高，這會用掉很多能量。之後，牠們會休息很久，把能量留給下一次打獵。寵物貓不需要打獵找食物，但牠們的身體仍然照著這套古老的計畫走。"
+    },
+    {
+     "en": "Cats are often most active early in the morning and in the evening, because many small animals come out at those times. So if your cat runs around the house at five in the morning, now you know why! Here is one more surprise: a sleeping cat is not always deeply asleep. Watch its ears. They often move when there is a sound. Is your cat really sleeping, or is it listening to you?",
+     "zh": "貓常常在一大早和傍晚最活躍，因為很多小動物在那些時間會出來活動。所以如果你家的貓早上五點在屋子裡跑來跑去，現在你知道為什麼了！再告訴你一個驚喜：睡著的貓不一定睡得很熟。看看牠的耳朵，有聲音的時候耳朵常常會動。你的貓真的在睡覺，還是在偷聽你說話呢？"
+    }
+   ],
+   "gloss": {
+    "active": "活躍的；積極的",
+    "after": "在…之後",
+    "always": "總是；永遠",
+    "animals": "動物（複數）",
+    "answer": "答案；回答",
+    "around": "在…周圍；到處",
+    "asleep": "睡著的",
+    "back": "回到（goes back to 追溯到）",
+    "because": "因為",
+    "being": "（just being a cat 只是在當一隻貓）",
+    "bodies": "身體（body 的複數）",
+    "breakfast": "早餐",
+    "cat": "貓",
+    "cats": "貓",
+    "come": "來",
+    "cousin's": "表姊的",
+    "day": "天",
+    "deeply": "深深地；熟睡地",
+    "dinner": "晚餐",
+    "early": "初；早的",
+    "ears": "耳朵",
+    "eat": "吃",
+    "energy": "能量；活力",
+    "evening": "傍晚；晚上",
+    "fast": "快的；很快地",
+    "five": "五",
+    "follow": "遵照；跟著",
+    "food": "食物",
+    "goes": "去；通往",
+    "here": "這裡",
+    "high": "高的（high school 高中）",
+    "hours": "小時（複數）",
+    "house": "房子",
+    "hunt": "打獵",
+    "hunters": "獵人；捕食者（複數）",
+    "if": "如果（what if 萬一）",
+    "jump": "跳",
+    "know": "認識；知道",
+    "last": "最後的",
+    "listening": "聽；偷聽",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "many": "很多",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "move": "移動",
+    "much": "很多",
+    "need": "需要",
+    "next": "下一個的",
+    "now": "現在",
+    "often": "常常",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "plan": "計畫",
+    "really": "真的",
+    "relatives": "親戚",
+    "rest": "休息",
+    "run": "跑",
+    "runs": "跑",
+    "save": "保存；留下",
+    "short": "短的",
+    "sick": "想吐的；生病的",
+    "sleep": "睡覺",
+    "sleeping": "睡覺",
+    "slept": "睡了（sleep 的過去式）",
+    "small": "小的",
+    "sofa": "沙發",
+    "sound": "聲音",
+    "still": "還是；仍然",
+    "sunday": "星期天",
+    "surprise": "驚喜；意外",
+    "time": "時間；次",
+    "times": "時候；時段",
+    "twelve": "十二",
+    "uses": "使用",
+    "watch": "看",
+    "wild": "野生的",
+    "woke": "醒來（wake 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"hunter\" mean?",
+     "options": [
+      "獵人；捕食者",
+      "親戚",
+      "驚喜",
+      "能量"
+     ],
+     "answer": 0,
+     "explain": "hunter = 獵人、會打獵的動物。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "energy",
+      "enemy",
+      "entry",
+      "eagerly"
+     ],
+     "answer": 0,
+     "explain": "energy 是「能量；精力」。",
+     "speak": "energy"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Wild cats run fast for a short time. This uses a lot of ____.",
+     "options": [
+      "relatives",
+      "energy",
+      "surprise",
+      "sofa"
+     ],
+     "answer": 1,
+     "explain": "跑得快、跳得高會用掉很多 energy（能量）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When are cats often most active?",
+     "options": [
+      "Only at noon",
+      "All night long",
+      "Early in the morning and in the evening",
+      "Only after dinner"
+     ],
+     "answer": 2,
+     "explain": "文章說 most active early in the morning and in the evening。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does a cat's ear move while it sleeps?",
+     "options": [
+      "It is dreaming about fish.",
+      "It may still hear sounds around it.",
+      "It is too hot.",
+      "It wants to eat."
+     ],
+     "answer": 1,
+     "explain": "文章說有聲音時耳朵常會動，表示貓睡覺時還在聽。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this passage mostly about?",
+     "options": [
+      "How to feed a pet cat",
+      "Why cats sleep so much",
+      "How wild cats find homes",
+      "Why cats don't like dogs"
+     ],
+     "answer": 1,
+     "explain": "全文說明貓為什麼睡這麼多：為了替打獵保存能量。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Why Does an Octopus Have Three Hearts?",
+   "zhTitle": "章魚為什麼有三顆心臟？",
+   "topic": "動物",
+   "words": [
+    {
+     "en": "breathe",
+     "pos": "v.",
+     "ipa": "/briːð/",
+     "zh": "呼吸",
+     "exEn": "Fish breathe with gills.",
+     "exZh": "魚用鰓呼吸。"
+    },
+    {
+     "en": "blood",
+     "pos": "n.",
+     "ipa": "/blʌd/",
+     "zh": "血；血液",
+     "exEn": "Blood carries oxygen around your body.",
+     "exZh": "血液把氧氣送到全身。"
+    },
+    {
+     "en": "oxygen",
+     "pos": "n.",
+     "ipa": "/ˈɑːksɪdʒən/",
+     "zh": "氧氣",
+     "exEn": "We need oxygen to live.",
+     "exZh": "我們需要氧氣才能活。"
+    },
+    {
+     "en": "crawl",
+     "pos": "v.",
+     "ipa": "/krɔːl/",
+     "zh": "爬；爬行",
+     "exEn": "The baby can crawl across the room.",
+     "exZh": "寶寶會爬過整個房間。"
+    },
+    {
+     "en": "alien",
+     "pos": "n.",
+     "ipa": "/ˈeɪliən/",
+     "zh": "外星人",
+     "exEn": "The movie is about a friendly alien.",
+     "exZh": "這部電影講一個友善的外星人。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "An octopus breathes underwater with gills, just like a fish.",
+     "zh": "章魚在水裡用鰓呼吸，就跟魚一樣。",
+     "breakdown": [
+      [
+       "breathe underwater",
+       "在水下呼吸"
+      ],
+      [
+       "just like",
+       "就像"
+      ]
+     ]
+    },
+    {
+     "en": "Our blood uses iron to carry oxygen, but octopus blood uses copper, and the copper makes it blue.",
+     "zh": "我們的血用鐵來運送氧氣，但章魚的血用的是銅，而銅讓血變成藍色。",
+     "breakdown": [
+      [
+       "carry oxygen",
+       "運送氧氣"
+      ],
+      [
+       "makes it blue",
+       "使它變藍"
+      ]
+     ]
+    },
+    {
+     "en": "Octopuses can swim fast, but they often crawl along the ocean floor instead.",
+     "zh": "章魚可以游得很快，但牠們常常改在海底爬行。",
+     "breakdown": [
+      [
+       "crawl along",
+       "沿著…爬"
+      ],
+      [
+       "ocean floor",
+       "海底"
+      ],
+      [
+       "instead",
+       "反而；改為"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "We have one heart. An octopus has three! When I first heard this, I didn't believe it. But it is true, and scientists know what each heart does.",
+     "zh": "我們有一顆心臟，章魚卻有三顆！我第一次聽到的時候完全不相信。但這是真的，而且科學家知道每一顆心臟在做什麼。"
+    },
+    {
+     "en": "An octopus breathes underwater with gills, just like a fish. Two of its hearts are small. They push blood through the gills, where the blood picks up oxygen. The third heart is bigger. It sends that blood to the rest of the body, including all eight arms.",
+     "zh": "章魚在水裡用鰓呼吸，就跟魚一樣。牠的其中兩顆心臟比較小，負責把血液推過鰓，血液在那裡吸收氧氣。第三顆心臟比較大，它把這些血液送到身體其他部位，包括全部八隻腕足。"
+    },
+    {
+     "en": "Here is another strange fact: octopus blood is blue, not red. Our blood uses iron to carry oxygen, but octopus blood uses copper, and the copper makes it blue. Scientists think this kind of blood works well in cold ocean water.",
+     "zh": "還有一個奇怪的事實：章魚的血是藍色的，不是紅色。我們的血用鐵來運送氧氣，但章魚的血用的是銅，而銅讓血變成藍色。科學家認為這種血在冰冷的海水裡很好用。"
+    },
+    {
+     "en": "Octopuses can swim fast, but they often crawl along the ocean floor instead. Why? When an octopus swims, its main heart stops beating for a short time. Swimming makes it tired quickly, so crawling is easier. Three hearts, blue blood, and eight arms. Doesn't the octopus sound a little like an alien?",
+     "zh": "章魚可以游得很快，但牠們常常改在海底爬行。為什麼呢？章魚游泳的時候，牠的主要心臟會停止跳動一小段時間。游泳讓牠很快就累了，所以爬行比較輕鬆。三顆心臟、藍色的血、八隻腕足——章魚聽起來是不是有點像外星人？"
+    }
+   ],
+   "gloss": {
+    "alien": "外星人",
+    "all": "全部",
+    "along": "一起；along with 連同",
+    "another": "另一個",
+    "arms": "腕足；手臂",
+    "beating": "（心臟）跳動",
+    "believe": "相信",
+    "bigger": "更大的",
+    "blood": "血；血液",
+    "blue": "藍色的",
+    "body": "身體",
+    "breathes": "呼吸",
+    "carry": "帶；搬運",
+    "cold": "冰冷的",
+    "copper": "銅",
+    "crawl": "爬行",
+    "crawling": "爬行",
+    "each": "每一個",
+    "easier": "比較容易的",
+    "eight": "八",
+    "fact": "事實",
+    "fast": "快的；很快地",
+    "first": "第一",
+    "fish": "魚",
+    "floor": "底部（ocean floor 海底）",
+    "gills": "鰓",
+    "has": "有",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "heart": "心",
+    "hearts": "心臟（複數）",
+    "here": "這裡",
+    "including": "包括",
+    "instead": "反而；代替",
+    "iron": "鐵",
+    "kind": "種類",
+    "know": "認識；知道",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "main": "主要的",
+    "makes": "使得",
+    "ocean": "海洋",
+    "octopus": "章魚",
+    "octopuses": "章魚（複數）",
+    "often": "常常",
+    "one": "一；一個",
+    "oxygen": "氧氣",
+    "picks": "（picks up 吸收；獲得）",
+    "push": "推",
+    "quickly": "很快地",
+    "red": "紅色的",
+    "rest": "其餘部分（the rest of）",
+    "scientists": "科學家",
+    "sends": "傳送",
+    "short": "短的",
+    "small": "小的",
+    "sound": "聽起來",
+    "stops": "停止",
+    "strange": "奇怪的",
+    "swim": "游泳",
+    "swimming": "游泳",
+    "swims": "游泳",
+    "think": "想；思考",
+    "third": "第三",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "tired": "累的",
+    "true": "真實的",
+    "two": "二",
+    "underwater": "在水下",
+    "uses": "使用",
+    "water": "水",
+    "well": "好地；嗯",
+    "works": "運作；有用"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"crawl\" mean?",
+     "options": [
+      "游泳",
+      "呼吸",
+      "爬行",
+      "跳躍"
+     ],
+     "answer": 2,
+     "explain": "crawl = 爬、爬行。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "breath",
+      "bread",
+      "breathe",
+      "brave"
+     ],
+     "answer": 2,
+     "explain": "breathe 是動詞「呼吸」，發音 /briːð/；breath 是名詞。",
+     "speak": "breathe"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the octopus's biggest heart do?",
+     "options": [
+      "It pushes blood through the gills.",
+      "It sends blood to the rest of the body.",
+      "It makes the blood blue.",
+      "It helps the octopus see."
+     ],
+     "answer": 1,
+     "explain": "第三顆比較大的心臟 sends that blood to the rest of the body。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is octopus blood blue?",
+     "options": [
+      "It uses copper.",
+      "It uses iron.",
+      "It has too much water.",
+      "It is very cold."
+     ],
+     "answer": 0,
+     "explain": "octopus blood uses copper, and the copper makes it blue."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do octopuses often crawl instead of swim?",
+     "options": [
+      "Their arms are too short.",
+      "Swimming makes them tired quickly.",
+      "They can't see in the water.",
+      "Crawling is faster."
+     ],
+     "answer": 1,
+     "explain": "游泳時主要心臟會暫停，很快就累，所以爬行比較輕鬆。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Octopuses have some surprising body facts.",
+      "Octopuses are fish.",
+      "Octopuses live on land.",
+      "People should not eat octopus."
+     ],
+     "answer": 0,
+     "explain": "文章介紹章魚三顆心臟、藍色血液等令人驚訝的身體特徵。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Do All Penguins Live in the Cold?",
+   "zhTitle": "企鵝都住在冷的地方嗎？",
+   "topic": "動物",
+   "words": [
+    {
+     "en": "imagine",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/",
+     "zh": "想像",
+     "exEn": "Imagine a world with no phones.",
+     "exZh": "想像一個沒有手機的世界。"
+    },
+    {
+     "en": "southern",
+     "pos": "adj.",
+     "ipa": "/ˈsʌðɚn/",
+     "zh": "南方的；南部的",
+     "exEn": "Kenting is in southern Taiwan.",
+     "exZh": "墾丁在台灣南部。"
+    },
+    {
+     "en": "equator",
+     "pos": "n.",
+     "ipa": "/ɪˈkweɪtɚ/",
+     "zh": "赤道",
+     "exEn": "It is hot near the equator.",
+     "exZh": "赤道附近很熱。"
+    },
+    {
+     "en": "excellent",
+     "pos": "adj.",
+     "ipa": "/ˈeksələnt/",
+     "zh": "優秀的；很棒的",
+     "exEn": "She is an excellent singer.",
+     "exZh": "她是很棒的歌手。"
+    },
+    {
+     "en": "cartoon",
+     "pos": "n.",
+     "ipa": "/kɑːrˈtuːn/",
+     "zh": "卡通；漫畫",
+     "exEn": "My brother watches cartoons every Saturday.",
+     "exZh": "我弟弟每個星期六都看卡通。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When you think of penguins, you probably imagine ice and snow.",
+     "zh": "想到企鵝，你大概會想像冰和雪。",
+     "breakdown": [
+      [
+       "think of",
+       "想到"
+      ],
+      [
+       "probably",
+       "大概"
+      ]
+     ]
+    },
+    {
+     "en": "In fact, almost all wild penguins live in the southern half of the world.",
+     "zh": "事實上，幾乎所有野生企鵝都住在地球的南半部。",
+     "breakdown": [
+      [
+       "in fact",
+       "事實上"
+      ],
+      [
+       "the southern half",
+       "南半部"
+      ]
+     ]
+    },
+    {
+     "en": "So in the wild, they never meet.",
+     "zh": "所以在野外，牠們從來不會碰面。",
+     "breakdown": [
+      [
+       "in the wild",
+       "在野外"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My little brother once drew a picture for me. In it, a penguin and a polar bear stood together on the ice. It was a cute picture, but it had one big mistake. Can you find it? Keep reading.",
+     "zh": "我弟弟有一次畫了一張圖給我。圖裡有一隻企鵝和一隻北極熊一起站在冰上。那張圖很可愛，但有一個大錯誤。你找得到嗎？繼續讀下去吧。"
+    },
+    {
+     "en": "When you think of penguins, you probably imagine ice and snow. Some penguins really do live in very cold places. Emperor penguins live in Antarctica, the coldest place on Earth. They are the biggest penguins, about one meter tall.",
+     "zh": "想到企鵝，你大概會想像冰和雪。有些企鵝真的住在非常冷的地方。皇帝企鵝住在南極洲，地球上最冷的地方。牠們是最大的企鵝，大約有一公尺高。"
+    },
+    {
+     "en": "But not all penguins need ice. Some live on warm beaches in South Africa and Australia. One kind of penguin even lives on the Galapagos Islands, very close to the equator. In fact, almost all wild penguins live in the southern half of the world. Penguins cannot fly, but they are excellent swimmers. Their wings work like flippers, and they move through the water like little rockets.",
+     "zh": "但不是所有企鵝都需要冰。有些住在南非和澳洲溫暖的海灘上。有一種企鵝甚至住在加拉巴哥群島，非常靠近赤道。事實上，幾乎所有野生企鵝都住在地球的南半部。企鵝不會飛，但牠們是游泳高手。牠們的翅膀像蛙鞋一樣划水，在水裡像小火箭一樣前進。"
+    },
+    {
+     "en": "Here is the answer. Polar bears live in the far north, and penguins live in the south. So in the wild, they never meet. My brother's picture was cute, but it was more like a cartoon than real life!",
+     "zh": "答案揭曉。北極熊住在遙遠的北方，企鵝住在南方。所以在野外，牠們從來不會碰面。我弟弟的圖很可愛，但它比較像卡通，不像真實生活！"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "almost": "幾乎",
+    "answer": "答案；回答",
+    "beaches": "海灘（複數）",
+    "bear": "熊",
+    "bears": "熊（複數）",
+    "big": "大的",
+    "biggest": "最大的",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "cannot": "不能",
+    "cartoon": "卡通",
+    "close": "近的；接近的",
+    "cold": "冰冷的",
+    "coldest": "最冷的",
+    "cute": "可愛的",
+    "drew": "畫（過去式）",
+    "emperor": "皇帝（emperor penguin 皇帝企鵝）",
+    "equator": "赤道",
+    "even": "甚至；連",
+    "excellent": "優秀的",
+    "fact": "事實",
+    "far": "遠的",
+    "find": "找到",
+    "flippers": "鰭狀肢；蛙鞋",
+    "fly": "飛",
+    "half": "一半；半邊",
+    "here": "這裡",
+    "ice": "冰",
+    "imagine": "想像",
+    "keep": "繼續",
+    "kind": "種類",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "live": "居住",
+    "lives": "住",
+    "meet": "認識；碰面",
+    "meter": "公尺",
+    "mistake": "錯誤",
+    "more": "更多",
+    "move": "移動",
+    "need": "需要",
+    "never": "從來沒有",
+    "north": "北方",
+    "once": "一次",
+    "one": "一；一個",
+    "penguin": "企鵝",
+    "penguins": "企鵝（複數）",
+    "picture": "圖畫",
+    "place": "地方",
+    "places": "地方（複數）",
+    "polar": "極地的（polar bear 北極熊）",
+    "probably": "大概",
+    "reading": "閱讀",
+    "real": "真的",
+    "really": "真的",
+    "rockets": "火箭（複數）",
+    "snow": "雪",
+    "some": "一些",
+    "south": "南方",
+    "southern": "南方的",
+    "stood": "站（stand 的過去式）",
+    "swimmers": "游泳者（複數）",
+    "tall": "高的",
+    "think": "想；思考",
+    "through": "穿過",
+    "together": "一起",
+    "warm": "溫暖的",
+    "water": "水",
+    "wild": "野生的；野外（in the wild）",
+    "wings": "翅膀（複數）",
+    "work": "運作；發揮作用",
+    "world": "世界"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"equator\" mean?",
+     "options": [
+      "北極",
+      "赤道",
+      "海灘",
+      "冰山"
+     ],
+     "answer": 1,
+     "explain": "equator = 赤道，地球中間最熱的那一圈。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "excited",
+      "excuse",
+      "excellent",
+      "exercise"
+     ],
+     "answer": 2,
+     "explain": "excellent 是「優秀的；很棒的」。",
+     "speak": "excellent"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Penguins cannot fly, but they are ____ swimmers.",
+     "options": [
+      "southern",
+      "excellent",
+      "cold",
+      "tiny"
+     ],
+     "answer": 1,
+     "explain": "they are excellent swimmers：牠們是游泳高手。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where do emperor penguins live?",
+     "options": [
+      "In South Africa",
+      "In Australia",
+      "In Antarctica",
+      "Near the equator"
+     ],
+     "answer": 2,
+     "explain": "Emperor penguins live in Antarctica."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Their wings work like flippers.\" What are flippers probably for?",
+     "options": [
+      "Flying",
+      "Swimming",
+      "Eating",
+      "Sleeping"
+     ],
+     "answer": 1,
+     "explain": "上下文在講企鵝在水裡游得很快，所以 flippers 是用來划水的（蛙鞋、鰭狀肢）。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the passage mostly about?",
+     "options": [
+      "Penguins can fly very high.",
+      "Not all penguins live in the cold, and almost all of them live in the south.",
+      "Polar bears are the biggest bears.",
+      "How to draw a penguin"
+     ],
+     "answer": 1,
+     "explain": "文章說明企鵝不全住在冷的地方，而且幾乎都住在南半球。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Can Honey Really Last for Thousands of Years?",
+   "zhTitle": "蜂蜜真的能放幾千年嗎？",
+   "topic": "食物",
+   "words": [
+    {
+     "en": "ancient",
+     "pos": "adj.",
+     "ipa": "/ˈeɪnʃənt/",
+     "zh": "古代的；古老的",
+     "exEn": "We saw ancient coins at the museum.",
+     "exZh": "我們在博物館看到古代的錢幣。"
+    },
+    {
+     "en": "jar",
+     "pos": "n.",
+     "ipa": "/dʒɑːr/",
+     "zh": "罐子；廣口瓶",
+     "exEn": "Mom keeps cookies in a glass jar.",
+     "exZh": "媽媽把餅乾放在玻璃罐裡。"
+    },
+    {
+     "en": "germ",
+     "pos": "n.",
+     "ipa": "/dʒɝːm/",
+     "zh": "病菌；細菌",
+     "exEn": "Wash your hands to get rid of germs.",
+     "exZh": "洗手可以除掉病菌。"
+    },
+    {
+     "en": "collect",
+     "pos": "v.",
+     "ipa": "/kəˈlekt/",
+     "zh": "收集",
+     "exEn": "He likes to collect stamps.",
+     "exZh": "他喜歡集郵。"
+    },
+    {
+     "en": "crystal",
+     "pos": "n.",
+     "ipa": "/ˈkrɪstəl/",
+     "zh": "結晶；水晶",
+     "exEn": "Salt forms small crystals.",
+     "exZh": "鹽會形成小小的結晶。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The honey was thousands of years old, but it had not gone bad.",
+     "zh": "那些蜂蜜已經有幾千年歷史，卻沒有壞掉。",
+     "breakdown": [
+      [
+       "thousands of years old",
+       "幾千年歷史"
+      ],
+      [
+       "go bad",
+       "（食物）壞掉"
+      ]
+     ]
+    },
+    {
+     "en": "The sugar pulls water out of germs, so they cannot grow.",
+     "zh": "糖會把病菌體內的水分拉出來，所以它們沒辦法生長。",
+     "breakdown": [
+      [
+       "pull ... out of",
+       "把…拉出"
+      ]
+     ]
+    },
+    {
+     "en": "The sugar is just forming tiny crystals.",
+     "zh": "只是糖正在形成微小的結晶。",
+     "breakdown": [
+      [
+       "form crystals",
+       "形成結晶"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Scientists once opened ancient tombs in Egypt. Inside, they found jars of honey. The honey was thousands of years old, but it had not gone bad. How was that possible?",
+     "zh": "科學家曾經打開埃及的古代墳墓，在裡面發現了一罐罐蜂蜜。那些蜂蜜已經有幾千年歷史，卻沒有壞掉。這怎麼可能呢？"
+    },
+    {
+     "en": "Most food goes bad because tiny living things, like bacteria, grow in it. These germs need water to live. Honey has very little water and a lot of sugar. The sugar pulls water out of germs, so they cannot grow. Honey also has a little acid in it, and that makes life even harder for germs.",
+     "zh": "大部分食物會壞掉，是因為細菌這類微小的生物在裡面生長。這些病菌需要水才能活。蜂蜜的水分很少，糖卻很多。糖會把病菌體內的水分拉出來，所以它們沒辦法生長。蜂蜜裡也含有一點酸，讓病菌更難生存。"
+    },
+    {
+     "en": "Bees work hard for this. They collect a sweet juice called nectar from flowers. Nectar is full of water. Inside the hive, bees fan their wings to dry the nectar. Slowly, it becomes thick, sweet honey.",
+     "zh": "蜜蜂為了這件事很努力。牠們從花朵收集一種叫花蜜的甜汁，花蜜裡充滿了水。在蜂巢裡，蜜蜂會搧動翅膀，把花蜜弄乾。慢慢地，它就變成濃稠香甜的蜂蜜。"
+    },
+    {
+     "en": "Sometimes old honey turns hard and cloudy. This does not mean it is bad. The sugar is just forming tiny crystals. But honey needs one thing from us: a closed lid. If honey takes in water from the air, it may not last so long. Which other foods do you think can last a very long time?",
+     "zh": "有時候放久的蜂蜜會變硬、變得霧霧的。這不代表它壞了，只是糖正在形成微小的結晶。不過蜂蜜需要我們做一件事：把蓋子蓋好。如果蜂蜜從空氣中吸進水分，可能就放不了那麼久了。你覺得還有哪些食物可以放很久很久呢？"
+    }
+   ],
+   "gloss": {
+    "acid": "酸",
+    "air": "空氣",
+    "ancient": "古代的",
+    "bacteria": "細菌",
+    "bad": "壞掉的",
+    "because": "因為",
+    "becomes": "變得",
+    "bees": "蜜蜂（複數）",
+    "called": "叫做；名為",
+    "cannot": "不能",
+    "closed": "關著的",
+    "cloudy": "混濁的；霧霧的",
+    "collect": "收集",
+    "crystals": "結晶（複數）",
+    "dry": "弄乾",
+    "even": "甚至；連",
+    "fan": "搧動",
+    "flowers": "花（複數）",
+    "food": "食物",
+    "foods": "食物（複數）",
+    "forming": "形成",
+    "found": "找到（過去式）",
+    "full": "滿的",
+    "germs": "病菌（複數）",
+    "goes": "變得（goes bad 壞掉）",
+    "gone": "變得（gone bad 壞掉了）",
+    "grow": "生長",
+    "hard": "困難的；用力地",
+    "harder": "更難的",
+    "has": "有",
+    "hive": "蜂巢",
+    "honey": "蜂蜜",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "jars": "罐子（複數）",
+    "juice": "汁",
+    "last": "保存；持續",
+    "lid": "蓋子",
+    "life": "生存；生命",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "live": "居住",
+    "living": "活的",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "makes": "做",
+    "mean": "表示；代表",
+    "most": "大部分",
+    "nectar": "花蜜",
+    "need": "需要",
+    "needs": "需要",
+    "old": "舊的；老的",
+    "once": "曾經",
+    "one": "一；一個",
+    "opened": "打開了",
+    "other": "其他的",
+    "possible": "可能的",
+    "pulls": "拉；扯",
+    "scientists": "科學家",
+    "slowly": "慢慢地",
+    "sometimes": "有時候",
+    "sugar": "糖",
+    "sweet": "甜的（sweet potatoes 地瓜）",
+    "takes": "吸收（takes in 吸進）",
+    "thick": "濃稠的",
+    "thing": "事情；東西",
+    "things": "事情",
+    "think": "想；思考",
+    "thousands": "數千",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "tombs": "墳墓（複數）",
+    "turns": "變成",
+    "water": "水",
+    "wings": "翅膀（複數）",
+    "work": "工作；努力",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"ancient\" mean?",
+     "options": [
+      "古代的",
+      "乾淨的",
+      "甜的",
+      "便宜的"
+     ],
+     "answer": 0,
+     "explain": "ancient = 古代的、很古老的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "correct",
+      "collect",
+      "connect",
+      "college"
+     ],
+     "answer": 1,
+     "explain": "collect 是「收集」。",
+     "speak": "collect"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Bees ____ a sweet juice called nectar from flowers.",
+     "options": [
+      "collect",
+      "imagine",
+      "breathe",
+      "crawl"
+     ],
+     "answer": 0,
+     "explain": "蜜蜂從花朵 collect（收集）花蜜。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why can't germs grow in honey?",
+     "options": [
+      "Honey is too cold.",
+      "Honey has very little water and a lot of sugar.",
+      "Honey is always in a jar.",
+      "Bees eat the germs."
+     ],
+     "answer": 1,
+     "explain": "Honey has very little water and a lot of sugar. The sugar pulls water out of germs."
+    },
+    {
+     "type": "infer",
+     "prompt": "What should you do to keep honey good for a long time?",
+     "options": [
+      "Add water to it.",
+      "Keep the lid closed.",
+      "Put it in the sun.",
+      "Shake it every day."
+     ],
+     "answer": 1,
+     "explain": "文章說蜂蜜如果吸進空氣中的水分就放不久，所以要把蓋子蓋好。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Honey can last a very long time because germs can't grow in it.",
+      "Bees are dangerous.",
+      "Old honey is always bad.",
+      "Egypt has many tombs."
+     ],
+     "answer": 0,
+     "explain": "全文說明蜂蜜為什麼能保存很久：水少、糖多、微酸，病菌無法生長。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Why Do We Yawn?",
+   "zhTitle": "我們為什麼會打哈欠？",
+   "topic": "身體",
+   "words": [
+    {
+     "en": "yawn",
+     "pos": "v.",
+     "ipa": "/jɔːn/",
+     "zh": "打哈欠",
+     "exEn": "I always yawn in the morning.",
+     "exZh": "我早上總是會打哈欠。"
+    },
+    {
+     "en": "boring",
+     "pos": "adj.",
+     "ipa": "/ˈbɔːrɪŋ/",
+     "zh": "無聊的",
+     "exEn": "The movie was long and boring.",
+     "exZh": "那部電影又長又無聊。"
+    },
+    {
+     "en": "doubt",
+     "pos": "v.",
+     "ipa": "/daʊt/",
+     "zh": "懷疑",
+     "exEn": "I doubt that he will come.",
+     "exZh": "我懷疑他會來。"
+    },
+    {
+     "en": "contagious",
+     "pos": "adj.",
+     "ipa": "/kənˈteɪdʒəs/",
+     "zh": "會傳染的；有感染力的",
+     "exEn": "Her laugh is contagious.",
+     "exZh": "她的笑聲很有感染力。"
+    },
+    {
+     "en": "spread",
+     "pos": "v.",
+     "ipa": "/spred/",
+     "zh": "散播；傳開",
+     "exEn": "The news spread fast at school.",
+     "exZh": "這個消息很快在學校傳開了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The surprising answer is that scientists are not sure.",
+     "zh": "令人驚訝的答案是：科學家也不確定。",
+     "breakdown": [
+      [
+       "the surprising answer",
+       "令人驚訝的答案"
+      ],
+      [
+       "not sure",
+       "不確定"
+      ]
+     ]
+    },
+    {
+     "en": "Today, many scientists doubt this idea.",
+     "zh": "現在很多科學家懷疑這個說法。",
+     "breakdown": [
+      [
+       "doubt this idea",
+       "懷疑這個想法"
+      ]
+     ]
+    },
+    {
+     "en": "That means it can spread from one person to another, just like it did in my class.",
+     "zh": "意思是它可以從一個人傳給另一個人，就像在我們班上發生的那樣。",
+     "breakdown": [
+      [
+       "spread from ... to ...",
+       "從…傳到…"
+      ],
+      [
+       "just like",
+       "就像"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Yesterday in math class, my friend Leo yawned. A few seconds later, I yawned too. Then the girl next to me yawned. Soon half the class was yawning! Our teacher laughed and said, \"Am I that boring?\"",
+     "zh": "昨天數學課，我朋友 Leo 打了一個哈欠。幾秒鐘後，我也打了哈欠。接著坐我旁邊的女生也打了哈欠。很快全班有一半的人都在打哈欠！老師笑著說：「我有那麼無聊嗎？」"
+    },
+    {
+     "en": "Everyone yawns. Babies even yawn before they are born. But why do we do it? The surprising answer is that scientists are not sure. They have a few ideas. For many years, people believed that we yawned to get more oxygen. Today, many scientists doubt this idea. Some think that yawning may help cool the brain. Others think it may help our body wake up when we feel sleepy or bored.",
+     "zh": "每個人都會打哈欠，嬰兒甚至在出生前就會打哈欠。但我們為什麼要打哈欠呢？令人驚訝的答案是：科學家也不確定。他們有幾種想法。很多年來，人們相信我們打哈欠是為了吸進更多氧氣。現在很多科學家懷疑這個說法。有些人認為打哈欠可能有助於讓大腦降溫，也有人認為它可能幫助身體在想睡或無聊時清醒過來。"
+    },
+    {
+     "en": "Yawning is also contagious. That means it can spread from one person to another, just like it did in my class. Seeing someone yawn, hearing a yawn, or even reading about yawning can make you yawn. Some studies suggest that dogs can catch yawns from their owners, too.",
+     "zh": "打哈欠也會傳染。意思是它可以從一個人傳給另一個人，就像在我們班上發生的那樣。看到別人打哈欠、聽到打哈欠的聲音，甚至讀到關於打哈欠的文章，都可能讓你打哈欠。有些研究顯示，狗也可能被主人傳染打哈欠。"
+    },
+    {
+     "en": "So be honest: did you yawn while you were reading this?",
+     "zh": "所以老實說：你讀這篇文章的時候，有沒有打哈欠？"
+    }
+   ],
+   "gloss": {
+    "another": "另一個",
+    "answer": "答案；回答",
+    "before": "在…之前",
+    "believed": "相信（過去式）",
+    "body": "身體",
+    "bored": "無聊的",
+    "boring": "無聊的",
+    "born": "出生",
+    "brain": "大腦",
+    "catch": "被傳染；染上",
+    "class": "班級；課",
+    "contagious": "會傳染的",
+    "cool": "使降溫",
+    "dogs": "狗（複數）",
+    "doubt": "懷疑",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "feel": "覺得",
+    "few": "一些；少數",
+    "friend": "朋友",
+    "get": "得到",
+    "girl": "女孩",
+    "half": "一半",
+    "have": "有",
+    "hearing": "聽到",
+    "help": "幫忙",
+    "honest": "誠實的",
+    "idea": "點子",
+    "ideas": "點子；想法",
+    "later": "之後",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "make": "做；製作",
+    "many": "很多",
+    "math": "數學",
+    "means": "意思是",
+    "more": "更多",
+    "next": "旁邊；下一個",
+    "one": "一；一個",
+    "others": "其他人",
+    "owners": "主人（複數）",
+    "oxygen": "氧氣",
+    "people": "人們",
+    "person": "人",
+    "reading": "閱讀",
+    "said": "說（say 的過去式）",
+    "scientists": "科學家",
+    "seconds": "秒",
+    "seeing": "看見",
+    "sleepy": "想睡的",
+    "some": "一些",
+    "someone": "某人",
+    "soon": "很快",
+    "spread": "傳播；傳開",
+    "studies": "研究（複數）",
+    "suggest": "顯示；暗示",
+    "sure": "確定的",
+    "surprising": "令人驚訝的",
+    "teacher": "老師",
+    "think": "想；思考",
+    "today": "今天",
+    "wake": "醒來（wake up）",
+    "while": "當…的時候",
+    "yawn": "打哈欠；哈欠",
+    "yawned": "打了哈欠",
+    "yawning": "打哈欠",
+    "yawns": "打哈欠",
+    "years": "年；歲",
+    "yesterday": "昨天"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"contagious\" mean?",
+     "options": [
+      "無聊的",
+      "會傳染的",
+      "想睡的",
+      "誠實的"
+     ],
+     "answer": 1,
+     "explain": "contagious = 會傳染的；打哈欠會從一個人傳給另一個人。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "doubt",
+      "double",
+      "dot",
+      "debt"
+     ],
+     "answer": 0,
+     "explain": "doubt 是「懷疑」，b 不發音。",
+     "speak": "doubt"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Our teacher laughed and said, \"Am I that ____?\"",
+     "options": [
+      "boring",
+      "contagious",
+      "sleepy",
+      "honest"
+     ],
+     "answer": 0,
+     "explain": "老師開玩笑問：我有那麼 boring（無聊）嗎？"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the passage, what is true about why we yawn?",
+     "options": [
+      "We yawn to get more oxygen.",
+      "Yawning always cools the brain.",
+      "Scientists are not sure yet.",
+      "Only tired people yawn."
+     ],
+     "answer": 2,
+     "explain": "文章說 scientists are not sure，只有幾種想法。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did half the class start yawning?",
+     "options": [
+      "The room was too hot.",
+      "Yawning spread from one student to others.",
+      "The teacher told them to yawn.",
+      "They all went to bed late."
+     ],
+     "answer": 1,
+     "explain": "打哈欠會傳染，一個人打了，旁邊的人也跟著打。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the passage mostly about?",
+     "options": [
+      "How to stop yawning in class",
+      "Facts and ideas about yawning",
+      "Why math class is boring",
+      "How dogs learn tricks"
+     ],
+     "answer": 1,
+     "explain": "全文介紹打哈欠：原因還沒定論、而且會傳染。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "What Makes Us Hiccup?",
+   "zhTitle": "我們為什麼會打嗝？",
+   "topic": "身體",
+   "words": [
+    {
+     "en": "muscle",
+     "pos": "n.",
+     "ipa": "/ˈmʌsəl/",
+     "zh": "肌肉",
+     "exEn": "Running makes your leg muscles strong.",
+     "exZh": "跑步讓腿部肌肉變強壯。"
+    },
+    {
+     "en": "suddenly",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/",
+     "zh": "突然",
+     "exEn": "Suddenly, the lights went out.",
+     "exZh": "突然間，燈全熄了。"
+    },
+    {
+     "en": "throat",
+     "pos": "n.",
+     "ipa": "/θroʊt/",
+     "zh": "喉嚨",
+     "exEn": "I have a sore throat today.",
+     "exZh": "我今天喉嚨痛。"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/breθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath and relax.",
+     "exZh": "深呼吸，放輕鬆。"
+    },
+    {
+     "en": "mystery",
+     "pos": "n.",
+     "ipa": "/ˈmɪstəri/",
+     "zh": "謎；奧祕",
+     "exEn": "How the cat got out is a mystery.",
+     "exZh": "貓怎麼跑出去的是個謎。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But sometimes it suddenly tightens by itself.",
+     "zh": "但有時候它會突然自己收緊。",
+     "breakdown": [
+      [
+       "suddenly",
+       "突然"
+      ],
+      [
+       "by itself",
+       "自己；自動"
+      ]
+     ]
+    },
+    {
+     "en": "Most of the time, they stop by themselves after a few minutes.",
+     "zh": "大部分時候，打嗝過幾分鐘就會自己停下來。",
+     "breakdown": [
+      [
+       "most of the time",
+       "大部分時候"
+      ],
+      [
+       "by themselves",
+       "自己"
+      ]
+     ]
+    },
+    {
+     "en": "Maybe one day, you will be the scientist who solves this mystery!",
+     "zh": "也許有一天，你就是解開這個謎的科學家！",
+     "breakdown": [
+      [
+       "one day",
+       "有一天"
+      ],
+      [
+       "solve a mystery",
+       "解開謎題"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hic! Last night at dinner, I drank a cold soda too fast. Hic! My little sister laughed at me for ten minutes. Hic! It was not fun.",
+     "zh": "嗝！昨天晚餐時，我把一杯冰汽水喝得太快。嗝！我妹妹笑了我十分鐘。嗝！一點都不好玩。"
+    },
+    {
+     "en": "Under your lungs, there is a big, flat muscle called the diaphragm. It moves down when you breathe in and moves up when you breathe out. Usually, it moves smoothly. But sometimes it suddenly tightens by itself. When that happens, you pull in air very quickly. Then a part of your throat closes fast and stops the air. That makes the funny \"hic\" sound.",
+     "zh": "在你的肺下面，有一塊又大又平的肌肉，叫做橫膈膜。你吸氣時它往下移，吐氣時它往上移。平常它移動得很順。但有時候它會突然自己收緊。這時你會非常快地吸進一口氣，接著喉嚨裡有個部位很快地關起來，把空氣擋住。這就發出那個好笑的「嗝」聲。"
+    },
+    {
+     "en": "Eating too fast, drinking fizzy drinks, or feeling excited can sometimes start hiccups. Most of the time, they stop by themselves after a few minutes. People have many tricks for them, like holding their breath or drinking water slowly. But scientists aren't sure how well these tricks really work.",
+     "zh": "吃太快、喝汽水這類有氣泡的飲料，或是太興奮，有時都會引起打嗝。大部分時候，打嗝過幾分鐘就會自己停下來。人們有很多對付打嗝的小招數，像是憋氣或慢慢喝水。但科學家也不確定這些招數到底有多有效。"
+    },
+    {
+     "en": "Here is the strange part: scientists still don't know why we have hiccups at all. Even babies hiccup before they are born. Maybe one day, you will be the scientist who solves this mystery!",
+     "zh": "奇怪的地方在這裡：科學家到現在還不知道我們究竟為什麼會打嗝。連嬰兒在出生前都會打嗝。也許有一天，你就是解開這個謎的科學家！"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "air": "空氣",
+    "all": "全部",
+    "babies": "嬰兒（複數）",
+    "before": "在…之前",
+    "big": "大的",
+    "born": "出生",
+    "breath": "呼吸",
+    "breathe": "呼吸",
+    "called": "叫做；名為",
+    "closes": "關起來",
+    "cold": "冰冷的",
+    "day": "天",
+    "diaphragm": "橫膈膜",
+    "dinner": "晚餐",
+    "down": "向下",
+    "drank": "喝（drink 的過去式）",
+    "drinking": "喝",
+    "drinks": "飲料",
+    "eating": "吃",
+    "even": "甚至；連",
+    "excited": "興奮的",
+    "fast": "快的；很快地",
+    "feeling": "感到",
+    "few": "一些；少數",
+    "fizzy": "有氣泡的",
+    "flat": "平的",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funny": "好笑的",
+    "happens": "發生",
+    "have": "有",
+    "here": "這裡",
+    "hic": "嗝（打嗝聲）",
+    "hiccup": "打嗝",
+    "hiccups": "打嗝",
+    "holding": "屏住（holding breath 憋氣）",
+    "itself": "本身",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lungs": "肺（複數）",
+    "makes": "做",
+    "many": "很多",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "most": "大部分",
+    "moves": "移動",
+    "muscle": "肌肉",
+    "mystery": "謎",
+    "night": "晚上",
+    "one": "一；一個",
+    "part": "部位",
+    "people": "人們",
+    "pull": "吸（pull in 吸進）",
+    "quickly": "很快地",
+    "really": "真的",
+    "scientist": "科學家",
+    "scientists": "科學家",
+    "sister": "姊妹",
+    "slowly": "慢慢地",
+    "smoothly": "順暢地",
+    "soda": "汽水",
+    "solves": "解決；解開",
+    "sometimes": "有時候",
+    "sound": "聲音",
+    "start": "引起",
+    "still": "還是；仍然",
+    "stop": "停止；阻止",
+    "stops": "停止",
+    "strange": "奇怪的",
+    "suddenly": "突然",
+    "sure": "確定的",
+    "ten": "十",
+    "themselves": "他們自己",
+    "throat": "喉嚨",
+    "tightens": "收緊；變緊",
+    "time": "時間；次",
+    "tricks": "招數；小技巧",
+    "under": "在…下面",
+    "usually": "通常",
+    "water": "水",
+    "well": "好地；嗯",
+    "will": "將會",
+    "work": "有效"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"throat\" mean?",
+     "options": [
+      "肺",
+      "喉嚨",
+      "肌肉",
+      "肚子"
+     ],
+     "answer": 1,
+     "explain": "throat = 喉嚨。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "mastery",
+      "misty",
+      "mystery",
+      "history"
+     ],
+     "answer": 2,
+     "explain": "mystery 是「謎」。",
+     "speak": "mystery"
+    },
+    {
+     "type": "cloze",
+     "prompt": "People try to stop hiccups by holding their ____.",
+     "options": [
+      "breath",
+      "throat",
+      "muscle",
+      "mystery"
+     ],
+     "answer": 0,
+     "explain": "hold one's breath = 憋氣。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the diaphragm?",
+     "options": [
+      "A part of the brain",
+      "A big, flat muscle under the lungs",
+      "A kind of fizzy drink",
+      "A bone in the throat"
+     ],
+     "answer": 1,
+     "explain": "文章說 a big, flat muscle called the diaphragm，位在肺的下面。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which of these can sometimes start hiccups?",
+     "options": [
+      "Sleeping too long",
+      "Eating too fast",
+      "Reading a book",
+      "Walking slowly"
+     ],
+     "answer": 1,
+     "explain": "Eating too fast, drinking fizzy drinks, or feeling excited can sometimes start hiccups."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Hiccups are dangerous.",
+      "A muscle causes hiccups, but scientists still don't know why we have them.",
+      "Soda is bad for everyone.",
+      "Babies never hiccup."
+     ],
+     "answer": 1,
+     "explain": "文章說明打嗝是怎麼發生的，以及科學家仍不知道打嗝存在的原因。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Why Do Leaves Change Color in Fall?",
+   "zhTitle": "葉子秋天為什麼會變色？",
+   "topic": "科學",
+   "words": [
+    {
+     "en": "maple",
+     "pos": "n.",
+     "ipa": "/ˈmeɪpəl/",
+     "zh": "楓樹",
+     "exEn": "The maple tree turned red in November.",
+     "exZh": "那棵楓樹在十一月變紅了。"
+    },
+    {
+     "en": "chlorophyll",
+     "pos": "n.",
+     "ipa": "/ˈklɔːrəfɪl/",
+     "zh": "葉綠素",
+     "exEn": "Chlorophyll makes grass green.",
+     "exZh": "葉綠素讓草是綠色的。"
+    },
+    {
+     "en": "cover",
+     "pos": "v.",
+     "ipa": "/ˈkʌvɚ/",
+     "zh": "覆蓋；蓋住",
+     "exEn": "Snow covered the whole street.",
+     "exZh": "雪蓋住了整條街。"
+    },
+    {
+     "en": "fade",
+     "pos": "v.",
+     "ipa": "/feɪd/",
+     "zh": "褪色；逐漸消失",
+     "exEn": "My old T-shirt faded in the sun.",
+     "exZh": "我的舊T恤被太陽曬到褪色了。"
+    },
+    {
+     "en": "finally",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/",
+     "zh": "終於；最後",
+     "exEn": "After an hour, the bus finally came.",
+     "exZh": "等了一小時，公車終於來了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Leaves are green because they have chlorophyll.",
+     "zh": "葉子是綠色的，因為它們有葉綠素。",
+     "breakdown": [
+      [
+       "because",
+       "因為"
+      ]
+     ]
+    },
+    {
+     "en": "Slowly, the green fades away.",
+     "zh": "綠色慢慢褪去。",
+     "breakdown": [
+      [
+       "fade away",
+       "逐漸褪去"
+      ]
+     ]
+    },
+    {
+     "en": "That yellow was there all along, hiding under the green!",
+     "zh": "那個黃色一直都在，只是藏在綠色底下！",
+     "breakdown": [
+      [
+       "all along",
+       "一直以來"
+      ],
+      [
+       "hiding under",
+       "藏在…下面"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "In November, our class took a trip to the mountains. The maple trees were bright red and orange. One student asked, \"Where did all those colors come from?\" Our teacher smiled. \"They were there all summer,\" she said. \"You just couldn't see them.\"",
+     "zh": "十一月的時候，我們班去山上校外教學。楓樹是鮮豔的紅色和橘色。有個同學問：「這些顏色都是從哪裡來的？」老師笑了笑說：「它們整個夏天都在那裡，只是你們看不到。」"
+    },
+    {
+     "en": "Leaves are green because they have chlorophyll. Chlorophyll helps plants make food from sunlight. In spring and summer, leaves make a lot of it, so its strong green color covers everything else.",
+     "zh": "葉子是綠色的，因為它們有葉綠素。葉綠素幫助植物利用陽光製造養分。春天和夏天，葉子會製造大量葉綠素，所以它強烈的綠色蓋住了其他所有顏色。"
+    },
+    {
+     "en": "In fall, the days get shorter and the air gets cooler. Many trees stop making chlorophyll. Slowly, the green fades away. Then the yellow and orange colors that were hiding in the leaves can finally show. Red is a little different. Some trees, like many maples, make new red colors in the fall.",
+     "zh": "到了秋天，白天變短，空氣變涼。很多樹停止製造葉綠素。綠色慢慢褪去，原本藏在葉子裡的黃色和橘色終於能顯現出來。紅色有一點不一樣：有些樹，像很多楓樹，會在秋天製造新的紅色。"
+    },
+    {
+     "en": "After that, the leaves drop to the ground, and the trees rest through the winter. In spring, new green leaves grow again. So the next time you see a yellow leaf, remember our teacher's words. That yellow was there all along, hiding under the green!",
+     "zh": "之後，葉子掉到地上，樹木度過冬天休息。到了春天，新的綠葉又長出來。所以下次你看到一片黃葉，記得我們老師說的話：那個黃色一直都在，只是藏在綠色底下！"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "air": "空中",
+    "all": "全部",
+    "along": "（all along 一直以來）",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "because": "因為",
+    "bright": "明亮的",
+    "chlorophyll": "葉綠素",
+    "class": "班級",
+    "color": "顏色",
+    "colors": "顏色",
+    "come": "來",
+    "cooler": "比較涼的",
+    "couldn't": "不能（could not）",
+    "covers": "覆蓋；蓋住",
+    "days": "天（複數）",
+    "different": "不一樣的",
+    "drop": "掉落",
+    "else": "其他",
+    "everything": "每件事",
+    "fades": "褪色",
+    "fall": "秋天",
+    "finally": "最後",
+    "food": "養分；食物",
+    "get": "變得",
+    "gets": "變得",
+    "green": "綠色的",
+    "ground": "地面",
+    "grow": "長出來",
+    "have": "有",
+    "helps": "幫忙",
+    "hiding": "躲藏",
+    "leaf": "葉子",
+    "leaves": "葉子（leaf 的複數）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lot": "很多（a lot of）",
+    "make": "做；製作",
+    "making": "製作",
+    "many": "很多",
+    "maple": "楓樹",
+    "maples": "楓樹（複數）",
+    "mountains": "山（複數）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "november": "十一月",
+    "one": "一；一個",
+    "orange": "橘色的",
+    "plants": "植物（複數）",
+    "red": "紅色的",
+    "remember": "記得",
+    "rest": "休息",
+    "said": "說（say 的過去式）",
+    "see": "看見",
+    "shorter": "較短的",
+    "show": "顯現；露出",
+    "slowly": "慢慢地",
+    "smiled": "微笑",
+    "some": "一些",
+    "spring": "春天",
+    "stop": "停止；阻止",
+    "strong": "強烈的",
+    "student": "學生",
+    "summer": "夏天；暑假",
+    "sunlight": "陽光",
+    "teacher": "老師",
+    "through": "穿過",
+    "time": "時間；次",
+    "took": "去（took a trip 去旅行）",
+    "trees": "樹",
+    "trip": "出門；旅程",
+    "under": "在…下面",
+    "winter": "冬天；冬季",
+    "words": "話",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"fade\" mean?",
+     "options": [
+      "長大",
+      "褪色；逐漸消失",
+      "掉落",
+      "蓋住"
+     ],
+     "answer": 1,
+     "explain": "fade = 褪色、慢慢消失。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "finely",
+      "family",
+      "finally",
+      "friendly"
+     ],
+     "answer": 2,
+     "explain": "finally 是「終於」。",
+     "speak": "finally"
+    },
+    {
+     "type": "cloze",
+     "prompt": "In summer, the strong green color ____ everything else.",
+     "options": [
+      "fades",
+      "covers",
+      "drops",
+      "hides"
+     ],
+     "answer": 1,
+     "explain": "綠色 covers（蓋住）其他顏色。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens to many trees in fall?",
+     "options": [
+      "They make more chlorophyll.",
+      "They stop making chlorophyll.",
+      "They grow new green leaves.",
+      "They turn blue."
+     ],
+     "answer": 1,
+     "explain": "In fall ... Many trees stop making chlorophyll."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the teacher say, \"They were there all summer\"?",
+     "options": [
+      "The yellow and orange colors were in the leaves, under the green.",
+      "The students came in summer.",
+      "The trees were painted.",
+      "The maple trees grew in summer only."
+     ],
+     "answer": 0,
+     "explain": "黃色和橘色一直都在葉子裡，只是被綠色蓋住，所以老師這樣說。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the passage mostly about?",
+     "options": [
+      "How to draw maple trees",
+      "Why leaves change color in fall",
+      "Why trees need water",
+      "A school trip to the beach"
+     ],
+     "answer": 1,
+     "explain": "全文解釋葉子秋天變色的原因。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "How Old Is the Game of Go?",
+   "zhTitle": "圍棋有多古老？",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "surround",
+     "pos": "v.",
+     "ipa": "/səˈraʊnd/",
+     "zh": "包圍；圍住",
+     "exEn": "Trees surround our school.",
+     "exZh": "樹木圍繞著我們學校。"
+    },
+    {
+     "en": "standard",
+     "pos": "adj.",
+     "ipa": "/ˈstændɚd/",
+     "zh": "標準的",
+     "exEn": "This is a standard size for a desk.",
+     "exZh": "這是書桌的標準尺寸。"
+    },
+    {
+     "en": "capture",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃɚ/",
+     "zh": "吃掉（棋子）；捕捉",
+     "exEn": "I captured three of his stones.",
+     "exZh": "我吃掉了他三顆棋子。"
+    },
+    {
+     "en": "position",
+     "pos": "n.",
+     "ipa": "/pəˈzɪʃən/",
+     "zh": "局面；位置",
+     "exEn": "Black is in a strong position now.",
+     "exZh": "黑棋現在局面很好。"
+    },
+    {
+     "en": "universe",
+     "pos": "n.",
+     "ipa": "/ˈjuːnəvɝːs/",
+     "zh": "宇宙",
+     "exEn": "The universe is very big.",
+     "exZh": "宇宙非常大。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Go started in ancient China more than 2,000 years ago.",
+     "zh": "圍棋在兩千多年前起源於古代中國。",
+     "breakdown": [
+      [
+       "more than",
+       "超過"
+      ],
+      [
+       "years ago",
+       "…年前"
+      ]
+     ]
+    },
+    {
+     "en": "Players try to surround empty areas and capture the other player's stones.",
+     "zh": "棋手要設法圍住空的地方，並且吃掉對手的棋子。",
+     "breakdown": [
+      [
+       "surround empty areas",
+       "圍住空地"
+      ],
+      [
+       "capture stones",
+       "吃子"
+      ]
+     ]
+    },
+    {
+     "en": "There are more possible positions on a Go board than there are atoms in the known universe!",
+     "zh": "圍棋棋盤上可能出現的局面，比已知宇宙中的原子還要多！",
+     "breakdown": [
+      [
+       "more ... than ...",
+       "比…還多"
+      ],
+      [
+       "the known universe",
+       "已知的宇宙"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My grandpa taught me Go when I was eight. He told me, \"This game is older than almost any game you know.\" He was right.",
+     "zh": "我八歲的時候，爺爺教我下圍棋。他跟我說：「這個遊戲比你知道的幾乎任何遊戲都還要古老。」他說得沒錯。"
+    },
+    {
+     "en": "Go started in ancient China more than 2,000 years ago. In Chinese, it is called weiqi, which means something like \"the surrounding game.\" Later, it spread to Korea and Japan. In Korea, people call it baduk. The name \"Go\" comes from Japanese.",
+     "zh": "圍棋在兩千多年前起源於古代中國。在中文裡，它叫做「圍棋」，意思大概是「包圍的遊戲」。後來它傳到了韓國和日本。在韓國，人們叫它 baduk。英文的「Go」這個名字則來自日文。"
+    },
+    {
+     "en": "The rules are simple. Two players take turns placing black and white stones on a board. A standard board has 19 lines across and 19 lines down, so there are 361 points. Black always plays first. Players try to surround empty areas and capture the other player's stones. The player who controls more of the board wins.",
+     "zh": "規則很簡單。兩位棋手輪流把黑子和白子放在棋盤上。標準的棋盤有橫的 19 條線和直的 19 條線，所以一共有 361 個交叉點。永遠是黑棋先下。棋手要設法圍住空的地方，並且吃掉對手的棋子。控制比較多棋盤的人就贏了。"
+    },
+    {
+     "en": "But the game is very deep. There are more possible positions on a Go board than there are atoms in the known universe! For a long time, people thought computers could never beat top players. Then, in 2016, a computer program beat one of the best players in the world. Would you like to try a game?",
+     "zh": "但這個遊戲非常深奧。圍棋棋盤上可能出現的局面，比已知宇宙中的原子還要多！很長一段時間，人們以為電腦永遠贏不了頂尖棋手。然後在 2016 年，一個電腦程式打敗了世界上最強的棋手之一。你想不想來下一盤？"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "ago": "…以前",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "ancient": "古代的",
+    "any": "任何",
+    "areas": "區域；地方（複數）",
+    "atoms": "原子（複數）",
+    "baduk": "圍棋的韓文說法",
+    "beat": "打敗",
+    "best": "最好的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "capture": "吃掉（棋子）",
+    "china": "中國",
+    "comes": "來",
+    "computer": "電腦",
+    "computers": "電腦",
+    "controls": "控制",
+    "deep": "深奧的",
+    "down": "向下",
+    "eight": "八",
+    "empty": "空的",
+    "first": "第一",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "去；圍棋（Go）",
+    "grandpa": "爺爺",
+    "has": "有",
+    "know": "認識；知道",
+    "known": "已知的",
+    "later": "之後",
+    "like": "喜歡；像",
+    "lines": "線（複數）",
+    "long": "長的；很久",
+    "means": "意思是",
+    "more": "更多",
+    "name": "名字",
+    "never": "從來沒有",
+    "older": "更年長的",
+    "one": "一；一個",
+    "other": "其他的",
+    "people": "人們",
+    "placing": "放置",
+    "player": "選手；下棋的人",
+    "player's": "選手的；對手的",
+    "players": "選手（複數）",
+    "plays": "下（棋）",
+    "points": "交叉點（複數）",
+    "positions": "局面（複數）",
+    "possible": "可能的",
+    "program": "程式",
+    "right": "對的",
+    "rules": "規則",
+    "simple": "簡單的",
+    "something": "某個東西",
+    "spread": "傳播；傳開",
+    "standard": "標準的",
+    "started": "開始",
+    "stones": "棋子（複數）",
+    "surround": "包圍；圍住",
+    "surrounding": "包圍的",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "taught": "教了（teach 的過去式）",
+    "thought": "想（think 的過去式）",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "top": "頂尖的",
+    "try": "試",
+    "turns": "輪流（take turns）",
+    "two": "二",
+    "universe": "宇宙",
+    "weiqi": "圍棋（中文拼音）",
+    "white": "白色的",
+    "wins": "贏",
+    "world": "世界",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"surround\" mean?",
+     "options": [
+      "包圍；圍住",
+      "打敗",
+      "輪流",
+      "控制"
+     ],
+     "answer": 0,
+     "explain": "surround = 包圍；圍棋的「圍」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "capture",
+      "picture",
+      "captain",
+      "culture"
+     ],
+     "answer": 0,
+     "explain": "capture 是「吃掉（棋子）；捕捉」。",
+     "speak": "capture"
+    },
+    {
+     "type": "cloze",
+     "prompt": "A ____ Go board has 19 lines across and 19 lines down.",
+     "options": [
+      "standard",
+      "possible",
+      "empty",
+      "known"
+     ],
+     "answer": 0,
+     "explain": "A standard board：標準的棋盤。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many points are there on a standard Go board?",
+     "options": [
+      "19",
+      "38",
+      "361",
+      "2,000"
+     ],
+     "answer": 2,
+     "explain": "19 × 19 = 361 points。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did the name \"Go\" come from?",
+     "options": [
+      "Chinese",
+      "Korean",
+      "Japanese",
+      "English"
+     ],
+     "answer": 2,
+     "explain": "The name \"Go\" comes from Japanese."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Go is a very old game with simple rules but deep play.",
+      "Computers are better than people at everything.",
+      "Go started in Japan.",
+      "Go uses red and blue stones."
+     ],
+     "answer": 0,
+     "explain": "全文介紹圍棋的古老歷史、簡單規則和深奧變化。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Was the Chess Queen Always So Strong?",
+   "zhTitle": "西洋棋的皇后一直都這麼強嗎？",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "piece",
+     "pos": "n.",
+     "ipa": "/piːs/",
+     "zh": "棋子；一塊",
+     "exEn": "Each player has sixteen pieces.",
+     "exZh": "每位棋手有十六顆棋子。"
+    },
+    {
+     "en": "direction",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃən/",
+     "zh": "方向",
+     "exEn": "Which direction is the station?",
+     "exZh": "車站在哪個方向？"
+    },
+    {
+     "en": "advisor",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪzɚ/",
+     "zh": "顧問；參謀",
+     "exEn": "The king listened to his advisor.",
+     "exZh": "國王聽從他的顧問。"
+    },
+    {
+     "en": "diagonally",
+     "pos": "adv.",
+     "ipa": "/daɪˈæɡənəli/",
+     "zh": "斜地；對角地",
+     "exEn": "The bishop moves diagonally.",
+     "exZh": "主教斜著走。"
+    },
+    {
+     "en": "power",
+     "pos": "n.",
+     "ipa": "/ˈpaʊɚ/",
+     "zh": "力量；權力",
+     "exEn": "The hero had the power to fly.",
+     "exZh": "那個英雄有飛行的能力。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She can move in any direction, as far as she wants.",
+     "zh": "她可以往任何方向移動，想走多遠就走多遠。",
+     "breakdown": [
+      [
+       "in any direction",
+       "往任何方向"
+      ],
+      [
+       "as far as she wants",
+       "想走多遠就走多遠"
+      ]
+     ]
+    },
+    {
+     "en": "It could move only one square at a time, and only diagonally.",
+     "zh": "它一次只能走一格，而且只能斜著走。",
+     "breakdown": [
+      [
+       "one square at a time",
+       "一次一格"
+      ],
+      [
+       "diagonally",
+       "斜著"
+      ]
+     ]
+    },
+    {
+     "en": "Games became much faster and more exciting, and soon the new rules spread across Europe.",
+     "zh": "對局變得快得多、刺激得多，新規則很快就傳遍了歐洲。",
+     "breakdown": [
+      [
+       "much faster",
+       "快得多"
+      ],
+      [
+       "spread across",
+       "傳遍"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Today, the queen is the strongest piece in chess. She can move in any direction, as far as she wants. Losing your queen often feels like losing the game. But hundreds of years ago, the queen was one of the weakest pieces on the board!",
+     "zh": "現在，皇后是西洋棋裡最強的棋子。她可以往任何方向移動，想走多遠就走多遠。失去皇后常常感覺就像輸掉整盤棋。但幾百年前，皇后卻是棋盤上最弱的棋子之一！"
+    },
+    {
+     "en": "Chess started in India more than 1,000 years ago. Later, it traveled through Persia to Europe. In early chess, the piece next to the king was not a queen. It was the king's advisor. It could move only one square at a time, and only diagonally. It was not very useful in a game.",
+     "zh": "西洋棋在一千多年前起源於印度。後來它經過波斯傳到歐洲。在早期的西洋棋裡，國王旁邊的那顆棋子不是皇后，而是國王的顧問。它一次只能走一格，而且只能斜著走。它在對局裡沒什麼用處。"
+    },
+    {
+     "en": "In Europe, people began to call this piece the queen. Then, more than 500 years ago, the rules changed. Players gave the queen new power. Suddenly, she could move across the whole board. Games became much faster and more exciting, and soon the new rules spread across Europe.",
+     "zh": "在歐洲，人們開始把這顆棋子叫做皇后。接著，在五百多年前，規則改變了。棋手給了皇后新的力量。突然間，她可以橫越整個棋盤。對局變得快得多、刺激得多，新規則很快就傳遍了歐洲。"
+    },
+    {
+     "en": "Chess players today still use these \"new\" rules from long ago. So the next time your queen wins a game for you, remember that she once took only tiny steps! Which piece would you like to make stronger?",
+     "zh": "今天的棋手仍然在用這些很久以前的「新」規則。所以下次你的皇后幫你贏了一盤棋，記得她以前只能走小小的一步！你最想讓哪一顆棋子變強呢？"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "advisor": "顧問",
+    "ago": "…以前",
+    "any": "任何",
+    "became": "變成（過去式）",
+    "began": "開始（begin 的過去式）",
+    "board": "棋盤",
+    "call": "叫；打電話",
+    "changed": "改變（過去式）",
+    "chess": "西洋棋",
+    "diagonally": "斜地；對角地",
+    "direction": "方向",
+    "early": "早期的",
+    "exciting": "令人興奮的",
+    "far": "遠的",
+    "faster": "更快",
+    "feels": "覺得",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "hundreds": "好幾百",
+    "king": "國王（西洋棋的棋子）",
+    "king's": "國王的",
+    "later": "之後",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "losing": "失去；輸掉",
+    "make": "做；製作",
+    "more": "更多",
+    "move": "移動",
+    "much": "很多",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "often": "常常",
+    "once": "一次",
+    "one": "一；一個",
+    "only": "只有",
+    "people": "人們",
+    "piece": "棋子",
+    "pieces": "棋子（複數）",
+    "players": "選手（複數）",
+    "power": "力量",
+    "queen": "皇后（西洋棋棋子）",
+    "remember": "記得",
+    "rules": "規則",
+    "soon": "很快",
+    "spread": "傳播；傳開",
+    "square": "格子",
+    "started": "開始",
+    "steps": "步（複數）",
+    "still": "還是；仍然",
+    "stronger": "更強的；更牢固的",
+    "strongest": "最強的",
+    "suddenly": "突然",
+    "through": "穿過",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "today": "今天",
+    "took": "走（took steps 走了…步）",
+    "traveled": "傳播；旅行",
+    "use": "使用",
+    "useful": "有用的",
+    "wants": "想要",
+    "weakest": "最弱的",
+    "whole": "整個的",
+    "wins": "贏",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"advisor\" mean?",
+     "options": [
+      "國王",
+      "顧問",
+      "士兵",
+      "棋盤"
+     ],
+     "answer": 1,
+     "explain": "advisor = 顧問；早期皇后的位置原本是國王的顧問。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "direction",
+      "decision",
+      "election",
+      "detection"
+     ],
+     "answer": 0,
+     "explain": "direction 是「方向」。",
+     "speak": "direction"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Players gave the queen new ____.",
+     "options": [
+      "power",
+      "direction",
+      "advisor",
+      "square"
+     ],
+     "answer": 0,
+     "explain": "Players gave the queen new power：給皇后新的力量。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the piece next to the king move in early chess?",
+     "options": [
+      "Across the whole board",
+      "One square at a time, diagonally",
+      "Two squares straight",
+      "It could not move."
+     ],
+     "answer": 1,
+     "explain": "It could move only one square at a time, and only diagonally."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did chess start?",
+     "options": [
+      "Europe",
+      "Persia",
+      "India",
+      "China"
+     ],
+     "answer": 2,
+     "explain": "Chess started in India more than 1,000 years ago."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the passage mostly about?",
+     "options": [
+      "How the chess queen changed from weak to strong",
+      "How to win a chess game quickly",
+      "Why kings are important",
+      "The history of India"
+     ],
+     "answer": 0,
+     "explain": "全文講皇后從很弱的棋子變成最強棋子的歷史。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "What Were the First Video Games Like?",
+   "zhTitle": "最早的電子遊戲長什麼樣子？",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "visitor",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪtɚ/",
+     "zh": "參觀者；訪客",
+     "exEn": "The museum had many visitors on Sunday.",
+     "exZh": "博物館星期天有很多參觀者。"
+    },
+    {
+     "en": "knob",
+     "pos": "n.",
+     "ipa": "/nɑːb/",
+     "zh": "旋鈕；圓形把手",
+     "exEn": "Turn the knob to make it louder.",
+     "exZh": "轉動旋鈕讓聲音變大。"
+    },
+    {
+     "en": "arcade",
+     "pos": "n.",
+     "ipa": "/ɑːrˈkeɪd/",
+     "zh": "遊樂場；電子遊樂場",
+     "exEn": "We played games at the arcade.",
+     "exZh": "我們在遊樂場玩遊戲。"
+    },
+    {
+     "en": "memory",
+     "pos": "n.",
+     "ipa": "/ˈmeməri/",
+     "zh": "記憶體；記憶",
+     "exEn": "My phone is out of memory.",
+     "exZh": "我的手機記憶體不夠了。"
+    },
+    {
+     "en": "creative",
+     "pos": "adj.",
+     "ipa": "/kriˈeɪtɪv/",
+     "zh": "有創意的",
+     "exEn": "She is a very creative artist.",
+     "exZh": "她是很有創意的藝術家。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Two people turned knobs and pressed buttons to hit the ball.",
+     "zh": "兩個人轉動旋鈕、按按鈕來擊球。",
+     "breakdown": [
+      [
+       "turn knobs",
+       "轉動旋鈕"
+      ],
+      [
+       "press buttons",
+       "按按鈕"
+      ]
+     ]
+    },
+    {
+     "en": "Visitors loved it, and many waited in line to play.",
+     "zh": "參觀者很喜歡，很多人排隊等著玩。",
+     "breakdown": [
+      [
+       "wait in line",
+       "排隊"
+      ]
+     ]
+    },
+    {
+     "en": "Game makers had to be very creative.",
+     "zh": "遊戲製作者必須非常有創意。",
+     "breakdown": [
+      [
+       "had to",
+       "必須（過去）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Today, you can play beautiful games on a phone or a tablet. But the first video games looked very different.",
+     "zh": "現在，你可以在手機或平板上玩畫面很漂亮的遊戲。但最早的電子遊戲看起來非常不一樣。"
+    },
+    {
+     "en": "In 1958, a scientist in the United States wanted to make his lab more fun for visitors. He built a simple tennis game on a machine with a small round screen. A bright dot was the ball, and a short line was the net. Two people turned knobs and pressed buttons to hit the ball. Visitors loved it, and many waited in line to play.",
+     "zh": "1958 年，美國有一位科學家想讓他的實驗室對參觀者來說更好玩。他在一台有小小圓形螢幕的機器上做了一個簡單的網球遊戲。一個亮亮的點就是球，一條短短的線就是球網。兩個人轉動旋鈕、按按鈕來擊球。參觀者很喜歡，很多人排隊等著玩。"
+    },
+    {
+     "en": "In 1962, college students made a space game on a huge computer. Players flew two small spaceships around a star. About ten years later, game machines appeared in arcades, and soon families could play games on their TVs at home.",
+     "zh": "1962 年，大學生在一台巨大的電腦上做了一個太空遊戲。玩家駕駛兩艘小太空船繞著一顆星星飛。大約十年後，遊戲機出現在遊樂場，很快家家戶戶也能在家裡的電視上玩遊戲了。"
+    },
+    {
+     "en": "These early games used simple shapes, only a few colors, and beeping sounds. Their memory was tiny. Many of them used less memory than one small photo on your phone today! Game makers had to be very creative. What do you think players in 1958 would say about your favorite game?",
+     "zh": "這些早期遊戲用的是簡單的形狀、只有幾種顏色，還有嗶嗶的聲音。它們的記憶體非常小，很多遊戲用的記憶體比你現在手機裡的一張小照片還少！遊戲製作者必須非常有創意。你覺得 1958 年的玩家看到你最喜歡的遊戲會說什麼？"
+    }
+   ],
+   "gloss": {
+    "appeared": "出現（過去式）",
+    "arcades": "遊樂場（複數）",
+    "around": "在…周圍；到處",
+    "ball": "球",
+    "beautiful": "美麗的",
+    "beeping": "嗶嗶響的",
+    "bright": "明亮的",
+    "built": "建造（過去式）",
+    "buttons": "按鈕（複數）",
+    "college": "大學",
+    "colors": "顏色",
+    "computer": "電腦",
+    "creative": "有創意的",
+    "different": "不一樣的",
+    "dot": "點",
+    "early": "初；早的",
+    "families": "家庭",
+    "favorite": "最喜歡的",
+    "few": "一些；少數",
+    "first": "第一",
+    "flew": "飛（fly 的過去式）",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "hit": "拍；打",
+    "home": "家",
+    "huge": "巨大的",
+    "knobs": "旋鈕（複數）",
+    "lab": "實驗室",
+    "later": "之後",
+    "less": "更少的",
+    "line": "線；隊伍（wait in line 排隊）",
+    "looked": "看了",
+    "loved": "愛；很喜歡",
+    "machine": "機器",
+    "machines": "機器",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "makers": "製作者（複數）",
+    "many": "很多",
+    "memory": "記憶；記憶體",
+    "more": "更多",
+    "net": "球網",
+    "one": "一；一個",
+    "only": "只有",
+    "people": "人們",
+    "phone": "手機",
+    "photo": "照片",
+    "play": "玩；下（棋）",
+    "players": "選手（複數）",
+    "pressed": "按下（過去式）",
+    "round": "圓形的",
+    "say": "說",
+    "scientist": "科學家",
+    "screen": "螢幕",
+    "shapes": "形狀（複數）",
+    "short": "短的",
+    "simple": "簡單的",
+    "small": "小的",
+    "soon": "很快",
+    "sounds": "聲音（複數）",
+    "space": "太空",
+    "spaceships": "太空船（複數）",
+    "star": "星星",
+    "states": "州；國家（United States 美國）",
+    "students": "學生們",
+    "tablet": "平板電腦",
+    "ten": "十",
+    "tennis": "網球",
+    "think": "想；思考",
+    "tiny": "很小的",
+    "today": "今天",
+    "turned": "轉動",
+    "two": "二",
+    "united": "聯合的（United States 美國）",
+    "used": "使用",
+    "video": "電子的（video game 電子遊戲）",
+    "visitors": "訪客（複數）",
+    "waited": "等待",
+    "wanted": "想要（過去式）",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"creative\" mean?",
+     "options": [
+      "有創意的",
+      "很貴的",
+      "很吵的",
+      "很舊的"
+     ],
+     "answer": 0,
+     "explain": "creative = 有創意的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "arcade",
+      "parade",
+      "arrive",
+      "escape"
+     ],
+     "answer": 0,
+     "explain": "arcade 是「（電子）遊樂場」。",
+     "speak": "arcade"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Many early games used less ____ than one small photo on your phone today.",
+     "options": [
+      "memory",
+      "visitor",
+      "knob",
+      "screen"
+     ],
+     "answer": 0,
+     "explain": "早期遊戲的 memory（記憶體）很小。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the 1958 tennis game use for the ball?",
+     "options": [
+      "A real ball",
+      "A bright dot",
+      "A small spaceship",
+      "A star"
+     ],
+     "answer": 1,
+     "explain": "A bright dot was the ball."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Two people turned knobs and pressed buttons.\" A knob is probably something you ____.",
+     "options": [
+      "eat",
+      "turn with your fingers",
+      "wear on your head",
+      "read"
+     ],
+     "answer": 1,
+     "explain": "上下文說 turned knobs，所以 knob 是可以用手指轉的東西（旋鈕）。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the passage mostly about?",
+     "options": [
+      "How to build a computer",
+      "What the first video games were like",
+      "Why tennis is popular",
+      "How to take good photos"
+     ],
+     "answer": 1,
+     "explain": "全文介紹最早的電子遊戲是什麼樣子。"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Who Created the Korean Alphabet?",
+   "zhTitle": "韓文字母是誰創造的？",
+   "topic": "語言",
+   "words": [
+    {
+     "en": "alphabet",
+     "pos": "n.",
+     "ipa": "/ˈælfəbet/",
+     "zh": "字母；字母表",
+     "exEn": "The English alphabet has 26 letters.",
+     "exZh": "英文字母有 26 個。"
+    },
+    {
+     "en": "character",
+     "pos": "n.",
+     "ipa": "/ˈkerəktɚ/",
+     "zh": "（中文等的）字；角色",
+     "exEn": "How many Chinese characters can you write?",
+     "exZh": "你會寫多少個中文字？"
+    },
+    {
+     "en": "ordinary",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrdəneri/",
+     "zh": "普通的；平凡的",
+     "exEn": "It was just an ordinary day.",
+     "exZh": "那只是平凡的一天。"
+    },
+    {
+     "en": "syllable",
+     "pos": "n.",
+     "ipa": "/ˈsɪləbəl/",
+     "zh": "音節",
+     "exEn": "\"Apple\" has two syllables.",
+     "exZh": "apple 有兩個音節。"
+    },
+    {
+     "en": "celebrate",
+     "pos": "v.",
+     "ipa": "/ˈseləbreɪt/",
+     "zh": "慶祝",
+     "exEn": "We celebrate the Moon Festival every fall.",
+     "exZh": "我們每年秋天慶祝中秋節。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Most ordinary people never learned to read or write.",
+     "zh": "大部分平民百姓從來沒學會讀和寫。",
+     "breakdown": [
+      [
+       "ordinary people",
+       "一般人；平民"
+      ],
+      [
+       "learn to",
+       "學會"
+      ]
+     ]
+    },
+    {
+     "en": "Letters are put together in small blocks, and each block is one syllable.",
+     "zh": "字母會組合成一個個小方塊，每一個方塊就是一個音節。",
+     "breakdown": [
+      [
+       "put together",
+       "組合"
+      ],
+      [
+       "each block",
+       "每一個方塊"
+      ]
+     ]
+    },
+    {
+     "en": "Many K-pop fans learn Hangul so they can read lyrics and sing along.",
+     "zh": "很多 K-pop 粉絲學韓文，這樣就能讀懂歌詞、跟著一起唱。",
+     "breakdown": [
+      [
+       "so (that) they can",
+       "這樣他們就能"
+      ],
+      [
+       "sing along",
+       "跟著唱"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "If you like K-pop, you have probably seen Korean letters in song titles. They look like little boxes made of lines and circles. Did you know that a king created this alphabet almost 600 years ago?",
+     "zh": "如果你喜歡 K-pop，你大概在歌名裡看過韓文字。它們看起來像用線條和圓圈組成的小方塊。你知道這套字母是將近六百年前由一位國王創造的嗎？"
+    },
+    {
+     "en": "Long ago, Koreans wrote with Chinese characters. There were thousands of them, and they were hard to learn. Most ordinary people never learned to read or write. King Sejong wanted to change that. In 1443, he and the people who worked with him created a new alphabet. It is called Hangul.",
+     "zh": "很久以前，韓國人用漢字書寫。漢字有好幾千個，很難學。大部分平民百姓從來沒學會讀和寫。世宗大王想改變這件事。1443 年，他和與他一起工作的人創造了一套新的字母。它叫做韓文（Hangul）。"
+    },
+    {
+     "en": "Many people say Hangul is easy to learn. It has 24 basic letters. Some of the letters show the shape of your mouth or tongue when you make the sound. Letters are put together in small blocks, and each block is one syllable. That is why the writing looks like neat little squares.",
+     "zh": "很多人說韓文很好學。它有 24 個基本字母。有些字母的形狀，就是你發那個音時嘴巴或舌頭的樣子。字母會組合成一個個小方塊，每一個方塊就是一個音節。這就是為什麼韓文寫起來像整齊的小方格。"
+    },
+    {
+     "en": "South Korea even celebrates Hangul Day every year on October 9. Many K-pop fans learn Hangul so they can read lyrics and sing along. Some say they could read the letters after just a few days. Could you learn a new alphabet in one week?",
+     "zh": "韓國甚至每年 10 月 9 日都會慶祝韓文日。很多 K-pop 粉絲學韓文，這樣就能讀懂歌詞、跟著一起唱。有些人說，他們才學幾天就能讀這些字母了。你能在一個星期內學會一套新的字母嗎？"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "ago": "…以前",
+    "almost": "幾乎",
+    "along": "（sing along 跟著唱）",
+    "alphabet": "字母；字母表",
+    "basic": "基本的",
+    "block": "方塊",
+    "blocks": "方塊（複數）",
+    "boxes": "箱子",
+    "called": "叫做；名為",
+    "celebrates": "慶祝",
+    "change": "改變",
+    "characters": "字（Chinese characters 漢字）",
+    "circles": "圓圈（複數）",
+    "created": "創造（過去式）",
+    "day": "天",
+    "days": "天（複數）",
+    "each": "每一個",
+    "easy": "簡單的",
+    "even": "甚至；連",
+    "every": "每一個",
+    "fans": "粉絲",
+    "few": "一些；少數",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "if": "如果（what if 萬一）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "king": "國王",
+    "know": "認識；知道",
+    "learn": "學習",
+    "learned": "學會了",
+    "letters": "字母（複數）",
+    "like": "喜歡；像",
+    "lines": "線條（複數）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lyrics": "歌詞",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "many": "很多",
+    "most": "大部分",
+    "mouth": "嘴巴",
+    "neat": "整齊的",
+    "never": "從來沒有",
+    "new": "新的",
+    "october": "十月",
+    "one": "一；一個",
+    "ordinary": "普通的；平凡的",
+    "people": "人們",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "probably": "大概",
+    "put": "放",
+    "read": "讀",
+    "say": "說",
+    "seen": "看過（see 的過去分詞）",
+    "shape": "形狀",
+    "show": "顯示；呈現",
+    "sing": "唱歌",
+    "small": "小的",
+    "some": "一些",
+    "song": "歌",
+    "sound": "聲音",
+    "squares": "方格；正方形（複數）",
+    "syllable": "音節",
+    "thousands": "數千",
+    "titles": "標題；歌名（複數）",
+    "together": "一起",
+    "tongue": "舌頭",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "worked": "工作；合作",
+    "write": "寫",
+    "writing": "寫",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"ordinary\" mean?",
+     "options": [
+      "有錢的",
+      "普通的；平凡的",
+      "聰明的",
+      "古代的"
+     ],
+     "answer": 1,
+     "explain": "ordinary = 普通的；ordinary people 指一般百姓。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "syllable",
+      "silly",
+      "symbol",
+      "sizzle"
+     ],
+     "answer": 0,
+     "explain": "syllable 是「音節」。",
+     "speak": "syllable"
+    },
+    {
+     "type": "cloze",
+     "prompt": "South Korea ____ Hangul Day every year on October 9.",
+     "options": [
+      "celebrates",
+      "creates",
+      "writes",
+      "learns"
+     ],
+     "answer": 0,
+     "explain": "celebrate = 慶祝；South Korea celebrates Hangul Day."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did King Sejong want a new alphabet?",
+     "options": [
+      "Chinese characters were hard, and most people could not read or write.",
+      "He wanted to write songs.",
+      "Japan asked him to make one.",
+      "He did not like Chinese food."
+     ],
+     "answer": 0,
+     "explain": "文章說漢字很難學，大部分百姓不識字，世宗想改變這件事。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Korean writing look like little squares?",
+     "options": [
+      "Letters are put together in small blocks, one block for each syllable.",
+      "It is written with Chinese characters.",
+      "Korean has only four letters.",
+      "The king only liked square shapes."
+     ],
+     "answer": 0,
+     "explain": "文章說字母會組成小方塊、每塊一個音節，That is why the writing looks like neat little squares."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "King Sejong created Hangul, an alphabet that many people find easy to learn.",
+      "K-pop songs are very long.",
+      "Chinese characters are easy to learn.",
+      "Koreans do not write anymore."
+     ],
+     "answer": 0,
+     "explain": "全文介紹世宗大王創造韓文，以及韓文好學的特點。"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "What Does Your Brain Do While You Sleep?",
+   "zhTitle": "睡覺時大腦在做什麼？",
+   "topic": "身體",
+   "words": [
+    {
+     "en": "cycle",
+     "pos": "n.",
+     "ipa": "/ˈsaɪkəl/",
+     "zh": "循環；週期",
+     "exEn": "The water cycle never stops.",
+     "exZh": "水循環從不停止。"
+    },
+    {
+     "en": "stage",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/",
+     "zh": "階段",
+     "exEn": "The game is in its last stage.",
+     "exZh": "比賽進入最後階段了。"
+    },
+    {
+     "en": "rapid",
+     "pos": "adj.",
+     "ipa": "/ˈræpɪd/",
+     "zh": "快速的",
+     "exEn": "The city saw rapid changes.",
+     "exZh": "這座城市經歷了快速的變化。"
+    },
+    {
+     "en": "vivid",
+     "pos": "adj.",
+     "ipa": "/ˈvɪvɪd/",
+     "zh": "生動的；鮮明的",
+     "exEn": "I had a vivid dream about flying.",
+     "exZh": "我做了一個很生動的飛行夢。"
+    },
+    {
+     "en": "relax",
+     "pos": "v.",
+     "ipa": "/rɪˈlæks/",
+     "zh": "放鬆",
+     "exEn": "Close your eyes and relax.",
+     "exZh": "閉上眼睛，放輕鬆。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When you fall asleep, your brain doesn't turn off like a computer.",
+     "zh": "當你睡著時，大腦並不會像電腦一樣關機。",
+     "breakdown": [
+      [
+       "fall asleep",
+       "睡著"
+      ],
+      [
+       "turn off",
+       "關掉"
+      ]
+     ]
+    },
+    {
+     "en": "Each cycle lasts about an hour and a half, and most people have several cycles a night.",
+     "zh": "每個循環大約一個半小時，大部分人一個晚上會經歷好幾個循環。",
+     "breakdown": [
+      [
+       "an hour and a half",
+       "一個半小時"
+      ],
+      [
+       "several",
+       "好幾個"
+      ]
+     ]
+    },
+    {
+     "en": "Scientists think this keeps you from acting out your dreams.",
+     "zh": "科學家認為，這樣可以讓你不會把夢裡的動作真的做出來。",
+     "breakdown": [
+      [
+       "keep ... from V-ing",
+       "使…不做"
+      ],
+      [
+       "act out",
+       "做出來；演出來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Last Saturday, my dad slept for ten hours. When he woke up, he said, \"I did nothing all night.\" Was he right? When you fall asleep, your brain doesn't turn off like a computer. Parts of it stay very busy.",
+     "zh": "上星期六，我爸睡了十個小時。他醒來的時候說：「我整晚什麼事都沒做。」他說得對嗎？當你睡著時，大腦並不會像電腦一樣關機。大腦有些部分會一直非常忙碌。"
+    },
+    {
+     "en": "Sleep comes in cycles. Each cycle lasts about an hour and a half, and most people have several cycles a night. Each cycle has lighter sleep and deeper sleep. In light sleep, you wake up easily. In deep sleep, waking up is hard.",
+     "zh": "睡眠是一個一個循環組成的。每個循環大約一個半小時，大部分人一個晚上會經歷好幾個循環。每個循環裡都有比較淺和比較深的睡眠。淺眠時你很容易醒來；深眠時，就很難醒過來。"
+    },
+    {
+     "en": "One special stage is called REM sleep. REM means \"rapid eye movement.\" During this stage, your eyes move quickly under your eyelids, and people usually have their most vivid dreams. Most of your muscles relax, so you can't move much. Scientists think this keeps you from acting out your dreams.",
+     "zh": "有一個特別的階段叫做 REM 睡眠。REM 的意思是「快速動眼」。在這個階段，你的眼睛會在眼皮底下快速轉動，人們通常會在這時做最生動的夢。你大部分的肌肉會放鬆，所以你幾乎不能動。科學家認為，這樣可以讓你不會把夢裡的動作真的做出來。"
+    },
+    {
+     "en": "Your brain also works on your memories while you sleep. Scientists believe sleep helps the brain keep what you learned during the day. Some studies suggest that the brain also cleans away waste at night. Dad was wrong: his brain was hard at work! What did you dream about last night?",
+     "zh": "睡覺時，你的大腦也在處理你的記憶。科學家相信，睡眠幫助大腦保存你白天學到的東西。有些研究顯示，大腦晚上也會清掉廢物。爸爸說錯了：他的大腦正在努力工作呢！你昨天晚上夢到什麼？"
+    }
+   ],
+   "gloss": {
+    "acting": "做出動作（acting out 演出來）",
+    "all": "全部",
+    "asleep": "睡著的",
+    "away": "離開；遠離",
+    "believe": "相信",
+    "brain": "大腦",
+    "busy": "忙碌的",
+    "called": "叫做；名為",
+    "cleans": "清除；清理",
+    "comes": "（come in 以…形式出現）",
+    "computer": "電腦",
+    "cycle": "循環",
+    "cycles": "循環（複數）",
+    "dad": "爸爸",
+    "day": "天",
+    "deep": "深的（deep sleep 深眠）",
+    "deeper": "比較深的",
+    "dream": "做夢",
+    "dreams": "夢（複數）",
+    "during": "在…期間",
+    "each": "每一個",
+    "easily": "容易地",
+    "eye": "眼睛",
+    "eyelids": "眼皮（複數）",
+    "eyes": "眼睛",
+    "fall": "跌倒；落下",
+    "half": "一半",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "helps": "幫忙",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "keep": "保存；記住",
+    "keeps": "使…不（keep from）",
+    "last": "最後的",
+    "lasts": "持續",
+    "learned": "學會了",
+    "light": "淺的（light sleep 淺眠）",
+    "lighter": "比較淺的",
+    "like": "喜歡；像",
+    "means": "意思是",
+    "memories": "記憶（複數）",
+    "most": "大部分",
+    "move": "移動",
+    "movement": "移動；運動",
+    "much": "很多",
+    "muscles": "肌肉（複數）",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "one": "一；一個",
+    "parts": "部分（複數）",
+    "people": "人們",
+    "quickly": "很快地",
+    "rapid": "快速的",
+    "relax": "放鬆",
+    "right": "對的",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "scientists": "科學家",
+    "several": "幾個",
+    "sleep": "睡覺",
+    "slept": "睡了（sleep 的過去式）",
+    "some": "一些",
+    "special": "特別的",
+    "stage": "階段",
+    "stay": "住；待",
+    "studies": "研究",
+    "suggest": "推薦；建議",
+    "ten": "十",
+    "think": "想；思考",
+    "turn": "（turn off 關掉）",
+    "under": "在…下面",
+    "usually": "通常",
+    "vivid": "生動的；鮮明的",
+    "wake": "醒來",
+    "waking": "醒來",
+    "waste": "廢物",
+    "while": "而；當…的時候",
+    "woke": "醒來（wake 的過去式）",
+    "work": "工作（hard at work 正在努力工作）",
+    "works": "處理；運作",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"vivid\" mean?",
+     "options": [
+      "生動的；鮮明的",
+      "安靜的",
+      "短暫的",
+      "危險的"
+     ],
+     "answer": 0,
+     "explain": "vivid = 生動的、鮮明的；vivid dreams 是很生動的夢。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "relax",
+      "release",
+      "relay",
+      "reflex"
+     ],
+     "answer": 0,
+     "explain": "relax 是「放鬆」。",
+     "speak": "relax"
+    },
+    {
+     "type": "cloze",
+     "prompt": "REM means \"____ eye movement.\"",
+     "options": [
+      "rapid",
+      "vivid",
+      "light",
+      "deep"
+     ],
+     "answer": 0,
+     "explain": "REM = rapid eye movement（快速動眼）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "About how long is one sleep cycle?",
+     "options": [
+      "Ten minutes",
+      "About an hour and a half",
+      "About five hours",
+      "All night"
+     ],
+     "answer": 1,
+     "explain": "Each cycle lasts about an hour and a half."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Dad wrong when he said, \"I did nothing all night\"?",
+     "options": [
+      "He was awake all night.",
+      "His brain was busy while he slept.",
+      "He watched TV all night.",
+      "He slept for only one hour."
+     ],
+     "answer": 1,
+     "explain": "文章說睡覺時大腦仍在忙：處理記憶、清除廢物。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the passage mostly about?",
+     "options": [
+      "Why we should never sleep",
+      "What the brain does during sleep",
+      "How to stop dreaming",
+      "Why dads sleep a lot"
+     ],
+     "answer": 1,
+     "explain": "全文介紹睡眠時大腦在做什麼。"
+    }
+   ]
+  }
+ ]
+}

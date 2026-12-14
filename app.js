@@ -3,12 +3,42 @@
   /* ---------- 常數 ---------- */
   var LS_KEY = "novel-reader-share-v1"; // 沿用舊版，孩子原本的進度不會不見
   var LEVELS = [
-    { n: 1, name: "L1 入門", note: "國一上・短句、每課約 250 字" },
-    { n: 2, name: "L2 基礎", note: "國一下・英檢初級" },
-    { n: 3, name: "L3 進階", note: "國二到國三" },
-    { n: 4, name: "L4 中級", note: "高一・英檢中級" },
-    { n: 5, name: "L5 中高級", note: "高二以上・多益閱讀" }
+    { n: 1, name: "L1 入門", note: "國一上・短句、現在式", who: "剛開始讀英文故事", sample: "Mimi loves boxes. She sleeps in a box every day.", wpm: 60, color: "#3e9b7a" },
+    { n: 2, name: "L2 基礎", note: "國一下・英檢初級", who: "會讀簡單短文，想讀長一點", sample: "When I was little, I wanted to know why cats sleep so much.", wpm: 70, color: "#3d8eb9" },
+    { n: 3, name: "L3 進階", note: "國二到國三", who: "可以讀完一整頁英文", sample: "Nora had noticed something that nobody else had seen.", wpm: 80, color: "#6c3fc5" },
+    { n: 4, name: "L4 中級", note: "高一・英檢中級", who: "想讀議題文章、準備英檢中級", sample: "While some students love the idea, others worry it could hurt their grades.", wpm: 90, color: "#c2407a" },
+    { n: 5, name: "L5 中高級", note: "高二以上・多益閱讀", who: "想練多益和學測閱讀", sample: "Employees who wish to be reimbursed must submit receipts by Friday.", wpm: 100, color: "#2b5797" }
   ];
+  var NAV = [
+    { id: "home", label: "今天", icon: "☀️" },
+    { id: "shelf", label: "書架", icon: "📚" },
+    { id: "review", label: "生詞本", icon: "🃏" },
+    { id: "me", label: "我的", icon: "🏅" }
+  ];
+  var TOPIC_ICONS = { "動物": "🐾", "家人": "👪", "校園": "🏫", "食物": "🍜", "飲食": "🍱", "天氣": "🌧️", "生日": "🎂", "失物招領": "🔎", "西洋棋": "♟️", "圍棋": "⚫", "棋類": "♟️", "遊戲": "🎮", "電競": "🎮", "K-pop": "🎤", "影片": "📹", "網路": "💬", "身體": "🫀", "科學": "🔬", "語言": "🔤", "生活": "🏠", "閱讀": "📖", "推理": "🕵️", "交通": "🚌", "朋友": "🧑‍🤝‍🧑", "社團": "🎪", "活動": "🎉", "節日": "🦃", "打工": "💼", "學習": "✏️", "健康": "😴", "科技": "🤖", "校外教學": "🗺️", "email": "📧", "公告": "📢", "廣告": "🛍️", "簡訊": "📱", "備忘錄": "📝", "徵才": "🧑‍💼", "顧客評論": "⭐", "網頁": "🌐", "行程表": "🗓️", "產品說明": "📦", "新聞稿": "📰", "報導": "📰" };
+  // 徽章：每個都從進度算出來，舊的進度也會補發
+  var BADGES = [
+    { id: "first-read", icon: "🌱", name: "第一步", desc: "讀完第 1 篇" },
+    { id: "streak-3", icon: "🔥", name: "三天不斷", desc: "連續 3 天讀英文" },
+    { id: "streak-7", icon: "🔥", name: "一週全勤", desc: "連續 7 天讀英文" },
+    { id: "streak-14", icon: "💪", name: "兩週全勤", desc: "連續 14 天讀英文" },
+    { id: "streak-30", icon: "👑", name: "一個月全勤", desc: "連續 30 天讀英文" },
+    { id: "ch-1", icon: "🎯", name: "接受挑戰", desc: "完成第 1 次今日挑戰" },
+    { id: "ch-10", icon: "🏹", name: "挑戰常客", desc: "完成 10 次今日挑戰" },
+    { id: "ch-30", icon: "🏆", name: "挑戰大師", desc: "完成 30 次今日挑戰" },
+    { id: "three-stars", icon: "⭐", name: "三顆星", desc: "今日挑戰拿到 3 顆星" },
+    { id: "perfect", icon: "💯", name: "全對", desc: "一次測驗全部答對" },
+    { id: "week-5", icon: "📅", name: "本週達標", desc: "同一週有 5 天完成挑戰" },
+    { id: "book-1", icon: "📗", name: "讀完一本", desc: "讀完一整本書的每一課" },
+    { id: "book-3", icon: "📚", name: "小書蟲", desc: "讀完 3 本書" },
+    { id: "explorer", icon: "🧭", name: "多讀多看", desc: "讀過 5 本不同的書" },
+    { id: "words-1k", icon: "📄", name: "一千字", desc: "累積讀了 1,000 個英文字" },
+    { id: "words-10k", icon: "📜", name: "一萬字", desc: "累積讀了 10,000 個英文字" },
+    { id: "words-50k", icon: "🗞️", name: "五萬字", desc: "累積讀了 50,000 個英文字" },
+    { id: "review-50", icon: "🃏", name: "複習 50 次", desc: "生詞本累積複習 50 次" },
+    { id: "level-up", icon: "🚀", name: "升級了", desc: "把挑戰等級往上升一級" }
+  ];
+  var CH_SECONDS = 25; // 限時小測：每題 25 秒的總時間，在時間內完成可拿速度星
   var SRS_DAYS = [1, 3, 7, 14, 30]; // 記得了就把間隔往後推
   var TABS = [
     { id: "words", label: "單字" },
@@ -29,7 +59,10 @@
   var LEGACY = {};
 
   /* ---------- 儲存 ---------- */
-  function emptyStore() { return { words: {}, quizzes: {}, srs: {}, days: {}, readLessons: {} }; }
+  function emptyStore() {
+    return { words: {}, quizzes: {}, srs: {}, days: {}, readLessons: {}, profile: {}, badges: {},
+      challenge: { days: {}, hist: [] } };
+  }
   function loadStore() {
     var s = emptyStore();
     try {
@@ -43,7 +76,13 @@
     } catch (e) {}
     return s;
   }
-  var store = loadStore();
+  function normalize(s) {
+    if (!s.challenge || typeof s.challenge !== "object") s.challenge = { days: {}, hist: [] };
+    if (!s.challenge.days || typeof s.challenge.days !== "object") s.challenge.days = {};
+    if (!Array.isArray(s.challenge.hist)) s.challenge.hist = [];
+    return s;
+  }
+  var store = normalize(loadStore());
   function saveStore() { try { window.localStorage.setItem(LS_KEY, JSON.stringify(store)); } catch (e) {} }
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
@@ -127,7 +166,7 @@
   }
 
   /* ---------- 狀態 ---------- */
-  var view = "home"; // home | book | lesson | review | progress
+  var view = "home"; // home | shelf | book | lesson | review | me | progress | onboard | challenge
   var bookId = null;
   var lessonN = null;
   var tab = "words";
@@ -209,92 +248,541 @@
     var qz = store.quizzes[quizKey(b.id, l.n)];
     return !!(qz && qz.total > 0 && qz.bestScore / qz.total >= b.passLine);
   }
-  // 推薦下一本：最低等級裡還沒讀完的書
+  // 推薦下一本：從挑戰等級開始，照建議順序找還沒讀完的書
   function recommendedId() {
-    var sorted = CATALOG.slice().sort(function (a, b) { return a.level - b.level; });
-    // 舊版選過高中線的孩子，從 L3 開始推薦
-    var minLevel = 0;
-    try { if (localStorage.getItem("reader-track") === "senior") minLevel = 3; } catch (e) {}
-    if (minLevel) sorted = sorted.filter(function (c) { return c.level >= minLevel; }).concat(sorted.filter(function (c) { return c.level < minLevel; }));
+    var lv = profileLevel();
+    var sorted = CATALOG.slice().sort(function (a, b) {
+      var ra = a.level >= lv ? a.level - lv : 10 + lv - a.level, rb = b.level >= lv ? b.level - lv : 10 + lv - b.level;
+      return ra - rb || (a.order || 99) - (b.order || 99);
+    });
     for (var i = 0; i < sorted.length; i++) {
       var b = BOOKS[sorted[i].id];
       if (!b) continue;
-      var st = bookStats(b);
-      if (st.passed < b.lessons.length) return b.id;
+      if (bookReadCount(b) < b.lessons.length) return b.id;
     }
     return null;
   }
 
-  /* ---------- 首頁：今天＋書架 ---------- */
-  function renderHome() {
-    var html = '<div class="top-bar"><h1 class="font-display">英文閱讀書架</h1>' +
-      '<button type="button" class="icon-btn" data-action="progress">進度備份</button></div>';
+  /* ---------- 個人設定與書本資訊 ---------- */
+  function profileLevel() { var p = store.profile || {}; return p.level >= 1 && p.level <= 5 ? p.level : 1; }
+  function levelInfo(n) { return LEVELS[Math.max(1, Math.min(5, n)) - 1]; }
+  function catEntry(id) { for (var i = 0; i < CATALOG.length; i++) if (CATALOG[i].id === id) return CATALOG[i]; return null; }
+  function levelBooks(n) {
+    return CATALOG.filter(function (c) { return c.level === n; })
+      .sort(function (a, b) { return (a.order || 99) - (b.order || 99); });
+  }
+  function bookMeta(b) {
+    if (b._meta) return b._meta;
+    var w = 0, nw = 0;
+    b.lessons.forEach(function (l) { w += lessonWordCount(l); nw += l.words.length; });
+    var n = b.lessons.length || 1;
+    var avg = Math.round(w / n / 10) * 10;
+    var mins = Math.max(2, Math.round(w / n / levelInfo(b.level).wpm));
+    b._meta = { avgWords: avg, avgNew: Math.round(nw / n), mins: mins };
+    return b._meta;
+  }
+  function starsHtml(n) {
+    var s = "";
+    for (var i = 1; i <= 3; i++) s += i <= n ? "★" : "☆";
+    return '<span class="stars" aria-label="難度 ' + n + ' 顆星">' + s + "</span>";
+  }
+  function lessonMins(b, l) { return Math.max(1, Math.round(lessonWordCount(l) / levelInfo(b.level).wpm)); }
+  function topicChip(l) {
+    if (!l.topic) return "";
+    return '<span class="topic">' + (TOPIC_ICONS[l.topic] || "📖") + " " + esc(l.topic) + "</span>";
+  }
+  function bookReadCount(b) {
+    var n = 0;
+    b.lessons.forEach(function (l) { if (store.readLessons[quizKey(b.id, l.n)]) n++; });
+    return n;
+  }
+  function greeting() {
+    var h = new Date().getHours();
+    return h < 5 ? "夜深了" : h < 11 ? "早安" : h < 14 ? "午安" : h < 18 ? "下午好" : "晚安";
+  }
+
+  /* ---------- 今日挑戰 ---------- */
+  // 題目池：這一級的短文集先，接著是這一級的其他書；都照建議順序
+  function challengePool(lv) {
+    var books = levelBooks(lv).map(function (c) { return BOOKS[c.id]; }).filter(Boolean);
+    books.sort(function (a, b) { return (a.kind === "shorts" ? 0 : 1) - (b.kind === "shorts" ? 0 : 1); });
+    var pool = [];
+    books.forEach(function (b) { b.lessons.forEach(function (l) { pool.push({ book: b.id, n: l.n }); }); });
+    return pool;
+  }
+  function chDoneBefore(key) {
+    var d = store.challenge.days;
+    return Object.keys(d).some(function (k) { return d[k].book + ":" + d[k].n === key; });
+  }
+  function todayChallenge() {
     var t = today();
-    var rec = store.days[t] || { read: 0, lessons: 0 };
-    var met = goalMet(t);
-    html += '<section class="today"><h2 class="font-display">今天的目標：讀完 1 篇長文</h2>' +
-      '<p class="goal' + (met ? " done" : "") + '">' + (met ? "今天完成了，做得好！" : "讀完長文後，按文章最下面的「我讀完了」。") + "</p>" +
-      '<div class="stats">' +
-      '<div class="stat"><p class="num font-display">' + streak() + '</p><p class="lbl">連續天數</p></div>' +
-      '<div class="stat"><p class="num font-display">' + (rec.read || 0) + '</p><p class="lbl">今天讀了幾字</p></div>' +
-      '<div class="stat"><p class="num font-display">' + totalRead() + '</p><p class="lbl">總共讀了幾字</p></div></div>';
-    html += '<div class="week" aria-label="最近 7 天">';
+    var c = store.challenge.days[t];
+    var lv = profileLevel();
+    // 還沒開始就換了等級，題目跟著換
+    if (c && !c.read && !c.done && c.level !== lv) { delete store.challenge.days[t]; c = null; }
+    if (c && BOOKS[c.book] && findLesson(BOOKS[c.book], c.n)) return c;
+    var pool = challengePool(lv);
+    if (!pool.length) return null;
+    var pick = null;
+    for (var i = 0; i < pool.length && !pick; i++) {
+      var k = pool[i].book + ":" + pool[i].n;
+      if (!store.readLessons[k] && !chDoneBefore(k)) pick = pool[i];
+    }
+    if (!pick) {
+      var h = 0;
+      for (var j = 0; j < t.length; j++) h = (h * 31 + t.charCodeAt(j)) % 9973;
+      pick = pool[h % pool.length];
+    }
+    c = { book: pick.book, n: pick.n, level: lv, read: false, done: false, stars: 0 };
+    store.challenge.days[t] = c;
+    saveStore();
+    return c;
+  }
+  function weekStart(str) {
+    var p = str.split("-");
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    var back = (d.getDay() + 6) % 7; // 星期一開始
+    return addDays(str, -back);
+  }
+  function weekChallengeDays(str) {
+    var ws = weekStart(str), n = 0;
+    for (var i = 0; i < 7; i++) { var c = store.challenge.days[addDays(ws, i)]; if (c && c.done) n++; }
+    return n;
+  }
+  function totalStars() {
+    var s = 0;
+    Object.keys(store.challenge.days).forEach(function (k) { s += store.challenge.days[k].stars || 0; });
+    return s;
+  }
+  // 逐步加深：同一級最近 5 次挑戰都 80% 以上，就建議升一級；最近 3 次都低於一半，建議先退一級
+  function levelAdvice() {
+    var lv = profileLevel();
+    var h = store.challenge.hist.filter(function (x) { return x.level === lv; });
+    var p = store.profile;
+    if (p.adviceSnooze && p.adviceSnooze > today()) return null;
+    if (lv < 5 && h.length >= 5 && h.slice(-5).every(function (x) { return x.pct >= 0.8; })) return "up";
+    if (lv > 1 && h.length >= 3 && h.slice(-3).every(function (x) { return x.pct < 0.5; })) return "down";
+    return null;
+  }
+
+  /* ---------- 徽章 ---------- */
+  function longestStreak() {
+    var ks = Object.keys(store.days).filter(goalMet).sort();
+    var best = 0, run = 0, prev = null;
+    ks.forEach(function (k) { run = prev && addDays(prev, 1) === k ? run + 1 : 1; best = Math.max(best, run); prev = k; });
+    return best;
+  }
+  function earnedBadges() {
+    var e = {};
+    var reads = Object.keys(store.readLessons);
+    if (reads.length) e["first-read"] = 1;
+    var ls = longestStreak();
+    [3, 7, 14, 30].forEach(function (n) { if (ls >= n) e["streak-" + n] = 1; });
+    var cd = store.challenge.days, done = 0, three = false, weeks = {};
+    Object.keys(cd).forEach(function (k) {
+      if (!cd[k].done) return;
+      done++;
+      if (cd[k].stars >= 3) three = true;
+      if (cd[k].score === cd[k].total && cd[k].total) e.perfect = 1;
+      var w = weekStart(k); weeks[w] = (weeks[w] || 0) + 1;
+    });
+    [1, 10, 30].forEach(function (n) { if (done >= n) e["ch-" + n] = 1; });
+    if (three) e["three-stars"] = 1;
+    if (Object.keys(weeks).some(function (w) { return weeks[w] >= 5; })) e["week-5"] = 1;
+    Object.keys(store.quizzes).forEach(function (k) { var q = store.quizzes[k]; if (q.total && q.bestScore === q.total) e.perfect = 1; });
+    var full = 0, touched = {};
+    Object.keys(BOOKS).forEach(function (id) {
+      var b = BOOKS[id];
+      if (b.lessons.length && bookReadCount(b) === b.lessons.length) full++;
+    });
+    reads.forEach(function (k) { touched[k.split(":")[0]] = 1; });
+    if (full >= 1) e["book-1"] = 1;
+    if (full >= 3) e["book-3"] = 1;
+    if (Object.keys(touched).length >= 5) e.explorer = 1;
+    var tr = totalRead();
+    if (tr >= 1000) e["words-1k"] = 1;
+    if (tr >= 10000) e["words-10k"] = 1;
+    if (tr >= 50000) e["words-50k"] = 1;
+    var rv = 0;
+    Object.keys(store.days).forEach(function (k) { rv += store.days[k].reviews || 0; });
+    if (rv >= 50) e["review-50"] = 1;
+    if (store.profile.leveledUp) e["level-up"] = 1;
+    return e;
+  }
+  var newBadges = [];
+  function checkBadges() {
+    var e = earnedBadges(), changed = false;
+    BADGES.forEach(function (bd) {
+      if (e[bd.id] && !store.badges[bd.id]) { store.badges[bd.id] = today(); newBadges.push(bd); changed = true; }
+    });
+    if (changed) saveStore();
+  }
+
+  /* ---------- 首頁：今天 ---------- */
+  function navHtml(active) {
+    var due = srsDue().length;
+    var h = '<nav class="bottom-nav" aria-label="主選單">';
+    NAV.forEach(function (n) {
+      h += '<button type="button" class="nav-item' + (n.id === active ? " on" : "") + '" data-action="nav" data-to="' + n.id + '"' +
+        (n.id === active ? ' aria-current="page"' : "") + '><span class="ni">' + n.icon +
+        (n.id === "review" && due ? '<i class="pip">' + due + "</i>" : "") + "</span><span>" + n.label + "</span></button>";
+    });
+    return h + "</nav>";
+  }
+  function renderHome() {
+    var p = store.profile;
+    var t = today();
+    var st = streak();
+    var html = '<header class="greet"><div><p class="hello">' + greeting() + (p.name ? "，" + esc(p.name) : "") + '！</p>' +
+      '<p class="lvl-line">挑戰等級 <b>' + levelInfo(profileLevel()).name + '</b></p></div>' +
+      '<div class="chips"><span class="chip flame' + (goalMet(t) ? " lit" : "") + '" title="連續天數">🔥 ' + st + '</span>' +
+      '<span class="chip star" title="挑戰星星">⭐ ' + totalStars() + "</span></div></header>";
+
+    var adv = levelAdvice();
+    if (adv) {
+      var to = profileLevel() + (adv === "up" ? 1 : -1);
+      html += '<section class="advice ' + adv + '"><p>' + (adv === "up"
+        ? "🚀 最近 5 次挑戰你都答對八成以上，要不要升到 <b>" + levelInfo(to).name + "</b> 試試看？"
+        : "🙂 最近幾篇好像比較難，要不要先回 <b>" + levelInfo(to).name + "</b> 練穩一點？") + "</p>" +
+        '<div class="row"><button type="button" class="pill primary" data-action="set-level" data-lv="' + to + '">' + (adv === "up" ? "升級挑戰" : "好，先回去") + "</button>" +
+        '<button type="button" class="pill" data-action="snooze-advice">先不要</button></div></section>';
+    }
+
+    var c = todayChallenge();
+    if (c) {
+      var b = BOOKS[c.book], l = findLesson(b, c.n);
+      var stepRead = c.read, stepQuiz = c.done;
+      html += '<section class="challenge-card' + (c.done ? " done" : "") + '">' +
+        '<p class="ch-label">今日挑戰・' + t.slice(5).replace("-", "/") + "</p>" +
+        '<h2 class="font-display">' + esc(l.title) + "</h2>" +
+        '<p class="ch-sub">' + esc(l.zhTitle) + "</p>" +
+        '<p class="ch-meta">' + topicChip(l) + '<span class="topic">⏱ 約 ' + lessonMins(b, l) + ' 分鐘</span><span class="topic">' + esc(levelInfo(b.level).name) + "</span></p>" +
+        '<ol class="ch-steps"><li class="' + (stepRead ? "ok" : "") + '"><span>' + (stepRead ? "✓" : "1") + "</span>讀短文</li>" +
+        '<li class="' + (stepQuiz ? "ok" : "") + '"><span>' + (stepQuiz ? "✓" : "2") + "</span>限時小測</li>" +
+        '<li class="' + (c.done ? "ok" : "") + '"><span>' + (c.done ? "✓" : "3") + "</span>拿星星</li></ol>";
+      if (c.done) {
+        html += '<p class="ch-stars">' + [1, 2, 3].map(function (i) { return '<span class="' + (i <= c.stars ? "on" : "") + '">★</span>'; }).join("") + "</p>" +
+          '<p class="ch-msg">今天的挑戰完成了！明天會有新的一篇。</p>' +
+          '<div class="row"><button type="button" class="pill" data-action="challenge">再看一次</button>' +
+          '<button type="button" class="pill primary" data-action="extra-read">多讀一篇</button></div>';
+      } else {
+        html += '<button type="button" class="ch-go" data-action="challenge">' + (stepRead ? "繼續：開始小測 →" : "開始挑戰 →") + "</button>";
+      }
+      html += "</section>";
+    }
+
+    html += '<section class="today"><div class="today-top"><h2 class="font-display">這一週</h2><span class="dim">' +
+      "本週挑戰 " + weekChallengeDays(t) + " / 5 天</span></div>" +
+      '<div class="week-bar"><i style="width:' + Math.min(100, weekChallengeDays(t) * 20) + '%"></i></div><div class="week" aria-label="最近 7 天">';
     for (var i = 6; i >= 0; i--) {
       var d = addDays(t, -i);
-      var p = d.split("-");
-      var wd = new Date(+p[0], +p[1] - 1, +p[2]).getDay();
-      html += '<div><p class="d">' + WEEKDAYS[wd] + '</p><p class="dot' + (goalMet(d) ? " on" : "") + (i === 0 ? " today-ring" : "") + '">' + (goalMet(d) ? "✓" : "") + "</p></div>";
+      var pp = d.split("-");
+      var wd = new Date(+pp[0], +pp[1] - 1, +pp[2]).getDay();
+      var cd = store.challenge.days[d];
+      html += '<div><p class="d">' + WEEKDAYS[wd] + '</p><p class="dot' + (goalMet(d) ? " on" : "") + (i === 0 ? " today-ring" : "") + '">' +
+        (cd && cd.done ? "★" : goalMet(d) ? "✓" : "") + "</p></div>";
     }
-    html += "</div></section>";
-    var due = srsDue().length;
-    var all = Object.keys(store.srs).length;
-    html += '<button type="button" class="review-card" data-action="review"><span class="n font-display">' + due + "</span>" +
-      '<span class="t">生詞本：今天要複習的字<small>' + (all ? "生詞本共 " + all + " 個字" : "在單字頁按「放進生詞本」，字就會出現在這裡") + "</small></span><span>→</span></button>";
+    var rec = store.days[t] || { read: 0 };
+    html += '</div><div class="stats"><div class="stat"><p class="num font-display">' + st + '</p><p class="lbl">連續天數</p></div>' +
+      '<div class="stat"><p class="num font-display">' + (rec.read || 0) + '</p><p class="lbl">今天讀了幾字</p></div>' +
+      '<div class="stat"><p class="num font-display">' + totalRead() + '</p><p class="lbl">總共讀了幾字</p></div></div></section>';
 
+    // 繼續讀
+    var last = p.last;
+    if (last && BOOKS[last.book]) {
+      var lb = BOOKS[last.book];
+      var nl = findLesson(lb, last.n);
+      if (nl && store.readLessons[quizKey(lb.id, nl.n)]) nl = findLesson(lb, nl.n + 1) || nl;
+      if (nl) {
+        html += '<button type="button" class="continue-card" data-action="open-lesson-of" data-book="' + esc(lb.id) + '" data-n="' + nl.n + '">' +
+          thumb(lb) + '<span class="book-main"><span class="small dim">繼續讀</span><span class="t font-display">' + esc(lb.title) + "</span>" +
+          '<span class="z">第 ' + nl.n + " 課・" + esc(nl.title) + "</span></span><span class=\"go\">→</span></button>";
+      }
+    }
+    var due = srsDue().length, all = Object.keys(store.srs).length;
+    html += '<button type="button" class="review-card" data-action="review"><span class="n font-display">' + due + "</span>" +
+      '<span class="t">生詞本：今天要複習的字<small>' + (all ? "生詞本共 " + all + " 個字" : "讀文章時點字，按「放進生詞本」，字就會出現在這裡") + "</small></span><span>→</span></button>";
     var recId = recommendedId();
-    LEVELS.forEach(function (lv) {
-      var books = CATALOG.filter(function (c) { return c.level === lv.n; });
-      html += '<div class="level-head"><h2 class="font-display">' + lv.name + "</h2><span>" + esc(lv.note) + "</span></div>";
-      if (!books.length) { html += '<p class="empty-level">新故事準備中</p>'; return; }
-      html += '<div class="book-list">';
-      books.forEach(function (c) {
-        var b = BOOKS[c.id];
-        if (!b) {
-          html += '<button type="button" class="book-btn" data-action="retry-books"><span class="book-main"><span class="t font-display">這本書沒有載入成功</span>' +
-            '<span class="z">可能是網路不穩，點這裡重新載入</span></span></button>';
-          return;
-        }
-        var st = bookStats(b);
-        var pct = b.lessons.length ? (st.passed / b.lessons.length) * 100 : 0;
-        html += '<button type="button" class="book-btn" data-action="open-book" data-book="' + esc(b.id) + '">' +
-          thumb(b) +
-          '<span class="book-main"><span class="t font-display">' + esc(b.title) +
-          (b.id === recId ? '<span class="tag rec">推薦</span>' : "") +
-          "</span>" +
-          '<span class="z">' + esc(b.titleZh) + "・" + b.lessons.length + " 課・達標 " + st.passed + "</span>" +
-          '<span class="bar"><i style="width:' + pct + '%"></i></span></span></button>';
-      });
-      html += "</div>";
+    if (recId && (!last || last.book !== recId)) {
+      var rb = BOOKS[recId];
+      html += '<button type="button" class="continue-card" data-action="open-book" data-book="' + esc(rb.id) + '">' + thumb(rb) +
+        '<span class="book-main"><span class="small dim">推薦你讀</span><span class="t font-display">' + esc(rb.title) + "</span>" +
+        '<span class="z">' + esc(rb.titleZh) + "・難度 " + starsHtml(bookStars(rb.id)) + "</span></span><span class=\"go\">→</span></button>";
+    }
+    return html;
+  }
+  function bookStars(id) { var c = catEntry(id); return c && c.stars ? c.stars : 1; }
+  function thumb(b) {
+    if (b.cover) return '<img class="book-thumb" src="' + esc(b.cover) + '" alt="" />';
+    return '<span class="book-thumb font-display" style="background:' + esc(b.accent) + '">' + (b.kind === "shorts" ? "短" : "L" + b.level) + "</span>";
+  }
+
+  /* ---------- 書架 ---------- */
+  var shelfLevel = 0;
+  function renderShelf() {
+    var lv = shelfLevel || profileLevel();
+    var html = '<div class="top-bar"><h1 class="font-display">書架</h1></div>' +
+      '<div class="lv-chips" role="tablist">';
+    LEVELS.forEach(function (x) {
+      html += '<button type="button" role="tab" class="lv-chip' + (x.n === lv ? " on" : "") + '" aria-selected="' + (x.n === lv) +
+        '" data-action="shelf-level" data-lv="' + x.n + '" style="--lc:' + x.color + '">L' + x.n + "</button>";
     });
+    var info = levelInfo(lv);
+    html += "</div>" + '<section class="lv-info" style="--lc:' + info.color + '"><h2 class="font-display">' + info.name + "</h2><p>" + esc(info.note) + "・適合" + esc(info.who) + "</p>" +
+      '<p class="legend">由上往下是建議閱讀順序。難度 ★☆☆ 是這一級裡比較容易的，★★★ 是這一級裡比較難的。' +
+      (lv === profileLevel() ? "" : "") + "</p></section>";
+    var books = levelBooks(lv);
+    if (!books.length) return html + '<p class="empty-level">新故事準備中</p>';
+    var recId = recommendedId();
+    html += '<ol class="book-list">';
+    books.forEach(function (c, i) {
+      var b = BOOKS[c.id];
+      if (!b) {
+        html += '<li><button type="button" class="book-btn" data-action="retry-books"><span class="book-main"><span class="t font-display">這本書沒有載入成功</span>' +
+          '<span class="z">可能是網路不穩，點這裡重新載入</span></span></button></li>';
+        return;
+      }
+      var m = bookMeta(b);
+      var rd = bookReadCount(b);
+      var pct = b.lessons.length ? (rd / b.lessons.length) * 100 : 0;
+      html += '<li><button type="button" class="book-btn" data-action="open-book" data-book="' + esc(b.id) + '">' +
+        '<span class="order font-display">' + (i + 1) + "</span>" + thumb(b) +
+        '<span class="book-main"><span class="t font-display">' + esc(b.title) +
+        (b.id === recId ? '<span class="tag rec">推薦</span>' : "") + (b.kind === "shorts" ? '<span class="tag">短文集</span>' : "") + "</span>" +
+        '<span class="z">' + esc(b.titleZh) + "</span>" +
+        '<span class="meta-row">難度 ' + starsHtml(c.stars || 1) + "・" + b.lessons.length + (b.kind === "shorts" ? " 篇" : " 課") + "・每篇約 " + m.avgWords + " 字・" + m.avgNew + " 個生字・約 " + m.mins + " 分鐘</span>" +
+        '<span class="bar"><i style="width:' + pct + '%"></i></span><span class="small dim">已讀 ' + rd + " / " + b.lessons.length + "</span></span></button></li>";
+    });
+    html += "</ol>";
     html += '<section class="tip-card"><h2 class="font-display">把這個網站加到手機主畫面</h2>' +
       "<p>iPhone：用 Safari 開啟，點「分享」，選「加入主畫面」。<br />Android：用 Chrome 開啟，點右上角「⋮」，選「加到主畫面」。</p></section>";
     return html;
   }
-  function thumb(b) {
-    if (b.cover) return '<img class="book-thumb" src="' + esc(b.cover) + '" alt="" />';
-    return '<span class="book-thumb font-display" style="background:' + esc(b.accent) + '">L' + b.level + "</span>";
+
+  /* ---------- 我的：徽章、紀錄、設定 ---------- */
+  function renderMe() {
+    var p = store.profile;
+    var html = '<div class="top-bar"><h1 class="font-display">' + (p.name ? esc(p.name) + " 的紀錄" : "我的紀錄") + "</h1></div>";
+    var got = BADGES.filter(function (b) { return store.badges[b.id]; }).length;
+    var cdone = Object.keys(store.challenge.days).filter(function (k) { return store.challenge.days[k].done; }).length;
+    html += '<section class="today"><div class="stats">' +
+      '<div class="stat"><p class="num font-display">' + longestStreak() + '</p><p class="lbl">最長連續天數</p></div>' +
+      '<div class="stat"><p class="num font-display">' + cdone + '</p><p class="lbl">完成挑戰</p></div>' +
+      '<div class="stat"><p class="num font-display">' + totalStars() + '</p><p class="lbl">星星</p></div></div></section>';
+    html += '<h2 class="map-title font-display">徽章 ' + got + " / " + BADGES.length + '</h2><div class="badge-grid">';
+    BADGES.forEach(function (bd) {
+      var on = store.badges[bd.id];
+      html += '<div class="badge' + (on ? " on" : "") + '"><span class="bi">' + (on ? bd.icon : "🔒") + '</span><span class="bn">' + esc(bd.name) +
+        '</span><span class="bd">' + esc(bd.desc) + "</span></div>";
+    });
+    html += "</div>";
+    html += '<section class="tip-card"><h2 class="font-display">挑戰等級：' + levelInfo(profileLevel()).name + "</h2>" +
+      "<p>今日挑戰會從這一級的短文和故事出題。答得很穩時，首頁會建議你升級。</p>" +
+      '<button type="button" class="pill" data-action="onboard">改名字或等級</button></section>';
+    html += '<section class="tip-card"><h2 class="font-display">進度備份</h2><p>換手機或清除瀏覽器資料前，先複製進度代碼存起來。</p>' +
+      '<button type="button" class="pill" data-action="progress">進度備份與還原</button></section>';
+    return html;
+  }
+
+  /* ---------- 第一次打開：名字與等級 ---------- */
+  var obLevel = 0;
+  function renderOnboard() {
+    var p = store.profile;
+    var lv = obLevel || p.level || 0;
+    var html = '<section class="onboard"><p class="ob-wave">👋</p><h1 class="font-display">' + (p.level ? "改名字或等級" : "嗨！歡迎來到英文閱讀書架") + "</h1>" +
+      "<p class=\"dim\">每天讀一篇英文短文，完成今日挑戰、收集星星和徽章。</p>" +
+      '<label class="ob-name"><span>你的名字（可以用暱稱）</span><input id="nameInput" type="text" maxlength="12" value="' + esc(p.name || "") + '" placeholder="例如：小凱" /></label>' +
+      '<p class="ob-q">讀讀看下面的句子，選一個「讀得懂，但有一點點挑戰」的等級：</p><div class="ob-levels">';
+    LEVELS.forEach(function (x) {
+      html += '<button type="button" class="ob-lv' + (x.n === lv ? " on" : "") + '" style="--lc:' + x.color + '" data-action="ob-level" data-lv="' + x.n + '">' +
+        '<span class="ob-top"><b class="font-display">' + x.name + "</b><span>" + esc(x.note) + "</span></span>" +
+        '<span class="ob-sample font-display">' + esc(x.sample) + "</span></button>";
+    });
+    html += '</div><button type="button" class="cta-btn wide" data-action="ob-save"' + (lv ? "" : " disabled") + ">" + (lv ? "開始！" : "先選一個等級") + "</button>" +
+      (p.level ? '<button type="button" class="pill" data-action="nav" data-to="me">取消</button>' : "") + "</section>";
+    return html;
+  }
+
+  /* ---------- 今日挑戰畫面 ---------- */
+  var chPhase = "read"; // read | intro | playing | result
+  var chQ = [], chI = 0, chPicked = null, chScore = 0, chStart = 0, chLimit = 0, chTimer = null, chUsed = 0, chResult = null;
+  function stopTimer() { if (chTimer) { clearInterval(chTimer); chTimer = null; } }
+  function buildChallengeQuiz(b, l) {
+    var qs = buildQuiz(b, l);
+    // 生詞本裡的字，最多加 2 題，讓舊字反覆出現
+    var keys = srsDue().concat(Object.keys(store.srs)).filter(function (k, i, a) { return a.indexOf(k) === i; });
+    var pool = l.words.map(function (w) { return w.zh; });
+    Object.keys(store.srs).forEach(function (k) { pool.push(store.srs[k].zh); });
+    shuffle(keys).slice(0, 2).forEach(function (k) {
+      var w = store.srs[k];
+      var wrong = shuffle(pool.filter(function (z) { return z && z !== w.zh; })).filter(function (z, i, a) { return a.indexOf(z) === i; }).slice(0, 3);
+      if (wrong.length < 3) return;
+      var opts = shuffle([w.zh].concat(wrong));
+      qs.push({ type: "meaning", prompt: 'What does "' + w.en + '" mean?', options: opts, answer: opts.indexOf(w.zh),
+        explain: w.en + " = " + w.zh + "（這是你生詞本裡的字）", srsKey: k });
+    });
+    return qs;
+  }
+  function startChallengeQuiz() {
+    var b = book(), l = lesson();
+    chQ = buildChallengeQuiz(b, l);
+    chI = 0; chPicked = null; chScore = 0; chUsed = 0;
+    chLimit = chQ.length * CH_SECONDS;
+    chStart = Date.now();
+    chPhase = "playing";
+    stopTimer();
+    chTimer = setInterval(tickTimer, 500);
+  }
+  function tickTimer() {
+    var left = Math.max(0, chLimit - Math.floor((Date.now() - chStart) / 1000));
+    var el = document.getElementById("chTime");
+    var bar = document.getElementById("chTimeBar");
+    if (!el || view !== "challenge" || chPhase !== "playing") { stopTimer(); return; }
+    el.textContent = left > 0 ? "⏱ " + left + " 秒" : "⏱ 時間到，慢慢作答也可以";
+    if (bar) bar.style.width = (left / chLimit) * 100 + "%";
+    if (left === 0) { el.className = "ch-time over"; }
+  }
+  function finishChallenge() {
+    stopTimer();
+    chUsed = Math.round((Date.now() - chStart) / 1000);
+    var c = todayChallenge();
+    var total = chQ.length;
+    var pct = total ? chScore / total : 0;
+    var inTime = chUsed <= chLimit;
+    var stars = 1 + (pct >= 0.6 ? 1 : 0) + (pct >= 0.8 && inTime ? 1 : 0);
+    var first = !c.done;
+    if (!c.done || stars > c.stars) { c.stars = Math.max(c.stars || 0, stars); }
+    if (first) { c.score = chScore; c.total = total; c.inTime = inTime; c.secs = chUsed; }
+    c.done = true;
+    if (first) store.challenge.hist.push({ d: today(), level: c.level, pct: Math.round(pct * 100) / 100 });
+    if (store.challenge.hist.length > 60) store.challenge.hist = store.challenge.hist.slice(-60);
+    // 本課的小測驗也一起記，題目只算本課的題
+    var own = chQ.filter(function (q) { return !q.srsKey; });
+    var ownScore = 0;
+    own.forEach(function (q) { if (q.got) ownScore++; });
+    recordQuiz(ownScore, own.length);
+    chResult = { score: chScore, total: total, stars: stars, inTime: inTime, secs: chUsed, first: first };
+    chPhase = "result";
+    saveStore();
+  }
+  function markRead(l) {
+    var key = quizKey(bookId, l.n);
+    if (store.readLessons[key] !== today()) {
+      store.readLessons[key] = today();
+      var r = dayRec(today());
+      r.read += lessonWordCount(l);
+      r.lessons++;
+      saveStore();
+    }
+  }
+  function renderChallenge() {
+    var b = book(), l = lesson(), c = todayChallenge();
+    var html = '<div class="lesson-head"><button type="button" class="back-btn" data-action="home">← 今天</button>' +
+      '<div><p class="ch-label dark">今日挑戰</p><h1 class="font-display">' + esc(l.title) + '</h1><p class="z">' + esc(l.zhTitle) + "・" + esc(b.title) + "</p></div></div>";
+    var steps = ["讀短文", "限時小測", "拿星星"];
+    var at = chPhase === "read" ? 0 : chPhase === "result" ? 2 : 1;
+    html += '<ol class="ch-steps inline">' + steps.map(function (s, i) {
+      return '<li class="' + (i < at ? "ok" : i === at ? "now" : "") + '"><span>' + (i < at ? "✓" : i + 1) + "</span>" + s + "</li>";
+    }).join("") + "</ol>";
+    if (chPhase === "read") {
+      return html + '<div class="tab-body">' + renderReading(l, true) + "</div>";
+    }
+    if (chPhase === "intro") {
+      var n = buildQuizCount(b, l);
+      return html + '<div class="card quiz-center"><p class="big font-display">限時小測</p>' +
+        '<p class="desc">大約 ' + n + " 題，在 " + n * CH_SECONDS + " 秒內完成可以多拿一顆速度星。時間到也可以繼續答，不會扣分。</p>" +
+        '<p class="desc">⭐ 讀完文章　⭐ 答對六成　⭐ 答對八成而且在時間內</p>' +
+        '<button type="button" class="cta-btn" data-action="ch-start">開始 →</button>' +
+        '<button type="button" class="pill" data-action="ch-reread">再看一次文章</button></div>';
+    }
+    if (chPhase === "result") {
+      var r = chResult || { score: c.score, total: c.total, stars: c.stars, inTime: c.inTime, secs: c.secs, first: false };
+      var msg = r.stars >= 3 ? "太強了！三顆星！" : r.stars === 2 ? "很棒！再快一點、再準一點就三顆星。" : "完成了！把不熟的字放進生詞本，明天會更好。";
+      html += '<div class="card quiz-center result"><p class="ch-stars big">' + [1, 2, 3].map(function (i) {
+        return '<span class="' + (i <= r.stars ? "on pop" : "") + '" style="animation-delay:' + (i * 0.18) + 's">★</span>';
+      }).join("") + "</p>" +
+        '<p class="score-big font-display">' + r.score + " / " + r.total + "</p>" +
+        '<p style="font-weight:700">' + msg + "</p>" +
+        '<p class="desc">用了 ' + r.secs + " 秒" + (r.inTime ? "，在時間內 ✓" : "") + "・連續 " + streak() + " 天 🔥</p>" +
+        '<button type="button" class="cta-btn" data-action="home">回到今天</button>' +
+        '<div class="row center"><button type="button" class="pill" data-action="ch-again">再測一次</button>' +
+        '<button type="button" class="pill" data-action="extra-read">多讀一篇</button></div></div>';
+      return html;
+    }
+    // playing
+    var q = chQ[chI];
+    var left = Math.max(0, chLimit - Math.floor((Date.now() - chStart) / 1000));
+    var h = '<div class="card"><div class="quiz-top"><span class="type">' + esc(TYPE_LABELS[q.type] || "") + (q.srsKey ? "・生詞本" : "") + "</span>" +
+      '<span id="chTime" class="ch-time' + (left === 0 ? " over" : "") + '">⏱ ' + (left > 0 ? left + " 秒" : "時間到，慢慢作答也可以") + "</span></div>" +
+      '<div class="quiz-progress time"><div class="fill" id="chTimeBar" style="width:' + (left / chLimit) * 100 + '%"></div></div>' +
+      '<p class="q-count">第 ' + (chI + 1) + " 題 / 共 " + chQ.length + " 題・答對 " + chScore + "</p>" +
+      '<p class="quiz-prompt font-display">' + esc(q.prompt) + "</p>";
+    if (q.type === "listen" && q.speak) {
+      var li = SPEAKS.push(q.speak) - 1;
+      h += '<button type="button" class="listen-btn" data-action="speak" data-i="' + li + '">' + SPEAKER_SVG_SM + " 再聽一次</button>";
+    }
+    h += '<div class="quiz-opts">';
+    q.options.forEach(function (opt, i) {
+      var cls = "", suf = "";
+      if (chPicked !== null) { if (i === q.answer) { cls = " correct"; suf = " ✓"; } else if (i === chPicked) { cls = " wrong"; suf = " ✗"; } }
+      h += '<button type="button" class="quiz-opt' + cls + '" data-action="ch-pick" data-i="' + i + '"' + (chPicked !== null ? " disabled" : "") + ">" + esc(opt) + suf + "</button>";
+    });
+    h += "</div>";
+    if (chPicked !== null) {
+      h += '<p class="quiz-explain">' + esc(q.explain) + '</p><button type="button" class="quiz-next" data-action="ch-next">' +
+        (chI === chQ.length - 1 ? "看結果" : "下一題 →") + "</button>";
+    }
+    return html + h + "</div>";
+  }
+  function buildQuizCount(b, l) {
+    var n = Math.min(b.quizCount || l.quiz.length, l.quiz.length);
+    return n + Math.min(2, Object.keys(store.srs).length >= 1 ? Math.min(2, Object.keys(store.srs).length) : 0);
+  }
+  function openChallenge() {
+    var c = todayChallenge();
+    if (!c) return;
+    bookId = c.book; lessonN = c.n; view = "challenge";
+    resetLessonUi();
+    chResult = null;
+    chPhase = c.done ? "result" : c.read ? "intro" : "read";
+  }
+  // 多讀一篇：同一級題目池裡下一篇還沒讀過的
+  function extraRead() {
+    var pool = challengePool(profileLevel());
+    var pick = null;
+    for (var i = 0; i < pool.length && !pick; i++) if (!store.readLessons[pool[i].book + ":" + pool[i].n]) pick = pool[i];
+    if (!pick) pick = pool[Math.floor(Math.random() * pool.length)];
+    if (!pick) return;
+    bookId = pick.book; lessonN = pick.n; view = "lesson"; resetLessonUi(); tab = "story";
+    store.profile.last = { book: bookId, n: lessonN }; saveStore();
+  }
+
+  /* ---------- 徽章彈窗 ---------- */
+  function renderBadgePop() {
+    var root = document.getElementById("sheet-root");
+    var many = newBadges.length > 1;
+    var html = '<div class="sheet-backdrop" data-action="close-badges"></div><div class="badge-pop" role="dialog" aria-label="得到新徽章">' +
+      '<div class="confetti" aria-hidden="true">' + "<i></i>".repeat(14) + "</div>" +
+      '<p class="bp-title font-display">' + (many ? "你得到 " + newBadges.length + " 個徽章！" : "新徽章！") + "</p><div class=\"bp-list\">";
+    newBadges.slice(0, 8).forEach(function (bd) {
+      html += '<div class="bp-item"><span class="bi">' + bd.icon + '</span><span><b>' + esc(bd.name) + "</b><br><small>" + esc(bd.desc) + "</small></span></div>";
+    });
+    root.innerHTML = html + '</div><button type="button" class="cta-btn wide" data-action="close-badges">太好了！</button></div>';
   }
 
   /* ---------- 書本頁 ---------- */
   function renderBook() {
     var b = book();
     var st = bookStats(b);
-    var html = '<div class="lesson-head"><button type="button" class="back-btn" data-action="home">← 書架</button></div>';
+    var html = '<div class="lesson-head"><button type="button" class="back-btn" data-action="nav" data-to="shelf">← 書架</button></div>';
+    var ce = catEntry(b.id) || {};
+    var m = bookMeta(b);
     html += '<section class="hero">' +
       (b.cover ? '<img src="' + esc(b.cover) + '" alt="" />' : '<div class="cover-fill font-display" style="background:' + esc(b.accent) + '">L' + b.level + "</div>") +
       '<div class="hero-body"><h1 class="font-display">' + esc(b.title) + "</h1>" +
       '<p class="sub">' + esc(b.titleZh) + "・" + esc(b.author) + "</p>" +
-      '<p class="sub">' + esc(b.levelNote) + "</p>";
+      '<p class="sub">' + esc(b.levelNote) + "</p>" +
+      '<p class="meta-row big">' + esc(levelInfo(b.level).name) + "・建議第 " + (ce.order || 1) + " 本・難度 " + starsHtml(ce.stars || 1) + "・每篇約 " + m.mins + " 分鐘</p>";
     if (b.blurb) html += '<p class="note-box">' + esc(b.blurb) + "</p>";
     html += '<div class="stats">' +
       '<div class="stat"><p class="num font-display">' + st.learned + ' <span class="of">/ ' + st.totalWords + '</span></p><p class="lbl">已學會單字</p></div>' +
@@ -302,7 +790,7 @@
       '<div class="stat"><p class="num font-display">' + srsDue().length + '</p><p class="lbl">今天要複習</p></div></div>' +
       '<div class="progress-track"><div class="progress-fill" style="width:' + (b.lessons.length ? (st.passed / b.lessons.length) * 100 : 0) + '%"></div></div>' +
       "</div></section>";
-    html += '<h2 class="map-title font-display">課程地圖</h2><ol class="lesson-list">';
+    html += '<h2 class="map-title font-display">' + (b.kind === "shorts" ? "短文目錄（由淺到深）" : "課程地圖") + '</h2><ol class="lesson-list">';
     b.lessons.forEach(function (l) {
       var lLearned = 0;
       l.words.forEach(function (wd) { if (store.words[wordKey(b.id, l.n, wd.en)] === "learned") lLearned++; });
@@ -311,7 +799,8 @@
       var read = store.readLessons[quizKey(b.id, l.n)];
       html += '<li><button type="button" class="lesson-btn" data-action="open-lesson" data-n="' + l.n + '">' +
         '<span class="lesson-badge font-display' + (passed ? " passed" : "") + '">' + (passed ? "✓" : l.n) + "</span>" +
-        '<span class="lesson-main"><span class="t font-display">' + esc(l.title) + '</span><span class="z">' + esc(l.zhTitle) + "</span></span>" +
+        '<span class="lesson-main"><span class="t font-display">' + esc(l.title) + '</span><span class="z">' + esc(l.zhTitle) + "</span>" +
+        '<span class="lesson-meta">' + topicChip(l) + '<span class="topic">' + lessonWordCount(l) + " 字・約 " + lessonMins(b, l) + " 分</span></span></span>" +
         '<span class="lesson-side"><span>' + (read ? "已讀 ✓" : "單字 " + lLearned + "/" + l.words.length) + "</span><span>" +
         (qz ? (passed ? "測驗達標 ✓" : "最佳 " + qz.bestScore + "/" + qz.total) : "尚未測驗") + "</span></span></button></li>";
     });
@@ -369,7 +858,12 @@
     l.sentences.forEach(function (sen) {
       html += '<li class="card"><div class="sentence-en"><p class="txt font-display">' + esc(sen.en) + "</p>" +
         speakBtn(sen.en, "播放句子") + "</div>" + '<p class="sentence-zh">' + esc(sen.zh) + "</p>";
-      if (sen.breakdown) html += '<p class="breakdown"><span class="lbl">句型拆解｜</span>' + esc(sen.breakdown) + "</p>";
+      if (sen.breakdown) {
+        var bd = Array.isArray(sen.breakdown)
+          ? sen.breakdown.map(function (x) { return Array.isArray(x) ? '<span class="bd-chip"><b>' + esc(x[0]) + "</b> " + esc(x[1]) + "</span>" : esc(x); }).join("")
+          : esc(sen.breakdown);
+        html += '<p class="breakdown"><span class="lbl">句型拆解｜</span>' + bd + "</p>";
+      }
       html += "</li>";
     });
     return html + "</ul>";
@@ -435,7 +929,7 @@
     l.reading.forEach(function (p) { n += p.en.split(/\s+/).filter(Boolean).length; });
     return n;
   }
-  function renderReading(l) {
+  function renderReading(l, inChallenge) {
     var formMap = buildFormMap(l.words);
     var forms = Object.keys(formMap).sort(function (a, b) { return b.length - a.length; }).map(escapeRegExp);
     var pattern = new RegExp("\\b(" + forms.join("|") + ")\\b", "gi");
@@ -450,10 +944,12 @@
       if (showZh) html += '<p class="para-zh">' + esc(para.zh) + "</p>";
       html += "</div>";
     });
+    if (inChallenge) return html + '<button type="button" class="done-read" data-action="ch-read-done">我讀完了，開始小測 →</button></div>';
     var done = store.readLessons[quizKey(bookId, l.n)];
     var todayDone = done === today();
     html += '<button type="button" class="done-read' + (todayDone ? " off" : "") + '" data-action="done-read"' + (todayDone ? " disabled" : "") + ">" +
       (todayDone ? "今天已經讀完這篇 ✓" : "我讀完了 ✓") + "</button>";
+    if (todayDone) html += '<button type="button" class="quiz-next" data-action="tab" data-tab="quiz">去做小測驗 →</button>';
     return html + "</div>";
   }
 
@@ -507,7 +1003,8 @@
       return '<div class="card quiz-center"><p class="score-big font-display" style="color:' + (passed ? "var(--green)" : "var(--accent)") + '">' +
         qScore + " / " + qList.length + '</p><p style="font-weight:700;margin-top:0.5rem">' +
         (passed ? "達標了，做得好！" : "還差一點，先去複習單字再來挑戰。") + "</p>" +
-        '<button type="button" class="cta-btn" data-action="quiz-start">再測一次</button></div>';
+        (passed && findLesson(b, l.n + 1) ? '<button type="button" class="cta-btn" data-action="open-lesson" data-n="' + (l.n + 1) + '">下一課 →</button>' : "") +
+        '<div class="row center"><button type="button" class="pill" data-action="quiz-start">再測一次</button></div></div>';
     }
     var q = qList[qIndex];
     var h = '<div class="card"><div class="quiz-top"><span class="type">' + esc(TYPE_LABELS[q.type] || "") + "</span>" +
@@ -536,14 +1033,14 @@
 
   /* ---------- 生詞本複習 ---------- */
   function renderReview() {
-    var html = '<div class="lesson-head"><button type="button" class="back-btn" data-action="home">← 書架</button>' +
+    var html = '<div class="lesson-head">' +
       '<div><h1 class="font-display">生詞本複習</h1><p class="z">記得的字會隔幾天再出現，不熟的明天再練</p></div></div>';
     if (!rvList.length || rvIndex >= rvList.length) {
       var all = Object.keys(store.srs).length;
       html += '<div class="card quiz-center" style="margin-top:1rem"><p class="big font-display">' +
         (rvDone ? "今天複習完了，共 " + rvDone + " 個字！" : "今天沒有要複習的字") + "</p>" +
         '<p class="desc">生詞本裡共 ' + all + " 個字。</p>" +
-        '<button type="button" class="cta-btn" data-action="home">回書架</button></div>';
+        '<button type="button" class="cta-btn" data-action="home">回到今天</button></div>';
       return html;
     }
     var k = rvList[rvIndex];
@@ -592,7 +1089,7 @@
   function renderProgress() {
     var code = "";
     try { code = btoa(unescape(encodeURIComponent(JSON.stringify(store)))); } catch (e) {}
-    return '<div class="lesson-head"><button type="button" class="back-btn" data-action="home">← 書架</button>' +
+    return '<div class="lesson-head"><button type="button" class="back-btn" data-action="nav" data-to="me">← 我的</button>' +
       '<div><h1 class="font-display">進度備份</h1><p class="z">換手機或清除瀏覽器資料前，先備份</p></div></div>' +
       '<section class="tip-card"><h2 class="font-display">1. 複製進度代碼</h2><p>按下面按鈕複製，貼到 LINE 或備忘錄存起來。</p>' +
       '<textarea class="io-box" id="exportBox" readonly>' + esc(code) + "</textarea>" +
@@ -606,7 +1103,11 @@
   /* ---------- 單字小卡 ---------- */
   function renderSheet() {
     var root = document.getElementById("sheet-root");
-    if (!selected) { root.innerHTML = ""; return; }
+    if (!selected) {
+      var quiet = view === "onboard" || (view === "challenge" && chPhase === "playing");
+      if (newBadges.length && !quiet) renderBadgePop(); else root.innerHTML = "";
+      return;
+    }
     var wd = selected.wd;
     var inBook = !!store.srs[selected.key];
     var html = '<div class="sheet-backdrop" data-action="close-sheet"></div>' +
@@ -630,21 +1131,32 @@
   function render(scrollTop) {
     SPEAKS = [];
     var app = document.getElementById("app");
+    if (!store.profile.level && view !== "progress") view = "onboard";
+    if (view !== "challenge") stopTimer();
     var b = book();
-    app.style.setProperty("--accent", b && view !== "home" ? b.accent : "#e8622c");
-    if (view === "home") app.innerHTML = renderHome();
-    else if (view === "book") app.innerHTML = renderBook();
-    else if (view === "lesson") app.innerHTML = renderLesson();
-    else if (view === "review") app.innerHTML = renderReview();
-    else if (view === "progress") app.innerHTML = renderProgress();
+    var useAccent = b && (view === "book" || view === "lesson" || view === "challenge");
+    app.style.setProperty("--accent", useAccent ? b.accent : "#e8622c");
+    checkBadges();
+    var html = "", nav = "";
+    if (view === "home") { html = renderHome(); nav = "home"; }
+    else if (view === "shelf") { html = renderShelf(); nav = "shelf"; }
+    else if (view === "book") { html = renderBook(); nav = "shelf"; }
+    else if (view === "lesson") html = renderLesson();
+    else if (view === "challenge") html = renderChallenge();
+    else if (view === "review") { html = renderReview(); nav = "review"; }
+    else if (view === "me") { html = renderMe(); nav = "me"; }
+    else if (view === "progress") { html = renderProgress(); nav = "me"; }
+    else if (view === "onboard") html = renderOnboard();
+    app.innerHTML = html + (nav ? navHtml(nav) : "");
+    document.body.classList.toggle("has-nav", !!nav);
     renderSheet();
     if (scrollTop) window.scrollTo(0, 0);
-    if (view === "lesson" && tab === "quiz" && qPhase === "playing") {
-      var q = qList[qIndex];
-      var key = bookId + ":" + lessonN + ":" + qIndex;
-      if (q && q.type === "listen" && q.speak && qPicked === null && autoSpokeKey !== key) { autoSpokeKey = key; speak(q.speak); }
-    }
+    var q = null, key = "";
+    if (view === "lesson" && tab === "quiz" && qPhase === "playing" && qPicked === null) { q = qList[qIndex]; key = bookId + ":" + lessonN + ":" + qIndex; }
+    if (view === "challenge" && chPhase === "playing" && chPicked === null) { q = chQ[chI]; key = "ch:" + today() + ":" + chI; }
+    if (q && q.type === "listen" && q.speak && autoSpokeKey !== key) { autoSpokeKey = key; speak(q.speak); }
   }
+  function goReview() { view = "review"; rvList = shuffle(srsDue()); rvIndex = 0; rvFlipped = false; rvDone = 0; }
   function resetLessonUi() {
     tab = "words"; hideZh = false; peeked = {}; cardIndex = 0; cardFlipped = false; selected = null;
     qPhase = "intro"; qList = []; qIndex = 0; qPicked = null; qScore = 0; autoSpokeKey = "";
@@ -662,12 +1174,61 @@
     var l = lesson();
     switch (action) {
       case "home": view = "home"; bookId = null; lessonN = null; selected = null; ioMsg = ""; render(true); break;
+      case "nav":
+        var to = el.getAttribute("data-to");
+        selected = null; ioMsg = "";
+        if (to === "review") goReview();
+        else { view = to; if (to !== "book") { bookId = null; lessonN = null; } }
+        render(true); break;
+      case "shelf-level": shelfLevel = parseInt(el.getAttribute("data-lv"), 10); render(false); break;
+      case "open-lesson-of":
+        bookId = el.getAttribute("data-book"); lessonN = parseInt(el.getAttribute("data-n"), 10); view = "lesson"; resetLessonUi();
+        store.profile.last = { book: bookId, n: lessonN }; saveStore(); render(true); break;
+      case "challenge": openChallenge(); render(true); break;
+      case "ch-read-done":
+        if (l) { markRead(l); var cc = todayChallenge(); cc.read = true; saveStore(); chPhase = "intro"; render(true); }
+        break;
+      case "ch-reread": chPhase = "read"; render(true); break;
+      case "ch-start": case "ch-again": if (l) { startChallengeQuiz(); render(true); } break;
+      case "ch-pick":
+        if (chPicked === null && chQ[chI]) {
+          chPicked = parseInt(el.getAttribute("data-i"), 10);
+          chQ[chI].got = chPicked === chQ[chI].answer;
+          if (chQ[chI].got) chScore++;
+          render(false);
+        }
+        break;
+      case "ch-next":
+        if (chI === chQ.length - 1) { finishChallenge(); render(true); } else { chI++; chPicked = null; render(false); }
+        break;
+      case "extra-read": extraRead(); render(true); break;
+      case "set-level":
+        var nl = parseInt(el.getAttribute("data-lv"), 10);
+        if (nl > profileLevel()) store.profile.leveledUp = true;
+        store.profile.level = nl; shelfLevel = 0; saveStore(); render(true); break;
+      case "snooze-advice": store.profile.adviceSnooze = addDays(today(), 7); saveStore(); render(false); break;
+      case "onboard": view = "onboard"; obLevel = 0; render(true); break;
+      case "ob-level":
+        var nin = document.getElementById("nameInput");
+        if (nin) store.profile.name = nin.value.trim().slice(0, 12);
+        obLevel = parseInt(el.getAttribute("data-lv"), 10); render(false); break;
+      case "ob-save":
+        var ni = document.getElementById("nameInput");
+        var lvv = obLevel || store.profile.level;
+        if (lvv) {
+          if (store.profile.level && lvv > store.profile.level) store.profile.leveledUp = true;
+          store.profile.name = ni ? ni.value.trim().slice(0, 12) : "";
+          store.profile.level = lvv; obLevel = 0; shelfLevel = 0; saveStore(); view = "home"; render(true);
+        }
+        break;
+      case "close-badges": newBadges = []; renderSheet(); break;
       case "open-book":
         bookId = el.getAttribute("data-book"); lessonN = null; view = "book";
         try { window.localStorage.setItem("reader-book", bookId); } catch (e) {}
         render(true); break;
       case "back-book": lessonN = null; view = "book"; resetLessonUi(); render(true); break;
-      case "open-lesson": lessonN = parseInt(el.getAttribute("data-n"), 10); view = "lesson"; resetLessonUi(); render(true); break;
+      case "open-lesson": lessonN = parseInt(el.getAttribute("data-n"), 10); view = "lesson"; resetLessonUi();
+        store.profile.last = { book: bookId, n: lessonN }; saveStore(); render(true); break;
       case "tab": tab = el.getAttribute("data-tab"); selected = null; render(false); break;
       case "speak": var t = SPEAKS[parseInt(el.getAttribute("data-i"), 10)]; if (t) speak(t); break;
       case "speak-word": if (selected) speak(selected.wd.en); break;
@@ -718,20 +1279,9 @@
         if (qIndex === qList.length - 1) { recordQuiz(qScore, qList.length); qPhase = "done"; } else { qIndex++; qPicked = null; }
         render(false); break;
       case "done-read":
-        if (l) {
-          var key = quizKey(bookId, l.n);
-          if (store.readLessons[key] !== today()) {
-            store.readLessons[key] = today();
-            var r = dayRec(today());
-            r.read += lessonWordCount(l);
-            r.lessons++;
-            saveStore();
-          }
-          render(false);
-        }
+        if (l) { markRead(l); render(false); }
         break;
-      case "review":
-        view = "review"; rvList = shuffle(srsDue()); rvIndex = 0; rvFlipped = false; rvDone = 0; render(true); break;
+      case "review": goReview(); render(true); break;
       case "rv-flip": rvFlipped = !rvFlipped; render(false); break;
       case "rv-good": reviewAnswer(true); render(false); break;
       case "rv-again": reviewAnswer(false); render(false); break;
@@ -758,7 +1308,7 @@
           if (!parsed || typeof parsed !== "object" || !parsed.words) throw new Error("bad");
           var s = emptyStore();
           Object.keys(s).forEach(function (k2) { if (parsed[k2] && typeof parsed[k2] === "object") s[k2] = parsed[k2]; });
-          store = s; saveStore(); ioMsg = "還原完成！";
+          store = normalize(s); saveStore(); ioMsg = "還原完成！";
         } catch (e3) { ioMsg = "代碼看起來不完整，請再複製一次。"; }
         render(false); break;
     }

@@ -1,69 +1,137 @@
 {
-  "books": [
-    {
-      "id": "pip-and-me",
-      "level": 1,
-      "file": "books/pip-and-me.json"
-    },
-    {
-      "id": "kai-next-move",
-      "level": 1,
-      "file": "books/kai-next-move.json"
-    },
-    {
-      "id": "max-comes-home",
-      "level": 1,
-      "file": "books/max-comes-home.json"
-    },
-    {
-      "id": "mina-dances",
-      "level": 2,
-      "file": "books/mina-dances.json"
-    },
-    {
-      "id": "go-club-mystery",
-      "level": 2,
-      "file": "books/go-club-mystery.json"
-    },
-    {
-      "id": "phone-free-week",
-      "level": 2,
-      "file": "books/phone-free-week.json"
-    },
-    {
-      "id": "hello-lincoln-high",
-      "level": 3,
-      "file": "books/hello-lincoln-high.json"
-    },
-    {
-      "id": "night-market-detectives",
-      "level": 3,
-      "file": "books/night-market-detectives.json"
-    },
-    {
-      "id": "game-jam",
-      "level": 3,
-      "file": "books/game-jam.json"
-    },
-    {
-      "id": "trainee",
-      "level": 4,
-      "file": "books/trainee.json"
-    },
-    {
-      "id": "ai-science-fair",
-      "level": 4,
-      "file": "books/ai-science-fair.json"
-    },
-    {
-      "id": "intern-brightwave",
-      "level": 5,
-      "file": "books/intern-brightwave.json"
-    },
-    {
-      "id": "everyday-science",
-      "level": 5,
-      "file": "books/everyday-science.json"
-    }
-  ]
+ "books": [
+  {
+   "id": "tiny-tales",
+   "level": 1,
+   "order": 1,
+   "stars": 1,
+   "file": "books/tiny-tales.json"
+  },
+  {
+   "id": "max-comes-home",
+   "level": 1,
+   "order": 2,
+   "stars": 1,
+   "file": "books/max-comes-home.json"
+  },
+  {
+   "id": "pip-and-me",
+   "level": 1,
+   "order": 3,
+   "stars": 2,
+   "file": "books/pip-and-me.json"
+  },
+  {
+   "id": "kai-next-move",
+   "level": 1,
+   "order": 4,
+   "stars": 2,
+   "file": "books/kai-next-move.json"
+  },
+  {
+   "id": "go-club-mystery",
+   "level": 2,
+   "order": 1,
+   "stars": 1,
+   "file": "books/go-club-mystery.json"
+  },
+  {
+   "id": "mina-dances",
+   "level": 2,
+   "order": 2,
+   "stars": 1,
+   "file": "books/mina-dances.json"
+  },
+  {
+   "id": "phone-free-week",
+   "level": 2,
+   "order": 3,
+   "stars": 2,
+   "file": "books/phone-free-week.json"
+  },
+  {
+   "id": "did-you-know",
+   "level": 2,
+   "order": 4,
+   "stars": 2,
+   "file": "books/did-you-know.json"
+  },
+  {
+   "id": "game-jam",
+   "level": 3,
+   "order": 1,
+   "stars": 1,
+   "file": "books/game-jam.json"
+  },
+  {
+   "id": "night-market-detectives",
+   "level": 3,
+   "order": 2,
+   "stars": 2,
+   "file": "books/night-market-detectives.json"
+  },
+  {
+   "id": "five-minute-mysteries",
+   "level": 3,
+   "order": 3,
+   "stars": 2,
+   "file": "books/five-minute-mysteries.json"
+  },
+  {
+   "id": "teen-life-usa",
+   "level": 3,
+   "order": 4,
+   "stars": 3,
+   "file": "books/teen-life-usa.json"
+  },
+  {
+   "id": "hello-lincoln-high",
+   "level": 3,
+   "order": 5,
+   "stars": 3,
+   "file": "books/hello-lincoln-high.json"
+  },
+  {
+   "id": "trainee",
+   "level": 4,
+   "order": 1,
+   "stars": 1,
+   "file": "books/trainee.json"
+  },
+  {
+   "id": "ai-science-fair",
+   "level": 4,
+   "order": 2,
+   "stars": 2,
+   "file": "books/ai-science-fair.json"
+  },
+  {
+   "id": "two-sides",
+   "level": 4,
+   "order": 3,
+   "stars": 3,
+   "file": "books/two-sides.json"
+  },
+  {
+   "id": "office-quick-reads",
+   "level": 5,
+   "order": 1,
+   "stars": 1,
+   "file": "books/office-quick-reads.json"
+  },
+  {
+   "id": "intern-brightwave",
+   "level": 5,
+   "order": 2,
+   "stars": 2,
+   "file": "books/intern-brightwave.json"
+  },
+  {
+   "id": "everyday-science",
+   "level": 5,
+   "order": 3,
+   "stars": 3,
+   "file": "books/everyday-science.json"
+  }
+ ]
 }

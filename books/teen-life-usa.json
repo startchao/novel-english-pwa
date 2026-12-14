@@ -1,0 +1,3307 @@
+{
+ "id": "teen-life-usa",
+ "kind": "shorts",
+ "level": 3,
+ "title": "Teen Life USA",
+ "titleZh": "美國青少年日常",
+ "author": "原創短文",
+ "levelNote": "L3・國三到高一・每篇約 220–250 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#c75b8a",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "加州十六歲高中生 Maya 寫部落格給台灣讀者：黃色校車、置物櫃、過夜派對、返校節、學開車和畢業紀念冊，一篇帶你看一件美國青少年的日常。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Hi from the Yellow Bus",
+   "zhTitle": "來自黃色校車的問候",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "curious",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊriəs/",
+     "zh": "好奇的",
+     "exEn": "My little sister is curious about everything.",
+     "exZh": "我妹妹對什麼都很好奇。"
+    },
+    {
+     "en": "route",
+     "pos": "n.",
+     "ipa": "/ruːt/",
+     "zh": "路線",
+     "exEn": "This is the fastest route to the park.",
+     "exZh": "這是去公園最快的路線。"
+    },
+    {
+     "en": "flash",
+     "pos": "v.",
+     "ipa": "/flæʃ/",
+     "zh": "閃爍；閃光",
+     "exEn": "The lights on the sign flash at night.",
+     "exZh": "那個招牌上的燈晚上會閃。"
+    },
+    {
+     "en": "swing",
+     "pos": "v.",
+     "ipa": "/swɪŋ/",
+     "zh": "擺動；轉動",
+     "exEn": "The door swings open when you push it.",
+     "exZh": "你一推，門就會轉開。",
+     "forms": "swing – swung – swung"
+    },
+    {
+     "en": "bumpy",
+     "pos": "adj.",
+     "ipa": "/ˈbʌmpi/",
+     "zh": "顛簸的；凹凸不平的",
+     "exEn": "The road to the farm is very bumpy.",
+     "exZh": "往農場的路非常顛簸。"
+    },
+    {
+     "en": "honestly",
+     "pos": "adv.",
+     "ipa": "/ˈɑːnɪstli/",
+     "zh": "老實說",
+     "exEn": "Honestly, I didn't like the movie.",
+     "exZh": "老實說，我不喜歡那部電影。",
+     "forms": "honest（形）→ honestly（副）"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The buses are painted bright yellow so that other drivers can see them easily, even on rainy days.",
+     "zh": "校車漆成亮黃色，是為了讓其他駕駛很容易就看得到，就算下雨天也一樣。",
+     "breakdown": [
+      [
+       "be painted + 顏色",
+       "被漆成…色"
+      ],
+      [
+       "so that + 子句",
+       "為了讓…；以便…"
+      ],
+      [
+       "even on rainy days",
+       "即使在下雨天"
+      ]
+     ]
+    },
+    {
+     "en": "If I'm late, it won't wait for me!",
+     "zh": "如果我遲到，它可不會等我！",
+     "breakdown": [
+      [
+       "If + 現在式",
+       "如果…（條件）"
+      ],
+      [
+       "won't = will not",
+       "不會"
+      ]
+     ]
+    },
+    {
+     "en": "Our driver, Mr. Lopez, has driven the same route for ten years, and he knows every kid's name.",
+     "zh": "我們的司機 Lopez 先生同一條路線已經開了十年，他知道每個小孩的名字。",
+     "breakdown": [
+      [
+       "has driven ... for ten years",
+       "已經開了十年（現在完成式，從過去持續到現在）"
+      ],
+      [
+       "every kid's name",
+       "每個小孩的名字"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi, I'm Maya! I'm sixteen, and I live in a small town in California. My cousin in Taipei told me that many students in Taiwan are curious about American high school life, so I decided to start this blog. Every week, I'll tell you about one part of my life here. Let's start with something you have probably seen in movies: the yellow school bus.",
+     "zh": "嗨，我是 Maya！我十六歲，住在加州的一個小鎮。我在台北的表姊跟我說，很多台灣學生對美國高中生活很好奇，所以我決定開這個部落格。每個星期，我會跟你們介紹我在這裡生活的一部分。我們先從你們大概在電影裡看過的東西開始：黃色校車。"
+    },
+    {
+     "en": "Many American kids ride a big yellow bus to school. The buses are painted bright yellow so that other drivers can see them easily, even on rainy days. My bus comes at 7:10 every morning and stops at the corner of my street. If I'm late, it won't wait for me! Our driver, Mr. Lopez, has driven the same route for ten years, and he knows every kid's name.",
+     "zh": "很多美國小孩都搭大大的黃色巴士上學。校車漆成亮黃色，是為了讓其他駕駛很容易就看得到，就算下雨天也一樣。我的校車每天早上 7 點 10 分來，停在我家這條街的轉角。如果我遲到，它可不會等我！我們的司機 Lopez 先生同一條路線已經開了十年，他知道每個小孩的名字。"
+    },
+    {
+     "en": "School buses also have a special safety rule. When a bus stops to let kids on or off, red lights flash, and a small stop sign swings out from its side. In most places, cars on the road have to stop and wait until the lights turn off.",
+     "zh": "校車還有一條特別的安全規定。校車停下來讓小孩上下車時，紅燈會閃，車身側邊還會轉出一個小小的停車標誌。在大部分地方，路上的車都必須停下來，等燈熄了才能走。"
+    },
+    {
+     "en": "Honestly, the bus isn't always fun. The seats are hard, and the ride is noisy and bumpy. But it's where I chat with my friends and finish my reading homework. Do students in Taiwan take school buses, or do most of you take the MRT or a city bus?",
+     "zh": "老實說，搭校車不一定好玩。椅子很硬，一路上又吵又顛。不過我都在車上跟朋友聊天、把閱讀作業寫完。台灣的學生會搭校車嗎？還是你們大部分都搭捷運或市區公車？"
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "american": "美國的",
+    "big": "大的",
+    "blog": "部落格",
+    "bright": "明亮的",
+    "bumpy": "顛簸的",
+    "bus": "巴士；校車",
+    "buses": "公車（複數）",
+    "california": "加州",
+    "cars": "車（複數）",
+    "chat": "聊天",
+    "city": "城市",
+    "comes": "來",
+    "corner": "角落",
+    "cousin": "表（堂）兄弟姊妹",
+    "curious": "好奇的",
+    "days": "天（複數）",
+    "decided": "決定",
+    "driven": "開（車）（drive 的過去分詞）",
+    "driver": "駕駛",
+    "drivers": "駕駛（複數）",
+    "easily": "容易地",
+    "even": "甚至；連",
+    "every": "每一個",
+    "finish": "完成",
+    "flash": "閃爍",
+    "friends": "朋友們",
+    "fun": "樂趣（have fun 玩得開心）",
+    "hard": "硬的",
+    "has": "有",
+    "have": "有",
+    "here": "這裡",
+    "hi": "嗨",
+    "high": "高的（high school 高中）",
+    "homework": "功課",
+    "honestly": "老實說",
+    "if": "如果（what if 萬一）",
+    "kid": "小孩",
+    "kids": "小孩（複數）",
+    "knows": "知道",
+    "late": "晚的",
+    "let": "讓（let's 我們一起…吧）",
+    "life": "生活；人生",
+    "lights": "燈光",
+    "live": "居住",
+    "many": "很多",
+    "morning": "早上",
+    "most": "大部分",
+    "movies": "電影（複數）",
+    "mr": "先生（稱呼）",
+    "mrt": "捷運",
+    "name": "名字",
+    "noisy": "吵鬧的",
+    "one": "一；一個",
+    "other": "其他的",
+    "painted": "漆成（顏色）",
+    "part": "部分；一段",
+    "places": "地方（複數）",
+    "probably": "大概",
+    "rainy": "下雨的",
+    "reading": "閱讀",
+    "red": "紅色的",
+    "ride": "乘車；搭乘",
+    "road": "道路",
+    "route": "路線",
+    "rule": "規則",
+    "safety": "安全",
+    "same": "一樣的",
+    "school": "學校",
+    "seats": "座位（複數）",
+    "see": "看見",
+    "seen": "看過（see 的過去分詞）",
+    "side": "側邊",
+    "sign": "標誌",
+    "sixteen": "十六",
+    "small": "小的",
+    "something": "某個東西",
+    "special": "特別的",
+    "start": "開始",
+    "stop": "停止；阻止",
+    "stops": "停止",
+    "street": "街道",
+    "students": "學生們",
+    "swings": "擺動；轉出來",
+    "taipei": "台北",
+    "taiwan": "台灣",
+    "take": "搭乘",
+    "tell": "說；告訴",
+    "ten": "十",
+    "told": "告訴（tell 的過去式）",
+    "town": "城鎮",
+    "turn": "turn off（燈）熄滅",
+    "until": "直到",
+    "wait": "等",
+    "week": "星期",
+    "years": "年；歲",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"curious\" mean?",
+     "options": [
+      "生氣的",
+      "害羞的",
+      "無聊的",
+      "好奇的"
+     ],
+     "answer": 3,
+     "explain": "curious = 好奇的。文中說台灣學生對美國高中生活很好奇。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rude",
+      "rule",
+      "route",
+      "root"
+     ],
+     "answer": 2,
+     "explain": "route /ruːt/ 是「路線」。",
+     "speak": "route"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The buses are painted bright yellow so that other drivers can ____ them easily.",
+     "options": [
+      "paint",
+      "see",
+      "hear",
+      "drive"
+     ],
+     "answer": 1,
+     "explain": "漆成亮黃色是為了讓別人「看得到」，所以填 see。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens when a school bus stops to let kids on or off?",
+     "options": [
+      "Red lights flash, and a small stop sign swings out.",
+      "The driver plays loud music.",
+      "The cars behind it drive faster.",
+      "The kids ring a bell."
+     ],
+     "answer": 0,
+     "explain": "文中說 red lights flash, and a small stop sign swings out from its side。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Maya do on the bus?",
+     "options": [
+      "She sleeps all the way to school.",
+      "She helps the driver with the route.",
+      "She writes her blog.",
+      "She chats with friends and finishes her reading homework."
+     ],
+     "answer": 3,
+     "explain": "文中說 it's where I chat with my friends and finish my reading homework。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Mr. Lopez has driven the same route for ten years.\" What is a \"route\" here?",
+     "options": [
+      "A school safety rule",
+      "A red traffic light",
+      "The way a bus goes every day",
+      "A kind of bus seat"
+     ],
+     "answer": 2,
+     "explain": "司機每天開同一條 route，所以是「路線」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Maya write, \"If I'm late, it won't wait for me!\"?",
+     "options": [
+      "She usually walks to school.",
+      "She has to be at the bus stop on time.",
+      "The driver doesn't like her.",
+      "The bus is often late."
+     ],
+     "answer": 1,
+     "explain": "校車不會等人，所以她得準時到站。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this post mainly about?",
+     "options": [
+      "Maya's first post, about riding the yellow school bus",
+      "How to become a bus driver",
+      "Why American movies are popular",
+      "How students in Taiwan get to school"
+     ],
+     "answer": 0,
+     "explain": "這是 Maya 的第一篇部落格，主要介紹黃色校車。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Five Minutes to Run",
+   "zhTitle": "五分鐘衝刺",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "opposite",
+     "pos": "n.",
+     "ipa": "/ˈɑːpəzɪt/",
+     "zh": "相反的事物",
+     "exEn": "Hot is the opposite of cold.",
+     "exZh": "熱是冷的相反。"
+    },
+    {
+     "en": "rush",
+     "pos": "v.",
+     "ipa": "/rʌʃ/",
+     "zh": "衝；匆忙",
+     "exEn": "Don't rush. We still have time.",
+     "exZh": "別急，我們還有時間。",
+     "forms": "rush – rushed – rushed；rushing"
+    },
+    {
+     "en": "detention",
+     "pos": "n.",
+     "ipa": "/dɪˈtɛnʃən/",
+     "zh": "（放學後的）留校處罰",
+     "exEn": "He got detention for being late again.",
+     "exZh": "他又遲到，被罰留校。"
+    },
+    {
+     "en": "narrow",
+     "pos": "adj.",
+     "ipa": "/ˈnæroʊ/",
+     "zh": "窄的",
+     "exEn": "The street is too narrow for two cars.",
+     "exZh": "這條街太窄，兩台車過不去。"
+    },
+    {
+     "en": "decorate",
+     "pos": "v.",
+     "ipa": "/ˈdɛkəreɪt/",
+     "zh": "裝飾；布置",
+     "exEn": "We decorate the tree every December.",
+     "exZh": "我們每年十二月都會裝飾聖誕樹。",
+     "forms": "decorate – decorated；名詞 decoration"
+    },
+    {
+     "en": "permission",
+     "pos": "n.",
+     "ipa": "/pɚˈmɪʃən/",
+     "zh": "許可；准許",
+     "exEn": "You need permission to leave early.",
+     "exZh": "你要提早離開需要得到許可。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When the bell rings, the hallways suddenly fill with students rushing in every direction.",
+     "zh": "鐘聲一響，走廊突然就擠滿了往四面八方衝的學生。",
+     "breakdown": [
+      [
+       "fill with ...",
+       "充滿了…"
+      ],
+      [
+       "students rushing ...",
+       "正在衝的學生（V-ing 修飾名詞）"
+      ],
+      [
+       "in every direction",
+       "往四面八方"
+      ]
+     ]
+    },
+    {
+     "en": "That sounds like enough, but it isn't!",
+     "zh": "聽起來好像夠，其實不夠！",
+     "breakdown": [
+      [
+       "sound like ...",
+       "聽起來像…"
+      ]
+     ]
+    },
+    {
+     "en": "It shows that a teacher gave you permission to leave the room.",
+     "zh": "它證明是老師准許你離開教室的。",
+     "breakdown": [
+      [
+       "give someone permission to + V",
+       "准許某人做…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I heard that in Taiwan, students usually stay in one classroom while the teachers come to them. At my school, it's the opposite. Each teacher has their own room, and we move from class to class all day. When the bell rings, the hallways suddenly fill with students rushing in every direction.",
+     "zh": "我聽說在台灣，學生通常待在同一間教室，由老師過來上課。我的學校剛好相反。每位老師都有自己的教室，我們整天從一堂課換到另一堂課。鐘聲一響，走廊突然就擠滿了往四面八方衝的學生。"
+    },
+    {
+     "en": "We call this time the passing period. At my school, it's only five minutes long. That sounds like enough, but it isn't! You have to go to your locker, grab the right books, maybe say hi to a friend, and then get to a room on the other side of the building. If you're late too many times, you might get detention.",
+     "zh": "我們把這段時間叫做「換教室時間」。在我的學校，只有五分鐘。聽起來好像夠，其實不夠！你得去置物櫃、拿對的課本，也許跟朋友打個招呼，然後趕到大樓另一頭的教室。如果遲到太多次，你可能會被留校察看。"
+    },
+    {
+     "en": "My locker is a tall, narrow metal box with a combination lock. On my first day of ninth grade, I forgot the numbers and almost cried. Now I can open it in two seconds without looking. Inside, I keep my books, a jacket, some snacks, and a small mirror. Some kids decorate their lockers with photos and stickers, and friends often decorate each other's lockers on birthdays.",
+     "zh": "我的置物櫃是一個又高又窄、裝了密碼鎖的金屬櫃。九年級第一天，我忘了密碼，差點哭出來。現在我不用看，兩秒就能打開。裡面放著我的課本、一件外套、一些零食，還有一面小鏡子。有些人會用照片和貼紙裝飾置物櫃，朋友生日時，大家也常常幫對方把置物櫃布置起來。"
+    },
+    {
+     "en": "One more thing: at many schools, if you walk in the hallway during class, you need a hall pass. It shows that a teacher gave you permission to leave the room. Which would you like better, staying in one room or moving around?",
+     "zh": "還有一件事：在很多學校，上課時間如果要走在走廊上，你需要一張「走廊通行證」。它證明是老師准許你離開教室的。你比較喜歡哪一種：待在同一間教室，還是到處換教室？"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "almost": "幾乎",
+    "around": "在…周圍；到處",
+    "bell": "鐘",
+    "better": "更好的；比較",
+    "birthdays": "生日（複數）",
+    "books": "書",
+    "box": "盒子",
+    "building": "大樓；建築物",
+    "call": "叫；打電話",
+    "class": "課；上課",
+    "classroom": "教室",
+    "combination": "組合（combination lock 密碼鎖）",
+    "come": "來",
+    "cried": "哭了",
+    "day": "天",
+    "decorate": "裝飾",
+    "detention": "留校處罰",
+    "direction": "方向",
+    "during": "在…期間",
+    "each": "每一個",
+    "enough": "足夠的",
+    "every": "每一個",
+    "fill": "填滿",
+    "first": "第一",
+    "five": "五",
+    "forgot": "忘記了（forget 的過去式）",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "gave": "給（過去式）",
+    "get": "得到；到達",
+    "go": "去；圍棋（Go）",
+    "grab": "抓；趕快拿",
+    "grade": "年級",
+    "hall": "走廊（hall pass 走廊通行證）",
+    "hallway": "走廊",
+    "hallways": "走廊",
+    "has": "有",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "hi": "嗨",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "jacket": "外套",
+    "keep": "放；保存",
+    "kids": "小孩（複數）",
+    "late": "晚的",
+    "leave": "離開",
+    "like": "喜歡；像",
+    "lock": "鎖",
+    "locker": "置物櫃",
+    "lockers": "置物櫃（複數）",
+    "long": "長的；很久",
+    "looking": "看",
+    "many": "很多",
+    "maybe": "也許",
+    "metal": "金屬",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "more": "更多",
+    "move": "移動",
+    "moving": "在動",
+    "narrow": "窄的",
+    "need": "需要",
+    "ninth": "第九的",
+    "now": "現在",
+    "numbers": "數字",
+    "often": "常常",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "opposite": "相反的事物",
+    "other": "其他的",
+    "other's": "each other's 彼此的",
+    "own": "自己的",
+    "pass": "通行證（hall pass 走廊通行證）",
+    "passing": "passing period 換教室時間",
+    "period": "一節課",
+    "permission": "許可",
+    "photos": "照片",
+    "right": "右邊；對的",
+    "rings": "（鐘）響",
+    "room": "房間",
+    "rushing": "衝；匆忙",
+    "say": "說",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "seconds": "秒",
+    "shows": "證明；顯示",
+    "side": "陣營；一方",
+    "small": "小的",
+    "snacks": "零食",
+    "some": "一些",
+    "sounds": "聽起來",
+    "stay": "住；待",
+    "staying": "待著",
+    "stickers": "貼紙（複數）",
+    "students": "學生們",
+    "suddenly": "突然",
+    "taiwan": "台灣",
+    "tall": "高的",
+    "teacher": "老師",
+    "teachers": "老師們",
+    "thing": "事情；東西",
+    "time": "時間；次",
+    "times": "次",
+    "two": "二",
+    "usually": "通常",
+    "walk": "走路",
+    "while": "而；當…的時候",
+    "without": "沒有；不帶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"narrow\" mean?",
+     "options": [
+      "重的",
+      "吵的",
+      "窄的",
+      "高的"
+     ],
+     "answer": 2,
+     "explain": "narrow = 窄的。置物櫃 tall, narrow，又高又窄。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "permit",
+      "permission",
+      "mission",
+      "position"
+     ],
+     "answer": 1,
+     "explain": "permission 是「許可」。",
+     "speak": "permission"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long is the passing period at Maya's school?",
+     "options": [
+      "Five minutes",
+      "Two minutes",
+      "Ten minutes",
+      "Thirty-five minutes"
+     ],
+     "answer": 0,
+     "explain": "文中說 At my school, it's only five minutes long。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened on Maya's first day of ninth grade?",
+     "options": [
+      "She got detention.",
+      "She lost her hall pass.",
+      "She was late for the bus.",
+      "She forgot her locker numbers."
+     ],
+     "answer": 3,
+     "explain": "文中說 I forgot the numbers and almost cried。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Some kids ____ their lockers with photos and stickers.",
+     "options": [
+      "forget",
+      "rush",
+      "decorate",
+      "open"
+     ],
+     "answer": 2,
+     "explain": "用照片和貼紙「裝飾」置物櫃，填 decorate。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Maya say five minutes \"isn't\" enough?",
+     "options": [
+      "Students have to eat lunch then.",
+      "Students have many things to do and far to walk.",
+      "Teachers talk too slowly.",
+      "The bell is too quiet."
+     ],
+     "answer": 1,
+     "explain": "要去置物櫃、拿書、打招呼、再走到大樓另一頭，所以五分鐘不夠。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"At my school, it's the opposite.\" What does \"the opposite\" mean here?",
+     "options": [
+      "Something completely different",
+      "Exactly the same",
+      "A little bit faster",
+      "A kind of classroom"
+     ],
+     "answer": 0,
+     "explain": "台灣是老師換教室，她的學校是學生換教室，剛好「相反」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this post?",
+     "options": [
+      "Maya hates her teachers.",
+      "Lockers are dangerous.",
+      "Students in Taiwan have more homework.",
+      "At Maya's school, students move between classrooms and use lockers."
+     ],
+     "answer": 3,
+     "explain": "整篇介紹換教室時間、置物櫃和走廊通行證。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "What's for Lunch?",
+   "zhTitle": "午餐吃什麼？",
+   "topic": "飲食",
+   "words": [
+    {
+     "en": "serve",
+     "pos": "v.",
+     "ipa": "/sɝːv/",
+     "zh": "供應（食物）",
+     "exEn": "The café serves breakfast all day.",
+     "exZh": "那家咖啡店全天供應早餐。",
+     "forms": "serve – served；serves"
+    },
+    {
+     "en": "pack",
+     "pos": "v.",
+     "ipa": "/pæk/",
+     "zh": "打包；裝",
+     "exEn": "Did you pack your swimsuit?",
+     "exZh": "你有把泳衣裝進去嗎？",
+     "forms": "pack – packed；packed lunch 自備午餐"
+    },
+    {
+     "en": "typical",
+     "pos": "adj.",
+     "ipa": "/ˈtɪpɪkəl/",
+     "zh": "典型的；一般的",
+     "exEn": "A typical school day starts at eight.",
+     "exZh": "典型的上學日八點開始。"
+    },
+    {
+     "en": "leftover",
+     "pos": "adj.",
+     "ipa": "/ˈlɛftoʊvɚ/",
+     "zh": "剩下的",
+     "exEn": "We had leftover cake for breakfast.",
+     "exZh": "我們早餐吃剩下的蛋糕。",
+     "forms": "名詞 leftovers 剩菜"
+    },
+    {
+     "en": "thermos",
+     "pos": "n.",
+     "ipa": "/ˈθɝːməs/",
+     "zh": "保溫瓶；保溫罐",
+     "exEn": "I bring hot tea in a thermos.",
+     "exZh": "我用保溫瓶帶熱茶。"
+    },
+    {
+     "en": "matter",
+     "pos": "v.",
+     "ipa": "/ˈmætɚ/",
+     "zh": "要緊；重要",
+     "exEn": "It doesn't matter if you are slow.",
+     "exZh": "你慢一點沒關係。",
+     "forms": "It doesn't matter. 沒關係"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "On Fridays, my school serves pizza, so the line is extra long.",
+     "zh": "我們學校每週五供應披薩，所以隊伍會特別長。",
+     "breakdown": [
+      [
+       "on Fridays",
+       "每週五"
+      ],
+      [
+       "extra long",
+       "特別長"
+      ]
+     ]
+    },
+    {
+     "en": "A typical American packed lunch is pretty simple: a sandwich, some chips or crackers, an apple, and a juice box.",
+     "zh": "典型的美國自備午餐很簡單：一個三明治、一些洋芋片或餅乾、一顆蘋果和一盒果汁。",
+     "breakdown": [
+      [
+       "packed lunch",
+       "自備午餐"
+      ],
+      [
+       "pretty + 形容詞",
+       "相當…"
+      ]
+     ]
+    },
+    {
+     "en": "Where you sit matters, too.",
+     "zh": "坐在哪裡也很重要。",
+     "breakdown": [
+      [
+       "Where you sit",
+       "你坐在哪裡（名詞子句當主詞）"
+      ],
+      [
+       "matter",
+       "重要"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Lunch is my favorite part of the day, and not only because of the food. At my school, lunch is about thirty-five minutes long, and we eat in a huge cafeteria. Students can buy a school lunch or bring their own food from home.",
+     "zh": "午餐是我一天中最喜歡的時段，而且不只是因為食物。在我的學校，午餐時間大約三十五分鐘，我們在一間超大的學生餐廳吃飯。學生可以買學校的午餐，也可以從家裡帶自己的食物。"
+    },
+    {
+     "en": "School lunch comes on a plastic tray. You get a main dish, like pizza, chicken, or tacos, and you can usually choose some fruit, vegetables, and milk. On Fridays, my school serves pizza, so the line is extra long. In my school, students don't pay with cash. Each of us has a lunch account, and we just type in a number.",
+     "zh": "學校午餐是放在塑膠餐盤上的。你會拿到一道主菜，像是披薩、雞肉或塔可餅，通常還可以選一些水果、蔬菜和牛奶。我們學校每週五供應披薩，所以隊伍會特別長。在我的學校，學生不用現金付錢。我們每個人都有一個午餐帳戶，只要輸入一組號碼就好。"
+    },
+    {
+     "en": "Most days, though, I pack my lunch at home. A typical American packed lunch is pretty simple: a sandwich, some chips or crackers, an apple, and a juice box. Sometimes my mom puts leftover fried rice in a thermos to keep it warm, and my friends always want to try it. My friend Priya was surprised when I told her that many students in Taiwan eat hot lunch boxes at school.",
+     "zh": "不過大部分的日子，我都在家準備好午餐帶去。典型的美國自備午餐很簡單：一個三明治、一些洋芋片或餅乾、一顆蘋果和一盒果汁。有時候我媽會把前一天剩下的炒飯裝進保溫罐裡保溫，我朋友每次都想吃吃看。我跟朋友 Priya 說很多台灣學生在學校吃熱便當時，她很驚訝。"
+    },
+    {
+     "en": "Where you sit matters, too. Friends usually sit at the same table every day, so moving to a new table can feel like a big deal. When it's sunny, my friends and I eat outside on the grass. What's in your lunch box today?",
+     "zh": "坐在哪裡也很重要。朋友通常每天都坐同一桌，所以換到新的一桌可能會覺得是件大事。天氣好的時候，我和朋友會到外面的草地上吃。你今天的便當裡有什麼呢？"
+    }
+   ],
+   "gloss": {
+    "account": "帳戶",
+    "always": "總是；永遠",
+    "american": "美國的",
+    "apple": "蘋果",
+    "because": "因為",
+    "big": "大的",
+    "box": "盒子",
+    "boxes": "盒子（lunch boxes 便當）",
+    "bring": "帶來",
+    "buy": "買",
+    "cafeteria": "學生餐廳",
+    "cash": "現金",
+    "chicken": "雞肉",
+    "chips": "洋芋片",
+    "choose": "選擇",
+    "comes": "來",
+    "crackers": "餅乾；蘇打餅（複數）",
+    "day": "天",
+    "days": "天（複數）",
+    "deal": "（a big deal）重要的事",
+    "dish": "一道菜；盤子",
+    "each": "每一個",
+    "eat": "吃",
+    "every": "每一個",
+    "extra": "額外的",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "five": "五",
+    "food": "食物",
+    "fridays": "每個星期五",
+    "fried": "炒的；炸的",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "fruit": "水果",
+    "get": "得到",
+    "grass": "草地",
+    "has": "有",
+    "home": "家",
+    "hot": "熱的",
+    "huge": "巨大的",
+    "juice": "果汁",
+    "keep": "保持",
+    "leftover": "剩下的",
+    "like": "喜歡；像",
+    "line": "隊伍",
+    "long": "長的；很久",
+    "lunch": "午餐",
+    "main": "主要的",
+    "many": "很多",
+    "matters": "要緊；重要",
+    "milk": "牛奶",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "most": "大部分",
+    "moving": "在動",
+    "new": "新的",
+    "number": "號碼",
+    "only": "只有",
+    "outside": "在…外面",
+    "own": "自己的",
+    "pack": "打包；準備（午餐）",
+    "packed": "裝好的（packed lunch 自備午餐）",
+    "part": "部分；一段",
+    "pay": "付錢",
+    "pizza": "披薩",
+    "plastic": "塑膠的",
+    "pretty": "相當；蠻",
+    "puts": "放",
+    "rice": "米飯",
+    "same": "一樣的",
+    "sandwich": "三明治",
+    "school": "學校",
+    "serves": "供應（食物）",
+    "simple": "簡單的",
+    "sit": "坐",
+    "some": "一些",
+    "sometimes": "有時候",
+    "students": "學生們",
+    "sunny": "晴朗的",
+    "surprised": "驚訝的",
+    "table": "桌子",
+    "tacos": "塔可餅",
+    "taiwan": "台灣",
+    "thermos": "保溫瓶；保溫罐",
+    "thirty": "三十",
+    "though": "不過",
+    "today": "今天",
+    "told": "告訴（tell 的過去式）",
+    "tray": "餐盤",
+    "try": "試",
+    "type": "輸入（type in）",
+    "typical": "典型的",
+    "usually": "通常",
+    "vegetables": "蔬菜（複數）",
+    "want": "想要",
+    "warm": "溫暖的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"typical\" mean?",
+     "options": [
+      "健康的",
+      "典型的；一般的",
+      "昂貴的",
+      "奇怪的"
+     ],
+     "answer": 1,
+     "explain": "typical = 典型的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "thermos",
+      "famous",
+      "thermal",
+      "terms"
+     ],
+     "answer": 0,
+     "explain": "thermos 是「保溫瓶」。",
+     "speak": "thermos"
+    },
+    {
+     "type": "reading",
+     "prompt": "How do students at Maya's school pay for school lunch?",
+     "options": [
+      "They pay with cash.",
+      "They pay with coins in a machine.",
+      "Their teachers pay for them.",
+      "They type in a number for their lunch account."
+     ],
+     "answer": 3,
+     "explain": "文中說 Each of us has a lunch account, and we just type in a number。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is the lunch line extra long on Fridays?",
+     "options": [
+      "The cafeteria opens late.",
+      "There is no milk.",
+      "The school serves pizza.",
+      "Everyone forgets their lunch."
+     ],
+     "answer": 2,
+     "explain": "On Fridays, my school serves pizza, so the line is extra long。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My mom puts leftover fried rice in a thermos to keep it ____.",
+     "options": [
+      "quiet",
+      "warm",
+      "cold",
+      "clean"
+     ],
+     "answer": 1,
+     "explain": "保溫罐是為了「保溫」，所以填 warm。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do Maya's friends always want to try her fried rice?",
+     "options": [
+      "It is different from a typical American lunch.",
+      "They forgot their lunch.",
+      "It is free.",
+      "The school doesn't sell rice."
+     ],
+     "answer": 0,
+     "explain": "一般美國午餐是三明治，炒飯比較特別，所以朋友想嚐。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Moving to a new table can feel like a big deal.\" What does \"a big deal\" mean?",
+     "options": [
+      "Something cheap",
+      "A large table",
+      "A kind of food",
+      "Something important"
+     ],
+     "answer": 3,
+     "explain": "換桌子會覺得是「大事」，a big deal = 重要的事。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this post mainly about?",
+     "options": [
+      "Maya's favorite restaurant",
+      "Why pizza is healthy",
+      "Lunchtime at an American high school",
+      "How to cook fried rice"
+     ],
+     "answer": 2,
+     "explain": "整篇在介紹美國高中的午餐時間：買午餐、帶便當和坐哪裡。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Nobody Sleeps at a Sleepover",
+   "zhTitle": "過夜派對沒人睡",
+   "topic": "朋友",
+   "words": [
+    {
+     "en": "invite",
+     "pos": "v.",
+     "ipa": "/ɪnˈvaɪt/",
+     "zh": "邀請",
+     "exEn": "Let's invite Tom to the party.",
+     "exZh": "我們邀 Tom 來參加派對吧。",
+     "forms": "invite – invited；名詞 invitation"
+    },
+    {
+     "en": "midnight",
+     "pos": "n.",
+     "ipa": "/ˈmɪdnaɪt/",
+     "zh": "半夜十二點；午夜",
+     "exEn": "The store closes at midnight.",
+     "exZh": "這家店半夜十二點關門。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；耳語",
+     "exEn": "Please whisper in the library.",
+     "exZh": "在圖書館請小聲說話。",
+     "forms": "whisper – whispered；whispering"
+    },
+    {
+     "en": "remind",
+     "pos": "v.",
+     "ipa": "/rɪˈmaɪnd/",
+     "zh": "提醒",
+     "exEn": "Please remind me to call Grandma.",
+     "exZh": "請提醒我打電話給奶奶。",
+     "forms": "remind someone to + V 提醒某人做…"
+    },
+    {
+     "en": "exhausted",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪd/",
+     "zh": "筋疲力盡的",
+     "exEn": "After the race, I was exhausted.",
+     "exZh": "比賽完我累壞了。"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "I admit that I was wrong.",
+     "exZh": "我承認我錯了。",
+     "forms": "admit – admitted"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "They usually happen on a Friday or Saturday night, so nobody has to get up early for school the next day.",
+     "zh": "通常是在星期五或星期六晚上，這樣隔天就沒有人需要早起上學。",
+     "breakdown": [
+      [
+       "get up early",
+       "早起"
+      ],
+      [
+       "the next day",
+       "隔天"
+      ]
+     ]
+    },
+    {
+     "en": "Priya's dad knocked on the door twice to remind us that some people in the house wanted to sleep!",
+     "zh": "Priya 的爸爸敲了兩次門，提醒我們家裡有些人想睡覺！",
+     "breakdown": [
+      [
+       "knock on the door",
+       "敲門"
+      ],
+      [
+       "remind us that + 子句",
+       "提醒我們…"
+      ]
+     ]
+    },
+    {
+     "en": "I have to admit he has a point.",
+     "zh": "我得承認他說得有道理。",
+     "breakdown": [
+      [
+       "have to admit",
+       "不得不承認"
+      ],
+      [
+       "have a point",
+       "說得有道理"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "A sleepover is when friends stay the night at someone's house. Many American kids go to their first sleepover in elementary school, and teenagers still love them. They usually happen on a Friday or Saturday night, so nobody has to get up early for school the next day.",
+     "zh": "Sleepover（過夜派對）就是朋友到某個人家裡住一晚。很多美國小孩在小學時就參加第一次過夜派對，到了青少年還是很愛。通常是在星期五或星期六晚上，這樣隔天就沒有人需要早起上學。"
+    },
+    {
+     "en": "Before a sleepover, parents usually talk to each other first. My mom always texts the other parents to check the plan and make sure an adult will be home. Then I pack my bag: pajamas, a toothbrush, a pillow, and a sleeping bag, because there are never enough beds for everyone.",
+     "zh": "過夜派對之前，家長通常會先聯絡彼此。我媽一定會傳訊息給對方的爸媽，確認計畫，也確定家裡會有大人在。接著我開始打包：睡衣、牙刷、枕頭，還有睡袋，因為床永遠不夠大家睡。"
+    },
+    {
+     "en": "Last weekend, Priya invited four of us to her house. We ordered pizza, painted our nails, and watched two movies in the living room. At midnight, we were still awake, whispering and laughing in the dark. Priya's dad knocked on the door twice to remind us that some people in the house wanted to sleep! After that, we played card games and talked quietly about school, music, and our plans for the summer.",
+     "zh": "上個週末，Priya 邀了我們四個去她家。我們叫了披薩、擦指甲油，還在客廳看了兩部電影。到了半夜，我們還醒著，在黑暗中小聲講話、笑個不停。Priya 的爸爸敲了兩次門，提醒我們家裡有些人想睡覺！之後，我們玩紙牌遊戲，小聲聊學校、音樂和暑假計畫。"
+    },
+    {
+     "en": "In the morning, we all looked exhausted, but her dad made a huge plate of pancakes, and that fixed everything. My little brother doesn't understand why we call it a sleepover when nobody really sleeps. I have to admit he has a point. Do people in Taiwan have sleepovers, or are they less common there?",
+     "zh": "早上大家看起來都累壞了，可是她爸爸做了一大盤鬆餅，一切就都沒事了。我弟弟不懂，明明沒人真的在睡覺，為什麼要叫「過夜睡覺派對」。我得承認他說得有道理。台灣的人會辦過夜派對嗎？還是比較少見呢？"
+    }
+   ],
+   "gloss": {
+    "admit": "承認",
+    "adult": "成人；大人",
+    "after": "在…之後",
+    "all": "全部",
+    "always": "總是；永遠",
+    "american": "美國的",
+    "awake": "醒著的",
+    "bag": "書包；袋子",
+    "because": "因為",
+    "beds": "床（複數）",
+    "before": "在…之前",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "call": "叫；打電話",
+    "card": "紙牌（card games 紙牌遊戲）",
+    "check": "檢查",
+    "common": "常見的",
+    "dad": "爸爸",
+    "dark": "暗的；深色的",
+    "day": "天",
+    "door": "門",
+    "each": "每一個",
+    "early": "初；早的",
+    "elementary": "初級的（elementary school 小學）",
+    "enough": "足夠的",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "exhausted": "筋疲力盡的",
+    "first": "第一",
+    "fixed": "解決（過去式）",
+    "four": "四",
+    "friday": "星期五",
+    "friends": "朋友們",
+    "games": "遊戲",
+    "get": "get up 起床",
+    "go": "去；圍棋（Go）",
+    "happen": "發生",
+    "has": "有",
+    "have": "有",
+    "home": "家",
+    "house": "房子",
+    "huge": "巨大的",
+    "invited": "邀請（過去式）",
+    "kids": "小孩（複數）",
+    "knocked": "敲（門）",
+    "last": "最後的",
+    "laughing": "在笑",
+    "less": "更少的",
+    "little": "一點；小的",
+    "living": "生活的（living room 客廳）",
+    "looked": "看了",
+    "love": "愛；超喜歡",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "many": "很多",
+    "midnight": "半夜",
+    "mom": "媽媽",
+    "morning": "早上",
+    "movies": "電影（複數）",
+    "music": "音樂",
+    "nails": "指甲（複數）",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "ordered": "點（餐）；訂購（過去式）",
+    "other": "其他的",
+    "pack": "打包",
+    "painted": "塗（指甲油）（過去式）",
+    "pajamas": "睡衣",
+    "pancakes": "煎餅（複數）",
+    "parents": "父母",
+    "people": "人們",
+    "pillow": "枕頭",
+    "pizza": "披薩",
+    "plan": "計畫",
+    "plans": "計畫（複數）",
+    "plate": "一盤",
+    "played": "玩（過去式）",
+    "point": "論點（have a point 說得有道理）",
+    "quietly": "小聲地",
+    "really": "真的",
+    "remind": "提醒",
+    "room": "房間",
+    "saturday": "星期六",
+    "school": "學校",
+    "sleep": "睡覺",
+    "sleeping": "睡覺",
+    "sleepover": "過夜派對",
+    "sleepovers": "過夜派對（複數）",
+    "sleeps": "睡覺",
+    "some": "一些",
+    "someone": "某人",
+    "stay": "住；待",
+    "still": "還是；仍然",
+    "summer": "夏天；暑假",
+    "sure": "當然好",
+    "taiwan": "台灣",
+    "talk": "說話",
+    "talked": "講話",
+    "teenagers": "青少年（複數）",
+    "texts": "傳簡訊給",
+    "toothbrush": "牙刷",
+    "twice": "兩次",
+    "two": "二",
+    "understand": "懂",
+    "usually": "通常",
+    "wanted": "想要（過去式）",
+    "watched": "看著",
+    "weekend": "週末",
+    "whispering": "小聲說",
+    "will": "將會"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"exhausted\" mean?",
+     "options": [
+      "筋疲力盡的",
+      "興奮的",
+      "生氣的",
+      "餓的"
+     ],
+     "answer": 0,
+     "explain": "exhausted = 累壞了。大家一整晚沒睡，早上都很累。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "whistle",
+      "whether",
+      "wisdom",
+      "whisper"
+     ],
+     "answer": 3,
+     "explain": "whisper 是「小聲說」。",
+     "speak": "whisper"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Maya's mom do before a sleepover?",
+     "options": [
+      "She drives all the kids home.",
+      "She orders pizza for everyone.",
+      "She texts the other parents to check the plan.",
+      "She buys new pajamas."
+     ],
+     "answer": 2,
+     "explain": "My mom always texts the other parents to check the plan。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Maya bring a sleeping bag?",
+     "options": [
+      "Her bed is broken.",
+      "There are never enough beds for everyone.",
+      "She likes to sleep outside.",
+      "Priya asked her to."
+     ],
+     "answer": 1,
+     "explain": "because there are never enough beds for everyone。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At midnight, we were still awake, ____ and laughing in the dark.",
+     "options": [
+      "whispering",
+      "shouting",
+      "sleeping",
+      "running"
+     ],
+     "answer": 0,
+     "explain": "在黑暗中小聲說話，填 whispering。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Priya's dad knock on the door?",
+     "options": [
+      "The pizza had arrived.",
+      "It was time for breakfast.",
+      "He wanted to watch the movie.",
+      "The girls were too noisy at night."
+     ],
+     "answer": 3,
+     "explain": "他提醒家裡有人想睡覺，表示女生們太吵。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"I have to admit he has a point.\" What does \"has a point\" mean here?",
+     "options": [
+      "Wins a game",
+      "Is very angry",
+      "Is right about something",
+      "Has a sharp pencil"
+     ],
+     "answer": 2,
+     "explain": "弟弟說沒人在睡覺卻叫 sleepover，Maya 承認他「說得有道理」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this post?",
+     "options": [
+      "Parents don't like sleepovers.",
+      "Maya explains sleepovers and shares a fun night with friends.",
+      "Maya learns how to make pancakes.",
+      "Maya's brother hates sleepovers."
+     ],
+     "answer": 1,
+     "explain": "整篇介紹過夜派對，並分享在 Priya 家的經驗。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Club Fair",
+   "zhTitle": "社團博覽會",
+   "topic": "社團",
+   "words": [
+    {
+     "en": "sign up",
+     "pos": "phr.",
+     "ipa": "/saɪn ʌp/",
+     "zh": "報名；登記",
+     "exEn": "I want to sign up for the art class.",
+     "exZh": "我想報名美術課。",
+     "forms": "sign up – signed up"
+    },
+    {
+     "en": "environment",
+     "pos": "n.",
+     "ipa": "/ɪnˈvaɪrənmənt/",
+     "zh": "（自然）環境",
+     "exEn": "We should protect the environment.",
+     "exZh": "我們應該保護環境。"
+    },
+    {
+     "en": "adviser",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪzɚ/",
+     "zh": "指導老師；顧問",
+     "exEn": "Ms. Kim is the adviser of our club.",
+     "exZh": "Kim 老師是我們社團的指導老師。"
+    },
+    {
+     "en": "perform",
+     "pos": "v.",
+     "ipa": "/pɚˈfɔːrm/",
+     "zh": "表演；演出",
+     "exEn": "The band will perform at the party.",
+     "exZh": "樂團會在派對上表演。",
+     "forms": "perform – performed；名詞 performance"
+    },
+    {
+     "en": "routine",
+     "pos": "n.",
+     "ipa": "/ruːˈtiːn/",
+     "zh": "一套固定動作（舞步）；例行公事",
+     "exEn": "She practiced her dance routine every day.",
+     "exZh": "她每天練她的那套舞。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；為…加油",
+     "exEn": "The fans cheered when the team won.",
+     "exZh": "隊伍贏了，球迷大聲歡呼。",
+     "forms": "cheer – cheered；cheer for 為…加油"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each club sets up a table, and its members try to get new students to sign up.",
+     "zh": "每個社團都擺一張桌子，社員們努力讓新生報名。",
+     "breakdown": [
+      [
+       "set up",
+       "擺設；架起"
+      ],
+      [
+       "get someone to + V",
+       "讓某人去做…"
+      ]
+     ]
+    },
+    {
+     "en": "At my school, any group of students can start a new club if they find a teacher to be their adviser.",
+     "zh": "在我的學校，任何一群學生只要找到一位老師當指導老師，就可以成立新社團。",
+     "breakdown": [
+      [
+       "any group of students",
+       "任何一群學生"
+      ],
+      [
+       "if they find ...",
+       "只要他們找到…"
+      ]
+     ]
+    },
+    {
+     "en": "My hands were shaking before we started, but the crowd cheered so loudly that I forgot to be nervous.",
+     "zh": "開始前我的手一直在抖，可是觀眾歡呼得好大聲，我都忘了要緊張。",
+     "breakdown": [
+      [
+       "so + 副詞 + that ...",
+       "太…以至於…"
+      ],
+      [
+       "forget to + V",
+       "忘了做…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "In the second week of school, my school holds a club fair. The gym fills with tables, colorful posters, and loud music. Each club sets up a table, and its members try to get new students to sign up. Some clubs even give away free candy, which is a very smart idea.",
+     "zh": "開學第二週，我們學校會舉辦社團博覽會。體育館裡擺滿了桌子、色彩繽紛的海報，還有很大聲的音樂。每個社團都擺一張桌子，社員們努力讓新生報名。有些社團甚至送免費糖果，這招真的很聰明。"
+    },
+    {
+     "en": "There are clubs for almost everything. Of course there are sports teams, but there are also clubs for robotics, debate, chess, cooking, art, and protecting the environment. At my school, any group of students can start a new club if they find a teacher to be their adviser. Last year, two boys started a club just for board games. Now it has more than twenty members.",
+     "zh": "幾乎什麼都有社團。當然有運動校隊，不過也有機器人社、辯論社、西洋棋社、烹飪社、美術社，還有保護環境的社團。在我的學校，任何一群學生只要找到一位老師當指導老師，就可以成立新社團。去年有兩個男生成立了一個專門玩桌遊的社團。現在社員已經超過二十個人了。"
+    },
+    {
+     "en": "My favorite is the K-pop Dance Club. We learn dances by groups like STARLINE and practice after school twice a week. At the fair, we performed a short routine in front of our table. My hands were shaking before we started, but the crowd cheered so loudly that I forgot to be nervous. Twelve new members signed up that day!",
+     "zh": "我最喜歡的是 K-pop 舞蹈社。我們學 STARLINE 這類團體的舞，每週放學後練兩次。在博覽會上，我們在社團桌前表演了一小段舞。開始前我的手一直在抖，可是觀眾歡呼得好大聲，我都忘了要緊張。那天有十二位新社員報名！"
+    },
+    {
+     "en": "Clubs are a big part of American high school life. They help you make friends outside of your classes, and many colleges like to see what students do after school. I joined three clubs as a freshman, but now I only have time for one. If you could join any club, which one would you choose?",
+     "zh": "社團是美國高中生活很重要的一部分。社團能幫你在班上以外交到朋友，而且很多大學也喜歡看學生放學後都在做什麼。我九年級時參加了三個社團，但現在只有時間參加一個。如果你可以加入任何一個社團，你會選哪一個？"
+    }
+   ],
+   "gloss": {
+    "adviser": "指導老師；顧問",
+    "after": "在…之後",
+    "almost": "幾乎",
+    "american": "美國的",
+    "any": "任何",
+    "art": "美術",
+    "away": "離開；遠離",
+    "before": "在…之前",
+    "big": "大的",
+    "board": "board games 桌遊",
+    "boys": "男生（複數）",
+    "candy": "糖果",
+    "cheered": "歡呼",
+    "chess": "西洋棋",
+    "choose": "選擇",
+    "classes": "課（複數）",
+    "club": "社團",
+    "clubs": "社團（複數）",
+    "colleges": "大學（複數）",
+    "colorful": "色彩繽紛的",
+    "cooking": "烹飪",
+    "course": "（of course 當然）",
+    "crowd": "人群",
+    "dance": "舞蹈；跳舞",
+    "dances": "舞蹈",
+    "day": "天",
+    "debate": "辯論",
+    "each": "每一個",
+    "environment": "環境",
+    "even": "甚至；連",
+    "everything": "每件事",
+    "fair": "博覽會；園遊會",
+    "favorite": "最喜歡的",
+    "fills": "填滿；擠滿",
+    "find": "找到",
+    "forgot": "忘記了（forget 的過去式）",
+    "free": "免費的；空閒的",
+    "freshman": "（高中、大學）一年級生",
+    "friends": "朋友們",
+    "front": "前面",
+    "games": "遊戲",
+    "get": "得到",
+    "give": "給",
+    "group": "團體；一群",
+    "groups": "團體；組",
+    "gym": "體育館；健身房",
+    "hands": "手（複數）",
+    "has": "有",
+    "have": "有",
+    "help": "幫忙",
+    "high": "高的（high school 高中）",
+    "holds": "舉辦",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "join": "參加",
+    "joined": "加入",
+    "k": "K（K-pop 韓國流行音樂）",
+    "last": "最後的",
+    "learn": "學習",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "loud": "大聲的",
+    "loudly": "大聲地",
+    "make": "做；製作",
+    "many": "很多",
+    "members": "成員；社員",
+    "more": "更多",
+    "music": "音樂",
+    "nervous": "緊張的",
+    "new": "新的",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "outside": "在…外面",
+    "part": "部分；一段",
+    "performed": "表演",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "posters": "海報（複數）",
+    "practice": "練習",
+    "protecting": "保護",
+    "robotics": "機器人學",
+    "routine": "一套舞步",
+    "school": "學校",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sets": "sets up 擺設",
+    "shaking": "發抖",
+    "short": "短的",
+    "sign": "sign up 報名",
+    "signed": "signed up 報名了（過去式）",
+    "smart": "聰明的",
+    "some": "一些",
+    "sports": "運動",
+    "start": "開始",
+    "started": "開始",
+    "students": "學生們",
+    "table": "桌子",
+    "tables": "桌子",
+    "teacher": "老師",
+    "teams": "（運動）隊伍",
+    "three": "三",
+    "time": "時間；次",
+    "try": "試",
+    "twelve": "十二",
+    "twenty": "二十",
+    "twice": "兩次",
+    "two": "二",
+    "week": "星期",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"adviser\" mean?",
+     "options": [
+      "社長",
+      "觀眾",
+      "校長",
+      "指導老師"
+     ],
+     "answer": 3,
+     "explain": "adviser = 指導老師；成立社團要找老師當 adviser。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rotten",
+      "ruin",
+      "routine",
+      "route"
+     ],
+     "answer": 2,
+     "explain": "routine 在這裡是「一套舞步」。",
+     "speak": "routine"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does the club fair happen?",
+     "options": [
+      "In the library",
+      "In the gym",
+      "In the cafeteria",
+      "In the parking lot"
+     ],
+     "answer": 1,
+     "explain": "文中說 The gym fills with tables...。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does a group of students need to start a new club at Maya's school?",
+     "options": [
+      "A teacher to be their adviser",
+      "Fifty members",
+      "Money from their parents",
+      "A big poster"
+     ],
+     "answer": 0,
+     "explain": "if they find a teacher to be their adviser。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At the fair, we ____ a short routine in front of our table.",
+     "options": [
+      "signed",
+      "protected",
+      "decorated",
+      "performed"
+     ],
+     "answer": 3,
+     "explain": "在桌子前「表演」一段舞，填 performed。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Maya think giving away free candy is \"a very smart idea\"?",
+     "options": [
+      "Teachers love candy.",
+      "The candy is very expensive.",
+      "Candy helps bring students to the club's table.",
+      "Candy is good for dancing."
+     ],
+     "answer": 2,
+     "explain": "送糖果能吸引學生到攤位，所以很聰明。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Now it has more than twenty members.\" What does \"members\" mean?",
+     "options": [
+      "Tables at a fair",
+      "People who belong to a club",
+      "Teachers in a school",
+      "Games on a board"
+     ],
+     "answer": 1,
+     "explain": "members = 社員，屬於社團的人。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this post mainly about?",
+     "options": [
+      "The club fair and why clubs matter in American high schools",
+      "How to dance like a K-pop star",
+      "Why chess is better than robotics",
+      "How to get into college"
+     ],
+     "answer": 0,
+     "explain": "整篇介紹社團博覽會、各種社團和社團的重要性。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Pajama Day and Homecoming",
+   "zhTitle": "睡衣日與返校節",
+   "topic": "活動",
+   "words": [
+    {
+     "en": "theme",
+     "pos": "n.",
+     "ipa": "/θiːm/",
+     "zh": "主題",
+     "exEn": "The theme of the party is \"the ocean.\"",
+     "exZh": "派對的主題是「海洋」。"
+    },
+    {
+     "en": "matching",
+     "pos": "adj.",
+     "ipa": "/ˈmætʃɪŋ/",
+     "zh": "相配的；一樣的",
+     "exEn": "The twins wore matching jackets.",
+     "exZh": "那對雙胞胎穿著一樣的外套。"
+    },
+    {
+     "en": "celebration",
+     "pos": "n.",
+     "ipa": "/ˌsɛləˈbreɪʃən/",
+     "zh": "慶祝活動",
+     "exEn": "We had a big celebration after the game.",
+     "exZh": "比賽後我們辦了一場大慶祝。",
+     "forms": "celebrate（動）→ celebration（名）"
+    },
+    {
+     "en": "former",
+     "pos": "adj.",
+     "ipa": "/ˈfɔːrmɚ/",
+     "zh": "以前的；前任的",
+     "exEn": "Mr. Ross is a former teacher at my school.",
+     "exZh": "Ross 先生是我們學校以前的老師。"
+    },
+    {
+     "en": "parade",
+     "pos": "n.",
+     "ipa": "/pəˈreɪd/",
+     "zh": "遊行",
+     "exEn": "The parade goes down Main Street.",
+     "exZh": "遊行隊伍沿著主街前進。"
+    },
+    {
+     "en": "pep rally",
+     "pos": "n.",
+     "ipa": "/ˈpɛp ˌræli/",
+     "zh": "（比賽前的）加油大會",
+     "exEn": "The whole school went to the pep rally.",
+     "exZh": "全校都去參加了加油大會。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each day has a different theme, and students, and even some teachers, dress up for it.",
+     "zh": "每一天都有不同的主題，學生，甚至有些老師，都會照主題打扮。",
+     "breakdown": [
+      [
+       "dress up",
+       "盛裝打扮；變裝"
+      ],
+      [
+       "even some teachers",
+       "甚至有些老師"
+      ]
+     ]
+    },
+    {
+     "en": "The name comes from the idea of former students coming home to visit their old school.",
+     "zh": "這個名稱來自「以前的學生回家」，也就是回來看看母校的概念。",
+     "breakdown": [
+      [
+       "come from ...",
+       "來自…"
+      ],
+      [
+       "the idea of + 名詞 + V-ing",
+       "…做某事的概念"
+      ]
+     ]
+    },
+    {
+     "en": "For me, the best part is the feeling of being part of something bigger.",
+     "zh": "對我來說，最棒的是那種成為某個更大團體一份子的感覺。",
+     "breakdown": [
+      [
+       "the feeling of + V-ing",
+       "…的感覺"
+      ],
+      [
+       "part of something bigger",
+       "更大的團體的一部分"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every fall, my school has Spirit Week, and it's one of the most exciting weeks of the year. Spirit Week usually comes right before Homecoming. Each day has a different theme, and students, and even some teachers, dress up for it.",
+     "zh": "每年秋天，我們學校都有「精神週」，這是一年中最令人興奮的一週。精神週通常就在返校節之前。每一天都有不同的主題，學生，甚至有些老師，都會照主題打扮。"
+    },
+    {
+     "en": "This year, Monday was Pajama Day, so half the school came to class in soft pants and slippers. Tuesday was Twin Day, when you dress exactly like a friend. Priya and I wore matching T-shirts and did our hair the same way. On Friday, everyone wore our school colors, blue and gold, and the hallways looked like a sea of blue. Even our principal wore a blue and gold hat all day.",
+     "zh": "今年，星期一是睡衣日，所以全校有一半的人穿著軟軟的睡褲和拖鞋來上課。星期二是雙胞胎日，你要跟一個朋友穿得一模一樣。Priya 和我穿了一樣的 T 恤，頭髮也綁成同一個樣子。星期五，大家都穿上我們學校的代表色，藍色和金色，走廊看起來像一片藍色的海。連我們校長都戴了一整天的藍金色帽子。"
+    },
+    {
+     "en": "Homecoming itself is a big celebration. The name comes from the idea of former students coming home to visit their old school. There is usually a football game, and some towns also have a parade with the marching band and decorated cars. On Friday afternoon, we had a pep rally in the gym, where the cheerleaders and the band got everyone excited for the game.",
+     "zh": "返校節本身是一個很大的慶祝活動。這個名稱來自「以前的學生回家」，也就是回來看看母校的概念。通常會有一場美式足球比賽，有些城鎮還會有遊行，有行進樂隊和裝飾過的車子。星期五下午，我們在體育館辦了加油大會，啦啦隊和樂隊讓大家都為比賽熱血沸騰。"
+    },
+    {
+     "en": "For me, the best part is the feeling of being part of something bigger. For one week, freshmen and seniors, shy kids and loud kids, all cheer for the same team. I always take lots of photos that week so I can remember it later. Does your school have a week like this?",
+     "zh": "對我來說，最棒的是那種成為某個更大團體一份子的感覺。這一週，九年級生和十二年級生、害羞的人和大聲的人，全都為同一支隊伍加油。那一週我總是拍很多照片，這樣以後才記得。你們學校有這樣的一週嗎？"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "all": "全部",
+    "always": "總是；永遠",
+    "band": "樂隊",
+    "before": "在…之前",
+    "best": "最好的",
+    "big": "大的",
+    "bigger": "更大的",
+    "blue": "藍色的",
+    "came": "來（過去式）",
+    "cars": "車（複數）",
+    "celebration": "慶祝活動",
+    "cheer": "歡呼；加油",
+    "cheerleaders": "啦啦隊員",
+    "class": "班級",
+    "colors": "顏色",
+    "comes": "來",
+    "coming": "回來",
+    "day": "天",
+    "decorated": "裝飾",
+    "did": "做；整理（did our hair 弄頭髮）",
+    "different": "不一樣的",
+    "dress": "dress up 打扮；變裝",
+    "each": "每一個",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exactly": "完全地；正好",
+    "excited": "興奮的",
+    "exciting": "令人興奮的",
+    "fall": "秋天",
+    "feeling": "感覺",
+    "football": "美式足球",
+    "former": "以前的",
+    "freshmen": "（高中）一年級生（複數）",
+    "friday": "星期五",
+    "friend": "朋友",
+    "game": "比賽；一盤棋；遊戲",
+    "gold": "金色的",
+    "got": "使得（got everyone excited 讓大家興奮）",
+    "gym": "體育館；健身房",
+    "hair": "頭髮",
+    "half": "一半",
+    "hallways": "走廊",
+    "has": "有",
+    "hat": "帽子",
+    "have": "有",
+    "home": "家",
+    "homecoming": "返校節",
+    "idea": "點子",
+    "itself": "本身",
+    "kids": "小孩（複數）",
+    "later": "之後",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lots": "lots of 很多",
+    "loud": "大聲的",
+    "marching": "行進的（marching band 行進樂隊）",
+    "matching": "相配的；一樣的",
+    "monday": "星期一",
+    "most": "大部分",
+    "name": "名稱",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "pajama": "睡衣",
+    "pants": "褲子",
+    "parade": "遊行",
+    "part": "部分；一段",
+    "pep": "活力（pep rally 加油大會）",
+    "photos": "照片",
+    "principal": "校長",
+    "rally": "大會；集會",
+    "remember": "記得",
+    "right": "正好；就在（right before 就在…之前）",
+    "same": "一樣的",
+    "school": "學校",
+    "sea": "海",
+    "seniors": "高三生；畢業班學生",
+    "shirts": "襯衫；T-shirts T 恤",
+    "shy": "害羞的",
+    "slippers": "拖鞋（複數）",
+    "soft": "輕柔的",
+    "some": "一些",
+    "something": "某個東西",
+    "spirit": "精神；氣氛",
+    "students": "學生們",
+    "t": "T（T-shirt T 恤）",
+    "take": "拍（照片）",
+    "teachers": "老師們",
+    "team": "隊伍",
+    "theme": "主題",
+    "towns": "城鎮（複數）",
+    "tuesday": "星期二",
+    "twin": "雙胞胎",
+    "usually": "通常",
+    "visit": "探望",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "wore": "穿（wear 的過去式）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"former\" mean?",
+     "options": [
+      "年輕的",
+      "下一個",
+      "以前的",
+      "有名的"
+     ],
+     "answer": 2,
+     "explain": "former students = 以前的學生、校友。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "paradise",
+      "parade",
+      "prepare",
+      "parent"
+     ],
+     "answer": 1,
+     "explain": "parade 是「遊行」。",
+     "speak": "parade"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did students wear on Twin Day?",
+     "options": [
+      "The same clothes as a friend",
+      "Pajamas and slippers",
+      "Only blue and gold",
+      "Clothes from the past"
+     ],
+     "answer": 0,
+     "explain": "Twin Day, when you dress exactly like a friend。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened at the pep rally?",
+     "options": [
+      "Students wore matching T-shirts.",
+      "The football team played its game.",
+      "The principal gave out prizes.",
+      "The cheerleaders and the band got everyone excited for the game."
+     ],
+     "answer": 3,
+     "explain": "the cheerleaders and the band got everyone excited for the game。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On Friday, everyone wore our school ____, blue and gold.",
+     "options": [
+      "books",
+      "names",
+      "colors",
+      "shoes"
+     ],
+     "answer": 2,
+     "explain": "藍色和金色是學校的代表「顏色」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The hallways looked like a sea of blue.\" What does this mean?",
+     "options": [
+      "The walls were painted blue.",
+      "There was blue everywhere in the hallways.",
+      "The hallways were full of water.",
+      "Students went to the beach."
+     ],
+     "answer": 1,
+     "explain": "大家都穿藍色，走廊看起來像一片藍色的海，是比喻。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do you think Maya likes Spirit Week so much?",
+     "options": [
+      "It makes everyone feel like one big team.",
+      "She doesn't have to study.",
+      "She wins every game.",
+      "It happens every month."
+     ],
+     "answer": 0,
+     "explain": "她說最棒的是成為一個大團體一份子、大家為同一隊加油的感覺。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this post mainly about?",
+     "options": [
+      "How to play American football",
+      "Where to buy pajamas",
+      "Maya's twin sister",
+      "Spirit Week and Homecoming at Maya's school"
+     ],
+     "answer": 3,
+     "explain": "整篇介紹精神週的主題日和返校節活動。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Turkey, Pie, and Thanks",
+   "zhTitle": "火雞、派與感謝",
+   "topic": "節日",
+   "words": [
+    {
+     "en": "extremely",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstriːmli/",
+     "zh": "極度地；非常",
+     "exEn": "The test was extremely hard.",
+     "exZh": "那場考試超級難。"
+    },
+    {
+     "en": "dessert",
+     "pos": "n.",
+     "ipa": "/dɪˈzɝːt/",
+     "zh": "甜點",
+     "exEn": "We had ice cream for dessert.",
+     "exZh": "我們吃冰淇淋當甜點。",
+     "forms": "注意：desert /ˈdɛzɚt/ 是「沙漠」"
+    },
+    {
+     "en": "recipe",
+     "pos": "n.",
+     "ipa": "/ˈrɛsəpi/",
+     "zh": "食譜",
+     "exEn": "This cookie recipe is easy.",
+     "exZh": "這個餅乾食譜很簡單。"
+    },
+    {
+     "en": "tradition",
+     "pos": "n.",
+     "ipa": "/trəˈdɪʃən/",
+     "zh": "傳統",
+     "exEn": "Eating rice dumplings is a tradition.",
+     "exZh": "吃粽子是一個傳統。",
+     "forms": "形容詞 traditional 傳統的"
+    },
+    {
+     "en": "grateful",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtfəl/",
+     "zh": "感激的；感謝的",
+     "exEn": "I'm grateful for your help.",
+     "exZh": "很感謝你的幫忙。",
+     "forms": "be grateful for + 名詞"
+    },
+    {
+     "en": "awkward",
+     "pos": "adj.",
+     "ipa": "/ˈɔːkwɚd/",
+     "zh": "尷尬的；彆扭的",
+     "exEn": "There was an awkward silence.",
+     "exZh": "出現了一陣尷尬的沉默。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It always falls on the fourth Thursday of November, and most schools close for at least two days.",
+     "zh": "它固定在十一月的第四個星期四，大部分學校至少會放兩天假。",
+     "breakdown": [
+      [
+       "fall on + 日期",
+       "（節日）落在…"
+      ],
+      [
+       "at least",
+       "至少"
+      ]
+     ]
+    },
+    {
+     "en": "My grandma makes her pie every year, and nobody is allowed to change the recipe.",
+     "zh": "我奶奶每年都做她的派，而且誰都不准改她的食譜。",
+     "breakdown": [
+      [
+       "be allowed to + V",
+       "被允許做…"
+      ],
+      [
+       "nobody is allowed to ...",
+       "誰都不准…"
+      ]
+     ]
+    },
+    {
+     "en": "It felt a little awkward to say it out loud, but it also felt nice.",
+     "zh": "把這種話大聲說出來有點彆扭，不過感覺也很好。",
+     "breakdown": [
+      [
+       "It felt + 形容詞 + to + V",
+       "做…感覺很…"
+      ],
+      [
+       "out loud",
+       "出聲地；大聲地"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Thanksgiving is one of the biggest holidays in the United States. It always falls on the fourth Thursday of November, and most schools close for at least two days. Many families travel a long way to be together, so airports and highways are extremely busy that week. In many homes, the cooking starts a day or two before.",
+     "zh": "感恩節是美國最大的節日之一。它固定在十一月的第四個星期四，大部分學校至少會放兩天假。很多家庭會長途跋涉回去團聚，所以那一週機場和高速公路都超級忙。在很多家庭，前一兩天就開始下廚準備了。"
+    },
+    {
+     "en": "The most famous Thanksgiving food is turkey. My dad gets up early to put a huge turkey in the oven, because it takes hours to cook. We also have mashed potatoes, stuffing, cranberry sauce, and green beans. For dessert, there's always pumpkin pie. My grandma makes her pie every year, and nobody is allowed to change the recipe.",
+     "zh": "最有名的感恩節食物是火雞。我爸會一大早起床把一隻超大的火雞放進烤箱，因為要烤好幾個小時。我們還有馬鈴薯泥、火雞填料、蔓越莓醬和四季豆。甜點一定是南瓜派。我奶奶每年都做她的派，而且誰都不准改她的食譜。"
+    },
+    {
+     "en": "Before we eat, my family has a tradition. Everyone at the table says one thing they are grateful for. My little brother always says \"video games,\" and everyone laughs. This year, I said I was grateful for my grandma and for my friends. It felt a little awkward to say it out loud, but it also felt nice.",
+     "zh": "開動前，我們家有一個傳統。餐桌上的每個人都要說一件自己感謝的事。我弟弟每次都說「電玩」，大家就笑了。今年我說我很感謝奶奶，也很感謝我的朋友。把這種話大聲說出來有點彆扭，不過感覺也很好。"
+    },
+    {
+     "en": "After dinner, the adults watch football on TV, and the kids play board games until we're too full to move. Then we eat leftovers for days: turkey sandwiches, turkey soup, turkey everything! Is there a holiday in Taiwan when your whole family eats together? I'd love to hear about it.",
+     "zh": "晚餐後，大人看電視上的美式足球，小孩們玩桌遊，玩到撐得動不了為止。接下來好幾天我們都吃剩菜：火雞三明治、火雞湯，什麼都是火雞！台灣有沒有一個全家人會一起吃飯的節日呢？我很想聽聽看。"
+    }
+   ],
+   "gloss": {
+    "adults": "大人（複數）",
+    "after": "在…之後",
+    "airports": "機場（複數）",
+    "allowed": "允許",
+    "always": "總是；永遠",
+    "awkward": "彆扭的；尷尬的",
+    "beans": "豆子（複數）；green beans 四季豆",
+    "because": "因為",
+    "before": "在…之前",
+    "biggest": "最大的",
+    "board": "board games 桌遊",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "busy": "忙碌的",
+    "change": "改變",
+    "close": "關閉；放假",
+    "cook": "廚師；烹煮",
+    "cooking": "烹飪",
+    "cranberry": "蔓越莓",
+    "dad": "爸爸",
+    "day": "天",
+    "days": "天（複數）",
+    "dessert": "甜點",
+    "dinner": "晚餐",
+    "early": "初；早的",
+    "eat": "吃",
+    "eats": "吃",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "extremely": "極度地",
+    "falls": "（日期）落在",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "famous": "有名的",
+    "felt": "覺得（feel 的過去式）",
+    "food": "食物",
+    "football": "美式足球",
+    "fourth": "第四",
+    "friends": "朋友們",
+    "full": "滿的",
+    "games": "遊戲",
+    "gets": "gets up 起床",
+    "grandma": "奶奶；外婆",
+    "grateful": "感激的",
+    "green": "綠色的",
+    "has": "有",
+    "have": "有",
+    "hear": "聽到；聽說",
+    "highways": "高速公路（複數）",
+    "holiday": "節日；假日",
+    "holidays": "節日（複數）",
+    "homes": "家庭；家（複數）",
+    "hours": "小時（複數）",
+    "huge": "巨大的",
+    "kids": "小孩（複數）",
+    "laughs": "笑",
+    "least": "至少（at least）",
+    "leftovers": "剩菜",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "loud": "out loud 出聲地",
+    "love": "愛；超喜歡",
+    "makes": "做",
+    "many": "很多",
+    "mashed": "搗成泥的（mashed potatoes 馬鈴薯泥）",
+    "most": "大部分",
+    "move": "移動",
+    "nice": "好的；友善的",
+    "nobody": "沒有人",
+    "november": "十一月",
+    "one": "一；一個",
+    "oven": "烤箱",
+    "pie": "派",
+    "play": "玩；下（棋）",
+    "potatoes": "馬鈴薯",
+    "pumpkin": "南瓜",
+    "put": "放",
+    "recipe": "食譜",
+    "said": "說（say 的過去式）",
+    "sandwiches": "三明治（複數）",
+    "sauce": "醬",
+    "say": "說",
+    "says": "說",
+    "schools": "學校（複數）",
+    "soup": "湯",
+    "starts": "開始",
+    "states": "州；國家（United States 美國）",
+    "stuffing": "（火雞的）填料",
+    "table": "桌子",
+    "taiwan": "台灣",
+    "takes": "需要（多少時間）",
+    "thanksgiving": "感恩節",
+    "thing": "事情；東西",
+    "thursday": "星期四",
+    "together": "一起",
+    "tradition": "傳統",
+    "travel": "旅行；出遠門",
+    "turkey": "火雞",
+    "tv": "電視",
+    "two": "二",
+    "united": "聯合的（United States 美國）",
+    "until": "直到",
+    "video": "video games 電玩",
+    "watch": "看",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "whole": "整個",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"grateful\" mean?",
+     "options": [
+      "無聊的",
+      "感激的",
+      "生氣的",
+      "緊張的"
+     ],
+     "answer": 1,
+     "explain": "grateful = 感激的。每個人說一件感謝的事。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "dessert",
+      "deserve",
+      "desire",
+      "dresser"
+     ],
+     "answer": 0,
+     "explain": "dessert 是「甜點」，注意不要跟 desert（沙漠）搞混。",
+     "speak": "dessert"
+    },
+    {
+     "type": "reading",
+     "prompt": "When is Thanksgiving?",
+     "options": [
+      "On the last Friday of October",
+      "On the first Monday of December",
+      "On a different day every year in summer",
+      "On the fourth Thursday of November"
+     ],
+     "answer": 3,
+     "explain": "It always falls on the fourth Thursday of November。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Maya's family's tradition before they eat?",
+     "options": [
+      "Everyone helps cook the turkey.",
+      "Everyone sings a song.",
+      "Everyone says one thing they are grateful for.",
+      "Everyone watches football."
+     ],
+     "answer": 2,
+     "explain": "Everyone at the table says one thing they are grateful for。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My dad gets up early to put a huge turkey in the oven, because it takes ____ to cook.",
+     "options": [
+      "years",
+      "hours",
+      "seconds",
+      "weeks"
+     ],
+     "answer": 1,
+     "explain": "火雞要烤好幾個「小時」，所以爸爸要早起。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why are airports and highways extremely busy that week?",
+     "options": [
+      "Many families travel to be together.",
+      "Schools have field trips.",
+      "People go to the beach.",
+      "Turkeys are sold at airports."
+     ],
+     "answer": 0,
+     "explain": "Many families travel a long way to be together。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Nobody is allowed to change the recipe.\" What is a \"recipe\"?",
+     "options": [
+      "A kind of pie",
+      "A family photo",
+      "A holiday card",
+      "Instructions for making a food"
+     ],
+     "answer": 3,
+     "explain": "recipe = 食譜，告訴你怎麼做菜的步驟。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this post mainly about?",
+     "options": [
+      "Why Maya doesn't like holidays",
+      "Traveling by plane in the US",
+      "How Maya's family celebrates Thanksgiving",
+      "How to cook a turkey"
+     ],
+     "answer": 2,
+     "explain": "整篇介紹感恩節的食物、傳統和 Maya 家的過法。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "My First Job: Babysitting",
+   "zhTitle": "我的第一份工作：當保母",
+   "topic": "打工",
+   "words": [
+    {
+     "en": "earn",
+     "pos": "v.",
+     "ipa": "/ɝːn/",
+     "zh": "賺（錢）；贏得",
+     "exEn": "She earns money by walking dogs.",
+     "exZh": "她靠遛狗賺錢。",
+     "forms": "earn – earned"
+    },
+    {
+     "en": "emergency",
+     "pos": "n.",
+     "ipa": "/ɪˈmɝːdʒənsi/",
+     "zh": "緊急情況",
+     "exEn": "Call 911 in an emergency.",
+     "exZh": "緊急時打 911。"
+    },
+    {
+     "en": "responsibility",
+     "pos": "n.",
+     "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+     "zh": "責任",
+     "exEn": "Feeding the cat is my responsibility.",
+     "exZh": "餵貓是我的責任。",
+     "forms": "形容詞 responsible 負責的"
+    },
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/",
+     "zh": "拒絕",
+     "exEn": "He refused to share his toys.",
+     "exZh": "他不肯分享他的玩具。",
+     "forms": "refuse to + V；refuse – refused"
+    },
+    {
+     "en": "panic",
+     "pos": "v.",
+     "ipa": "/ˈpænɪk/",
+     "zh": "驚慌；恐慌",
+     "exEn": "Don't panic. Just take a deep breath.",
+     "exZh": "別慌，先深呼吸。",
+     "forms": "panic – panicked"
+    },
+    {
+     "en": "patience",
+     "pos": "n.",
+     "ipa": "/ˈpeɪʃəns/",
+     "zh": "耐心",
+     "exEn": "Teaching kids takes a lot of patience.",
+     "exZh": "教小孩需要很多耐心。",
+     "forms": "形容詞 patient 有耐心的"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A babysitter takes care of children while their parents go out for a few hours.",
+     "zh": "保母就是在父母出門幾個小時的時候照顧小孩。",
+     "breakdown": [
+      [
+       "take care of",
+       "照顧"
+      ],
+      [
+       "while + 子句",
+       "當…的時候"
+      ],
+      [
+       "go out",
+       "出門"
+      ]
+     ]
+    },
+    {
+     "en": "I learned basic first aid, what to do in an emergency, and how to keep little kids safe.",
+     "zh": "我學了基本的急救、緊急狀況時該怎麼做，還有怎麼讓小小孩保持安全。",
+     "breakdown": [
+      [
+       "first aid",
+       "急救"
+      ],
+      [
+       "what to do / how to + V",
+       "該做什麼／怎麼做"
+      ],
+      [
+       "keep + 人 + 形容詞",
+       "讓某人保持…"
+      ]
+     ]
+    },
+    {
+     "en": "Babysitting has also taught me patience, which my parents say is the most valuable thing I've earned.",
+     "zh": "當保母也教會我耐心，我爸媽說這是我賺到最有價值的東西。",
+     "breakdown": [
+      [
+       "has taught me patience",
+       "教會了我耐心（現在完成式）"
+      ],
+      [
+       ", which ...",
+       "而那個（補充說明前面的 patience）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Many American teenagers earn their own money, and one of the most common jobs for younger teens is babysitting. A babysitter takes care of children while their parents go out for a few hours. Other popular jobs include walking dogs, cutting grass, and tutoring. Older teens often work at stores or restaurants.",
+     "zh": "很多美國青少年會自己賺錢，而對年紀比較小的青少年來說，最常見的工作之一就是當保母。保母就是在父母出門幾個小時的時候照顧小孩。其他受歡迎的工作還有遛狗、割草和當家教。年紀大一點的青少年常常在商店或餐廳打工。"
+    },
+    {
+     "en": "I started babysitting last year for the Parkers, a family who lives three houses down from us. They have two kids: Ellie, who is six, and Jack, who is four. Before my first job, I took a babysitting class at our community center. I learned basic first aid, what to do in an emergency, and how to keep little kids safe.",
+     "zh": "我去年開始幫 Parker 家當保母，他們家就在我們家往下數第三間。他們有兩個小孩：六歲的 Ellie 和四歲的 Jack。第一次上工之前，我在社區活動中心上了一堂保母課。我學了基本的急救、緊急狀況時該怎麼做，還有怎麼讓小小孩保持安全。"
+    },
+    {
+     "en": "Babysitting sounds easy, but it's a real responsibility. On my first night, Jack refused to eat his dinner, and Ellie cried because she missed her mom. I didn't panic. I turned dinner into a game and read them three picture books. By eight o'clock, both kids were asleep, and I felt like a hero. When their parents came home, Ellie told them I was the best babysitter ever.",
+     "zh": "當保母聽起來很簡單，但它是真正的責任。第一個晚上，Jack 不肯吃晚餐，Ellie 因為想媽媽而哭了。我沒有慌。我把晚餐變成一個遊戲，還念了三本繪本給他們聽。到了八點，兩個小孩都睡著了，我覺得自己像個英雄。他們爸媽回到家時，Ellie 跟他們說我是史上最棒的保母。"
+    },
+    {
+     "en": "Babysitters are usually paid by the hour, and I'm saving most of my money for a car. Babysitting has also taught me patience, which my parents say is the most valuable thing I've earned. Do teenagers in Taiwan have part-time jobs, or do most of you focus on school?",
+     "zh": "保母通常是按小時計酬，我把大部分的錢存起來要買車。當保母也教會我耐心，我爸媽說這是我賺到最有價值的東西。台灣的青少年會打工嗎？還是你們大部分都專心念書？"
+    }
+   ],
+   "gloss": {
+    "aid": "幫助（first aid 急救）",
+    "american": "美國的",
+    "asleep": "睡著的",
+    "babysitter": "保母",
+    "babysitters": "保母（複數）",
+    "babysitting": "當保母",
+    "basic": "基本的",
+    "because": "因為",
+    "before": "在…之前",
+    "best": "最好的",
+    "books": "書",
+    "both": "兩個都",
+    "came": "來（過去式）",
+    "car": "車",
+    "care": "照顧（take care of）",
+    "center": "中心（community center 社區活動中心）",
+    "children": "小孩（child 的複數）",
+    "class": "課程",
+    "common": "常見的",
+    "community": "社區",
+    "cried": "哭了",
+    "cutting": "剪；割",
+    "dinner": "晚餐",
+    "dogs": "狗（複數）",
+    "down": "往下（three houses down 往下數第三間）",
+    "earn": "賺（錢）",
+    "earned": "賺",
+    "easy": "簡單的",
+    "eat": "吃",
+    "eight": "八",
+    "emergency": "緊急情況",
+    "ever": "曾經",
+    "family": "家庭（host family 寄宿家庭）",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "first": "第一",
+    "focus": "專心；專注",
+    "four": "四",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "go out 出門",
+    "grass": "草；草坪",
+    "has": "有",
+    "have": "有",
+    "hero": "英雄",
+    "home": "家",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "houses": "房子（複數）",
+    "include": "包括；接納",
+    "job": "工作",
+    "jobs": "工作（複數）",
+    "keep": "一直（keep + V-ing）；保留",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "learned": "學會了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lives": "住",
+    "many": "很多",
+    "missed": "想念（過去式）",
+    "mom": "媽媽",
+    "money": "錢",
+    "most": "大部分",
+    "night": "晚上",
+    "o'clock": "點鐘",
+    "often": "常常",
+    "older": "更年長的",
+    "one": "一；一個",
+    "other": "其他的",
+    "own": "自己的",
+    "paid": "付錢（過去式）",
+    "panic": "驚慌；恐慌",
+    "parents": "父母",
+    "part": "部分；一段",
+    "patience": "耐心",
+    "picture": "picture books 繪本",
+    "popular": "受歡迎的",
+    "read": "讀",
+    "real": "真的",
+    "refused": "拒絕（過去式）",
+    "responsibility": "責任",
+    "restaurants": "餐廳（複數）",
+    "safe": "安全的；保住的",
+    "saving": "存錢",
+    "say": "說",
+    "school": "學校",
+    "six": "六",
+    "sounds": "聽起來",
+    "started": "開始",
+    "stores": "商店（複數）",
+    "taiwan": "台灣",
+    "takes": "takes care of 照顧",
+    "taught": "教了（teach 的過去式）",
+    "teenagers": "青少年（複數）",
+    "teens": "青少年（複數）",
+    "thing": "事情；東西",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "上（課）（take 的過去式）",
+    "turned": "轉；變成",
+    "tutoring": "當家教",
+    "two": "二",
+    "usually": "通常",
+    "valuable": "有價值的",
+    "walking": "走路",
+    "while": "而；當…的時候",
+    "work": "工作；作品",
+    "year": "年",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"patience\" mean?",
+     "options": [
+      "耐心",
+      "勇氣",
+      "責任",
+      "零用錢"
+     ],
+     "answer": 0,
+     "explain": "patience = 耐心。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "energy",
+      "emerald",
+      "agency",
+      "emergency"
+     ],
+     "answer": 3,
+     "explain": "emergency 是「緊急情況」。",
+     "speak": "emergency"
+    },
+    {
+     "type": "reading",
+     "prompt": "How old are Ellie and Jack?",
+     "options": [
+      "Eight and six",
+      "Six and eight",
+      "Six and four",
+      "Four and two"
+     ],
+     "answer": 2,
+     "explain": "Ellie, who is six, and Jack, who is four。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Maya do before her first babysitting job?",
+     "options": [
+      "She walked the Parkers' dog.",
+      "She took a babysitting class at the community center.",
+      "She worked at a restaurant.",
+      "She bought a car."
+     ],
+     "answer": 1,
+     "explain": "I took a babysitting class at our community center。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On my first night, Jack ____ to eat his dinner.",
+     "options": [
+      "refused",
+      "earned",
+      "panicked",
+      "learned"
+     ],
+     "answer": 0,
+     "explain": "Jack 不肯吃晚餐，填 refused（拒絕）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Maya feel like a hero?",
+     "options": [
+      "She saved a kid from a fire.",
+      "She earned a lot of money.",
+      "She cooked a big dinner.",
+      "She solved the problems, and both kids fell asleep."
+     ],
+     "answer": 3,
+     "explain": "她沒有慌，把問題處理好，八點兩個小孩都睡了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Babysitting sounds easy, but it's a real responsibility.\" What does \"responsibility\" mean here?",
+     "options": [
+      "A kind of game for kids",
+      "A job that pays a lot",
+      "Something important that you must take care of",
+      "Something boring that you can skip"
+     ],
+     "answer": 2,
+     "explain": "照顧別人的小孩是你必須負起的「責任」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this post?",
+     "options": [
+      "It is easy to buy a car.",
+      "Babysitting is a common teen job, and it taught Maya a lot.",
+      "Maya wants to be a teacher.",
+      "Kids never eat their dinner."
+     ],
+     "answer": 1,
+     "explain": "整篇介紹美國青少年打工，以及 Maya 當保母學到的事。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Learning to Drive at Sixteen",
+   "zhTitle": "十六歲學開車",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "freedom",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəm/",
+     "zh": "自由",
+     "exEn": "Summer vacation gives me freedom.",
+     "exZh": "暑假給了我自由。",
+     "forms": "free（形）→ freedom（名）"
+    },
+    {
+     "en": "convenient",
+     "pos": "adj.",
+     "ipa": "/kənˈviːniənt/",
+     "zh": "方便的",
+     "exEn": "The MRT is very convenient in Taipei.",
+     "exZh": "台北的捷運很方便。"
+    },
+    {
+     "en": "depend on",
+     "pos": "phr.",
+     "ipa": "/dɪˈpɛnd ɑːn/",
+     "zh": "依靠；依賴",
+     "exEn": "Little kids depend on their parents.",
+     "exZh": "小小孩依靠他們的父母。"
+    },
+    {
+     "en": "apply",
+     "pos": "v.",
+     "ipa": "/əˈplaɪ/",
+     "zh": "申請",
+     "exEn": "She applied for a summer job.",
+     "exZh": "她申請了一份暑期工作。",
+     "forms": "apply for + 名詞；apply – applied"
+    },
+    {
+     "en": "passenger",
+     "pos": "n.",
+     "ipa": "/ˈpæsəndʒɚ/",
+     "zh": "乘客",
+     "exEn": "The bus has room for forty passengers.",
+     "exZh": "這輛巴士可以坐四十位乘客。"
+    },
+    {
+     "en": "grip",
+     "pos": "v.",
+     "ipa": "/ɡrɪp/",
+     "zh": "緊握；抓緊",
+     "exEn": "Grip the rope with both hands.",
+     "exZh": "用雙手抓緊繩子。",
+     "forms": "grip – gripped"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "In a lot of towns, buses and trains are not very convenient, so if you can't drive, you have to depend on your parents for every ride.",
+     "zh": "在很多城鎮，公車和火車都不太方便，所以如果你不會開車，每一趟都得靠爸媽載。",
+     "breakdown": [
+      [
+       "not very convenient",
+       "不太方便"
+      ],
+      [
+       "depend on someone for ...",
+       "靠某人提供…"
+      ]
+     ]
+    },
+    {
+     "en": "In California, where I live, you can apply for one at fifteen and a half.",
+     "zh": "在我住的加州，十五歲半就可以申請。",
+     "breakdown": [
+      [
+       ", where I live,",
+       "我住的地方（補充說明 California）"
+      ],
+      [
+       "apply for",
+       "申請"
+      ],
+      [
+       "at fifteen and a half",
+       "在十五歲半時"
+      ]
+     ]
+    },
+    {
+     "en": "I notice things on the road that I never noticed as a passenger.",
+     "zh": "我會注意到路上很多以前當乘客時從來沒注意過的事。",
+     "breakdown": [
+      [
+       "things ... that I never noticed",
+       "我從沒注意過的事（關係子句）"
+      ],
+      [
+       "as a passenger",
+       "當乘客的時候"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For many American teenagers, a driver's license means freedom. In a lot of towns, buses and trains are not very convenient, so if you can't drive, you have to depend on your parents for every ride. That's why so many teens can't wait to start driving.",
+     "zh": "對很多美國青少年來說，有駕照就代表自由。在很多城鎮，公車和火車都不太方便，所以如果你不會開車，每一趟都得靠爸媽載。這就是為什麼那麼多青少年都等不及要開始開車。"
+    },
+    {
+     "en": "The rules are different in each state, but the first step is usually a learner's permit. In California, where I live, you can apply for one at fifteen and a half. You have to pass a written test about traffic rules and road signs. I studied the driver's handbook for weeks and passed on my first try, which made me really proud.",
+     "zh": "每一州的規定都不一樣，不過第一步通常是「學習駕照」。在我住的加州，十五歲半就可以申請。你必須通過一場關於交通規則和道路標誌的筆試。我讀了好幾個星期的駕駛手冊，第一次就考過了，這讓我非常驕傲。"
+    },
+    {
+     "en": "However, a permit doesn't mean you can drive alone. A licensed adult must always sit in the passenger seat next to you. You also need many hours of practice before you can take the real driving test. My dad is my teacher, and he grips the door handle every time I turn left. Last week, I parked perfectly, and he actually clapped.",
+     "zh": "不過，有學習駕照不代表你可以自己開車。副駕駛座上一定要坐一位有駕照的大人。在參加真正的路考之前，你還需要很多小時的練習。我爸是我的老師，每次我左轉，他都緊緊抓著車門把手。上星期我停車停得超完美，他居然拍手了。"
+    },
+    {
+     "en": "Learning to drive has made me more careful. I notice things on the road that I never noticed as a passenger. I also finally understand why my parents always tell me to put my phone away in the car. I've heard that in Taiwan, people have to be eighteen to get a driver's license for a car. Would you want to start driving at sixteen?",
+     "zh": "學開車讓我變得更小心。我會注意到路上很多以前當乘客時從來沒注意過的事。我也終於明白，為什麼我爸媽總是叫我在車上把手機收起來。我聽說在台灣，要滿十八歲才能考汽車駕照。你會想在十六歲就開始開車嗎？"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "adult": "成人；大人",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "american": "美國的",
+    "apply": "申請",
+    "away": "put away 收起來",
+    "before": "在…之前",
+    "buses": "公車（複數）",
+    "california": "加州",
+    "car": "車",
+    "careful": "小心的",
+    "clapped": "鼓掌（過去式）",
+    "convenient": "方便的",
+    "dad": "爸爸",
+    "depend": "依賴；取決於",
+    "different": "不一樣的",
+    "door": "門",
+    "drive": "開車；車程",
+    "driver's": "駕駛的（driver's license 駕照）",
+    "driving": "開車",
+    "each": "每一個",
+    "eighteen": "十八",
+    "every": "每一個",
+    "fifteen": "十五",
+    "finally": "最後",
+    "first": "第一",
+    "freedom": "自由",
+    "get": "得到",
+    "grips": "緊握；抓緊",
+    "half": "一半",
+    "handbook": "手冊",
+    "handle": "把手",
+    "has": "有",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "last": "最後的",
+    "learner's": "學習者的（learner's permit 學習駕照）",
+    "learning": "正在學",
+    "left": "左邊",
+    "license": "執照；駕照",
+    "licensed": "有執照的",
+    "live": "居住",
+    "lot": "很多（a lot of）",
+    "made": "做（過去式）",
+    "many": "很多",
+    "mean": "意思是；代表",
+    "means": "意思是",
+    "more": "更多",
+    "must": "必須",
+    "need": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "notice": "注意到",
+    "noticed": "注意到",
+    "one": "一；一個",
+    "parents": "父母",
+    "parked": "停車（過去式）",
+    "pass": "通過（考試）",
+    "passed": "通過（考試）（過去式）",
+    "passenger": "乘客",
+    "people": "人們",
+    "perfectly": "完美地",
+    "permit": "許可證",
+    "phone": "手機",
+    "practice": "練習",
+    "proud": "以…為榮",
+    "put": "放",
+    "real": "真的",
+    "really": "真的",
+    "ride": "搭便車；一趟車",
+    "road": "道路",
+    "rules": "規則",
+    "seat": "座位",
+    "signs": "標語；標誌",
+    "sit": "坐",
+    "sixteen": "十六",
+    "start": "開始",
+    "state": "州",
+    "step": "一步；舞步",
+    "studied": "學習（過去式）",
+    "taiwan": "台灣",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "teacher": "老師",
+    "teenagers": "青少年（複數）",
+    "teens": "青少年（複數）",
+    "tell": "說；告訴",
+    "test": "考試；測試",
+    "things": "事情",
+    "time": "時間；次",
+    "towns": "城鎮（複數）",
+    "traffic": "交通",
+    "trains": "火車（複數）",
+    "try": "試",
+    "turn": "轉彎",
+    "understand": "懂",
+    "usually": "通常",
+    "wait": "等",
+    "want": "想要",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "written": "書面的（written test 筆試）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"convenient\" mean?",
+     "options": [
+      "危險的",
+      "便宜的",
+      "安靜的",
+      "方便的"
+     ],
+     "answer": 3,
+     "explain": "convenient = 方便的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "passage",
+      "passing",
+      "passenger",
+      "messenger"
+     ],
+     "answer": 2,
+     "explain": "passenger 是「乘客」。",
+     "speak": "passenger"
+    },
+    {
+     "type": "reading",
+     "prompt": "At what age can teens in California apply for a learner's permit?",
+     "options": [
+      "Eighteen",
+      "Fifteen and a half",
+      "Fourteen",
+      "Sixteen and a half"
+     ],
+     "answer": 1,
+     "explain": "you can apply for one at fifteen and a half。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What must you have when you drive with a learner's permit?",
+     "options": [
+      "A licensed adult in the passenger seat",
+      "A friend in the back seat",
+      "A teacher from school",
+      "A police officer"
+     ],
+     "answer": 0,
+     "explain": "A licensed adult must always sit in the passenger seat next to you。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My dad is my teacher, and he ____ the door handle every time I turn left.",
+     "options": [
+      "applies",
+      "passes",
+      "parks",
+      "grips"
+     ],
+     "answer": 3,
+     "explain": "爸爸緊張地「抓緊」門把，填 grips。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Maya's dad grip the door handle when she turns left?",
+     "options": [
+      "He wants to get out of the car.",
+      "He is cold.",
+      "He feels nervous about her driving.",
+      "The door is broken."
+     ],
+     "answer": 2,
+     "explain": "新手開車，爸爸會緊張，所以抓緊門把。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"A driver's license means freedom.\" What does \"freedom\" mean here?",
+     "options": [
+      "Breaking the traffic rules",
+      "Being able to go places by yourself",
+      "Not having any homework",
+      "Getting a free car"
+     ],
+     "answer": 1,
+     "explain": "有駕照就不用靠爸媽載，可以自己去想去的地方。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this post mainly about?",
+     "options": [
+      "How American teens start learning to drive",
+      "Why cars are expensive",
+      "The history of California",
+      "How to pass a math test"
+     ],
+     "answer": 0,
+     "explain": "整篇介紹學習駕照、筆試和練習開車的過程。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Sign My Yearbook!",
+   "zhTitle": "幫我簽紀念冊！",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "staff",
+     "pos": "n.",
+     "ipa": "/stæf/",
+     "zh": "工作人員（全體）",
+     "exEn": "The hotel staff were very friendly.",
+     "exZh": "飯店的工作人員都很友善。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdɛdlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the essay is Friday.",
+     "exZh": "作文的截止期限是星期五。",
+     "forms": "meet a deadline 趕上期限"
+    },
+    {
+     "en": "stressful",
+     "pos": "adj.",
+     "ipa": "/ˈstrɛsfəl/",
+     "zh": "壓力大的",
+     "exEn": "Moving to a new city is stressful.",
+     "exZh": "搬到新城市壓力很大。",
+     "forms": "stress（名）→ stressful（形）"
+    },
+    {
+     "en": "rewarding",
+     "pos": "adj.",
+     "ipa": "/rɪˈwɔːrdɪŋ/",
+     "zh": "值得的；有收穫的",
+     "exEn": "Helping others is rewarding.",
+     "exZh": "幫助別人很有意義。",
+     "forms": "reward（名）獎勵"
+    },
+    {
+     "en": "barely",
+     "pos": "adv.",
+     "ipa": "/ˈbɛrli/",
+     "zh": "幾乎不；勉強",
+     "exEn": "I barely slept last night.",
+     "exZh": "我昨晚幾乎沒睡。"
+    },
+    {
+     "en": "inspire",
+     "pos": "v.",
+     "ipa": "/ɪnˈspaɪɚ/",
+     "zh": "激勵；啟發",
+     "exEn": "Her story inspired me to try harder.",
+     "exZh": "她的故事激勵我更努力。",
+     "forms": "inspire someone to + V；inspire – inspired"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "What surprises many people is that students make the yearbook themselves.",
+     "zh": "很多人驚訝的是，紀念冊是學生自己做的。",
+     "breakdown": [
+      [
+       "What surprises many people",
+       "讓很多人驚訝的是（名詞子句當主詞）"
+      ],
+      [
+       "themselves",
+       "他們自己（強調）"
+      ]
+     ]
+    },
+    {
+     "en": "My friend Daniel is on the staff, and he says it's the most stressful but rewarding class he has ever taken.",
+     "zh": "我朋友 Daniel 就在編輯組，他說這是他上過壓力最大、但也最有收穫的一門課。",
+     "breakdown": [
+      [
+       "be on the staff",
+       "是工作團隊的一員"
+      ],
+      [
+       "the most ... he has ever taken",
+       "他上過最…的（最高級＋現在完成式）"
+      ]
+     ]
+    },
+    {
+     "en": "When I look through them, I can see how much I have changed since ninth grade.",
+     "zh": "翻看它們的時候，我看得出自己從九年級到現在改變了多少。",
+     "breakdown": [
+      [
+       "look through",
+       "翻閱"
+      ],
+      [
+       "how much I have changed",
+       "我改變了多少"
+      ],
+      [
+       "since ninth grade",
+       "從九年級以來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "At the end of every school year, something special arrives: the yearbook. A yearbook is a thick book full of photos from the whole year. It has a picture of every student and teacher, plus pages about sports, clubs, concerts, and events like Spirit Week. At many schools, students order their copies months ahead.",
+     "zh": "每個學年快結束時，會有一樣特別的東西送來：畢業紀念冊（yearbook）。紀念冊是一本厚厚的書，裡面都是這一整年的照片。每個學生和老師都有一張照片，還有介紹運動、社團、音樂會，以及精神週這類活動的頁面。在很多學校，學生幾個月前就要訂購。"
+    },
+    {
+     "en": "What surprises many people is that students make the yearbook themselves. At my school, yearbook is a class that you can choose to take. The students on the yearbook staff take photos at games, interview people, and design every page, and they work hard to meet their deadlines. My friend Daniel is on the staff, and he says it's the most stressful but rewarding class he has ever taken.",
+     "zh": "很多人驚訝的是，紀念冊是學生自己做的。在我的學校，紀念冊是一門可以選修的課。紀念冊編輯組的學生會去比賽現場拍照、採訪別人、設計每一頁，還要拚命趕上截止期限。我朋友 Daniel 就在編輯組，他說這是他上過壓力最大、但也最有收穫的一門課。"
+    },
+    {
+     "en": "The best tradition comes in the last days of school. Everyone passes their yearbooks around and asks friends to sign them. People write short messages on the empty pages at the back, like \"Stay awesome!\" or \"Have a great summer!\" This year, a girl from my math class, whom I barely knew, wrote that my dance at the club fair inspired her to join the K-pop Dance Club.",
+     "zh": "最棒的傳統在學期的最後幾天。大家把紀念冊傳來傳去，請朋友幫忙簽名。大家會在後面的空白頁寫短短的留言，像是「永遠保持超讚！」或是「祝你暑假愉快！」今年，一個我幾乎不認識的數學課女生寫說，我在社團博覽會上的舞蹈啟發了她，讓她加入了 K-pop 舞蹈社。"
+    },
+    {
+     "en": "I keep all my yearbooks on a shelf in my room. When I look through them, I can see how much I have changed since ninth grade. Thanks for reading my blog this year! What would you write in a friend's yearbook?",
+     "zh": "我把所有的紀念冊都放在房間的架子上。翻看它們的時候，我看得出自己從九年級到現在改變了多少。謝謝你們這一年來看我的部落格！你會在朋友的紀念冊上寫什麼呢？"
+    }
+   ],
+   "gloss": {
+    "ahead": "提前；事先",
+    "all": "全部",
+    "around": "在…周圍；到處",
+    "arrives": "到達",
+    "asks": "問",
+    "awesome": "超讚的",
+    "back": "後面",
+    "barely": "幾乎不",
+    "best": "最好的",
+    "blog": "部落格",
+    "book": "書",
+    "changed": "改變（過去式）",
+    "choose": "選擇",
+    "class": "班級",
+    "club": "社團",
+    "clubs": "社團（複數）",
+    "comes": "來",
+    "concerts": "音樂會（複數）",
+    "copies": "本；份（複數）",
+    "dance": "舞蹈；跳舞",
+    "days": "天（複數）",
+    "deadlines": "截止期限（複數）",
+    "design": "設計",
+    "empty": "空的",
+    "end": "結尾",
+    "events": "活動（複數）",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "fair": "博覽會；園遊會",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "full": "滿的",
+    "games": "遊戲",
+    "girl": "女孩",
+    "grade": "年級",
+    "great": "很棒的",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "inspired": "啟發；激勵（過去式）",
+    "interview": "訪談；面試",
+    "join": "參加",
+    "k": "K（K-pop 韓國流行音樂）",
+    "keep": "一直（keep + V-ing）；保留",
+    "knew": "知道；會（know 的過去式）",
+    "last": "最後的",
+    "like": "喜歡；像",
+    "look": "look through 翻閱",
+    "make": "做；製作",
+    "many": "很多",
+    "math": "數學",
+    "meet": "趕上（meet deadlines 趕上期限）",
+    "messages": "訊息",
+    "months": "月（複數）",
+    "most": "大部分",
+    "much": "很多",
+    "ninth": "第九的",
+    "order": "訂購",
+    "page": "頁",
+    "pages": "頁（複數）",
+    "passes": "傳遞",
+    "people": "人們",
+    "photos": "照片",
+    "picture": "照片；圖片",
+    "plus": "加上；還有",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "reading": "閱讀",
+    "rewarding": "有回報的",
+    "room": "房間",
+    "says": "說",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "see": "看見",
+    "shelf": "架子",
+    "short": "短的",
+    "sign": "簽名",
+    "since": "自從",
+    "something": "某個東西",
+    "special": "特別的",
+    "spirit": "精神；氣氛",
+    "sports": "運動",
+    "staff": "工作人員；編輯組",
+    "stay": "住；待",
+    "stressful": "壓力大的",
+    "student": "學生",
+    "students": "學生們",
+    "summer": "夏天；暑假",
+    "surprises": "使驚訝",
+    "take": "修（課）",
+    "taken": "修過（課）",
+    "teacher": "老師",
+    "thanks": "謝謝",
+    "themselves": "他們自己",
+    "thick": "厚的",
+    "through": "穿過",
+    "tradition": "傳統",
+    "week": "星期",
+    "whole": "整個",
+    "whom": "（受格）那個人",
+    "work": "工作；作品",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "yearbook": "畢業紀念冊",
+    "yearbooks": "畢業紀念冊（複數）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"deadline\" mean?",
+     "options": [
+      "畢業典禮",
+      "考試成績",
+      "截止期限",
+      "學期"
+     ],
+     "answer": 2,
+     "explain": "deadline = 截止期限。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "early",
+      "barely",
+      "bravely",
+      "barley"
+     ],
+     "answer": 1,
+     "explain": "barely 是「幾乎不」。",
+     "speak": "barely"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who makes the yearbook at Maya's school?",
+     "options": [
+      "Students on the yearbook staff",
+      "The principal",
+      "A company in another state",
+      "Parents"
+     ],
+     "answer": 0,
+     "explain": "students make the yearbook themselves，修這門課的學生做。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do people write in yearbooks?",
+     "options": [
+      "Their homework answers",
+      "Their phone bills",
+      "Their test scores",
+      "Short messages like \"Have a great summer!\""
+     ],
+     "answer": 3,
+     "explain": "People write short messages ... like \"Stay awesome!\" or \"Have a great summer!\""
+    },
+    {
+     "type": "cloze",
+     "prompt": "Everyone passes their yearbooks around and asks friends to ____ them.",
+     "options": [
+      "read",
+      "design",
+      "sign",
+      "sell"
+     ],
+     "answer": 2,
+     "explain": "請朋友在紀念冊上「簽名」，填 sign。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Maya probably happy about the message from the girl in her math class?",
+     "options": [
+      "The girl was on the yearbook staff.",
+      "Her dance helped someone try something new.",
+      "The girl was her best friend.",
+      "The girl wanted to borrow money."
+     ],
+     "answer": 1,
+     "explain": "一個不太熟的人說被她的舞蹈啟發，讓她很感動。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"A girl ... whom I barely knew.\" What does \"barely knew\" mean?",
+     "options": [
+      "Almost didn't know",
+      "Knew very well",
+      "Met every day",
+      "Didn't like"
+     ],
+     "answer": 0,
+     "explain": "barely = 幾乎不，barely knew = 幾乎不認識。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this post?",
+     "options": [
+      "Maya wants to work for a newspaper.",
+      "Math class is Maya's favorite class.",
+      "Yearbooks are too expensive.",
+      "Yearbooks are a special end-of-year tradition in American schools."
+     ],
+     "answer": 3,
+     "explain": "整篇介紹畢業紀念冊怎麼做、怎麼簽，以及它的意義。"
+    }
+   ]
+  }
+ ]
+}

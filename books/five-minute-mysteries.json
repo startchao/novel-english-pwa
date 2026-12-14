@@ -1,0 +1,3174 @@
+{
+ "id": "five-minute-mysteries",
+ "kind": "shorts",
+ "level": 3,
+ "title": "Five-Minute Mysteries",
+ "titleZh": "五分鐘推理",
+ "author": "原創短文",
+ "levelNote": "L3・國二到國三・每篇約 220–250 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#5b4b8a",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "國二生 Nora 和 Ben 是鄰居，也是校園裡的小偵探。少一塊的蛋糕、半夜多出來的一手棋、變慢的 K-pop 舞曲、拿反的地圖——十個五分鐘就能讀完的日常小謎團，線索都藏在文章裡，你能比他們先破案嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Missing Slice",
+   "zhTitle": "少了一塊的蛋糕",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "flavor",
+     "pos": "n.",
+     "ipa": "/ˈfleɪvɚ/",
+     "zh": "口味；味道",
+     "exEn": "My favorite ice cream flavor is mango.",
+     "exZh": "我最喜歡的冰淇淋口味是芒果。"
+    },
+    {
+     "en": "gasp",
+     "pos": "v.",
+     "ipa": "/ɡæsp/",
+     "zh": "倒抽一口氣",
+     "exEn": "We gasped when the lights went out.",
+     "exZh": "燈一熄，我們都倒抽了一口氣。",
+     "forms": "gasped"
+    },
+    {
+     "en": "guilty",
+     "pos": "adj.",
+     "ipa": "/ˈɡɪlti/",
+     "zh": "心虛的；內疚的",
+     "exEn": "I felt guilty after I ate my sister's cookie.",
+     "exZh": "吃了妹妹的餅乾後，我覺得很內疚。"
+    },
+    {
+     "en": "edge",
+     "pos": "n.",
+     "ipa": "/ɛdʒ/",
+     "zh": "邊緣；邊",
+     "exEn": "Don't put your cup near the edge of the table.",
+     "exZh": "別把杯子放在桌子邊緣。",
+     "forms": "edges"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "He admitted that he forgot his homework.",
+     "exZh": "他承認自己忘了帶功課。",
+     "forms": "admitted"
+    },
+    {
+     "en": "supposed to",
+     "pos": "phr.",
+     "ipa": "/səˈpoʊst tu/",
+     "zh": "應該；本來要",
+     "exEn": "We were supposed to meet at six.",
+     "exZh": "我們本來應該六點見面。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Lucky wagged his tail and looked guilty, but dogs always look guilty.",
+     "zh": "Lucky 搖著尾巴，一臉心虛，不過狗本來就總是一臉心虛。",
+     "breakdown": [
+      [
+       "wagged his tail",
+       "搖尾巴"
+      ],
+      [
+       "looked guilty",
+       "看起來心虛"
+      ],
+      [
+       "dogs always look guilty",
+       "狗總是看起來很心虛"
+      ]
+     ]
+    },
+    {
+     "en": "The missing piece had been cut with a knife, and the edges were perfectly straight.",
+     "zh": "不見的那一塊是用刀切的，切口非常整齊。",
+     "breakdown": [
+      [
+       "had been cut",
+       "已經被切下（過去完成被動）"
+      ],
+      [
+       "with a knife",
+       "用刀"
+      ],
+      [
+       "perfectly straight",
+       "非常直"
+      ]
+     ]
+    },
+    {
+     "en": "The flavor was supposed to be a secret, but Grandpa knew it, and that was the clue that solved the case.",
+     "zh": "口味應該是個祕密，爺爺卻知道了，這就是破案的線索。",
+     "breakdown": [
+      [
+       "was supposed to be",
+       "本來應該是"
+      ],
+      [
+       "the clue that solved the case",
+       "解開案子的線索"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Nora and Ben have lived next door to each other since they were five, and they have solved many small mysteries together. On Saturday, Nora was invited to Ben's house for his grandpa's seventieth birthday. Ben's mom had hidden the cake in a white box on the top shelf of the fridge. \"The flavor is a surprise,\" she told everyone.",
+     "zh": "Nora 和 Ben 從五歲起就是隔壁鄰居，兩人一起解開過不少小謎團。星期六，Nora 受邀到 Ben 家，參加他爺爺的七十歲生日。Ben 的媽媽把蛋糕藏在一個白色盒子裡，放在冰箱最上層。她跟大家說：「口味是個驚喜喔。」"
+    },
+    {
+     "en": "An hour before dinner, she opened the box and gasped. One slice was already gone. Ben's cousin Sam, who was six, shook his head so hard that his hat fell off. Uncle Ray pointed at the dog. \"Lucky was in the kitchen all afternoon,\" he said. Lucky wagged his tail and looked guilty, but dogs always look guilty.",
+     "zh": "晚餐前一小時，她打開盒子，倒抽了一口氣——有一塊蛋糕已經不見了。Ben 六歲的表弟 Sam 拚命搖頭，搖到帽子都掉了。舅舅 Ray 指著狗說：「Lucky 整個下午都待在廚房。」Lucky 搖著尾巴，一臉心虛的樣子，不過狗本來就總是一臉心虛。"
+    },
+    {
+     "en": "Nora studied the cake. The missing piece had been cut with a knife, and the edges were perfectly straight. The knife itself was washed and back in the drawer. \"Lucky can't use a knife,\" she said. \"And Sam can't reach the top shelf.\" Just then Grandpa walked in, smiling. \"Is it time for that lemon cake yet?\" he asked. \"I've been thinking about it all day.\"",
+     "zh": "Nora 仔細看了看蛋糕。不見的那一塊是用刀切的，切口非常整齊。那把刀還被洗乾淨、放回了抽屜。「Lucky 不會用刀，」她說，「Sam 也搆不到冰箱最上層。」就在這時，爺爺笑咪咪地走進來，問：「可以吃那個檸檬蛋糕了嗎？我想了一整天了。」"
+    },
+    {
+     "en": "Nora and Ben looked at each other. \"Grandpa,\" Ben said slowly, \"nobody told you it was lemon.\" The room went quiet, and then Grandpa laughed until his face turned red. He admitted that he had taken one small taste \"to make sure it was safe.\" The flavor was supposed to be a secret, but Grandpa knew it, and that was the clue that solved the case.",
+     "zh": "Nora 和 Ben 互看了一眼。「爺爺，」Ben 慢慢地說，「沒有人告訴過你是檸檬口味啊。」房間突然安靜下來，接著爺爺大笑，笑到整張臉都紅了。他承認自己偷嚐了一小口，「只是確認一下安不安全」。口味應該是個祕密，爺爺卻知道了，這就是破案的線索。"
+    }
+   ],
+   "gloss": {
+    "admitted": "承認",
+    "afternoon": "下午",
+    "all": "全部",
+    "already": "已經",
+    "always": "總是；永遠",
+    "asked": "問；請求",
+    "back": "回到原處",
+    "before": "在…之前",
+    "birthday": "生日",
+    "box": "盒子",
+    "cake": "蛋糕",
+    "case": "案子",
+    "clue": "線索",
+    "cousin": "表（堂）兄弟姊妹",
+    "cut": "切",
+    "day": "天",
+    "dinner": "晚餐",
+    "dog": "狗",
+    "dogs": "狗（複數）",
+    "door": "門",
+    "drawer": "抽屜",
+    "each": "各自（each other 彼此）",
+    "edges": "邊緣（複數）；切口",
+    "everyone": "每個人",
+    "face": "臉",
+    "fell": "掉下來（fall 的過去式）",
+    "five": "五",
+    "flavor": "味道；風味",
+    "fridge": "冰箱",
+    "gasped": "倒抽一口氣（過去式）",
+    "gone": "不見了",
+    "grandpa": "爺爺",
+    "guilty": "心虛的",
+    "hard": "用力地",
+    "hat": "帽子",
+    "have": "有",
+    "head": "頭",
+    "hidden": "藏（hide 的過去分詞）",
+    "hour": "小時",
+    "house": "房子",
+    "invited": "邀請（過去分詞）",
+    "itself": "本身",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "knife": "刀子",
+    "laughed": "笑了",
+    "lemon": "檸檬",
+    "lived": "住",
+    "look": "看起來",
+    "looked": "看了",
+    "lucky": "幸運的",
+    "make": "做；製作",
+    "many": "很多",
+    "missing": "不見的",
+    "mom": "媽媽",
+    "mysteries": "謎團（複數）",
+    "next": "旁邊（next door 隔壁）",
+    "nobody": "沒有人",
+    "one": "一；一個",
+    "opened": "打開了",
+    "other": "另一個（each other 彼此）",
+    "perfectly": "完美地",
+    "piece": "一塊",
+    "pointed": "指（過去式）",
+    "quiet": "安靜的",
+    "reach": "搆到",
+    "red": "紅色的",
+    "room": "房間",
+    "safe": "安全的；保住的",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "secret": "祕密",
+    "seventieth": "第七十的",
+    "shelf": "架子",
+    "shook": "搖（頭，shake 的過去式）",
+    "since": "自從",
+    "six": "六",
+    "slice": "一片；一塊",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiling": "微笑",
+    "solved": "解決（過去式）",
+    "straight": "正的；直的",
+    "studied": "仔細看（過去式）",
+    "supposed": "應該（be supposed to）",
+    "sure": "確定的",
+    "surprise": "驚喜；意外",
+    "tail": "尾巴",
+    "taken": "拿；吃（take 的過去分詞）",
+    "taste": "嚐",
+    "thinking": "想；思考",
+    "time": "時候",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "top": "上面；頂端",
+    "turned": "變得",
+    "uncle": "叔叔；伯伯；舅舅",
+    "until": "直到",
+    "use": "使用",
+    "wagged": "搖（尾巴，過去式）",
+    "walked": "走",
+    "washed": "洗",
+    "went": "變得（go 的過去式）",
+    "white": "白色的",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"admit\" mean?",
+     "options": [
+      "邀請",
+      "承認",
+      "藏起來",
+      "抱怨"
+     ],
+     "answer": 1,
+     "explain": "admit = 承認。爺爺 admitted（承認）自己偷嚐了蛋糕。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "guitar",
+      "gently",
+      "guilty",
+      "quietly"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 guilty（心虛的；內疚的）。",
+     "speak": "guilty"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The flavor was supposed to be a ____, but Grandpa knew it.",
+     "options": [
+      "shelf",
+      "slice",
+      "drawer",
+      "secret"
+     ],
+     "answer": 3,
+     "explain": "口味本來是祕密（secret），爺爺卻知道。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Ben's mom keep the cake?",
+     "options": [
+      "On the top shelf of the fridge",
+      "In the kitchen drawer",
+      "Under the dinner table",
+      "In Grandpa's room"
+     ],
+     "answer": 0,
+     "explain": "文中說蛋糕放在 the top shelf of the fridge（冰箱最上層）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Nora say that Lucky didn't take the slice?",
+     "options": [
+      "Lucky was outside all day.",
+      "A dog can't use a knife.",
+      "Lucky doesn't like cake.",
+      "Sam was holding Lucky."
+     ],
+     "answer": 1,
+     "explain": "那塊蛋糕是用刀切的，Nora 說 Lucky can't use a knife。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Nora and Ben know that Grandpa took the slice?",
+     "options": [
+      "He had cake on his face.",
+      "He was holding the knife.",
+      "He knew the cake was lemon, but nobody had told him.",
+      "Sam saw him in the kitchen."
+     ],
+     "answer": 2,
+     "explain": "口味是祕密，沒人告訴過爺爺，他卻說出 lemon cake，表示他已經看過、嚐過了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the story mainly about?",
+     "options": [
+      "How to bake a lemon cake",
+      "A dog that learns to use a knife",
+      "Planning a surprise party for a friend",
+      "Finding out who ate a slice of birthday cake"
+     ],
+     "answer": 3,
+     "explain": "故事在找出是誰偷吃了生日蛋糕。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Where Is Peanut?",
+   "zhTitle": "花生跑去哪了？",
+   "topic": "動物",
+   "words": [
+    {
+     "en": "escape",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/",
+     "zh": "逃走；逃脫",
+     "exEn": "The bird escaped when I opened the window.",
+     "exZh": "我一開窗，鳥就飛走了。",
+     "forms": "escaped"
+    },
+    {
+     "en": "loose",
+     "pos": "adj.",
+     "ipa": "/lus/",
+     "zh": "鬆的；鬆脫的",
+     "exEn": "One of my teeth is loose.",
+     "exZh": "我有一顆牙齒在搖。"
+    },
+    {
+     "en": "fault",
+     "pos": "n.",
+     "ipa": "/fɔlt/",
+     "zh": "過錯；責任",
+     "exEn": "It's my fault that we missed the bus.",
+     "exZh": "我們錯過公車是我的錯。"
+    },
+    {
+     "en": "gently",
+     "pos": "adv.",
+     "ipa": "/ˈdʒɛntli/",
+     "zh": "輕輕地；溫柔地",
+     "exEn": "She gently picked up the baby rabbit.",
+     "exZh": "她輕輕抱起那隻小兔子。"
+    },
+    {
+     "en": "cheek",
+     "pos": "n.",
+     "ipa": "/tʃik/",
+     "zh": "臉頰",
+     "exEn": "His cheeks turned pink in the cold wind.",
+     "exZh": "他的臉頰在冷風中變成粉紅色。",
+     "forms": "cheeks"
+    },
+    {
+     "en": "trail",
+     "pos": "n.",
+     "ipa": "/treɪl/",
+     "zh": "一路留下的痕跡；小路",
+     "exEn": "The dog followed a trail of cookie crumbs.",
+     "exZh": "狗循著一路的餅乾屑走。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The door swung open again by itself.",
+     "zh": "門竟然自己又盪開了。",
+     "breakdown": [
+      [
+       "swung open",
+       "盪開"
+      ],
+      [
+       "by itself",
+       "自己；自動地"
+      ]
+     ]
+    },
+    {
+     "en": "That explained how Peanut got out, but not where he went.",
+     "zh": "這說明了 Peanut 是怎麼跑出來的，卻沒說明牠跑去哪裡。",
+     "breakdown": [
+      [
+       "That explained how...",
+       "那解釋了……如何"
+      ],
+      [
+       "got out",
+       "跑出來"
+      ],
+      [
+       "but not where he went",
+       "但沒解釋牠去了哪裡"
+      ]
+     ]
+    },
+    {
+     "en": "The trail of shells had been the best clue, because a hungry hamster always leaves something behind.",
+     "zh": "那一路的瓜子殼是最好的線索，因為肚子餓的倉鼠總會留下一些痕跡。",
+     "breakdown": [
+      [
+       "the trail of shells",
+       "一路的殼"
+      ],
+      [
+       "leaves something behind",
+       "留下東西"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Class 8-3 at Hillside Junior High, Nora and Ben's class, takes care of a small brown hamster named Peanut. On Monday morning, the students found his cage empty and the little door wide open. \"Peanut has escaped!\" someone shouted, and soon everyone was looking under desks and behind backpacks.",
+     "zh": "Hillside 國中八年三班，也就是 Nora 和 Ben 的班，負責照顧一隻叫 Peanut（花生）的棕色小倉鼠。星期一早上，同學們發現牠的籠子空空的，小門大開。有人大喊：「Peanut 逃走了！」很快大家就在桌子底下、書包後面到處找。"
+    },
+    {
+     "en": "Kevin, who had fed Peanut on Friday, looked worried. \"I'm sure I closed the door,\" he said. Ben pushed the door shut and then tapped the cage gently. The door swung open again by itself. \"The lock is loose,\" he said. \"It isn't your fault, Kevin. Peanut could have pushed it open with his nose.\"",
+     "zh": "星期五負責餵 Peanut 的 Kevin 一臉擔心。「我確定我有把門關好，」他說。Ben 把小門推上，再輕輕敲了敲籠子，門竟然自己又盪開了。「這個鎖鬆掉了，」他說，「Kevin，這不是你的錯。Peanut 用鼻子就能把門推開。」"
+    },
+    {
+     "en": "That explained how Peanut got out, but not where he went. Near the cupboard, Nora found the bag of sunflower seeds that the class kept for Peanut. It had a small hole near the bottom. A few empty shells lay on the floor beside it, and then a few more, farther away. The shells made a line across the room that ended at Ms. Lin's desk. Its bottom drawer was open about three centimeters.",
+     "zh": "這說明了 Peanut 是怎麼跑出來的，卻沒說明牠跑去哪裡。Nora 在櫃子旁邊，找到全班替 Peanut 準備的那袋葵花子。袋子靠近底部的地方有個小洞。旁邊的地板上有幾個空殼，再遠一點又有幾個。這些殼在教室裡排成一條線，一路通到林老師的桌子。她桌子最下面的抽屜開了大約三公分。"
+    },
+    {
+     "en": "Ben carefully pulled the drawer open. Inside, on a soft pile of tissues, Peanut was sleeping with his cheeks full of seeds. Hamsters carry food in their cheeks, and Peanut had clearly enjoyed a weekend of free snacks before he found a warm bed. Ms. Lin laughed and promised to buy a new lock. The trail of shells had been the best clue, because a hungry hamster always leaves something behind.",
+     "zh": "Ben 小心地把抽屜拉開。裡面有一堆軟軟的面紙，Peanut 正睡在上面，兩頰塞滿了瓜子。倉鼠會把食物裝在臉頰裡，Peanut 顯然享受了一整個週末的免費點心，才找到一張溫暖的床。林老師笑了出來，答應會買一個新鎖。那一路的瓜子殼是最好的線索，因為肚子餓的倉鼠總會留下一些痕跡。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "again": "再一次",
+    "always": "總是；永遠",
+    "away": "離開；遠離",
+    "backpacks": "背包（複數）",
+    "bag": "書包；袋子",
+    "because": "因為",
+    "bed": "床",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "beside": "在…旁邊",
+    "best": "最好的",
+    "bottom": "底部",
+    "brown": "棕色的",
+    "buy": "買",
+    "cage": "籠子",
+    "care": "照顧（take care of）",
+    "carefully": "小心地",
+    "carry": "裝著；攜帶",
+    "centimeters": "公分（複數）",
+    "cheeks": "臉頰",
+    "class": "班級",
+    "clearly": "顯然",
+    "closed": "閉上；關上",
+    "clue": "線索",
+    "cupboard": "櫃子",
+    "desk": "書桌",
+    "desks": "書桌",
+    "door": "門",
+    "drawer": "抽屜",
+    "empty": "空的",
+    "ended": "結束",
+    "enjoyed": "享受（過去式）",
+    "escaped": "逃走（過去式）",
+    "everyone": "每個人",
+    "explained": "解釋",
+    "farther": "更遠地",
+    "fault": "錯；過失",
+    "fed": "餵（feed 的過去式）",
+    "few": "一些；少數",
+    "floor": "地板",
+    "food": "食物",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "full": "滿的",
+    "gently": "輕輕地",
+    "got": "出去（get out，過去式）",
+    "hamster": "倉鼠",
+    "hamsters": "倉鼠（複數）",
+    "has": "有",
+    "have": "有",
+    "high": "高的（high school 高中）",
+    "hole": "洞",
+    "hungry": "餓的",
+    "inside": "在裡面",
+    "itself": "本身",
+    "junior": "（高中）三年級生",
+    "kept": "保存；持續（keep 的過去式）",
+    "laughed": "笑了",
+    "lay": "放著；躺著（lie 的過去式）",
+    "leaves": "留下",
+    "line": "一條線",
+    "little": "一點；小的",
+    "lock": "鎖",
+    "looked": "看了",
+    "looking": "看",
+    "loose": "鬆的",
+    "made": "做（過去式）",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "ms": "女士（稱呼）",
+    "named": "名叫",
+    "near": "近的",
+    "new": "新的",
+    "nose": "鼻子",
+    "open": "打開",
+    "peanut": "花生",
+    "pile": "一堆",
+    "promised": "答應（過去式）",
+    "pulled": "拉（過去式）",
+    "pushed": "推",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "seeds": "種子；瓜子",
+    "shells": "殼（複數）",
+    "shouted": "大喊",
+    "shut": "關上的",
+    "sleeping": "睡覺",
+    "small": "小的",
+    "snacks": "零食",
+    "soft": "柔軟的",
+    "someone": "某人",
+    "something": "某個東西",
+    "soon": "很快",
+    "students": "學生們",
+    "sunflower": "向日葵（sunflower seeds 葵花子）",
+    "sure": "確定的",
+    "swung": "擺盪（swing 的過去式）",
+    "takes": "照顧（take care of）",
+    "tapped": "輕敲（過去式）",
+    "three": "三",
+    "tissues": "面紙（複數）",
+    "trail": "一路的痕跡",
+    "under": "在…下面",
+    "warm": "溫暖的",
+    "weekend": "週末",
+    "went": "去（go 的過去式）",
+    "wide": "大大地（wide open 大開）",
+    "worried": "擔心的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"loose\" mean?",
+     "options": [
+      "空的",
+      "餓的",
+      "鬆的",
+      "軟的"
+     ],
+     "answer": 2,
+     "explain": "loose = 鬆的。籠子的鎖鬆了，門才會自己打開。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "escalator",
+      "expected",
+      "excited",
+      "escaped"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 escaped（逃走了）。",
+     "speak": "escaped"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Ben pushed the door shut and then tapped the cage ____.",
+     "options": [
+      "gently",
+      "angrily",
+      "loudly",
+      "quickly"
+     ],
+     "answer": 0,
+     "explain": "Ben 輕輕地（gently）敲籠子，測試門會不會自己開。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who fed Peanut on Friday?",
+     "options": [
+      "Ben",
+      "Kevin",
+      "Nora",
+      "Ms. Lin"
+     ],
+     "answer": 1,
+     "explain": "文中說 Kevin, who had fed Peanut on Friday。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Hamsters carry food in their cheeks. What does \"carry\" mean here?",
+     "options": [
+      "To throw something away",
+      "To cook something",
+      "To hold and take something with you",
+      "To share something"
+     ],
+     "answer": 2,
+     "explain": "carry 是「帶著、裝著」，倉鼠會把食物裝在頰囊裡帶著走。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ben say that it wasn't Kevin's fault?",
+     "options": [
+      "Kevin was absent on Friday.",
+      "Ms. Lin opened the cage.",
+      "Nora left the door open.",
+      "The lock was loose, so the door could open by itself."
+     ],
+     "answer": 3,
+     "explain": "Ben 發現鎖鬆了，門會自己盪開，所以不是 Kevin 沒關好。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the story?",
+     "options": [
+      "Nora and Ben follow clues to find the class hamster.",
+      "The class buys a new hamster.",
+      "Kevin forgets to feed Peanut.",
+      "Ms. Lin teaches the class about seeds."
+     ],
+     "answer": 0,
+     "explain": "故事是 Nora 和 Ben 循著線索找到跑掉的班級倉鼠。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Book Behind the Dictionary",
+   "zhTitle": "字典後面的書",
+   "topic": "閱讀",
+   "words": [
+    {
+     "en": "popular",
+     "pos": "adj.",
+     "ipa": "/ˈpɑpjəlɚ/",
+     "zh": "受歡迎的；熱門的",
+     "exEn": "This game is popular with students.",
+     "exZh": "這款遊戲很受學生歡迎。"
+    },
+    {
+     "en": "according to",
+     "pos": "phr.",
+     "ipa": "/əˈkɔrdɪŋ tu/",
+     "zh": "根據",
+     "exEn": "According to the news, it will rain tomorrow.",
+     "exZh": "根據新聞，明天會下雨。"
+    },
+    {
+     "en": "librarian",
+     "pos": "n.",
+     "ipa": "/laɪˈbrɛriən/",
+     "zh": "圖書館員",
+     "exEn": "The librarian helped me find a book about sharks.",
+     "exZh": "圖書館員幫我找到一本關於鯊魚的書。"
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "ipa": "/ˈbɑroʊ/",
+     "zh": "借（入）",
+     "exEn": "Can I borrow your pencil?",
+     "exZh": "我可以借你的鉛筆嗎？"
+    },
+    {
+     "en": "chapter",
+     "pos": "n.",
+     "ipa": "/ˈtʃæptɚ/",
+     "zh": "（書的）章",
+     "exEn": "I read two chapters before bed.",
+     "exZh": "我睡前讀了兩章。",
+     "forms": "chapters"
+    },
+    {
+     "en": "firm",
+     "pos": "adj.",
+     "ipa": "/fɝm/",
+     "zh": "堅定的；嚴格的",
+     "exEn": "My dad is kind, but he is firm about bedtime.",
+     "exZh": "我爸很親切，但對睡覺時間很堅持。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "According to the computer, the book had been returned on Monday, yet it was not on the shelf.",
+     "zh": "根據電腦紀錄，這本書星期一就還回來了，可是書架上卻找不到。",
+     "breakdown": [
+      [
+       "According to the computer",
+       "根據電腦"
+      ],
+      [
+       "had been returned",
+       "已經被歸還"
+      ],
+      [
+       "yet",
+       "然而；卻"
+      ]
+     ]
+    },
+    {
+     "en": "Since she couldn't check the book out, she had been reading a few chapters a day and hiding it so nobody else could take it.",
+     "zh": "因為她不能把書借出去，所以她每天讀幾章，然後把書藏起來，這樣別人就拿不走。",
+     "breakdown": [
+      [
+       "Since",
+       "因為"
+      ],
+      [
+       "check the book out",
+       "把書借出"
+      ],
+      [
+       "a few chapters a day",
+       "一天幾章"
+      ],
+      [
+       "so nobody else could take it",
+       "這樣別人就拿不走"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The most popular book in the Hillside library this month was an adventure novel called The Seventh Lantern, and more than twenty students were waiting for it. According to the computer, the book had been returned on Monday, yet it was not on the shelf. Mrs. Gray, the librarian, had searched everywhere. \"Books don't walk away by themselves,\" she sighed.",
+     "zh": "這個月 Hillside 圖書館最熱門的書，是一本叫《第七盞燈籠》的冒險小說，有二十多個學生在等著借。根據電腦紀錄，這本書星期一就還回來了，可是書架上卻找不到。圖書館員 Gray 太太到處都找過了。「書總不會自己走掉吧，」她嘆了口氣。"
+    },
+    {
+     "en": "Nora and Ben watched the library at lunch and noticed two things. First, Mia from Class 8-1 had come in every day that week, although she usually played basketball at lunch. Second, she always sat at the table beside the dictionary shelf, and when she left, one big dictionary stuck out a little farther than the others. Ben also remembered what Mia had said in the hallway last week: \"I can't borrow anything until I find those two library books I lost.\"",
+     "zh": "Nora 和 Ben 午餐時間在圖書館觀察，注意到兩件事。第一，八年一班的 Mia 那一週每天都來，雖然她午餐時間通常都在打籃球。第二，她總是坐在字典架旁邊那張桌子，而她離開後，總有一本大字典比其他的稍微凸出來一點。Ben 也想起上週 Mia 在走廊上說過的話：「在我找到那兩本弄丟的圖書館的書之前，我什麼都不能借。」"
+    },
+    {
+     "en": "After Mia left, Nora pulled out the dictionary. Behind it was The Seventh Lantern, with a bookmark on page 143.",
+     "zh": "Mia 離開後，Nora 把那本字典抽出來。字典後面正是《第七盞燈籠》，第 143 頁還夾著書籤。"
+    },
+    {
+     "en": "Mia turned red when they asked her about it. Since she couldn't check the book out, she had been reading a few chapters a day and hiding it so nobody else could take it. \"I just wanted to know the ending!\" she said. Mrs. Gray was kind but firm. She asked Mia to return the book, and then she helped her find the lost books, which turned up in Mia's locker. A new lunch habit, a dictionary that stuck out, and a sentence in the hallway had all pointed to one person.",
+     "zh": "他們問起這件事時，Mia 的臉都紅了。因為她不能把書借出去，所以她每天讀幾章，然後把書藏起來，這樣別人就拿不走。「我只是想知道結局嘛！」她說。Gray 太太很親切，但態度堅定。她請 Mia 把書還回去，接著幫她找那兩本弄丟的書——後來在 Mia 的置物櫃裡找到了。新的午餐習慣、凸出來的字典，還有走廊上的那句話，全都指向同一個人。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "adventure": "冒險",
+    "after": "在…之後",
+    "all": "全部",
+    "although": "雖然",
+    "always": "總是；永遠",
+    "anything": "任何事物",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "basketball": "籃球",
+    "behind": "在…後面",
+    "beside": "在…旁邊",
+    "big": "大的",
+    "book": "書",
+    "bookmark": "書籤",
+    "books": "書",
+    "borrow": "借（入）",
+    "called": "叫做；名為",
+    "chapters": "章（複數）",
+    "check": "借出（check out）",
+    "class": "班級",
+    "come": "來",
+    "computer": "電腦",
+    "couldn't": "不能（could not）",
+    "day": "天",
+    "dictionary": "字典",
+    "else": "其他",
+    "ending": "結局",
+    "every": "每一個",
+    "everywhere": "到處",
+    "farther": "更遠地",
+    "few": "一些；少數",
+    "find": "找到",
+    "firm": "堅定的；嚴格的",
+    "first": "第一",
+    "gray": "灰色的",
+    "habit": "習慣",
+    "hallway": "走廊",
+    "helped": "幫忙",
+    "hiding": "躲藏",
+    "kind": "親切的",
+    "know": "認識；知道",
+    "last": "上一個（last week 上週）",
+    "left": "離開（leave 的過去式）",
+    "librarian": "圖書館員",
+    "library": "圖書館",
+    "little": "一點；小的",
+    "locker": "置物櫃",
+    "lost": "遺失（lose 的過去式）",
+    "lunch": "午餐",
+    "monday": "星期一",
+    "month": "月",
+    "more": "更多",
+    "most": "大部分",
+    "mrs": "太太；女士（Mrs.）",
+    "new": "新的",
+    "nobody": "沒有人",
+    "noticed": "注意到",
+    "novel": "小說",
+    "one": "一；一個",
+    "others": "其他人",
+    "page": "頁",
+    "person": "人",
+    "played": "打（球）",
+    "pointed": "指（過去式）",
+    "popular": "受歡迎的",
+    "pulled": "拉（pull out 抽出來）",
+    "reading": "閱讀",
+    "red": "紅色的",
+    "remembered": "想起；記得",
+    "return": "歸還",
+    "returned": "歸還了",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "searched": "搜尋（過去式）",
+    "second": "第二；一秒",
+    "sentence": "句子",
+    "seventh": "第七",
+    "shelf": "架子",
+    "sighed": "嘆氣（過去式）",
+    "since": "自從",
+    "stuck": "凸出（stick out 的過去式）",
+    "students": "學生們",
+    "table": "桌子",
+    "take": "拿走",
+    "themselves": "他們自己",
+    "things": "事情",
+    "turned": "變得；出現（turn up）",
+    "twenty": "二十",
+    "two": "二",
+    "until": "直到",
+    "usually": "通常",
+    "waiting": "等待",
+    "walk": "走",
+    "wanted": "想要（過去式）",
+    "watched": "看著",
+    "week": "星期",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"borrow\" mean?",
+     "options": [
+      "歸還",
+      "搜尋",
+      "藏起來",
+      "借（入）"
+     ],
+     "answer": 3,
+     "explain": "borrow = 借（入）。Mia 因為有書沒還，所以不能 borrow。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "librarian",
+      "library",
+      "literature",
+      "liberty"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 librarian（圖書館員）。",
+     "speak": "librarian"
+    },
+    {
+     "type": "cloze",
+     "prompt": "____ to the computer, the book had been returned on Monday.",
+     "options": [
+      "Because",
+      "According",
+      "Although",
+      "Since"
+     ],
+     "answer": 1,
+     "explain": "According to 是「根據」：根據電腦紀錄，書已經還了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Mia usually do at lunch?",
+     "options": [
+      "She read in the library.",
+      "She helped Mrs. Gray.",
+      "She played basketball.",
+      "She ate in the classroom."
+     ],
+     "answer": 2,
+     "explain": "文中說 she usually played basketball at lunch。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where was The Seventh Lantern?",
+     "options": [
+      "In Mia's locker",
+      "On a cart",
+      "Under a table",
+      "Behind a big dictionary"
+     ],
+     "answer": 3,
+     "explain": "Nora 把字典抽出來，後面就是那本書。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mia hide the book instead of checking it out?",
+     "options": [
+      "She couldn't borrow books until she found the two she had lost.",
+      "She didn't have a library card.",
+      "She wanted to sell it.",
+      "She was angry at Mrs. Gray."
+     ],
+     "answer": 0,
+     "explain": "Mia 說過她找到弄丟的兩本書之前什麼都不能借，所以只好在圖書館讀、再藏起來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the story mainly about?",
+     "options": [
+      "Mrs. Gray buys new dictionaries",
+      "How three clues led to the student who was hiding a popular book",
+      "Mia wins a basketball game",
+      "How to write an adventure novel"
+     ],
+     "answer": 1,
+     "explain": "故事是三個線索指向把熱門書藏起來的學生。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Trophy That Went Outside",
+   "zhTitle": "跑到外面的獎盃",
+   "topic": "西洋棋",
+   "words": [
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtʊrnəmənt/",
+     "zh": "錦標賽；比賽",
+     "exEn": "Our school holds a chess tournament every spring.",
+     "exZh": "我們學校每年春天都會舉辦西洋棋比賽。"
+    },
+    {
+     "en": "trophy",
+     "pos": "n.",
+     "ipa": "/ˈtroʊfi/",
+     "zh": "獎盃",
+     "exEn": "The team lifted the trophy over their heads.",
+     "exZh": "隊員們把獎盃高舉過頭。"
+    },
+    {
+     "en": "ceremony",
+     "pos": "n.",
+     "ipa": "/ˈsɛrəˌmoʊni/",
+     "zh": "典禮；儀式",
+     "exEn": "The graduation ceremony starts at ten.",
+     "exZh": "畢業典禮十點開始。"
+    },
+    {
+     "en": "suspect",
+     "pos": "v.",
+     "ipa": "/səˈspɛkt/",
+     "zh": "懷疑",
+     "exEn": "I suspect that my brother ate my chips.",
+     "exZh": "我懷疑是我弟吃了我的洋芋片。",
+     "forms": "suspected"
+    },
+    {
+     "en": "visible",
+     "pos": "adj.",
+     "ipa": "/ˈvɪzəbəl/",
+     "zh": "看得見的",
+     "exEn": "The mountain is visible on a clear day.",
+     "exZh": "天氣晴朗時看得到那座山。"
+    },
+    {
+     "en": "complain",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/",
+     "zh": "抱怨",
+     "exEn": "She always complains about the cold.",
+     "exZh": "她總是抱怨天氣冷。",
+     "forms": "complaining"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "In the corner of the picture, the trophy was clearly visible, and the photo was taken at 3:15.",
+     "zh": "照片角落清楚看得到那座獎盃，而照片是三點十五分拍的。",
+     "breakdown": [
+      [
+       "clearly visible",
+       "清楚可見"
+      ],
+      [
+       "was taken at 3:15",
+       "在三點十五分被拍下"
+      ]
+     ]
+    },
+    {
+     "en": "She hadn't even noticed that her lens cap was missing.",
+     "zh": "她甚至沒發現自己的鏡頭蓋不見了。",
+     "breakdown": [
+      [
+       "hadn't even noticed",
+       "甚至沒注意到（過去完成式）"
+      ],
+      [
+       "lens cap",
+       "鏡頭蓋"
+      ],
+      [
+       "was missing",
+       "不見了"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The Hillside Chess Tournament ended at three o'clock on Saturday afternoon. Ben finished third, which made him proud, and a quiet seventh grader named Daniel won first place. The gold trophy stood on a table near the door, waiting for the prize ceremony at four. But at a quarter to four, the table was empty.",
+     "zh": "Hillside 西洋棋比賽在星期六下午三點結束。Ben 拿到第三名，讓他很得意；一個叫 Daniel 的安靜七年級生拿下冠軍。金色獎盃立在門邊的桌上，等著四點的頒獎典禮。可是到了三點四十五分，桌上卻空了。"
+    },
+    {
+     "en": "Everyone suspected Victor, an eighth grader who had lost to Daniel in the final round and walked out angrily. Ben wasn't so sure. He showed Nora a photo of the scoreboard that he had taken on his phone. In the corner of the picture, the trophy was clearly visible, and the photo was taken at 3:15. \"Victor left at three,\" Ben said. \"I saw him go.\"",
+     "zh": "大家都懷疑是 Victor。他是八年級生，在最後一輪輸給 Daniel，氣沖沖地走了出去。Ben 卻不這麼確定。他給 Nora 看一張他用手機拍的比分板照片。照片角落清楚看得到那座獎盃，而照片是三點十五分拍的。「Victor 三點就走了，」Ben 說，「我親眼看到他離開。」"
+    },
+    {
+     "en": "Nora looked at the table again. Next to the spot where the trophy had been, there was a small black lens cap, the kind that covers the front of a camera. She remembered Amy from the school newspaper complaining earlier. \"The light in this room is terrible,\" Amy had said. \"My photos all look gray.\"",
+     "zh": "Nora 又看了看那張桌子。在原本放獎盃的位置旁邊，有一個小小的黑色鏡頭蓋，就是蓋在相機前面的那種。她想起校刊社的 Amy 稍早抱怨過：「這個房間的光線糟透了，我拍的照片全都灰灰的。」"
+    },
+    {
+     "en": "Nora and Ben hurried outside. There was Amy in the courtyard, kneeling beside the fountain and taking photos of the shining trophy in the afternoon sun. \"I was going to bring it right back!\" she said. She hadn't even noticed that her lens cap was missing. The trophy was back in time for the ceremony, and Victor got an apology the next day. The time on the photo and the lens cap had told the real story.",
+     "zh": "Nora 和 Ben 趕緊跑到外面。Amy 果然在中庭，跪在噴水池旁邊，正在午後陽光下拍那座閃閃發亮的獎盃。「我本來馬上就要拿回去的！」她說。她甚至沒發現自己的鏡頭蓋不見了。獎盃及時回到典禮上，Victor 也在隔天得到了一句道歉。照片上的時間和那個鏡頭蓋，說出了真正的經過。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "angrily": "生氣地",
+    "apology": "道歉",
+    "back": "回來；回原處",
+    "beside": "在…旁邊",
+    "black": "黑色的",
+    "bring": "帶來",
+    "camera": "鏡頭；相機",
+    "cap": "蓋子（lens cap 鏡頭蓋）",
+    "ceremony": "典禮",
+    "chess": "西洋棋",
+    "clearly": "顯然",
+    "complaining": "抱怨",
+    "corner": "角落",
+    "courtyard": "中庭",
+    "covers": "蓋住；摀住",
+    "day": "天",
+    "door": "門",
+    "earlier": "稍早",
+    "eighth": "第八的",
+    "empty": "空的",
+    "ended": "結束",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "final": "最後的",
+    "finished": "完成了",
+    "first": "第一",
+    "fountain": "噴水池",
+    "four": "四",
+    "front": "前面",
+    "go": "離開",
+    "going": "正要（be going to）",
+    "gold": "金色的",
+    "got": "得到（過去式）",
+    "grader": "年級生（seventh grader 七年級生）",
+    "gray": "灰色的",
+    "hadn't": "還沒有（had not）",
+    "hurried": "趕快去（過去式）",
+    "kind": "種類",
+    "kneeling": "跪著",
+    "left": "離開（leave 的過去式）",
+    "lens": "鏡頭",
+    "light": "光線",
+    "look": "看起來",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "made": "做（過去式）",
+    "missing": "不見的",
+    "named": "名叫",
+    "near": "近的",
+    "newspaper": "報紙；校刊",
+    "next": "旁邊；下一個",
+    "noticed": "注意到",
+    "o'clock": "點鐘",
+    "outside": "在…外面",
+    "phone": "手機",
+    "photo": "照片",
+    "photos": "照片",
+    "picture": "照片；圖片",
+    "place": "名次（first place 第一名）",
+    "prize": "獎",
+    "proud": "以…為榮",
+    "quarter": "十五分鐘（a quarter to four 三點四十五分）",
+    "quiet": "安靜的",
+    "real": "真的",
+    "remembered": "想起；記得",
+    "right": "馬上（right back）",
+    "room": "房間",
+    "round": "（比賽的）一輪",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "saw": "看到了（see 的過去式）",
+    "school": "學校",
+    "scoreboard": "比分板；成績表",
+    "seventh": "第七",
+    "shining": "閃閃發亮的",
+    "showed": "給…看",
+    "small": "小的",
+    "spot": "位置；地點",
+    "stood": "站（stand 的過去式）",
+    "story": "經過；事情的真相",
+    "sun": "太陽",
+    "sure": "當然好",
+    "suspected": "懷疑（過去式）",
+    "table": "桌子",
+    "taken": "拍（照，take 的過去分詞）",
+    "taking": "拍（照）",
+    "terrible": "很糟的",
+    "third": "第三",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "tournament": "比賽；錦標賽",
+    "trophy": "獎盃",
+    "visible": "看得見的",
+    "waiting": "等待",
+    "walked": "走",
+    "won": "贏了（win 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"suspect\" mean?",
+     "options": [
+      "懷疑",
+      "抱怨",
+      "承認",
+      "注意到"
+     ],
+     "answer": 0,
+     "explain": "suspect = 懷疑。大家都 suspected（懷疑）是 Victor 拿走獎盃。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "century",
+      "ceremony",
+      "celebrate",
+      "scenery"
+     ],
+     "answer": 1,
+     "explain": "聽到的是 ceremony（典禮）。",
+     "speak": "ceremony"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She remembered Amy from the school newspaper ____ earlier.",
+     "options": [
+      "suspecting",
+      "kneeling",
+      "complaining",
+      "hurrying"
+     ],
+     "answer": 2,
+     "explain": "Amy 稍早在抱怨（complaining）房間光線太差。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What time was Ben's photo taken?",
+     "options": [
+      "3:00",
+      "3:45",
+      "4:00",
+      "3:15"
+     ],
+     "answer": 3,
+     "explain": "文中說 the photo was taken at 3:15。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Nora and Ben find Amy?",
+     "options": [
+      "In the courtyard by the fountain",
+      "At the bus stop",
+      "In the newspaper room",
+      "Next to the scoreboard"
+     ],
+     "answer": 0,
+     "explain": "Amy 在中庭（courtyard），跪在噴水池（fountain）旁邊拍照。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Which clue showed that Victor did NOT take the trophy?",
+     "options": [
+      "Victor was Daniel's friend.",
+      "The trophy was in a photo taken after Victor left.",
+      "Victor had a camera.",
+      "Victor came back at four."
+     ],
+     "answer": 1,
+     "explain": "Victor 三點就離開，但三點十五分的照片裡獎盃還在，所以不是他拿的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the story mainly about?",
+     "options": [
+      "How to take good photos",
+      "Why Victor lost the final round",
+      "Solving where the missing chess trophy went",
+      "How Daniel learned chess"
+     ],
+     "answer": 2,
+     "explain": "故事在解開消失的獎盃去了哪裡。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "A Move in the Night",
+   "zhTitle": "半夜多出來的一手棋",
+   "topic": "圍棋",
+   "words": [
+    {
+     "en": "brilliant",
+     "pos": "adj.",
+     "ipa": "/ˈbrɪljənt/",
+     "zh": "絕妙的；聰明的",
+     "exEn": "That was a brilliant idea!",
+     "exZh": "那真是個絕妙的點子！"
+    },
+    {
+     "en": "janitor",
+     "pos": "n.",
+     "ipa": "/ˈdʒænɪtɚ/",
+     "zh": "工友；大樓管理員",
+     "exEn": "The janitor cleans the hallways every night.",
+     "exZh": "工友每天晚上打掃走廊。"
+    },
+    {
+     "en": "basic",
+     "pos": "adj.",
+     "ipa": "/ˈbeɪsɪk/",
+     "zh": "基本的",
+     "exEn": "I only know some basic Japanese.",
+     "exZh": "我只會一些基本的日文。"
+    },
+    {
+     "en": "conversation",
+     "pos": "n.",
+     "ipa": "/ˌkɑnvɚˈseɪʃən/",
+     "zh": "對話；談話",
+     "exEn": "We had a long conversation about our summer plans.",
+     "exZh": "我們聊了很久暑假的計畫。"
+    },
+    {
+     "en": "shyly",
+     "pos": "adv.",
+     "ipa": "/ˈʃaɪli/",
+     "zh": "害羞地",
+     "exEn": "The new student smiled shyly at us.",
+     "exZh": "新同學害羞地對我們笑。"
+    },
+    {
+     "en": "trouble",
+     "pos": "n.",
+     "ipa": "/ˈtrʌbəl/",
+     "zh": "麻煩；困境",
+     "exEn": "If you don't hurry, you'll be in trouble.",
+     "exZh": "你再不快一點就麻煩了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It was a brilliant move that saved Jason's weak group.",
+     "zh": "那是一手絕妙的棋，救活了 Jason 那塊很弱的棋。",
+     "breakdown": [
+      [
+       "a brilliant move",
+       "一手妙棋"
+      ],
+      [
+       "that saved...",
+       "救了……"
+      ],
+      [
+       "weak group",
+       "很弱的一塊棋"
+      ]
+     ]
+    },
+    {
+     "en": "When she asked if he played, he said, \"Me? I haven't touched a go stone in thirty years.\"",
+     "zh": "她問他會不會下，他說：「我？我已經三十年沒碰過圍棋子了。」",
+     "breakdown": [
+      [
+       "asked if he played",
+       "問他會不會下棋"
+      ],
+      [
+       "haven't touched",
+       "沒碰過（現在完成式）"
+      ],
+      [
+       "in thirty years",
+       "三十年來"
+      ]
+     ]
+    },
+    {
+     "en": "Someone had set down a cup there while thinking.",
+     "zh": "有人一邊思考，一邊把杯子放在那裡。",
+     "breakdown": [
+      [
+       "had set down",
+       "放下了（過去完成式）"
+      ],
+      [
+       "while thinking",
+       "一邊思考"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Nora is the strongest player in the Hillside Go Club, but her game against Jason, a ninth grader, had already lasted two weeks. They played a little every afternoon and left the board in the club room. On Friday, Nora made her move before going home, so it was Jason's turn next. She took a photo of the board, as she always did, and Mr. Ho locked the door.",
+     "zh": "Nora 是 Hillside 圍棋社最強的棋手，但她和九年級生 Jason 的這盤棋，已經下了兩個禮拜。他們每天下午下一點，然後把棋盤留在社團教室。星期五，Nora 回家前下了她的那一手，所以接下來輪到 Jason。她照例把棋盤拍了照，接著何老師把門鎖上。"
+    },
+    {
+     "en": "On Monday, Nora found a new white stone on the board. It was a brilliant move that saved Jason's weak group. But Jason had been away at a tournament all weekend. Only two people had keys to the room: Mr. Ho and Mr. Wu, the night janitor. \"Don't look at me,\" Mr. Ho laughed. \"I only know the basic rules.\"",
+     "zh": "星期一，Nora 發現棋盤上多了一顆新的白子。那是一手絕妙的棋，救活了 Jason 那塊很弱的棋。可是 Jason 整個週末都出去比賽了。只有兩個人有這間教室的鑰匙：何老師，還有夜班工友吳伯伯。「別看我，」何老師笑著說，「我只會基本規則。」"
+    },
+    {
+     "en": "Nora remembered a conversation from the week before. Mr. Wu had stood beside the board for a long time with his cup of tea. When she asked if he played, he said, \"Me? I haven't touched a go stone in thirty years.\" Now there was a brown ring on the table beside the board. Someone had set down a cup there while thinking.",
+     "zh": "Nora 想起上週的一段對話。吳伯伯當時端著一杯茶，站在棋盤旁邊看了很久。她問他會不會下，他說：「我？我已經三十年沒碰過圍棋子了。」現在，棋盤旁邊的桌上多了一圈褐色的印子。有人一邊思考，一邊把杯子放在那裡。"
+    },
+    {
+     "en": "That evening, Nora showed Mr. Wu the photo. He looked at the tea ring, then at the stone, and smiled shyly. \"I couldn't help it,\" he said. \"Your game was too interesting, and white was in trouble.\" He had been a strong player when he was young. Jason was happy to keep the move, and Mr. Wu now plays with the club every Friday.",
+     "zh": "那天傍晚，Nora 拿照片給吳伯伯看。他看了看那圈茶漬，又看了看那顆棋子，害羞地笑了。「我就是忍不住，」他說，「你們這盤棋太有意思了，白棋又有麻煩。」原來他年輕時是很厲害的棋手。Jason 很樂意保留這一手，而吳伯伯現在每個星期五都會來社團下棋。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "already": "已經",
+    "always": "總是；永遠",
+    "asked": "問；請求",
+    "away": "外出；不在",
+    "basic": "基本的",
+    "before": "在…之前",
+    "beside": "在…旁邊",
+    "board": "棋盤",
+    "brilliant": "絕妙的",
+    "brown": "棕色的",
+    "club": "社團",
+    "conversation": "對話",
+    "couldn't": "不能（could not）",
+    "cup": "杯子",
+    "door": "門",
+    "down": "向下",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "found": "找到（過去式）",
+    "friday": "星期五",
+    "game": "一盤棋",
+    "go": "去；圍棋（Go）",
+    "going": "去；進行",
+    "grader": "年級生（seventh grader 七年級生）",
+    "group": "一塊棋（相連的棋子）",
+    "happy": "開心的",
+    "haven't": "還沒有；不曾（have not）",
+    "help": "忍不住（can't help it）",
+    "home": "家",
+    "if": "是否",
+    "interesting": "有趣的",
+    "janitor": "工友",
+    "keep": "保留",
+    "keys": "鑰匙（複數）",
+    "know": "認識；知道",
+    "lasted": "持續（過去式）",
+    "laughed": "笑了",
+    "left": "留下（leave 的過去式）",
+    "little": "一點；小的",
+    "locked": "鎖上（過去式）",
+    "long": "長的；很久",
+    "look": "看",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "monday": "星期一",
+    "move": "一步棋；一手",
+    "mr": "先生（稱呼）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "ninth": "第九的",
+    "now": "現在",
+    "only": "只有",
+    "people": "人們",
+    "photo": "照片",
+    "played": "播放；玩",
+    "player": "選手；下棋的人",
+    "plays": "下（棋）",
+    "remembered": "想起；記得",
+    "ring": "一圈印子",
+    "room": "房間",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "saved": "救了（過去式）",
+    "set": "放（set down 放下）",
+    "showed": "給…看",
+    "shyly": "害羞地",
+    "smiled": "微笑",
+    "someone": "某人",
+    "stone": "石頭；（圍棋的）棋子",
+    "stood": "站（stand 的過去式）",
+    "strong": "厲害的；強的",
+    "strongest": "最強的",
+    "table": "桌子",
+    "tea": "茶",
+    "thinking": "想；思考",
+    "thirty": "三十",
+    "time": "時間；次",
+    "took": "拍（照，take 的過去式）",
+    "touched": "碰；摸（過去分詞）",
+    "tournament": "比賽；錦標賽",
+    "trouble": "麻煩；困境",
+    "turn": "輪到（某人）",
+    "two": "二",
+    "weak": "弱的",
+    "week": "星期",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "while": "而；當…的時候",
+    "white": "白色的",
+    "years": "年；歲",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"janitor\" mean?",
+     "options": [
+      "社團老師",
+      "工友；大樓管理員",
+      "棋手",
+      "警衛"
+     ],
+     "answer": 1,
+     "explain": "janitor = 工友。吳伯伯是 night janitor（夜班工友）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "brightly",
+      "building",
+      "brilliant",
+      "balance"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 brilliant（絕妙的）。",
+     "speak": "brilliant"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Don't look at me,\" Mr. Ho laughed. \"I only know the ____ rules.\"",
+     "options": [
+      "brilliant",
+      "strongest",
+      "wooden",
+      "basic"
+     ],
+     "answer": 3,
+     "explain": "何老師只會基本（basic）規則，下不出這種妙手。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why couldn't Jason have played the new move?",
+     "options": [
+      "He was away at a tournament all weekend.",
+      "He had already lost the game.",
+      "He was sick at home.",
+      "He was afraid of Mr. Wu."
+     ],
+     "answer": 0,
+     "explain": "文中說 Jason had been away at a tournament all weekend。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Nora know that the white stone was new?",
+     "options": [
+      "Mr. Ho told her.",
+      "She always took a photo of the board.",
+      "Jason sent her a message.",
+      "The stone was a different color."
+     ],
+     "answer": 1,
+     "explain": "她每次都會拍下棋盤（as she always did），比對照片就知道多了一顆。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What did Mr. Wu's words \"I haven't touched a go stone in thirty years\" tell Nora?",
+     "options": [
+      "He had never seen a go board.",
+      "He didn't like go.",
+      "He used to play go.",
+      "He was only thirty years old."
+     ],
+     "answer": 2,
+     "explain": "說「三十年沒碰過」表示他以前下過圍棋，這是重要線索。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the story?",
+     "options": [
+      "Nora loses a game to Jason.",
+      "Mr. Ho teaches the basic rules of go.",
+      "The club buys a new board.",
+      "A mystery move on a go board leads to a hidden player."
+     ],
+     "answer": 3,
+     "explain": "棋盤上神祕多出的一手棋，最後找到了一位隱藏的高手。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Missing Castle",
+   "zhTitle": "消失的城堡",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "delete",
+     "pos": "v.",
+     "ipa": "/dɪˈlit/",
+     "zh": "刪除",
+     "exEn": "I accidentally deleted my photos.",
+     "exZh": "我不小心把照片刪掉了。",
+     "forms": "deleted"
+    },
+    {
+     "en": "immediately",
+     "pos": "adv.",
+     "ipa": "/ɪˈmidiətli/",
+     "zh": "立刻",
+     "exEn": "Please call me immediately when you arrive.",
+     "exZh": "你到了請立刻打給我。"
+    },
+    {
+     "en": "charge",
+     "pos": "v.",
+     "ipa": "/tʃɑrdʒ/",
+     "zh": "充電",
+     "exEn": "I need to charge my phone before we leave.",
+     "exZh": "出門前我得先幫手機充電。",
+     "forms": "charged"
+    },
+    {
+     "en": "identical",
+     "pos": "adj.",
+     "ipa": "/aɪˈdɛntɪkəl/",
+     "zh": "完全相同的",
+     "exEn": "The twins wore identical jackets.",
+     "exZh": "那對雙胞胎穿著一模一樣的外套。"
+    },
+    {
+     "en": "install",
+     "pos": "v.",
+     "ipa": "/ɪnˈstɔl/",
+     "zh": "安裝",
+     "exEn": "You have to install the app first.",
+     "exZh": "你得先安裝這個 App。"
+    },
+    {
+     "en": "apology",
+     "pos": "n.",
+     "ipa": "/əˈpɑlədʒi/",
+     "zh": "道歉",
+     "exEn": "She wrote him a short apology.",
+     "exZh": "她寫了一段簡短的道歉給他。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Now the battery showed one hundred percent, yet there was no charger anywhere in the club room.",
+     "zh": "現在電池卻顯示百分之百，而社團教室裡根本沒有充電器。",
+     "breakdown": [
+      [
+       "showed one hundred percent",
+       "顯示百分之百"
+      ],
+      [
+       "yet",
+       "然而"
+      ],
+      [
+       "no charger anywhere",
+       "任何地方都沒有充電器"
+      ]
+     ]
+    },
+    {
+     "en": "If someone had taken them all away over the weekend and charged them, they could easily have come back to the wrong rooms.",
+     "zh": "如果有人在週末把它們全部收走、充好電，送回來時很容易就放錯教室。",
+     "breakdown": [
+      [
+       "had taken them all away",
+       "把它們全部拿走（過去完成式）"
+      ],
+      [
+       "over the weekend",
+       "在週末期間"
+      ],
+      [
+       "could easily have come back",
+       "很可能就被送回（推測過去）"
+      ]
+     ]
+    },
+    {
+     "en": "The full battery and the moved icon had proved that nothing was deleted at all.",
+     "zh": "充飽的電池和移動過的圖示，證明了根本沒有東西被刪掉。",
+     "breakdown": [
+      [
+       "the moved icon",
+       "被移動過的圖示"
+      ],
+      [
+       "had proved that...",
+       "證明了……"
+      ],
+      [
+       "not...at all / nothing...at all",
+       "完全沒有"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For three months, the Hillside Game Club had been building a huge castle in a block-building game on the club's tablet. On Monday, Ben opened the game and stared at the screen. The castle was gone. \"Somebody deleted it!\" he cried. Several members immediately looked at Andy, who had been angry last week when the club voted against his pirate ship idea.",
+     "zh": "三個月來，Hillside 遊戲社一直在社團平板上的一款方塊建造遊戲裡，蓋一座超大的城堡。星期一，Ben 打開遊戲，盯著螢幕愣住了——城堡不見了。「有人把它刪掉了！」他大喊。好幾個社員立刻看向 Andy，因為上週社團投票否決了他的海盜船提案，他氣得要命。"
+    },
+    {
+     "en": "Nora, however, was looking at the tablet itself. \"Ben, didn't you say on Friday that the battery was almost dead?\" she asked. Ben nodded. \"Fifteen percent. I forgot to charge it.\" Now the battery showed one hundred percent, yet there was no charger anywhere in the club room. Nora also noticed that the game icon was in the bottom row of the home screen. \"Wasn't it in the top row before?\" she asked.",
+     "zh": "Nora 卻在看平板本身。「Ben，你星期五不是說電池快沒電了嗎？」她問。Ben 點點頭：「剩百分之十五，我忘了充電。」現在電池卻顯示百分之百，而社團教室裡根本沒有充電器。Nora 還注意到，遊戲圖示在主畫面的最下面一排。「它以前不是在最上面一排嗎？」她問。"
+    },
+    {
+     "en": "\"This isn't our tablet,\" Ben said slowly. \"It just looks the same.\" The school's eight tablets were identical, with the same gray cases. If someone had taken them all away over the weekend and charged them, they could easily have come back to the wrong rooms.",
+     "zh": "「這不是我們的平板，」Ben 慢慢地說，「只是長得一樣而已。」學校的八台平板一模一樣，連灰色保護殼都相同。如果有人在週末把它們全部收走、充好電，送回來時很容易就放錯教室。"
+    },
+    {
+     "en": "They went to see Mr. Park, the technology teacher. He explained that he had collected every tablet on Saturday to install an update. \"I may have mixed a few up,\" he admitted. They soon found the club's tablet in the art room, with the castle perfectly safe. Andy received an apology, and the club put a name sticker on the back. The full battery and the moved icon had proved that nothing was deleted at all.",
+     "zh": "他們去找資訊老師朴老師。他說星期六他把每一台平板都收走，安裝更新。「我可能搞混了幾台，」他承認。他們很快就在美術教室找到社團的平板，城堡完好無缺。Andy 得到了道歉，社團也在平板背面貼上名字貼紙。充飽的電池和移動過的圖示，證明了根本沒有東西被刪掉。"
+    }
+   ],
+   "gloss": {
+    "admitted": "承認",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "almost": "幾乎",
+    "angry": "生氣的",
+    "anywhere": "任何地方",
+    "apology": "道歉",
+    "art": "美術（art room 美術教室）",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "back": "回來",
+    "battery": "電池",
+    "before": "在…之前",
+    "block": "方塊；積木",
+    "bottom": "底部",
+    "building": "建造；蓋",
+    "cases": "保護殼（複數）",
+    "castle": "城堡",
+    "charge": "充電",
+    "charged": "充電（過去式）",
+    "charger": "充電器",
+    "club": "社團",
+    "club's": "社團的",
+    "collected": "收集；收走",
+    "come": "來；回來",
+    "cried": "大喊（過去式）",
+    "dead": "沒電的",
+    "deleted": "刪除（過去式）",
+    "easily": "容易地",
+    "eight": "八",
+    "every": "每一個",
+    "explained": "解釋",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "forgot": "忘記了（forget 的過去式）",
+    "found": "找到（過去式）",
+    "friday": "星期五",
+    "full": "充飽的；滿的",
+    "game": "比賽；一盤棋；遊戲",
+    "gone": "不見了",
+    "gray": "灰色的",
+    "have": "有",
+    "home": "主（畫面）（home screen 主畫面）",
+    "however": "然而；不過",
+    "huge": "巨大的",
+    "hundred": "百",
+    "icon": "圖示",
+    "idea": "點子",
+    "identical": "一模一樣的",
+    "if": "如果（what if 萬一）",
+    "immediately": "立刻",
+    "install": "安裝",
+    "itself": "本身",
+    "last": "上一個（last week 上週）",
+    "looked": "看了",
+    "looking": "看",
+    "looks": "看起來",
+    "members": "成員；社員",
+    "mixed": "搞混（mix up，過去式）",
+    "monday": "星期一",
+    "months": "月（複數）",
+    "moved": "移動了",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "nodded": "點頭",
+    "nothing": "沒有東西",
+    "noticed": "注意到",
+    "now": "現在",
+    "one": "一；一個",
+    "opened": "打開了",
+    "park": "公園",
+    "percent": "百分之…",
+    "perfectly": "完美地",
+    "pirate": "海盜",
+    "proved": "證明（過去分詞）",
+    "put": "放",
+    "received": "收到",
+    "room": "房間",
+    "rooms": "房間；教室（複數）",
+    "row": "排",
+    "safe": "安全的；保住的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "say": "說",
+    "school's": "學校的",
+    "screen": "螢幕；銀幕",
+    "see": "看見",
+    "several": "幾個",
+    "ship": "船",
+    "showed": "顯示（過去式）",
+    "slowly": "慢慢地",
+    "somebody": "某人",
+    "someone": "某人",
+    "soon": "很快",
+    "stared": "盯著看（過去式）",
+    "sticker": "貼紙",
+    "tablet": "平板電腦",
+    "tablets": "平板",
+    "taken": "拿走（take 的過去分詞）",
+    "teacher": "老師",
+    "technology": "技術；科技",
+    "three": "三",
+    "top": "上面；頂端",
+    "update": "更新",
+    "voted": "投票（vote against 投票否決）",
+    "week": "星期",
+    "weekend": "週末",
+    "went": "去（go 的過去式）",
+    "wrong": "錯的；不對勁",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"identical\" mean?",
+     "options": [
+      "壞掉的",
+      "很貴的",
+      "一模一樣的",
+      "新買的"
+     ],
+     "answer": 2,
+     "explain": "identical = 完全相同的。八台平板長得一模一樣。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "instead",
+      "instant",
+      "insect",
+      "install"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 install（安裝）。",
+     "speak": "install"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Several members ____ looked at Andy.",
+     "options": [
+      "immediately",
+      "perfectly",
+      "slowly",
+      "easily"
+     ],
+     "answer": 0,
+     "explain": "大家立刻（immediately）看向 Andy，懷疑是他。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Mr. Park collect the tablets?",
+     "options": [
+      "To clean them",
+      "To install an update",
+      "To give them to the art club",
+      "To check the games"
+     ],
+     "answer": 1,
+     "explain": "文中說 he had collected every tablet on Saturday to install an update。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where was the Game Club's real tablet?",
+     "options": [
+      "In Mr. Park's office",
+      "In Andy's bag",
+      "In the art room",
+      "In the library"
+     ],
+     "answer": 2,
+     "explain": "他們在 art room（美術教室）找到社團的平板。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the full battery make Nora suspicious?",
+     "options": [
+      "Full batteries can delete games.",
+      "Andy always charges the tablet.",
+      "The charger was broken.",
+      "The tablet was almost dead on Friday, and nobody in the club had charged it."
+     ],
+     "answer": 3,
+     "explain": "星期五只剩 15%，社團教室又沒有充電器，電卻是滿的，表示這可能不是同一台平板。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the story?",
+     "options": [
+      "The castle wasn't deleted; the club just had the wrong tablet.",
+      "Andy deleted the castle because he was angry.",
+      "The club builds a pirate ship.",
+      "Mr. Park teaches the club to code."
+     ],
+     "answer": 0,
+     "explain": "城堡沒被刪，只是平板被放錯教室了。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The Slow Song",
+   "zhTitle": "變慢的歌",
+   "topic": "K-pop",
+   "words": [
+    {
+     "en": "festival",
+     "pos": "n.",
+     "ipa": "/ˈfɛstəvəl/",
+     "zh": "節慶；（學校的）園遊會、校慶",
+     "exEn": "Our class will sell drinks at the school festival.",
+     "exZh": "我們班要在校慶賣飲料。"
+    },
+    {
+     "en": "replace",
+     "pos": "v.",
+     "ipa": "/rɪˈpleɪs/",
+     "zh": "取代；換掉",
+     "exEn": "We need to replace the old light bulb.",
+     "exZh": "我們得把舊燈泡換掉。",
+     "forms": "replaced"
+    },
+    {
+     "en": "length",
+     "pos": "n.",
+     "ipa": "/lɛŋkθ/",
+     "zh": "長度",
+     "exEn": "What is the length of this video?",
+     "exZh": "這支影片多長？"
+    },
+    {
+     "en": "normal",
+     "pos": "adj.",
+     "ipa": "/ˈnɔrməl/",
+     "zh": "正常的；一般的",
+     "exEn": "It's normal to feel nervous before a test.",
+     "exZh": "考試前緊張是正常的。"
+    },
+    {
+     "en": "familiar",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪljɚ/",
+     "zh": "熟悉的",
+     "exEn": "Her voice sounds familiar.",
+     "exZh": "她的聲音聽起來很熟悉。"
+    },
+    {
+     "en": "impossible",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɑsəbəl/",
+     "zh": "不可能的",
+     "exEn": "It's impossible to finish this in one hour.",
+     "exZh": "一小時內完成這個是不可能的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If you play it at three-quarters of normal speed, it lasts 264 seconds, which is exactly four minutes and twenty-four seconds.",
+     "zh": "如果用正常速度的四分之三播放，就會變成 264 秒，剛好是四分二十四秒。",
+     "breakdown": [
+      [
+       "three-quarters of normal speed",
+       "正常速度的四分之三"
+      ],
+      [
+       "it lasts 264 seconds",
+       "它持續 264 秒"
+      ],
+      [
+       "which is exactly...",
+       "剛好就是……"
+      ]
+     ]
+    },
+    {
+     "en": "\"Nobody replaced the song,\" he said. \"Someone just slowed it down.\"",
+     "zh": "「沒有人換掉這首歌，」他說，「只是有人把它放慢了。」",
+     "breakdown": [
+      [
+       "replaced the song",
+       "換掉這首歌"
+      ],
+      [
+       "slowed it down",
+       "把它放慢"
+      ]
+     ]
+    },
+    {
+     "en": "The song's new length had been the key clue all along.",
+     "zh": "歌曲變長的長度，從頭到尾都是關鍵線索。",
+     "breakdown": [
+      [
+       "the key clue",
+       "關鍵線索"
+      ],
+      [
+       "all along",
+       "從頭到尾；一直"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For a month, the Hillside K-pop Dance Club had been practicing a fast, bright song by the group NOVA9 for the school festival. But on Thursday, when Hana, the club leader, pressed play, the music sounded heavy and slow, and the singers' voices were deeper than usual. \"Someone has replaced our song with a strange remix!\" Hana said.",
+     "zh": "一個月來，Hillside K-pop 舞蹈社一直在練團體 NOVA9 的一首快節奏、明亮的歌，準備在校慶表演。可是星期四社長 Hana 按下播放時，音樂聽起來又沉又慢，歌手的聲音也比平常低。「有人把我們的歌換成奇怪的混音版了！」Hana 說。"
+    },
+    {
+     "en": "Ben, who was watching with Nora, checked the music app on the club's phone. The song had the same name and the same cover picture as before. However, its length was 4:24. \"How long is the real song?\" he asked. \"Three minutes and eighteen seconds,\" Hana answered. \"We've timed it a hundred times.\"",
+     "zh": "和 Nora 一起來看練習的 Ben，檢查了社團手機上的音樂 App。這首歌的名字和封面圖片都跟以前一樣，但長度變成了 4 分 24 秒。「原本的歌有多長？」他問。「三分十八秒，」Hana 回答，「我們計時過一百次了。」"
+    },
+    {
+     "en": "Ben did some quick math. Three minutes and eighteen seconds is 198 seconds. If you play it at three-quarters of normal speed, it lasts 264 seconds, which is exactly four minutes and twenty-four seconds. \"Nobody replaced the song,\" he said. \"Someone just slowed it down.\" He opened the settings, and the speed said 0.75x. He changed it back to 1.0x, and the familiar fast song filled the room.",
+     "zh": "Ben 很快算了一下。三分十八秒是 198 秒。如果用正常速度的四分之三播放，就會變成 264 秒，剛好是四分二十四秒。「沒有人換掉這首歌，」他說，「只是有人把它放慢了。」他打開設定，速度顯示 0.75 倍。他把它改回 1.0 倍，熟悉的快歌立刻響遍整間教室。"
+    },
+    {
+     "en": "But who had slowed it? Nora remembered that Jessie, a new member, had said the fast part in the middle was impossible for her. She had also borrowed the club phone at lunch to practice alone. Jessie admitted it quietly. \"I wanted to learn the steps slowly first,\" she said. \"I forgot to change it back.\" Hana gave her a hug and promised to help her. The song's new length had been the key clue all along.",
+     "zh": "可是是誰放慢的呢？Nora 想起新社員 Jessie 說過，中間那段快的部分她根本跳不來。她午餐時也借過社團手機去自己練習。Jessie 小聲地承認了。「我想先用慢的學舞步，」她說，「結果忘了改回來。」Hana 給了她一個擁抱，答應會幫她。歌曲變長的長度，從頭到尾都是關鍵線索。"
+    }
+   ],
+   "gloss": {
+    "admitted": "承認",
+    "all": "全部",
+    "alone": "獨自",
+    "along": "一直（all along 從頭到尾）",
+    "answered": "回答；回覆",
+    "app": "應用程式；App",
+    "asked": "問；請求",
+    "back": "回（原本的）",
+    "before": "在…之前",
+    "borrowed": "借（過去式）",
+    "bright": "明亮的；輕快的",
+    "change": "改變",
+    "changed": "改變（過去式）",
+    "checked": "檢查",
+    "club": "社團",
+    "club's": "社團的",
+    "clue": "線索",
+    "cover": "封面",
+    "dance": "舞蹈；跳舞",
+    "deeper": "更低沉的",
+    "down": "向下",
+    "eighteen": "十八",
+    "exactly": "完全地；正好",
+    "familiar": "熟悉的",
+    "fast": "快的；很快地",
+    "festival": "慶典；校慶",
+    "filled": "充滿；擠滿",
+    "first": "第一",
+    "forgot": "忘記了（forget 的過去式）",
+    "four": "四",
+    "gave": "給（過去式）",
+    "group": "團體；一群",
+    "has": "有",
+    "heavy": "沉重的",
+    "help": "幫忙",
+    "however": "然而；不過",
+    "hug": "擁抱",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "impossible": "不可能的",
+    "k": "K（K-pop 韓國流行音樂）",
+    "key": "關鍵的",
+    "lasts": "持續",
+    "leader": "領導者",
+    "learn": "學習",
+    "length": "長度",
+    "long": "長；多長",
+    "lunch": "午餐",
+    "math": "數學",
+    "member": "成員；社員",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "month": "月",
+    "music": "音樂",
+    "name": "名字",
+    "new": "新的",
+    "nobody": "沒有人",
+    "normal": "正常的",
+    "opened": "打開了",
+    "part": "部分；一段",
+    "phone": "手機",
+    "picture": "照片；圖片",
+    "play": "播放",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "practice": "練習",
+    "practicing": "練習",
+    "pressed": "按下（過去式）",
+    "promised": "答應（過去式）",
+    "quarters": "四分之…（three-quarters 四分之三）",
+    "quick": "快速的",
+    "quietly": "小聲地",
+    "real": "真的",
+    "remembered": "想起；記得",
+    "remix": "混音版",
+    "replaced": "換掉；取代（過去式）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "school": "學校",
+    "seconds": "秒",
+    "settings": "設定",
+    "singers'": "歌手們的",
+    "slow": "慢的",
+    "slowed": "減速（slow down）",
+    "slowly": "慢慢地",
+    "some": "一些",
+    "someone": "某人",
+    "song": "歌",
+    "sounded": "聽起來",
+    "speed": "速度",
+    "steps": "舞步",
+    "strange": "奇怪的",
+    "three": "三",
+    "thursday": "星期四",
+    "timed": "計時（過去分詞）",
+    "times": "次",
+    "twenty": "二十",
+    "usual": "平常",
+    "voices": "聲音（複數）",
+    "wanted": "想要（過去式）",
+    "watching": "看",
+    "we've": "我們已經（we have）",
+    "x": "倍（速度）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"familiar\" mean?",
+     "options": [
+      "奇怪的",
+      "安靜的",
+      "困難的",
+      "熟悉的"
+     ],
+     "answer": 3,
+     "explain": "familiar = 熟悉的。改回正常速度後，熟悉的快歌又出現了。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "length",
+      "lengthen",
+      "lunch",
+      "lens"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 length（長度）。",
+     "speak": "length"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Someone has ____ our song with a strange remix!\" Hana said.",
+     "options": [
+      "borrowed",
+      "replaced",
+      "timed",
+      "pressed"
+     ],
+     "answer": 1,
+     "explain": "Hana 以為有人把歌換成（replaced）混音版。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long is the real song?",
+     "options": [
+      "Four minutes and twenty-four seconds",
+      "Two minutes and thirty seconds",
+      "Three minutes and eighteen seconds",
+      "Five minutes"
+     ],
+     "answer": 2,
+     "explain": "Hana 說原本的歌 three minutes and eighteen seconds。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What speed did the music app show?",
+     "options": [
+      "1.0x",
+      "1.5x",
+      "2.0x",
+      "0.75x"
+     ],
+     "answer": 3,
+     "explain": "Ben 打開設定，速度顯示 0.75x。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ben think nobody had replaced the song?",
+     "options": [
+      "4:24 is exactly how long 3:18 lasts at three-quarters speed.",
+      "The song still had the same name.",
+      "Hana told him so.",
+      "Jessie said she didn't touch it."
+     ],
+     "answer": 0,
+     "explain": "Ben 算出 198 秒用 0.75 倍速播放剛好是 264 秒（4:24），所以只是速度被調慢。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the story mainly about?",
+     "options": [
+      "A K-pop group's new remix",
+      "Using math to find out why the dance song sounded strange",
+      "Choosing a song for the festival",
+      "How Hana became the club leader"
+     ],
+     "answer": 1,
+     "explain": "故事是用數學推理找出舞蹈社音樂變怪的原因。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Bridge That Fell",
+   "zhTitle": "垮掉的橋",
+   "topic": "科學",
+   "words": [
+    {
+     "en": "examine",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzæmɪn/",
+     "zh": "仔細檢查",
+     "exEn": "The doctor examined my sore arm.",
+     "exZh": "醫生仔細檢查了我痠痛的手臂。",
+     "forms": "examined"
+    },
+    {
+     "en": "damage",
+     "pos": "n.",
+     "ipa": "/ˈdæmɪdʒ/",
+     "zh": "損壞；損害",
+     "exEn": "The storm caused a lot of damage.",
+     "exZh": "暴風雨造成了很多損害。"
+    },
+    {
+     "en": "joint",
+     "pos": "n.",
+     "ipa": "/dʒɔɪnt/",
+     "zh": "接合處；接點",
+     "exEn": "Put some glue on each joint.",
+     "exZh": "在每個接合處塗一點膠。",
+     "forms": "joints"
+    },
+    {
+     "en": "melt",
+     "pos": "v.",
+     "ipa": "/mɛlt/",
+     "zh": "融化",
+     "exEn": "Ice melts quickly in the sun.",
+     "exZh": "冰在太陽下很快就融化。",
+     "forms": "melted"
+    },
+    {
+     "en": "blame",
+     "pos": "v.",
+     "ipa": "/bleɪm/",
+     "zh": "怪罪；責怪",
+     "exEn": "Don't blame your sister for your mistake.",
+     "exZh": "別把你的錯怪到妹妹頭上。",
+     "forms": "blamed, blaming"
+    },
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ipa": "/ˈɛvədəns/",
+     "zh": "證據",
+     "exEn": "Is there any evidence that he was there?",
+     "exZh": "有任何證據證明他在那裡嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The bridge had not snapped in the middle, as it would if someone had pressed on it.",
+     "zh": "橋不是從中間斷掉的——如果有人用力壓，就會從中間斷。",
+     "breakdown": [
+      [
+       "had not snapped",
+       "沒有啪地斷掉"
+      ],
+      [
+       "in the middle",
+       "在中間"
+      ],
+      [
+       "as it would if...",
+       "如果……就會那樣"
+      ]
+     ]
+    },
+    {
+     "en": "\"Hot glue gets soft again when it becomes very warm,\" she said.",
+     "zh": "「熱熔膠變得很熱時，又會重新變軟，」她說。",
+     "breakdown": [
+      [
+       "gets soft again",
+       "又變軟"
+      ],
+      [
+       "when it becomes very warm",
+       "當它變得很熱時"
+      ]
+     ]
+    },
+    {
+     "en": "Their teacher said that Nora had acted like a real scientist, because she had looked at the evidence before blaming anyone.",
+     "zh": "老師說 Nora 的表現就像一位真正的科學家，因為她在怪任何人之前，先看了證據。",
+     "breakdown": [
+      [
+       "acted like a real scientist",
+       "表現得像真正的科學家"
+      ],
+      [
+       "looked at the evidence",
+       "看證據"
+      ],
+      [
+       "before blaming anyone",
+       "在責怪任何人之前"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ben and Nora spent two weeks building a bridge out of craft sticks and hot glue for the science fair. On Thursday evening, they left it on their table in the gym with the other projects. Derek, whose team had also built a bridge, walked past and joked, \"Yours will fall down before the judges even see it.\"",
+     "zh": "Ben 和 Nora 花了兩個禮拜，用冰棒棍和熱熔膠為科展做了一座橋。星期四傍晚，他們把橋和其他作品一起留在體育館的桌上。Derek 的隊伍也做了一座橋，他經過時開玩笑說：「你們的橋撐不到評審來看就會垮掉啦。」"
+    },
+    {
+     "en": "On Friday morning, their bridge was lying in pieces, and several students immediately blamed Derek. But Nora examined the damage carefully. The bridge had not snapped in the middle, as it would if someone had pressed on it. Instead, the glue joints on one end had become soft and slowly slid apart. That end was right next to a heater, which the school turned on at six every winter morning. On the same side of the next table, Lucy's chocolate bar had melted inside its wrapper.",
+     "zh": "星期五早上，他們的橋散成一片片，好幾個同學立刻怪到 Derek 頭上。可是 Nora 仔細檢查了損壞的地方。橋不是從中間斷掉的——如果有人用力壓，就會從中間斷。相反地，橋一端的膠接處變軟了，慢慢滑開。那一端剛好就在暖氣機旁邊，學校冬天每天早上六點就會開暖氣。在隔壁桌同一側，Lucy 的巧克力棒也在包裝紙裡融化了。"
+    },
+    {
+     "en": "Nora touched one of the joints. The glue was still soft and warm. \"Hot glue gets soft again when it becomes very warm,\" she said. \"The heater blew hot air on our bridge for hours. Derek didn't break it. The heater did.\"",
+     "zh": "Nora 摸了摸其中一個接點，膠還是軟軟熱熱的。「熱熔膠變得很熱時，又會重新變軟，」她說，「暖氣機對著我們的橋吹了好幾個小時的熱風。弄壞橋的不是 Derek，是暖氣機。」"
+    },
+    {
+     "en": "Derek, who had felt terrible about being blamed, helped them fix the bridge, and they moved it far from any heater. It was weaker than before, but it still won third prize. Their teacher said that Nora had acted like a real scientist, because she had looked at the evidence before blaming anyone.",
+     "zh": "被冤枉的 Derek 覺得很過意不去，就幫他們把橋修好，他們也把橋移到遠離暖氣機的地方。橋比原來弱了一些，但還是拿到了第三名。老師說 Nora 的表現就像一位真正的科學家，因為她在怪任何人之前，先看了證據。"
+    }
+   ],
+   "gloss": {
+    "acted": "表現（過去分詞）",
+    "again": "再一次",
+    "air": "空氣",
+    "any": "任何",
+    "anyone": "任何人",
+    "apart": "分開",
+    "bar": "條；棒（chocolate bar 巧克力棒）",
+    "because": "因為",
+    "become": "變成",
+    "becomes": "變得",
+    "before": "在…之前",
+    "blamed": "怪罪（過去式）",
+    "blaming": "怪罪",
+    "blew": "吹（blow 的過去式）",
+    "break": "弄壞",
+    "bridge": "橋",
+    "building": "建造；蓋房子的",
+    "built": "建造（過去式）",
+    "carefully": "小心地",
+    "chocolate": "巧克力",
+    "craft": "手工藝（craft sticks 冰棒棍）",
+    "damage": "損壞的地方",
+    "down": "向下",
+    "end": "一端",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "evidence": "證據",
+    "examined": "仔細檢查（過去式）",
+    "fair": "展覽會（science fair 科展）",
+    "fall": "倒下（fall down 垮掉）",
+    "far": "遠的",
+    "felt": "覺得（feel 的過去式）",
+    "fix": "修理",
+    "friday": "星期五",
+    "gets": "變得",
+    "glue": "膠水（hot glue 熱熔膠）",
+    "gym": "體育館；健身房",
+    "heater": "暖氣機",
+    "helped": "幫忙",
+    "hot": "熱的",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "immediately": "立刻",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "joints": "接合處（複數）",
+    "joked": "開玩笑",
+    "judges": "評審",
+    "left": "留下（leave 的過去式）",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lying": "散落；躺著",
+    "melted": "融化（過去分詞）",
+    "middle": "中間",
+    "morning": "早上",
+    "moved": "移動了",
+    "next": "旁邊；下一個",
+    "one": "一；一個",
+    "other": "其他的",
+    "past": "經過",
+    "pieces": "一塊塊",
+    "pressed": "按下（過去式）",
+    "prize": "獎",
+    "projects": "專題（複數）",
+    "real": "真的",
+    "right": "就在（right next to 就在…旁邊）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "school": "學校",
+    "science": "自然科學",
+    "scientist": "科學家",
+    "see": "看見",
+    "several": "幾個",
+    "side": "一側；那一邊",
+    "six": "六",
+    "slid": "推過去；滑（過去式）",
+    "slowly": "慢慢地",
+    "snapped": "啪地斷掉（過去分詞）",
+    "soft": "軟的",
+    "someone": "某人",
+    "spent": "花（時間）",
+    "sticks": "棍子（複數）",
+    "still": "還是；仍然",
+    "students": "學生們",
+    "table": "桌子",
+    "teacher": "老師",
+    "team": "隊伍",
+    "terrible": "很糟的",
+    "third": "第三",
+    "thursday": "星期四",
+    "touched": "摸（過去式）",
+    "turned": "打開（turn on，過去式）",
+    "two": "二",
+    "walked": "走",
+    "warm": "溫暖的",
+    "weaker": "更弱的",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "winter": "冬天；冬季",
+    "won": "贏了（win 的過去式）",
+    "wrapper": "包裝紙"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"evidence\" mean?",
+     "options": [
+      "證據",
+      "實驗",
+      "評審",
+      "獎品"
+     ],
+     "answer": 0,
+     "explain": "evidence = 證據。Nora 先看證據，才判斷原因。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "explained",
+      "examined",
+      "expanded",
+      "exchanged"
+     ],
+     "answer": 1,
+     "explain": "聽到的是 examined（仔細檢查了）。",
+     "speak": "examined"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On the same side of the next table, Lucy's chocolate bar had ____ inside its wrapper.",
+     "options": [
+      "snapped",
+      "blamed",
+      "melted",
+      "fixed"
+     ],
+     "answer": 2,
+     "explain": "巧克力在暖氣旁融化（melted）了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Derek say on Thursday evening?",
+     "options": [
+      "That he would help them",
+      "That the heater was broken",
+      "That his bridge was weaker",
+      "That their bridge would fall down before the judges saw it"
+     ],
+     "answer": 3,
+     "explain": "Derek 開玩笑說 Yours will fall down before the judges even see it。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened to the bridge in the end?",
+     "options": [
+      "They fixed it, and it won third prize.",
+      "It won first prize.",
+      "It was thrown away.",
+      "Derek took it home."
+     ],
+     "answer": 0,
+     "explain": "他們修好橋，it still won third prize。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Which clue showed that the heater, not a person, broke the bridge?",
+     "options": [
+      "Derek had glue on his hands.",
+      "The chocolate near the heater had melted too.",
+      "The bridge broke in the middle.",
+      "The gym door was open."
+     ],
+     "answer": 1,
+     "explain": "同一側靠暖氣的巧克力也融化了，表示那邊很熱，熱熔膠因此變軟。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main lesson of the story?",
+     "options": [
+      "Never build a bridge out of sticks.",
+      "Chocolate is bad for science projects.",
+      "Look at the evidence before you blame someone.",
+      "Jokes always come true."
+     ],
+     "answer": 2,
+     "explain": "故事重點是先看證據，再下結論，不要隨便怪人。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "The Mysterious Commenter",
+   "zhTitle": "神祕留言者",
+   "topic": "網路",
+   "words": [
+    {
+     "en": "annoying",
+     "pos": "adj.",
+     "ipa": "/əˈnɔɪɪŋ/",
+     "zh": "惱人的；煩人的",
+     "exEn": "The noise from the street is really annoying.",
+     "exZh": "街上的噪音真的很煩人。"
+    },
+    {
+     "en": "rude",
+     "pos": "adj.",
+     "ipa": "/rud/",
+     "zh": "沒禮貌的；粗魯的",
+     "exEn": "It's rude to talk while someone else is talking.",
+     "exZh": "別人說話時插嘴很沒禮貌。"
+    },
+    {
+     "en": "upload",
+     "pos": "v.",
+     "ipa": "/ʌpˈloʊd/",
+     "zh": "上傳",
+     "exEn": "I uploaded the photos to the class website.",
+     "exZh": "我把照片上傳到班級網站了。",
+     "forms": "uploaded"
+    },
+    {
+     "en": "profile",
+     "pos": "n.",
+     "ipa": "/ˈproʊfaɪl/",
+     "zh": "個人檔案（profile picture 大頭貼）",
+     "exEn": "She changed her profile picture to a cat.",
+     "exZh": "她把大頭貼換成一隻貓。"
+    },
+    {
+     "en": "belong",
+     "pos": "v.",
+     "ipa": "/bɪˈlɔŋ/",
+     "zh": "屬於（belong to）",
+     "exEn": "This pencil case belongs to Tom.",
+     "exZh": "這個鉛筆盒是 Tom 的。",
+     "forms": "belonged"
+    },
+    {
+     "en": "host",
+     "pos": "n.",
+     "ipa": "/hoʊst/",
+     "zh": "主持人",
+     "exEn": "The host of the show asked funny questions.",
+     "exZh": "節目主持人問了很好笑的問題。",
+     "forms": "hosts"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The comments are never rude, but they are annoying: \"Wrong! You missed a faster win.\"",
+     "zh": "留言從來不會沒禮貌，卻很惱人：「錯！你錯過了更快贏的走法。」",
+     "breakdown": [
+      [
+       "are never rude",
+       "從不無禮"
+      ],
+      [
+       "annoying",
+       "惱人的"
+      ],
+      [
+       "missed a faster win",
+       "錯過更快獲勝的方法"
+      ]
+     ]
+    },
+    {
+     "en": "On Tuesday, he had uploaded an unlisted video, which people could only see with the link.",
+     "zh": "星期二他上傳了一支不公開的影片，只有拿到連結的人才看得到。",
+     "breakdown": [
+      [
+       "had uploaded",
+       "上傳了（過去完成式）"
+      ],
+      [
+       "an unlisted video",
+       "一支不公開（不列出）的影片"
+      ],
+      [
+       "which people could only see with the link",
+       "只有用連結才看得到"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ben has a small video channel called Ben's Endgames, where he explains chess endings in short videos. For the past week, every new video has received a comment from an account called QueenOfPawns. The comments are never rude, but they are annoying: \"Wrong! You missed a faster win.\" The worst part is that QueenOfPawns is always right.",
+     "zh": "Ben 有一個小小的影片頻道叫「Ben 的殘局」，在短片裡講解西洋棋的殘局。過去這一週，他每支新影片都收到一個叫 QueenOfPawns 的帳號留言。留言從來不會沒禮貌，卻很惱人：「錯！你錯過了更快贏的走法。」最氣人的是，QueenOfPawns 每次都是對的。"
+    },
+    {
+     "en": "\"I want to know who it is,\" Ben told Nora. They began with the times. Every comment had been posted on a weekday between 12:15 and 12:45. \"That's lunch at our school,\" Nora said. \"It's probably someone at Hillside.\" Then Ben noticed something more important. On Tuesday, he had uploaded an unlisted video, which people could only see with the link. He had shared that link in only one place: the chess club's group chat. QueenOfPawns had commented on it within an hour.",
+     "zh": "「我想知道是誰，」Ben 對 Nora 說。他們先從時間下手。每則留言都在平日的十二點十五分到十二點四十五分之間發的。「那是我們學校的午餐時間，」Nora 說，「八成是 Hillside 的人。」接著 Ben 注意到一件更重要的事。星期二他上傳了一支不公開的影片，只有拿到連結的人才看得到。他只在一個地方分享過那個連結：西洋棋社的群組聊天室。而 QueenOfPawns 在一小時內就留言了。"
+    },
+    {
+     "en": "So the commenter was in the chess club. The last clue was the profile picture: a hand-drawn queen in purple marker, with a tiny crown that leaned to one side. Nora had seen that drawing before, on a notebook that belonged to Sophie, the club's quietest and strongest player.",
+     "zh": "所以留言者是西洋棋社的人。最後一個線索是大頭貼：一個用紫色麥克筆手繪的皇后，頭上的小皇冠歪向一邊。Nora 以前看過這個圖——畫在 Sophie 的筆記本上。Sophie 是社裡最安靜、也最厲害的棋手。"
+    },
+    {
+     "en": "The next day, Ben showed Sophie the picture. She covered her face and laughed. \"I wanted to help,\" she said, \"but I was too shy to say it in person.\" Ben thought for a moment. \"Then help me in person,\" he said. \"Do you want to make videos together?\" Now Ben's Endgames has two hosts, and the comments are much friendlier.",
+     "zh": "隔天，Ben 給 Sophie 看那張圖。她摀住臉笑了出來。「我想幫忙，」她說，「可是太害羞，不敢當面講。」Ben 想了一下。「那就當面幫我吧，」他說，「要不要一起拍影片？」現在「Ben 的殘局」有兩位主持人，留言也友善多了。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號",
+    "always": "總是；永遠",
+    "annoying": "惱人的",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "belonged": "屬於（過去式）",
+    "between": "在…之間",
+    "called": "叫做；名為",
+    "channel": "頻道",
+    "chat": "聊天",
+    "chess": "西洋棋",
+    "club": "社團",
+    "club's": "社團的",
+    "clue": "線索",
+    "comment": "留言",
+    "commented": "留言（過去分詞）",
+    "commenter": "留言者",
+    "comments": "留言（複數）",
+    "covered": "摀住（過去式）",
+    "crown": "皇冠",
+    "day": "天",
+    "drawing": "圖畫",
+    "drawn": "畫（過去分詞）",
+    "endings": "殘局；結尾（複數）",
+    "every": "每一個",
+    "explains": "解釋",
+    "face": "臉",
+    "faster": "更快",
+    "friendlier": "更友善的",
+    "group": "群組（group chat 群組聊天）",
+    "hand": "手（hand-drawn 手繪的）",
+    "has": "有",
+    "help": "幫忙",
+    "hosts": "主持人（複數）",
+    "hour": "小時",
+    "important": "重要的",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughed": "笑了",
+    "leaned": "傾斜（過去式）",
+    "link": "連結",
+    "lunch": "午餐",
+    "make": "做；製作",
+    "marker": "麥克筆",
+    "missed": "錯過（過去式）",
+    "moment": "一下子",
+    "more": "更多",
+    "much": "很多",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "notebook": "筆記本",
+    "noticed": "注意到",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "part": "部分；一段",
+    "past": "過去的（the past week 過去一週）",
+    "people": "人們",
+    "person": "人（in person 當面）",
+    "picture": "照片；圖片",
+    "place": "地方",
+    "player": "選手；下棋的人",
+    "posted": "發布（過去式）",
+    "probably": "大概",
+    "profile": "個人檔案",
+    "purple": "紫色的",
+    "queen": "女王；（西洋棋的）皇后",
+    "quietest": "最安靜的",
+    "received": "收到",
+    "right": "對的",
+    "rude": "無禮的；粗魯的",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "see": "看見",
+    "seen": "看過（see 的過去分詞）",
+    "shared": "分享（過去式）",
+    "short": "短的",
+    "showed": "給…看",
+    "shy": "害羞的",
+    "side": "一邊",
+    "small": "小的",
+    "someone": "某人",
+    "something": "某個東西",
+    "strongest": "最強的",
+    "thought": "想（think 的過去式）",
+    "times": "時間（複數）",
+    "tiny": "很小的",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "tuesday": "星期二",
+    "two": "二",
+    "unlisted": "不公開的（不列在清單上）",
+    "uploaded": "上傳（過去式）",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "weekday": "平日（週一到週五）",
+    "win": "贏",
+    "within": "在…之內",
+    "worst": "最糟的",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"belong to\" mean?",
+     "options": [
+      "借給",
+      "屬於",
+      "畫在",
+      "分享給"
+     ],
+     "answer": 1,
+     "explain": "belong to = 屬於。那本筆記本 belonged to Sophie（是 Sophie 的）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "promise",
+      "program",
+      "profile",
+      "provide"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 profile（個人檔案）。",
+     "speak": "profile"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On Tuesday, he had ____ an unlisted video.",
+     "options": [
+      "annoyed",
+      "belonged",
+      "covered",
+      "uploaded"
+     ],
+     "answer": 3,
+     "explain": "Ben 上傳（uploaded）了一支不公開影片。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When were the comments posted?",
+     "options": [
+      "On weekdays between 12:15 and 12:45",
+      "Late at night",
+      "Only on weekends",
+      "Early in the morning"
+     ],
+     "answer": 0,
+     "explain": "每則留言都在平日 12:15 到 12:45 之間發的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where had Ben shared the link to the unlisted video?",
+     "options": [
+      "On his class website",
+      "In the chess club's group chat",
+      "In a text to Nora only",
+      "Under another video"
+     ],
+     "answer": 1,
+     "explain": "他只在 the chess club's group chat 分享過連結。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Ben and Nora know the commenter was in the chess club?",
+     "options": [
+      "The commenter was always right.",
+      "The account name had \"Queen\" in it.",
+      "Only club members had the link to the unlisted video.",
+      "Sophie told them."
+     ],
+     "answer": 2,
+     "explain": "不公開影片只有拿到連結的人看得到，而連結只分享在棋社群組，所以留言者一定是社員。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the story mainly about?",
+     "options": [
+      "How to play chess endings",
+      "Why Ben stopped making videos",
+      "Sophie's drawing class",
+      "Finding out who was leaving comments on Ben's videos"
+     ],
+     "answer": 3,
+     "explain": "故事是找出在 Ben 頻道留言的人是誰。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The Upside-Down Map",
+   "zhTitle": "上下顛倒的地圖",
+   "topic": "校外教學",
+   "words": [
+    {
+     "en": "organize",
+     "pos": "v.",
+     "ipa": "/ˈɔrɡəˌnaɪz/",
+     "zh": "籌辦；組織",
+     "exEn": "Our class organized a party for the teacher.",
+     "exZh": "我們班替老師辦了一場派對。",
+     "forms": "organized"
+    },
+    {
+     "en": "scavenger hunt",
+     "pos": "phr.",
+     "ipa": "/ˈskævɪndʒɚ hʌnt/",
+     "zh": "尋寶遊戲",
+     "exEn": "We found ten items in the scavenger hunt.",
+     "exZh": "我們在尋寶遊戲裡找到十樣東西。"
+    },
+    {
+     "en": "brochure",
+     "pos": "n.",
+     "ipa": "/broʊˈʃʊr/",
+     "zh": "簡介手冊",
+     "exEn": "The hotel brochure has a map of the beach.",
+     "exZh": "飯店的簡介手冊裡有海灘地圖。"
+    },
+    {
+     "en": "symbol",
+     "pos": "n.",
+     "ipa": "/ˈsɪmbəl/",
+     "zh": "符號；標誌",
+     "exEn": "The heart is a symbol of love.",
+     "exZh": "心形是愛的象徵。",
+     "forms": "symbols"
+    },
+    {
+     "en": "in charge of",
+     "pos": "phr.",
+     "ipa": "/ɪn tʃɑrdʒ ʌv/",
+     "zh": "負責",
+     "exEn": "Amy is in charge of the class plants.",
+     "exZh": "Amy 負責照顧班上的植物。"
+    },
+    {
+     "en": "upside down",
+     "pos": "phr.",
+     "ipa": "/ˌʌpsaɪd ˈdaʊn/",
+     "zh": "上下顛倒",
+     "exEn": "The picture on the wall is upside down.",
+     "exZh": "牆上那幅畫掛反了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each group received a small square map, cut from the park's brochure, with no words, only symbols and trail numbers.",
+     "zh": "每組拿到一張從公園簡介手冊上剪下來的小方形地圖，上面沒有文字，只有符號和步道號碼。",
+     "breakdown": [
+      [
+       "a small square map",
+       "一張小方形地圖"
+      ],
+      [
+       "cut from the park's brochure",
+       "從公園簡介手冊剪下的"
+      ],
+      [
+       "only symbols and trail numbers",
+       "只有符號和步道號碼"
+      ]
+     ]
+    },
+    {
+     "en": "Upside down, the letter P looks like a d, and the number 6 looks like a 9.",
+     "zh": "上下顛倒時，字母 P 看起來像 d，數字 6 看起來像 9。",
+     "breakdown": [
+      [
+       "Upside down",
+       "上下顛倒時"
+      ],
+      [
+       "looks like",
+       "看起來像"
+      ]
+     ]
+    },
+    {
+     "en": "As Nora pointed out, a park map has no reason to show a little d, so the clue had been hiding in Ben's very first question.",
+     "zh": "就像 Nora 說的，公園地圖根本沒理由畫一個小小的 d，所以線索從一開始就藏在 Ben 問的第一個問題裡。",
+     "breakdown": [
+      [
+       "As Nora pointed out",
+       "正如 Nora 指出的"
+      ],
+      [
+       "has no reason to...",
+       "沒有理由……"
+      ],
+      [
+       "had been hiding in",
+       "一直藏在"
+      ],
+      [
+       "very first",
+       "最初的；第一個"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On the class field trip to Green Hill Park, the teachers organized a scavenger hunt. Each group received a small square map, cut from the park's brochure, with no words, only symbols and trail numbers. \"Take Trail 6 to the bird tower and find the wooden owl,\" Ms. Lin said. Ben, who was in charge of his group's map, studied it. \"What's this little d in the corner?\" he asked. Nobody knew, so they set off.",
+     "zh": "全班到綠丘公園校外教學，老師們舉辦了一場尋寶遊戲。每組拿到一張從公園簡介手冊上剪下來的小方形地圖，上面沒有文字，只有符號和步道號碼。「走 6 號步道到賞鳥塔，找到那隻木頭貓頭鷹，」林老師說。負責拿地圖的 Ben 研究了一下，問：「角落這個小小的 d 是什麼？」沒有人知道，於是他們就出發了。"
+    },
+    {
+     "en": "Forty minutes later, they arrived not at a bird tower but at a parking lot. \"Someone gave us the wrong map!\" Ben said. \"Maybe another group switched it.\" Nora took the map and turned it slowly. Everything was drawn as simple shapes, so it was hard to tell which side was the top.",
+     "zh": "四十分鐘後，他們到的不是賞鳥塔，而是一座停車場。「有人給錯我們地圖了！」Ben 說，「說不定是別組把地圖掉包了。」Nora 拿過地圖，慢慢轉了轉。上面的東西都畫成簡單的形狀，所以很難分辨哪一邊是上面。"
+    },
+    {
+     "en": "Then she looked at the little letter in the corner and laughed. \"Ben, that's not a d,\" she said. \"It's a P for parking. You've been holding the map upside down the whole time.\" Upside down, the letter P looks like a d, and the number 6 looks like a 9. Ben had led them down Trail 9 instead of Trail 6. Behind them, the sign on a wooden post said 9.",
+     "zh": "接著她又看了看角落那個小字母，笑了出來。「Ben，那不是 d，」她說，「那是代表停車場（parking）的 P。你一路上都把地圖拿反了。」上下顛倒時，字母 P 看起來像 d，數字 6 看起來像 9。Ben 帶大家走的是 9 號步道，不是 6 號。他們身後的木樁上，牌子寫著 9。"
+    },
+    {
+     "en": "With the map the right way up, they hurried along Trail 6 and found the owl just in time. On the bus home, Ben admitted that the \"map thief\" had been himself. As Nora pointed out, a park map has no reason to show a little d, so the clue had been hiding in Ben's very first question.",
+     "zh": "把地圖轉正之後，他們趕快沿著 6 號步道走，及時找到了貓頭鷹。回程的公車上，Ben 承認那個「地圖小偷」原來就是他自己。就像 Nora 說的，公園地圖根本沒理由畫一個小小的 d，所以線索從一開始就藏在 Ben 問的第一個問題裡。"
+    }
+   ],
+   "gloss": {
+    "admitted": "承認",
+    "along": "一起；along with 連同",
+    "another": "另一個",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "behind": "在…後面",
+    "bird": "鳥",
+    "brochure": "手冊；簡介",
+    "bus": "公車",
+    "charge": "負責（in charge of）",
+    "class": "班級",
+    "clue": "線索",
+    "corner": "角落",
+    "cut": "剪下（過去分詞）",
+    "d": "（字母）d",
+    "down": "向下",
+    "drawn": "畫（過去分詞）",
+    "each": "每一個",
+    "everything": "每件事",
+    "field": "野外（field trip 校外教學）",
+    "find": "找到",
+    "first": "第一",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "gave": "給（過去式）",
+    "green": "綠色的",
+    "group": "團體；一群",
+    "group's": "團體的",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "hiding": "躲藏",
+    "himself": "他自己",
+    "holding": "拿著；舉著",
+    "home": "家",
+    "hunt": "搜尋（scavenger hunt 尋寶遊戲）",
+    "hurried": "趕快走（過去式）",
+    "instead": "反而；代替",
+    "knew": "知道；會（know 的過去式）",
+    "later": "之後",
+    "laughed": "笑了",
+    "led": "帶（路）（lead 的過去式）",
+    "letter": "字母",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "lot": "場地（parking lot 停車場）",
+    "map": "地圖",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "ms": "女士（稱呼）",
+    "nobody": "沒有人",
+    "number": "號碼",
+    "numbers": "數字",
+    "only": "只有",
+    "organized": "籌辦（過去式）",
+    "owl": "貓頭鷹",
+    "p": "字母 P（這裡代表 parking 停車場）",
+    "park": "公園",
+    "parking": "停車",
+    "pointed": "指出（point out，過去式）",
+    "post": "柱子；木樁",
+    "question": "題目；問題",
+    "reason": "原因",
+    "received": "收到",
+    "right": "正確的",
+    "said": "說（say 的過去式）",
+    "scavenger": "拾荒者（scavenger hunt 尋寶遊戲）",
+    "set": "出發（set off）",
+    "shapes": "形狀（複數）",
+    "show": "顯示；畫出",
+    "side": "一邊",
+    "sign": "牌子；標誌；報名（sign up）",
+    "simple": "簡單的",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "someone": "某人",
+    "square": "方形的",
+    "studied": "仔細看（過去式）",
+    "switched": "掉包；調換（過去式）",
+    "symbols": "符號（複數）",
+    "take": "走（某條路）",
+    "teachers": "老師們",
+    "tell": "分辨",
+    "thief": "小偷",
+    "time": "時間；次",
+    "took": "拿（take 的過去式）",
+    "top": "上面；頂端",
+    "tower": "塔",
+    "trail": "步道",
+    "trip": "出門；旅程",
+    "turned": "轉；變成",
+    "upside": "上面（upside down 上下顛倒）",
+    "very": "正是；最（very first 最初的）",
+    "way": "方向（the right way up 正面朝上）",
+    "whole": "整個",
+    "wooden": "木頭做的",
+    "words": "話；字",
+    "wrong": "錯的；不對勁",
+    "you've": "你們已經（you have）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"brochure\" mean?",
+     "options": [
+      "步道",
+      "木樁",
+      "簡介手冊",
+      "停車場"
+     ],
+     "answer": 2,
+     "explain": "brochure = 簡介手冊。地圖是從公園的簡介手冊上剪下來的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "simple",
+      "signals",
+      "similar",
+      "symbols"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 symbols（符號）。",
+     "speak": "symbols"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Ben, who was in ____ of his group's map, studied it.",
+     "options": [
+      "charge",
+      "change",
+      "chance",
+      "chain"
+     ],
+     "answer": 0,
+     "explain": "in charge of 是「負責」：Ben 負責拿地圖。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did the group arrive after forty minutes?",
+     "options": [
+      "At the bird tower",
+      "At a parking lot",
+      "At the lake",
+      "At the picnic area"
+     ],
+     "answer": 1,
+     "explain": "文中說 they arrived not at a bird tower but at a parking lot。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Nobody knew, so they set off.\" What does \"set off\" mean here?",
+     "options": [
+      "Turned around",
+      "Gave up",
+      "Started a trip",
+      "Sat down"
+     ],
+     "answer": 2,
+     "explain": "set off 是「出發」：沒人知道 d 是什麼，他們就出發了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Nora know that Ben was holding the map upside down?",
+     "options": [
+      "She saw that the map was torn.",
+      "Ms. Lin called her.",
+      "The owl was on the wrong trail.",
+      "The little d was really a P for parking turned upside down."
+     ],
+     "answer": 3,
+     "explain": "公園地圖不會標 d，但常標代表停車場的 P；P 倒過來就像 d，所以地圖拿反了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the story?",
+     "options": [
+      "The group got lost because their map was upside down, not switched.",
+      "Another group stole their map.",
+      "Ms. Lin gave every group the wrong map.",
+      "Ben is the best at reading maps."
+     ],
+     "answer": 0,
+     "explain": "他們迷路是因為地圖拿反了，不是被人掉包。"
+    }
+   ]
+  }
+ ]
+}
