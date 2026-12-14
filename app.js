@@ -26,6 +26,7 @@
   /* ---------- 資料 ---------- */
   var CATALOG = [];
   var BOOKS = {};
+  var LEGACY = {};
 
   /* ---------- 儲存 ---------- */
   function emptyStore() { return { words: {}, quizzes: {}, srs: {}, days: {}, readLessons: {} }; }
@@ -91,11 +92,11 @@
       if (store.words[k] !== "review" || store.srs[k]) return;
       var parts = k.split(":");
       var b = BOOKS[parts[0]];
-      if (!b) return;
-      var l = findLesson(b, +parts[1]);
-      if (!l) return;
+      var l = b ? findLesson(b, +parts[1]) : null;
+      // 舊版兩本書已下架，單字資料留在 legacy-words.json
+      var list = l ? l.words : ((LEGACY[parts[0]] || {})[parts[1]] || []);
       var w = parts.slice(2).join(":");
-      l.words.forEach(function (wd) { if (wd.en === w) { srsAdd(k, wd); changed = true; } });
+      list.forEach(function (wd) { if (wd.en === w) { srsAdd(k, wd); changed = true; } });
     });
     if (changed) saveStore();
   }
@@ -210,7 +211,11 @@
   }
   // 推薦下一本：最低等級裡還沒讀完的書
   function recommendedId() {
-    var sorted = CATALOG.slice().filter(function (c) { return !c.legacy; }).sort(function (a, b) { return a.level - b.level; });
+    var sorted = CATALOG.slice().sort(function (a, b) { return a.level - b.level; });
+    // 舊版選過高中線的孩子，從 L3 開始推薦
+    var minLevel = 0;
+    try { if (localStorage.getItem("reader-track") === "senior") minLevel = 3; } catch (e) {}
+    if (minLevel) sorted = sorted.filter(function (c) { return c.level >= minLevel; }).concat(sorted.filter(function (c) { return c.level < minLevel; }));
     for (var i = 0; i < sorted.length; i++) {
       var b = BOOKS[sorted[i].id];
       if (!b) continue;
@@ -261,7 +266,7 @@
           thumb(b) +
           '<span class="book-main"><span class="t font-display">' + esc(b.title) +
           (b.id === recId ? '<span class="tag rec">推薦</span>' : "") +
-          (b.legacy ? '<span class="tag">舊版</span>' : "") + "</span>" +
+          "</span>" +
           '<span class="z">' + esc(b.titleZh) + "・" + b.lessons.length + " 課・達標 " + st.passed + "</span>" +
           '<span class="bar"><i style="width:' + pct + '%"></i></span></span></button>';
       });
@@ -287,7 +292,6 @@
       '<p class="sub">' + esc(b.titleZh) + "・" + esc(b.author) + "</p>" +
       '<p class="sub">' + esc(b.levelNote) + "</p>";
     if (b.blurb) html += '<p class="note-box">' + esc(b.blurb) + "</p>";
-    if (b.legacy) html += '<p class="note-box">這本是舊版的改寫內容，之後會換成新的原創故事。</p>';
     html += '<div class="stats">' +
       '<div class="stat"><p class="num font-display">' + st.learned + ' <span class="of">/ ' + st.totalWords + '</span></p><p class="lbl">已學會單字</p></div>' +
       '<div class="stat"><p class="num font-display">' + st.passed + ' <span class="of">/ ' + b.lessons.length + '</span></p><p class="lbl">測驗達標課數</p></div>' +
@@ -769,6 +773,9 @@
     return Promise.all(CATALOG.map(function (c) {
       return getJSON(c.file).then(function (b) { BOOKS[b.id] = b; }).catch(function () {});
     }));
+  }).then(function () {
+    var needLegacy = Object.keys(store.words).some(function (k) { return store.words[k] === "review" && !store.srs[k] && !BOOKS[k.split(":")[0]]; });
+    return needLegacy ? getJSON("books/legacy-words.json").then(function (d) { LEGACY = d || {}; }).catch(function () {}) : null;
   }).then(function () {
     migrateReview();
     render(false);
