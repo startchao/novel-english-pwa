@@ -1,0 +1,69 @@
+{
+ "id": "pip-and-me",
+ "level": 1,
+ "title": "Pip and Me",
+ "titleZh": "我的機器人同學",
+ "author": "原創分級故事",
+ "levelNote": "L1・國一入門・每課約 250 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#3e9b7a",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "國一新生 Leo 的班上，來了一個想學當人類的機器人 Pip。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Strange New Classmate",
+   "zhTitle": "奇怪的新同學",
+   "words": [
+    {"en": "nervous", "pos": "adj.", "ipa": "/ˈnɝːvəs/", "zh": "緊張的", "exEn": "I feel nervous before a test.", "exZh": "考試前我會緊張。"},
+    {"en": "special", "pos": "adj.", "ipa": "/ˈspɛʃəl/", "zh": "特別的", "exEn": "Today is a special day.", "exZh": "今天是特別的一天。"},
+    {"en": "robot", "pos": "n.", "ipa": "/ˈroʊbɑːt/", "zh": "機器人", "exEn": "The robot can talk.", "exZh": "這個機器人會說話。"},
+    {"en": "scared", "pos": "adj.", "ipa": "/skɛrd/", "zh": "害怕的", "exEn": "My little sister is scared of dogs.", "exZh": "我妹妹怕狗。"},
+    {"en": "whisper", "pos": "v.", "ipa": "/ˈwɪspɚ/", "zh": "小聲說話", "exEn": "Please whisper in the library.", "exZh": "在圖書館請小聲說話。"},
+    {"en": "neighbor", "pos": "n.", "ipa": "/ˈneɪbɚ/", "zh": "鄰居；旁邊的人", "exEn": "My neighbor has a big dog.", "exZh": "我的鄰居養了一隻大狗。"}
+   ],
+   "sentences": [
+    {"en": "He sits in the last row, next to the window.", "zh": "他坐在最後一排，靠窗。"},
+    {"en": "Everyone stops talking.", "zh": "大家都安靜下來。"},
+    {"en": "Maybe is a good start.", "zh": "「也許」是個好的開始。"}
+   ],
+   "reading": [
+    {"en": "It is the first day of seventh grade. Leo walks into Room 7 and feels nervous. The classroom is big and bright. He does not know many people here. So he sits in the last row, next to the window. He takes out his pencil and starts to draw a small cat.",
+     "zh": "今天是國一開學第一天。Leo 走進七號教室，覺得很緊張。教室又大又明亮，這裡他認識的人不多。所以他坐到最後一排，靠窗的位子。他拿出鉛筆，開始畫一隻小貓。"},
+    {"en": "The bell rings. Ms. Chen, the teacher, smiles at the class. \"Good morning, everyone,\" she says. \"Today we have a special new student.\" The door opens, and everyone stops talking. A small silver robot rolls into the room. It has round blue eyes and two short metal arms.",
+     "zh": "鐘聲響了。陳老師對全班微笑。「大家早安，」她說，「今天我們有一位特別的新同學。」門打開了，大家都安靜下來。一個銀色的小機器人滑進教室。它有圓圓的藍眼睛，還有兩隻短短的金屬手臂。"},
+    {"en": "\"Hello,\" says the robot. \"My name is Pip. I am here to learn.\" Its voice sounds a little funny. Some students laugh. Some students look scared. A girl in the front row turns to her friend. \"Is this a joke?\" she whispers. Ms. Chen shakes her head. \"It is not a joke. Pip will study with us this year.\"",
+     "zh": "「哈囉，」機器人說，「我的名字是 Pip，我是來學習的。」它的聲音聽起來有點好笑。有些同學笑了，有些同學看起來很害怕。前排一個女生轉頭對朋友小聲說：「這是在開玩笑嗎？」陳老師搖搖頭：「不是開玩笑。Pip 今年會跟我們一起上課。」"},
+    {"en": "Then Ms. Chen points to the empty seat next to Leo. \"Pip, you can sit there.\" The robot rolls to the back of the room. It stops next to Leo's desk, and its blue eyes blink twice. \"Hello, neighbor,\" Pip says. \"Are you my friend?\" Leo does not know what to say. He looks at the robot. Then he looks at his cat drawing. Finally, he says, \"Um... maybe?\" Pip's eyes turn bright yellow. \"Maybe is a good start,\" it says.",
+     "zh": "接著陳老師指向 Leo 旁邊的空位：「Pip，你可以坐那裡。」機器人滑到教室後面，停在 Leo 的桌子旁，藍眼睛眨了兩下。「哈囉，鄰座，」Pip 說，「你是我的朋友嗎？」Leo 不知道該說什麼。他看看機器人，又看看自己畫的貓。最後他說：「呃……也許吧？」Pip 的眼睛變成亮黃色。「『也許』是個好的開始，」它說。"}
+   ],
+   "gloss": {
+    "first": "第一", "seventh": "第七", "grade": "年級", "walks": "走", "feels": "覺得", "classroom": "教室",
+    "bright": "明亮的", "know": "認識；知道", "sits": "坐", "last": "最後的", "row": "排", "window": "窗戶",
+    "takes": "拿", "pencil": "鉛筆", "starts": "開始", "draw": "畫", "bell": "鐘", "rings": "（鐘）響",
+    "teacher": "老師", "smiles": "微笑", "class": "班級", "student": "學生", "students": "學生們", "door": "門",
+    "opens": "打開", "everyone": "每個人", "stops": "停止", "talking": "說話", "silver": "銀色的",
+    "rolls": "滾動；滑行", "round": "圓的", "eyes": "眼睛", "short": "短的", "metal": "金屬", "arms": "手臂",
+    "learn": "學習", "voice": "聲音", "sounds": "聽起來", "funny": "好笑的", "laugh": "笑", "front": "前面",
+    "girl": "女孩", "turns": "轉身；變成", "turn": "變成", "friend": "朋友", "joke": "玩笑", "shakes": "搖",
+    "head": "頭", "study": "讀書；學習", "year": "年", "points": "指向", "empty": "空的", "seat": "座位",
+    "back": "後面", "room": "房間", "desk": "書桌", "blink": "眨眼", "twice": "兩次", "finally": "最後",
+    "drawing": "圖畫", "maybe": "也許", "yellow": "黃色的", "good": "好的", "start": "開始", "small": "小的",
+    "cat": "貓", "says": "說", "say": "說", "looks": "看；看起來", "look": "看起來", "many": "很多",
+    "people": "人們", "morning": "早上", "today": "今天", "new": "新的", "little": "一點；小的", "some": "一些",
+    "blue": "藍色的", "next": "旁邊；下一個", "big": "大的", "day": "天", "will": "將會", "name": "名字"
+   },
+   "quiz": [
+    {"type": "meaning", "prompt": "「nervous」是什麼意思？", "options": ["緊張的", "生氣的", "開心的", "累的"], "answer": 0, "explain": "nervous 是緊張的。Leo 第一天上學覺得 nervous。"},
+    {"type": "meaning", "prompt": "「whisper」是什麼意思？", "options": ["小聲說話", "大聲唱歌", "跑步", "寫字"], "answer": 0, "explain": "whisper 是小聲說話，像在圖書館裡那樣。"},
+    {"type": "listen", "prompt": "聽一聽，選出你聽到的單字。", "options": ["robot", "rabbit", "rocket", "ribbon"], "answer": 0, "explain": "你聽到的是 robot（機器人）。", "speak": "robot"},
+    {"type": "cloze", "prompt": "My ______ lives next door.", "options": ["neighbor", "robot", "pencil", "bell"], "answer": 0, "explain": "住在隔壁的人是 neighbor（鄰居）。"},
+    {"type": "reading", "prompt": "Leo 坐在教室的哪裡？", "options": ["最後一排，靠窗", "第一排，正中間", "老師旁邊", "門口旁邊"], "answer": 0, "explain": "文章說：he sits in the last row, next to the window."},
+    {"type": "reading", "prompt": "Pip 長什麼樣子？", "options": ["銀色的小機器人，有藍色圓眼睛", "很高的金色機器人", "一隻會說話的小貓", "戴眼鏡的新老師"], "answer": 0, "explain": "文章說：A small silver robot... round blue eyes."},
+    {"type": "reading", "prompt": "Pip 問「你是我的朋友嗎？」，Leo 怎麼回答？", "options": ["也許吧", "當然是", "不是", "他沒有說話"], "answer": 0, "explain": "Leo 說：Um... maybe?"},
+    {"type": "infer", "prompt": "Pip 的眼睛變成亮黃色，最可能表示什麼？", "options": ["它很開心", "它壞掉了", "它很生氣", "它想睡覺"], "answer": 0, "explain": "Pip 接著說「Maybe is a good start」，可見它很高興。"}
+   ]
+  }
+ ]
+}

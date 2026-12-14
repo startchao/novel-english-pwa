@@ -1,0 +1,2204 @@
+{
+ "id": "senior",
+ "level": 4,
+ "legacy": true,
+ "title": "Wonder",
+ "titleZh": "奇蹟男孩",
+ "author": "R.J. Palacio",
+ "levelNote": "學測字彙程度・每課 11 個單字・含詞彙變化與句型拆解",
+ "passLine": 0.8,
+ "accent": "#2b4c9b",
+ "cover": "covers/senior.webp",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "An Ordinary Boy?",
+   "zhTitle": "普通的男孩？",
+   "words": [
+    {
+     "en": "ordinary",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrdənˌeri/",
+     "zh": "普通的；平凡的",
+     "exEn": "I know I am not an ordinary kid.",
+     "exZh": "我知道我不是個普通的孩子。",
+     "forms": "extraordinary (adj.) 非凡的"
+    },
+    {
+     "en": "surgery",
+     "pos": "n.",
+     "ipa": "/ˈsɝːdʒəri/",
+     "zh": "手術",
+     "exEn": "He has had many surgeries on his face.",
+     "exZh": "他的臉動過很多次手術。",
+     "forms": "surgical (adj.) 手術的"
+    },
+    {
+     "en": "condition",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃən/",
+     "zh": "（身體）狀況；疾病",
+     "exEn": "His condition makes his face look different.",
+     "exZh": "他的身體狀況讓他的臉看起來不一樣。",
+     "forms": "in good condition 狀況良好"
+    },
+    {
+     "en": "appearance",
+     "pos": "n.",
+     "ipa": "/əˈpɪrəns/",
+     "zh": "外表；外貌",
+     "exEn": "We should not judge people by their appearance.",
+     "exZh": "我們不該以貌取人。",
+     "forms": "appear (v.) 出現；看起來"
+    },
+    {
+     "en": "stare",
+     "pos": "v.",
+     "ipa": "/ster/",
+     "zh": "盯著看",
+     "exEn": "People often stare at him on the street.",
+     "exZh": "人們常在街上盯著他看。",
+     "forms": "stare at 盯著……看"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "耳語；低聲說話",
+     "exEn": "The kids whisper when he walks by.",
+     "exZh": "他走過時，孩子們竊竊私語。",
+     "forms": "whisper to 對……耳語"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "He tries not to notice their looks.",
+     "exZh": "他試著不去在意那些目光。",
+     "forms": "notice sb. doing sth. 注意到某人正在做某事"
+    },
+    {
+     "en": "attitude",
+     "pos": "n.",
+     "ipa": "/ˈætəˌtuːd/",
+     "zh": "態度",
+     "exEn": "His positive attitude helps him face hard days.",
+     "exZh": "他正向的態度幫助他面對困難的日子。",
+     "forms": "attitude toward 對……的態度"
+    },
+    {
+     "en": "eventually",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃəwəli/",
+     "zh": "最後；終於",
+     "exEn": "Eventually, he got used to the stares.",
+     "exZh": "最後，他習慣了那些目光。",
+     "forms": "eventual (adj.) 最終的"
+    },
+    {
+     "en": "private",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvɪt/",
+     "zh": "私人的；私立的",
+     "exEn": "He will go to a private school this year.",
+     "exZh": "他今年要去一所私立學校。",
+     "forms": "privacy (n.) 隱私"
+    },
+    {
+     "en": "homeschool",
+     "pos": "v.",
+     "ipa": "/ˈhoʊmˌskuːl/",
+     "zh": "在家自學",
+     "exEn": "His mom homeschooled him for years.",
+     "exZh": "他媽媽讓他在家自學了好多年。",
+     "forms": "be homeschooled 在家自學"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I know I'm not an ordinary ten-year-old kid.",
+     "zh": "我知道我不是個普通的十歲孩子。",
+     "breakdown": "句型：I know + (that) 子句。「I'm not an ordinary...」是否定句，ordinary 為形容詞修飾 kid。"
+    },
+    {
+     "en": "I have had twenty-seven surgeries since I was born.",
+     "zh": "我從出生到現在動過二十七次手術。",
+     "breakdown": "句型：現在完成式 have had + since + 過去時間點，表示從過去延續到現在的經驗。"
+    },
+    {
+     "en": "Whatever people think of my face, I cannot change it.",
+     "zh": "不管別人怎麼看我的臉，我都無法改變它。",
+     "breakdown": "句型：Whatever 引導讓步子句 = No matter what，放在句首表示「無論……」。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "August Pullman — Auggie to everyone who knows him — is ten years old, and in most ways he is completely ordinary. He likes ice cream and riding his bike. He plays video games, loves Star Wars, and tells jokes that make his sister roll her eyes. He has a dog named Daisy and a room full of toys. If you talked to him on the phone, you would never guess that anything about him was unusual. Auggie knows this, and he also knows the other truth: he is not an ordinary ten-year-old kid, and the reason is written on his face.",
+     "zh": "奧古斯特・普曼——認識他的人都叫他奧吉——今年十歲，在大多數方面，他完全就是個普通的孩子。他喜歡冰淇淋和騎腳踏車，玩電玩，熱愛星際大戰，還會講讓姐姐翻白眼的笑話。他有一隻叫黛西的狗，和一房間的玩具。如果你在電話裡跟他聊天，你絕對猜不到他有什麼不尋常。奧吉知道這一點，他也知道另一個真相：他不是一個普通的十歲孩子，而原因就寫在他的臉上。"
+    },
+    {
+     "en": "Auggie was born with a rare medical condition that shaped his face very differently from other children's. His eyes sit lower than they should. His ears are tiny, his cheeks are sunken, and his jaw never grew the way doctors expected. Since he was a baby, he has had surgery after surgery — twenty-seven in all — to help him breathe, eat, hear, and see. Each operation left him smaller and braver. The doctors did wonders, his parents say, but no surgery could give him a face that people would call normal.",
+     "zh": "奧吉出生時就帶有一種罕見的疾病，讓他的臉和別的孩子非常不一樣。他的眼睛位置比正常低，耳朵很小，臉頰凹陷，下巴也沒有如醫生預期地長好。從嬰兒時期起，他動了一次又一次手術——總共二十七次——幫助他呼吸、進食、聽和看。每一次手術都讓他更瘦小，也更勇敢。爸媽說，醫生創造了奇蹟，但沒有任何手術能給他一張人們會稱為「正常」的臉。"
+    },
+    {
+     "en": "Because of his appearance, the world outside his home has never been easy. When Auggie walks down the street, people stare. Some stare openly, as if he were an animal in a zoo. Others look once, look away quickly, and then whisper to the person beside them. Children are the most honest: they point, they gasp, and sometimes they run back to their parents. Over the years, Auggie has developed a quiet system for surviving these moments. He looks down at the ground. He lets his hair fall over his face. He pretends not to notice — and he has become very, very good at pretending.",
+     "zh": "因為他的外表，家門外的世界從來都不容易。當奧吉走在街上，人們會盯著他看。有些人明目張膽地盯著，好像他是動物園裡的動物；有些人看一眼、迅速移開視線，然後對身旁的人耳語。孩子們最誠實：他們會指著他、倒抽一口氣，有時還會跑回爸媽身邊。這些年來，奧吉發展出一套安靜的生存方法：他低頭看著地面，讓頭髮垂下來遮住臉，假裝沒有注意到——而他假裝的功夫已經練得非常、非常好。"
+    },
+    {
+     "en": "To protect him, his parents kept his world small. Auggie never went to school. His mother, a former children's book illustrator, homeschooled him at the kitchen table, teaching him reading, math, and stories about the wide world he rarely saw. At home, nobody stared. At home, his face was simply his face, and his family's attitude was simple: he was loved, completely and without question. It was a safe life, and in many ways a happy one. But it was also a private, sheltered life, and deep down Auggie knew that the real world was waiting for him somewhere beyond the front door.",
+     "zh": "為了保護他，爸媽把他的世界守得很小。奧吉從來沒有上過學。他的媽媽以前是童書插畫家，在廚房的餐桌旁教他在家自學，教他閱讀、數學，還有他很少親眼見到的廣大世界的故事。在家裡，沒有人盯著他看；在家裡，他的臉就只是他的臉，家人的態度很簡單：他被愛著，完全地、毫無疑問地被愛著。那是安全的生活，在很多方面也是快樂的生活。但那也是一種私密的、受庇護的生活，而在內心深處，奧吉知道，真正的世界正在大門外的某個地方等著他。"
+    },
+    {
+     "en": "This year, everything is going to change. Auggie's father has been talking quietly with a private school called Beecher Prep, and his mother believes it is time — time for Auggie to learn the things a kitchen table cannot teach: how to make friends, how to face a room full of strangers, how to be a kid among kids. Auggie is not sure. School means hundreds of new eyes, all staring at once. But it also means something he has wanted for years without ever saying it out loud. Eventually, every bird has to leave the nest. Auggie folded his arms, took a deep breath, and said he would try.",
+     "zh": "今年，一切都要改變了。奧吉的爸爸一直在悄悄和一所叫畢徹預備學校的私立學校聯繫，媽媽認為時候到了——是時候讓奧吉學習廚房餐桌教不了的東西：如何交朋友、如何面對滿屋子的陌生人、如何在孩子群中當一個孩子。奧吉不太確定。上學意味著幾百雙新的眼睛，會同時盯著他看。但上學也意味著一件他多年來渴望、卻從未說出口的事。每一隻小鳥，最終都必須離巢。奧吉抱著手臂，深吸一口氣，說他願意試試看。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「eventually」是什麼意思？",
+     "options": [
+      "立刻",
+      "最後；終於",
+      "偶爾",
+      "從不"
+     ],
+     "answer": 1,
+     "explain": "eventually 指經過一段時間後，最終發生。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「appearance」是什麼意思？",
+     "options": [
+      "態度",
+      "手術",
+      "外表；外貌",
+      "隱私"
+     ],
+     "answer": 2,
+     "explain": "appearance 是外表、外貌，動詞是 appear。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "People should not judge others by their ______.",
+     "options": [
+      "appearance",
+      "surgery",
+      "attitude",
+      "privacy"
+     ],
+     "answer": 0,
+     "explain": "judge by appearance 是「以貌取人」。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He has lived in this town ______ he was born.",
+     "options": [
+      "until",
+      "since",
+      "while",
+      "unless"
+     ],
+     "answer": 1,
+     "explain": "現在完成式搭配 since + 過去時間點。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，奧吉之前為什麼沒有上學？",
+     "options": [
+      "他不喜歡讀書",
+      "因為他的臉，媽媽讓他在家自學",
+      "家裡附近沒有學校",
+      "他身體太弱不能出門"
+     ],
+     "answer": 1,
+     "explain": "長文說：Because of his face, Auggie did not go to school. His mother homeschooled him."
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，奧吉面對路人的目光時通常怎麼做？",
+     "options": [
+      "大聲罵回去",
+      "跑回家哭",
+      "低下頭，假裝沒注意到",
+      "請姐姐幫忙"
+     ],
+     "answer": 2,
+     "explain": "長文說他學會 look down and pretend not to notice。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A Tour of the New School",
+   "zhTitle": "參觀新學校",
+   "words": [
+    {
+     "en": "principal",
+     "pos": "n.",
+     "ipa": "/ˈprɪnsəpəl/",
+     "zh": "校長",
+     "exEn": "The principal welcomed Auggie warmly.",
+     "exZh": "校長熱情地歡迎奧吉。",
+     "forms": "principal's office 校長室"
+    },
+    {
+     "en": "tour",
+     "pos": "n./v.",
+     "ipa": "/tʊr/",
+     "zh": "參觀；導覽",
+     "exEn": "Three students gave him a tour of the school.",
+     "exZh": "三個學生帶他參觀學校。",
+     "forms": "take a tour of 參觀……"
+    },
+    {
+     "en": "homeroom",
+     "pos": "n.",
+     "ipa": "/ˈhoʊmˌruːm/",
+     "zh": "導師班教室；班級時間",
+     "exEn": "Homeroom is the first class of the day.",
+     "exZh": "班級時間是每天的第一堂課。",
+     "forms": "homeroom teacher 導師"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskedʒuːl/",
+     "zh": "課表；行程表",
+     "exEn": "Auggie checked his class schedule.",
+     "exZh": "奧吉查看他的課表。",
+     "forms": "on schedule 按計畫進行"
+    },
+    {
+     "en": "auditorium",
+     "pos": "n.",
+     "ipa": "/ˌɔːdəˈtɔːriəm/",
+     "zh": "禮堂",
+     "exEn": "The whole school meets in the auditorium.",
+     "exZh": "全校在禮堂集合。",
+     "forms": "audience (n.) 觀眾"
+    },
+    {
+     "en": "comment",
+     "pos": "n./v.",
+     "ipa": "/ˈkɑːment/",
+     "zh": "評論；評語",
+     "exEn": "Julian made a rude comment about Auggie's face.",
+     "exZh": "朱利安對奧吉的臉說了無禮的評論。",
+     "forms": "make a comment 發表評論"
+    },
+    {
+     "en": "rude",
+     "pos": "adj.",
+     "ipa": "/ruːd/",
+     "zh": "無禮的；粗魯的",
+     "exEn": "It is rude to point at people.",
+     "exZh": "指著別人是很無禮的。",
+     "forms": "rudely (adv.) 無禮地"
+    },
+    {
+     "en": "pretend",
+     "pos": "v.",
+     "ipa": "/prɪˈtend/",
+     "zh": "假裝",
+     "exEn": "He pretended not to hear the comment.",
+     "exZh": "他假裝沒聽到那句評論。",
+     "forms": "pretend to do sth. 假裝做某事"
+    },
+    {
+     "en": "guide",
+     "pos": "n./v.",
+     "ipa": "/ɡaɪd/",
+     "zh": "嚮導；引導",
+     "exEn": "Jack was one of the student guides.",
+     "exZh": "傑克是學生嚮導之一。",
+     "forms": "guidebook (n.) 旅遊指南"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "Auggie felt nervous on his first visit.",
+     "exZh": "第一次參觀時，奧吉感到緊張。",
+     "forms": "nervousness (n.) 緊張"
+    },
+    {
+     "en": "locker",
+     "pos": "n.",
+     "ipa": "/ˈlɑːkɚ/",
+     "zh": "置物櫃",
+     "exEn": "Each student has a locker in the hallway.",
+     "exZh": "每個學生在走廊都有置物櫃。",
+     "forms": "locker room 更衣室"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The principal asked three students to show me around.",
+     "zh": "校長請三位學生帶我四處看看。",
+     "breakdown": "句型：ask sb. to do sth. 請某人做某事；show sb. around 帶某人參觀。"
+    },
+    {
+     "en": "One of them kept making rude comments about my face.",
+     "zh": "其中一個人不停對我的臉說無禮的話。",
+     "breakdown": "句型：keep doing sth. 不停地做某事；make comments about 對……發表評論。"
+    },
+    {
+     "en": "I pretended not to care, but his words hurt.",
+     "zh": "我假裝不在意，但他的話傷了我。",
+     "breakdown": "句型：pretend not to do sth. 假裝沒有做某事；but 連接轉折。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The visit was arranged for a warm morning in August, a few weeks before the school year began. Auggie and his mother walked up the steps of Beecher Prep together, and Auggie's stomach felt like it was full of butterflies. The building was bigger than he had imagined — tall windows, wide halls, and a front door that seemed to swallow him as he walked in. This was it. Not a picture of a school, not a story about a school. A real school, and soon it would be his.",
+     "zh": "參觀安排在八月一個溫暖的早晨，距離開學還有幾週。奧吉和媽媽一起走上畢徹預備學校的台階，奧吉的胃感覺像裝滿了蝴蝶。這棟建築比他想像的還大——高高的窗戶、寬敞的走廊，還有一扇彷彿會把他吞下去的大門。就是這裡了。不是學校的圖片，不是關於學校的故事，是一所真正的學校，而很快地，它就會是他的學校。"
+    },
+    {
+     "en": "The principal, Mr. Tushman, met them in his office with a warm handshake and a joke about his own name, which made Auggie's mother laugh and helped Auggie relax a little. Mr. Tushman had kind eyes, and he looked at Auggie the way Auggie's family looked at him — at his eyes, not at his cheeks or his jaw. “We are very glad you're coming, August,” he said. Then he explained that three students had volunteered — well, had been asked — to give the new boy a tour of the school. “They'll show you everything,” he promised.",
+     "zh": "校長圖許曼先生在辦公室裡迎接他們，熱情地握手，還拿自己的名字開了個玩笑，讓奧吉的媽媽笑了出來，也讓奧吉放鬆了一點。圖許曼先生的眼神很溫和，他看奧吉的方式和奧吉的家人一樣——看著他的眼睛，而不是他的臉頰或下巴。「我們非常高興你能來，奧古斯特，」他說。接著他解釋，有三位學生自願——好吧，是被請來——帶這位新生參觀學校。「他們會帶你看所有的地方，」他保證。"
+    },
+    {
+     "en": "The three guides were waiting outside the office. Charlotte was bright and talkative, the kind of student who knew every rule and loved explaining them. Jack was quieter, with messy hair and an easy shrug, and he gave Auggie a small, genuine smile. And then there was Julian, neat and confident, who looked at Auggie's face a second too long before he said hello. The tour began: the auditorium with its red seats, the science labs, the music room, the library, and long halls lined with lockers, where Auggie picked out the locker that would be his and practiced the combination lock with nervous fingers.",
+     "zh": "三位嚮導在辦公室外等著。夏綠蒂活潑又多話，是那種知道每條校規、還很愛講解的學生。傑克比較安靜，頭髮亂亂的，聳肩的樣子很隨和，他給了奧吉一個小小而真誠的微笑。然後是朱利安，整潔又自信，他在打招呼之前，多盯了奧吉的臉一秒。他們開始參觀：有紅色座椅的禮堂、科學實驗室、音樂教室、圖書館，還有長長的走廊，兩旁是一整排置物櫃，奧吉在那裡選了他將來的置物櫃，用緊張的手指練習開密碼鎖。"
+    },
+    {
+     "en": "Charlotte talked almost without stopping — about homeroom, about the class schedule, about which teachers were strict and which were kind. Jack answered Auggie's questions simply and honestly. But Julian kept doing something else. He asked questions that were not really questions at all. He asked about Auggie's hair, his eyes, his face — each question a small, sharp comment dressed up as curiosity. “Has he always looked like that?” he asked the others, as if Auggie were not standing right there. It was rude in a way that was hard to call out, because every word could hide behind a smile.",
+     "zh": "夏綠蒂幾乎沒有停下來過——她講班級時間、講課表、講哪些老師嚴格、哪些老師親切。傑克簡單又誠實地回答奧吉的問題。但朱利安一直在做另一件事。他問的問題根本不是問題。他問奧吉的頭髮、眼睛、臉——每個問題都是一句小小的、尖銳的評論，偽裝成好奇心。「他一直都是長這樣嗎？」他問其他人，好像奧吉根本不在場一樣。那是一種很難當場指責的無禮，因為每一句話都可以躲在微笑後面。"
+    },
+    {
+     "en": "Auggie did what he had trained himself to do for ten years: he pretended not to care. He smiled at the right moments, nodded at the right moments, and kept his real feelings locked somewhere deep inside. On the walk home, his mother asked how it had gone, and he said, “Fine.” It was not exactly a lie. Parts of the day had been wonderful — the library, the science labs, Jack's smile. But that night, lying in bed, Auggie counted the days until the first day of school. He was counting with two feelings at once, and he could not decide which one was bigger: he was excited, and he was terrified, and both were completely true.",
+     "zh": "奧吉做了他十年來訓練自己做的事：他假裝不在意。他在對的時刻微笑，在對的時刻點頭，把真正的感受鎖在內心深處。回家的路上，媽媽問他今天如何，他說：「還不錯。」這不完全是謊言。這一天有些部分真的很棒——圖書館、科學實驗室、傑克的微笑。但那天晚上，躺在床上，奧吉數著距離開學第一天的日子。他同時帶著兩種感覺在數，而且分不出哪一種比較大：他很期待，也很害怕，而這兩種感覺都是真的。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「auditorium」是什麼意思？",
+     "options": [
+      "實驗室",
+      "禮堂",
+      "置物櫃",
+      "辦公室"
+     ],
+     "answer": 1,
+     "explain": "auditorium 是學校集會用的禮堂。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「pretend」是什麼意思？",
+     "options": [
+      "假裝",
+      "注意",
+      "評論",
+      "歡迎"
+     ],
+     "answer": 0,
+     "explain": "pretend 是假裝，pretend not to hear 是假裝沒聽到。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The teacher asked us ______ the new student around the school.",
+     "options": [
+      "show",
+      "to show",
+      "showing",
+      "showed"
+     ],
+     "answer": 1,
+     "explain": "ask sb. to do sth.，所以用 to show。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Julian kept ______ mean things about Auggie.",
+     "options": [
+      "say",
+      "to say",
+      "saying",
+      "said"
+     ],
+     "answer": 2,
+     "explain": "keep doing sth. 表示不停地做某事，用 saying。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，朱利安在參觀時做了什麼？",
+     "options": [
+      "帶奧吉去實驗室",
+      "不停問其實是評論奧吉臉孔的問題",
+      "幫奧吉拿書包",
+      "請奧吉吃午餐"
+     ],
+     "answer": 1,
+     "explain": "長文說他的問題其實是 comments about Auggie's face。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，奧吉對開學的心情是？",
+     "options": [
+      "完全不在乎",
+      "只覺得興奮",
+      "不確定是期待還是害怕",
+      "非常生氣"
+     ],
+     "answer": 2,
+     "explain": "長文最後：he is not sure if he is excited or scared."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The First Day and a New Friend",
+   "zhTitle": "開學第一天與新朋友",
+   "words": [
+    {
+     "en": "cafeteria",
+     "pos": "n.",
+     "ipa": "/ˌkæfəˈtɪriə/",
+     "zh": "學校餐廳",
+     "exEn": "At lunch, the cafeteria was loud and crowded.",
+     "exZh": "午餐時間，餐廳又吵又擠。",
+     "forms": "cafeteria line 排隊取餐的隊伍"
+    },
+    {
+     "en": "tray",
+     "pos": "n.",
+     "ipa": "/treɪ/",
+     "zh": "托盤",
+     "exEn": "He carried his lunch tray to an empty table.",
+     "exZh": "他端著午餐托盤走向一張空桌子。",
+     "forms": "a tray of food 一盤食物"
+    },
+    {
+     "en": "include",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːd/",
+     "zh": "包括；接納",
+     "exEn": "Good friends include everyone in the game.",
+     "exZh": "好朋友會讓每個人都加入遊戲。",
+     "forms": "including (prep.) 包括"
+    },
+    {
+     "en": "exclude",
+     "pos": "v.",
+     "ipa": "/ɪkˈskluːd/",
+     "zh": "排除；排斥",
+     "exEn": "No one should be excluded because of their face.",
+     "exZh": "沒有人應該因為長相被排斥。",
+     "forms": "exclusion (n.) 排斥"
+    },
+    {
+     "en": "plague",
+     "pos": "n.",
+     "ipa": "/pleɪɡ/",
+     "zh": "瘟疫；（比喻）避之唯恐不及的事",
+     "exEn": "Some kids treated him like he had the plague.",
+     "exZh": "有些孩子把他當成瘟疫一樣躲避。",
+     "forms": "avoid like the plague 避之唯恐不及"
+    },
+    {
+     "en": "kindness",
+     "pos": "n.",
+     "ipa": "/ˈkaɪndnəs/",
+     "zh": "善良；好意",
+     "exEn": "A little kindness can change someone's day.",
+     "exZh": "一點點善意就能改變別人的一天。",
+     "forms": "kind (adj.) 善良的"
+    },
+    {
+     "en": "precept",
+     "pos": "n.",
+     "ipa": "/ˈpriːsept/",
+     "zh": "格言；行為準則",
+     "exEn": "The teacher writes a new precept every month.",
+     "exZh": "老師每個月寫一句新的格言。",
+     "forms": "live by a precept 以某格言為準則"
+    },
+    {
+     "en": "giggle",
+     "pos": "v.",
+     "ipa": "/ˈɡɪɡəl/",
+     "zh": "咯咯地笑",
+     "exEn": "The girls giggled when he walked in.",
+     "exZh": "他走進來時，女孩們咯咯地笑。",
+     "forms": "giggle at 對……偷笑"
+    },
+    {
+     "en": "courage",
+     "pos": "n.",
+     "ipa": "/ˈkɝːɪdʒ/",
+     "zh": "勇氣",
+     "exEn": "It took courage to sit with the new boy.",
+     "exZh": "坐到新生旁邊需要勇氣。",
+     "forms": "courageous (adj.) 勇敢的"
+    },
+    {
+     "en": "alone",
+     "pos": "adj./adv.",
+     "ipa": "/əˈloʊn/",
+     "zh": "獨自的；單獨地",
+     "exEn": "He ate lunch alone on the first day.",
+     "exZh": "第一天他獨自吃午餐。",
+     "forms": "leave sb. alone 不要打擾某人"
+    },
+    {
+     "en": "invite",
+     "pos": "v.",
+     "ipa": "/ɪnˈvaɪt/",
+     "zh": "邀請",
+     "exEn": "Summer invited Auggie to sit with her.",
+     "exZh": "小夏邀請奧吉和她一起坐。",
+     "forms": "invitation (n.) 邀請；邀請函"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It took a lot of courage to sit down next to me.",
+     "zh": "坐到我旁邊需要很大的勇氣。",
+     "breakdown": "句型：It takes + 時間/勇氣 + to do sth. 做某事需要……。"
+    },
+    {
+     "en": "She didn't sit with me because the teacher told her to.",
+     "zh": "她坐在我旁邊，不是因為老師叫她這麼做。",
+     "breakdown": "句型：not... because... 「不是因為……」，否定的是原因而非整件事。"
+    },
+    {
+     "en": "When you exclude someone, you hurt them without saying a word.",
+     "zh": "當你排斥一個人，你一句話不說也能傷到他。",
+     "breakdown": "句型：without + V-ing 表示「在沒有……的情況下」。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The first day of school began early, with Auggie standing in front of his closet, changing his shirt three times. By eight o'clock he was walking through the doors of Beecher Prep with his new backpack, trying to look like a boy who had done this a hundred times. The morning classes were almost a relief: teachers talked, students took notes, and there were rules for everything. But Auggie could feel the eyes. In every classroom, heads turned when he entered. In every hallway, conversations paused as he passed, then started again in whispers and giggles behind his back.",
+     "zh": "開學第一天開始得很早，奧吉站在衣櫃前，換了三次衣服。八點鐘，他背著新書包走進畢徹預備學校的大門，努力裝出做過一百次的樣子。上午的課程幾乎讓他鬆一口氣：老師講課、學生做筆記，一切都有規則。但奧吉能感覺到那些目光。在每間教室，他一走進去，頭就轉過來。在每條走廊上，他經過時談話會停頓，然後在他背後以耳語和咯咯笑聲重新開始。"
+    },
+    {
+     "en": "Then came lunch — the hour Auggie had been dreading most. The cafeteria was enormous, loud, and crowded, a sea of trays and shouting kids. At Beecher Prep, lunch tables were like countries with strict borders: everyone knew where they belonged, and everyone could see who did not belong anywhere. Auggie carried his tray past table after table. Nobody waved him over. Nobody called his name. A few students glanced at his face and quickly looked down at their food. He chose an empty table at the back, sat down alone, and tried to eat carefully, chewing with his mouth closed, making himself as small as possible.",
+     "zh": "接著是午餐——奧吉最害怕的一小時。學校餐廳又大又吵又擠，是一片托盤和大喊大叫的孩子的海洋。在畢徹預備學校，午餐桌就像有嚴格邊界的國家：每個人都知道自己屬於哪裡，也都看得出誰哪裡都不屬於。奧吉端著托盤走過一張又一張桌子。沒有人向他招手，沒有人喊他的名字。幾個學生瞥了他的臉一眼，迅速低頭看自己的食物。他選了後面一張空桌子，獨自坐下，小心地吃飯，閉著嘴咀嚼，讓自己縮得越小越好。"
+    },
+    {
+     "en": "By the second week, Auggie understood that something worse than staring was happening. Some of the boys had invented a game they called the Plague. If a student touched Auggie — brushed his arm in the hall, shared a book, bumped his shoulder — that student had thirty seconds to wash or wipe his hands, or he would “catch” it. Kids wiped their hands on their pants after touching the same door handle as him. Nobody said it to his face. They did not have to. Being excluded does not always come with cruel words; sometimes it is just a hundred small movements away from you, every single day.",
+     "zh": "到了第二週，奧吉明白有一件比盯著看更糟的事正在發生。一些男孩發明了一個叫「瘟疫」的遊戲。如果有學生碰到奧吉——在走廊上擦到他的手臂、共用一本書、撞到他的肩膀——那個學生有三十秒的時間洗手或擦手，否則就會「被傳染」。孩子們在碰了和他同一個門把之後，會把手在褲子上擦一擦。沒有人當面對他說這些。他們也不需要。被排斥不一定伴隨著殘忍的話；有時候，它只是一百個每天遠離你的小動作。"
+    },
+    {
+     "en": "And then, one lunch period, a girl sat down across from him. Her name was Summer — Summer Dawson — and she had a warm, easy smile. She did not sit with him because a teacher had told her to. No teacher had. She sat down because, as she explained later, he looked lonely, and she was tired of the table where she usually sat, where the popular girls spent lunch deciding who was in and who was out. “I'm Summer,” she said. “Hey,” said Auggie. “I'm August.” She grinned. “Cool. Then we both have summer names.” It was a tiny joke, and it broke the loneliness of the whole day like sunlight breaking through cloud.",
+     "zh": "然後，在某個午餐時間，一個女孩在他對面坐了下來。她的名字叫小夏——小夏・道森——她有一個溫暖、輕鬆的笑容。她坐在他旁邊，不是因為老師叫她這麼做。沒有老師這樣要求。她坐下來是因為——如她後來解釋的——他看起來很孤單，而且她厭倦了平常坐的那張桌子，那些受歡迎的女孩在那裡用午餐時間決定誰能加入、誰被排除。「我叫小夏，」她說。「嗨，」奧吉說，「我叫奧古斯特。」她咧嘴笑了。「酷。那我們都有夏天的名字。」這是一個小小的笑話，卻像陽光穿透雲層一樣，打破了整天的孤單。"
+    },
+    {
+     "en": "It took courage to sit at that table — more courage, perhaps, than anyone at Beecher Prep understood. Summer knew the other girls would talk. She knew sitting with the new boy might cost her place at the popular table. She invited him into conversation anyway: about Halloween, about books, about nothing important at all. Years later, Auggie would still remember that lunch as the best part of his hardest week. Kindness is rarely loud. Sometimes it is just a girl, a tray, and a chair pulled out at the right moment — and it changes everything.",
+     "zh": "坐在那張桌子旁需要勇氣——也許比畢徹預備學校任何人理解的還要多。小夏知道其他女孩會說閒話。她知道和這個新生坐在一起，可能會讓她失去在受歡迎桌子的位置。但她還是邀請他加入談話：聊萬聖節、聊書、聊一點都不重要的事。多年以後，奧吉仍然會記得那頓午餐，是他最艱難的一週中最美好的部分。善良很少是喧鬧的。有時候，它只是一個女孩、一個托盤，和在對的時刻拉開的一張椅子——而它改變了一切。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「exclude」是什麼意思？",
+     "options": [
+      "邀請",
+      "包括",
+      "排除；排斥",
+      "鼓勵"
+     ],
+     "answer": 2,
+     "explain": "exclude 是把人排除在外，反義字是 include。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「precept」是什麼意思？",
+     "options": [
+      "課表",
+      "格言；行為準則",
+      "托盤",
+      "評論"
+     ],
+     "answer": 1,
+     "explain": "precept 是指導行為的格言或準則。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "It took great ______ to help the new student.",
+     "options": [
+      "courage",
+      "plague",
+      "tray",
+      "schedule"
+     ],
+     "answer": 0,
+     "explain": "It took courage to... 需要勇氣。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He was hurt ______ a single word from them.",
+     "options": [
+      "with",
+      "without",
+      "by",
+      "from"
+     ],
+     "answer": 1,
+     "explain": "without saying a word：一句話都不說。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，小夏為什麼坐到奧吉旁邊？",
+     "options": [
+      "老師叫她這麼做",
+      "她想借筆記",
+      "她覺得他看起來孤單",
+      "沒有其他座位了"
+     ],
+     "answer": 2,
+     "explain": "長文說：She just thinks he looks lonely."
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，「把他當瘟疫」是什麼意思？",
+     "options": [
+      "覺得他很聰明",
+      "碰到他就趕快擦手、躲避他",
+      "喜歡和他玩",
+      "請他吃午餐"
+     ],
+     "answer": 1,
+     "explain": "孩子們碰到他就擦手，像躲瘟疫一樣。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Halloween Disaster",
+   "zhTitle": "萬聖節的災難",
+   "words": [
+    {
+     "en": "costume",
+     "pos": "n.",
+     "ipa": "/ˈkɑːstuːm/",
+     "zh": "（節日）服裝；戲服",
+     "exEn": "Halloween is his favorite holiday because of the costumes.",
+     "exZh": "萬聖節是他最喜歡的節日，因為可以穿變裝服。",
+     "forms": "wear a costume 穿變裝服"
+    },
+    {
+     "en": "mask",
+     "pos": "n.",
+     "ipa": "/mæsk/",
+     "zh": "面具",
+     "exEn": "Behind a mask, nobody knows who he is.",
+     "exZh": "戴上面具，就沒人知道他是誰。",
+     "forms": "masked (adj.) 戴面具的"
+    },
+    {
+     "en": "overhear",
+     "pos": "v.",
+     "ipa": "/ˌoʊvɚˈhɪr/",
+     "zh": "無意中聽到",
+     "exEn": "Auggie overheard Jack talking about him.",
+     "exZh": "奧吉無意中聽到傑克在談論他。",
+     "forms": "overhear sb. doing sth. 聽到某人正在做某事"
+    },
+    {
+     "en": "mummy",
+     "pos": "n.",
+     "ipa": "/ˈmʌmi/",
+     "zh": "木乃伊",
+     "exEn": "He changed his costume to a mummy at the last minute.",
+     "exZh": "他最後一刻把服裝換成木乃伊。",
+     "forms": "wrap up like a mummy 包得像木乃伊"
+    },
+    {
+     "en": "bleeding",
+     "pos": "adj.",
+     "ipa": "/ˈbliːdɪŋ/",
+     "zh": "流血的",
+     "exEn": "Jack's costume was a bleeding ghost face.",
+     "exZh": "傑克的服裝是流血的鬼臉。",
+     "forms": "bleed (v.) 流血"
+    },
+    {
+     "en": "mean",
+     "pos": "adj.",
+     "ipa": "/miːn/",
+     "zh": "刻薄的；惡劣的",
+     "exEn": "Those were the meanest words he had ever heard.",
+     "exZh": "那是他聽過最刻薄的話。",
+     "forms": "mean to do sth. 故意做某事"
+    },
+    {
+     "en": "cruel",
+     "pos": "adj.",
+     "ipa": "/ˈkruːəl/",
+     "zh": "殘忍的",
+     "exEn": "It is cruel to laugh at someone's face.",
+     "exZh": "嘲笑別人的臉是很殘忍的。",
+     "forms": "cruelty (n.) 殘忍"
+    },
+    {
+     "en": "avoid",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/",
+     "zh": "避開；避免",
+     "exEn": "After that day, Auggie avoided Jack at school.",
+     "exZh": "那天之後，奧吉在學校避開傑克。",
+     "forms": "avoid doing sth. 避免做某事"
+    },
+    {
+     "en": "freak",
+     "pos": "n.",
+     "ipa": "/friːk/",
+     "zh": "怪胎（傷人的用語）",
+     "exEn": "Calling someone a freak is deeply hurtful.",
+     "exZh": "叫別人「怪胎」是非常傷人的。",
+     "forms": "本課收錄是為了理解劇情，請勿用來稱呼他人"
+    },
+    {
+     "en": "upset",
+     "pos": "adj.",
+     "ipa": "/ʌpˈset/",
+     "zh": "難過的；心煩的",
+     "exEn": "He went home early because he felt upset and sick.",
+     "exZh": "他覺得難受又想吐，提早回家了。",
+     "forms": "be upset about 對……感到難過"
+    },
+    {
+     "en": "skeleton",
+     "pos": "n.",
+     "ipa": "/ˈskelətən/",
+     "zh": "骷髏；骨架",
+     "exEn": "Another kid dressed up as a skeleton.",
+     "exZh": "另一個孩子打扮成骷髏。",
+     "forms": "skeleton costume 骷髏裝"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "For one day a year, I can hide behind a mask and just be a normal kid.",
+     "zh": "一年有一天，我可以躲在面具後面，當個普通的孩子。",
+     "breakdown": "句型：hide behind 躲在……後面；just be 強調「只是當……」。"
+    },
+    {
+     "en": "I wish every day could be Halloween.",
+     "zh": "我希望每天都是萬聖節。",
+     "breakdown": "句型：I wish + 假設語氣（could be），表示與現實相反的願望。"
+    },
+    {
+     "en": "He said things about me that I will never forget.",
+     "zh": "他說了一些關於我的話，我永遠不會忘記。",
+     "breakdown": "句型：that 引導關係子句修飾 things，that 在此可省略。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "If you asked Auggie to name his favorite day of the year, he would not choose his birthday or the first day of summer. He would choose Halloween, and his reason was simple: Halloween was the one day when his face did not matter. Behind a mask and inside a costume, he was exactly like every other kid in the hall. Nobody stared. Nobody whispered. Nobody did a double-take and then pretended to be looking at something else. For one whole day, Auggie could walk the corridors of Beecher Prep with his head up, just being normal. He wished, with his whole heart, that every day could be Halloween.",
+     "zh": "如果你問奧吉一年中最喜歡哪一天，他不會選生日，也不會選暑假的第一天。他會選萬聖節，原因很簡單：萬聖節是他的臉唯一不重要的一天。躲在面具後面、穿在變裝服裡面，他和走廊上每個孩子完全一樣。沒有人盯著看，沒有人耳語，沒有人看兩次然後假裝在看別的東西。整整一天，奧吉可以抬著頭走過畢徹預備學校的走廊，只當一個普通的孩子。他打從心底希望，每一天都是萬聖節。"
+    },
+    {
+     "en": "He had planned his costume for weeks: a character from Star Wars, his favorite in the whole galaxy. But on the morning of Halloween, his older sister Via was upset about her own costume and her own plans, and the house filled with a small storm of tears and slammed doors. In the middle of the chaos, Auggie quietly changed his mind. Instead of the costume he had dreamed about, he pulled on an old mummy costume — strips of white cloth wrapped around his whole body and face — and left for school without telling anyone about the change. It was the decision that changed the day.",
+     "zh": "他為服裝計畫了好幾週：一個星際大戰的角色，他在整個銀河系中最喜歡的角色。但萬聖節早上，他的姐姐薇亞為了自己的服裝和自己的計畫而心情不好，家裡充滿了一場小小的眼淚和摔門的風暴。在這片混亂中，奧吉悄悄改變了主意。他沒有穿夢想中的服裝，而是套上一套舊的木乃伊服裝——白色布條纏滿全身和臉——沒有告訴任何人這個改變就出門上學了。正是這個決定，改變了這一天。"
+    },
+    {
+     "en": "The classroom was full of costumes when he slipped into his seat: witches, superheroes, a skeleton, and a boy wearing a screaming ghost mask with fake blood running down its white face — a “bleeding” mask, the coolest costume in the room. Nobody looked twice at the quiet mummy in the corner. Nobody knew it was Auggie. He sat there happily invisible, listening to the class talk about the parade and the parties, feeling for once like a fly on the wall of his own life. And then he heard his name.",
+     "zh": "當他溜進座位時，教室裡滿是變裝服：女巫、超級英雄、一具骷髏，還有一個男孩戴著尖叫的鬼臉面具，假血從白色面具上流下來——一個「流血」的面具，是教室裡最酷的服裝。沒有人多看角落裡那個安靜的木乃伊一眼。沒有人知道那是奧吉。他開心地隱形坐在那裡，聽著全班談論遊行和派對，第一次感覺自己像在牆上旁觀自己生活的蒼蠅。然後，他聽到了自己的名字。"
+    },
+    {
+     "en": "It was Jack Will's voice — Jack, the boy who had given him a tour, the boy who sat with him in class, the boy Auggie had begun to count as his first real friend at school. Jack was talking to Julian and the others, and he did not know the mummy could hear every word. “If I looked like him,” Jack said, laughing, “I swear, I'd…” — and the sentence that followed was so mean, so casually cruel, that Auggie felt it like a punch. The others laughed. Someone used the word “freak.” Auggie sat perfectly still inside his white bandages, and something inside his chest quietly broke.",
+     "zh": "那是傑克・威爾的聲音——傑克，那個帶他參觀學校的男孩、在課堂上坐在他旁邊的男孩、奧吉開始把他算作在學校第一個真正朋友的男孩。傑克正在跟朱利安和其他人說話，他不知道那個木乃伊能聽到每一句話。「如果我長得像他，」傑克笑著說，「我發誓，我會……」——接下來的那句話是那麼刻薄、那麼隨意地殘忍，奧吉感覺它像一記重拳。其他人笑了。有人用了「怪胎」這個詞。奧吉在白色繃帶裡一動不動地坐著，他胸口裡的某個東西悄悄地碎了。"
+    },
+    {
+     "en": "Auggie did not say a word. He stood up, walked out of the classroom, and told the school nurse he felt sick — which was true, in a way; his stomach hurt, his head hurt, and his heart hurt most of all. He went home early, pulled off the mummy costume, and cried into his pillow until there were no tears left. After that day, he avoided Jack completely: no eye contact, no conversation, a cold wall of silence in every shared class. Some words, once overheard, cannot be unheard. Auggie did not know how a friendship could survive them. He was not sure he wanted it to.",
+     "zh": "奧吉一句話也沒說。他站起來，走出教室，告訴學校護士他不舒服——在某種意義上這是真的；他的胃在痛，頭在痛，而心痛得最厲害。他提早回家，扯下木乃伊服裝，把臉埋進枕頭裡哭，直到眼淚流乾。那天之後，他完全避開傑克：沒有眼神接觸，沒有對話，在每堂共同的課上都是一堵冰冷的沉默之牆。有些話，一旦被無意中聽見，就再也無法當作沒聽過。奧吉不知道一段友誼要如何熬過這些話。他也不確定自己希望它熬過去。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「overhear」是什麼意思？",
+     "options": [
+      "大聲宣布",
+      "無意中聽到",
+      "假裝沒聽到",
+      "仔細聆聽"
+     ],
+     "answer": 1,
+     "explain": "overhear 是無意間聽到別人的對話。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「cruel」是什麼意思？",
+     "options": [
+      "殘忍的",
+      "有趣的",
+      "勇敢的",
+      "誠實的"
+     ],
+     "answer": 0,
+     "explain": "cruel 指故意讓人痛苦、殘忍。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "After the fight, she ______ talking to him for weeks.",
+     "options": [
+      "avoided",
+      "overheard",
+      "invited",
+      "included"
+     ],
+     "answer": 0,
+     "explain": "avoid 是避開，avoided talking 是避開交談。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I wish I ______ fly like a bird.",
+     "options": [
+      "can",
+      "could",
+      "will",
+      "am"
+     ],
+     "answer": 1,
+     "explain": "I wish + 過去式/could，表示與現實相反的願望。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，奧吉為什麼最喜歡萬聖節？",
+     "options": [
+      "可以吃很多糖果",
+      "戴上面具後，他看起來和別人一樣",
+      "可以不用上學",
+      "可以嚇同學"
+     ],
+     "answer": 1,
+     "explain": "長文說：Behind a mask and a costume, he looks like every other kid."
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，傑克知道奧吉在旁邊聽嗎？",
+     "options": [
+      "知道，還故意說給他聽",
+      "不知道",
+      "知道，但不在乎",
+      "是奧吉告訴他的"
+     ],
+     "answer": 1,
+     "explain": "長文說：Jack does not know Auggie is sitting right there."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Choosing Sides",
+   "zhTitle": "傑克的抉擇",
+   "words": [
+    {
+     "en": "punch",
+     "pos": "v.",
+     "ipa": "/pʌntʃ/",
+     "zh": "揮拳打",
+     "exEn": "Jack punched Julian in the mouth.",
+     "exZh": "傑克一拳打在朱利安嘴上。",
+     "forms": "punch sb. in the face 打某人的臉"
+    },
+    {
+     "en": "expel",
+     "pos": "v.",
+     "ipa": "/ɪkˈspel/",
+     "zh": "開除；驅逐",
+     "exEn": "The school could expel a student for fighting.",
+     "exZh": "學校可能開除打架的學生。",
+     "forms": "be expelled from school 被退學"
+    },
+    {
+     "en": "suspend",
+     "pos": "v.",
+     "ipa": "/səˈspend/",
+     "zh": "停學；暫停",
+     "exEn": "Jack was suspended for two days.",
+     "exZh": "傑克被停學兩天。",
+     "forms": "suspension (n.) 停學處分"
+    },
+    {
+     "en": "declare",
+     "pos": "v.",
+     "ipa": "/dɪˈkler/",
+     "zh": "宣布；宣（戰）",
+     "exEn": "The boys declared a war against Jack.",
+     "exZh": "男孩們對傑克宣戰。",
+     "forms": "declare war on 對……宣戰"
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "ipa": "/prəˈtekt/",
+     "zh": "保護",
+     "exEn": "Jack wanted to protect his friend.",
+     "exZh": "傑克想保護他的朋友。",
+     "forms": "protect sb. from sth. 保護某人免於……"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːləˌdʒaɪz/",
+     "zh": "道歉",
+     "exEn": "Julian refused to apologize.",
+     "exZh": "朱利安拒絕道歉。",
+     "forms": "apologize to sb. for sth. 為某事向某人道歉"
+    },
+    {
+     "en": "note",
+     "pos": "n.",
+     "ipa": "/noʊt/",
+     "zh": "紙條；筆記",
+     "exEn": "Someone left a mean note in his locker.",
+     "exZh": "有人在他置物櫃裡留了惡毒的紙條。",
+     "forms": "pass notes 傳紙條"
+    },
+    {
+     "en": "sled",
+     "pos": "n.",
+     "ipa": "/sled/",
+     "zh": "雪橇",
+     "exEn": "Jack found an old sled on the hill.",
+     "exZh": "傑克在山丘上找到一輛舊雪橇。",
+     "forms": "go sledding 去滑雪橇"
+    },
+    {
+     "en": "fair",
+     "pos": "n.",
+     "ipa": "/fer/",
+     "zh": "展覽會；園遊會",
+     "exEn": "Their project won a prize at the science fair.",
+     "exZh": "他們的作品在科學展覽會得獎。",
+     "forms": "science fair 科學展覽會"
+    },
+    {
+     "en": "side",
+     "pos": "n.",
+     "ipa": "/saɪd/",
+     "zh": "陣營；一方",
+     "exEn": "Students began to take sides.",
+     "exZh": "學生們開始選邊站。",
+     "forms": "take sides 選邊站"
+    },
+    {
+     "en": "loyal",
+     "pos": "adj.",
+     "ipa": "/ˈlɔɪəl/",
+     "zh": "忠誠的",
+     "exEn": "A loyal friend stands by you in hard times.",
+     "exZh": "忠誠的朋友在困難時會陪著你。",
+     "forms": "loyalty (n.) 忠誠"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He didn't punch him because he hated him; he did it to protect his friend.",
+     "zh": "他揮拳不是因為恨他，而是為了保護朋友。",
+     "breakdown": "句型：not because A but because B 的變形——didn't... because...; he did it to... 表示「不是因為A，而是為了B」。"
+    },
+    {
+     "en": "The boys declared war, and everyone had to take a side.",
+     "zh": "男孩們宣戰了，每個人都得選邊站。",
+     "breakdown": "句型：had to + 原形動詞 表示「不得不、必須」。"
+    },
+    {
+     "en": "Being loyal sometimes costs you other friends.",
+     "zh": "忠誠有時會讓你失去其他朋友。",
+     "breakdown": "句型：動名詞 Being loyal 作主詞；cost sb. sth. 使某人付出……代價。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "For weeks after Halloween, Jack Will lived with a mystery: Auggie had stopped talking to him. Completely. In the hallway, Auggie walked past him like a ghost. In class, Auggie answered his questions with silence. Jack replayed every conversation in his head, searching for the moment it had gone wrong, and found nothing. It was another student who finally solved the mystery for him, mentioning — almost casually — that on Halloween, the boy in the mummy costume had been in the classroom the whole time. Jack went very quiet. The mummy had heard everything.",
+     "zh": "萬聖節後的幾個星期，傑克・威爾一直活在一個謎團裡：奧吉不再跟他說話了。完全不說。在走廊上，奧吉像幽靈一樣從他身邊走過。在課堂上，奧吉用沉默回答他的問題。傑克在腦海裡重播每一次對話，尋找出錯的那一刻，卻什麼都找不到。最後是另一個學生為他解開了謎團，幾乎是隨口提到——萬聖節那天，那個穿木乃伊服裝的男孩，整堂課都在教室裡。傑克沉默了。木乃伊什麼都聽到了。"
+    },
+    {
+     "en": "Jack felt sick with guilt. He had not meant the words the way they sounded — he had been showing off, trying to make Julian and the others laugh, saying things he did not believe to people he did not even like that much. None of that mattered now. What mattered was that his friend had heard him, and that some betrayals cannot be taken back with “sorry.” Jack tried to apologize anyway, in whispers and notes and awkward hallway attempts, but Auggie's wall of silence stayed up. The friendship seemed finished.",
+     "zh": "傑克內疚得想吐。他不是真的像那些話聽起來那樣想——他只是在逞強，想逗朱利安和其他人笑，對著他其實沒那麼喜歡的人，說了他不相信的話。但這些現在都不重要了。重要的是，他的朋友聽到了，而有些背叛是沒辦法用一句「對不起」收回的。傑克還是試著道歉，用耳語、紙條和走廊上笨拙的嘗試，但奧吉的沉默之牆依然立著。這段友誼似乎結束了。"
+    },
+    {
+     "en": "Then, one January day in class, Julian pushed too far. Leaning across the table, he called Auggie a name — that name, “freak” — loudly enough for the whole table to hear. Jack did not plan what happened next. He did not decide it, the way you decide to raise your hand. His fist simply moved, and he punched Julian hard in the mouth. There was blood, shouting, a teacher pulling them apart. By the end of the day, Jack had been suspended from school for two days. The principal could have gone further — students have been expelled for fighting — but Jack explained, honestly and without excuses, why he had done it. He did not regret it. He would protect his friend; that was the whole story.",
+     "zh": "接著，在一月某天的課堂上，朱利安做得太過分了。他探身越過桌子，叫了奧吉一個名字——那個名字，「怪胎」——大聲到整桌的人都聽得見。傑克沒有計畫接下來發生的事。他沒有「決定」要這麼做，就像決定舉手那樣。他的拳頭就這樣動了，重重地打在朱利安的嘴上。有血、有喊叫、有老師把他們拉開。那天結束前，傑克被停學兩天。校長原本可以處罰得更重——有學生曾因為打架被退學——但傑克誠實地、毫不找藉口地解釋了他為什麼這麼做。他不後悔。他要保護他的朋友，故事就這麼簡單。"
+    },
+    {
+     "en": "What followed, the boys of Beecher Prep called the War. Julian's wealthy parents demanded punishment and complained to the school board. Jack's parents refused to force an apology their son did not mean. And the fifth grade quietly split into two sides. Most of the popular boys stood with Julian. A smaller group stood with Jack and Auggie. Mean notes appeared in lockers. Invitations were given and taken back like weapons. Nobody threw another punch, but the war was real — fought in whispers, seating plans, and who was invited to whose birthday party.",
+     "zh": "接下來發生的事，畢徹預備學校的男孩們稱之為「戰爭」。朱利安有錢的父母要求懲處，並向學校董事會投訴。傑克的父母拒絕強迫兒子做出他並非真心的道歉。而五年級悄悄地分裂成兩個陣營。大多數受歡迎的男孩站在朱利安那邊。一個較小的群體站在傑克和奧吉這邊。惡毒的紙條出現在置物櫃裡。邀請像武器一樣發出又收回。沒有人再揮拳，但這場戰爭是真的——用耳語、座位安排，和誰被邀請去誰的生日派對來作戰。"
+    },
+    {
+     "en": "The war cost Jack almost everything he had once cared about. He ate lunch without his old crowd. He walked home alone. On a snowy afternoon, he found an old broken sled on a hill — a sled from his own small childhood, left behind in a harder year — and he thought about how some good things get lost and, if you are lucky, found again. And slowly, through science fair projects and shared jokes and one honest conversation at a time, he and Auggie rebuilt what Halloween had broken. Jack learned the arithmetic of loyalty: you can lose a dozen almost-friends and still come out richer, if you keep the one who is real.",
+     "zh": "這場戰爭讓傑克付出了他曾經在乎的幾乎一切。他吃午餐時沒有了舊圈子。他獨自走回家。在一個下雪的下午，他在山丘上找到一輛舊的、壞掉的雪橇——一輛來自他自己小時候的雪橇，在更艱難的一年裡被遺落的——他想著，有些美好的事物會遺失，而如果你夠幸運，還能再找回來。他和奧吉透過科學展覽的作品、共同的笑話和一次次誠實的對話，慢慢重建了萬聖節所打破的東西。傑克學到了忠誠的算術：你可以失去十幾個「幾乎是朋友」的人，只要留住那個真正的那一個，你還是更富有。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「suspend」在學校情境中是什麼意思？",
+     "options": [
+      "畢業",
+      "停學",
+      "表揚",
+      "轉學"
+     ],
+     "answer": 1,
+     "explain": "suspend 在此指暫時停學處分。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「take sides」是什麼意思？",
+     "options": [
+      "坐兩邊",
+      "選邊站",
+      "讓座",
+      "分組"
+     ],
+     "answer": 1,
+     "explain": "take sides 是在衝突中選邊站。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He apologized ______ his friend ______ the mistake.",
+     "options": [
+      "to; for",
+      "for; to",
+      "at; on",
+      "with; about"
+     ],
+     "answer": 0,
+     "explain": "apologize to sb. for sth.：為某事向某人道歉。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "You ______ tell the truth, even if it is hard.",
+     "options": [
+      "have to",
+      "has to",
+      "having to",
+      "to have"
+     ],
+     "answer": 0,
+     "explain": "had to / have to + 原形動詞表示必須。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，傑克為什麼打朱利安？",
+     "options": [
+      "朱利安先打他",
+      "朱利安叫奧吉「怪胎」，傑克要保護朋友",
+      "為了搶雪橇",
+      "老師叫他打的"
+     ],
+     "answer": 1,
+     "explain": "Julian calls Auggie a freak — and Jack punches him."
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，這場「戰爭」的結果之一是？",
+     "options": [
+      "傑克被退學",
+      "五年級分成兩個陣營，置物櫃出現惡毒紙條",
+      "奧吉轉學了",
+      "校長取消午餐"
+     ],
+     "answer": 1,
+     "explain": "長文說五年級分裂成兩邊，紙條出現在置物櫃裡。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Via's Universe",
+   "zhTitle": "薇亞的宇宙",
+   "words": [
+    {
+     "en": "sibling",
+     "pos": "n.",
+     "ipa": "/ˈsɪblɪŋ/",
+     "zh": "手足；兄弟姐妹",
+     "exEn": "Via is Auggie's older sibling.",
+     "exZh": "薇亞是奧吉的姐姐。",
+     "forms": "siblings (pl.) 兄弟姐妹們"
+    },
+    {
+     "en": "orbit",
+     "pos": "n./v.",
+     "ipa": "/ˈɔːrbɪt/",
+     "zh": "軌道；繞行",
+     "exEn": "In her family, everything orbits around Auggie.",
+     "exZh": "在她的家裡，一切都繞著奧吉轉。",
+     "forms": "in orbit 在軌道上"
+    },
+    {
+     "en": "attention",
+     "pos": "n.",
+     "ipa": "/əˈtenʃən/",
+     "zh": "注意力；關注",
+     "exEn": "Auggie gets most of their parents' attention.",
+     "exZh": "奧吉得到爸媽大部分的關注。",
+     "forms": "pay attention to 注意……"
+    },
+    {
+     "en": "independent",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈpendənt/",
+     "zh": "獨立的",
+     "exEn": "Via learned to be independent at a young age.",
+     "exZh": "薇亞從小就學會獨立。",
+     "forms": "independence (n.) 獨立"
+    },
+    {
+     "en": "universe",
+     "pos": "n.",
+     "ipa": "/ˈjuːnəˌvɝːs/",
+     "zh": "宇宙",
+     "exEn": "In the family universe, Auggie is the sun.",
+     "exZh": "在家庭的宇宙裡，奧吉是太陽。",
+     "forms": "the center of the universe 宇宙的中心"
+    },
+    {
+     "en": "subway",
+     "pos": "n.",
+     "ipa": "/ˈsʌbˌweɪ/",
+     "zh": "地鐵",
+     "exEn": "She reads on the subway to her new school.",
+     "exZh": "她在去新學校的地鐵上看書。",
+     "forms": "take the subway 搭地鐵"
+    },
+    {
+     "en": "hide",
+     "pos": "v.",
+     "ipa": "/haɪd/",
+     "zh": "躲藏；隱瞞",
+     "exEn": "Via hides her problems from her parents.",
+     "exZh": "薇亞把自己的煩惱瞞著爸媽。",
+     "forms": "hide sth. from sb. 對某人隱瞞某事"
+    },
+    {
+     "en": "drama",
+     "pos": "n.",
+     "ipa": "/ˈdrɑːmə/",
+     "zh": "戲劇；戲劇性事件",
+     "exEn": "She joins the drama club at her new school.",
+     "exZh": "她加入新學校的戲劇社。",
+     "forms": "drama club 戲劇社"
+    },
+    {
+     "en": "childhood",
+     "pos": "n.",
+     "ipa": "/ˈtʃaɪldˌhʊd/",
+     "zh": "童年",
+     "exEn": "Her grandmother was the center of her childhood.",
+     "exZh": "外婆是她童年的中心。",
+     "forms": "childhood friend 青梅竹馬"
+    },
+    {
+     "en": "memory",
+     "pos": "n.",
+     "ipa": "/ˈmeməri/",
+     "zh": "回憶；記憶",
+     "exEn": "She holds on to the memory of her grandmother.",
+     "exZh": "她緊緊抓住對外婆的回憶。",
+     "forms": "in memory of 紀念……"
+    },
+    {
+     "en": "pass away",
+     "pos": "phr. v.",
+     "ipa": "/pæs əˈweɪ/",
+     "zh": "過世（委婉說法）",
+     "exEn": "Her grandmother passed away when Via was young.",
+     "exZh": "薇亞還小時，外婆就過世了。",
+     "forms": "die 的委婉說法，較為溫和"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Auggie is the sun, and the rest of us are planets orbiting around him.",
+     "zh": "奧吉是太陽，我們其他人是繞著他轉的行星。",
+     "breakdown": "句型：譬喻句——主詞 + be 動詞 + 比喻對象，用來說明家庭關係。"
+    },
+    {
+     "en": "I love Auggie, but sometimes I wish someone would ask how I feel.",
+     "zh": "我愛奧吉，但有時我希望有人問問我的感受。",
+     "breakdown": "句型：I wish + 主詞 + would + 動詞，表示對未來的期望。"
+    },
+    {
+     "en": "She was the only person who never treated me like a shadow.",
+     "zh": "她是唯一一個從不把我當影子的人。",
+     "breakdown": "句型：關係子句 who never treated... 修飾 the only person。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Olivia Pullman — Via — is Auggie's older sister, fifteen years old, and she has understood the family universe since she was small. In the Pullman household, everything orbits around Auggie. He is the Sun. Mom and Dad are planets circling close, watching his temperature, his moods, his surgeries, his safety. Via loves her brother. She wants to be clear about that, because everything else she might say could be misunderstood. She loves him fiercely and would fight anyone who hurt him. But love, she has learned, does not cancel out the truth: in this family, the Sun's needs come first, always, and everyone else's light is dimmer.",
+     "zh": "奧莉薇亞・普曼——薇亞——是奧吉的姐姐，十五歲，她從小就理解這個家庭的宇宙。在普曼家，一切都繞著奧吉運行。他是太陽。媽媽和爸爸是繞在近處的行星，留意著他的體溫、他的情緒、他的手術、他的安全。薇亞愛她的弟弟。她想先說清楚這一點，因為她接下來可能說的任何話都可能被誤解。她深深地愛他，願意和任何傷害他的人打架。但她學到，愛並不能取消這個真相：在這個家裡，太陽的需求永遠第一，而其他所有人的光，都比較暗淡。"
+    },
+    {
+     "en": "So Via grew up independent in a way most teenagers never have to be. She learned to do her homework without help, to solve her own problems, to swallow her own disappointments quietly at the kitchen table. When she was sad, she weighed her sadness against Auggie's hospital visits and decided hers was smaller, and said nothing. She hides her problems from her parents — a bad grade, a lost friend, a lonely week — not because they do not love her, but because their attention is a limited resource, and her brother needs almost all of it. “I'm fine” became her most practiced sentence.",
+     "zh": "所以薇亞以一種大多數青少年不需要的方式，獨立地長大。她學會不用人幫忙做功課、自己解決問題、在廚房桌旁安靜地吞下自己的失望。當她難過時，她會把自己的悲傷和奧吉的住院相比，然後判定自己的比較小，什麼都不說。她把自己的問題瞞著爸媽——一次考差、失去一個朋友、孤單的一週——不是因為他們不愛她，而是因為他們的注意力是有限的資源，而她弟弟幾乎需要全部。「我很好」成了她最常練習的一句話。"
+    },
+    {
+     "en": "The one person who had always seen Via — really seen her, not as a planet but as a world of her own — was her grandmother. Grans, as the family called her, had filled Via's childhood with stories, songs, and long summers at her house by the sea. Grans was the person Via called when the house felt too full of hospitals and worry. And one summer, Grans told her a secret she was never to repeat: that of all her grandchildren, the one she held in the deepest, quietest part of her heart was Via. Not long after, Grans passed away, suddenly, before anyone could prepare. Via carried that secret memory like a small lamp through every dark year that followed.",
+     "zh": "唯一一個一直真正「看見」薇亞的人——不是把她當成行星，而是當成一個屬於她自己的世界——是她的外婆。家人叫她外婆，她用故事、歌曲和海邊老家長長的夏天，填滿了薇亞的童年。當家裡充滿了醫院和擔憂時，薇亞會打電話給外婆。某個夏天，外婆告訴她一個絕不能說出去的祕密：在她所有的孫輩中，她放在心裡最深、最安靜處的那一個，是薇亞。不久之後，外婆突然過世了，沒人來得及準備。薇亞帶著那份祕密的回憶，像帶著一盞小燈，走過之後每一個黑暗的年頭。"
+    },
+    {
+     "en": "This fall, Via is starting at a new high school, far enough from home that she rides the subway every morning, reading as the city rushes past the windows. Nobody at the new school knows her. Nobody knows her family, her brother, or his face. For the first time in her life, she is not introduced as “Auggie's sister.” She is simply Via — a girl who likes reading, who might try out for the school play with the drama club, who could become anyone. It feels like freedom, and it feels like betrayal, and most days it feels like both at once. On the train, watching her reflection in the dark window, she wonders: can a planet ever choose its own orbit?",
+     "zh": "今年秋天，薇亞要去一所新的高中，離家夠遠，她每天早上搭地鐵上學，在城市從窗外呼嘯而過時看書。新學校裡沒有人認識她。沒有人知道她的家庭、她的弟弟，或他的臉。她人生中第一次，不再被介紹成「奧吉的姐姐」。她只是薇亞——一個喜歡閱讀的女孩，一個可能會去參加戲劇社公演甄選的女孩，一個可以成為任何人的女孩。這感覺像自由，也感覺像背叛，而大多數日子裡，兩種感覺同時存在。在列車上，看著黑暗窗戶裡自己的倒影，她想：一顆行星，能不能選擇自己的軌道？"
+    },
+    {
+     "en": "At her new school, Via made a new friend — a sharp, funny girl who knew nothing about Auggie — and for a few weeks Via let herself enjoy the strange lightness of being unknown. She did not mention her brother. It was not shame; she told herself that every teenager is allowed one locked room of her own. Still, on the subway home, the lamp of her grandmother's secret burned beside a quieter question: when the two halves of her life finally met — and one day they would — would her universe have room for both the sister and the self?",
+     "zh": "在新學校，薇亞交了一個新朋友——一個機靈又有趣、對奧吉一無所知的女孩——有幾個星期，薇亞讓自己享受那種不被認識的奇異輕盈感。她沒有提起弟弟。那不是羞恥；她告訴自己，每個青少年都有權利擁有一個屬於自己的上鎖房間。然而，在回家的地鐵上，外婆那個祕密的燈光旁，燃著一個更安靜的問題：當她人生的兩個半邊終於相遇——而總有一天會的——她的宇宙裡，能不能同時容得下「姐姐」和「自己」？"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「independent」是什麼意思？",
+     "options": [
+      "獨立的",
+      "有名的",
+      "溫柔的",
+      "安靜的"
+     ],
+     "answer": 0,
+     "explain": "independent 是能自己照顧自己、不依賴他人。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「pass away」是什麼意思？",
+     "options": [
+      "路過",
+      "過世",
+      "傳遞",
+      "畢業"
+     ],
+     "answer": 1,
+     "explain": "pass away 是 die 的委婉說法。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Please pay ______ to the teacher's instructions.",
+     "options": [
+      "attention",
+      "orbit",
+      "memory",
+      "drama"
+     ],
+     "answer": 0,
+     "explain": "pay attention to 是固定搭配：注意。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She hides her feelings ______ her parents.",
+     "options": [
+      "from",
+      "with",
+      "by",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "hide sth. from sb.：對某人隱瞞某事。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，薇亞為什麼不把煩惱告訴爸媽？",
+     "options": [
+      "她不信任爸媽",
+      "因為爸媽的煩惱總是更大",
+      "她沒有煩惱",
+      "她比較喜歡告訴朋友"
+     ],
+     "answer": 1,
+     "explain": "長文說：because theirs are always bigger."
+    },
+    {
+     "type": "reading",
+     "prompt": "長文中的「太陽與行星」比喻在說什麼？",
+     "options": [
+      "他們家喜歡天文",
+      "全家人的生活都以奧吉為中心",
+      "奧吉成績最好",
+      "外婆住得很遠"
+     ],
+     "answer": 1,
+     "explain": "比喻說明家庭一切繞著奧吉轉。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The School Play",
+   "zhTitle": "戲劇公演",
+   "words": [
+    {
+     "en": "audition",
+     "pos": "n./v.",
+     "ipa": "/ɔːˈdɪʃən/",
+     "zh": "試鏡；面試演出",
+     "exEn": "Via decided to audition for the school play.",
+     "exZh": "薇亞決定參加學校戲劇的試鏡。",
+     "forms": "audition for 為……試鏡"
+    },
+    {
+     "en": "cast",
+     "pos": "n.",
+     "ipa": "/kæst/",
+     "zh": "演員陣容",
+     "exEn": "Her name appeared on the cast list.",
+     "exZh": "她的名字出現在演員名單上。",
+     "forms": "cast list 演員名單"
+    },
+    {
+     "en": "rehearse",
+     "pos": "v.",
+     "ipa": "/rɪˈhɝːs/",
+     "zh": "排練",
+     "exEn": "The students rehearse every afternoon.",
+     "exZh": "學生們每天下午排練。",
+     "forms": "rehearsal (n.) 排練"
+    },
+    {
+     "en": "understudy",
+     "pos": "n.",
+     "ipa": "/ˈʌndɚˌstʌdi/",
+     "zh": "替補演員",
+     "exEn": "At first, Via was only the understudy.",
+     "exZh": "一開始，薇亞只是替補演員。",
+     "forms": "the lead's understudy 主角的替補"
+    },
+    {
+     "en": "applaud",
+     "pos": "v.",
+     "ipa": "/əˈplɔːd/",
+     "zh": "鼓掌",
+     "exEn": "The audience applauded for a long time.",
+     "exZh": "觀眾鼓掌了很久。",
+     "forms": "applause (n.) 掌聲"
+    },
+    {
+     "en": "director",
+     "pos": "n.",
+     "ipa": "/dɪˈrektɚ/",
+     "zh": "導演；主任",
+     "exEn": "The director believed Via could do it.",
+     "exZh": "導演相信薇亞可以做到。",
+     "forms": "direct (v.) 執導；指揮"
+    },
+    {
+     "en": "script",
+     "pos": "n.",
+     "ipa": "/skrɪpt/",
+     "zh": "劇本",
+     "exEn": "She read the script again and again.",
+     "exZh": "她把劇本讀了一遍又一遍。",
+     "forms": "learn the script 背劇本"
+    },
+    {
+     "en": "spotlight",
+     "pos": "n.",
+     "ipa": "/ˈspɑːtˌlaɪt/",
+     "zh": "聚光燈；目光焦點",
+     "exEn": "For one night, Via stood in the spotlight.",
+     "exZh": "有一晚，薇亞站在聚光燈下。",
+     "forms": "in the spotlight 成為焦點"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "Her parents were proud of her performance.",
+     "exZh": "她的父母為她的表演感到驕傲。",
+     "forms": "be proud of 為……感到驕傲"
+    },
+    {
+     "en": "stage",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/",
+     "zh": "舞台",
+     "exEn": "She took a deep breath and walked onto the stage.",
+     "exZh": "她深吸一口氣，走上舞台。",
+     "forms": "on stage 在舞台上"
+    },
+    {
+     "en": "perform",
+     "pos": "v.",
+     "ipa": "/pɚˈfɔːrm/",
+     "zh": "表演；表現",
+     "exEn": "She performed better than anyone expected.",
+     "exZh": "她的表現比任何人預期的都好。",
+     "forms": "performance (n.) 表演；表現"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She was only the understudy, but she knew every line by heart.",
+     "zh": "她只是替補演員，但她把每一句台詞都背得滾瓜爛熟。",
+     "breakdown": "句型：know sth. by heart 把……背熟；but 連接意料之外的轉折。"
+    },
+    {
+     "en": "When the lead actress couldn't perform, Via had to step in.",
+     "zh": "當女主角無法演出時，薇亞必須上場頂替。",
+     "breakdown": "句型：When 引導時間子句；step in 頂替、介入，是片語動詞。"
+    },
+    {
+     "en": "For the first time in her life, all eyes were on her.",
+     "zh": "她人生中第一次，所有的目光都在她身上。",
+     "breakdown": "句型：For the first time in one's life 人生中第一次……，常放句首強調。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The drama club's spring production was a classic American play about a small town and the ordinary people who live and die in it. Via had not planned to audition. She had joined the club quietly, mostly to have somewhere to belong at her new school. But the director, a young teacher with fierce energy, saw her reading the script during lunch and said, “You. Try out.” So Via stood on the bare stage of the school theater, spoke the lines into the empty seats, and discovered, to her own surprise, that her voice did not shake. Acting felt like telling the truth with someone else's words.",
+     "zh": "戲劇社的春季公演是一齣經典的美國戲劇，講一個小鎮和在那裡生老病死的普通人。薇亞原本沒打算參加試鏡。她安靜地加入戲劇社，主要是想在新學校有個歸屬。但導演——一位精力充沛的年輕老師——看到她午餐時在讀劇本，說：「妳。來試鏡。」於是薇亞站在學校劇場空蕩蕩的舞台上，對著空座位唸出台詞，並驚訝地發現自己的聲音沒有發抖。演戲的感覺，像是用別人的話說出真心話。"
+    },
+    {
+     "en": "When the cast list was posted, Via's name appeared in small print at the bottom: understudy for the lead role. An understudy is the theater's insurance policy — the actor who must learn every line, every entrance, every movement of the lead, knowing she will probably never perform it. The girl cast as the lead was talented and popular, and she never missed a rehearsal. Some students would have quit. Via rehearsed instead. Every afternoon she stayed in the theater, script in hand, whispering the lines in the wings while the cast worked on stage, learning the play so deeply that it began to appear in her dreams.",
+     "zh": "當演員名單公布時，薇亞的名字出現在底部的小字裡：女主角的替補演員。替補演員是劇場的保險——必須學會主角的每一句台詞、每一次進場、每一個動作，卻知道自己很可能永遠不會演出。被選為女主角的女孩有才華又受歡迎，而且從不缺席排練。有些學生可能就退出了。薇亞選擇繼續排練。每天下午她留在劇場裡，手裡拿著劇本，在側台輕聲唸台詞，看著演員們在舞台上工作，把這齣戲學得那麼深，深到它開始出現在她的夢裡。"
+    },
+    {
+     "en": "She told her family almost nothing about the play. That silence was not an accident. Auggie had never seen her school, never met her new friends, never stepped into this separate life of hers — and she had wanted, selfishly or not, to keep one world that belonged only to her. When her parents asked about opening night, she shrugged and said she was “just the understudy,” which made it sound like nothing. They said they would come anyway. She said they did not have to. Both sides of the conversation meant something different from the words.",
+     "zh": "她幾乎沒有告訴家人任何關於這齣戲的事。那份沉默不是偶然。奧吉從沒看過她的學校、沒見過她的新朋友、沒踏進過這個屬於她自己的獨立生活——而她想要，不管自不自私，留住一個只屬於她的世界。當爸媽問起首演之夜，她聳聳肩說她「只是替補」，讓這件事聽起來無關緊要。他們說他們還是會來。她說他們不用來。這段對話的兩邊，意思都和字面不同。"
+    },
+    {
+     "en": "Opening night arrived, and backstage, everything moved fast. Twenty minutes before the curtain, the lead actress was called away by a family emergency — she could not perform. The theater went very quiet. Then the director turned, looked through the crowd of nervous students, and pointed at Via. “You know the part,” he said. It was not a question. Via's heart hammered. She had minutes to change into the costume, minutes to become a girl she had only ever played to empty seats and shadows.",
+     "zh": "首演之夜到來，後台的一切都移動得飛快。開幕前二十分鐘，女主角因家中急事被叫走——她無法演出。劇場安靜了下來。接著導演轉過身，看著一群緊張的學生，指向薇亞。「妳會這個角色，」他說。那不是一個問題。薇亞的心跳如鼓。她只有幾分鐘換上戲服，幾分鐘把自己變成那個她只曾對著空座位和影子演過的女孩。"
+    },
+    {
+     "en": "She walked into the spotlight, and for a moment the light blinded her. Then her eyes adjusted, and she saw them: her whole family, in the third row — Mom, Dad, and Auggie, who was supposed to be at home. They had come. They had come even though she had told them not to, and Auggie was leaning forward in his seat, shining with pride. Via took a breath and said the first line, and the fear simply left her body. She performed as if the words were her own life — because, in the ways that mattered, they were. When the play ended, the audience applauded for a long time, and in the middle of that storm of sound, Via stood in the light and understood: for one night, the planets had changed places, and she was the sun — and her family, including the Sun himself, had come to orbit her.",
+     "zh": "她走進聚光燈裡，有一瞬間，燈光讓她睜不開眼。接著她的眼睛適應了，她看到了他們：她的全家人，在第三排——媽媽、爸爸，還有奧吉，他原本應該待在家裡的。他們來了。即使她告訴他們不用來，他們還是來了，而奧吉身體前傾坐在座位上，滿臉驕傲地發著光。薇亞吸了一口氣，說出第一句台詞，恐懼就這樣離開了她的身體。她表演得彷彿那些話就是她自己的人生——因為在重要的意義上，它們確實是。當戲劇結束，觀眾鼓掌了很久，在那陣聲音的風暴中央，薇亞站在光裡，明白了：這一晚，行星換了位置，她是太陽——而她的家人，包括太陽本人，都來繞著她運行了。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「understudy」是什麼意思？",
+     "options": [
+      "主角",
+      "替補演員",
+      "導演",
+      "觀眾"
+     ],
+     "answer": 1,
+     "explain": "understudy 是學會主角台詞的替補演員。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「rehearse」是什麼意思？",
+     "options": [
+      "試鏡",
+      "排練",
+      "鼓掌",
+      "演出"
+     ],
+     "answer": 1,
+     "explain": "rehearse 是正式演出前的排練。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Her parents were ______ of her performance.",
+     "options": [
+      "proud",
+      "afraid",
+      "tired",
+      "full"
+     ],
+     "answer": 0,
+     "explain": "be proud of 為……感到驕傲。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She knows the whole script by ______.",
+     "options": [
+      "head",
+      "heart",
+      "hand",
+      "eye"
+     ],
+     "answer": 1,
+     "explain": "by heart 是固定片語：背熟、記在心裡。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，薇亞原本在劇中的角色是什麼？",
+     "options": [
+      "女主角",
+      "導演",
+      "替補演員",
+      "燈光師"
+     ],
+     "answer": 2,
+     "explain": "她被選為 understudy（替補演員）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "長文最後說「薇亞成了太陽」，意思是？",
+     "options": [
+      "天氣變熱了",
+      "這一晚她成為全場焦點",
+      "她演的是太陽",
+      "她搬去別的星球"
+     ],
+     "answer": 1,
+     "explain": "呼應第 6 課的比喻：這一晚焦點從奧吉轉到薇亞身上。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Nature Retreat",
+   "zhTitle": "自然營的考驗",
+   "words": [
+    {
+     "en": "retreat",
+     "pos": "n.",
+     "ipa": "/rɪˈtriːt/",
+     "zh": "營隊活動；靜修營",
+     "exEn": "The fifth graders went on a nature retreat.",
+     "exZh": "五年級學生參加自然營隊。",
+     "forms": "nature retreat 自然營"
+    },
+    {
+     "en": "hearing aid",
+     "pos": "n.",
+     "ipa": "/ˈhɪrɪŋ eɪd/",
+     "zh": "助聽器",
+     "exEn": "Auggie wears hearing aids to hear better.",
+     "exZh": "奧吉戴助聽器讓聽力更好。",
+     "forms": "wear hearing aids 戴助聽器"
+    },
+    {
+     "en": "screen",
+     "pos": "n.",
+     "ipa": "/skriːn/",
+     "zh": "螢幕；銀幕",
+     "exEn": "They watched a movie on a big outdoor screen.",
+     "exZh": "他們在戶外大銀幕上看電影。",
+     "forms": "on screen 在銀幕上"
+    },
+    {
+     "en": "nature",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃɚ/",
+     "zh": "大自然",
+     "exEn": "The camp is surrounded by nature.",
+     "exZh": "營地被大自然環繞。",
+     "forms": "nature reserve 自然保護區"
+    },
+    {
+     "en": "forest",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrɪst/",
+     "zh": "森林",
+     "exEn": "The older boys chased them into the forest.",
+     "exZh": "大孩子們把他們追進森林。",
+     "forms": "a forest path 森林小徑"
+    },
+    {
+     "en": "flashlight",
+     "pos": "n.",
+     "ipa": "/ˈflæʃˌlaɪt/",
+     "zh": "手電筒",
+     "exEn": "He dropped his flashlight in the dark.",
+     "exZh": "他在黑暗中掉了手電筒。",
+     "forms": "turn on the flashlight 打開手電筒"
+    },
+    {
+     "en": "attack",
+     "pos": "v./n.",
+     "ipa": "/əˈtæk/",
+     "zh": "攻擊",
+     "exEn": "The older boys attacked without a reason.",
+     "exZh": "大孩子們無緣無故地攻擊。",
+     "forms": "be attacked by 被……攻擊"
+    },
+    {
+     "en": "defend",
+     "pos": "v.",
+     "ipa": "/dɪˈfend/",
+     "zh": "防衛；挺身保護",
+     "exEn": "His classmates stepped in to defend him.",
+     "exZh": "同學們挺身出來保護他。",
+     "forms": "defend sb. against sth. 保護某人對抗……"
+    },
+    {
+     "en": "scar",
+     "pos": "n.",
+     "ipa": "/skɑːr/",
+     "zh": "疤痕；傷痕",
+     "exEn": "He got a small scar on his arm.",
+     "exZh": "他的手臂留下一個小疤痕。",
+     "forms": "leave a scar 留下疤痕"
+    },
+    {
+     "en": "crowd",
+     "pos": "n.",
+     "ipa": "/kraʊd/",
+     "zh": "人群",
+     "exEn": "A crowd gathered around the screen.",
+     "exZh": "人群聚集在銀幕周圍。",
+     "forms": "a crowd of 一群……"
+    },
+    {
+     "en": "hero",
+     "pos": "n.",
+     "ipa": "/ˈhɪroʊ/",
+     "zh": "英雄",
+     "exEn": "That night, his quiet classmates became heroes.",
+     "exZh": "那一晚，他安靜的同學們成了英雄。",
+     "forms": "heroic (adj.) 英勇的"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It was the first time he had slept away from home.",
+     "zh": "這是他第一次離家外宿。",
+     "breakdown": "句型：It was the first time + 主詞 + had + p.p.，表示「第一次做（過去某時點前）某事」。"
+    },
+    {
+     "en": "They defended him, not because they had to, but because they wanted to.",
+     "zh": "他們保護他，不是因為不得不，而是因為他們想這麼做。",
+     "breakdown": "句型：not because A, but because B 「不是因為A，而是因為B」。"
+    },
+    {
+     "en": "By the time the teachers arrived, it was all over.",
+     "zh": "等老師趕到時，一切都結束了。",
+     "breakdown": "句型：By the time + 過去式子句，主句常用過去完成式或過去式，表示「等到……時」。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The nature retreat was a tradition at Beecher Prep: every spring, the fifth grade spent three days at a camp in the country, sleeping in cabins, hiking in the forest, and studying the natural world. For most students it was the highlight of the year. For Auggie, it was something else as well — his first time ever sleeping away from home. He had never slept anywhere but his own bed or a hospital bed. He packed his bag a week early, unpacked it, and packed it again. In a side pocket, carefully wrapped, went the equipment for his hearing aids, which he had started wearing that year and still felt shy about. “You'll be fine,” his father said. Auggie nodded and hoped it was true.",
+     "zh": "自然營是畢徹預備學校的傳統：每年春天，五年級學生在鄉間的營地待三天，睡在小木屋裡、在森林裡健行、學習大自然。對大多數學生來說，這是一年中最精彩的活動。對奧吉來說，它還有另一層意義——這是他有生以來第一次離家外宿。他從沒睡過自己床或醫院病床以外的地方。他提前一週打包行李，又拆開，再打包。在一個側袋裡，小心包好的是他助聽器的配件——他那年開始戴助聽器，對這件事還是覺得害羞。「你會沒事的，」爸爸說。奧吉點點頭，希望這是真的。"
+    },
+    {
+     "en": "The camp was beautiful — wide green fields, tall trees, and air that smelled of rain and wood smoke. The days were full: nature walks, a ropes course, marshmallows over a fire. To Auggie's surprise, the other students seemed different outdoors, softer somehow, as if the forest had turned down the volume of the school year. Boys who had kept their distance in the cafeteria chatted with him on the trails. On the last night, the teachers set up a giant outdoor screen in the field and showed a movie under the stars, and the whole grade sat together in the dark, a single crowd, passing popcorn down the rows.",
+     "zh": "營地很美——寬闊的綠色草地、高大的樹木，還有帶著雨水和木柴煙味的空氣。白天行程滿滿：自然步道、高空繩索、在營火上烤棉花糖。讓奧吉驚訝的是，其他學生在戶外似乎變得不一樣了，柔和了一些，彷彿森林把學年的音量調小了。在餐廳裡和他保持距離的男孩，在步道上和他聊天。最後一晚，老師在草地上架起一個巨大的戶外銀幕，在星空下放電影，整個年級一起坐在黑暗中，成為單一的人群，把爆米花一排排往下傳。"
+    },
+    {
+     "en": "During the movie, Auggie and Jack slipped away from the crowd to find the bathrooms. They were crossing a dark corner of the field, near the edge of the forest, when they heard voices — older boys, seventh graders from another school that shared the grounds. The boys saw Auggie's face in the beam of Jack's flashlight. Their tone changed at once. They circled the two younger boys, saying the kinds of things that are said in the dark, where no adults can hear. One of them grabbed at Auggie's hood. One knocked the flashlight to the ground. It was an attack with no reason behind it except his face — the oldest reason in Auggie's life.",
+     "zh": "電影放映時，奧吉和傑克溜出人群去找洗手間。他們穿過草地一個黑暗的角落，靠近森林邊緣時，聽到了聲音——是另一所學校的七年級大男孩，他們共用這片場地。那些男孩在傑克手電筒的光束中看到了奧吉的臉。他們的語氣立刻變了。他們圍住兩個年紀較小的男孩，說著那種在黑暗中才會說的話，那些大人聽不到的地方才會說的話。其中一個抓向奧吉的帽子，一個把手電筒打落到地上。這是一場沒有理由的攻擊——除了他的臉，他生命中最古老的理由。"
+    },
+    {
+     "en": "And then, out of the dark, came running feet. It was Amos, Miles, and Henry — classmates of Auggie's, boys who had barely spoken to him all year, boys from the popular crowd who had sat on the other side of the war. They had heard the shouting from the field. They stepped between Auggie and the older boys and defended him, pushing back, shouting for help, refusing to move. The fight was short and messy. Someone's shirt tore. Auggie fell and scraped his arm. Then a teacher's light came bobbing across the field, and the older boys melted into the forest. It was over.",
+     "zh": "然後，黑暗中傳來奔跑的腳步聲。是阿莫斯、邁爾斯和亨利——奧吉的同學，整年幾乎沒跟他說過話的男孩，來自受歡迎圈子、曾經站在戰爭另一邊的男孩。他們在草地上聽到了喊叫聲。他們站到奧吉和大男孩們之間，保護他、反擊、大聲呼救，拒絕退讓。這場打鬥短暫而混亂。有人襯衫被撕破了，奧吉跌倒擦傷了手臂。接著一位老師的燈光在草地上晃著趕來，大男孩們消失在森林裡。結束了。"
+    },
+    {
+     "en": "On the bus home, Auggie sat with a bandage on his arm and a strange, warm feeling he could not name at first. The boys who had rescued him had not done it for praise — there had been no audience in the dark, no teachers watching. They had defended him because, somewhere during that long year, he had stopped being “the kid with the face” and had become simply their classmate. The war at school did not end with a treaty or an apology. It ended that night, in a field, when quiet boys became heroes without deciding to. Auggie came home with a small scar on his arm — and he wore it, secretly, like a medal.",
+     "zh": "在回家的巴士上，奧吉手臂上貼著繃帶坐著，心裡有一種奇怪的、溫暖的感覺，一開始他說不出那是什麼。救他的男孩們不是為了讚美而這麼做——黑暗中沒有觀眾，沒有老師在看。他們保護他，是因為在那漫長的一年中的某個時刻，他不再是「那個臉有問題的孩子」，而只是他們的同學。學校裡的戰爭不是以條約或道歉結束的。它在那天晚上、在一片草地上結束了，當安靜的男孩們在沒有刻意決定的情況下成為了英雄。奧吉帶著手臂上一道小小的疤痕回家——而他暗地裡把那道疤，當作一面獎牌戴著。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「defend」是什麼意思？",
+     "options": [
+      "攻擊",
+      "防衛；挺身保護",
+      "逃跑",
+      "嘲笑"
+     ],
+     "answer": 1,
+     "explain": "defend 是保護、防衛，與 attack 相反。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「hearing aid」是什麼意思？",
+     "options": [
+      "助聽器",
+      "耳機",
+      "眼鏡",
+      "手電筒"
+     ],
+     "answer": 0,
+     "explain": "hearing aid 是幫助聽力的助聽器。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "It was the first time he ______ away from home.",
+     "options": [
+      "sleeps",
+      "had slept",
+      "sleeping",
+      "sleep"
+     ],
+     "answer": 1,
+     "explain": "It was the first time + had + p.p.（had slept）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "They helped him not because they had to, ______ because they wanted to.",
+     "options": [
+      "but",
+      "so",
+      "or",
+      "and"
+     ],
+     "answer": 0,
+     "explain": "not because A, but because B 是固定句型。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，攻擊事件中讓奧吉意外的是什麼？",
+     "options": [
+      "老師來得很快",
+      "平時不熟的同學挺身保護他",
+      "大孩子向他道歉",
+      "他弄丟了助聽器"
+     ],
+     "answer": 1,
+     "explain": "平時幾乎沒說過話的同學 step in to defend him。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，那一晚之後發生了什麼改變？",
+     "options": [
+      "奧吉決定轉學",
+      "學校裡的「戰爭」悄悄結束",
+      "自然營被取消",
+      "傑克回家了"
+     ],
+     "answer": 1,
+     "explain": "長文說：that night, the war at school quietly ends."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Graduation Day",
+   "zhTitle": "畢業典禮",
+   "words": [
+    {
+     "en": "graduation",
+     "pos": "n.",
+     "ipa": "/ˌɡrædʒəˈweɪʃən/",
+     "zh": "畢業；畢業典禮",
+     "exEn": "Graduation day is the last day of the school year.",
+     "exZh": "畢業典禮是學年的最後一天。",
+     "forms": "graduation ceremony 畢業典禮"
+    },
+    {
+     "en": "ceremony",
+     "pos": "n.",
+     "ipa": "/ˈserəˌmoʊni/",
+     "zh": "典禮；儀式",
+     "exEn": "Families filled the seats at the ceremony.",
+     "exZh": "典禮上坐滿了家人。",
+     "forms": "opening ceremony 開幕典禮"
+    },
+    {
+     "en": "award",
+     "pos": "n./v.",
+     "ipa": "/əˈwɔːrd/",
+     "zh": "獎項；頒獎",
+     "exEn": "The school gives an award for great character.",
+     "exZh": "學校頒發品格獎項。",
+     "forms": "win an award 得獎"
+    },
+    {
+     "en": "medal",
+     "pos": "n.",
+     "ipa": "/ˈmedəl/",
+     "zh": "獎牌",
+     "exEn": "Auggie received a gold medal.",
+     "exZh": "奧吉得到一面金牌。",
+     "forms": "gold medal 金牌"
+    },
+    {
+     "en": "honor",
+     "pos": "n.",
+     "ipa": "/ˈɑːnɚ/",
+     "zh": "榮譽",
+     "exEn": "It was a great honor for the whole family.",
+     "exZh": "這是全家人的莫大榮譽。",
+     "forms": "in honor of 為了紀念……"
+    },
+    {
+     "en": "ovation",
+     "pos": "n.",
+     "ipa": "/oʊˈveɪʃən/",
+     "zh": "熱烈鼓掌",
+     "exEn": "The crowd gave him a standing ovation.",
+     "exZh": "全場起立為他熱烈鼓掌。",
+     "forms": "standing ovation 起立鼓掌"
+    },
+    {
+     "en": "speech",
+     "pos": "n.",
+     "ipa": "/spiːtʃ/",
+     "zh": "致詞；演說",
+     "exEn": "The principal gave a short speech.",
+     "exZh": "校長發表了簡短的致詞。",
+     "forms": "give a speech 發表演說"
+    },
+    {
+     "en": "announce",
+     "pos": "v.",
+     "ipa": "/əˈnaʊns/",
+     "zh": "宣布",
+     "exEn": "They announced the winner's name slowly.",
+     "exZh": "他們慢慢宣布得獎者的名字。",
+     "forms": "announcement (n.) 公告；宣布"
+    },
+    {
+     "en": "graduate",
+     "pos": "n./v.",
+     "ipa": "/ˈɡrædʒəwət/",
+     "zh": "畢業生；畢業",
+     "exEn": "Every graduate walked across the stage.",
+     "exZh": "每位畢業生都走過舞台。",
+     "forms": "graduate from 從……畢業"
+    },
+    {
+     "en": "applause",
+     "pos": "n.",
+     "ipa": "/əˈplɔːz/",
+     "zh": "掌聲",
+     "exEn": "The applause grew louder and louder.",
+     "exZh": "掌聲越來越大。",
+     "forms": "a round of applause 一陣掌聲"
+    },
+    {
+     "en": "odds",
+     "pos": "n.",
+     "ipa": "/ɑːdz/",
+     "zh": "機率；困難（against all odds 克服萬難）",
+     "exEn": "Against all odds, he finished the year with honor.",
+     "exZh": "他克服萬難，以榮譽結束這一學年。",
+     "forms": "against all odds 克服萬難"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He was honored not for his grades, but for his courage and kindness.",
+     "zh": "他獲獎不是因為成績，而是因為他的勇氣與善良。",
+     "breakdown": "句型：not for A, but for B 「不是因為A，而是因為B」；be honored 被表彰。"
+    },
+    {
+     "en": "The applause was so loud that Auggie could feel it in his chest.",
+     "zh": "掌聲大到奧吉能感覺到胸口在震動。",
+     "breakdown": "句型：so + 形容詞 + that 子句，「如此……以至於……」。"
+    },
+    {
+     "en": "Against all odds, he had become part of the school.",
+     "zh": "克服萬難，他已經成為學校的一份子。",
+     "breakdown": "句型：Against all odds 為片語，意為「克服重重困難」；had become 為過去完成式。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Graduation day at Beecher Prep was held in the school's grand auditorium, with families filling every seat and flowers everywhere. It was not a graduation from high school — the fifth graders were only moving up to middle school — but the school treated the ceremony with full ceremony: speeches, music, awards, and a procession of graduates in their best clothes. Auggie sat with his class, wearing a jacket and a tie his mother had fixed three times, thinking about the year behind him. A year ago, he had stood at the door of this school, terrified to walk in. Now the door felt like his own front door.",
+     "zh": "畢徹預備學校的畢業典禮在學校的大禮堂舉行，家人坐滿了每個座位，到處都是鮮花。這不是高中畢業——五年級學生只是要升上國中部——但學校以完整的儀式對待這場典禮：致詞、音樂、獎項，還有穿著最好衣服的畢業生隊伍。奧吉和同學們坐在一起，穿著外套和媽媽調整了三次的領帶，想著身後這一年。一年前，他站在這所學校的門口，害怕得不敢走進去。現在，那扇門感覺像他自己家的前門。"
+    },
+    {
+     "en": "The awards part of the ceremony came near the end. There were awards for academics, for athletics, for music — the usual honors for the usual kinds of excellence. But Beecher Prep had one more award, the one Mr. Tushman clearly treasured most. It was given each year to a student whose character had lifted the whole community: not the highest grades, not the fastest running, but the greatest strength of heart — the student who had shown courage, kindness, and friendship in the face of difficulty. As the principal began his speech about the award, describing the kind of student it was for, a strange quiet moved through the auditorium. People began, slowly, to understand.",
+     "zh": "典禮的頒獎環節在接近尾聲時到來。有學業獎、體育獎、音樂獎——那些頒給通常類型優秀表現的通常榮譽。但畢徹預備學校還有一個獎，那個圖許曼先生顯然最珍惜的獎。它每年頒給一位品格提升了整個社群的學生：不是最高的成績，不是跑得最快，而是最強大的內心——在困難面前展現了勇氣、善良和友誼的學生。當校長開始致詞介紹這個獎、描述它要頒給什麼樣的學生時，一種奇怪的安靜流過禮堂。人們慢慢開始明白了。"
+    },
+    {
+     "en": "“This year,” Mr. Tushman said, “the award goes to a student who has taught all of us — students and teachers alike — more than any book could.” He paused. “August Pullman.” For one second, the room was completely silent. Auggie sat frozen, certain he had misheard, certain his hearing aids had played a trick on him. Then the applause began — in the front rows first, then everywhere — and it grew and grew, louder than applause, until families and students and teachers rose from their seats in a standing ovation that shook the room. Auggie could feel it in his chest, like a drum made of joy.",
+     "zh": "「今年，」圖許曼先生說，「這個獎要頒給一位學生，他教會我們所有人——學生和老師都一樣——比任何書本都多的東西。」他停頓了一下。「奧古斯特・普曼。」有一秒鐘，房間裡完全安靜。奧吉僵坐在座位上，確信自己聽錯了，確信他的助聽器跟他開了個玩笑。接著掌聲響起——先是前排，然後是每個角落——越來越大，大過一般的掌聲，直到家人、學生和老師都從座位上站起來，起立鼓掌的聲浪震動了整個房間。奧吉能感覺到它在胸口震動，像一面用喜悅做成的鼓。"
+    },
+    {
+     "en": "He walked to the stage in a daze. Mr. Tushman shook his hand and placed the medal around his neck — a gold medal, heavy and shining, engraved with the words of the school. Auggie looked out at the sea of standing people and saw his mother crying happily, his father grinning and wiping his eyes at the same time, and Via clapping above her head like a fan at a rock concert. He thought of the boy who had hidden under a table as a small child when strangers looked at him. He thought of the boy who had cried into his pillow on Halloween. Against all odds, that boy had finished the year not just surviving school, but belonging to it.",
+     "zh": "他恍恍惚惚地走上舞台。圖許曼先生和他握手，把獎牌掛在他的脖子上——一面金牌，沉重而閃亮，上面刻著學校的字句。奧吉望向一片站立的人海，看見媽媽開心地哭著，爸爸咧著嘴笑同時擦著眼睛，薇亞像搖滾演唱會的粉絲一樣把手舉過頭頂鼓掌。他想起小時候陌生人看他時，會躲到桌子底下的那個小男孩。他想起萬聖節把臉埋進枕頭裡哭的那個男孩。克服萬難，那個男孩不只是在學校生存下來完成了這一學年，而是屬於了這所學校。"
+    },
+    {
+     "en": "Later, there were photographs, hugs, and cake in the courtyard, and classmates Auggie barely knew came up to shake his hand. The medal was not really about him, he understood — or not only about him. It was the school's way of announcing to itself what it had become: a place that had learned, slowly and imperfectly, to see a person instead of a face. Auggie touched the medal once more before taking it off that night. A year had changed him. But as he fell asleep, he smiled at the truer thought: the year had changed everyone.",
+     "zh": "後來，有拍照、擁抱，還有中庭裡的蛋糕，奧吉不太認識的同學也走過來和他握手。他明白，這面獎牌並不真的只是關於他——或者不只是關於他。這是學校向自己宣告它變成了什麼的方式：一個慢慢學會、學得並不完美，但學會看見一個人而不是一張臉的地方。那天晚上摘下獎牌前，奧吉又摸了它一次。一年改變了他。但當他入睡時，他對一個更真實的想法微笑了：這一年，改變了每一個人。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「ovation」是什麼意思？",
+     "options": [
+      "熱烈鼓掌",
+      "致詞",
+      "獎牌",
+      "典禮"
+     ],
+     "answer": 0,
+     "explain": "standing ovation 是起立熱烈鼓掌。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「against all odds」是什麼意思？",
+     "options": [
+      "對抗所有人",
+      "克服萬難",
+      "反對到底",
+      "運氣很好"
+     ],
+     "answer": 1,
+     "explain": "against all odds 指在極困難的情況下成功。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He was honored not for his grades, ______ for his kindness.",
+     "options": [
+      "but",
+      "and",
+      "so",
+      "or"
+     ],
+     "answer": 0,
+     "explain": "not for A, but for B 的句型。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The music was so beautiful ______ everyone cried.",
+     "options": [
+      "that",
+      "what",
+      "which",
+      "when"
+     ],
+     "answer": 0,
+     "explain": "so + adj. + that 子句表示「如此……以至於……」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，這座特別獎表揚的是什麼？",
+     "options": [
+      "最好的成績",
+      "最強的運動能力",
+      "勇氣、善良與品格",
+      "最完美的出席率"
+     ],
+     "answer": 2,
+     "explain": "長文說：courage, kindness, and character."
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，奧吉這一年最大的改變是？",
+     "options": [
+      "成績變成第一名",
+      "從害怕走進校門，到全校為他起立",
+      "他換了新學校",
+      "他不再需要助聽器"
+     ],
+     "answer": 1,
+     "explain": "從 afraid to walk through the school door 到全校起立鼓掌。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Choose Kind",
+   "zhTitle": "選擇善良",
+   "words": [
+    {
+     "en": "motto",
+     "pos": "n.",
+     "ipa": "/ˈmɑːtoʊ/",
+     "zh": "座右銘",
+     "exEn": "“Choose kind” became his life motto.",
+     "exZh": "「選擇善良」成了他的人生座右銘。",
+     "forms": "a school motto 校訓"
+    },
+    {
+     "en": "inspire",
+     "pos": "v.",
+     "ipa": "/ɪnˈspaɪr/",
+     "zh": "啟發；激勵",
+     "exEn": "Auggie's story inspires everyone around him.",
+     "exZh": "奧吉的故事啟發了他身邊的每個人。",
+     "forms": "be inspired by 受到……的啟發"
+    },
+    {
+     "en": "character",
+     "pos": "n.",
+     "ipa": "/ˈkærəktɚ/",
+     "zh": "品格；角色",
+     "exEn": "True character shows in hard moments.",
+     "exZh": "真正的品格在困難時刻顯現。",
+     "forms": "a man of character 有品格的人"
+    },
+    {
+     "en": "gentle",
+     "pos": "adj.",
+     "ipa": "/ˈdʒentəl/",
+     "zh": "溫和的；輕柔的",
+     "exEn": "He speaks in a gentle voice.",
+     "exZh": "他說話的聲音很溫和。",
+     "forms": "gently (adv.) 溫和地"
+    },
+    {
+     "en": "wonder",
+     "pos": "n.",
+     "ipa": "/ˈwʌndɚ/",
+     "zh": "奇蹟；驚奇",
+     "exEn": "His mother calls him a wonder.",
+     "exZh": "他媽媽稱他為一個奇蹟。",
+     "forms": "a wonder of the world 世界奇蹟"
+    },
+    {
+     "en": "respond",
+     "pos": "v.",
+     "ipa": "/rɪˈspɑːnd/",
+     "zh": "回應；反應",
+     "exEn": "How we respond to others defines who we are.",
+     "exZh": "我們如何回應他人，定義了我們是誰。",
+     "forms": "respond to 對……做出回應"
+    },
+    {
+     "en": "fortune",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrtʃən/",
+     "zh": "運氣；命運",
+     "exEn": "A fortune cookie once told him he would make a true friend.",
+     "exZh": "一塊幸運餅乾曾告訴他，他會交到真正的朋友。",
+     "forms": "fortune teller 算命師"
+    },
+    {
+     "en": "random",
+     "pos": "adj.",
+     "ipa": "/ˈrændəm/",
+     "zh": "隨機的；偶然的",
+     "exEn": "A random act of kindness can change a life.",
+     "exZh": "一個隨手的小善行能改變一生。",
+     "forms": "at random 隨機地"
+    },
+    {
+     "en": "deed",
+     "pos": "n.",
+     "ipa": "/diːd/",
+     "zh": "行為（尤指善行）",
+     "exEn": "Kind deeds speak louder than kind words.",
+     "exZh": "善行比善言更有力量。",
+     "forms": "good deeds 善行"
+    },
+    {
+     "en": "appreciate",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃiˌeɪt/",
+     "zh": "感激；欣賞",
+     "exEn": "He learned to appreciate the friends who stayed.",
+     "exZh": "他學會感激留下來陪他的朋友。",
+     "forms": "appreciate sb. for sth. 因某事感激某人"
+    },
+    {
+     "en": "kind",
+     "pos": "adj.",
+     "ipa": "/kaɪnd/",
+     "zh": "善良的；親切的",
+     "exEn": "When you can be right or be kind, choose kind.",
+     "exZh": "當你可以在「正確」與「善良」之間選擇時，選擇善良。",
+     "forms": "be kind to 對……友善"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When given the choice between being right and being kind, choose kind.",
+     "zh": "當你可以在堅持正確與選擇善良之間做選擇時，選擇善良。",
+     "breakdown": "句型：When (you are) given the choice... 為省略主詞的分詞構句；between A and B 在A與B之間。"
+    },
+    {
+     "en": "Your deeds are your monuments.",
+     "zh": "你的行為，就是你的紀念碑。",
+     "breakdown": "句型：譬喻句——deeds 比作 monuments，說明行為比言語更能定義一個人。"
+    },
+    {
+     "en": "He is a wonder, not because of how he looks, but because of who he is.",
+     "zh": "他是個奇蹟，不是因為他的外表，而是因為他這個人。",
+     "breakdown": "句型：not because of A, but because of B；because of + 名詞/wh-子句。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On the first day of the school year, Auggie's English teacher, Mr. Browne, wrote a word on the board: PRECEPT. A precept, he explained, is a rule to live by — a sentence you carry with you and try, however imperfectly, to obey. Every month there would be a new one, and the students would discuss it, write about it, and test it against their own lives. The September precept came from an ancient source: “When given the choice between being right or being kind, choose kind.” Auggie copied it into his notebook without knowing that, of all the lessons of his first year at school, this small sentence would become his motto.",
+     "zh": "開學第一天，奧吉的英文老師布朗先生在黑板上寫了一個詞：格言。他解釋，格言是一句生活的準則——一句你帶在身上、努力去遵守的句子，哪怕做得不完美。每個月都會有一句新的，學生們要討論它、寫下對它的想法，並用自己的生活來檢驗它。九月的格言來自一個古老的出處：「當你可以在堅持正確與選擇善良之間做選擇時，選擇善良。」奧吉把它抄進筆記本，當時他還不知道，在他上學第一年的所有課程中，這句小小的話會成為他的座右銘。"
+    },
+    {
+     "en": "The precepts were not magic, and they did not work like spells. Nobody read “choose kind” in September and became a saint by October. But over the months, the words accumulated. Auggie and his classmates collected them the way you collect small lights along a dark path — one about friendship, one about deeds mattering more than words, one that Auggie found in a fortune cookie at a Chinese restaurant, which told him he would make a great friend and turned out, months later, to be true. Each student eventually wrote a precept of his or her own. Kindness, they were learning, is not a feeling that visits you. It is a practice — a hundred random, unremarkable choices, made daily, that add up to a character.",
+     "zh": "這些格言不是魔法，也不會像咒語一樣生效。沒有人在九月讀了「選擇善良」，十月就變成聖人。但幾個月下來，這些話累積了起來。奧吉和同學們收集它們，就像沿著一條黑暗的路收集小小的光——一句關於友誼，一句關於行為比言語更重要，還有一句是奧吉在中餐館的幸運餅乾裡找到的，它說他會交到一位很棒的朋友，而幾個月後，這句話成真了。每個學生最後都寫了一句屬於自己的格言。他們正在學習：善良不是一種會來拜訪你的感覺。它是一種練習——每天做出的一百個隨機的、不起眼的選擇，累積成一個人的品格。"
+    },
+    {
+     "en": "By June, something real had changed at Beecher Prep, and you could measure it in small things. Students who once stared at Auggie now nodded at him in the halls. The boy who had once been hidden at home, educated at a kitchen table, now walked those halls with a friend on each side, arguing happily about a video game. Jack had learned that loyalty costs something and is worth it. Summer had learned that her small act of kindness had been the biggest event of someone else's year. Even Julian's story was not finished — people can respond to their worst moments by growing, and the door to that was still open. Nobody's character is a statue. It is a garden, and it is never too late to tend it.",
+     "zh": "到了六月，畢徹預備學校發生了真正的改變，你可以從小事上看出來。曾經盯著奧吉看的學生，現在在走廊上對他點頭。曾經躲在家裡、在廚房餐桌旁受教育的那個男孩，現在走在那些走廊上，兩邊各有一位朋友，開心地爭論著一款電玩遊戲。傑克學到了忠誠是要付出代價的，而這很值得。小夏學到了，她小小的善意，是別人一整年中最大的事件。甚至朱利安的故事都還沒結束——人可以藉由成長來回應自己最糟的時刻，而那扇門仍然開著。沒有人的品格是一座雕像。它是一座花園，而照料它永遠不嫌晚。"
+    },
+    {
+     "en": "Auggie's face never changed. That is the part of the story people sometimes get wrong, as if the happy ending required him to become someone else. He looks today exactly as he looked in August: the same eyes, the same jaw, the same face that strangers will always notice first. What changed was everything around the face — the eyes of the people looking at it. His classmates learned to look longer, and gentler, until they saw what his family had always seen. His teachers learned. His school learned. Kindness did not fix Auggie, because Auggie was never the broken thing.",
+     "zh": "奧吉的臉從未改變。這是這個故事人們有時會搞錯的部分，好像快樂的結局需要他變成另一個人。他今天的樣子和八月時一模一樣：同樣的眼睛、同樣的下巴、同樣一張陌生人永遠會第一眼注意到的臉。改變的是那張臉周圍的一切——看著它的那些人的眼睛。他的同學們學會看得更久、更溫和，直到他們看見他的家人一直看見的東西。他的老師學會了。他的學校學會了。善良並沒有「修好」奧吉，因為奧吉從來就不是那個壞掉的東西。"
+    },
+    {
+     "en": "His mother has a word for him. She has had it since the night he was born, when the delivery room went quiet and a doctor could not find his voice. She looked at her tiny son — this child who would need twenty-seven surgeries, who would be stared at and whispered about and tested by a world that prizes ordinary faces — and she thought: he is a wonder. Not because of how he looks, but because of who he is, and because of what his simply being here does to everyone lucky enough to know him. Auggie would probably be embarrassed by the word. He would shrug, the way ten-year-old boys do. But his year at Beecher Prep proved his mother right: he inspired a school to become kinder than it was. And that is a wonder by any measure.",
+     "zh": "他的媽媽有一個詞來形容他。從他出生的那天晚上起就有了——那晚產房安靜下來，一位醫生說不出話來。她看著她小小的兒子——這個將需要二十七次手術的孩子，將被盯著看、被耳語、被一個重視平凡臉孔的世界考驗的孩子——她想：他是一個奇蹟。不是因為他的外表，而是因為他這個人，以及因為他的存在本身，對每一個有幸認識他的人所做的一切。奧吉聽到這個詞大概會很不好意思。他會聳聳肩，就像十歲男孩那樣。但他在畢徹預備學校的這一年證明了他媽媽是對的：他激勵了一所學校變得比以前更善良。而以任何標準來看，那都是一個奇蹟。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「inspire」是什麼意思？",
+     "options": [
+      "啟發；激勵",
+      "回應",
+      "欣賞",
+      "定義"
+     ],
+     "answer": 0,
+     "explain": "inspire 是啟發、激勵他人。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「deed」是什麼意思？",
+     "options": [
+      "話語",
+      "行為（善行）",
+      "運氣",
+      "角色"
+     ],
+     "answer": 1,
+     "explain": "deed 指實際的行為，good deeds 是善行。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "We should ______ to others with kindness.",
+     "options": [
+      "respond",
+      "stare",
+      "avoid",
+      "exclude"
+     ],
+     "answer": 0,
+     "explain": "respond to 是回應、對……做出反應。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He is loved not because of his face, ______ because of his heart.",
+     "options": [
+      "but",
+      "so",
+      "and",
+      "or"
+     ],
+     "answer": 0,
+     "explain": "not because of A, but because of B。"
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，真正的「奇蹟」是什麼？",
+     "options": [
+      "奧吉的臉變好了",
+      "這一年讓每個人都變得更善良",
+      "奧吉得了很多獎",
+      "學校變大了"
+     ],
+     "answer": 1,
+     "explain": "長文最後：the year made everyone kinder."
+    },
+    {
+     "type": "reading",
+     "prompt": "根據閱讀長文，格言（precept）在故事中的作用是？",
+     "options": [
+      "裝飾教室",
+      "像小小的光一樣指引大家",
+      "考試的題目",
+      "校長的命令"
+     ],
+     "answer": 1,
+     "explain": "長文說同學們把格言像 small lights 一樣收集起來。"
+    }
+   ]
+  }
+ ]
+}

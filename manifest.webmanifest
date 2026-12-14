@@ -1,7 +1,7 @@
 {
   "name": "小說英文學習",
   "short_name": "英文學習",
-  "description": "國一 Diary of a Wimpy Kid／高一 Wonder 英文學習空間",
+  "description": "分級英文閱讀書架：原創故事從國一入門讀到英檢中級、多益",
   "lang": "zh-Hant",
   "start_url": ".",
   "scope": ".",
@@ -13,6 +13,12 @@
       "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
