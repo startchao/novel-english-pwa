@@ -1,0 +1,2116 @@
+{
+ "id": "cooking-showdown",
+ "level": 2,
+ "title": "Cooking Club Showdown",
+ "titleZh": "料理社大對決",
+ "author": "原創故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 260–290 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#b8336a",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "急性子的 Ruby、照食譜一步一步來的 Kenji、完全不會煮只會拍片的 Omar，要代表學校參加料理大賽。鬆餅燒焦、麵糰發不起來、比賽當天還少帶材料——三個家鄉的味道，能變成一道菜嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Three Cooks, One Dish",
+   "zhTitle": "三個廚師，一道菜",
+   "words": [
+    {
+     "en": "contest",
+     "pos": "n.",
+     "ipa": "/ˈkɑntɛst/",
+     "zh": "比賽",
+     "exEn": "She won first place in the singing contest.",
+     "exZh": "她在歌唱比賽中得了第一名。"
+    },
+    {
+     "en": "represent",
+     "pos": "v.",
+     "ipa": "/ˌrɛprɪˈzɛnt/",
+     "zh": "代表",
+     "exEn": "The red color on the flag represents courage.",
+     "exZh": "旗子上的紅色代表勇氣。"
+    },
+    {
+     "en": "hometown",
+     "pos": "n.",
+     "ipa": "/ˈhoʊmˌtaʊn/",
+     "zh": "家鄉",
+     "exEn": "My dad's hometown is a small town by the sea.",
+     "exZh": "我爸爸的家鄉是海邊的一個小鎮。"
+    },
+    {
+     "en": "recipe",
+     "pos": "n.",
+     "ipa": "/ˈrɛsəpi/",
+     "zh": "食譜",
+     "exEn": "Can you send me the recipe for this cake?",
+     "exZh": "你可以把這個蛋糕的食譜傳給我嗎？"
+    },
+    {
+     "en": "measure",
+     "pos": "v.",
+     "ipa": "/ˈmɛʒɚ/",
+     "zh": "測量；量",
+     "exEn": "Measure two cups of rice before you cook it.",
+     "exZh": "煮飯前先量兩杯米。"
+    },
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑrɡju/",
+     "zh": "爭吵；爭論",
+     "exEn": "My brother and I often argue about the TV.",
+     "exZh": "我和弟弟常常為了電視吵架。"
+    },
+    {
+     "en": "film",
+     "pos": "v.",
+     "ipa": "/fɪlm/",
+     "zh": "拍攝",
+     "exEn": "We filmed our cat when it fell off the sofa.",
+     "exZh": "我們把貓從沙發上掉下來的樣子拍了下來。"
+    },
+    {
+     "en": "decide",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/",
+     "zh": "決定",
+     "exEn": "I can't decide which book to read first.",
+     "exZh": "我決定不了要先讀哪一本書。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Your dish must represent your hometown or your family.",
+     "zh": "你們的菜必須代表你們的家鄉或家庭。",
+     "breakdown": [
+      [
+       "Your dish must represent",
+       "你們的菜必須代表"
+      ],
+      [
+       "your hometown or your family",
+       "你們的家鄉或家庭"
+      ]
+     ]
+    },
+    {
+     "en": "He followed every step, and he measured everything twice.",
+     "zh": "他每個步驟都照著做，每樣東西都量兩次。",
+     "breakdown": [
+      [
+       "He followed every step",
+       "他照著每個步驟做"
+      ],
+      [
+       "and he measured everything twice",
+       "而且每樣東西都量兩次"
+      ]
+     ]
+    },
+    {
+     "en": "None of them knew it yet, but Wednesday was going to be a very smoky day.",
+     "zh": "他們都還不知道，但星期三將會是煙霧瀰漫的一天。",
+     "breakdown": [
+      [
+       "None of them knew it yet",
+       "他們都還不知道"
+      ],
+      [
+       "but Wednesday was going to be",
+       "但星期三將會是"
+      ],
+      [
+       "a very smoky day",
+       "煙霧瀰漫的一天"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ruby Hart never waited for anything. She walked fast, she talked fast, and she cooked even faster. On Monday, she ran into the Cooking Club room at Maple Hill Middle School with a paper in her hand. \"Look!\" she shouted. \"The Brookdale Young Chefs Contest! Teams of three, one dish, sixty minutes!\"",
+     "zh": "Ruby Hart 從來不等任何事。她走路快、講話快，煮東西更快。星期一，她手裡拿著一張紙，衝進楓丘中學（Maple Hill Middle School）的料理社教室。「你們看！」她大喊，「布魯克代爾青少年廚師大賽！三人一隊、一道菜、六十分鐘！」"
+    },
+    {
+     "en": "Ms. Rivera, the club teacher, read the rules out loud. \"Your dish must represent your hometown or your family. Tell a story with your food.\" She looked at the three students in front of her. \"Ruby, Kenji, and Omar. You're our team.\"",
+     "zh": "料理社的李維拉老師（Ms. Rivera）把規則大聲唸出來：「你們的菜必須代表你們的家鄉或家庭。用食物說一個故事。」她看著面前的三個學生。「Ruby、Kenji，還有 Omar。你們就是我們的隊伍。」"
+    },
+    {
+     "en": "Kenji Mori pushed up his glasses. He loved recipes. He followed every step, and he measured everything twice. \"I know the right dish,\" he said. \"My mom's milk bread. Her family is from Japan, and the recipe is in my notebook.\" \"Bread takes hours,\" Ruby said. \"My grandma's sweet potato pancakes are better. She grew up in Georgia, and everybody there loves them.\" \"Your grandma's recipe isn't even written down,\" Kenji said. \"Recipes are boring,\" said Ruby.",
+     "zh": "森 Kenji（Kenji Mori）把眼鏡往上推。他很愛食譜。他每個步驟都照著做，每樣東西都量兩次。「我知道該做哪道菜，」他說，「我媽媽的牛奶麵包。她的家人來自日本，食譜就在我的筆記本裡。」「做麵包要好幾個小時，」Ruby 說，「我奶奶的地瓜鬆餅比較好。她在喬治亞州長大，那裡每個人都超愛這道。」「你奶奶的食譜根本沒寫下來，」Kenji 說。「食譜很無聊，」Ruby 說。"
+    },
+    {
+     "en": "So they began to argue. Omar Haddad sat between them and held up his phone. Omar could not cook at all. Last year, he burned toast. Twice. On the same morning. But he made great videos, and he wanted to film everything. \"Keep going,\" he said. \"This is really good stuff.\"",
+     "zh": "於是他們吵了起來。Omar Haddad 坐在兩人中間，舉起手機。Omar 完全不會煮東西。去年，他把吐司烤焦了。兩次。在同一個早上。不過他很會拍影片，什麼都想拍下來。「繼續，」他說，「這段素材真的很棒。」"
+    },
+    {
+     "en": "Finally, Ms. Rivera raised her hand. \"Stop. You have three weeks. On Wednesday, you'll try both dishes here in the club kitchen. Then you'll decide together.\" Ruby smiled. Kenji opened his notebook. Omar pressed the red button on his phone. None of them knew it yet, but Wednesday was going to be a very smoky day.",
+     "zh": "最後，李維拉老師舉起手。「停。你們有三個星期。星期三，你們在社團廚房把兩道菜都試做看看，然後一起決定。」Ruby 笑了。Kenji 打開筆記本。Omar 按下手機上的紅色按鈕。他們都還不知道，但星期三將會是煙霧瀰漫的一天。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "anything": "任何事物",
+    "argue": "爭論",
+    "began": "開始（begin 的過去式）",
+    "better": "更好的；比較",
+    "between": "在…之間",
+    "boring": "無聊的",
+    "both": "兩個都",
+    "bread": "麵包",
+    "burned": "燒焦；烤焦（burn 的過去式）",
+    "button": "按鈕",
+    "chefs": "廚師（複數）",
+    "club": "社團",
+    "contest": "比賽",
+    "cook": "廚師；烹煮",
+    "cooked": "煮",
+    "cooking": "烹飪",
+    "day": "天",
+    "decide": "決定",
+    "dish": "一道菜；盤子",
+    "dishes": "菜（複數）",
+    "down": "向下",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everybody": "每個人",
+    "everything": "每件事",
+    "family": "家庭；家人",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "film": "拍攝",
+    "finally": "最後",
+    "followed": "遵循（過去式）",
+    "food": "食物",
+    "front": "前面",
+    "glasses": "眼鏡",
+    "going": "進行；（be going to 將要）",
+    "good": "好的",
+    "grandma's": "奶奶的；外婆的",
+    "great": "很棒的",
+    "grew": "長大（過去式）",
+    "hand": "手",
+    "have": "有",
+    "held": "舉起（hold 的過去式）",
+    "here": "這裡",
+    "hill": "山丘（Maple Hill 楓丘）",
+    "hometown": "家鄉",
+    "hours": "小時（複數）",
+    "keep": "繼續；一直（keep + V-ing）",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "last": "上一個；最後的（last year 去年；last night 昨晚）",
+    "look": "看；看起來",
+    "looked": "看了",
+    "loud": "大聲的（out loud 大聲地）",
+    "loved": "愛；很喜歡",
+    "loves": "很愛",
+    "made": "做（過去式）",
+    "measured": "測量（過去式）",
+    "middle": "中間（Middle School 中學）",
+    "milk": "牛奶",
+    "minutes": "分鐘",
+    "mom's": "媽媽的",
+    "monday": "星期一",
+    "morning": "早上",
+    "ms": "女士（稱呼）",
+    "must": "必須",
+    "never": "從來沒有",
+    "none": "沒有一個",
+    "notebook": "筆記本",
+    "one": "一；一個",
+    "opened": "打開了",
+    "pancakes": "鬆餅（複數）",
+    "paper": "紙；一張紙",
+    "phone": "手機",
+    "potato": "馬鈴薯（sweet potato 地瓜）",
+    "pressed": "按下（press 的過去式）",
+    "pushed": "推",
+    "raised": "舉起",
+    "ran": "跑（run 的過去式）",
+    "read": "讀",
+    "really": "真的",
+    "recipe": "食譜",
+    "recipes": "食譜（複數）",
+    "red": "紅色的",
+    "represent": "代表",
+    "right": "對的；正確的",
+    "room": "房間",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "school": "學校",
+    "shouted": "大喊",
+    "sixty": "六十",
+    "smiled": "微笑",
+    "smoky": "冒煙的；煙霧瀰漫的",
+    "step": "步驟",
+    "stop": "停止；阻止",
+    "story": "故事",
+    "students": "學生們",
+    "stuff": "東西；素材",
+    "sweet": "甜的（sweet potato 地瓜）",
+    "takes": "拿；花（時間）",
+    "talked": "講話",
+    "teacher": "老師",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "tell": "說；告訴",
+    "three": "三",
+    "toast": "吐司",
+    "together": "一起",
+    "try": "試",
+    "twice": "兩次",
+    "videos": "影片（複數）",
+    "waited": "等待",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "wednesday": "星期三",
+    "weeks": "星期（複數）",
+    "written": "寫（過去分詞）",
+    "year": "年",
+    "yet": "還（沒）；尚未",
+    "you'll": "你將會（you will）",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"represent\" mean?",
+     "options": [
+      "拒絕",
+      "代表",
+      "準備",
+      "重複"
+     ],
+     "answer": 1,
+     "explain": "represent = 代表。比賽規定菜要代表家鄉或家庭。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "receipt",
+      "record",
+      "recipe",
+      "reply"
+     ],
+     "answer": 2,
+     "explain": "recipe 是「食譜」。",
+     "speak": "recipe"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Omar could not cook, but he wanted to ____ everything.",
+     "options": [
+      "measure",
+      "argue",
+      "represent",
+      "film"
+     ],
+     "answer": 3,
+     "explain": "Omar 很會拍影片，所以他想把一切都拍下來（film）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long does each team have to cook at the contest?",
+     "options": [
+      "Sixty minutes",
+      "Thirty minutes",
+      "Three weeks",
+      "Two hours"
+     ],
+     "answer": 0,
+     "explain": "Ruby 說：Teams of three, one dish, sixty minutes!（三人一隊、一道菜、六十分鐘）。三週是離比賽的時間。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which dish did Kenji want to make?",
+     "options": [
+      "His grandma's sweet potato pancakes",
+      "His mom's milk bread",
+      "Burned toast",
+      "A big fish soup"
+     ],
+     "answer": 1,
+     "explain": "Kenji 說：My mom's milk bread.（我媽媽的牛奶麵包）。地瓜鬆餅是 Ruby 想做的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Omar say, \"Keep going. This is really good stuff\"?",
+     "options": [
+      "He wanted them to stop talking.",
+      "He was hungry for milk bread.",
+      "He thought their argument would make a fun video.",
+      "He agreed with Kenji."
+     ],
+     "answer": 2,
+     "explain": "Omar 拿著手機在拍，他覺得兩人吵架的畫面很有趣，是拍影片的好素材。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Ruby wins a cooking contest all by herself.",
+      "Omar teaches Kenji how to cook.",
+      "Ms. Rivera closes the Cooking Club.",
+      "Three students become a team for a cooking contest, but they can't agree on a dish."
+     ],
+     "answer": 3,
+     "explain": "這課講三人組隊參加料理比賽，卻為了要做哪道菜吵起來。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Smoke in the Kitchen",
+   "zhTitle": "廚房裡的煙",
+   "words": [
+    {
+     "en": "flour",
+     "pos": "n.",
+     "ipa": "/ˈflaʊɚ/",
+     "zh": "麵粉",
+     "exEn": "We need more flour to make cookies.",
+     "exZh": "我們需要更多麵粉來做餅乾。"
+    },
+    {
+     "en": "yeast",
+     "pos": "n.",
+     "ipa": "/jist/",
+     "zh": "酵母",
+     "exEn": "Yeast helps bread get soft and big.",
+     "exZh": "酵母讓麵包變得又軟又大。"
+    },
+    {
+     "en": "dough",
+     "pos": "n.",
+     "ipa": "/doʊ/",
+     "zh": "麵糰",
+     "exEn": "Mom cut the dough into small pieces.",
+     "exZh": "媽媽把麵糰切成小塊。"
+    },
+    {
+     "en": "rise",
+     "pos": "v.",
+     "ipa": "/raɪz/",
+     "zh": "（麵糰）發起來；上升",
+     "exEn": "The sun rises in the east.",
+     "exZh": "太陽從東方升起。"
+    },
+    {
+     "en": "heat",
+     "pos": "n.",
+     "ipa": "/hit/",
+     "zh": "火力；熱度",
+     "exEn": "Cook the eggs on low heat.",
+     "exZh": "用小火煮蛋。"
+    },
+    {
+     "en": "flip",
+     "pos": "v.",
+     "ipa": "/flɪp/",
+     "zh": "翻（面）",
+     "exEn": "He flipped the card and smiled.",
+     "exZh": "他把卡片翻過來，笑了。"
+    },
+    {
+     "en": "smoke",
+     "pos": "n.",
+     "ipa": "/smoʊk/",
+     "zh": "煙",
+     "exEn": "I saw black smoke coming from the window.",
+     "exZh": "我看到黑煙從窗戶冒出來。"
+    },
+    {
+     "en": "disaster",
+     "pos": "n.",
+     "ipa": "/dɪˈzæstɚ/",
+     "zh": "災難；大失敗",
+     "exEn": "Our picnic was a disaster because of the rain.",
+     "exZh": "因為下雨，我們的野餐變成一場災難。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She turned the heat up high because she wanted the pancakes fast.",
+     "zh": "她把火開到最大，因為她想快點做好鬆餅。",
+     "breakdown": [
+      [
+       "She turned the heat up high",
+       "她把火開到最大"
+      ],
+      [
+       "because she wanted the pancakes fast",
+       "因為她想快點做好鬆餅"
+      ]
+     ]
+    },
+    {
+     "en": "The dough was flat and hard, like a sad little rock.",
+     "zh": "麵糰又扁又硬，像一顆可憐的小石頭。",
+     "breakdown": [
+      [
+       "The dough was flat and hard",
+       "麵糰又扁又硬"
+      ],
+      [
+       "like a sad little rock",
+       "像一顆可憐的小石頭"
+      ]
+     ]
+    },
+    {
+     "en": "Ruby went home angry, and Kenji went home angrier.",
+     "zh": "Ruby 氣呼呼地回家，Kenji 回家時更生氣。",
+     "breakdown": [
+      [
+       "Ruby went home angry",
+       "Ruby 生氣地回家"
+      ],
+      [
+       "and Kenji went home angrier",
+       "而 Kenji 回家時更生氣"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Wednesday afternoon, the club kitchen was full of bowls, spoons, and flour. Kenji started first because bread needed time. He read his notebook carefully. \"Warm milk, sugar, yeast. Wait ten minutes.\" He mixed the dough and put the bowl on the counter. \"Now it needs to rise for one hour,\" he said. \"Nobody touch it.\"",
+     "zh": "星期三下午，社團廚房裡擺滿了碗、湯匙和麵粉。Kenji 先開始，因為麵包需要時間。他仔細地看著筆記本。「溫牛奶、糖、酵母。等十分鐘。」他把麵糰拌好，把碗放在流理台上。「現在要讓它發一個小時，」他說，「誰都不准碰。」"
+    },
+    {
+     "en": "Ruby did not want to wait one hour. While Kenji washed his hands, she looked at the dough. \"It's too cold over here,\" she said to herself. She put the bowl on top of the hot oven to help it. Then she turned to her pancakes.",
+     "zh": "Ruby 不想等一個小時。Kenji 去洗手的時候，她看了看麵糰。「這裡太冷了，」她自言自語。她把碗放到熱烤箱的上面，想幫它一把。然後她轉身去弄她的鬆餅。"
+    },
+    {
+     "en": "Ruby did not measure anything. She added a little of this and a lot of that. She turned the heat up high because she wanted the pancakes fast. The first pancake turned brown in ten seconds, then black. She tried to flip it, but it broke in half. Smoke filled the air. \"It's fine!\" Ruby said. Then the smoke alarm started to scream.",
+     "zh": "Ruby 什麼都不量。她這個加一點、那個加一大堆。她把火開到最大，因為她想快點做好鬆餅。第一片鬆餅十秒鐘就變成褐色，接著變黑。她想把它翻面，結果它斷成兩半。煙霧瀰漫了整個空間。「沒事！」Ruby 說。接著，煙霧警報器開始尖叫。"
+    },
+    {
+     "en": "Ms. Rivera opened all the windows. Omar filmed everything, from the black pancakes to Ruby's red face. Then Kenji checked his bread. The dough was flat and hard, like a sad little rock. It did not rise at all. \"Who moved my bowl?\" he asked. Ruby looked at the floor. \"You killed the yeast!\" Kenji cried. \"I was only trying to help!\"",
+     "zh": "李維拉老師把窗戶全打開。Omar 把一切都拍了下來，從燒黑的鬆餅一直拍到 Ruby 漲紅的臉。接著 Kenji 去看他的麵包。麵糰又扁又硬，像一顆可憐的小石頭。它完全沒有發起來。「誰動了我的碗？」他問。Ruby 盯著地板。「你把酵母弄死了！」Kenji 大叫。「我只是想幫忙！」"
+    },
+    {
+     "en": "It was a disaster. Ruby went home angry, and Kenji went home angrier. That night, Omar sent them a message: \"Bad news: the contest is in two and a half weeks. Good news: this is the funniest video I have ever made.\" Ruby wrote back. \"I know someone who can help us. Come to my grandma's house on Saturday.\"",
+     "zh": "真是一場災難。Ruby 氣呼呼地回家，Kenji 回家時更生氣。那天晚上，Omar 傳了一則訊息給他們：「壞消息：比賽只剩兩個半星期。好消息：這是我拍過最好笑的影片。」Ruby 回覆：「我知道有個人可以幫我們。星期六來我奶奶家。」"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "afternoon": "下午",
+    "air": "空氣",
+    "alarm": "警報器（smoke alarm 煙霧警報器）",
+    "all": "全部",
+    "angrier": "更生氣的",
+    "angry": "生氣的",
+    "anything": "任何事物",
+    "asked": "問；請求",
+    "back": "回（wrote back 回覆）",
+    "bad": "壞的；不好的",
+    "because": "因為",
+    "black": "黑色的",
+    "bowl": "碗",
+    "bowls": "碗",
+    "bread": "麵包",
+    "broke": "斷掉；破掉（break 的過去式）",
+    "brown": "棕色的",
+    "carefully": "小心地",
+    "checked": "檢查",
+    "club": "社團",
+    "cold": "冰冷的",
+    "come": "來",
+    "contest": "比賽",
+    "counter": "流理台；料理台",
+    "cried": "哭了；大叫（cry 的過去式）",
+    "disaster": "災難；大失敗",
+    "dough": "麵糰",
+    "ever": "曾經",
+    "everything": "每件事",
+    "face": "臉；（make a face 做鬼臉）",
+    "fast": "快的；很快地",
+    "filled": "充滿；擠滿",
+    "filmed": "拍攝（film 的過去式）",
+    "fine": "沒問題的；好的",
+    "first": "第一",
+    "flat": "扁平的",
+    "flip": "翻（面）",
+    "floor": "地板",
+    "flour": "麵粉",
+    "full": "滿的",
+    "funniest": "最好笑的",
+    "good": "好的",
+    "grandma's": "奶奶的；外婆的",
+    "half": "一半",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "heat": "火力；熱度",
+    "help": "幫忙",
+    "here": "這裡",
+    "herself": "她自己",
+    "high": "高的；（turn up high 開到最大）",
+    "home": "家",
+    "hot": "熱的",
+    "hour": "小時",
+    "house": "房子",
+    "killed": "殺死；弄死（kill 的過去式）",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looked": "看了",
+    "lot": "很多（a lot of）",
+    "made": "做（過去式）",
+    "measure": "測量",
+    "message": "訊息",
+    "milk": "牛奶",
+    "minutes": "分鐘",
+    "mixed": "攪拌；混合（mix 的過去式）",
+    "moved": "移動了",
+    "ms": "女士（稱呼）",
+    "needed": "需要",
+    "needs": "需要",
+    "news": "消息",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "oven": "烤箱",
+    "pancake": "鬆餅",
+    "pancakes": "鬆餅（複數）",
+    "put": "放",
+    "read": "讀",
+    "red": "紅色的",
+    "rise": "（麵糰）發起來；上升",
+    "rock": "石頭",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "scream": "尖叫",
+    "seconds": "秒",
+    "sent": "傳送（send 的過去式）",
+    "smoke": "煙",
+    "someone": "某人",
+    "spoons": "湯匙（複數）",
+    "started": "開始",
+    "sugar": "糖",
+    "ten": "十",
+    "time": "時間；次",
+    "top": "上面；頂端",
+    "touch": "碰觸",
+    "tried": "試過",
+    "trying": "嘗試",
+    "turned": "轉；變成；（turn up 開大）",
+    "two": "二",
+    "video": "影片",
+    "wait": "等",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "warm": "溫暖的",
+    "washed": "洗",
+    "wednesday": "星期三",
+    "weeks": "星期（複數）",
+    "went": "去；變得（go 的過去式）",
+    "while": "而；當…的時候",
+    "windows": "窗戶（複數）",
+    "wrote": "寫（write 的過去式）",
+    "yeast": "酵母"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"disaster\" mean?",
+     "options": [
+      "驚喜",
+      "祕密",
+      "災難；大失敗",
+      "比賽"
+     ],
+     "answer": 2,
+     "explain": "disaster = 災難、大失敗。鬆餅燒焦、麵糰沒發，試做完全失敗。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "smile",
+      "smell",
+      "stroke",
+      "smoke"
+     ],
+     "answer": 3,
+     "explain": "smoke 是「煙」。",
+     "speak": "smoke"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Ruby tried to ____ the pancake, but it broke in half.",
+     "options": [
+      "flip",
+      "rise",
+      "measure",
+      "argue"
+     ],
+     "answer": 0,
+     "explain": "把鬆餅翻面是 flip。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Ruby put Kenji's bowl of dough?",
+     "options": [
+      "Next to the open window",
+      "On top of the hot oven",
+      "In the cold fridge",
+      "On the floor"
+     ],
+     "answer": 1,
+     "explain": "She put the bowl on top of the hot oven to help it.（她把碗放到熱烤箱上面。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why didn't Kenji's dough rise?",
+     "options": [
+      "The kitchen was too cold for the yeast.",
+      "Kenji forgot to add sugar.",
+      "The oven was too hot, and it killed the yeast.",
+      "Omar ate some of the dough."
+     ],
+     "answer": 2,
+     "explain": "Kenji 說：You killed the yeast!——碗被放在熱烤箱上，太燙了，酵母死掉，麵糰就發不起來。覺得廚房太冷是 Ruby 自己的想法。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Then the smoke alarm started to scream.\" Here, \"scream\" means the alarm ____.",
+     "options": [
+      "turned black",
+      "stopped working",
+      "fell on the floor",
+      "made a very loud noise"
+     ],
+     "answer": 3,
+     "explain": "警報器「尖叫」是比喻它發出很大、很刺耳的聲音。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "The team's first try goes very badly, and Ruby and Kenji get angry.",
+      "Kenji makes perfect milk bread.",
+      "Ruby wins the contest with her pancakes.",
+      "Omar learns to cook pancakes."
+     ],
+     "answer": 0,
+     "explain": "第一次試做鬆餅燒焦、麵糰沒發，Ruby 和 Kenji 都很生氣。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Bubbles and Clouds",
+   "zhTitle": "泡泡和雲朵",
+   "words": [
+    {
+     "en": "rush",
+     "pos": "v.",
+     "ipa": "/rʌʃ/",
+     "zh": "催促；匆忙",
+     "exEn": "Don't rush me. I'm still thinking.",
+     "exZh": "別催我，我還在想。"
+    },
+    {
+     "en": "bubble",
+     "pos": "n.",
+     "ipa": "/ˈbʌbəl/",
+     "zh": "泡泡",
+     "exEn": "The little girl blew big bubbles in the park.",
+     "exZh": "小女孩在公園裡吹出大大的泡泡。"
+    },
+    {
+     "en": "golden",
+     "pos": "adj.",
+     "ipa": "/ˈɡoʊldən/",
+     "zh": "金黃色的",
+     "exEn": "The fries were golden and hot.",
+     "exZh": "薯條金黃又熱騰騰的。"
+    },
+    {
+     "en": "patience",
+     "pos": "n.",
+     "ipa": "/ˈpeɪʃəns/",
+     "zh": "耐心",
+     "exEn": "Learning to play the piano takes patience.",
+     "exZh": "學彈鋼琴需要耐心。"
+    },
+    {
+     "en": "secret",
+     "pos": "n.",
+     "ipa": "/ˈsikrɪt/",
+     "zh": "祕訣；祕密",
+     "exEn": "What's the secret of your good grades?",
+     "exZh": "你成績好的祕訣是什麼？"
+    },
+    {
+     "en": "cafeteria",
+     "pos": "n.",
+     "ipa": "/ˌkæfəˈtɪriə/",
+     "zh": "（學校的）餐廳",
+     "exEn": "We eat lunch in the cafeteria every day.",
+     "exZh": "我們每天在學生餐廳吃午餐。"
+    },
+    {
+     "en": "alive",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/",
+     "zh": "活的",
+     "exEn": "The fish in the box was still alive.",
+     "exZh": "箱子裡的魚還活著。"
+    },
+    {
+     "en": "advice",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/",
+     "zh": "建議；忠告",
+     "exEn": "My coach gave me some good advice.",
+     "exZh": "我的教練給了我一些好建議。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "They don't like it when you rush them.",
+     "zh": "你催它們的時候，它們會不高興。",
+     "breakdown": [
+      [
+       "They don't like it",
+       "它們不喜歡"
+      ],
+      [
+       "when you rush them",
+       "你催它們的時候"
+      ]
+     ]
+    },
+    {
+     "en": "If it's too hot, the yeast dies.",
+     "zh": "如果太燙，酵母就會死掉。",
+     "breakdown": [
+      [
+       "If it's too hot",
+       "如果太燙"
+      ],
+      [
+       "the yeast dies",
+       "酵母就會死掉"
+      ]
+     ]
+    },
+    {
+     "en": "You're a team, not three cooks in one kitchen.",
+     "zh": "你們是一個團隊，不是同一間廚房裡的三個廚師。",
+     "breakdown": [
+      [
+       "You're a team",
+       "你們是一個團隊"
+      ],
+      [
+       "not three cooks in one kitchen",
+       "不是同一間廚房裡的三個廚師"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Grandma Lou's kitchen was small and yellow, and it smelled like butter. She listened to the whole story, and then she laughed so hard that she had to sit down. \"Oh, Ruby,\" she said. \"Pancakes are like people. They don't like it when you rush them.\" She turned the heat down to medium-low. \"Now we wait for the bubbles.\"",
+     "zh": "Lou 奶奶的廚房小小的、黃黃的，聞起來有奶油的香味。她聽完整個故事，笑到必須坐下來。「噢，Ruby，」她說，「鬆餅就跟人一樣。你催它們的時候，它們會不高興。」她把火轉小到中小火。「現在我們來等泡泡。」"
+    },
+    {
+     "en": "The three friends watched the pan. Small bubbles appeared on top of the pancake, one by one. \"Now,\" said Grandma. Ruby flipped it. It was golden brown and perfect. Kenji wrote everything in his notebook: medium-low heat, wait for bubbles, flip once. \"Patience is the secret,\" Grandma said. \"Even for you, Ruby.\" Ruby made a face, but she smiled.",
+     "zh": "三個好朋友盯著平底鍋。小小的泡泡一個接一個冒到鬆餅表面。「就是現在，」奶奶說。Ruby 把鬆餅翻面。它煎得金黃，完美極了。Kenji 把一切都寫進筆記本：中小火、等泡泡、只翻一次。「耐心就是祕訣，」奶奶說，「就算是你也一樣，Ruby。」Ruby 做了個鬼臉，但她笑了。"
+    },
+    {
+     "en": "On Monday, they asked Ms. Bell, the school cook, about the bread. Ms. Bell made lunch for six hundred students every day in the school cafeteria. \"Yeast is alive,\" she said. \"The milk should feel warm, like a bath. If it's too hot, the yeast dies.\" Kenji looked at Ruby. Ruby looked at the ceiling.",
+     "zh": "星期一，他們去請教學校廚工貝爾阿姨（Ms. Bell）麵包的問題。貝爾阿姨每天在學生餐廳為六百個學生做午餐。「酵母是活的，」她說，「牛奶摸起來要溫溫的，像洗澡水那樣。如果太燙，酵母就會死掉。」Kenji 看著 Ruby。Ruby 看著天花板。"
+    },
+    {
+     "en": "Then Ms. Bell told them a story. \"One morning, I had no baking powder, and I needed pancakes for two hundred kids. So I whipped the egg whites until they looked like soft white clouds. Those were the lightest pancakes I ever made.\" Kenji wrote that down too, and he drew a big star next to it.",
+     "zh": "接著，貝爾阿姨跟他們講了一個故事。「有一天早上，我沒有泡打粉，卻得幫兩百個小孩做鬆餅。所以我把蛋白打發，打到看起來像柔軟的白雲。那是我做過最輕盈的鬆餅。」Kenji 也把這段寫了下來，還在旁邊畫了一顆大星星。"
+    },
+    {
+     "en": "Before they left, Ms. Bell gave them one more piece of advice. \"Your food can be good,\" she said, \"but which dish tells your story? You're a team, not three cooks in one kitchen.\" That night, Omar watched all of his videos again. Suddenly, he sat up in bed. He had an idea, and it was a big one.",
+     "zh": "他們離開前，貝爾阿姨又給了他們一個建議。「你們的料理可以很好吃，」她說，「可是哪一道菜能說出你們的故事？你們是一個團隊，不是同一間廚房裡的三個廚師。」那天晚上，Omar 把他所有的影片重看了一遍。突然，他從床上坐了起來。他有了一個點子，而且是個大點子。"
+    }
+   ],
+   "gloss": {
+    "advice": "建議",
+    "again": "再一次",
+    "alive": "活的",
+    "all": "全部",
+    "appeared": "出現（過去式）",
+    "asked": "問；請求",
+    "baking": "烘焙（baking powder 泡打粉）",
+    "bath": "洗澡（水）",
+    "bed": "床",
+    "before": "在…之前",
+    "bell": "鐘",
+    "big": "大的",
+    "bread": "麵包",
+    "brown": "棕色的",
+    "bubbles": "泡泡（複數）",
+    "butter": "奶油",
+    "cafeteria": "學生餐廳",
+    "ceiling": "天花板",
+    "clouds": "雲",
+    "cook": "廚師；烹煮",
+    "cooks": "廚師（複數）",
+    "day": "天",
+    "dies": "死掉",
+    "dish": "一道菜；盤子",
+    "down": "向下",
+    "drew": "畫（過去式）",
+    "egg": "蛋（egg whites 蛋白）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everything": "每件事",
+    "face": "臉；（make a face 做鬼臉）",
+    "feel": "覺得",
+    "flip": "翻（面）",
+    "flipped": "翻面（flip 的過去式）",
+    "food": "食物",
+    "friends": "朋友們",
+    "gave": "給（過去式）",
+    "golden": "金黃色的",
+    "good": "好的",
+    "grandma": "奶奶；外婆",
+    "hard": "困難的；用力地",
+    "heat": "火力；熱度",
+    "hot": "熱的",
+    "hundred": "百",
+    "idea": "點子；主意",
+    "if": "如果（what if 萬一）",
+    "kids": "小孩（複數）",
+    "kitchen": "廚房",
+    "laughed": "笑了",
+    "left": "剩下；離開（leave 的過去式）",
+    "lightest": "最輕盈的",
+    "like": "喜歡；像",
+    "listened": "聽（過去式）",
+    "looked": "看了",
+    "low": "低的；（medium-low 中小火）",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "medium": "中等的；（medium-low 中小火）",
+    "milk": "牛奶",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "ms": "女士（稱呼）",
+    "needed": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "now": "現在",
+    "oh": "噢",
+    "once": "一次",
+    "one": "一；一個",
+    "pan": "平底鍋",
+    "pancake": "鬆餅",
+    "pancakes": "鬆餅（複數）",
+    "patience": "耐心",
+    "people": "人們",
+    "perfect": "完美的",
+    "piece": "一塊；（a piece of advice 一個建議）",
+    "powder": "粉（baking powder 泡打粉）",
+    "rush": "催促；匆忙",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "school": "學校",
+    "secret": "祕訣；祕密",
+    "should": "應該",
+    "sit": "坐",
+    "six": "六",
+    "small": "小的",
+    "smelled": "聞起來（smell 的過去式）",
+    "smiled": "微笑",
+    "soft": "柔軟的",
+    "star": "星星；星號",
+    "story": "故事",
+    "students": "學生們",
+    "suddenly": "突然",
+    "team": "隊伍",
+    "tells": "說出；講述",
+    "three": "三",
+    "told": "告訴（tell 的過去式）",
+    "top": "上面；頂端",
+    "turned": "轉；變成；（turn up 開大）",
+    "two": "二",
+    "until": "直到",
+    "videos": "影片（複數）",
+    "wait": "等",
+    "warm": "溫暖的",
+    "watched": "看著",
+    "whipped": "打發（whip 的過去式）",
+    "white": "白色的；（臉色）蒼白的",
+    "whites": "蛋白（egg whites）",
+    "whole": "整個",
+    "wrote": "寫（write 的過去式）",
+    "yeast": "酵母",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"patience\" mean?",
+     "options": [
+      "勇氣",
+      "速度",
+      "運氣",
+      "耐心"
+     ],
+     "answer": 3,
+     "explain": "patience = 耐心。奶奶說 Patience is the secret.（耐心就是祕訣）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "bubble",
+      "bottle",
+      "battle",
+      "bundle"
+     ],
+     "answer": 0,
+     "explain": "bubble 是「泡泡」。",
+     "speak": "bubble"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Grandma Lou said, \"Pancakes don't like it when you ____ them.\"",
+     "options": [
+      "flip",
+      "rush",
+      "taste",
+      "measure"
+     ],
+     "answer": 1,
+     "explain": "奶奶的意思是做鬆餅不能急，不能催（rush）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Grandma Lou, when should you flip a pancake?",
+     "options": [
+      "After exactly ten seconds",
+      "When it turns black",
+      "When small bubbles appear on top",
+      "When the smoke alarm starts"
+     ],
+     "answer": 2,
+     "explain": "奶奶說：Now we wait for the bubbles. 泡泡冒出來後才翻面。"
+    },
+    {
+     "type": "infer",
+     "prompt": "When Ms. Bell talked about yeast and hot milk, why did Kenji look at Ruby?",
+     "options": [
+      "Ruby wanted to eat lunch.",
+      "Ruby knew a lot about bread.",
+      "Ruby was too cold.",
+      "Ruby put his dough on the hot oven and killed the yeast."
+     ],
+     "answer": 3,
+     "explain": "貝爾阿姨說太燙酵母會死，正好是上次 Ruby 把麵糰放在熱烤箱上的結果，所以 Kenji 看她，Ruby 則心虛地看天花板。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Kenji draw next to Ms. Bell's story about egg whites?",
+     "options": [
+      "A big star",
+      "A white cloud",
+      "A golden pancake",
+      "A smiling face"
+     ],
+     "answer": 0,
+     "explain": "Kenji wrote that down too, and he drew a big star next to it."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Grandma Lou joins the cooking contest.",
+      "The team learns cooking tips from Grandma Lou and Ms. Bell.",
+      "Ms. Bell makes milk bread for the team.",
+      "Omar and Ruby argue about pancakes."
+     ],
+     "answer": 1,
+     "explain": "這課講三人向 Lou 奶奶和學校廚工貝爾阿姨請教，學到做鬆餅和麵包的訣竅。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Three Homes, One Plate",
+   "zhTitle": "三個家，一個盤子",
+   "words": [
+    {
+     "en": "clip",
+     "pos": "n.",
+     "ipa": "/klɪp/",
+     "zh": "（影片）片段",
+     "exEn": "He showed us a funny clip of his dog.",
+     "exZh": "他給我們看一段他家狗狗的搞笑影片。"
+    },
+    {
+     "en": "paste",
+     "pos": "n.",
+     "ipa": "/peɪst/",
+     "zh": "泥；醬",
+     "exEn": "She put some red bean paste on the bread.",
+     "exZh": "她在麵包上抹了一些紅豆泥。"
+    },
+    {
+     "en": "combine",
+     "pos": "v.",
+     "ipa": "/kəmˈbaɪn/",
+     "zh": "結合",
+     "exEn": "Combine the milk and the eggs in a bowl.",
+     "exZh": "把牛奶和蛋倒進碗裡混合。"
+    },
+    {
+     "en": "filling",
+     "pos": "n.",
+     "ipa": "/ˈfɪlɪŋ/",
+     "zh": "（食物的）內餡",
+     "exEn": "These buns have a sweet filling.",
+     "exZh": "這些包子有甜的內餡。"
+    },
+    {
+     "en": "honey",
+     "pos": "n.",
+     "ipa": "/ˈhʌni/",
+     "zh": "蜂蜜",
+     "exEn": "I like a little honey in my tea.",
+     "exZh": "我喜歡在茶裡加一點蜂蜜。"
+    },
+    {
+     "en": "sticky",
+     "pos": "adj.",
+     "ipa": "/ˈstɪki/",
+     "zh": "黏黏的",
+     "exEn": "My hands were sticky after eating the candy.",
+     "exZh": "吃完糖果後，我的手黏黏的。"
+    },
+    {
+     "en": "flavor",
+     "pos": "n.",
+     "ipa": "/ˈfleɪvɚ/",
+     "zh": "味道；口味",
+     "exEn": "What's your favorite ice cream flavor?",
+     "exZh": "你最喜歡什麼口味的冰淇淋？"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "自豪的；驕傲的",
+     "exEn": "Dad was proud of my science project.",
+     "exZh": "爸爸對我的科展作品感到很驕傲。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But what if we combine them?",
+     "zh": "可是如果我們把它們結合起來呢？",
+     "breakdown": [
+      [
+       "But what if",
+       "可是如果……會怎樣"
+      ],
+      [
+       "we combine them",
+       "我們把它們結合起來"
+      ]
+     ]
+    },
+    {
+     "en": "Kenji measured everything and wrote it down, so this time there was a real recipe.",
+     "zh": "Kenji 把每樣東西都量好並寫下來，所以這次有了一份真正的食譜。",
+     "breakdown": [
+      [
+       "Kenji measured everything and wrote it down",
+       "Kenji 把每樣東西都量好並寫下來"
+      ],
+      [
+       "so this time there was a real recipe",
+       "所以這次有了一份真正的食譜"
+      ]
+     ]
+    },
+    {
+     "en": "It was sticky and sweet, and it smelled like Teta's house.",
+     "zh": "它黏黏甜甜的，聞起來就像 Teta 家的味道。",
+     "breakdown": [
+      [
+       "It was sticky and sweet",
+       "它黏黏甜甜的"
+      ],
+      [
+       "and it smelled like Teta's house",
+       "聞起來就像 Teta 家的味道"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next day, Omar put his laptop on the club table and played three short clips. In the first one, Grandma Lou flipped a golden pancake. In the second one, Kenji talked about his grandmother in Japan. \"She makes dorayaki,\" he said in the clip. \"It's two small pancakes with sweet bean paste in the middle.\" In the third one, Omar's grandmother, Teta, smiled at the camera with a plate of dates.",
+     "zh": "隔天，Omar 把筆電放在社團的桌上，播放三段短片。第一段裡，Lou 奶奶翻起一片金黃的鬆餅。第二段裡，Kenji 在講他住在日本的外婆。「她會做銅鑼燒，」他在影片裡說，「就是兩片小鬆餅，中間夾甜甜的豆沙。」第三段裡，Omar 的奶奶 Teta 端著一盤椰棗，對著鏡頭微笑。"
+    },
+    {
+     "en": "\"We keep fighting about whose dish is better,\" Omar said. \"But what if we combine them? Ruby's sweet potato pancakes, made like Kenji's grandma's dorayaki. And in the middle, Teta's date filling.\" Ruby and Kenji looked at each other. For once, they did not argue.",
+     "zh": "「我們一直在吵誰的菜比較好，」Omar 說，「可是如果我們把它們結合起來呢？用 Ruby 的地瓜鬆餅，照 Kenji 外婆做銅鑼燒的方式來做。中間再夾 Teta 的椰棗內餡。」Ruby 和 Kenji 互看了一眼。這一次，他們難得沒有吵架。"
+    },
+    {
+     "en": "That evening, Omar called Teta on a video call. Her recipe had no numbers. \"Some dates, a little honey, a little warm water,\" she said. \"Then you taste it.\" Kenji almost cried. \"How much is some?\" he whispered. Then Omar did something new. He put down his phone, washed his hands, and made the date paste himself. It was sticky and sweet, and it smelled like Teta's house.",
+     "zh": "那天傍晚，Omar 和 Teta 視訊。她的食譜沒有任何數字。「一些椰棗、一點蜂蜜、一點溫水，」她說，「然後你嚐嚐看。」Kenji 差點哭出來。「『一些』是多少？」他小聲地說。接著，Omar 做了一件從沒做過的事。他放下手機、洗了手，親手做了椰棗泥。它黏黏甜甜的，聞起來就像 Teta 家的味道。"
+    },
+    {
+     "en": "On Friday, they made the whole dish together. Ruby cooked the pancakes slowly and waited for the bubbles. Kenji measured everything and wrote it down, so this time there was a real recipe. Omar put the date filling between two pancakes. They cut one into three pieces and tasted it. The flavor was sweet, warm, and a little surprising.",
+     "zh": "星期五，他們一起把整道菜做出來。Ruby 慢慢地煎鬆餅，耐心等泡泡。Kenji 把每樣東西都量好並寫下來，所以這次有了一份真正的食譜。Omar 把椰棗內餡夾在兩片鬆餅中間。他們把一個切成三塊，嚐了一口。味道甜甜的、暖暖的，還帶著一點驚喜。"
+    },
+    {
+     "en": "\"It tastes like all our homes,\" Kenji said quietly. Ruby felt proud. Even Ms. Rivera took a second piece. Omar named the dish Three Homes Pancakes. But one question was still there. At the contest, they had to cook everything in sixty minutes. Could they really do it in time?",
+     "zh": "「它吃起來像我們所有人的家，」Kenji 小聲地說。Ruby 覺得很自豪。連李維拉老師都拿了第二塊。Omar 把這道菜取名為「三個家鬆餅」。可是還有一個問題。比賽時，他們必須在六十分鐘內做完所有東西。他們真的來得及嗎？"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "almost": "幾乎",
+    "argue": "爭論",
+    "bean": "豆子（bean paste 豆沙）",
+    "better": "更好的；比較",
+    "between": "在…之間",
+    "bubbles": "泡泡（複數）",
+    "call": "通話（video call 視訊通話）",
+    "called": "叫做；名為",
+    "camera": "攝影機；相機",
+    "clip": "（影片）片段",
+    "clips": "（影片）片段（複數）",
+    "club": "社團",
+    "combine": "結合",
+    "contest": "比賽",
+    "cook": "廚師；烹煮",
+    "cooked": "煮",
+    "cried": "哭了；大叫（cry 的過去式）",
+    "cut": "切（過去式同形）",
+    "date": "椰棗",
+    "dates": "椰棗（複數）",
+    "day": "天",
+    "dish": "一道菜；盤子",
+    "dorayaki": "銅鑼燒（日本點心）",
+    "down": "向下",
+    "each": "每一個",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "everything": "每件事",
+    "felt": "覺得（feel 的過去式）",
+    "fighting": "吵架；爭執",
+    "filling": "內餡",
+    "first": "第一",
+    "flavor": "味道；風味",
+    "flipped": "翻面（flip 的過去式）",
+    "friday": "星期五",
+    "golden": "金黃色的",
+    "grandma": "奶奶；外婆",
+    "grandma's": "奶奶的；外婆的",
+    "grandmother": "奶奶；外婆",
+    "hands": "手（複數）",
+    "himself": "他自己",
+    "homes": "家（複數）（Three Homes Pancakes 三個家鬆餅）",
+    "honey": "蜂蜜",
+    "house": "房子",
+    "if": "如果（what if 萬一）",
+    "keep": "繼續；一直（keep + V-ing）",
+    "laptop": "筆電",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "makes": "做",
+    "measured": "測量（過去式）",
+    "middle": "中間（Middle School 中學）",
+    "minutes": "分鐘",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "named": "名叫",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "numbers": "數字",
+    "once": "一次",
+    "one": "一；一個",
+    "other": "其他的",
+    "pancake": "鬆餅",
+    "pancakes": "鬆餅（複數）",
+    "paste": "泥；醬（date paste 椰棗泥）",
+    "phone": "手機",
+    "piece": "一塊；（a piece of advice 一個建議）",
+    "pieces": "一塊塊",
+    "plate": "盤子",
+    "played": "播放（過去式）",
+    "potato": "馬鈴薯（sweet potato 地瓜）",
+    "proud": "自豪的；驕傲的",
+    "put": "放",
+    "question": "題目；問題",
+    "quietly": "小聲地",
+    "real": "真正的",
+    "really": "真的",
+    "recipe": "食譜",
+    "said": "說（say 的過去式）",
+    "second": "第二；一秒",
+    "short": "短的",
+    "sixty": "六十",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smelled": "聞起來（smell 的過去式）",
+    "smiled": "微笑",
+    "some": "一些",
+    "something": "某個東西",
+    "sticky": "黏黏的",
+    "still": "還是；仍然",
+    "surprising": "令人驚訝的",
+    "sweet": "甜的（sweet potato 地瓜）",
+    "table": "桌子",
+    "talked": "講話",
+    "taste": "嚐",
+    "tasted": "嚐（taste 的過去式）",
+    "tastes": "嚐起來",
+    "third": "第三",
+    "three": "三",
+    "time": "時間；次",
+    "together": "一起",
+    "took": "拿（take 的過去式）；（took out 拿出來）",
+    "two": "二",
+    "video": "影片",
+    "waited": "等待",
+    "warm": "溫暖的",
+    "washed": "洗",
+    "water": "水",
+    "whispered": "小聲說",
+    "whole": "整個",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"combine\" mean?",
+     "options": [
+      "結合",
+      "比較",
+      "分開",
+      "煮熟"
+     ],
+     "answer": 0,
+     "explain": "combine = 結合。Omar 想把三個人家鄉的菜結合起來。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "favor",
+      "flavor",
+      "fever",
+      "flower"
+     ],
+     "answer": 1,
+     "explain": "flavor 是「味道；口味」。",
+     "speak": "flavor"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Omar put the date ____ between two pancakes.",
+     "options": [
+      "flavor",
+      "clip",
+      "filling",
+      "bubble"
+     ],
+     "answer": 2,
+     "explain": "夾在兩片鬆餅中間的是「內餡」filling。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is dorayaki?",
+     "options": [
+      "Soft milk bread from Japan",
+      "A drink made with dates and honey",
+      "A sweet potato soup",
+      "Two small pancakes with sweet bean paste in the middle"
+     ],
+     "answer": 3,
+     "explain": "Kenji 說：It's two small pancakes with sweet bean paste in the middle."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Kenji almost cry when Teta told them her recipe?",
+     "options": [
+      "Her recipe had no exact numbers, and Kenji likes to measure everything.",
+      "He did not like dates at all.",
+      "Teta was angry at him.",
+      "He burned the pancakes again."
+     ],
+     "answer": 0,
+     "explain": "Teta 只說「一些、一點」，沒有數字；Kenji 習慣照食譜精準測量，所以快崩潰了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who made the date paste?",
+     "options": [
+      "Teta",
+      "Omar",
+      "Kenji",
+      "Ms. Rivera"
+     ],
+     "answer": 1,
+     "explain": "Omar 放下手機、洗手，親手做了椰棗泥——這是他第一次自己下廚。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Ruby and Kenji have their biggest fight.",
+      "Teta comes to the club to cook.",
+      "Omar's idea combines three family dishes into one new dish.",
+      "The team gives up on the contest."
+     ],
+     "answer": 2,
+     "explain": "Omar 想到把三個人家鄉的味道結合，做出新料理「三個家鬆餅」。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Something Is Missing",
+   "zhTitle": "少了一樣東西",
+   "words": [
+    {
+     "en": "ingredient",
+     "pos": "n.",
+     "ipa": "/ɪnˈɡridiənt/",
+     "zh": "（烹飪的）材料",
+     "exEn": "Eggs are the main ingredient in this dish.",
+     "exZh": "蛋是這道菜的主要材料。"
+    },
+    {
+     "en": "pack",
+     "pos": "v.",
+     "ipa": "/pæk/",
+     "zh": "打包；裝進",
+     "exEn": "Did you pack your swimsuit for the trip?",
+     "exZh": "你旅行有把泳衣帶上嗎？"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審；裁判",
+     "exEn": "The judges liked her drawing the most.",
+     "exZh": "評審們最喜歡她的畫。"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝvəs/",
+     "zh": "緊張的",
+     "exEn": "I always feel nervous before a test.",
+     "exZh": "考試前我總是覺得很緊張。"
+    },
+    {
+     "en": "apron",
+     "pos": "n.",
+     "ipa": "/ˈeɪprən/",
+     "zh": "圍裙",
+     "exEn": "Grandpa wears an apron when he cooks.",
+     "exZh": "爺爺煮飯時會穿圍裙。"
+    },
+    {
+     "en": "whistle",
+     "pos": "n.",
+     "ipa": "/ˈwɪsəl/",
+     "zh": "哨子",
+     "exEn": "The coach blew his whistle, and the game began.",
+     "exZh": "教練吹了哨子，比賽就開始了。"
+    },
+    {
+     "en": "timer",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmɚ/",
+     "zh": "計時器",
+     "exEn": "Set the timer for five minutes.",
+     "exZh": "把計時器設定五分鐘。"
+    },
+    {
+     "en": "panic",
+     "pos": "v.",
+     "ipa": "/ˈpænɪk/",
+     "zh": "驚慌；恐慌",
+     "exEn": "Don't panic. We still have time.",
+     "exZh": "別慌，我們還有時間。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Then why are you holding your spoon upside down?",
+     "zh": "那你為什麼把湯匙拿反了？",
+     "breakdown": [
+      [
+       "Then why are you holding your spoon",
+       "那你為什麼拿著湯匙"
+      ],
+      [
+       "upside down",
+       "上下顛倒"
+      ]
+     ]
+    },
+    {
+     "en": "Without baking powder, the pancakes would be flat and heavy.",
+     "zh": "沒有泡打粉，鬆餅會又扁又重。",
+     "breakdown": [
+      [
+       "Without baking powder",
+       "沒有泡打粉"
+      ],
+      [
+       "the pancakes would be flat and heavy",
+       "鬆餅會又扁又重"
+      ]
+     ]
+    },
+    {
+     "en": "I took it out last night, and then I forgot it.",
+     "zh": "我昨晚把它拿出來，然後就忘了。",
+     "breakdown": [
+      [
+       "I took it out last night",
+       "我昨晚把它拿出來"
+      ],
+      [
+       "and then I forgot it",
+       "然後就忘了"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "All week, the team practiced every day after school. Ruby learned to wait. Kenji learned to taste the food, not just read about it. Omar learned to cook with one hand and film with the other. By Friday, they could make Three Homes Pancakes in forty-five minutes. Kenji wrote a list of every ingredient, and Ruby packed everything into a big blue box.",
+     "zh": "整個星期，隊員們每天放學後都在練習。Ruby 學會了等待。Kenji 學會了嚐味道，而不只是照著讀。Omar 學會了一手煮菜、一手拍片。到了星期五，他們已經能在四十五分鐘內做好「三個家鬆餅」。Kenji 把每一樣材料寫成清單，Ruby 把所有東西裝進一個藍色大箱子。"
+    },
+    {
+     "en": "The contest was on Saturday morning in the gym at Brookdale High School. There were twelve teams from twelve schools, and every team had its own small kitchen. Three judges walked around with notebooks and serious faces. Kenji's hands were cold. \"I'm not nervous,\" he said. \"Then why are you holding your spoon upside down?\" Omar asked.",
+     "zh": "比賽在星期六早上，地點是布魯克代爾高中的體育館。有來自十二所學校的十二支隊伍，每一隊都有自己的小廚房。三位評審拿著筆記本、板著臉走來走去。Kenji 的手冰冰的。「我才不緊張，」他說。「那你為什麼把湯匙拿反了？」Omar 問。"
+    },
+    {
+     "en": "The three friends put on their green aprons. Omar set up his camera on a small stand. Then a judge blew a whistle. \"Your sixty minutes start now!\" A big timer on the wall began to count down. Ruby opened the blue box and started to take things out: sweet potatoes, flour, eggs, milk, sugar, and a jar of Teta's date paste.",
+     "zh": "三個好朋友繫上綠色圍裙。Omar 把攝影機架在一個小腳架上。接著，一位評審吹響了哨子。「你們的六十分鐘，現在開始！」牆上的大計時器開始倒數。Ruby 打開藍色箱子，開始把東西拿出來：地瓜、麵粉、蛋、牛奶、糖，還有一罐 Teta 的椰棗泥。"
+    },
+    {
+     "en": "Kenji read his list out loud. \"Sweet potatoes, check. Flour, check. Eggs, check. Baking powder...\" Ruby looked in the box. She looked again. She turned the box upside down. \"Kenji,\" she said slowly. \"Where's the baking powder?\" Kenji's face went white. Without baking powder, the pancakes would be flat and heavy. \"It's on my kitchen counter,\" Ruby said quietly. \"I took it out last night, and then I forgot it.\"",
+     "zh": "Kenji 大聲唸出清單。「地瓜，有。麵粉，有。蛋，有。泡打粉……」Ruby 往箱子裡看。她又看了一次。她把箱子整個倒過來。「Kenji，」她慢慢地說，「泡打粉在哪裡？」Kenji 的臉一下子變得慘白。沒有泡打粉，鬆餅會又扁又重。「在我家廚房的流理台上，」Ruby 小聲地說，「我昨晚把它拿出來，然後就忘了。」"
+    },
+    {
+     "en": "Ruby wanted to panic. Kenji wanted to panic even more. Omar looked up at the timer. There were only fifty-four minutes left. Then Kenji grabbed his notebook and turned the pages fast. \"Wait,\" he said. \"I think I wrote something down...\"",
+     "zh": "Ruby 想要驚慌失措。Kenji 比她更想。Omar 抬頭看著計時器。只剩五十四分鐘了。這時，Kenji 抓起筆記本，飛快地翻頁。「等等，」他說，「我記得我寫過一些東西……」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "aprons": "圍裙（複數）",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "baking": "烘焙（baking powder 泡打粉）",
+    "began": "開始（begin 的過去式）",
+    "big": "大的",
+    "blew": "吹（blow 的過去式）",
+    "blue": "藍色的",
+    "box": "盒子",
+    "camera": "攝影機；相機",
+    "check": "有了（清點東西時說）；檢查",
+    "cold": "冰冷的",
+    "contest": "比賽",
+    "cook": "廚師；烹煮",
+    "count": "數（count down 倒數）",
+    "counter": "流理台；料理台",
+    "date": "椰棗",
+    "day": "天",
+    "down": "向下",
+    "eggs": "蛋（複數）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everything": "每件事",
+    "face": "臉；（make a face 做鬼臉）",
+    "faces": "臉；表情（複數）",
+    "fast": "快的；很快地",
+    "fifty": "五十",
+    "film": "拍攝",
+    "five": "五",
+    "flat": "扁平的",
+    "flour": "麵粉",
+    "food": "食物",
+    "forgot": "忘記了（forget 的過去式）",
+    "forty": "四十",
+    "four": "四",
+    "friday": "星期五",
+    "friends": "朋友們",
+    "grabbed": "抓住（過去式）",
+    "green": "綠色的",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "hands": "手（複數）",
+    "heavy": "重的",
+    "high": "高的；（turn up high 開到最大）",
+    "holding": "拿著；舉著",
+    "homes": "家（複數）（Three Homes Pancakes 三個家鬆餅）",
+    "ingredient": "（烹飪的）材料",
+    "jar": "罐子",
+    "judge": "評審；評判",
+    "judges": "評審",
+    "kitchen": "廚房",
+    "last": "上一個；最後的（last year 去年；last night 昨晚）",
+    "learned": "學會了",
+    "left": "剩下；離開（leave 的過去式）",
+    "list": "清單",
+    "looked": "看了",
+    "loud": "大聲的（out loud 大聲地）",
+    "make": "做；製作",
+    "milk": "牛奶",
+    "minutes": "分鐘",
+    "more": "更多",
+    "morning": "早上",
+    "nervous": "緊張的",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "notebooks": "筆記本（複數）",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "other": "其他的",
+    "own": "自己的",
+    "packed": "裝進；打包（pack 的過去式）",
+    "pages": "頁（複數）",
+    "pancakes": "鬆餅（複數）",
+    "panic": "驚慌；恐慌",
+    "paste": "泥；醬（date paste 椰棗泥）",
+    "potatoes": "馬鈴薯；（sweet potatoes 地瓜）",
+    "powder": "粉（baking powder 泡打粉）",
+    "practiced": "練習了",
+    "put": "放",
+    "quietly": "小聲地",
+    "read": "讀",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "serious": "嚴肅的",
+    "set": "架設（set up 架好）",
+    "sixty": "六十",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "something": "某個東西",
+    "spoon": "湯匙",
+    "stand": "架子；腳架",
+    "start": "開始",
+    "started": "開始",
+    "sugar": "糖",
+    "sweet": "甜的（sweet potato 地瓜）",
+    "take": "拿；（take turns 輪流）",
+    "taste": "嚐",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "things": "東西",
+    "think": "想；思考",
+    "three": "三",
+    "timer": "計時器",
+    "took": "拿（take 的過去式）；（took out 拿出來）",
+    "turned": "轉；變成；（turn up 開大）",
+    "twelve": "十二",
+    "upside": "上面（upside down 上下顛倒）",
+    "wait": "等",
+    "walked": "走",
+    "wall": "牆",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "went": "去；變得（go 的過去式）",
+    "where's": "在哪裡（where is）",
+    "whistle": "哨子",
+    "white": "白色的；（臉色）蒼白的",
+    "without": "沒有；不帶",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"nervous\" mean?",
+     "options": [
+      "生氣的",
+      "緊張的",
+      "興奮的",
+      "無聊的"
+     ],
+     "answer": 1,
+     "explain": "nervous = 緊張的。Kenji 嘴上說不緊張，手卻冰冰的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "whisper",
+      "wrestle",
+      "whistle",
+      "wishes"
+     ],
+     "answer": 2,
+     "explain": "whistle 是「哨子」。",
+     "speak": "whistle"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Kenji wrote a list of every ____, and Ruby packed everything into a big blue box.",
+     "options": [
+      "judge",
+      "apron",
+      "whistle",
+      "ingredient"
+     ],
+     "answer": 3,
+     "explain": "清單上寫的是做菜要用的每一樣「材料」ingredient。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many teams were at the contest?",
+     "options": [
+      "Twelve",
+      "Three",
+      "Forty-five",
+      "Fifty-four"
+     ],
+     "answer": 0,
+     "explain": "There were twelve teams from twelve schools."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Kenji holding his spoon upside down?",
+     "options": [
+      "It was a new way to cook pancakes.",
+      "He was nervous, even though he said he wasn't.",
+      "Omar told him to do it.",
+      "He wanted to make the judges laugh."
+     ],
+     "answer": 1,
+     "explain": "Kenji 說自己不緊張，但手冰冰的、湯匙還拿反了，可見其實很緊張。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the team forget to bring?",
+     "options": [
+      "Eggs",
+      "Flour",
+      "Baking powder",
+      "Teta's date paste"
+     ],
+     "answer": 2,
+     "explain": "Ruby 問：Where's the baking powder? 泡打粉留在她家的流理台上。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Kenji's face went white.\" This shows that Kenji was ____.",
+     "options": [
+      "covered in flour",
+      "very happy",
+      "too hot",
+      "very shocked and worried"
+     ],
+     "answer": 3,
+     "explain": "臉一下子變得慘白，表示他非常震驚、擔心。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "On contest day, the team finds out they forgot an important ingredient.",
+      "The team wins the contest in forty-five minutes.",
+      "Omar forgets his camera at home.",
+      "Kenji loses his notebook in the gym."
+     ],
+     "answer": 0,
+     "explain": "比賽當天開始後，他們發現少帶了重要材料泡打粉。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Best Kind of Prize",
+   "zhTitle": "最棒的那種獎",
+   "words": [
+    {
+     "en": "whip",
+     "pos": "v.",
+     "ipa": "/wɪp/",
+     "zh": "打發（蛋白、鮮奶油）",
+     "exEn": "Whip the cream until it is thick.",
+     "exZh": "把鮮奶油打發到濃稠為止。"
+    },
+    {
+     "en": "electric",
+     "pos": "adj.",
+     "ipa": "/ɪˈlɛktrɪk/",
+     "zh": "電動的；電的",
+     "exEn": "My uncle rides an electric bike to work.",
+     "exZh": "我叔叔騎電動腳踏車上班。"
+    },
+    {
+     "en": "whisk",
+     "pos": "v.",
+     "ipa": "/wɪsk/",
+     "zh": "（用打蛋器）攪打",
+     "exEn": "Whisk the eggs with a fork.",
+     "exZh": "用叉子把蛋打散。"
+    },
+    {
+     "en": "take turns",
+     "pos": "phr.",
+     "ipa": "/teɪk tɝnz/",
+     "zh": "輪流",
+     "exEn": "Let's take turns playing the game.",
+     "exZh": "我們輪流玩這個遊戲吧。"
+    },
+    {
+     "en": "gently",
+     "pos": "adv.",
+     "ipa": "/ˈdʒɛntli/",
+     "zh": "輕輕地；溫柔地",
+     "exEn": "She gently held the baby bird.",
+     "exZh": "她輕輕地捧著那隻雛鳥。"
+    },
+    {
+     "en": "batter",
+     "pos": "n.",
+     "ipa": "/ˈbætɚ/",
+     "zh": "麵糊",
+     "exEn": "Pour the batter into the hot pan.",
+     "exZh": "把麵糊倒進熱鍋裡。"
+    },
+    {
+     "en": "award",
+     "pos": "n.",
+     "ipa": "/əˈwɔrd/",
+     "zh": "獎；獎項",
+     "exEn": "He got an award for helping others.",
+     "exZh": "他因為幫助別人而得了一個獎。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼",
+     "exEn": "The fans cheered when the team scored.",
+     "exZh": "球隊得分時，球迷們歡呼起來。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She whisked until her arm hurt, then passed the bowl to Kenji.",
+     "zh": "她一直打到手臂痠痛，然後把碗傳給 Kenji。",
+     "breakdown": [
+      [
+       "She whisked until her arm hurt",
+       "她一直打到手臂痠痛"
+      ],
+      [
+       "then passed the bowl to Kenji",
+       "然後把碗傳給 Kenji"
+      ]
+     ]
+    },
+    {
+     "en": "We watched them pass that bowl for ten minutes.",
+     "zh": "我們看著他們把那個碗傳了十分鐘。",
+     "breakdown": [
+      [
+       "We watched them",
+       "我們看著他們"
+      ],
+      [
+       "pass that bowl for ten minutes",
+       "把那個碗傳了十分鐘"
+      ]
+     ]
+    },
+    {
+     "en": "That is what a real team looks like.",
+     "zh": "這才是真正的團隊該有的樣子。",
+     "breakdown": [
+      [
+       "That is",
+       "那就是"
+      ],
+      [
+       "what a real team looks like",
+       "真正的團隊的樣子"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Kenji found the page with the big star. \"Ms. Bell's story,\" he said. \"No baking powder? Whip the egg whites until they look like clouds.\" There was only one problem. The contest rules said no electric mixers. They had to whisk by hand, and that takes a long time.",
+     "zh": "Kenji 找到了畫著大星星的那一頁。「貝爾阿姨的故事，」他說，「沒有泡打粉？就把蛋白打到像雲一樣。」只有一個問題。比賽規則規定不能用電動攪拌器。他們得用手打，而那要花很久的時間。"
+    },
+    {
+     "en": "\"Then we take turns,\" Ruby said. She whisked until her arm hurt, then passed the bowl to Kenji. Kenji whisked and passed it to Omar. Omar pointed his camera at the bowl and whisked as hard as he could. Slowly, the egg whites became thick and white, like clouds. Kenji gently mixed them into the batter. Ruby cooked the pancakes, and they finished with only forty seconds left.",
+     "zh": "「那我們就輪流，」Ruby 說。她一直打到手臂痠痛，然後把碗傳給 Kenji。Kenji 打完再傳給 Omar。Omar 把攝影機對準碗，用盡全力攪打。慢慢地，蛋白變得濃稠又雪白，像雲朵一樣。Kenji 輕輕地把它們拌進麵糊裡。Ruby 把鬆餅煎好，他們在只剩四十秒的時候完成了。"
+    },
+    {
+     "en": "The judges tasted every dish. The winner was a team from Lakeview Middle School with a beautiful fish soup. Ruby's smile fell a little. Then the head judge stood up. \"We have one more prize,\" she said. \"The Best Teamwork Award goes to Maple Hill Middle School! We watched them pass that bowl for ten minutes. That is what a real team looks like.\" Everyone cheered.",
+     "zh": "評審們嚐了每一道菜。冠軍是湖景中學（Lakeview Middle School）的隊伍，他們做了一道漂亮的魚湯。Ruby 的笑容垮了一點。接著，評審長站了起來。「我們還有一個獎，」她說，「最佳團隊合作獎頒給——楓丘中學！我們看著他們把那個碗傳了十分鐘。這才是真正的團隊該有的樣子。」大家都歡呼起來。"
+    },
+    {
+     "en": "On Monday, Omar shared his video with the school. It started with the black pancakes and the screaming smoke alarm, and it ended with three tired arms and a plate of fluffy Three Homes Pancakes. By lunch, almost everyone had watched it. Ms. Bell watched it three times in the cafeteria, and she laughed every time.",
+     "zh": "星期一，Omar 把他的影片分享給全校。影片從燒黑的鬆餅和尖叫的煙霧警報器開始，最後是三條累壞的手臂，和一盤蓬鬆的「三個家鬆餅」。到了午餐時間，幾乎每個人都看過了。貝爾阿姨在學生餐廳看了三遍，每次都哈哈大笑。"
+    },
+    {
+     "en": "That Friday, they cooked once more for their families. Grandma Lou and Kenji's mom sat at the club table, and Teta watched on Omar's phone. \"Next year, we're going to win first place,\" Ruby said. \"Next year, we're going to bring two jars of baking powder,\" said Kenji. Omar just smiled and pressed the red button again.",
+     "zh": "那個星期五，他們又為家人做了一次。Lou 奶奶和 Kenji 的媽媽坐在社團的桌邊，Teta 則在 Omar 的手機上看。「明年，我們要拿第一名，」Ruby 說。「明年，我們要帶兩罐泡打粉，」Kenji 說。Omar 只是笑了笑，又按下了紅色按鈕。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "alarm": "警報器（smoke alarm 煙霧警報器）",
+    "almost": "幾乎",
+    "arm": "手臂",
+    "arms": "手臂",
+    "award": "獎項；頒獎",
+    "baking": "烘焙（baking powder 泡打粉）",
+    "batter": "麵糊",
+    "beautiful": "美麗的",
+    "became": "變成（become 的過去式）",
+    "bell": "鐘",
+    "best": "最好的",
+    "big": "大的",
+    "black": "黑色的",
+    "bowl": "碗",
+    "bring": "帶來",
+    "button": "按鈕",
+    "cafeteria": "學生餐廳",
+    "camera": "攝影機；相機",
+    "cheered": "歡呼",
+    "clouds": "雲",
+    "club": "社團",
+    "contest": "比賽",
+    "cooked": "煮",
+    "dish": "一道菜；盤子",
+    "egg": "蛋（egg whites 蛋白）",
+    "electric": "電動的；電的",
+    "ended": "結束",
+    "every": "每一個",
+    "everyone": "每個人",
+    "families": "家庭",
+    "fell": "垮下；掉下（fall 的過去式）",
+    "finished": "完成了",
+    "first": "第一",
+    "fish": "魚",
+    "fluffy": "蓬鬆的",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "friday": "星期五",
+    "gently": "輕輕地",
+    "goes": "（獎）頒給；去",
+    "going": "進行；（be going to 將要）",
+    "grandma": "奶奶；外婆",
+    "hand": "手",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "head": "首席的（head judge 評審長）",
+    "hill": "山丘（Maple Hill 楓丘）",
+    "homes": "家（複數）（Three Homes Pancakes 三個家鬆餅）",
+    "hurt": "痛；痠痛",
+    "jars": "罐子（複數）",
+    "judge": "評審；評判",
+    "judges": "評審",
+    "laughed": "笑了",
+    "left": "剩下；離開（leave 的過去式）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看；看起來",
+    "looks": "看；看起來",
+    "lunch": "午餐",
+    "middle": "中間（Middle School 中學）",
+    "minutes": "分鐘",
+    "mixed": "攪拌；混合（mix 的過去式）",
+    "mixers": "攪拌器（複數）",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "next": "旁邊；下一個",
+    "once": "一次",
+    "one": "一；一個",
+    "only": "只有",
+    "page": "頁",
+    "pancakes": "鬆餅（複數）",
+    "pass": "傳遞",
+    "passed": "傳遞（pass 的過去式）",
+    "phone": "手機",
+    "place": "名次；地方",
+    "plate": "盤子",
+    "pointed": "對準；指著（point 的過去式）",
+    "powder": "粉（baking powder 泡打粉）",
+    "pressed": "按下（press 的過去式）",
+    "prize": "獎",
+    "problem": "問題",
+    "real": "真正的",
+    "red": "紅色的",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "school": "學校",
+    "screaming": "尖叫的；大聲響的",
+    "seconds": "秒",
+    "shared": "分享（過去式）",
+    "slowly": "慢慢地",
+    "smile": "微笑",
+    "smiled": "微笑",
+    "smoke": "煙",
+    "soup": "湯",
+    "star": "星星；星號",
+    "started": "開始",
+    "stood": "站（stand 的過去式）",
+    "story": "故事",
+    "table": "桌子",
+    "take": "拿；（take turns 輪流）",
+    "takes": "拿；花（時間）",
+    "tasted": "嚐（taste 的過去式）",
+    "team": "隊伍",
+    "teamwork": "團隊合作",
+    "ten": "十",
+    "thick": "濃稠的",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "tired": "疲累的",
+    "turns": "輪流（take turns）",
+    "two": "二",
+    "until": "直到",
+    "video": "影片",
+    "watched": "看著",
+    "whip": "打發（蛋白、鮮奶油）",
+    "whisk": "（用打蛋器）攪打",
+    "whisked": "攪打（whisk 的過去式）",
+    "white": "白色的；（臉色）蒼白的",
+    "whites": "蛋白（egg whites）",
+    "win": "贏",
+    "winner": "贏家；冠軍",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"award\" mean?",
+     "options": [
+      "規則",
+      "評審",
+      "獎；獎項",
+      "圍裙"
+     ],
+     "answer": 2,
+     "explain": "award = 獎。他們得到 Best Teamwork Award（最佳團隊合作獎）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "better",
+      "bitter",
+      "butter",
+      "batter"
+     ],
+     "answer": 3,
+     "explain": "batter 是「麵糊」。",
+     "speak": "batter"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The rules said no electric mixers, so they had to ____ by hand.",
+     "options": [
+      "whisk",
+      "cheer",
+      "rise",
+      "flip"
+     ],
+     "answer": 0,
+     "explain": "不能用電動攪拌器，只好用手攪打（whisk）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which team won first place?",
+     "options": [
+      "The team from Maple Hill Middle School",
+      "A team from Lakeview Middle School",
+      "A team from Brookdale High School",
+      "Ms. Bell's team"
+     ],
+     "answer": 1,
+     "explain": "The winner was a team from Lakeview Middle School with a beautiful fish soup."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the team get the Best Teamwork Award?",
+     "options": [
+      "Their pancakes were the biggest ones.",
+      "They finished first of all the teams.",
+      "The judges saw them take turns whisking the bowl for ten minutes.",
+      "Omar showed the judges his video."
+     ],
+     "answer": 2,
+     "explain": "評審長說：We watched them pass that bowl for ten minutes. 評審看見他們輪流打蛋白、互相幫忙。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Ruby's smile fell a little.\" This means Ruby felt ____.",
+     "options": [
+      "very excited",
+      "sick and tired",
+      "angry at Kenji",
+      "a little disappointed"
+     ],
+     "answer": 3,
+     "explain": "笑容「垮了一點」表示沒拿冠軍，她有點失望。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "The team solves the problem together, wins a teamwork prize, and their video becomes popular at school.",
+      "The team wins first place with a fish soup.",
+      "Ruby goes home to get the baking powder.",
+      "Ms. Bell joins the team for next year."
+     ],
+     "answer": 0,
+     "explain": "三人輪流打蛋白解決問題，拿到最佳團隊合作獎，影片也在學校爆紅。"
+    }
+   ]
+  }
+ ]
+}

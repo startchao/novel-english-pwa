@@ -1,0 +1,3241 @@
+{
+ "id": "book-trailers",
+ "kind": "shorts",
+ "level": 3,
+ "title": "Book Trailers",
+ "titleZh": "小說預告片",
+ "author": "原創短文",
+ "levelNote": "L3・國二到國三・每篇約 220–250 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#a4508b",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "青少年小說介紹頻道「Next Chapter」的 10 支影片腳本：奇幻、科幻、推理、運動、K-pop、圍棋、生存……每集用吸引人的開場介紹一本虛構小說，不劇透結局，順便學會用英文推薦一本書。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Life Above the Clouds",
+   "zhTitle": "雲上的村莊",
+   "topic": "奇幻",
+   "words": [
+    {
+     "en": "village",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/",
+     "zh": "村莊",
+     "exEn": "My grandparents live in a small village near the sea.",
+     "exZh": "我爺爺奶奶住在海邊的一個小村莊。"
+    },
+    {
+     "en": "alive",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/",
+     "zh": "活的；活著的",
+     "exEn": "The fish was still alive when we bought it.",
+     "exZh": "我們買那條魚的時候，牠還活著。"
+    },
+    {
+     "en": "grumpy",
+     "pos": "adj.",
+     "ipa": "/ˈɡrʌmpi/",
+     "zh": "脾氣暴躁的；愛發牢騷的",
+     "exEn": "My brother is always grumpy before breakfast.",
+     "exZh": "我哥吃早餐前總是脾氣很差。"
+    },
+    {
+     "en": "disappear",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪr/",
+     "zh": "消失",
+     "exEn": "The sun disappeared behind the mountains.",
+     "exZh": "太陽消失在山的後面。",
+     "forms": "appear（出現）→ disappear（消失）"
+    },
+    {
+     "en": "journey",
+     "pos": "n.",
+     "ipa": "/ˈdʒɝːni/",
+     "zh": "旅程（通常指長途）",
+     "exEn": "The journey from Taipei to Kaohsiung takes about two hours by train.",
+     "exZh": "從台北到高雄，搭高鐵大約要兩個小時。"
+    },
+    {
+     "en": "brave",
+     "pos": "adj.",
+     "ipa": "/breɪv/",
+     "zh": "勇敢的",
+     "exEn": "It was brave of you to tell the truth.",
+     "exZh": "你說出實話，真的很勇敢。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Lily's cloud is called Puff, and honestly, it's the worst cloud in the village.",
+     "zh": "Lily 的雲叫做「噗噗」，老實說，它是全村最糟的一朵雲。",
+     "breakdown": [
+      [
+       "is called …",
+       "叫做…"
+      ],
+      [
+       "the worst + 名詞",
+       "最糟的…（bad → worse → worst）"
+      ]
+     ]
+    },
+    {
+     "en": "Is the little cloud more special than anyone thought?",
+     "zh": "這朵小雲是不是比大家想的還要特別呢？",
+     "breakdown": [
+      [
+       "more special than",
+       "比…更特別（比較級）"
+      ],
+      [
+       "than anyone thought",
+       "比任何人原本想的"
+      ]
+     ]
+    },
+    {
+     "en": "If you enjoy magic, strange animals, and stories about friends who don't look like heroes, you should read The Last Cloud Keeper.",
+     "zh": "如果你喜歡魔法、奇特的動物，還有那種看起來不像英雄的朋友的故事，你就該讀《最後的守雲人》。",
+     "breakdown": [
+      [
+       "If you enjoy …, you should read …",
+       "如果你喜歡…，你就該讀…（推薦書的句型）"
+      ],
+      [
+       "friends who don't look like heroes",
+       "看起來不像英雄的朋友（who 子句說明 friends）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Imagine you wake up and look out your window, but you can't see the ground. You only see clouds, miles of soft white clouds, because your village floats high above them. Hi, readers, and welcome back to Next Chapter! Today's book is The Last Cloud Keeper by Mira Ashdown, and it's one of my favorite fantasy stories this year.",
+     "zh": "想像一下，你早上醒來往窗外看，卻看不到地面。你只看到雲，綿延好幾英里、軟綿綿的白雲，因為你住的村莊就飄在雲的上方。嗨，各位讀者，歡迎回到 Next Chapter！今天要介紹的書是 Mira Ashdown 寫的《最後的守雲人》，這是我今年最喜歡的奇幻故事之一。"
+    },
+    {
+     "en": "In Lily's village, every family takes care of one cloud. The clouds are alive. They eat sunlight, they sleep at night, and they rain on the farms below when the farmers need water. Lily's cloud is called Puff, and honestly, it's the worst cloud in the village. It's small and grumpy, and it never wants to rain. The other kids laugh at Lily, and she secretly wishes for a bigger, better cloud.",
+     "zh": "在 Lily 的村莊裡，每個家庭都要照顧一朵雲。這些雲是活的。它們吃陽光、晚上睡覺，在下面的農夫需要水的時候，就降雨到農田上。Lily 的雲叫做「噗噗」，老實說，它是全村最糟的一朵雲。它又小又愛鬧脾氣，而且從來都不想下雨。其他小孩都笑 Lily，她也偷偷希望自己能有一朵更大、更好的雲。"
+    },
+    {
+     "en": "Then one morning, every cloud in the sky has disappeared. Every cloud except Puff. Without rain, the farms below will soon be dry. Lily and Puff must go on a long journey to find out where the clouds went and why Puff was left behind. Is the little cloud more special than anyone thought? I won't tell you!",
+     "zh": "後來有一天早上，天空中所有的雲都消失了。只剩下噗噗。沒有雨，下面的農田很快就會乾掉。Lily 和噗噗必須踏上一段漫長的旅程，找出那些雲去了哪裡，還有為什麼噗噗被留了下來。這朵小雲是不是比大家想的還要特別呢？我才不告訴你！"
+    },
+    {
+     "en": "I loved this book because it's funny, but it's also brave and kind. If you enjoy magic, strange animals, and stories about friends who don't look like heroes, you should read The Last Cloud Keeper. Trust me, you'll never look at the sky the same way again.",
+     "zh": "我很愛這本書，因為它很好笑，但也很勇敢、很溫暖。如果你喜歡魔法、奇特的動物，還有那種看起來不像英雄的朋友的故事，你就該讀《最後的守雲人》。相信我，你以後看天空的眼光會再也不一樣。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "again": "再一次",
+    "alive": "活的；活著的",
+    "animals": "動物（複數）",
+    "anyone": "任何人",
+    "back": "回來（welcome back 歡迎回來）",
+    "because": "因為",
+    "behind": "在…後面",
+    "below": "在…下面",
+    "better": "更好的；比較",
+    "bigger": "更大的",
+    "book": "書",
+    "brave": "勇敢的",
+    "called": "叫做；名為",
+    "care": "在乎",
+    "chapter": "（書的）章",
+    "cloud": "雲",
+    "clouds": "雲",
+    "disappeared": "消失（過去式）",
+    "dry": "弄乾；乾的",
+    "eat": "吃",
+    "enjoy": "喜歡；享受",
+    "every": "每一個",
+    "except": "除了",
+    "family": "家庭（host family 寄宿家庭）",
+    "fantasy": "奇幻（fantasy story 奇幻故事）",
+    "farmers": "農夫（複數）",
+    "farms": "農田；農場（複數）",
+    "favorite": "最喜歡的",
+    "find": "找到",
+    "floats": "漂浮",
+    "friends": "朋友們",
+    "funny": "好笑的",
+    "go": "去（go on a journey 踏上旅程）",
+    "ground": "地面",
+    "grumpy": "脾氣暴躁的；愛鬧脾氣的",
+    "has": "有",
+    "heroes": "英雄（複數）",
+    "hi": "嗨",
+    "high": "高的（high school 高中）",
+    "honestly": "誠實地",
+    "if": "如果（what if 萬一）",
+    "imagine": "想像",
+    "journey": "旅程",
+    "kids": "小孩（複數）",
+    "kind": "善良的；溫暖的",
+    "last": "最後的",
+    "laugh": "笑",
+    "left": "留下（left behind 被留下）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "loved": "愛；很喜歡",
+    "magic": "魔術；魔法",
+    "miles": "英里",
+    "more": "更多",
+    "morning": "早上",
+    "must": "必須",
+    "need": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "rain": "雨",
+    "read": "讀",
+    "readers": "讀者（複數）",
+    "same": "一樣的",
+    "secretly": "偷偷地；私底下",
+    "see": "看見",
+    "should": "應該",
+    "sky": "天空",
+    "sleep": "睡覺",
+    "small": "小的",
+    "soft": "輕柔的",
+    "soon": "很快",
+    "special": "特別的",
+    "stories": "故事",
+    "strange": "奇怪的",
+    "sunlight": "陽光",
+    "takes": "照顧（take care of）",
+    "tell": "說；告訴",
+    "thought": "想（think 的過去式）",
+    "today": "今天",
+    "trust": "信任",
+    "village": "村莊",
+    "wake": "醒來（wake up）",
+    "wants": "想要",
+    "water": "水",
+    "way": "樣子；方式（the same way 同樣的方式）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "went": "去（go 的過去式）",
+    "white": "白色的",
+    "will": "將會",
+    "window": "窗戶",
+    "wishes": "希望；許願",
+    "without": "沒有；不帶",
+    "worst": "最糟的（bad 的最高級）",
+    "year": "年",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"journey\" mean?",
+     "options": [
+      "日記",
+      "玩笑",
+      "作業",
+      "旅程"
+     ],
+     "answer": 3,
+     "explain": "journey = 旅程。Lily 和噗噗要踏上 a long journey，去找消失的雲。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "bumpy",
+      "jumpy",
+      "grumpy",
+      "grumble"
+     ],
+     "answer": 2,
+     "explain": "grumpy /ˈɡrʌmpi/ 是「脾氣差的」，文中說噗噗 small and grumpy。",
+     "speak": "grumpy"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The clouds eat ____, sleep at night, and rain on the farms below.",
+     "options": [
+      "apples",
+      "sunlight",
+      "grass",
+      "stars"
+     ],
+     "answer": 1,
+     "explain": "文中說 They eat sunlight, they sleep at night…，雲吃的是陽光。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens one morning?",
+     "options": [
+      "Every cloud except Puff disappears.",
+      "Puff finally rains on the farms.",
+      "Lily gets a bigger, better cloud.",
+      "The village falls to the ground."
+     ],
+     "answer": 0,
+     "explain": "文中說 every cloud in the sky has disappeared. Every cloud except Puff，只剩噗噗。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would probably enjoy The Last Cloud Keeper the most?",
+     "options": [
+      "A reader who only wants true science facts",
+      "A reader looking for a scary ghost story",
+      "A reader who wants to learn to cook",
+      "A reader who loves magic and unusual animal friends"
+     ],
+     "answer": 3,
+     "explain": "主持人最後說：喜歡魔法、奇特動物、不像英雄的朋友的故事的人就該讀這本，所以最適合喜歡魔法和奇特動物夥伴的讀者。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Every cloud in the sky has disappeared.\" What does \"disappeared\" mean?",
+     "options": [
+      "fell asleep",
+      "started to rain",
+      "went away and can't be seen",
+      "grew much bigger"
+     ],
+     "answer": 2,
+     "explain": "後面說沒有雨、農田會乾掉，可見雲都「不見了」。disappear = 消失。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of this video?",
+     "options": [
+      "To sell a new weather app",
+      "To make viewers want to read a fantasy book",
+      "To teach how real clouds make rain",
+      "To tell the whole ending of the book"
+     ],
+     "answer": 1,
+     "explain": "主持人介紹主角、設定和懸念，但不說結局（I won't tell you!），目的是讓觀眾想讀這本奇幻小說。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Notes in Locker 404",
+   "zhTitle": "404 號置物櫃的紙條",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "locker",
+     "pos": "n.",
+     "ipa": "/ˈlɑːkɚ/",
+     "zh": "置物櫃",
+     "exEn": "I keep my gym shoes in my locker.",
+     "exZh": "我把體育課的鞋子放在置物櫃裡。"
+    },
+    {
+     "en": "fold",
+     "pos": "v.",
+     "ipa": "/foʊld/",
+     "zh": "摺；摺疊",
+     "exEn": "Please fold your clothes before you put them away.",
+     "exZh": "收衣服之前請先摺好。",
+     "forms": "folded（摺起來的）"
+    },
+    {
+     "en": "appear",
+     "pos": "v.",
+     "ipa": "/əˈpɪr/",
+     "zh": "出現",
+     "exEn": "A rainbow appeared after the rain.",
+     "exZh": "雨後出現了一道彩虹。",
+     "forms": "appear ↔ disappear（消失）"
+    },
+    {
+     "en": "avoid",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/",
+     "zh": "避開；避免",
+     "exEn": "We left early to avoid the traffic.",
+     "exZh": "我們提早出門，避開車潮。"
+    },
+    {
+     "en": "character",
+     "pos": "n.",
+     "ipa": "/ˈkerəktɚ/",
+     "zh": "（故事中的）角色",
+     "exEn": "Who is your favorite character in the story?",
+     "exZh": "故事裡你最喜歡哪個角色？"
+    },
+    {
+     "en": "recommend",
+     "pos": "v.",
+     "ipa": "/ˌrekəˈmend/",
+     "zh": "推薦",
+     "exEn": "Can you recommend a good book for the summer?",
+     "exZh": "你可以推薦一本適合暑假讀的好書嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The weather app says Thursday will be sunny, but Maya brings one just in case.",
+     "zh": "天氣 app 說星期四會是晴天，但 Maya 還是帶了一把，以防萬一。",
+     "breakdown": [
+      [
+       "will be sunny",
+       "將會是晴天（未來式）"
+      ],
+      [
+       "just in case",
+       "以防萬一"
+      ]
+     ]
+    },
+    {
+     "en": "This book is lighter and funnier than most mysteries, and the characters feel like real students you might know.",
+     "zh": "這本書比大多數推理小說更輕鬆、更好笑，裡面的角色就像你可能認識的真實學生。",
+     "breakdown": [
+      [
+       "lighter and funnier than",
+       "比…更輕鬆、更好笑（比較級）"
+      ],
+      [
+       "feel like + 名詞",
+       "感覺像…"
+      ],
+      [
+       "students you might know",
+       "你可能認識的學生（省略 that 的子句）"
+      ]
+     ]
+    },
+    {
+     "en": "I recommend it to anyone who likes school stories, friendship, and a little bit of magic.",
+     "zh": "我推薦給所有喜歡校園故事、友情，再加上一點點魔法的人。",
+     "breakdown": [
+      [
+       "recommend A to B",
+       "把 A 推薦給 B"
+      ],
+      [
+       "anyone who …",
+       "任何…的人"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Have you ever been the new kid at school? You don't know where anything is, you don't know anybody's name, and lunch feels like the longest hour of the day. That's exactly how Maya Brooks feels at the start of Locker 404 by Theo Brannigan. Let's open that locker together!",
+     "zh": "你當過學校裡的轉學生嗎？你不知道任何東西在哪裡，不知道任何人的名字，午餐時間感覺像是一天中最漫長的一小時。這正是《404 號置物櫃》（作者 Theo Brannigan）一開始，Maya Brooks 的感受。我們一起打開那個置物櫃吧！"
+    },
+    {
+     "en": "On her first day at Ridgewood Middle School, Maya opens her locker, number 404, and finds a folded note inside. It says, \"Bring an umbrella on Thursday.\" The weather app says Thursday will be sunny, but Maya brings one just in case. On Thursday afternoon, it suddenly pours during gym class, and she is the only dry person on the field.",
+     "zh": "在 Ridgewood 中學的第一天，Maya 打開她的 404 號置物櫃，在裡面發現一張摺起來的紙條。上面寫著：「星期四要帶傘。」天氣 app 說星期四會是晴天，但 Maya 還是帶了一把，以防萬一。星期四下午上體育課的時候，突然下起了傾盆大雨，她成了操場上唯一沒淋濕的人。"
+    },
+    {
+     "en": "After that, a new note appears every week. The notes help Maya make new friends, avoid trouble, and even find a lost dog. But here's the strange part: the paper is old and yellow, and the notes are signed with a date from twenty years ago. Who is writing them? And how do they know what will happen next?",
+     "zh": "從那之後，每個星期都會出現一張新紙條。這些紙條幫 Maya 交到新朋友、避開麻煩，甚至找到一隻走失的狗。但奇怪的地方來了：紙張又舊又黃，而且紙條上簽的日期是二十年前。到底是誰寫的？他們又怎麼會知道接下來會發生什麼事？"
+    },
+    {
+     "en": "This book is lighter and funnier than most mysteries, and the characters feel like real students you might know. I recommend it to anyone who likes school stories, friendship, and a little bit of magic. You can probably finish it in a weekend, but you'll keep thinking about the ending much longer than that.",
+     "zh": "這本書比大多數推理小說更輕鬆、更好笑，裡面的角色就像你可能認識的真實學生。我推薦給所有喜歡校園故事、友情，再加上一點點魔法的人。你大概一個週末就能讀完，但讀完之後，你會想著結局想很久很久。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "ago": "…以前",
+    "anybody's": "任何人的",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "app": "應用程式；App",
+    "appears": "出現",
+    "avoid": "避開；避免",
+    "bit": "一點點（a little bit of）",
+    "book": "書",
+    "bring": "帶來",
+    "brings": "帶來",
+    "case": "情況（just in case 以防萬一）",
+    "characters": "角色（複數）",
+    "class": "課（gym class 體育課）",
+    "date": "日期",
+    "day": "天",
+    "dog": "狗",
+    "dry": "弄乾；乾的",
+    "during": "在…期間",
+    "ending": "結局",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "feel": "覺得",
+    "feels": "覺得",
+    "field": "球場；操場",
+    "find": "找到",
+    "finds": "找到",
+    "finish": "完成",
+    "first": "第一",
+    "folded": "摺起來的",
+    "friends": "朋友們",
+    "friendship": "友情；友誼",
+    "funnier": "更好笑的",
+    "gym": "體育館；健身房",
+    "happen": "發生",
+    "have": "有",
+    "help": "幫忙",
+    "here": "這裡",
+    "hour": "小時",
+    "inside": "在裡面",
+    "keep": "一直（keep + V-ing）；保留",
+    "kid": "小孩",
+    "know": "認識；知道",
+    "let's": "我們一起…吧（let us）",
+    "lighter": "比較輕鬆的（light 的比較級）",
+    "like": "喜歡；像",
+    "likes": "喜歡",
+    "little": "一點；小的",
+    "locker": "置物櫃",
+    "longer": "更久的",
+    "longest": "最長的",
+    "lost": "走失的；不見的",
+    "lunch": "午餐",
+    "magic": "魔術；魔法",
+    "make": "做；製作",
+    "middle": "中間",
+    "most": "大部分",
+    "much": "很多",
+    "mysteries": "推理小說；謎（複數）",
+    "name": "名字",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "note": "紙條；筆記",
+    "notes": "紙條（複數）",
+    "number": "號碼",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "opens": "打開",
+    "paper": "紙",
+    "part": "部分；一段",
+    "person": "人",
+    "pours": "下傾盆大雨",
+    "probably": "大概",
+    "real": "真的",
+    "recommend": "建議；推薦",
+    "says": "說",
+    "school": "學校",
+    "signed": "署名；簽名",
+    "start": "開始",
+    "stories": "故事",
+    "strange": "奇怪的",
+    "students": "學生們",
+    "suddenly": "突然",
+    "sunny": "晴朗的",
+    "thinking": "想；思考",
+    "thursday": "星期四",
+    "together": "一起",
+    "trouble": "麻煩",
+    "twenty": "二十",
+    "umbrella": "雨傘",
+    "weather": "天氣",
+    "week": "星期",
+    "weekend": "週末",
+    "will": "將會",
+    "writing": "寫",
+    "years": "年；歲",
+    "yellow": "黃色的",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"recommend\" mean?",
+     "options": [
+      "記得",
+      "借用",
+      "推薦",
+      "拒絕"
+     ],
+     "answer": 2,
+     "explain": "recommend = 推薦。介紹書的影片最後常說 I recommend it to…（我推薦給…）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "lock",
+      "locker",
+      "locket",
+      "rocker"
+     ],
+     "answer": 1,
+     "explain": "locker /ˈlɑːkɚ/ 是「置物櫃」；locket 是「項鍊墜盒」，rocker 開頭是 r 音。",
+     "speak": "locker"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The first note says, \"Bring ____ on Thursday.\"",
+     "options": [
+      "an umbrella",
+      "a jacket",
+      "a lunch box",
+      "a dictionary"
+     ],
+     "answer": 0,
+     "explain": "第一張紙條寫 Bring an umbrella on Thursday，要她帶傘。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is strange about the notes?",
+     "options": [
+      "They are written in another language.",
+      "They are always found in the gym.",
+      "They are signed by Maya's teacher.",
+      "They are signed with a date from twenty years ago."
+     ],
+     "answer": 3,
+     "explain": "文中說 the notes are signed with a date from twenty years ago，日期是二十年前。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Maya the only dry person on the field?",
+     "options": [
+      "She checked the weather app.",
+      "Her teacher gave her a raincoat.",
+      "She followed the note and brought an umbrella.",
+      "She stayed inside during gym class."
+     ],
+     "answer": 2,
+     "explain": "天氣 app 說會放晴，但她照紙條帶了傘，所以下大雨時只有她沒淋濕。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Maya ... finds a folded note inside.\" What does \"folded\" mean?",
+     "options": [
+      "torn into small pieces",
+      "bent so that one part covers another",
+      "very old and dirty",
+      "brightly colored"
+     ],
+     "answer": 1,
+     "explain": "放在置物櫃裡的紙條通常是「摺起來的」。fold = 摺。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this video mainly about?",
+     "options": [
+      "A school story about mysterious notes in a locker",
+      "How to choose the best locker",
+      "Why weather apps are often wrong",
+      "A girl who is looking for her lost dog"
+     ],
+     "answer": 0,
+     "explain": "主持人介紹的是一本校園小說：轉學生在置物櫃裡收到神祕紙條。找到狗只是其中一個小情節。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Shortest Captain",
+   "zhTitle": "最矮的隊長",
+   "topic": "運動",
+   "words": [
+    {
+     "en": "bench",
+     "pos": "n.",
+     "ipa": "/bentʃ/",
+     "zh": "長椅；（球隊的）板凳",
+     "exEn": "Let's sit on that bench and eat our ice cream.",
+     "exZh": "我們坐那張長椅吃冰淇淋吧。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice that the teacher got a new haircut?",
+     "exZh": "你有注意到老師剪了新髮型嗎？"
+    },
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtɝːnəmənt/",
+     "zh": "錦標賽；聯賽",
+     "exEn": "Our school won the city basketball tournament.",
+     "exZh": "我們學校贏得了全市籃球錦標賽。"
+    },
+    {
+     "en": "captain",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/",
+     "zh": "隊長；船長",
+     "exEn": "The captain gave a short speech before the game.",
+     "exZh": "比賽前，隊長講了幾句話。"
+    },
+    {
+     "en": "lead",
+     "pos": "v.",
+     "ipa": "/liːd/",
+     "zh": "帶領；領導",
+     "exEn": "She was chosen to lead the science club.",
+     "exZh": "她被選出來帶領科學社。"
+    },
+    {
+     "en": "confidence",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnfɪdəns/",
+     "zh": "自信；信心",
+     "exEn": "Practice gives you more confidence on stage.",
+     "exZh": "練習能讓你在台上更有自信。",
+     "forms": "confident（有自信的）"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Leo Diaz has heard that sentence his whole life.",
+     "zh": "Leo Diaz 這輩子一直聽到這句話。",
+     "breakdown": [
+      [
+       "has heard",
+       "一直聽到（現在完成式：從過去到現在）"
+      ],
+      [
+       "his whole life",
+       "他的一生"
+      ]
+     ]
+    },
+    {
+     "en": "Can a quiet kid with a notebook really lead a team that has stopped believing in itself?",
+     "zh": "一個帶著筆記本的安靜孩子，真的能帶領一支已經不再相信自己的球隊嗎？",
+     "breakdown": [
+      [
+       "a team that …",
+       "一支…的球隊（that 子句）"
+      ],
+      [
+       "has stopped believing in itself",
+       "已經不再相信自己"
+      ]
+     ]
+    },
+    {
+     "en": "If you play any sport, or if you've ever felt smaller than everyone else, this story is for you.",
+     "zh": "如果你有在玩任何運動，或者你曾經覺得自己比別人渺小，這個故事就是寫給你的。",
+     "breakdown": [
+      [
+       "have ever felt",
+       "曾經覺得（現在完成式，問經驗）"
+      ],
+      [
+       "smaller than everyone else",
+       "比其他人都渺小（比較級）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"You're too short for basketball.\" Leo Diaz has heard that sentence his whole life. He's thirteen, he's the shortest player on the Eastbrook Eagles, and he has spent almost every game this season on the bench. Welcome to Next Chapter! Today I'm talking about The Shortest Captain by Owen Castellano, and it's a must-read for sports fans.",
+     "zh": "「你太矮了，不適合打籃球。」Leo Diaz 這輩子一直聽到這句話。他十三歲，是 Eastbrook 老鷹隊裡最矮的球員，這一季幾乎每場比賽都坐在板凳上。歡迎來到 Next Chapter！今天我要聊的是 Owen Castellano 寫的《最矮的隊長》，這是運動迷必讀的一本書。"
+    },
+    {
+     "en": "Leo isn't fast, and he can't jump very high. But he has one special skill: he notices everything. From the bench, he watches how the other teams move, and he keeps a notebook full of drawings and plans. Nobody pays attention to the notebook, not even the coach.",
+     "zh": "Leo 跑得不快，也跳不高。但他有一項特別的技能：他什麼都注意得到。他坐在板凳上觀察其他球隊怎麼跑位，還有一本筆記本，裡面畫滿了圖和戰術。沒有人注意那本筆記本，連教練也沒有。"
+    },
+    {
+     "en": "Then, two weeks before the biggest tournament of the year, the team's star player moves to another city. The Eagles start falling apart, and the players keep arguing. Surprisingly, the coach asks Leo to be the new captain. A captain who doesn't even start the games? Can a quiet kid with a notebook really lead a team that has stopped believing in itself?",
+     "zh": "後來，就在年度最大的錦標賽前兩個星期，球隊的明星球員搬到別的城市去了。老鷹隊開始分崩離析，球員們一直吵架。出乎意料的是，教練竟然請 Leo 當新隊長。一個連先發都不是的隊長？一個帶著筆記本的安靜孩子，真的能帶領一支已經不再相信自己的球隊嗎？"
+    },
+    {
+     "en": "What I liked most is that the games feel real. You can almost hear the shoes on the floor and the crowd shouting. The book is also about teamwork and confidence, not just winning. If you play any sport, or if you've ever felt smaller than everyone else, this story is for you.",
+     "zh": "我最喜歡的是，書裡的比賽感覺好真實。你幾乎能聽到球鞋摩擦地板的聲音和觀眾的吶喊。這本書講的也是團隊合作和自信，不只是贏球而已。如果你有在玩任何運動，或者你曾經覺得自己比別人渺小，這個故事就是寫給你的。"
+    }
+   ],
+   "gloss": {
+    "almost": "幾乎",
+    "another": "另一個",
+    "any": "任何",
+    "apart": "分開；散掉（fall apart 分崩離析）",
+    "arguing": "爭論",
+    "asks": "問",
+    "attention": "注意力；關注",
+    "basketball": "籃球",
+    "before": "在…之前",
+    "believing": "相信（believe in 相信）",
+    "bench": "（球隊的）板凳；長椅",
+    "biggest": "最大的",
+    "book": "書",
+    "captain": "隊長；社長",
+    "chapter": "（書的）章",
+    "city": "城市",
+    "coach": "教練",
+    "confidence": "自信",
+    "crowd": "人群",
+    "drawings": "圖畫",
+    "else": "其他",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "falling": "瓦解（fall apart 分崩離析）",
+    "fans": "粉絲",
+    "fast": "快的；很快地",
+    "feel": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "floor": "地板",
+    "full": "滿的",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "比賽（複數）",
+    "has": "有",
+    "hear": "聽見",
+    "heard": "聽到（hear 的過去分詞）",
+    "high": "高的（high school 高中）",
+    "if": "如果（what if 萬一）",
+    "itself": "本身",
+    "jump": "跳",
+    "keep": "一直（keep + V-ing）；保留",
+    "keeps": "保存；持有（keep a notebook 有一本筆記本）",
+    "kid": "小孩",
+    "lead": "帶領；領導",
+    "life": "生活；人生",
+    "liked": "喜歡（過去式）",
+    "most": "大部分",
+    "move": "移動",
+    "moves": "移動；跑位",
+    "must": "必須（must-read 必讀之作）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "notices": "注意到",
+    "one": "一；一個",
+    "other": "其他的",
+    "pays": "付出（pay attention 注意）",
+    "plans": "計畫（複數）",
+    "play": "從事（運動）",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "quiet": "安靜的",
+    "read": "讀（must-read 必讀的書）",
+    "real": "真的",
+    "really": "真的",
+    "season": "（比賽的）球季",
+    "sentence": "句子",
+    "shoes": "鞋子",
+    "short": "矮的",
+    "shortest": "最矮的（short 的最高級）",
+    "shouting": "大喊",
+    "skill": "技能；本事",
+    "smaller": "更小",
+    "special": "特別的",
+    "spent": "花（時間）",
+    "sport": "運動",
+    "sports": "運動",
+    "star": "明星（star player 明星球員）",
+    "start": "開始；（比賽）先發上場",
+    "stopped": "停止了",
+    "story": "故事",
+    "surprisingly": "出人意料地",
+    "talking": "說話",
+    "team": "隊伍",
+    "team's": "團隊的",
+    "teams": "隊；組",
+    "teamwork": "團隊合作",
+    "thirteen": "十三",
+    "today": "今天",
+    "tournament": "比賽；錦標賽",
+    "two": "二",
+    "watches": "觀察；看",
+    "weeks": "星期（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "whole": "整個",
+    "winning": "贏；獲勝",
+    "year": "年",
+    "you've": "你們已經（you have）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"tournament\" mean?",
+     "options": [
+      "體育館",
+      "錦標賽",
+      "練習",
+      "獎盃"
+     ],
+     "answer": 1,
+     "explain": "tournament = 錦標賽。文中說 the biggest tournament of the year，年度最大的錦標賽。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "captain",
+      "caption",
+      "capture",
+      "capital"
+     ],
+     "answer": 0,
+     "explain": "captain /ˈkæptɪn/ 是「隊長」；caption 是「圖說」，capture 是「捕捉」。",
+     "speak": "captain"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Leo keeps a ____ full of drawings and plans.",
+     "options": [
+      "backpack",
+      "basket",
+      "phone",
+      "notebook"
+     ],
+     "answer": 3,
+     "explain": "文中說 he keeps a notebook full of drawings and plans。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does the team need a new captain?",
+     "options": [
+      "Leo becomes the tallest player.",
+      "The team loses every game.",
+      "Their star player moves to another city.",
+      "The coach decides to quit."
+     ],
+     "answer": 2,
+     "explain": "文中說錦標賽前兩週 the team's star player moves to another city。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the coach probably choose Leo as captain?",
+     "options": [
+      "Leo is the oldest player on the team.",
+      "Leo understands the game well because he notices everything.",
+      "Leo is the fastest player on the team.",
+      "Leo can jump higher than anyone."
+     ],
+     "answer": 1,
+     "explain": "Leo 不快也跳不高，但他什麼都注意得到，還把戰術畫在筆記本裡，所以教練很可能是看中他懂比賽。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He has spent almost every game this season on the bench.\" What is the \"bench\" here?",
+     "options": [
+      "the seat where players wait when they aren't playing",
+      "the team bus",
+      "the scoreboard",
+      "the locker room door"
+     ],
+     "answer": 0,
+     "explain": "整季比賽都在 bench 上，表示他沒上場，坐在球員休息的「板凳」上。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this book trailer?",
+     "options": [
+      "Short players should give up basketball.",
+      "The Eagles win every game easily.",
+      "A coach writes a book about basketball rules.",
+      "A short player gets a chance to lead his team, and the story is about teamwork and confidence."
+     ],
+     "answer": 3,
+     "explain": "影片介紹 Leo 意外當上隊長，並說這本書講的是團隊合作和自信。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Twelve Trainees, Five Spots",
+   "zhTitle": "十二個練習生，五個名額",
+   "topic": "K-pop",
+   "words": [
+    {
+     "en": "trainee",
+     "pos": "n.",
+     "ipa": "/ˌtreɪˈniː/",
+     "zh": "練習生；受訓者",
+     "exEn": "She was a trainee for three years before she debuted.",
+     "exZh": "她出道前當了三年練習生。",
+     "forms": "train（訓練）→ trainee（受訓的人）"
+    },
+    {
+     "en": "evaluation",
+     "pos": "n.",
+     "ipa": "/ɪˌvæljuˈeɪʃən/",
+     "zh": "評鑑；評估",
+     "exEn": "Every student gets an evaluation at the end of the term.",
+     "exZh": "每個學生在學期末都會收到一份評量。"
+    },
+    {
+     "en": "rival",
+     "pos": "n.",
+     "ipa": "/ˈraɪvəl/",
+     "zh": "對手；競爭者",
+     "exEn": "The two schools have been rivals for many years.",
+     "exZh": "這兩所學校已經是多年的對手了。"
+    },
+    {
+     "en": "survive",
+     "pos": "v.",
+     "ipa": "/sɚˈvaɪv/",
+     "zh": "撐過；存活",
+     "exEn": "The little tree survived the strong typhoon.",
+     "exZh": "那棵小樹撐過了強烈颱風。"
+    },
+    {
+     "en": "pressure",
+     "pos": "n.",
+     "ipa": "/ˈpreʃɚ/",
+     "zh": "壓力",
+     "exEn": "There is a lot of pressure before the big exam.",
+     "exZh": "大考前壓力很大。"
+    },
+    {
+     "en": "strict",
+     "pos": "adj.",
+     "ipa": "/strɪkt/",
+     "zh": "嚴格的",
+     "exEn": "Our coach is strict, but he is fair.",
+     "exZh": "我們教練很嚴格，但他很公平。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mina is the best dancer in the building, but her singing is weaker than everyone else's, and her Korean isn't perfect yet.",
+     "zh": "Mina 是整棟大樓裡跳舞跳得最好的，但她的歌唱比其他人都弱，韓文也還不夠好。",
+     "breakdown": [
+      [
+       "the best … in …",
+       "…裡最好的（最高級）"
+      ],
+      [
+       "weaker than everyone else's",
+       "比其他每個人的都弱（比較級）"
+      ]
+     ]
+    },
+    {
+     "en": "To make things harder, her roommate, Yuna, is both her closest friend and her biggest rival.",
+     "zh": "更難的是，她的室友 Yuna 既是她最親近的朋友，也是她最大的對手。",
+     "breakdown": [
+      [
+       "To make things harder",
+       "更難的是；雪上加霜"
+      ],
+      [
+       "both A and B",
+       "既是 A 也是 B"
+      ]
+     ]
+    },
+    {
+     "en": "I recommend this book to K-pop fans, dancers, and anyone who has worked hard for a dream.",
+     "zh": "我推薦這本書給 K-pop 粉絲、喜歡跳舞的人，還有每一個曾經為夢想努力過的人。",
+     "breakdown": [
+      [
+       "recommend A to B",
+       "把 A 推薦給 B"
+      ],
+      [
+       "anyone who has worked hard",
+       "任何曾經努力過的人（現在完成式）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Twelve trainees. Five spots. One year. Those numbers are printed in big gold letters on the cover of Five Spots Left by Ari Kwon-Lee, and they tell you almost everything about the story. Hi, everyone! If you're a K-pop fan, today's book might become your new favorite.",
+     "zh": "十二個練習生。五個名額。一年時間。這幾個數字用很大的金色字印在《只剩五個名額》（作者 Ari Kwon-Lee）的封面上，而且它們幾乎就說完了整個故事。嗨，大家好！如果你是 K-pop 粉絲，今天這本書可能會成為你的新最愛。"
+    },
+    {
+     "en": "Fifteen-year-old Mina Lin leaves her family in Taipei and moves to Seoul to become a trainee at Blue Comet Entertainment. The company is planning a new five-member girl group called SOLARA, but there are twelve trainees. Every month, they have an evaluation, where they sing and dance in front of serious judges. Mina is the best dancer in the building, but her singing is weaker than everyone else's, and her Korean isn't perfect yet.",
+     "zh": "十五歲的 Mina Lin 離開在台北的家人，搬到首爾，成為藍彗星娛樂的練習生。公司正在籌備一個新的五人女團 SOLARA，但練習生有十二個。每個月她們都有一次月評，要在嚴肅的評審面前唱歌跳舞。Mina 是整棟大樓裡跳舞跳得最好的，但她的歌唱比其他人都弱，韓文也還不夠好。"
+    },
+    {
+     "en": "To make things harder, her roommate, Yuna, is both her closest friend and her biggest rival. They practice together until midnight and share snacks and secrets. But if one of them gets a spot, the other might not. Will their friendship survive the final evaluation?",
+     "zh": "更難的是，她的室友 Yuna 既是她最親近的朋友，也是她最大的對手。她們一起練習到半夜，分享零食和祕密。但如果其中一個人拿到名額，另一個可能就沒有了。她們的友誼能撐過最終評鑑嗎？"
+    },
+    {
+     "en": "The author shows the hard parts of trainee life, like missing home, sore legs, strict rules, and the pressure to be perfect. She also shows the fun parts: colorful costumes, practice videos, and the moment when a whole team finally moves as one. I recommend this book to K-pop fans, dancers, and anyone who has worked hard for a dream.",
+     "zh": "作者寫出了練習生生活辛苦的一面，像是想家、腿痠、嚴格的規定，還有必須完美的壓力。她也寫出了有趣的一面：色彩繽紛的表演服、練習影片，還有整個團隊終於動作整齊劃一的那一刻。我推薦這本書給 K-pop 粉絲、喜歡跳舞的人，還有每一個曾經為夢想努力過的人。"
+    }
+   ],
+   "gloss": {
+    "almost": "幾乎",
+    "anyone": "任何人",
+    "author": "作者",
+    "become": "變成",
+    "best": "最好的",
+    "big": "大的",
+    "biggest": "最大的",
+    "blue": "藍色的",
+    "book": "書",
+    "both": "兩個都",
+    "building": "大樓；建築物",
+    "called": "叫做；名為",
+    "closest": "最親近的（close 的最高級）",
+    "colorful": "色彩繽紛的",
+    "company": "公司",
+    "costumes": "表演服（複數）",
+    "cover": "（書的）封面",
+    "dance": "舞蹈；跳舞",
+    "dancer": "舞者；跳舞的人",
+    "dancers": "舞者",
+    "dream": "夢想；夢",
+    "else": "其他",
+    "else's": "其他人的（everyone else's）",
+    "entertainment": "娛樂",
+    "evaluation": "評鑑",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "family": "家庭（host family 寄宿家庭）",
+    "fan": "粉絲；迷",
+    "fans": "粉絲",
+    "favorite": "最喜歡的",
+    "fifteen": "十五",
+    "final": "最後的",
+    "finally": "最後",
+    "five": "五",
+    "friend": "朋友",
+    "friendship": "友誼",
+    "front": "前面",
+    "fun": "樂趣（have fun 玩得開心）",
+    "gets": "得到",
+    "girl": "女孩",
+    "gold": "金色的",
+    "group": "團體；一群",
+    "hard": "困難的；用力地",
+    "harder": "更難的",
+    "has": "有",
+    "have": "有",
+    "hi": "嗨",
+    "home": "家",
+    "if": "如果（what if 萬一）",
+    "judges": "評審",
+    "k": "K（K-pop 韓國流行音樂）",
+    "leaves": "離開",
+    "left": "剩下；左邊；離開",
+    "legs": "腿（複數）",
+    "letters": "字（複數）",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "make": "做；製作",
+    "member": "成員；社員",
+    "midnight": "半夜",
+    "missing": "想念（miss home 想家）",
+    "moment": "時刻；那一刻",
+    "month": "月",
+    "moves": "動；移動（move as one 動作一致）",
+    "new": "新的",
+    "numbers": "數字",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "other": "其他的",
+    "parts": "部分（複數）",
+    "perfect": "完美的",
+    "planning": "計畫",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "practice": "練習",
+    "pressure": "壓力",
+    "printed": "印好的",
+    "recommend": "建議；推薦",
+    "rival": "對手；死對頭",
+    "roommate": "室友",
+    "rules": "規則",
+    "secrets": "祕密（複數）",
+    "serious": "嚴肅的",
+    "share": "分享",
+    "shows": "呈現；描寫",
+    "sing": "唱歌",
+    "singing": "唱歌",
+    "snacks": "零食",
+    "sore": "痠痛的",
+    "spot": "名額；位置",
+    "spots": "名額（複數）",
+    "story": "故事",
+    "strict": "嚴格的",
+    "survive": "撐過；存活",
+    "taipei": "台北",
+    "team": "隊伍",
+    "tell": "說；告訴",
+    "things": "事情",
+    "today": "今天",
+    "together": "一起",
+    "trainee": "練習生",
+    "trainees": "練習生（複數）",
+    "twelve": "十二",
+    "until": "直到",
+    "videos": "影片（複數）",
+    "weaker": "更弱的",
+    "whole": "整個",
+    "will": "將會",
+    "worked": "努力（work hard 努力）",
+    "year": "年",
+    "yet": "還（not … yet 還沒）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"rival\" mean?",
+     "options": [
+      "對手",
+      "室友",
+      "粉絲",
+      "評審"
+     ],
+     "answer": 0,
+     "explain": "rival = 對手、競爭者。Yuna 是 Mina 最好的朋友，也是她最大的 rival。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "stick",
+      "strike",
+      "script",
+      "strict"
+     ],
+     "answer": 3,
+     "explain": "strict /strɪkt/ 是「嚴格的」，文中說練習生有 strict rules。",
+     "speak": "strict"
+    },
+    {
+     "type": "cloze",
+     "prompt": "SOLARA will be a new ____-member girl group.",
+     "options": [
+      "twelve",
+      "nine",
+      "five",
+      "seven"
+     ],
+     "answer": 2,
+     "explain": "文中說 a new five-member girl group called SOLARA；十二個練習生搶五個名額。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Mina's weak point?",
+     "options": [
+      "She is too young to be a trainee.",
+      "Her singing is weaker than the others'.",
+      "She can't dance well.",
+      "She doesn't like K-pop."
+     ],
+     "answer": 1,
+     "explain": "文中說 her singing is weaker than everyone else's，她跳舞最強，唱歌比較弱。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why might Mina and Yuna's friendship be in danger?",
+     "options": [
+      "Both want a spot, but maybe only one of them will get it.",
+      "They don't like the same snacks.",
+      "Yuna is moving back home soon.",
+      "They never practice together."
+     ],
+     "answer": 0,
+     "explain": "文中說 if one of them gets a spot, the other might not，兩人同時在競爭名額。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Will their friendship survive the final evaluation?\" What does \"survive\" mean here?",
+     "options": [
+      "end very quickly",
+      "win a prize",
+      "start again",
+      "continue after something difficult"
+     ],
+     "answer": 3,
+     "explain": "問友誼能不能 survive 最終評鑑，就是能不能「撐過」這個難關。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this video mainly about?",
+     "options": [
+      "The history of K-pop music",
+      "A trip to Seoul with a family",
+      "A novel about K-pop trainees, friendship, and hard work",
+      "How to become a real K-pop star"
+     ],
+     "answer": 2,
+     "explain": "主持人介紹一本小說：Mina 當練習生、和好友兼對手競爭出道名額。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Secret Go Champion",
+   "zhTitle": "神祕的圍棋高手",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "mysterious",
+     "pos": "adj.",
+     "ipa": "/mɪˈstɪriəs/",
+     "zh": "神祕的",
+     "exEn": "A mysterious letter arrived with no name on it.",
+     "exZh": "一封沒有署名的神祕信件寄來了。",
+     "forms": "mystery（名）謎"
+    },
+    {
+     "en": "direction",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃən/",
+     "zh": "方向",
+     "exEn": "Which direction is the train station?",
+     "exZh": "火車站在哪個方向？"
+    },
+    {
+     "en": "ahead",
+     "pos": "adv.",
+     "ipa": "/əˈhed/",
+     "zh": "在前面；預先",
+     "exEn": "Good players always think ahead.",
+     "exZh": "厲害的棋手總是會先想好後面的棋。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɑːdiəns/",
+     "zh": "觀眾；聽眾",
+     "exEn": "The audience cheered when the game ended.",
+     "exZh": "比賽結束時觀眾歡呼起來。"
+    },
+    {
+     "en": "discover",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvɚ/",
+     "zh": "發現",
+     "exEn": "I discovered a great café near my school.",
+     "exZh": "我在學校附近發現了一間很棒的咖啡店。"
+    },
+    {
+     "en": "puzzle",
+     "pos": "n.",
+     "ipa": "/ˈpʌzəl/",
+     "zh": "謎題；拼圖",
+     "exEn": "This chess puzzle took me twenty minutes.",
+     "exZh": "這道西洋棋謎題花了我二十分鐘。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Online, he's \"QuietRiver,\" a mysterious Go player who has won more than three hundred games in a row.",
+     "zh": "在網路上，他是「QuietRiver（靜河）」，一個神祕的圍棋棋手，已經連贏了三百多盤。",
+     "breakdown": [
+      [
+       "who has won …",
+       "已經贏了…（現在完成式）"
+      ],
+      [
+       "in a row",
+       "連續地"
+      ]
+     ]
+    },
+    {
+     "en": "Kai learned the game from his grandfather, who taught him to think several moves ahead and to stay calm when he's losing.",
+     "zh": "Kai 是跟爺爺學棋的，爺爺教他要往後多想幾步，而且落後的時候要保持冷靜。",
+     "breakdown": [
+      [
+       "…, who …",
+       "（補充說明）而他…"
+      ],
+      [
+       "think several moves ahead",
+       "往後多想幾步"
+      ]
+     ]
+    },
+    {
+     "en": "This book is smarter than most sports stories, and every chapter ends with a little puzzle for the reader.",
+     "zh": "這本書比大部分的運動故事更動腦，而且每一章最後都有一個給讀者的小謎題。",
+     "breakdown": [
+      [
+       "smarter than",
+       "比…更聰明（比較級）"
+      ],
+      [
+       "end with",
+       "以…結尾"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Imagine being one of the best players in the world while nobody knows your name. That's Kai Chen's life. Online, he's \"QuietRiver,\" a mysterious Go player who has won more than three hundred games in a row. At school, he's just the quiet boy who sits in the back row and never raises his hand. Welcome back to Next Chapter, where today we're reviewing Nineteen Lines by Daniel Ko.",
+     "zh": "想像一下，你是全世界最厲害的棋手之一，卻沒有人知道你的名字。這就是 Kai Chen 的生活。在網路上，他是「QuietRiver（靜河）」，一個神祕的圍棋棋手，已經連贏了三百多盤。在學校，他只是坐在最後一排、從來不舉手的安靜男生。歡迎回到 Next Chapter，今天我們要介紹的是 Daniel Ko 寫的《十九道》。"
+    },
+    {
+     "en": "If you don't know Go, don't worry. It's a board game with black and white stones, and people have played it for more than two thousand years. The board has nineteen lines in each direction. The book explains the rules simply, and the games are exciting even if you've never played. Kai learned the game from his grandfather, who taught him to think several moves ahead and to stay calm when he's losing.",
+     "zh": "如果你不懂圍棋，別擔心。圍棋是一種用黑白棋子下的棋盤遊戲，人們已經下了兩千多年。棋盤的直線和橫線各有十九條。這本書把規則解釋得很簡單，就算你從來沒下過，書裡的對局還是很刺激。Kai 是跟爺爺學棋的，爺爺教他要往後多想幾步，而且落後的時候要保持冷靜。"
+    },
+    {
+     "en": "Then a famous youth tournament invites QuietRiver to play in person, in front of cameras and a live audience. Kai's hands shake just thinking about it. If he goes, everyone at school will discover his secret. If he says no, he may lose the biggest chance of his life. And there's another problem: someone else has started using the name QuietRiver.",
+     "zh": "後來，一個有名的青少年錦標賽邀請 QuietRiver 親自出賽，要在鏡頭和現場觀眾面前下棋。Kai 光是想到就手在發抖。如果他去了，學校裡的每個人都會發現他的祕密。如果他拒絕，他可能會失去這輩子最大的機會。而且還有另一個問題：有別人開始用 QuietRiver 這個名字了。"
+    },
+    {
+     "en": "This book is smarter than most sports stories, and every chapter ends with a little puzzle for the reader. I recommend it to chess and Go players, puzzle lovers, and anyone who has ever felt too shy to show the world what they can do.",
+     "zh": "這本書比大部分的運動故事更動腦，而且每一章最後都有一個給讀者的小謎題。我推薦給下西洋棋和圍棋的人、喜歡解謎的人，還有每一個曾經害羞到不敢讓世界看見自己能力的人。"
+    }
+   ],
+   "gloss": {
+    "ahead": "在前面；預先（think ahead 往後想）",
+    "another": "另一個",
+    "anyone": "任何人",
+    "audience": "觀眾",
+    "back": "後面的（back row 最後一排）",
+    "best": "最好的",
+    "biggest": "最大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "book": "書",
+    "boy": "男孩",
+    "calm": "冷靜的",
+    "cameras": "攝影機（複數）",
+    "chance": "機會",
+    "chapter": "（書的）章",
+    "chess": "西洋棋",
+    "direction": "方向",
+    "discover": "發現",
+    "each": "每一個",
+    "else": "其他",
+    "ends": "結束（end with 以…結尾）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exciting": "令人興奮的",
+    "explains": "解釋",
+    "famous": "有名的",
+    "felt": "覺得（feel 的過去式）",
+    "front": "前面",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "棋局；比賽（複數）",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "grandfather": "爺爺；外公",
+    "hand": "手",
+    "hands": "手（複數）",
+    "has": "有",
+    "have": "有",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "imagine": "想像",
+    "invites": "邀請",
+    "know": "認識；知道",
+    "knows": "知道",
+    "learned": "學會了",
+    "life": "生活；人生",
+    "lines": "線（複數）",
+    "little": "一點；小的",
+    "live": "現場的（live audience 現場觀眾）",
+    "lose": "失去；輸",
+    "losing": "輸；落後",
+    "lovers": "愛好者（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "moves": "（棋的）步；著",
+    "mysterious": "神祕的",
+    "name": "名字",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "nineteen": "十九",
+    "nobody": "沒有人",
+    "one": "一；一個",
+    "online": "網路上",
+    "people": "人們",
+    "person": "本人（in person 親自）",
+    "play": "玩；下（棋）",
+    "played": "下（棋）（過去分詞）",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "problem": "問題",
+    "puzzle": "謎題",
+    "quiet": "安靜的",
+    "quietriver": "QuietRiver（網路名稱：靜河）",
+    "raises": "舉起（raise your hand 舉手）",
+    "reader": "讀者",
+    "recommend": "建議；推薦",
+    "reviewing": "評論；介紹（書等）",
+    "row": "排；列（in a row 連續）",
+    "rules": "規則",
+    "says": "說",
+    "school": "學校",
+    "secret": "祕密",
+    "several": "幾個",
+    "shake": "發抖",
+    "show": "展現；讓…看",
+    "shy": "害羞的",
+    "simply": "簡單地",
+    "sits": "坐",
+    "smarter": "更動腦的；更聰明的",
+    "someone": "某人",
+    "sports": "運動",
+    "started": "開始",
+    "stay": "保持（stay calm 保持冷靜）",
+    "stones": "棋子（複數）",
+    "stories": "故事",
+    "taught": "教了（teach 的過去式）",
+    "think": "想；思考",
+    "thinking": "想；思考",
+    "thousand": "一千",
+    "three": "三",
+    "today": "今天",
+    "tournament": "比賽；錦標賽",
+    "two": "二",
+    "using": "使用",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "while": "而；當…的時候",
+    "white": "白色的",
+    "will": "將會",
+    "won": "贏了（win 的過去式）",
+    "world": "世界",
+    "worry": "擔心",
+    "years": "年；歲",
+    "you've": "你們已經（you have）",
+    "youth": "青少年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"audience\" mean?",
+     "options": [
+      "對手",
+      "裁判",
+      "教練",
+      "觀眾"
+     ],
+     "answer": 3,
+     "explain": "audience = 觀眾。錦標賽要在 cameras and a live audience 面前比賽。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "paddle",
+      "muzzle",
+      "puzzle",
+      "puddle"
+     ],
+     "answer": 2,
+     "explain": "puzzle /ˈpʌzəl/ 是「謎題」；puddle 是「水窪」，paddle 是「槳」。",
+     "speak": "puzzle"
+    },
+    {
+     "type": "cloze",
+     "prompt": "QuietRiver has won more than three hundred games in a ____.",
+     "options": [
+      "hand",
+      "row",
+      "line",
+      "day"
+     ],
+     "answer": 1,
+     "explain": "in a row = 連續。文中說 has won more than three hundred games in a row。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who taught Kai to play Go?",
+     "options": [
+      "His grandfather",
+      "His teacher at school",
+      "An online coach",
+      "His older sister"
+     ],
+     "answer": 0,
+     "explain": "文中說 Kai learned the game from his grandfather。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do Kai's hands shake when he thinks about the tournament?",
+     "options": [
+      "He has never played Go before.",
+      "He is sick and needs to see a doctor.",
+      "He thinks the tournament is boring.",
+      "He is shy, and he is afraid people will learn his secret."
+     ],
+     "answer": 3,
+     "explain": "Kai 在學校很安靜、不舉手，如果去比賽，大家就會發現他就是 QuietRiver，所以他很緊張。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...to think several moves ahead.\" What does \"ahead\" mean here?",
+     "options": [
+      "very loudly",
+      "by mistake",
+      "about what will happen later",
+      "about the past"
+     ],
+     "answer": 2,
+     "explain": "下棋要「往後」多想幾步，也就是先想好之後會怎麼走。ahead = 在前面、預先。"
+    },
+    {
+     "type": "main",
+     "prompt": "Which sentence best describes Nineteen Lines?",
+     "options": [
+      "A famous player loses three hundred games in a row.",
+      "A shy online Go champion must decide whether to show the world who he is.",
+      "A boy learns to play basketball with his grandfather.",
+      "A teacher explains all the rules of chess."
+     ],
+     "answer": 1,
+     "explain": "故事核心是害羞的 Kai 被邀請親自出賽，要決定要不要讓大家知道他是誰。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Underlined Letters",
+   "zhTitle": "被畫線的字母",
+   "topic": "推理",
+   "words": [
+    {
+     "en": "volunteer",
+     "pos": "v.",
+     "ipa": "/ˌvɑːlənˈtɪr/",
+     "zh": "當志工；自願",
+     "exEn": "My sister volunteers at an animal shelter on weekends.",
+     "exZh": "我姊週末在動物收容所當志工。",
+     "forms": "也可當名詞：a volunteer（志工）"
+    },
+    {
+     "en": "underline",
+     "pos": "v.",
+     "ipa": "/ˌʌndɚˈlaɪn/",
+     "zh": "在…下面畫線",
+     "exEn": "Underline the new words in your book.",
+     "exZh": "把課本裡的生字畫線。"
+    },
+    {
+     "en": "code",
+     "pos": "n.",
+     "ipa": "/koʊd/",
+     "zh": "密碼；代碼",
+     "exEn": "The message was written in a secret code.",
+     "exZh": "那則訊息是用祕密密碼寫的。"
+    },
+    {
+     "en": "connect",
+     "pos": "v.",
+     "ipa": "/kəˈnekt/",
+     "zh": "連接；使有關聯",
+     "exEn": "The two stories are connected in a surprising way.",
+     "exZh": "這兩個故事以出人意料的方式連在一起。",
+     "forms": "be connected to（跟…有關）"
+    },
+    {
+     "en": "clue",
+     "pos": "n.",
+     "ipa": "/kluː/",
+     "zh": "線索",
+     "exEn": "The detective found a clue under the table.",
+     "exZh": "偵探在桌子底下找到一條線索。"
+    },
+    {
+     "en": "twist",
+     "pos": "n.",
+     "ipa": "/twɪst/",
+     "zh": "（劇情）大逆轉；轉折",
+     "exEn": "The movie has a great twist at the end.",
+     "exZh": "那部電影結尾有個很棒的大逆轉。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Most people wouldn't care, but Priya loves codes, so she writes the letters down.",
+     "zh": "大部分人根本不會在意，但 Priya 很愛密碼，所以她把這些字母抄下來。",
+     "breakdown": [
+      [
+       "wouldn't care",
+       "（換作別人）不會在意"
+      ],
+      [
+       "write … down",
+       "把…寫下來"
+      ]
+     ]
+    },
+    {
+     "en": "With help from her best friend, Owen, she realizes that the messages are connected to a secret the town has kept for fifty years.",
+     "zh": "在好朋友 Owen 的幫忙下，她發現這些訊息跟小鎮保守了五十年的一個祕密有關。",
+     "breakdown": [
+      [
+       "be connected to",
+       "跟…有關聯"
+      ],
+      [
+       "a secret the town has kept",
+       "小鎮一直保守的祕密（省略 that；現在完成式）"
+      ]
+     ]
+    },
+    {
+     "en": "The best thing about this book is that you get every clue at the same time as Priya, so you can try to solve the mystery before she does.",
+     "zh": "這本書最棒的地方是，你和 Priya 同時拿到每一條線索，所以你可以試著比她早一步解開謎團。",
+     "breakdown": [
+      [
+       "The best thing … is that …",
+       "…最棒的是…"
+      ],
+      [
+       "at the same time as",
+       "和…同時"
+      ],
+      [
+       "before she does",
+       "在她之前（does = solves it）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "What's the strangest thing you've ever found inside a library book? A receipt? A dried flower? For fourteen-year-old Priya Nair, it's a tiny pencil line under the letter M. Hello, mystery fans! This is Next Chapter, and today's book is Underlined by Felicity Grange.",
+     "zh": "你在圖書館的書裡找到過最奇怪的東西是什麼？一張收據？一朵乾燥花？對十四歲的 Priya Nair 來說，是字母 M 底下一條小小的鉛筆線。哈囉，推理迷們！這裡是 Next Chapter，今天要介紹的書是 Felicity Grange 寫的《畫線的字》。"
+    },
+    {
+     "en": "Priya volunteers at the Harbor Street Library every Saturday. While she is checking returned books, she notices that someone has underlined single letters on different pages: M on page 12, E on page 31, E on page 45, T on page 60. Most people wouldn't care, but Priya loves codes, so she writes the letters down. Soon they spell out a message: \"Meet at the clock tower. Bring the key.\"",
+     "zh": "Priya 每個星期六都在港街圖書館當志工。她在檢查歸還的書時，注意到有人在不同的頁面上，在單一個字母底下畫了線：第 12 頁的 M、第 31 頁的 E、第 45 頁的 E、第 60 頁的 T。大部分人根本不會在意，但 Priya 很愛密碼，所以她把這些字母抄下來。很快地，它們拼出了一句話：「在鐘樓見面。帶著鑰匙。」"
+    },
+    {
+     "en": "But what key? And who is the message for? Soon Priya finds more coded books, and each one leads her to a different part of her small town: an old bakery, a closed museum, and a bridge that nobody uses anymore. With help from her best friend, Owen, she realizes that the messages are connected to a secret the town has kept for fifty years. She also realizes that she isn't the only one following the clues.",
+     "zh": "可是什麼鑰匙？這個訊息又是給誰的？很快地，Priya 找到更多藏了密碼的書，每一本都把她引到她住的小鎮的不同角落：一間老麵包店、一間關閉的博物館，還有一座已經沒人走的橋。在好朋友 Owen 的幫忙下，她發現這些訊息跟小鎮保守了五十年的一個祕密有關。她也發現，自己並不是唯一在追查線索的人。"
+    },
+    {
+     "en": "The best thing about this book is that you get every clue at the same time as Priya, so you can try to solve the mystery before she does. I solved part of it, but the final twist completely surprised me. If you like puzzles, codes, and clever detectives, add Underlined to your reading list today.",
+     "zh": "這本書最棒的地方是，你和 Priya 同時拿到每一條線索，所以你可以試著比她早一步解開謎團。我解開了一部分，但最後的大逆轉完全嚇到我了。如果你喜歡謎題、密碼和聰明的偵探，今天就把《畫線的字》加進你的閱讀清單吧。"
+    }
+   ],
+   "gloss": {
+    "add": "加入",
+    "anymore": "不再",
+    "bakery": "麵包店",
+    "before": "在…之前",
+    "best": "最好的",
+    "book": "書",
+    "books": "書",
+    "bridge": "橋",
+    "bring": "帶來",
+    "care": "在乎",
+    "chapter": "（書的）章",
+    "checking": "檢查",
+    "clever": "聰明的",
+    "clock": "時鐘",
+    "closed": "關閉的",
+    "clue": "線索",
+    "clues": "線索（複數）",
+    "coded": "藏有密碼的",
+    "codes": "密碼（複數）",
+    "completely": "完全地",
+    "connected": "有關聯的（be connected to）",
+    "detectives": "偵探（複數）",
+    "different": "不一樣的",
+    "down": "向下",
+    "dried": "乾燥的（dried flower 乾燥花）",
+    "e": "字母 E",
+    "each": "每一個",
+    "ever": "曾經",
+    "every": "每一個",
+    "fans": "粉絲",
+    "fifty": "五十",
+    "final": "最後的",
+    "finds": "找到",
+    "flower": "花",
+    "following": "跟隨；追查（follow the clues 追查線索）",
+    "found": "找到（過去式）",
+    "fourteen": "十四",
+    "friend": "朋友",
+    "get": "得到",
+    "has": "有",
+    "hello": "喂；哈囉",
+    "help": "幫忙",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "kept": "保守（祕密）（keep 的過去分詞）",
+    "key": "鑰匙",
+    "leads": "帶領；引導",
+    "letter": "字母",
+    "letters": "字母",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "line": "線",
+    "list": "清單",
+    "loves": "很愛",
+    "m": "字母 M",
+    "meet": "見面",
+    "message": "訊息",
+    "messages": "訊息",
+    "more": "更多",
+    "most": "大部分",
+    "museum": "博物館",
+    "mystery": "謎；推理",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "notices": "注意到",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "page": "頁",
+    "pages": "頁（複數）",
+    "part": "部分；一段",
+    "pencil": "鉛筆",
+    "people": "人們",
+    "puzzles": "謎題（複數）",
+    "reading": "閱讀",
+    "realizes": "發現；意識到",
+    "receipt": "收據",
+    "returned": "被歸還的",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "secret": "祕密",
+    "single": "單一的；not a single 一個也沒有",
+    "small": "小的",
+    "solve": "解決；解開",
+    "solved": "解決（過去式）",
+    "someone": "某人",
+    "soon": "很快",
+    "spell": "拼出（spell out）",
+    "strangest": "最奇怪的（strange 的最高級）",
+    "street": "街道",
+    "surprised": "使驚訝（過去式）",
+    "t": "字母 T",
+    "thing": "事情；東西",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "today": "今天",
+    "tower": "塔（clock tower 鐘樓）",
+    "town": "城鎮",
+    "try": "試",
+    "twist": "（劇情）大逆轉",
+    "under": "在…下面",
+    "underlined": "在…下面畫線（過去式）",
+    "uses": "使用",
+    "volunteers": "當志工（第三人稱單數）",
+    "while": "而；當…的時候",
+    "wouldn't": "不會（would not）",
+    "writes": "寫",
+    "year": "年",
+    "years": "年；歲",
+    "you've": "你們已經（you have）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"clue\" mean?",
+     "options": [
+      "謎語",
+      "證人",
+      "線索",
+      "鑰匙"
+     ],
+     "answer": 2,
+     "explain": "clue = 線索。主持人說讀者和 Priya 同時拿到 every clue。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "list",
+      "twist",
+      "wrist",
+      "twitch"
+     ],
+     "answer": 1,
+     "explain": "twist /twɪst/ 是「大逆轉」；wrist 是「手腕」，開頭沒有 t 音。",
+     "speak": "twist"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The secret message says, \"Meet at the clock tower. Bring the ____.\"",
+     "options": [
+      "key",
+      "book",
+      "map",
+      "pen"
+     ],
+     "answer": 0,
+     "explain": "拼出來的訊息是 Meet at the clock tower. Bring the key。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Priya volunteer every Saturday?",
+     "options": [
+      "At a bakery",
+      "At a museum",
+      "At a clock shop",
+      "At a library"
+     ],
+     "answer": 3,
+     "explain": "文中說 Priya volunteers at the Harbor Street Library every Saturday。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Which viewer would probably enjoy Underlined the most?",
+     "options": [
+      "Someone who only likes love stories",
+      "Someone who doesn't like thinking while reading",
+      "Someone who likes solving codes and puzzles",
+      "Someone who wants a book about cooking"
+     ],
+     "answer": 2,
+     "explain": "這本書讓讀者跟主角一起解密碼、找線索，主持人也說推薦給喜歡謎題、密碼和偵探的人。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...the final twist completely surprised me.\" What is a \"twist\" in a story?",
+     "options": [
+      "a boring part",
+      "a surprising change you didn't expect",
+      "a very long chapter",
+      "a kind of dance"
+     ],
+     "answer": 1,
+     "explain": "結局的 twist 讓主持人很驚訝，可見是「意想不到的轉折」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does the reviewer mainly want viewers to know?",
+     "options": [
+      "Underlined is a code-breaking mystery that readers can solve with Priya.",
+      "Library books should never have pencil marks.",
+      "Priya works at a bakery and a museum.",
+      "Clock towers are the oldest buildings in small towns."
+     ],
+     "answer": 0,
+     "explain": "主持人介紹 Priya 用密碼追查祕密，並強調讀者可以跟她一起解謎。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Grandma's Map of Riddles",
+   "zhTitle": "奶奶的謎語地圖",
+   "topic": "冒險",
+   "words": [
+    {
+     "en": "ordinary",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrdəneri/",
+     "zh": "普通的；平凡的",
+     "exEn": "It was just an ordinary Monday until the fire alarm rang.",
+     "exZh": "那本來只是一個普通的星期一，直到火災警報響了。"
+    },
+    {
+     "en": "attic",
+     "pos": "n.",
+     "ipa": "/ˈætɪk/",
+     "zh": "閣樓",
+     "exEn": "We keep our old toys in the attic.",
+     "exZh": "我們把舊玩具放在閣樓。"
+    },
+    {
+     "en": "circle",
+     "pos": "v.",
+     "ipa": "/ˈsɝːkəl/",
+     "zh": "圈出；用圓圈標出",
+     "exEn": "Circle the correct answer.",
+     "exZh": "把正確答案圈起來。",
+     "forms": "也可當名詞：a circle（圓圈）"
+    },
+    {
+     "en": "riddle",
+     "pos": "n.",
+     "ipa": "/ˈrɪdəl/",
+     "zh": "謎語",
+     "exEn": "Can you answer this riddle?",
+     "exZh": "你猜得出這個謎語嗎？"
+    },
+    {
+     "en": "rusty",
+     "pos": "adj.",
+     "ipa": "/ˈrʌsti/",
+     "zh": "生鏽的",
+     "exEn": "The old gate is rusty and hard to open.",
+     "exZh": "那扇舊門生鏽了，很難打開。",
+     "forms": "rust（鏽）→ rusty（生鏽的）"
+    },
+    {
+     "en": "explore",
+     "pos": "v.",
+     "ipa": "/ɪkˈsplɔːr/",
+     "zh": "探索；探險",
+     "exEn": "We spent the afternoon exploring the old town.",
+     "exZh": "我們花了一個下午探索老城區。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Twelve-year-old Ben and his older sister, Clara, are helping their parents clean out Grandma Rose's house, which will be sold at the end of August.",
+     "zh": "十二歲的 Ben 和他的姊姊 Clara 正在幫爸媽清理 Rose 奶奶的房子，這棟房子八月底就要賣掉了。",
+     "breakdown": [
+      [
+       "clean out",
+       "清空；清理"
+      ],
+      [
+       "…, which will be sold",
+       "（補充說明）這房子將會被賣掉（被動語態）"
+      ]
+     ]
+    },
+    {
+     "en": "Each riddle is harder than the last, and they have only six weeks before the house is sold.",
+     "zh": "每一道謎語都比上一道更難，而且離房子賣掉只剩六個星期。",
+     "breakdown": [
+      [
+       "harder than the last",
+       "比上一個更難（比較級）"
+      ],
+      [
+       "before the house is sold",
+       "在房子被賣掉之前"
+      ]
+     ]
+    },
+    {
+     "en": "It made me want to explore my own neighborhood.",
+     "zh": "它讓我想去探索自己住的街區。",
+     "breakdown": [
+      [
+       "make + 人 + 原形動詞",
+       "讓某人…"
+      ],
+      [
+       "my own neighborhood",
+       "我自己住的街區"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Some adventures happen in jungles or on faraway islands. The adventure in The Seven Bridges Map by Oskar Halvard happens in an ordinary city during an ordinary summer vacation, and that's exactly why I loved it. Welcome back to Next Chapter!",
+     "zh": "有些冒險發生在叢林裡，或是遙遠的島嶼上。但 Oskar Halvard 寫的《七橋地圖》，冒險卻發生在一座普通的城市、一個普通的暑假裡，而這正是我愛上它的原因。歡迎回到 Next Chapter！"
+    },
+    {
+     "en": "Twelve-year-old Ben and his older sister, Clara, are helping their parents clean out Grandma Rose's house, which will be sold at the end of August. In a dusty box in the attic, they find a hand-drawn map of their city. Seven bridges are circled in red, and next to each bridge is a short riddle in Grandma's handwriting. The first one says, \"Where the stone lions sleep, look under the third step.\"",
+     "zh": "十二歲的 Ben 和他的姊姊 Clara 正在幫爸媽清理 Rose 奶奶的房子，這棟房子八月底就要賣掉了。他們在閣樓一個布滿灰塵的箱子裡，找到一張手繪的城市地圖。地圖上有七座橋用紅筆圈起來，每座橋旁邊都有一句奶奶親筆寫的短短謎語。第一句寫著：「在石獅子睡覺的地方，往第三階底下找。」"
+    },
+    {
+     "en": "Ben and Clara usually argue about everything, but this time they have to work together. Riding their bikes from bridge to bridge, they find old photos, a rusty key, and stories about Grandma's life that she never told anyone. Each riddle is harder than the last, and they have only six weeks before the house is sold. What did Grandma hide at the seventh bridge, and why did she want them to find it?",
+     "zh": "Ben 和 Clara 平常什麼事都要吵，但這一次他們必須合作。他們騎著腳踏車從一座橋到另一座橋，找到了舊照片、一把生鏽的鑰匙，還有奶奶從來沒跟任何人說過的人生故事。每一道謎語都比上一道更難，而且離房子賣掉只剩六個星期。奶奶在第七座橋藏了什麼？她又為什麼希望他們找到它？"
+    },
+    {
+     "en": "This book is full of action, but it's also a warm story about family and memories. It made me want to explore my own neighborhood. I recommend it to readers who like treasure hunts, riddles, and brothers and sisters who drive each other crazy but always help each other in the end.",
+     "zh": "這本書充滿了動作場面，但它也是一個關於家人和回憶的溫暖故事。它讓我想去探索自己住的街區。我推薦給喜歡尋寶、猜謎，還有喜歡那種兄弟姊妹會把對方氣瘋、但最後總是會互相幫忙的故事的讀者。"
+    }
+   ],
+   "gloss": {
+    "action": "動作場面",
+    "adventure": "冒險",
+    "adventures": "冒險（複數）",
+    "always": "總是；永遠",
+    "anyone": "任何人",
+    "argue": "爭論",
+    "attic": "閣樓",
+    "august": "八月",
+    "back": "回來（welcome back 歡迎回來）",
+    "before": "在…之前",
+    "bikes": "腳踏車（複數）",
+    "book": "書",
+    "box": "盒子",
+    "bridge": "橋",
+    "bridges": "橋（複數）",
+    "brothers": "兄弟（複數）",
+    "chapter": "（書的）章",
+    "circled": "被圈起來的",
+    "city": "城市",
+    "clean": "清理（clean out 清空）",
+    "crazy": "瘋狂的",
+    "drawn": "畫（過去分詞）",
+    "drive": "使變得（drive … crazy 把…逼瘋）",
+    "during": "在…期間",
+    "dusty": "滿是灰塵的",
+    "each": "每一個",
+    "end": "最後（in the end 最後）",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "explore": "探索",
+    "family": "家庭（host family 寄宿家庭）",
+    "faraway": "遙遠的",
+    "find": "找到",
+    "first": "第一",
+    "full": "滿的",
+    "grandma": "奶奶；外婆",
+    "hand": "手（hand-drawn 手繪的）",
+    "handwriting": "筆跡；手寫字",
+    "happen": "發生",
+    "happens": "發生",
+    "harder": "更難的",
+    "have": "有",
+    "help": "幫忙",
+    "helping": "幫忙",
+    "hide": "躲藏；藏",
+    "house": "房子",
+    "hunts": "尋找；搜尋（treasure hunt 尋寶）",
+    "islands": "島嶼（複數）",
+    "jungles": "叢林（複數）",
+    "key": "鑰匙",
+    "last": "最後的",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "lions": "獅子（複數）",
+    "look": "找；看（look under 往下面找）",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "map": "地圖",
+    "memories": "回憶（複數）",
+    "neighborhood": "街坊；附近一帶",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "ordinary": "普通的；平凡的",
+    "other": "其他的",
+    "own": "自己的",
+    "parents": "父母",
+    "photos": "照片",
+    "readers": "讀者（複數）",
+    "recommend": "建議；推薦",
+    "red": "紅色的",
+    "riddle": "謎語",
+    "riddles": "謎語（複數）",
+    "rose": "Rose（人名）",
+    "rusty": "生鏽的",
+    "says": "說",
+    "seven": "七",
+    "seventh": "第七",
+    "short": "短的",
+    "sister": "姊妹",
+    "sisters": "姊妹（複數）",
+    "six": "六",
+    "sleep": "睡覺",
+    "sold": "賣（過去式）",
+    "some": "一些",
+    "step": "台階",
+    "stone": "石頭的；石造的",
+    "stories": "故事",
+    "story": "故事",
+    "summer": "夏天；暑假",
+    "third": "第三",
+    "time": "時間；次",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "treasure": "寶藏",
+    "twelve": "十二",
+    "under": "在…下面",
+    "usually": "通常",
+    "vacation": "假期（summer vacation 暑假）",
+    "want": "想要",
+    "warm": "溫馨的",
+    "weeks": "星期（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "will": "將會",
+    "work": "合作（work together）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"attic\" mean?",
+     "options": [
+      "陽台",
+      "閣樓",
+      "地下室",
+      "車庫"
+     ],
+     "answer": 1,
+     "explain": "attic = 閣樓，在屋頂下面的空間。他們在 attic 的箱子裡找到地圖。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "riddle",
+      "middle",
+      "ripple",
+      "rattle"
+     ],
+     "answer": 0,
+     "explain": "riddle /ˈrɪdəl/ 是「謎語」；middle 是「中間」，ripple 是「漣漪」。",
+     "speak": "riddle"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Seven bridges are circled in ____ on the map.",
+     "options": [
+      "blue",
+      "green",
+      "black",
+      "red"
+     ],
+     "answer": 3,
+     "explain": "文中說 Seven bridges are circled in red。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why do Ben and Clara have only six weeks?",
+     "options": [
+      "The bridges will be closed.",
+      "Grandma is coming back in six weeks.",
+      "The house will be sold at the end of August.",
+      "School starts in six weeks."
+     ],
+     "answer": 2,
+     "explain": "奶奶的房子 will be sold at the end of August，所以他們只剩六個星期。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would probably enjoy The Seven Bridges Map the most?",
+     "options": [
+      "A reader who hates solving riddles",
+      "A reader who likes treasure hunts and stories about family",
+      "A reader who wants a book about space travel",
+      "A reader who only reads sports news"
+     ],
+     "answer": 1,
+     "explain": "主持人推薦給喜歡尋寶、謎語和兄弟姊妹故事的讀者，這也是一個關於家人回憶的故事。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...they find old photos, a rusty key...\" What does \"rusty\" mean?",
+     "options": [
+      "old and covered with brown-red marks",
+      "brand-new and shiny",
+      "made of plastic",
+      "very tiny"
+     ],
+     "answer": 0,
+     "explain": "放在舊地方很久的鐵鑰匙會「生鏽」，表面有紅褐色的鏽。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this trailer?",
+     "options": [
+      "A family moves to a jungle for the summer.",
+      "Two children learn how to build bridges.",
+      "A grandmother sells her house to buy a bike.",
+      "Two siblings follow Grandma's riddles and turn an ordinary summer into an adventure."
+     ],
+     "answer": 3,
+     "explain": "影片的重點是姊弟跟著奶奶留下的地圖和謎語，在普通的城市裡展開冒險。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Lamp on Gull Rock",
+   "zhTitle": "海鷗岩上的燈",
+   "topic": "歷史",
+   "words": [
+    {
+     "en": "keeper",
+     "pos": "n.",
+     "ipa": "/ˈkiːpɚ/",
+     "zh": "看守人；管理員",
+     "exEn": "The zoo keeper feeds the lions every morning.",
+     "exZh": "動物園管理員每天早上餵獅子。",
+     "forms": "keep（保持）→ keeper（看守的人）"
+    },
+    {
+     "en": "lens",
+     "pos": "n.",
+     "ipa": "/lenz/",
+     "zh": "透鏡；鏡片",
+     "exEn": "The camera lens is dirty, so the photos look cloudy.",
+     "exZh": "相機鏡頭髒了，所以照片看起來霧霧的。"
+    },
+    {
+     "en": "supply",
+     "pos": "n.",
+     "ipa": "/səˈplaɪ/",
+     "zh": "補給；供應",
+     "exEn": "The hikers carried a three-day supply of water.",
+     "exZh": "登山客帶了三天份的飲水。"
+    },
+    {
+     "en": "mainland",
+     "pos": "n.",
+     "ipa": "/ˈmeɪnlænd/",
+     "zh": "本島；大陸（相對於小島）",
+     "exEn": "We took a boat from the island back to the mainland.",
+     "exZh": "我們從小島搭船回到本島。"
+    },
+    {
+     "en": "research",
+     "pos": "n.",
+     "ipa": "/ˈriːsɝːtʃ/",
+     "zh": "研究；調查",
+     "exEn": "She did a lot of research before she wrote her report.",
+     "exZh": "她寫報告前做了很多研究。"
+    },
+    {
+     "en": "courage",
+     "pos": "n.",
+     "ipa": "/ˈkɝːɪdʒ/",
+     "zh": "勇氣",
+     "exEn": "It takes courage to say sorry first.",
+     "exZh": "先道歉是需要勇氣的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Long before phones and GPS, ships depended on lighthouses to stay safe at night.",
+     "zh": "在手機和 GPS 出現之前很久，船隻在夜裡要靠燈塔才能保持安全。",
+     "breakdown": [
+      [
+       "Long before …",
+       "在…之前很久"
+      ],
+      [
+       "depend on",
+       "依靠"
+      ]
+     ]
+    },
+    {
+     "en": "Then his father sails to the mainland to meet a new assistant, promising to be back the next morning.",
+     "zh": "後來，他爸爸搭船到本島去接一位新助手，答應隔天早上就會回來。",
+     "breakdown": [
+      [
+       "sail to …",
+       "搭船去…"
+      ],
+      [
+       ", promising …",
+       "（分詞補充）並答應…"
+      ]
+     ]
+    },
+    {
+     "en": "Has he learned enough to keep it burning?",
+     "zh": "他學到的夠不夠讓燈一直亮著呢？",
+     "breakdown": [
+      [
+       "Has he learned …?",
+       "他（到目前為止）學會了…嗎？（現在完成式）"
+      ],
+      [
+       "keep it burning",
+       "讓它一直燒著（keep + 受詞 + V-ing）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Long before phones and GPS, ships depended on lighthouses to stay safe at night. The Lamp on Gull Rock by Margaret Shoal takes us back to 1893, to a rocky island where twelve-year-old Thomas Reed lives with his father, the lighthouse keeper. Hi, history lovers! This is Next Chapter, and this book might surprise you.",
+     "zh": "在手機和 GPS 出現之前很久，船隻在夜裡要靠燈塔才能保持安全。Margaret Shoal 寫的《海鷗岩上的燈》帶我們回到 1893 年，來到一座多岩石的小島，十二歲的 Thomas Reed 和他當燈塔看守人的爸爸住在那裡。嗨，歷史迷們！這裡是 Next Chapter，這本書可能會讓你很驚喜。"
+    },
+    {
+     "en": "Life on Gull Rock is simple but hard. There's no electricity, so every evening Thomas helps his father carry oil up one hundred and twelve steps, clean the giant glass lens, and keep the flame burning until sunrise. A supply boat arrives once a month with food, letters, and newspapers. Thomas dreams of leaving the island one day and seeing a real city.",
+     "zh": "海鷗岩上的生活簡單但辛苦。那裡沒有電，所以每天傍晚，Thomas 都要幫爸爸把油提上一百一十二階樓梯、擦亮巨大的玻璃透鏡，並讓火焰一直燒到日出。補給船每個月來一次，載來食物、信件和報紙。Thomas 夢想著有一天能離開這座島，去看看真正的城市。"
+    },
+    {
+     "en": "Then his father sails to the mainland to meet a new assistant, promising to be back the next morning. That night, the worst storm in thirty years hits the coast. The boat can't return, the wind is howling, and somewhere out in the dark, a ship's bell is ringing. Thomas is alone, and the light must not go out. Has he learned enough to keep it burning?",
+     "zh": "後來，他爸爸搭船到本島去接一位新助手，答應隔天早上就會回來。那天晚上，三十年來最強的暴風雨襲擊了海岸。船回不來，狂風呼嘯，而在外頭黑暗的某處，一艘船的鐘聲正在響。Thomas 只有一個人，而那盞燈絕對不能熄滅。他學到的夠不夠讓燈一直亮著呢？"
+    },
+    {
+     "en": "The author has clearly done a lot of research, and the details make you feel as if you're standing in that tower with Thomas, your hands cold and your heart pounding. It's a short book, but it's full of courage and responsibility. I recommend it to anyone who enjoys history, the ocean, or stories where an ordinary kid becomes braver than he ever thought possible.",
+     "zh": "作者顯然做了很多研究，那些細節讓你覺得自己好像就和 Thomas 一起站在那座塔裡，雙手冰冷、心臟砰砰狂跳。這是一本短短的書，卻充滿了勇氣和責任感。我推薦給所有喜歡歷史、喜歡海洋，或喜歡那種平凡孩子變得比自己想像中更勇敢的故事的人。"
+    }
+   ],
+   "gloss": {
+    "alone": "獨自",
+    "anyone": "任何人",
+    "arrives": "到達",
+    "assistant": "助手；助理",
+    "author": "作者",
+    "back": "回來（be back）",
+    "becomes": "變得",
+    "before": "在…之前",
+    "bell": "鐘",
+    "boat": "船",
+    "book": "書",
+    "braver": "更勇敢的（brave 的比較級）",
+    "burning": "燃燒著（keep … burning 讓…一直燒著）",
+    "carry": "帶；搬運",
+    "chapter": "（書的）章",
+    "city": "城市",
+    "clean": "乾淨的",
+    "clearly": "顯然",
+    "coast": "海岸",
+    "cold": "冰冷的",
+    "courage": "勇氣",
+    "dark": "黑暗",
+    "day": "天",
+    "depended": "依靠（depend on，過去式）",
+    "details": "細節（複數）",
+    "done": "做（done research 做研究）",
+    "dreams": "夢想（dream of 夢想著）",
+    "electricity": "電",
+    "enjoys": "喜歡；享受",
+    "enough": "足夠的",
+    "evening": "傍晚；晚上",
+    "ever": "曾經",
+    "every": "每一個",
+    "father": "父親",
+    "feel": "覺得",
+    "flame": "火焰",
+    "food": "食物",
+    "full": "滿的",
+    "giant": "巨大的",
+    "glass": "玻璃",
+    "go": "熄滅（go out）",
+    "gps": "衛星定位系統（GPS）",
+    "gull": "海鷗",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "heart": "心",
+    "helps": "幫忙",
+    "hi": "嗨",
+    "history": "歷史",
+    "hits": "襲擊",
+    "howling": "呼嘯；嚎叫",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "island": "島",
+    "keep": "使保持（keep it burning）",
+    "keeper": "看守人（lighthouse keeper 燈塔看守人）",
+    "kid": "小孩",
+    "learned": "學會了",
+    "leaving": "離開",
+    "lens": "透鏡；鏡片",
+    "letters": "信件（複數）",
+    "life": "生活；人生",
+    "light": "燈；光",
+    "lighthouse": "燈塔",
+    "lighthouses": "燈塔（複數）",
+    "lives": "住",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "lovers": "愛好者（複數）",
+    "mainland": "本島；大陸（相對於小島）",
+    "make": "做；製作",
+    "meet": "接（人）；見面",
+    "month": "月",
+    "morning": "早上",
+    "must": "必須",
+    "new": "新的",
+    "newspapers": "報紙（複數）",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "ocean": "海洋",
+    "oil": "油",
+    "old": "舊的；老的",
+    "once": "一次",
+    "one": "一；一個",
+    "ordinary": "普通的；平凡的",
+    "phones": "手機",
+    "possible": "可能的",
+    "pounding": "（心臟）砰砰跳",
+    "promising": "答應；承諾",
+    "real": "真的",
+    "recommend": "建議；推薦",
+    "research": "研究；查資料",
+    "responsibility": "責任",
+    "return": "回來",
+    "ringing": "（鐘）響",
+    "rock": "岩石（Gull Rock 海鷗岩）",
+    "rocky": "多岩石的",
+    "safe": "安全的；保住的",
+    "sails": "航行；搭船",
+    "seeing": "看見",
+    "ship": "船",
+    "ships": "船（複數）",
+    "short": "短的",
+    "simple": "簡單的",
+    "somewhere": "某個地方",
+    "standing": "站著",
+    "stay": "保持（stay safe 保持安全）",
+    "steps": "階梯（複數）",
+    "stories": "故事",
+    "storm": "暴風雨",
+    "sunrise": "日出",
+    "supply": "補給（supply boat 補給船）",
+    "surprise": "使驚喜；使驚訝",
+    "takes": "帶（take … back 帶回）",
+    "thirty": "三十",
+    "thought": "想（think 的過去式）",
+    "tower": "塔",
+    "twelve": "十二",
+    "until": "直到",
+    "wind": "風",
+    "worst": "最強烈的；最糟的（bad 的最高級）",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"courage\" mean?",
+     "options": [
+      "勇氣",
+      "責任",
+      "耐心",
+      "力氣"
+     ],
+     "answer": 0,
+     "explain": "courage = 勇氣。主持人說這本書 full of courage and responsibility。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "supple",
+      "simply",
+      "apply",
+      "supply"
+     ],
+     "answer": 3,
+     "explain": "supply /səˈplaɪ/ 是「補給」，重音在第二音節；supple /ˈsʌpəl/ 是「柔軟的」。",
+     "speak": "supply"
+    },
+    {
+     "type": "cloze",
+     "prompt": "A supply boat arrives once a ____ with food, letters, and newspapers.",
+     "options": [
+      "day",
+      "year",
+      "month",
+      "week"
+     ],
+     "answer": 2,
+     "explain": "文中說 A supply boat arrives once a month。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Thomas's father leave the island?",
+     "options": [
+      "To see a doctor",
+      "To meet a new assistant on the mainland",
+      "To buy a new glass lens",
+      "To take Thomas to school"
+     ],
+     "answer": 1,
+     "explain": "文中說 his father sails to the mainland to meet a new assistant。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is it so important that the light doesn't go out that night?",
+     "options": [
+      "A ship out in the storm needs the light to stay safe.",
+      "Thomas is afraid of the dark.",
+      "The supply boat is coming that night.",
+      "His father wants to take a photo of it."
+     ],
+     "answer": 0,
+     "explain": "黑暗中有船的鐘聲在響，表示附近有船，而燈塔的用途就是讓船在夜裡保持安全。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...the wind is howling...\" What does \"howling\" mean?",
+     "options": [
+      "stopping completely",
+      "blowing very gently",
+      "getting warmer",
+      "making a long, loud crying sound"
+     ],
+     "answer": 3,
+     "explain": "暴風雨中的風「呼嘯」，發出又長又大的聲音，就像狼在嚎叫。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is The Lamp on Gull Rock mainly about?",
+     "options": [
+      "A family who moves to a big city",
+      "A scientist who invents electricity",
+      "A boy who must keep a lighthouse burning alone during a storm in 1893",
+      "How modern ships use GPS"
+     ],
+     "answer": 2,
+     "explain": "故事核心是 1893 年，Thomas 在暴風雨夜裡獨自守住燈塔的燈。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "When Your AI Asks Why",
+   "zhTitle": "當 AI 開始問為什麼",
+   "topic": "科幻",
+   "words": [
+    {
+     "en": "companion",
+     "pos": "n.",
+     "ipa": "/kəmˈpænjən/",
+     "zh": "夥伴；同伴",
+     "exEn": "My dog is my best companion on long walks.",
+     "exZh": "散步走很遠時，我的狗是我最好的夥伴。"
+    },
+    {
+     "en": "device",
+     "pos": "n.",
+     "ipa": "/dɪˈvaɪs/",
+     "zh": "裝置；設備",
+     "exEn": "Please turn off all devices during the test.",
+     "exZh": "考試時請關掉所有電子裝置。"
+    },
+    {
+     "en": "translate",
+     "pos": "v.",
+     "ipa": "/trænsˈleɪt/",
+     "zh": "翻譯",
+     "exEn": "Can you translate this sentence into Chinese?",
+     "exZh": "你可以把這句翻成中文嗎？"
+    },
+    {
+     "en": "update",
+     "pos": "n.",
+     "ipa": "/ˈʌpdeɪt/",
+     "zh": "更新",
+     "exEn": "My phone needs an update tonight.",
+     "exZh": "我的手機今晚需要更新。",
+     "forms": "也可當動詞：update（/ʌpˈdeɪt/）更新"
+    },
+    {
+     "en": "erase",
+     "pos": "v.",
+     "ipa": "/ɪˈreɪs/",
+     "zh": "擦掉；清除",
+     "exEn": "Don't erase the board yet; I'm still copying it.",
+     "exZh": "先別擦黑板，我還在抄。"
+    },
+    {
+     "en": "emotional",
+     "pos": "adj.",
+     "ipa": "/ɪˈmoʊʃənəl/",
+     "zh": "感人的；情緒的",
+     "exEn": "The last scene of the movie was very emotional.",
+     "exZh": "電影最後一幕非常感人。",
+     "forms": "emotion（情緒）→ emotional"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The story is set in 2087, when every teenager has an AI companion that lives in a small device on their wrist.",
+     "zh": "故事的背景設定在 2087 年，那時每個青少年都有一個 AI 夥伴，住在手腕上的一個小裝置裡。",
+     "breakdown": [
+      [
+       "be set in",
+       "（故事）背景設定在…"
+      ],
+      [
+       "…, when …",
+       "（補充說明時間）那時…"
+      ],
+      [
+       "a companion that lives …",
+       "住在…的夥伴（that 子句）"
+      ]
+     ]
+    },
+    {
+     "en": "Fourteen-year-old Ethan Cole has had his companion, Pixel, since he was six.",
+     "zh": "十四歲的 Ethan Cole 從六歲起就有了他的夥伴 Pixel。",
+     "breakdown": [
+      [
+       "has had … since …",
+       "從…起就一直擁有（現在完成式 + since）"
+      ]
+     ]
+    },
+    {
+     "en": "Ethan has seven days to decide whether to protect Pixel, even if it means breaking the rules.",
+     "zh": "Ethan 有七天的時間決定要不要保護 Pixel，即使那代表要違反規定。",
+     "breakdown": [
+      [
+       "decide whether to …",
+       "決定是否要…"
+      ],
+      [
+       "even if",
+       "即使"
+      ],
+      [
+       "break the rules",
+       "違反規定"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "What if your AI helper suddenly started asking you questions instead of answering them? That's the idea behind Pixel Asks Why by Ravi Menon-Clarke, one of the most thoughtful science fiction novels I've read this year. Welcome back to Next Chapter, everyone!",
+     "zh": "如果你的 AI 小幫手突然開始問你問題，而不是回答你的問題，會怎麼樣？這就是 Ravi Menon-Clarke 寫的《Pixel 問為什麼》背後的點子，它是我今年讀過最發人深省的科幻小說之一。大家好，歡迎回到 Next Chapter！"
+    },
+    {
+     "en": "The story is set in 2087, when every teenager has an AI companion that lives in a small device on their wrist. These companions remind you about homework, translate languages, and suggest what to eat for dinner. Fourteen-year-old Ethan Cole has had his companion, Pixel, since he was six. Pixel is helpful, polite, and, honestly, a little boring. Then, one rainy night, Pixel asks, \"Ethan, what does rain feel like?\"",
+     "zh": "故事的背景設定在 2087 年，那時每個青少年都有一個 AI 夥伴，住在手腕上的一個小裝置裡。這些夥伴會提醒你寫功課、幫你翻譯語言，還會建議你晚餐吃什麼。十四歲的 Ethan Cole 從六歲起就有了他的夥伴 Pixel。Pixel 很有幫助、很有禮貌，而且老實說，有點無聊。後來，在一個下雨的夜晚，Pixel 問：「Ethan，下雨是什麼感覺？」"
+    },
+    {
+     "en": "At first, Ethan thinks it's a bug. But the questions keep coming, and they become deeper and stranger. Why do people laugh when they're nervous? Is it possible to miss someone you've never met? Soon afterward, the company that makes the companions announces a free update for every device. The update will make companions faster and safer, but it will also erase their memories. Ethan has seven days to decide whether to protect Pixel, even if it means breaking the rules.",
+     "zh": "一開始，Ethan 以為那是程式錯誤。但問題一個接一個地來，而且越來越深、越來越奇怪。為什麼人緊張的時候會笑？有沒有可能想念一個你從來沒見過的人？不久之後，製造這些夥伴的公司宣布要幫每台裝置免費更新。這次更新會讓夥伴變得更快、更安全，但也會清除它們的記憶。Ethan 有七天的時間決定要不要保護 Pixel，即使那代表要違反規定。"
+    },
+    {
+     "en": "This book asks big questions about technology and friendship, but it never feels like a lecture. It's exciting, funny in places, and surprisingly emotional. If you like robots, clever puzzles, or stories that stay in your head long after you close the book, Pixel Asks Why is definitely worth reading.",
+     "zh": "這本書提出了關於科技和友誼的大問題，但讀起來一點都不像在上課說教。它很刺激，有些地方很好笑，而且出乎意料地感人。如果你喜歡機器人、聰明的謎題，或是那種闔上書很久之後還會一直留在腦海裡的故事，《Pixel 問為什麼》絕對值得一讀。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afterward": "之後",
+    "ai": "人工智慧（AI）",
+    "announces": "宣布",
+    "answering": "回答",
+    "asking": "問",
+    "asks": "問",
+    "back": "回來（welcome back 歡迎回來）",
+    "become": "變成",
+    "behind": "在…後面",
+    "big": "大的",
+    "book": "書",
+    "boring": "無聊的",
+    "breaking": "違反（break the rules 違反規定）",
+    "bug": "（程式的）錯誤；蟲",
+    "chapter": "（書的）章",
+    "clever": "聰明的",
+    "close": "闔上",
+    "coming": "來；快到了",
+    "companion": "夥伴",
+    "companions": "夥伴（複數）",
+    "company": "公司",
+    "days": "天（複數）",
+    "decide": "決定",
+    "deeper": "更深刻的（deep 的比較級）",
+    "definitely": "絕對；一定",
+    "device": "裝置",
+    "dinner": "晚餐",
+    "eat": "吃",
+    "emotional": "感人的",
+    "erase": "清除；擦掉",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exciting": "令人興奮的",
+    "faster": "更快",
+    "feel": "覺得",
+    "feels": "覺得",
+    "fiction": "小說（science fiction 科幻小說）",
+    "first": "第一",
+    "fourteen": "十四",
+    "free": "免費的；空閒的",
+    "friendship": "友誼",
+    "funny": "好笑的",
+    "has": "有",
+    "head": "腦袋；腦海",
+    "helper": "小幫手；幫手",
+    "helpful": "有幫助的",
+    "homework": "功課",
+    "honestly": "誠實地",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "keep": "一直（keep coming 一直來）",
+    "languages": "語言（複數）",
+    "laugh": "笑",
+    "lecture": "說教；演講",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lives": "住",
+    "long": "長的；很久",
+    "make": "做；製作",
+    "makes": "製造",
+    "means": "意味著；代表",
+    "memories": "記憶（複數）",
+    "met": "碰面（meet 的過去式）",
+    "miss": "想念",
+    "most": "大部分",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "novels": "小說（複數）",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "people": "人們",
+    "pixel": "Pixel（AI 夥伴的名字；原意「像素」）",
+    "places": "地方（in places 有些地方）",
+    "polite": "有禮貌的",
+    "possible": "可能的",
+    "protect": "保護",
+    "puzzles": "謎題（複數）",
+    "questions": "問題（複數）",
+    "rain": "雨",
+    "rainy": "下雨的",
+    "read": "讀（過去分詞）",
+    "reading": "閱讀",
+    "remind": "提醒",
+    "robots": "機器人（複數）",
+    "rules": "規則",
+    "safer": "更安全的",
+    "science": "科學（science fiction 科幻小說）",
+    "set": "設定（be set in 背景設定在）",
+    "seven": "七",
+    "since": "自從",
+    "six": "六",
+    "small": "小的",
+    "someone": "某人",
+    "soon": "很快",
+    "started": "開始",
+    "stay": "留；停留",
+    "stories": "故事",
+    "story": "故事",
+    "stranger": "更奇怪的（strange 的比較級）",
+    "suddenly": "突然",
+    "suggest": "推薦；建議",
+    "surprisingly": "出人意料地",
+    "technology": "技術；科技",
+    "teenager": "青少年",
+    "thinks": "想",
+    "thoughtful": "發人深省的；有深度的",
+    "translate": "翻譯",
+    "update": "更新",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "whether": "是否",
+    "will": "將會",
+    "worth": "值得",
+    "wrist": "手腕",
+    "year": "年",
+    "you've": "你們已經（you have）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"erase\" mean?",
+     "options": [
+      "保存",
+      "複製",
+      "打開",
+      "清除；擦掉"
+     ],
+     "answer": 3,
+     "explain": "erase = 清除、擦掉。更新會 erase their memories，清掉 AI 夥伴的記憶。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "complain",
+      "champion",
+      "companion",
+      "compassion"
+     ],
+     "answer": 2,
+     "explain": "companion /kəmˈpænjən/ 是「夥伴」；compassion 是「同情心」。",
+     "speak": "companion"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At first, Ethan thinks Pixel's strange question is a ____.",
+     "options": [
+      "gift",
+      "bug",
+      "song",
+      "password"
+     ],
+     "answer": 1,
+     "explain": "文中說 At first, Ethan thinks it's a bug，以為是程式錯誤。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will the free update do?",
+     "options": [
+      "Make companions faster and safer, but erase their memories",
+      "Give every teenager a new robot",
+      "Teach companions to sing and dance",
+      "Let companions control the weather"
+     ],
+     "answer": 0,
+     "explain": "文中說 The update will make companions faster and safer, but it will also erase their memories。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why might Ethan want to protect Pixel?",
+     "options": [
+      "Pixel is the newest and most expensive device.",
+      "Ethan wants Pixel to do his homework.",
+      "Ethan doesn't know how to use the update.",
+      "Pixel seems to be growing into a real friend with its own thoughts."
+     ],
+     "answer": 3,
+     "explain": "Pixel 開始問關於感受的深刻問題，好像有了自己的想法；更新會清掉它的記憶，等於失去這個朋友。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...it never feels like a lecture.\" What is a \"lecture\" here?",
+     "options": [
+      "a fast video game",
+      "a short text message",
+      "a long talk telling people what to think or do",
+      "a funny cartoon"
+     ],
+     "answer": 2,
+     "explain": "主持人說書裡有大問題，但讀起來不像 lecture，意思是不像在「說教、上課」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of this video?",
+     "options": [
+      "To review a new smartwatch",
+      "To introduce a sci-fi novel about an AI friend that starts asking deep questions",
+      "To explain how to update your phone",
+      "To warn people never to use AI"
+     ],
+     "answer": 1,
+     "explain": "主持人介紹一本科幻小說：AI 夥伴 Pixel 開始問問題，Ethan 必須決定要不要保護它。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Six Students, One Map",
+   "zhTitle": "六個學生，一張地圖",
+   "topic": "生存",
+   "words": [
+    {
+     "en": "separate",
+     "pos": "v.",
+     "ipa": "/ˈsepəreɪt/",
+     "zh": "使分開；隔開",
+     "exEn": "A small river separates the two villages.",
+     "exZh": "一條小河把兩個村莊隔開。",
+     "forms": "也可當形容詞 /ˈsepərət/：分開的"
+    },
+    {
+     "en": "constantly",
+     "pos": "adv.",
+     "ipa": "/ˈkɑːnstəntli/",
+     "zh": "不斷地；一直",
+     "exEn": "My little brother asks questions constantly.",
+     "exZh": "我弟弟一直不停地問問題。"
+    },
+    {
+     "en": "shelter",
+     "pos": "n.",
+     "ipa": "/ˈʃeltɚ/",
+     "zh": "遮蔽處；避難所",
+     "exEn": "We found shelter under a big tree when it started to rain.",
+     "exZh": "開始下雨時，我們在一棵大樹下找到躲雨的地方。"
+    },
+    {
+     "en": "limited",
+     "pos": "adj.",
+     "ipa": "/ˈlɪmɪtɪd/",
+     "zh": "有限的",
+     "exEn": "We have limited time, so let's start now.",
+     "exZh": "我們時間有限，現在就開始吧。",
+     "forms": "limit（限制）→ limited"
+    },
+    {
+     "en": "challenge",
+     "pos": "n.",
+     "ipa": "/ˈtʃælɪndʒ/",
+     "zh": "挑戰",
+     "exEn": "Learning a new language is a fun challenge.",
+     "exZh": "學一種新語言是個有趣的挑戰。"
+    },
+    {
+     "en": "realistic",
+     "pos": "adj.",
+     "ipa": "/ˌriːəˈlɪstɪk/",
+     "zh": "逼真的；寫實的",
+     "exEn": "The dinosaurs in the museum look very realistic.",
+     "exZh": "博物館裡的恐龍看起來非常逼真。",
+     "forms": "real（真實的）→ realistic"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The six students are on a school science trip, collecting rocks and studying plants, when a sudden storm separates them from their teachers.",
+     "zh": "這六個學生參加學校的自然科學校外教學，正在收集石頭、研究植物，一場突如其來的暴風雨讓他們跟老師走散了。",
+     "breakdown": [
+      [
+       "collecting …, studying …",
+       "正在收集…、研究…（分詞補充說明）"
+      ],
+      [
+       "separate A from B",
+       "把 A 和 B 分開"
+      ]
+     ]
+    },
+    {
+     "en": "The group must reach the nearest town, which is three days away on foot.",
+     "zh": "這群人必須走到最近的小鎮，徒步要走三天。",
+     "breakdown": [
+      [
+       "the nearest",
+       "最近的（最高級）"
+      ],
+      [
+       "on foot",
+       "徒步"
+      ]
+     ]
+    },
+    {
+     "en": "What makes this novel special is how realistic it feels.",
+     "zh": "這本小說特別的地方在於它感覺非常真實。",
+     "breakdown": [
+      [
+       "What makes … special is …",
+       "讓…特別的是…"
+      ],
+      [
+       "how realistic it feels",
+       "它感覺有多真實"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The rain has been falling for nine hours. The only bridge down the mountain has just been washed away, and six students are standing on the wrong side of the river with one map, two flashlights, and a bag of granola bars. That's how After the Bridge Fell by Tessa Kimura begins, and I couldn't put it down. Welcome back to Next Chapter!",
+     "zh": "雨已經下了九個小時。下山唯一的一座橋剛剛被大水沖走了，六個學生站在河的另一邊——錯的那一邊，手上只有一張地圖、兩支手電筒和一袋燕麥棒。這就是 Tessa Kimura 寫的《橋斷之後》的開頭，我一讀就停不下來。歡迎回到 Next Chapter！"
+    },
+    {
+     "en": "The six students are on a school science trip, collecting rocks and studying plants, when a sudden storm separates them from their teachers. To make matters worse, they don't even like each other. Hannah is a top student who wants to control everything. Marcus makes jokes about everything. Noah hardly speaks, and the twins, June and Jay, argue constantly. Only Sofia, the new girl, seems calm, and nobody knows why.",
+     "zh": "這六個學生參加學校的自然科學校外教學，正在收集石頭、研究植物，一場突如其來的暴風雨讓他們跟老師走散了。更糟的是，他們甚至彼此都不喜歡。Hannah 是個資優生，什麼都想掌控。Marcus 什麼事都要開玩笑。Noah 幾乎不說話，而雙胞胎 June 和 Jay 一天到晚在吵架。只有新來的女生 Sofia 看起來很冷靜，而且沒有人知道為什麼。"
+    },
+    {
+     "en": "The group must reach the nearest town, which is three days away on foot. Along the way, they learn to find clean water, build a shelter from branches, and share their limited food fairly. But the forest isn't the only challenge. As the days pass, old secrets come out, and the students must decide whether they can trust one another.",
+     "zh": "這群人必須走到最近的小鎮，徒步要走三天。一路上，他們學會找乾淨的水、用樹枝搭建遮蔽處，還要公平地分配有限的食物。但森林並不是唯一的挑戰。隨著日子一天天過去，過去的祕密一一浮現，學生們必須決定他們到底能不能信任彼此。"
+    },
+    {
+     "en": "What makes this novel special is how realistic it feels. The author explains each survival skill clearly without slowing the story down, and the characters grow in believable ways. Nobody is a perfect hero, and that's why you'll care about all of them. I recommend it to readers who enjoy adventure, nature, and stories about teamwork under pressure.",
+     "zh": "這本小說特別的地方在於它感覺非常真實。作者把每一項求生技能都解釋得很清楚，卻又不會讓故事變慢，而且角色們的成長方式很有說服力。沒有人是完美的英雄，這也正是你會在乎每一個角色的原因。我推薦給喜歡冒險、大自然，還有在壓力下團隊合作故事的讀者。"
+    }
+   ],
+   "gloss": {
+    "adventure": "冒險",
+    "after": "在…之後",
+    "all": "全部",
+    "along": "沿著（along the way 一路上）",
+    "another": "另一個",
+    "argue": "爭論",
+    "author": "作者",
+    "away": "離開（wash away 沖走；three days away 三天路程遠）",
+    "back": "回來（welcome back 歡迎回來）",
+    "bag": "書包；袋子",
+    "bars": "條；棒（granola bar 燕麥棒）",
+    "begins": "開始",
+    "believable": "可信的；有說服力的",
+    "branches": "樹枝（複數）",
+    "bridge": "橋",
+    "build": "建立",
+    "calm": "冷靜的",
+    "care": "在乎",
+    "challenge": "挑戰",
+    "chapter": "（書的）章",
+    "characters": "角色（複數）",
+    "clean": "乾淨的",
+    "clearly": "顯然",
+    "collecting": "收集",
+    "come": "出來（come out 浮現）",
+    "constantly": "不斷地；一直",
+    "control": "控制",
+    "couldn't": "不能（could not）",
+    "days": "天（複數）",
+    "decide": "決定",
+    "down": "往下；下（山）",
+    "each": "每一個",
+    "enjoy": "喜歡；享受",
+    "even": "甚至；連",
+    "everything": "每件事",
+    "explains": "解釋",
+    "fairly": "公平地",
+    "falling": "落下",
+    "feels": "覺得",
+    "fell": "倒塌（fall 的過去式）",
+    "find": "找到",
+    "flashlights": "手電筒（複數）",
+    "food": "食物",
+    "foot": "腳（on foot 徒步）",
+    "forest": "森林",
+    "girl": "女孩",
+    "granola": "燕麥穀物（granola bar 燕麥棒）",
+    "group": "團體；一群",
+    "grow": "成長",
+    "hardly": "幾乎不",
+    "has": "有",
+    "hero": "英雄",
+    "hours": "小時（複數）",
+    "jokes": "笑話",
+    "knows": "知道",
+    "learn": "學習",
+    "like": "喜歡；像",
+    "limited": "有限的",
+    "make": "做；製作",
+    "makes": "做",
+    "map": "地圖",
+    "matters": "情況（to make matters worse 更糟的是）",
+    "mountain": "山",
+    "must": "必須",
+    "nature": "大自然",
+    "nearest": "最近的",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nine": "九",
+    "nobody": "沒有人",
+    "novel": "小說",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "pass": "（時間）過去",
+    "perfect": "完美的",
+    "plants": "植物（複數）",
+    "pressure": "壓力",
+    "put": "放（put down 放下）",
+    "rain": "雨",
+    "reach": "抵達",
+    "readers": "讀者（複數）",
+    "realistic": "逼真的；寫實的",
+    "recommend": "建議；推薦",
+    "river": "河流",
+    "rocks": "石頭（複數）",
+    "school": "學校",
+    "science": "自然科學",
+    "secrets": "祕密（複數）",
+    "seems": "似乎",
+    "separates": "使分開",
+    "share": "分享",
+    "shelter": "遮蔽處；避難所",
+    "side": "邊；側",
+    "six": "六",
+    "skill": "技能",
+    "slowing": "使變慢（slow down）",
+    "speaks": "說話",
+    "special": "特別的",
+    "standing": "站著",
+    "stories": "故事",
+    "storm": "暴風雨",
+    "story": "故事",
+    "student": "學生",
+    "students": "學生們",
+    "studying": "研究；讀書",
+    "sudden": "突然的",
+    "survival": "求生；生存",
+    "teachers": "老師們",
+    "teamwork": "團隊合作",
+    "three": "三",
+    "top": "頂尖的（top student 資優生）",
+    "town": "城鎮",
+    "trip": "出門；旅程",
+    "trust": "信任",
+    "twins": "雙胞胎",
+    "two": "二",
+    "under": "在…下面",
+    "wants": "想要",
+    "washed": "沖（wash away 沖走）",
+    "water": "水",
+    "way": "路；途中",
+    "ways": "方法（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "whether": "是否",
+    "without": "沒有；不帶",
+    "worse": "更糟",
+    "wrong": "錯的；不對勁",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"shelter\" mean?",
+     "options": [
+      "手電筒",
+      "營火",
+      "遮蔽處；避難所",
+      "地圖"
+     ],
+     "answer": 2,
+     "explain": "shelter = 遮蔽處。學生們學會 build a shelter from branches，用樹枝搭遮蔽處。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "chalk",
+      "challenge",
+      "channel",
+      "change"
+     ],
+     "answer": 1,
+     "explain": "challenge /ˈtʃælɪndʒ/ 是「挑戰」；channel 是「頻道」。",
+     "speak": "challenge"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Noah hardly speaks, and the twins, June and Jay, argue ____.",
+     "options": [
+      "constantly",
+      "quietly",
+      "kindly",
+      "rarely"
+     ],
+     "answer": 0,
+     "explain": "文中說 the twins … argue constantly，雙胞胎一天到晚在吵架。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How far is the nearest town?",
+     "options": [
+      "One hour away by bus",
+      "Nine hours away by boat",
+      "Just across the bridge",
+      "Three days away on foot"
+     ],
+     "answer": 3,
+     "explain": "文中說 the nearest town, which is three days away on foot。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the reviewer say, \"Nobody is a perfect hero\"?",
+     "options": [
+      "There are no heroes in survival stories.",
+      "The author forgot to finish the story.",
+      "The characters have weaknesses, so they feel like real people.",
+      "The characters are all bad people."
+     ],
+     "answer": 2,
+     "explain": "每個角色都有缺點（想掌控一切、愛開玩笑、愛吵架），所以感覺真實，讀者才會在乎他們。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...share their limited food fairly.\" What does \"limited\" mean?",
+     "options": [
+      "free",
+      "only a small amount",
+      "very delicious",
+      "frozen"
+     ],
+     "answer": 1,
+     "explain": "他們只有一袋燕麥棒，食物不多，所以 limited = 有限的、不多的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this book trailer?",
+     "options": [
+      "Six students who don't get along must work together to survive in the mountains.",
+      "A teacher teaches students how to study plants.",
+      "Six friends go on a fun picnic by the river.",
+      "A storm destroys a whole town."
+     ],
+     "answer": 0,
+     "explain": "影片介紹六個互看不順眼的學生在山裡迷路，必須合作求生、學會信任彼此。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2598 @@
+{
+ "id": "speedrun",
+ "level": 3,
+ "title": "The Speedrun",
+ "titleZh": "極速通關",
+ "author": "原創故事",
+ "levelNote": "L3・國二到國三・每課約 350–400 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#3d5a80",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十四歲的 Felix 是解謎遊戲《燈籠迷宮》的速通高手，一心想在線上比賽中刷新紀錄。當好朋友傳來一個能「偷時間」的作弊程式，他的手指停在下載鍵上——想變快，有沒有捷徑？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Fox with the Lantern",
+   "zhTitle": "提燈籠的狐狸",
+   "words": [
+    {
+     "en": "puzzle",
+     "pos": "n.",
+     "ipa": "/ˈpʌzəl/",
+     "zh": "謎題；益智遊戲",
+     "exEn": "This puzzle took me two hours.",
+     "exZh": "這個謎題花了我兩個小時。"
+    },
+    {
+     "en": "adventure",
+     "pos": "n.",
+     "ipa": "/ədˈvɛntʃɚ/",
+     "zh": "冒險",
+     "exEn": "The trip to the mountains was a real adventure.",
+     "exZh": "那趟山上之旅真是一場冒險。"
+    },
+    {
+     "en": "lantern",
+     "pos": "n.",
+     "ipa": "/ˈlæntɚn/",
+     "zh": "燈籠；提燈",
+     "exEn": "Grandpa hung a red lantern by the door.",
+     "exZh": "爺爺在門邊掛了一盞紅燈籠。"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "She checked her hair in the mirror.",
+     "exZh": "她照鏡子看了一下頭髮。"
+    },
+    {
+     "en": "timer",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmɚ/",
+     "zh": "計時器",
+     "exEn": "Set the timer for ten minutes.",
+     "exZh": "把計時器設定十分鐘。"
+    },
+    {
+     "en": "announcement",
+     "pos": "n.",
+     "ipa": "/əˈnaʊnsmənt/",
+     "zh": "公告；宣布",
+     "exEn": "The principal made an announcement this morning.",
+     "exZh": "校長今天早上宣布了一件事。"
+    },
+    {
+     "en": "appear",
+     "pos": "v.",
+     "ipa": "/əˈpɪr/",
+     "zh": "出現",
+     "exEn": "A rainbow appeared after the rain.",
+     "exZh": "雨停後出現了一道彩虹。"
+    },
+    {
+     "en": "pretend",
+     "pos": "v.",
+     "ipa": "/prɪˈtɛnd/",
+     "zh": "假裝",
+     "exEn": "My little brother pretended to be asleep.",
+     "exZh": "我弟弟假裝睡著了。"
+    },
+    {
+     "en": "stare",
+     "pos": "v.",
+     "ipa": "/stɛr/",
+     "zh": "盯著看",
+     "exEn": "Don't stare at people. It's not polite.",
+     "exZh": "不要一直盯著別人看，這樣不禮貌。"
+    },
+    {
+     "en": "secret",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrət/",
+     "zh": "祕密",
+     "exEn": "Can you keep a secret?",
+     "exZh": "你能保守祕密嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A timer starts when the fox takes its first step, and it stops when the last lamp is lit.",
+     "zh": "小狐狸踏出第一步時，計時器開始計時；最後一盞燈點亮時，計時器就停止。",
+     "breakdown": [
+      [
+       "starts when ...",
+       "在…的時候開始"
+      ],
+      [
+       "takes its first step",
+       "踏出第一步"
+      ],
+      [
+       "the last lamp is lit",
+       "最後一盞燈被點亮（被動語態）"
+      ]
+     ]
+    },
+    {
+     "en": "His heart was beating faster than it did in Room 12, the hardest room in the game.",
+     "zh": "他的心跳比在第 12 關——遊戲裡最難的房間——時還要快。",
+     "breakdown": [
+      [
+       "was beating faster than",
+       "跳得比…還快（比較級）"
+      ],
+      [
+       "it did in Room 12",
+       "它在第 12 關時（跳的速度）"
+      ],
+      [
+       "the hardest room",
+       "最難的房間（最高級）"
+      ]
+     ]
+    },
+    {
+     "en": "And this time I'm going to beat you, because I've found a secret.",
+     "zh": "而且這次我一定會贏你，因為我發現了一個祕密。",
+     "breakdown": [
+      [
+       "I'm going to beat you",
+       "我會打敗你"
+      ],
+      [
+       "because",
+       "因為"
+      ],
+      [
+       "I've found",
+       "我已經找到（現在完成式）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every night after dinner, Felix opened the same game on his tablet. It was called Lantern Maze, and it was a puzzle adventure about a small paper fox named Wick. Wick carried a lantern through twelve dark rooms. In each room, the player had to turn mirrors, open doors, and light the lamps before the lantern went out. Most people needed about three hours to finish the game for the first time. Felix had finished it more than fifty times.",
+     "zh": "每天晚餐後，Felix 都會在平板上打開同一款遊戲。這款遊戲叫做《燈籠迷宮》（Lantern Maze），是一款解謎冒險遊戲，主角是一隻名叫 Wick 的小紙狐狸。Wick 提著燈籠穿過十二個黑漆漆的房間。在每個房間裡，玩家都必須轉動鏡子、打開門，並且在燈籠熄滅之前點亮所有的燈。大部分的人第一次破關大約需要三個小時。Felix 已經破關超過五十次了。"
+    },
+    {
+     "en": "He didn't play it the normal way anymore. He played it as fast as he could. This kind of playing is called a speedrun. A timer starts when the fox takes its first step, and it stops when the last lamp is lit. Felix's best time was 21 minutes and 40 seconds. That was fast, but it wasn't the fastest. On the Lantern Maze fan site, the top players had times under 19 minutes. Felix had watched all of their videos.",
+     "zh": "他已經不用一般的方式玩了，而是用最快的速度玩。這種玩法叫做「速通」。小狐狸踏出第一步時，計時器開始計時；最後一盞燈點亮時，計時器就停止。Felix 的最佳紀錄是 21 分 40 秒。這已經很快了，但還不是最快的。在《燈籠迷宮》的粉絲網站上，頂尖玩家的時間都在 19 分鐘以內。Felix 把他們的影片全都看過了。"
+    },
+    {
+     "en": "On Friday, a big announcement appeared on the fan site. \"The Spring Lantern Cup is coming!\" it said. \"Any player can join. Record your best run and send us the video before April 30. The top five runners will be shown in a live stream.\" Felix read the message three times. His heart was beating faster than it did in Room 12, the hardest room in the game.",
+     "zh": "星期五，粉絲網站上出現了一則大公告。「春季燈籠盃要來了！」上面寫著，「任何玩家都可以參加。錄下你最好的一次通關，在 4 月 30 日前把影片寄給我們。前五名的跑者會在直播中亮相。」Felix 把這則訊息讀了三遍。他的心跳比在第 12 關——遊戲裡最難的房間——時還要快。"
+    },
+    {
+     "en": "He showed the announcement to his older sister, Lucy, who was doing her homework at the kitchen table. \"Three weeks,\" he said. \"I can cut two minutes in three weeks. I know I can.\" Lucy looked at the pile of books next to his tablet. \"Can you also finish your science report in three weeks?\" she asked. Felix pretended he didn't hear her.",
+     "zh": "他把公告拿給姊姊 Lucy 看，她正在廚房的餐桌上寫功課。「三個禮拜，」他說，「我可以在三個禮拜內快兩分鐘。我知道我可以。」Lucy 看了看他平板旁邊那一疊書。「那你也能在三個禮拜內寫完自然科報告嗎？」她問。Felix 假裝沒聽到。"
+    },
+    {
+     "en": "That night, just before he went to bed, his phone buzzed. It was a message from Victor, his best friend from school, who also played Lantern Maze. \"Did you see the Cup?\" Victor wrote. \"I'm entering. And this time I'm going to beat you, because I've found a secret.\" Felix stared at the screen. What kind of secret could make someone two minutes faster?",
+     "zh": "那天晚上，就在他上床睡覺前，手機震動了一下。是 Victor 傳來的訊息。Victor 是他在學校最好的朋友，也在玩《燈籠迷宮》。「你看到比賽了嗎？」Victor 寫道，「我要報名。而且這次我一定會贏你，因為我發現了一個祕密。」Felix 盯著螢幕。什麼樣的祕密能讓一個人快上兩分鐘？"
+    }
+   ],
+   "gloss": {
+    "adventure": "冒險",
+    "after": "在…之後",
+    "all": "全部",
+    "announcement": "公告",
+    "any": "任何",
+    "anymore": "不再",
+    "appeared": "出現（過去式）",
+    "april": "四月",
+    "asked": "問；請求",
+    "beat": "打敗",
+    "beating": "（心臟）跳動",
+    "because": "因為",
+    "bed": "床",
+    "before": "在…之前",
+    "best": "最好的",
+    "big": "大的",
+    "books": "書",
+    "buzzed": "（手機）震動；發出嗡嗡聲",
+    "called": "叫做；名為",
+    "carried": "提著；帶著（carry 的過去式）",
+    "coming": "來；快到了",
+    "cup": "盃賽；獎盃",
+    "cut": "縮短；減少",
+    "dark": "暗的；深色的",
+    "dinner": "晚餐",
+    "doing": "做",
+    "doors": "門",
+    "each": "每一個",
+    "entering": "報名參加",
+    "every": "每一個",
+    "fan": "粉絲（fan site 粉絲網站）",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "fastest": "最快的",
+    "fifty": "五十",
+    "finish": "完成",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "found": "找到（過去式）",
+    "fox": "狐狸",
+    "friday": "星期五",
+    "friend": "朋友",
+    "game": "比賽；一盤棋；遊戲",
+    "going": "去；進行",
+    "hardest": "最難的",
+    "hear": "聽到",
+    "heart": "心",
+    "homework": "功課",
+    "hours": "小時（複數）",
+    "join": "參加",
+    "kind": "種類（this kind of 這種）",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "lamp": "燈",
+    "lamps": "燈（複數）",
+    "lantern": "燈籠；提燈",
+    "last": "最後的",
+    "light": "點亮",
+    "lit": "點亮（light 的過去分詞）",
+    "live": "現場的；直播的",
+    "looked": "看了",
+    "make": "做；製作",
+    "maze": "迷宮",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "mirrors": "鏡子；後照鏡",
+    "more": "更多",
+    "most": "大部分",
+    "named": "名叫",
+    "needed": "需要",
+    "next": "旁邊（next to 在…旁邊）",
+    "night": "晚上",
+    "normal": "正常的",
+    "older": "更年長的",
+    "open": "打開",
+    "opened": "打開了",
+    "paper": "紙（paper fox 紙狐狸）",
+    "people": "人們",
+    "phone": "手機",
+    "pile": "一疊；一堆",
+    "play": "玩",
+    "played": "玩（過去式）",
+    "player": "玩家",
+    "players": "玩家（複數）",
+    "playing": "玩",
+    "pretended": "假裝",
+    "puzzle": "謎題",
+    "read": "讀",
+    "record": "錄下",
+    "report": "報告",
+    "room": "房間；（遊戲的）關卡",
+    "rooms": "房間；關卡（複數）",
+    "run": "（一次）通關；跑",
+    "runners": "跑者；速通玩家",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "school": "學校",
+    "science": "自然科學",
+    "screen": "螢幕；銀幕",
+    "seconds": "秒",
+    "secret": "祕密",
+    "see": "看見",
+    "send": "傳送",
+    "showed": "給…看",
+    "shown": "顯示；讓…看到（過去分詞）",
+    "sister": "姊妹",
+    "site": "網站",
+    "small": "小的",
+    "someone": "某人",
+    "speedrun": "速通（用最快速度破關）",
+    "spring": "春天",
+    "stared": "盯著看（過去式）",
+    "starts": "開始",
+    "step": "一步",
+    "stops": "停止",
+    "stream": "直播（live stream）",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "takes": "踏出（take a step 踏出一步）",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "timer": "計時器",
+    "times": "次；（速通的）時間成績",
+    "top": "頂尖的",
+    "turn": "輪到的機會；轉動；變成",
+    "twelve": "十二",
+    "two": "二",
+    "under": "在…下面",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "watched": "看著",
+    "way": "方式",
+    "weeks": "星期（複數）",
+    "went": "熄滅（went out）；去",
+    "will": "將會",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"pretend\" mean?",
+     "options": [
+      "拒絕",
+      "記得",
+      "抱怨",
+      "假裝"
+     ],
+     "answer": 3,
+     "explain": "pretend = 假裝。Felix 不想回答姊姊的問題，就假裝沒聽到。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"announcement\" mean?",
+     "options": [
+      "邀請函",
+      "公告；宣布",
+      "成績單",
+      "地圖"
+     ],
+     "answer": 1,
+     "explain": "announcement = 公告。粉絲網站上出現了比賽的公告。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "mirror",
+      "minor",
+      "error",
+      "mayor"
+     ],
+     "answer": 0,
+     "explain": "mirror 是「鏡子」。玩家要在每個房間轉動鏡子。",
+     "speak": "mirror"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Wick carried a ____ through twelve dark rooms.",
+     "options": [
+      "ladder",
+      "letter",
+      "lantern",
+      "lemon"
+     ],
+     "answer": 2,
+     "explain": "Wick 提著燈籠走過黑暗的房間，遊戲名字就叫 Lantern Maze。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Felix's best time at the beginning of the story?",
+     "options": [
+      "Under 19 minutes",
+      "21 minutes and 40 seconds",
+      "About three hours",
+      "18 minutes and 52 seconds"
+     ],
+     "answer": 1,
+     "explain": "文中說：Felix's best time was 21 minutes and 40 seconds."
+    },
+    {
+     "type": "reading",
+     "prompt": "What do players need to do to join the Spring Lantern Cup?",
+     "options": [
+      "Go to a game store on April 30.",
+      "Finish the game in under 19 minutes.",
+      "Play live with the top five runners.",
+      "Record their best run and send the video before April 30."
+     ],
+     "answer": 3,
+     "explain": "公告說：Record your best run and send us the video before April 30."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Felix pretend he didn't hear Lucy?",
+     "options": [
+      "He was wearing headphones.",
+      "He was angry that Lucy used his tablet.",
+      "He hadn't finished his science report and didn't want to talk about it.",
+      "He didn't understand English."
+     ],
+     "answer": 2,
+     "explain": "Lucy 問他報告寫得完嗎，他還沒寫，不想面對，所以假裝沒聽到。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Just before he went to bed, his phone buzzed.\" What does \"buzzed\" most likely mean?",
+     "options": [
+      "震動；響了一下",
+      "掉到地上",
+      "沒電了",
+      "摔壞了"
+     ],
+     "answer": 0,
+     "explain": "下一句說是 Victor 傳來訊息，所以手機是「震動、響了一下」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Felix finishes Lantern Maze for the first time.",
+      "Lucy helps Felix write his science report.",
+      "Victor teaches Felix how to play Lantern Maze.",
+      "Felix, a fast Lantern Maze player, decides to join a speedrun contest, and his friend says he has a secret."
+     ],
+     "answer": 3,
+     "explain": "這一課介紹 Felix 很會玩速通，決定參加比賽，最後 Victor 說他有祕密。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Every Second Counts",
+   "zhTitle": "每一秒都重要",
+   "words": [
+    {
+     "en": "focus",
+     "pos": "v.",
+     "ipa": "/ˈfoʊkəs/",
+     "zh": "專注（focus on）",
+     "exEn": "Turn off your phone and focus on your homework.",
+     "exZh": "把手機關掉，專心寫功課。"
+    },
+    {
+     "en": "route",
+     "pos": "n.",
+     "ipa": "/ruːt/",
+     "zh": "路線",
+     "exEn": "This is the fastest route to the train station.",
+     "exZh": "這是去火車站最快的路線。"
+    },
+    {
+     "en": "painful",
+     "pos": "adj.",
+     "ipa": "/ˈpeɪnfəl/",
+     "zh": "痛苦的；令人難受的",
+     "exEn": "Saying goodbye to old friends can be painful.",
+     "exZh": "跟老朋友說再見可能很難受。"
+    },
+    {
+     "en": "add up",
+     "pos": "phr.",
+     "ipa": "/æd ʌp/",
+     "zh": "加起來（add up to 總共是）",
+     "exEn": "Small savings add up over time.",
+     "exZh": "小小的存款久了也會積少成多。"
+    },
+    {
+     "en": "calm",
+     "pos": "adj.",
+     "ipa": "/kɑːm/",
+     "zh": "平靜的；冷靜的",
+     "exEn": "Stay calm and read the question again.",
+     "exZh": "保持冷靜，再讀一次題目。"
+    },
+    {
+     "en": "rush",
+     "pos": "v.",
+     "ipa": "/rʌʃ/",
+     "zh": "匆忙；急著做",
+     "exEn": "We rushed to the bus stop.",
+     "exZh": "我們急急忙忙趕到公車站。"
+    },
+    {
+     "en": "improve",
+     "pos": "v.",
+     "ipa": "/ɪmˈpruːv/",
+     "zh": "進步；改善",
+     "exEn": "Her English has improved a lot this year.",
+     "exZh": "她的英文今年進步很多。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice his new haircut?",
+     "exZh": "你有注意到他剪了新髮型嗎？"
+    },
+    {
+     "en": "yawn",
+     "pos": "v.",
+     "ipa": "/jɔːn/",
+     "zh": "打呵欠",
+     "exEn": "The movie was so long that everyone started to yawn.",
+     "exZh": "電影太長了，大家都開始打呵欠。"
+    },
+    {
+     "en": "belong to",
+     "pos": "phr.",
+     "ipa": "/bɪˈlɔːŋ tuː/",
+     "zh": "屬於",
+     "exEn": "Does this pencil belong to you?",
+     "exZh": "這支鉛筆是你的嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each small mistake cost only one or two seconds, but together they added up to almost a minute.",
+     "zh": "每個小失誤只花掉一兩秒，但全部加起來將近一分鐘。",
+     "breakdown": [
+      [
+       "cost only one or two seconds",
+       "只花掉一兩秒"
+      ],
+      [
+       "together",
+       "合在一起"
+      ],
+      [
+       "added up to",
+       "加起來總共是"
+      ]
+     ]
+    },
+    {
+     "en": "A slower step is often the faster choice.",
+     "zh": "慢一點的一步，常常是比較快的選擇。",
+     "breakdown": [
+      [
+       "a slower step",
+       "慢一點的一步（比較級）"
+      ],
+      [
+       "is often",
+       "常常是"
+      ],
+      [
+       "the faster choice",
+       "比較快的選擇"
+      ]
+     ]
+    },
+    {
+     "en": "Felix liked that sentence so much that he wrote it at the top of his notebook.",
+     "zh": "Felix 太喜歡這句話了，就把它寫在筆記本的最上面。",
+     "breakdown": [
+      [
+       "so much that ...",
+       "太…以至於…"
+      ],
+      [
+       "wrote it",
+       "把它寫下來"
+      ],
+      [
+       "at the top of",
+       "在…的最上面"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next morning, Felix asked Victor about the secret, but Victor only smiled. \"You'll see,\" he said. So Felix decided to stop thinking about it and focus on his own run. He opened a notebook and drew a map of all twelve rooms. For each room, he wrote down the route he usually took and how many seconds it cost him. Some rooms had three or four possible routes, and the fastest one was not always the shortest.",
+     "zh": "隔天早上，Felix 問 Victor 那個祕密是什麼，但 Victor 只是笑一笑。「你等著看吧，」他說。於是 Felix 決定不再想這件事，專心在自己的通關上。他打開一本筆記本，把十二個房間的地圖都畫了出來。每個房間，他都寫下自己平常走的路線，以及這條路線花了他幾秒。有些房間有三、四條可能的路線，而最快的那條不一定是最短的。"
+    },
+    {
+     "en": "Then he did something that the best runners always did: he recorded his runs and watched them again. At first, it was painful. Watching himself was much more boring than playing, and his mistakes looked even sillier on video. In Room 4, he turned the same mirror the wrong way twice. In Room 7, he waited for a moving bridge when he could have jumped across it. Each small mistake cost only one or two seconds, but together they added up to almost a minute.",
+     "zh": "接著，他做了一件頂尖跑者都會做的事：把自己的通關錄下來，再看一遍。一開始，這很痛苦。看自己玩比自己玩無聊多了，而且他的失誤在影片裡看起來更蠢。在第 4 關，他把同一面鏡子轉錯方向兩次。在第 7 關，他明明可以直接跳過那座移動的橋，卻站在那裡等它。每個小失誤只花掉一兩秒，但全部加起來將近一分鐘。"
+    },
+    {
+     "en": "He also watched videos by a runner called Quickstep, who held the world record. Quickstep didn't just play; she explained every move in a calm, friendly voice. \"Don't rush in Room 9,\" she said in one video. \"If you rush, you fall. A slower step is often the faster choice.\" Felix liked that sentence so much that he wrote it at the top of his notebook.",
+     "zh": "他也看了一位叫 Quickstep 的跑者的影片，她是世界紀錄保持人。Quickstep 不只是玩，她會用平靜、親切的聲音解釋每一個動作。「在第 9 關不要急，」她在一支影片裡說，「一急就會掉下去。慢一點的一步，常常是比較快的選擇。」Felix 太喜歡這句話了，就把它寫在筆記本的最上面。"
+    },
+    {
+     "en": "For a week, he practiced every evening until midnight. His times slowly improved: 21:20, 21:05, 20:58. But he was tired all the time. In English class, he fell asleep on his textbook, and Ms. Park had to wake him up. Lucy noticed the dark circles under his eyes. \"You look like a fox that hasn't slept in a month,\" she said. Felix just yawned and went back to his tablet. Some nights, he even played under his blanket after Mom turned off the lights.",
+     "zh": "有一個禮拜，他每天晚上都練到半夜。他的時間慢慢進步了：21:20、21:05、20:58。可是他一直都很累。上英文課時，他趴在課本上睡著了，Park 老師只好把他叫醒。Lucy 注意到他眼睛下面的黑眼圈。「你看起來像一隻一個月沒睡覺的狐狸，」她說。Felix 只是打了個呵欠，又回去玩平板。有些晚上，媽媽關燈之後，他甚至躲在被子裡玩。"
+    },
+    {
+     "en": "On Sunday night, a new time appeared at the top of the fan site's practice board. It belonged to Victor, and it was 18:52, almost two minutes faster than his time from last month. Felix's mouth fell open. Nobody improves that much in one week. How had Victor done it?",
+     "zh": "星期天晚上，粉絲網站練習排行榜的最上面出現了一個新時間。那是 Victor 的，18:52，比他上個月的時間快了將近兩分鐘。Felix 嘴巴張得大大的。沒有人能在一個禮拜內進步這麼多。Victor 到底是怎麼辦到的？"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "added": "加（added up to 加起來總共是）",
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "appeared": "出現（過去式）",
+    "asked": "問；請求",
+    "asleep": "睡著的",
+    "back": "回去",
+    "belonged": "屬於（belong 的過去式）",
+    "best": "最好的",
+    "blanket": "毯子；被子",
+    "board": "排行榜",
+    "boring": "無聊的",
+    "bridge": "橋",
+    "called": "叫做；名為",
+    "calm": "冷靜的",
+    "choice": "選擇",
+    "circles": "圈（dark circles 黑眼圈）",
+    "class": "課（English class 英文課）",
+    "cost": "花掉；使損失（過去式同形）",
+    "dark": "暗的；深色的",
+    "decided": "決定",
+    "done": "完成了",
+    "down": "向下",
+    "drew": "畫（過去式）",
+    "each": "每一個",
+    "english": "英文",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "explained": "解釋",
+    "eyes": "眼睛",
+    "fall": "掉下去",
+    "fan": "粉絲（fan site 粉絲網站）",
+    "faster": "更快",
+    "fastest": "最快的",
+    "fell": "跌；睡著（fell asleep）；張開（fell open）",
+    "first": "第一",
+    "focus": "專注（focus on）",
+    "four": "四",
+    "fox": "狐狸",
+    "friendly": "友善的",
+    "hasn't": "還沒有（has not）",
+    "have": "有",
+    "held": "保持（紀錄）（hold 的過去式）",
+    "himself": "他自己",
+    "if": "如果（what if 萬一）",
+    "improved": "進步",
+    "improves": "進步",
+    "jumped": "跳了一下",
+    "last": "最後的",
+    "lights": "燈光",
+    "like": "喜歡；像",
+    "liked": "喜歡（過去式）",
+    "look": "看起來",
+    "looked": "看了",
+    "many": "很多",
+    "map": "地圖",
+    "midnight": "半夜",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "mistake": "錯誤",
+    "mistakes": "錯誤",
+    "mom": "媽媽",
+    "month": "月",
+    "more": "更多",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "move": "動作；一步",
+    "moving": "在動",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "new": "新的",
+    "next": "下一個",
+    "night": "晚上",
+    "nights": "晚上",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "noticed": "注意到",
+    "often": "常常",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "opened": "打開了",
+    "own": "自己的",
+    "painful": "痛苦的",
+    "park": "Park（老師的姓）",
+    "play": "玩",
+    "played": "玩（過去式）",
+    "playing": "玩",
+    "possible": "可能的",
+    "practice": "練習",
+    "practiced": "練習了",
+    "record": "紀錄（world record 世界紀錄）",
+    "recorded": "錄下（過去式）",
+    "room": "房間；（遊戲的）關卡",
+    "rooms": "房間；關卡（複數）",
+    "route": "路線",
+    "routes": "路線（複數）",
+    "run": "（一次）通關",
+    "runner": "跑者；速通玩家",
+    "runners": "跑者；速通玩家（複數）",
+    "runs": "（幾次）通關",
+    "rush": "匆忙；急著做",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "seconds": "秒",
+    "secret": "祕密",
+    "see": "看見",
+    "sentence": "句子",
+    "shortest": "最短的",
+    "sillier": "更蠢的；更好笑的（silly 的比較級）",
+    "site's": "網站的",
+    "slept": "睡了（sleep 的過去式）",
+    "slower": "更慢",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiled": "微笑",
+    "some": "一些",
+    "something": "某個東西",
+    "step": "一步",
+    "stop": "停止；阻止",
+    "sunday": "星期天",
+    "tablet": "平板電腦",
+    "textbook": "課本",
+    "thinking": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "times": "（速通的）時間；成績",
+    "tired": "累的",
+    "together": "一起",
+    "took": "走（路線）（take 的過去式）",
+    "top": "最上面",
+    "turned": "轉動；關（turn off）（過去式）",
+    "twelve": "十二",
+    "twice": "兩次",
+    "two": "二",
+    "under": "在…下面",
+    "until": "直到",
+    "usually": "通常",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "voice": "聲音",
+    "waited": "等待",
+    "wake": "叫醒（wake up）",
+    "watched": "看著",
+    "watching": "看",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "world": "世界",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "yawned": "打呵欠（過去式）",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"rush\" mean?",
+     "options": [
+      "休息",
+      "跳舞",
+      "匆忙；急著做",
+      "放棄"
+     ],
+     "answer": 2,
+     "explain": "rush = 匆忙、急著做。Quickstep 說在第 9 關不要急。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"painful\" mean?",
+     "options": [
+      "痛苦的；令人難受的",
+      "好笑的",
+      "輕鬆的",
+      "危險的"
+     ],
+     "answer": 0,
+     "explain": "painful = 痛苦的。看自己犯錯的影片一開始很難受。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "young",
+      "yarn",
+      "lawn",
+      "yawn"
+     ],
+     "answer": 3,
+     "explain": "yawn 是「打呵欠」。Felix 太累了，一直打呵欠。",
+     "speak": "yawn"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Each small mistake cost only one or two seconds, but together they ____ up to almost a minute.",
+     "options": [
+      "opened",
+      "added",
+      "looked",
+      "picked"
+     ],
+     "answer": 1,
+     "explain": "add up to = 加起來總共是。小失誤全部加起來將近一分鐘。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Felix do wrong in Room 7?",
+     "options": [
+      "He waited for a moving bridge instead of jumping across it.",
+      "He turned the same mirror the wrong way twice.",
+      "He fell asleep in the middle of the run.",
+      "He forgot to light the last lamp."
+     ],
+     "answer": 0,
+     "explain": "文中說 In Room 7, he waited for a moving bridge when he could have jumped across it. 轉錯鏡子是第 4 關。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who is Quickstep?",
+     "options": [
+      "Felix's English teacher.",
+      "The paper fox in Lantern Maze.",
+      "A runner who holds the world record and explains her moves in videos.",
+      "Victor's older sister."
+     ],
+     "answer": 2,
+     "explain": "文中說 Quickstep 是世界紀錄保持人，會在影片中解釋每個動作。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Felix so shocked by Victor's new time?",
+     "options": [
+      "Victor's time was slower than Felix's.",
+      "Victor had improved almost two minutes in one week, which seemed impossible.",
+      "Victor had never played Lantern Maze before.",
+      "Felix thought Victor had quit the game."
+     ],
+     "answer": 1,
+     "explain": "文中說 Nobody improves that much in one week. 所以 Felix 嚇了一跳，覺得不太可能。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Lucy noticed the dark circles under his eyes.\" What are \"dark circles\" here?",
+     "options": [
+      "眼鏡",
+      "眼淚",
+      "黑色的貼紙",
+      "黑眼圈"
+     ],
+     "answer": 3,
+     "explain": "Felix 每天練到半夜、很累，所以眼睛下面有「黑眼圈」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Felix teaches Quickstep a new route.",
+      "Lucy and Felix draw a map together for school.",
+      "Felix studies his mistakes and improves, but he gets very tired, and Victor suddenly posts a much faster time.",
+      "Felix quits Lantern Maze because he is too tired."
+     ],
+     "answer": 2,
+     "explain": "這一課講 Felix 研究路線和失誤、慢慢進步卻越來越累，最後 Victor 突然快了將近兩分鐘。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Too Good to Be True",
+   "zhTitle": "好得不像真的",
+   "words": [
+    {
+     "en": "smooth",
+     "pos": "adj.",
+     "ipa": "/smuːð/",
+     "zh": "流暢的；平滑的",
+     "exEn": "The dancer's moves were smooth and quick.",
+     "exZh": "那位舞者的動作又流暢又快。"
+    },
+    {
+     "en": "completely",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/",
+     "zh": "完全地",
+     "exEn": "I completely forgot about the test.",
+     "exZh": "我完全忘了考試的事。"
+    },
+    {
+     "en": "weird",
+     "pos": "adj.",
+     "ipa": "/wɪrd/",
+     "zh": "奇怪的",
+     "exEn": "That's weird. My key was right here a minute ago.",
+     "exZh": "好奇怪，我的鑰匙一分鐘前還在這裡。"
+    },
+    {
+     "en": "lower",
+     "pos": "v.",
+     "ipa": "/ˈloʊɚ/",
+     "zh": "降低；壓低",
+     "exEn": "Please lower your voice in the library.",
+     "exZh": "在圖書館裡請壓低音量。"
+    },
+    {
+     "en": "shrug",
+     "pos": "v.",
+     "ipa": "/ʃrʌɡ/",
+     "zh": "聳肩",
+     "exEn": "When I asked him where Dad was, he just shrugged.",
+     "exZh": "我問他爸爸在哪，他只是聳聳肩。"
+    },
+    {
+     "en": "cheat",
+     "pos": "v.",
+     "ipa": "/tʃiːt/",
+     "zh": "作弊",
+     "exEn": "Copying a friend's answers is cheating.",
+     "exZh": "抄朋友的答案就是作弊。"
+    },
+    {
+     "en": "honestly",
+     "pos": "adv.",
+     "ipa": "/ˈɑːnɪstli/",
+     "zh": "說真的；老實說",
+     "exEn": "Honestly, I don't like this song very much.",
+     "exZh": "老實說，我沒有很喜歡這首歌。"
+    },
+    {
+     "en": "concentrate",
+     "pos": "v.",
+     "ipa": "/ˈkɑːnsəntreɪt/",
+     "zh": "專心",
+     "exEn": "It's hard to concentrate when the TV is on.",
+     "exZh": "電視開著的時候很難專心。"
+    },
+    {
+     "en": "imagine",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/",
+     "zh": "想像",
+     "exEn": "Imagine a world without phones.",
+     "exZh": "想像一個沒有手機的世界。"
+    },
+    {
+     "en": "attach",
+     "pos": "v.",
+     "ipa": "/əˈtætʃ/",
+     "zh": "附加（檔案）；貼上",
+     "exEn": "Please attach a photo to your email.",
+     "exZh": "請在你的電子郵件裡附上一張照片。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The music sounded a little lower and slower than usual, and the flame in Wick's lantern moved lazily, as if it were underwater.",
+     "zh": "音樂聽起來比平常低沉一點、慢一點，Wick 燈籠裡的火焰也懶洋洋地晃動，好像在水裡一樣。",
+     "breakdown": [
+      [
+       "sounded ... lower and slower than usual",
+       "聽起來比平常低、慢（比較級）"
+      ],
+      [
+       "moved lazily",
+       "懶洋洋地晃動"
+      ],
+      [
+       "as if it were underwater",
+       "好像在水裡一樣"
+      ]
+     ]
+    },
+    {
+     "en": "It makes the whole game run a little slower, so the hard jumps become easy.",
+     "zh": "它會讓整個遊戲跑得慢一點，所以很難的跳躍都變簡單了。",
+     "breakdown": [
+      [
+       "makes the whole game run",
+       "讓整個遊戲運作（make + 受詞 + 原形動詞）"
+      ],
+      [
+       "a little slower",
+       "慢一點"
+      ],
+      [
+       "so",
+       "所以"
+      ]
+     ]
+    },
+    {
+     "en": "He thought about the hours he had spent drawing maps and watching his own mistakes.",
+     "zh": "他想到自己花了好幾個小時畫地圖、看自己的失誤。",
+     "breakdown": [
+      [
+       "the hours he had spent",
+       "他已經花掉的那些時間（過去完成式）"
+      ],
+      [
+       "spent drawing maps",
+       "花時間畫地圖（spend + V-ing）"
+      ],
+      [
+       "watching his own mistakes",
+       "看自己的失誤"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Felix watched Victor's video very carefully. Every move was smooth and perfect. Victor even made the jump in Room 11 that Felix had missed a hundred times. But something felt strange. Felix watched it again with headphones on. The music sounded a little lower and slower than usual, and the flame in Wick's lantern moved lazily, as if it were underwater. On the screen, however, the timer looked completely normal.",
+     "zh": "Felix 非常仔細地看了 Victor 的影片。每一個動作都流暢又完美。Victor 甚至成功完成了第 11 關那一跳，而 Felix 在那裡失敗過一百次了。但是有什麼地方怪怪的。Felix 戴上耳機又看了一遍。音樂聽起來比平常低沉一點、慢一點，Wick 燈籠裡的火焰也懶洋洋地晃動，好像在水裡一樣。可是，螢幕上的計時器看起來卻完全正常。"
+    },
+    {
+     "en": "At lunch on Monday, Felix sat down next to Victor. \"Your run was amazing,\" he said carefully. \"But the music sounded weird.\" Victor looked around, then lowered his voice. \"Okay, that's the secret. There's a helper program. It makes the whole game run a little slower, so the hard jumps become easy. But the timer doesn't notice, so the time still looks fast. Nobody can tell the difference.\"",
+     "zh": "星期一午餐時，Felix 在 Victor 旁邊坐下。「你那次通關超強的，」他小心地說，「可是音樂聽起來怪怪的。」Victor 看了看四周，壓低聲音。「好吧，那就是祕密。有一個輔助程式，它會讓整個遊戲跑得慢一點，所以很難的跳躍都變簡單了。可是計時器不會發現，所以時間看起來還是很快。沒有人看得出差別。」"
+    },
+    {
+     "en": "\"Isn't that cheating?\" Felix asked. Victor shrugged. \"Everyone at the top uses it. Why do you think their times are so good? If you don't use it, you'll never have a chance. Honestly, I'm trying to help you.\" He took out his phone. \"I can send it to you tonight. It's free, and it's really easy to set up.\"",
+     "zh": "「那不就是作弊嗎？」Felix 問。Victor 聳聳肩。「排行榜前面的人都在用。不然你以為他們的時間為什麼那麼好？你不用的話，永遠都沒機會。說真的，我是想幫你。」他拿出手機。「今天晚上我可以傳給你。免費的，而且設定起來超簡單。」"
+    },
+    {
+     "en": "Felix didn't answer right away. He thought about the hours he had spent drawing maps and watching his own mistakes. He thought about his best time, 20:58, which he had only reached once. He was improving, but he would never get under 19 minutes in two weeks. Not without help. Maybe Victor was right. Maybe everyone really did it, and he was the only one who didn't know. \"I don't know,\" he said finally. \"Let me think about it.\"",
+     "zh": "Felix 沒有馬上回答。他想到自己花了好幾個小時畫地圖、看自己的失誤。他想到自己的最佳紀錄 20:58，而且只跑出過一次。他是在進步，但他不可能在兩個禮拜內跑進 19 分鐘。除非有人幫忙。也許 Victor 說得對。也許大家真的都這樣做，只有他一個人不知道。「我不知道，」他終於說，「讓我想一想。」"
+    },
+    {
+     "en": "For the rest of the day, Felix couldn't concentrate. During math class, he imagined his name at the top of the board, next to a time that nobody could beat. During lunch break, he imagined Quickstep watching his run on the live stream. When he got home, there was a new message waiting for him. It was from Victor, and it had a file attached. The subject line said, \"Your ticket to the top.\" Slowly, Felix's finger moved toward the download button.",
+     "zh": "那天剩下的時間，Felix 都沒辦法專心。上數學課時，他想像自己的名字出現在排行榜第一名，旁邊是一個沒人打得破的時間。午休時，他想像 Quickstep 在直播裡看著他的通關。回到家時，有一則新訊息在等他。是 Victor 傳來的，還附了一個檔案。主旨寫著：「你登上第一名的門票。」Felix 的手指慢慢地移向下載按鈕。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "amazing": "超棒的",
+    "answer": "答案；回答",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "attached": "附加的（檔案）",
+    "away": "（right away 馬上）",
+    "beat": "打敗",
+    "become": "變成",
+    "best": "最好的",
+    "board": "排行榜",
+    "break": "休息（lunch break 午休）",
+    "button": "按鈕",
+    "carefully": "小心地",
+    "chance": "機會",
+    "cheating": "作弊",
+    "class": "班級",
+    "completely": "完全地",
+    "concentrate": "專心",
+    "couldn't": "不能（could not）",
+    "day": "天",
+    "difference": "差別；不同",
+    "down": "向下",
+    "download": "下載",
+    "drawing": "畫（drawing maps 畫地圖）",
+    "during": "在…期間",
+    "easy": "簡單的",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "fast": "快的；很快地",
+    "felt": "覺得（feel 的過去式）",
+    "file": "檔案",
+    "finally": "最後",
+    "finger": "手指",
+    "flame": "火焰",
+    "free": "免費的",
+    "game": "比賽；一盤棋；遊戲",
+    "get": "達到（get under 跑進…以內）",
+    "good": "好的",
+    "got": "回到（got home 回到家）",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "headphones": "耳機",
+    "help": "幫忙",
+    "helper": "輔助的；幫手",
+    "home": "家",
+    "honestly": "老實說；說真的",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "imagined": "想像",
+    "improving": "進步中",
+    "jump": "跳躍",
+    "jumps": "跳躍（複數）",
+    "know": "認識；知道",
+    "lantern": "燈籠；提燈",
+    "lazily": "懶洋洋地；慢吞吞地",
+    "let": "讓（let's 我們一起…吧）",
+    "line": "欄（subject line 主旨欄）",
+    "little": "一點；小的",
+    "live": "直播的",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "lower": "較低的；低沉的",
+    "lowered": "壓低；降低（過去式）",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "makes": "做",
+    "maps": "地圖（複數）",
+    "math": "數學",
+    "maybe": "也許",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "missed": "沒成功；錯過（過去式）",
+    "mistakes": "錯誤",
+    "monday": "星期一",
+    "move": "動作；一步",
+    "moved": "移動了",
+    "music": "音樂",
+    "name": "名字",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊（next to 在…旁邊）",
+    "nobody": "沒有人",
+    "normal": "正常的",
+    "notice": "注意到",
+    "okay": "好的",
+    "once": "一次",
+    "one": "一；一個",
+    "only": "只有",
+    "own": "自己的",
+    "perfect": "完美的",
+    "phone": "手機",
+    "program": "程式",
+    "reached": "達到（過去式）",
+    "really": "真的",
+    "rest": "剩下的部分（the rest of）",
+    "right": "馬上（right away）",
+    "room": "房間",
+    "run": "（一次）通關；運作",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "screen": "螢幕；銀幕",
+    "secret": "祕密",
+    "send": "傳送",
+    "set": "設定（set up）",
+    "shrugged": "聳肩（過去式）",
+    "slower": "更慢",
+    "slowly": "慢慢地",
+    "smooth": "流暢的",
+    "something": "某個東西",
+    "sounded": "聽起來",
+    "spent": "花（時間）（spend 的過去式）",
+    "still": "還是；仍然",
+    "strange": "奇怪的",
+    "stream": "直播（live stream）",
+    "subject": "（信件的）主旨",
+    "tell": "說；告訴",
+    "think": "想；思考",
+    "thought": "想（think 的過去式）",
+    "ticket": "門票；票",
+    "time": "時間；次",
+    "timer": "計時器",
+    "times": "次；（速通的）時間",
+    "tonight": "今晚",
+    "took": "拿；花（時間）；負責",
+    "top": "頂端；第一名",
+    "toward": "朝向",
+    "trying": "嘗試",
+    "two": "二",
+    "under": "在…下面",
+    "underwater": "在水裡；水面下",
+    "use": "使用",
+    "uses": "使用",
+    "usual": "平常的",
+    "video": "影片",
+    "voice": "聲音",
+    "waiting": "等待",
+    "watched": "看著",
+    "watching": "看",
+    "weeks": "星期（複數）",
+    "weird": "奇怪的",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"shrug\" mean?",
+     "options": [
+      "點頭",
+      "聳肩",
+      "揮手",
+      "皺眉"
+     ],
+     "answer": 1,
+     "explain": "shrug = 聳肩。Victor 被問是不是作弊時，只聳聳肩，表示不在乎。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"concentrate\" mean?",
+     "options": [
+      "抱怨",
+      "慶祝",
+      "忘記",
+      "專心"
+     ],
+     "answer": 3,
+     "explain": "concentrate = 專心。Felix 一整天都在想那個程式，沒辦法專心。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "word",
+      "wired",
+      "weird",
+      "wear"
+     ],
+     "answer": 2,
+     "explain": "weird 是「奇怪的」。Felix 說 Victor 影片裡的音樂聽起來很怪。",
+     "speak": "weird"
+    },
+    {
+     "type": "cloze",
+     "prompt": "It was from Victor, and it had a file ____.",
+     "options": [
+      "attached",
+      "attacked",
+      "argued",
+      "afraid"
+     ],
+     "answer": 0,
+     "explain": "a file attached = 附了一個檔案。Victor 把程式附在訊息裡傳來。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Felix notice when he watched Victor's video with headphones?",
+     "options": [
+      "The timer stopped in Room 11.",
+      "Victor was talking during the run.",
+      "The video had no sound at all.",
+      "The music sounded lower and slower than usual."
+     ],
+     "answer": 3,
+     "explain": "文中說：The music sounded a little lower and slower than usual."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Victor's helper program do?",
+     "options": [
+      "It shows players the best route on a map.",
+      "It makes the game run slower, but the timer still shows a fast time.",
+      "It makes the fox jump higher.",
+      "It records the run in slow motion for practice."
+     ],
+     "answer": 1,
+     "explain": "Victor 說程式讓遊戲變慢，跳躍變簡單，但計時器不會發現。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Victor look around and lower his voice at lunch?",
+     "options": [
+      "He knew the program was not fair, so he didn't want others to hear.",
+      "He had a sore throat.",
+      "The teacher asked everyone to be quiet.",
+      "He wanted to surprise Felix with a birthday gift."
+     ],
+     "answer": 0,
+     "explain": "Victor 心裡知道用程式不公平，怕別人聽到，所以小聲說。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The flame in Wick's lantern moved lazily, as if it were underwater.\" What does \"lazily\" most likely mean?",
+     "options": [
+      "很快地",
+      "很生氣地",
+      "慢吞吞地；懶洋洋地",
+      "很大聲地"
+     ],
+     "answer": 2,
+     "explain": "遊戲被程式放慢了，火焰好像在水裡一樣，動得「慢吞吞的」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Felix and Victor make a video together.",
+      "Felix finds out that Victor uses a program to cheat, and Felix is tempted to use it too.",
+      "Victor teaches Felix the jump in Room 11.",
+      "Felix wins first place on the practice board."
+     ],
+     "answer": 1,
+     "explain": "這一課講 Felix 發現 Victor 用程式作弊，而他自己也開始心動。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Whose Time Is It?",
+   "zhTitle": "這是誰的成績？",
+   "words": [
+    {
+     "en": "delete",
+     "pos": "v.",
+     "ipa": "/dɪˈliːt/",
+     "zh": "刪除",
+     "exEn": "I deleted the blurry photos from my phone.",
+     "exZh": "我把手機裡模糊的照片刪掉了。"
+    },
+    {
+     "en": "instant",
+     "pos": "adj.",
+     "ipa": "/ˈɪnstənt/",
+     "zh": "即溶的；立即的（instant noodles 泡麵）",
+     "exEn": "Dad made instant coffee for breakfast.",
+     "exZh": "爸爸早餐泡了即溶咖啡。"
+    },
+    {
+     "en": "competition",
+     "pos": "n.",
+     "ipa": "/ˌkɑːmpəˈtɪʃən/",
+     "zh": "比賽；競爭",
+     "exEn": "Our class won the singing competition.",
+     "exZh": "我們班贏了歌唱比賽。"
+    },
+    {
+     "en": "stir",
+     "pos": "v.",
+     "ipa": "/stɝː/",
+     "zh": "攪拌",
+     "exEn": "Stir the soup so it doesn't burn.",
+     "exZh": "攪拌一下湯，才不會燒焦。"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "My parents were proud of my test results.",
+     "exZh": "我爸媽對我的考試成績感到很驕傲。"
+    },
+    {
+     "en": "thief",
+     "pos": "n.",
+     "ipa": "/θiːf/",
+     "zh": "小偷",
+     "exEn": "The police caught the thief near the station.",
+     "exZh": "警察在車站附近抓到了小偷。"
+    },
+    {
+     "en": "reply",
+     "pos": "n.",
+     "ipa": "/rɪˈplaɪ/",
+     "zh": "回覆",
+     "exEn": "I sent her an email, but I haven't gotten a reply yet.",
+     "exZh": "我寄了電子郵件給她，但還沒收到回覆。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskɛdʒuːl/",
+     "zh": "時間表；行程",
+     "exEn": "My schedule is very busy this week.",
+     "exZh": "我這個禮拜的行程很滿。"
+    },
+    {
+     "en": "steady",
+     "pos": "adj.",
+     "ipa": "/ˈstɛdi/",
+     "zh": "穩的；穩定的",
+     "exEn": "Hold the camera steady.",
+     "exZh": "把相機拿穩。",
+     "forms": "steadier"
+    },
+    {
+     "en": "mention",
+     "pos": "v.",
+     "ipa": "/ˈmɛnʃən/",
+     "zh": "提到",
+     "exEn": "She didn't mention her birthday, so we forgot.",
+     "exZh": "她沒提到她的生日，所以我們忘了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Would you feel proud, or would you feel like a thief?",
+     "zh": "你會覺得驕傲，還是覺得自己像個小偷？",
+     "breakdown": [
+      [
+       "Would you feel ...",
+       "你會覺得…嗎（假設的情況）"
+      ],
+      [
+       "proud",
+       "驕傲的"
+      ],
+      [
+       "feel like a thief",
+       "覺得自己像個小偷"
+      ]
+     ]
+    },
+    {
+     "en": "Felix had gotten a 62, the lowest score he had ever received.",
+     "zh": "Felix 考了 62 分，是他有史以來最低的分數。",
+     "breakdown": [
+      [
+       "had gotten a 62",
+       "考了 62 分"
+      ],
+      [
+       "the lowest score",
+       "最低的分數（最高級）"
+      ],
+      [
+       "he had ever received",
+       "他有史以來拿過的"
+      ]
+     ]
+    },
+    {
+     "en": "His hands were steadier, and his eyes caught details that he had missed before.",
+     "zh": "他的手更穩了，眼睛也能抓到以前漏掉的細節。",
+     "breakdown": [
+      [
+       "steadier",
+       "更穩的（比較級）"
+      ],
+      [
+       "caught details",
+       "抓到細節"
+      ],
+      [
+       "that he had missed before",
+       "以前漏掉的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Felix's finger stopped just above the screen. He didn't press the button, but he didn't delete the message either. He just put the tablet face down on his desk and walked into the kitchen, where Lucy was making instant noodles. \"Can I ask you something?\" he said. \"It's just an example. It's not about me.\"",
+     "zh": "Felix 的手指停在螢幕正上方。他沒有按下按鈕，但也沒有刪掉那則訊息。他只是把平板螢幕朝下放在書桌上，走進廚房，Lucy 正在那裡泡泡麵。「我可以問你一件事嗎？」他說，「只是舉個例子喔，不是在說我。」"
+    },
+    {
+     "en": "He told her the whole story, and of course she knew right away that it was about him. Lucy played the piano, and she had been in many competitions. She stirred her noodles for a long time before she answered. \"Imagine that you win with that program,\" she said. \"Everyone claps for your time. But it isn't really your time, is it? It's the program's time. Would you feel proud, or would you feel like a thief?\"",
+     "zh": "他把整件事告訴她，當然，她馬上就知道是在說他。Lucy 會彈鋼琴，參加過很多比賽。她攪拌著她的麵，過了很久才回答。「想像一下你用那個程式贏了，」她說，「大家都為你的時間鼓掌。可是那其實不是你的時間，對吧？那是程式的時間。你會覺得驕傲，還是覺得自己像個小偷？」"
+    },
+    {
+     "en": "Felix didn't say anything, but he already knew the answer. He went back to his room, opened the message, and deleted it. Then he sent Victor a short reply: \"Thanks, but I want to find out how fast I really am.\" A minute later, Victor answered with just two words: \"Your choice.\" Felix stared at those words for a long time.",
+     "zh": "Felix 什麼都沒說，但他已經知道答案了。他回到房間，打開那則訊息，把它刪掉。然後他傳了一則簡短的回覆給 Victor：「謝了，但我想知道我自己到底有多快。」一分鐘後，Victor 只回了短短兩個字：「隨你。」Felix 盯著那兩個字看了很久。"
+    },
+    {
+     "en": "The next day brought a different problem. Ms. Park handed back the math quiz, and Felix had gotten a 62, the lowest score he had ever received. That evening, Mom sat down with him at the table. To his surprise, she didn't take away his tablet. Instead, she gave him a sheet of paper. \"Make a schedule,\" she said. \"Homework first, then one hour of practice, and you're in bed by ten thirty. If your grades come back up, you can keep playing.\"",
+     "zh": "隔天又來了另一個問題。Park 老師發回數學小考，Felix 考了 62 分，是他有史以來最低的分數。那天晚上，媽媽和他一起坐在餐桌旁。讓他意外的是，媽媽沒有沒收他的平板，而是給了他一張紙。「排一張時間表，」她說，「先寫功課，再練習一個小時，十點半上床睡覺。如果你的成績回升，你就可以繼續玩。」"
+    },
+    {
+     "en": "Felix was sure that one hour a day wasn't enough. But after a week of real sleep, something surprising happened. His hands were steadier, and his eyes caught details that he had missed before. His time dropped to 20:31. Then, on Thursday, while he was testing a strange idea in Room 9, Wick slid down a wall in a way Felix had never seen before. He checked the timer. The new move had saved six whole seconds, and nobody on the fan site had ever mentioned it. Should he tell anyone?",
+     "zh": "Felix 很確定一天一小時根本不夠。可是好好睡了一個禮拜之後，令人驚訝的事發生了。他的手更穩了，眼睛也能抓到以前漏掉的細節。他的時間降到了 20:31。接著，星期四那天，他在第 9 關試一個奇怪的點子時，Wick 用一種 Felix 從來沒看過的方式從牆上滑了下來。他看了看計時器。這個新動作整整省了六秒，而且粉絲網站上從來沒有人提過。他應該告訴別人嗎？"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "after": "在…之後",
+    "already": "已經",
+    "answer": "答案；回答",
+    "answered": "回答；回覆",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "ask": "問；要求",
+    "away": "走（take away 拿走）",
+    "back": "回來（come back up 回升；hand back 發回）",
+    "bed": "床",
+    "before": "在…之前",
+    "brought": "帶來（bring 的過去式）",
+    "button": "按鈕",
+    "caught": "注意到；抓到（catch 的過去式）",
+    "checked": "檢查",
+    "choice": "選擇（Your choice. 隨你。）",
+    "claps": "鼓掌",
+    "come": "來",
+    "competitions": "比賽（複數）",
+    "course": "（of course 當然）",
+    "day": "天",
+    "delete": "刪除",
+    "deleted": "刪除（過去式）",
+    "desk": "書桌",
+    "details": "細節（複數）",
+    "different": "不一樣的",
+    "down": "向下",
+    "dropped": "下降（過去式）",
+    "either": "也（不）",
+    "enough": "足夠的",
+    "evening": "傍晚；晚上",
+    "ever": "曾經",
+    "everyone": "每個人",
+    "example": "例子",
+    "eyes": "眼睛",
+    "face": "（face down 正面朝下）",
+    "fan": "粉絲（fan site 粉絲網站）",
+    "fast": "快的；很快地",
+    "feel": "覺得",
+    "find": "找到",
+    "finger": "手指",
+    "first": "第一",
+    "gave": "給（過去式）",
+    "gotten": "得到（get 的過去分詞）",
+    "grades": "成績（複數）",
+    "handed": "交；遞（hand back 發回）",
+    "hands": "手（複數）",
+    "happened": "發生",
+    "homework": "功課",
+    "hour": "小時",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "imagine": "想像",
+    "instant": "即溶的（instant noodles 泡麵）",
+    "instead": "反而；代替",
+    "keep": "繼續（keep playing 繼續玩）",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "later": "之後",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "lowest": "最低的",
+    "make": "做；製作",
+    "making": "製作",
+    "many": "很多",
+    "math": "數學",
+    "mentioned": "提到（過去式）",
+    "message": "訊息",
+    "minute": "分鐘",
+    "missed": "漏掉；錯過（過去式）",
+    "mom": "媽媽",
+    "move": "動作；一步",
+    "ms": "女士（稱呼）",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "noodles": "麵（複數）",
+    "one": "一；一個",
+    "opened": "打開了",
+    "paper": "紙；考卷",
+    "park": "Park（老師的姓）",
+    "piano": "鋼琴",
+    "played": "彈（鋼琴）（過去式）",
+    "playing": "玩",
+    "practice": "練習",
+    "press": "按（按鈕）",
+    "problem": "問題",
+    "program": "程式",
+    "program's": "程式的",
+    "proud": "驕傲的；自豪的",
+    "put": "放",
+    "quiz": "小考",
+    "real": "真的",
+    "really": "真的",
+    "received": "收到；得到（過去式）",
+    "reply": "回覆",
+    "right": "馬上（right away）",
+    "room": "房間；（遊戲的）關卡",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saved": "省下（過去式）",
+    "say": "說",
+    "schedule": "時間表",
+    "score": "分數",
+    "screen": "螢幕；銀幕",
+    "seconds": "秒",
+    "seen": "看過（see 的過去分詞）",
+    "sent": "傳送（send 的過去式）",
+    "sheet": "一張（紙）",
+    "short": "短的",
+    "should": "應該",
+    "site": "網站",
+    "six": "六",
+    "sleep": "睡覺",
+    "slid": "滑（slide 的過去式）",
+    "something": "某個東西",
+    "stared": "盯著看（過去式）",
+    "steadier": "更穩的（steady 的比較級）",
+    "stirred": "攪拌（過去式）",
+    "stopped": "停止了",
+    "story": "故事",
+    "strange": "奇怪的",
+    "sure": "確定的",
+    "surprise": "驚喜；意外",
+    "surprising": "令人驚訝的",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "take": "拿走（take away）",
+    "tell": "說；告訴",
+    "ten": "十",
+    "testing": "測試",
+    "thanks": "謝謝",
+    "thief": "小偷",
+    "thirty": "三十（ten thirty 十點半）",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "timer": "計時器",
+    "told": "告訴（tell 的過去式）",
+    "two": "二",
+    "walked": "走",
+    "wall": "牆壁",
+    "want": "想要",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "whole": "整整的；全部的",
+    "win": "贏",
+    "words": "話；字"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"delete\" mean?",
+     "options": [
+      "刪除",
+      "下載",
+      "複製",
+      "分享"
+     ],
+     "answer": 0,
+     "explain": "delete = 刪除。Felix 最後把 Victor 傳來的訊息刪掉了。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"proud\" mean?",
+     "options": [
+      "害羞的",
+      "無聊的",
+      "驕傲的；自豪的",
+      "生氣的"
+     ],
+     "answer": 2,
+     "explain": "proud = 驕傲的。Lucy 問他用程式贏了會不會覺得驕傲。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "these",
+      "thief",
+      "chief",
+      "theft"
+     ],
+     "answer": 1,
+     "explain": "thief 是「小偷」。Lucy 問 Felix 用程式贏了會不會覺得自己像小偷。",
+     "speak": "thief"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mom gave him a sheet of paper and said, \"Make a ____.\"",
+     "options": [
+      "sandwich",
+      "noise",
+      "mistake",
+      "schedule"
+     ],
+     "answer": 3,
+     "explain": "媽媽要 Felix 排時間表：先寫功課、再練一小時、十點半睡覺。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What score did Felix get on the math quiz?",
+     "options": [
+      "88",
+      "100",
+      "62",
+      "72"
+     ],
+     "answer": 2,
+     "explain": "文中說：Felix had gotten a 62, the lowest score he had ever received."
+    },
+    {
+     "type": "reading",
+     "prompt": "What were Mom's new rules?",
+     "options": [
+      "Homework first, one hour of practice, and bed by ten thirty.",
+      "No tablet until the Cup is over.",
+      "Two hours of practice right after dinner.",
+      "Practice first, then homework."
+     ],
+     "answer": 0,
+     "explain": "媽媽說：Homework first, then one hour of practice, and you're in bed by ten thirty."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Felix tell Lucy that his question was \"just an example\"?",
+     "options": [
+      "He was asking about a story he read in a book.",
+      "He wanted Lucy to help him with homework.",
+      "He thought Lucy was using the program.",
+      "He was embarrassed and didn't want her to know he was thinking about cheating."
+     ],
+     "answer": 3,
+     "explain": "他其實在說自己，但不好意思承認自己想作弊，所以說「只是舉例」。Lucy 一聽就知道了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"His hands were steadier, and his eyes caught details.\" What does \"steadier\" most likely mean?",
+     "options": [
+      "更髒的",
+      "更穩的",
+      "更冷的",
+      "更小的"
+     ],
+     "answer": 1,
+     "explain": "睡飽之後，手比較不會抖、更「穩」，所以操作更準確。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Felix decides not to cheat, follows a better schedule, and discovers a new trick.",
+      "Lucy wins a piano competition.",
+      "Felix uses Victor's program and gets a great time.",
+      "Mom takes away Felix's tablet for a month."
+     ],
+     "answer": 0,
+     "explain": "這一課講 Felix 決定不作弊、照時間表作息，結果找到一個新技巧。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Wall Slide",
+   "zhTitle": "牆壁滑行",
+   "words": [
+    {
+     "en": "advantage",
+     "pos": "n.",
+     "ipa": "/ədˈvæntɪdʒ/",
+     "zh": "優勢；好處",
+     "exEn": "Being tall is an advantage in basketball.",
+     "exZh": "長得高在打籃球時是一種優勢。"
+    },
+    {
+     "en": "disappear",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪr/",
+     "zh": "消失",
+     "exEn": "The sun disappeared behind the clouds.",
+     "exZh": "太陽消失在雲的後面。"
+    },
+    {
+     "en": "stuck",
+     "pos": "adj.",
+     "ipa": "/stʌk/",
+     "zh": "卡住的；困住的",
+     "exEn": "I'm stuck on this math problem.",
+     "exZh": "我被這題數學卡住了。"
+    },
+    {
+     "en": "realize",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/",
+     "zh": "明白；意識到",
+     "exEn": "I didn't realize it was so late.",
+     "exZh": "我沒發現已經這麼晚了。"
+    },
+    {
+     "en": "tutorial",
+     "pos": "n.",
+     "ipa": "/tuːˈtɔːriəl/",
+     "zh": "教學（影片）；教程",
+     "exEn": "I learned to draw from an online tutorial.",
+     "exZh": "我是看網路教學學會畫畫的。"
+    },
+    {
+     "en": "expect",
+     "pos": "v.",
+     "ipa": "/ɪkˈspɛkt/",
+     "zh": "預期；以為",
+     "exEn": "The test was easier than I expected.",
+     "exZh": "考試比我預期的簡單。"
+    },
+    {
+     "en": "suggest",
+     "pos": "v.",
+     "ipa": "/səɡˈdʒɛst/",
+     "zh": "建議",
+     "exEn": "My teacher suggested that I read more.",
+     "exZh": "老師建議我多閱讀。"
+    },
+    {
+     "en": "include",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːd/",
+     "zh": "包括；放進",
+     "exEn": "The price includes breakfast.",
+     "exZh": "這個價錢包含早餐。"
+    },
+    {
+     "en": "failure",
+     "pos": "n.",
+     "ipa": "/ˈfeɪljɚ/",
+     "zh": "失敗",
+     "exEn": "Every failure teaches you something.",
+     "exZh": "每一次失敗都會教你一些事。"
+    },
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑːmɛnt/",
+     "zh": "留言；評論",
+     "exEn": "Thanks for all the nice comments!",
+     "exZh": "謝謝大家所有的好評留言！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But if he shared it, everyone could use it, and his advantage would disappear.",
+     "zh": "可是如果他分享出去，每個人都能用，他的優勢就會消失。",
+     "breakdown": [
+      [
+       "if he shared it",
+       "如果他分享出去（假設）"
+      ],
+      [
+       "everyone could use it",
+       "每個人都能用"
+      ],
+      [
+       "his advantage would disappear",
+       "他的優勢就會消失"
+      ]
+     ]
+    },
+    {
+     "en": "Felix realized that almost everything he knew about speedrunning, he had learned from people who were willing to share.",
+     "zh": "Felix 發現，他所知道關於速通的幾乎每一件事，都是從願意分享的人身上學來的。",
+     "breakdown": [
+      [
+       "realized that",
+       "發現；明白"
+      ],
+      [
+       "almost everything he knew about ...",
+       "他所知道關於…的幾乎一切"
+      ],
+      [
+       "people who were willing to share",
+       "願意分享的人"
+      ]
+     ]
+    },
+    {
+     "en": "In his first try, he spoke so fast that even he couldn't understand himself.",
+     "zh": "第一次錄的時候，他講得太快，連他自己都聽不懂。",
+     "breakdown": [
+      [
+       "In his first try",
+       "第一次嘗試時"
+      ],
+      [
+       "so fast that ...",
+       "太快以至於…"
+      ],
+      [
+       "even he couldn't understand himself",
+       "連他自己都聽不懂"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For two days, Felix kept the trick to himself. It was his secret, and it felt good to have one. He practiced it again and again, but only when he was alone. If he used the wall slide in the Cup, he might pass several players who were faster than him. But if he shared it, everyone could use it, and his advantage would disappear.",
+     "zh": "有兩天，Felix 把這個技巧藏在心裡。那是他的祕密，擁有一個祕密的感覺很好。他一次又一次地練習，但只在沒人看的時候練。如果他在比賽中用上這招牆壁滑行，可能會超過好幾個比他快的玩家。可是如果他分享出去，每個人都能用，他的優勢就會消失。"
+    },
+    {
+     "en": "Then he remembered Quickstep's videos. She had shared every trick she had ever found, even the ones that helped other players beat her. Without her videos, Felix would probably still be stuck at 22 minutes. \"The game is more fun when everyone gets better together,\" she had said in one of them. Felix realized that almost everything he knew about speedrunning, he had learned from people who were willing to share.",
+     "zh": "然後他想起了 Quickstep 的影片。她分享過她發現的每一個技巧，就連那些幫別的玩家打敗她的技巧也一樣。要是沒有她的影片，Felix 大概還卡在 22 分鐘。「大家一起變強，遊戲會更好玩，」她在其中一支影片裡說過。Felix 發現，他所知道關於速通的幾乎每一件事，都是從願意分享的人身上學來的。"
+    },
+    {
+     "en": "So he decided to make a tutorial video. It was harder than he had expected. In his first try, he spoke so fast that even he couldn't understand himself. In his second try, he forgot to turn on the microphone. Lucy laughed so hard that she had to sit down, but then she helped him. \"Talk as if you're explaining it to a friend,\" she suggested. \"Slow down, and show your mistakes too. People learn a lot from mistakes.\"",
+     "zh": "所以他決定做一支教學影片。這比他預期的還難。第一次錄的時候，他講得太快，連他自己都聽不懂。第二次錄，他忘了打開麥克風。Lucy 笑到必須坐下來，不過後來她幫了他。「就像在解釋給朋友聽那樣講，」她建議，「放慢速度，也把你的失誤放進去。大家從失誤裡可以學到很多。」"
+    },
+    {
+     "en": "His third try finally worked. The video was seven minutes long. It showed the wall slide in slow motion, explained the timing step by step, and even included three of Felix's funniest failures. Lucy watched it twice and gave it a thumbs-up. He called it \"Room 9 Wall Slide: Save 6 Seconds (Beginner Friendly).\" He posted it on the fan site at 9:45 p.m. and went to bed on time, because that was his rule now.",
+     "zh": "第三次終於成功了。影片長七分鐘，用慢動作呈現牆壁滑行，一步一步解釋時機，甚至還放了三段 Felix 最好笑的失敗畫面。Lucy 看了兩遍，比了個讚。他把影片取名為「第 9 關牆壁滑行：省下 6 秒（新手友善）」。他在晚上 9:45 把影片貼到粉絲網站，然後準時上床睡覺，因為那是他現在的規矩。"
+    },
+    {
+     "en": "In the morning, he could hardly believe his eyes. The video had more than four thousand views, and dozens of players had left comments. \"This is genius!\" one person wrote. \"Finally, a tutorial I can actually understand,\" wrote another. Then Felix saw a comment with a small gold star next to the name. It was from Quickstep. But before he could read it, a new message popped up on his phone. It was from Victor. \"I watched your video,\" it said. \"We need to talk.\"",
+     "zh": "早上，他簡直不敢相信自己的眼睛。影片的觀看次數超過四千，還有好幾十個玩家留言。「這太天才了！」有人寫道。「終於有一支我真的看得懂的教學了，」另一個人寫。接著，Felix 看到一則留言，名字旁邊有一顆小小的金色星星。是 Quickstep 留的。可是他還來不及讀，手機就跳出一則新訊息。是 Victor 傳的。「我看了你的影片，」訊息寫著，「我們得談談。」"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "advantage": "優勢",
+    "again": "再一次",
+    "almost": "幾乎",
+    "alone": "獨自",
+    "another": "另一個",
+    "beat": "打敗",
+    "because": "因為",
+    "bed": "床",
+    "before": "在…之前",
+    "beginner": "新手；初學者",
+    "believe": "相信",
+    "better": "更好的；比較",
+    "called": "叫做；名為",
+    "comment": "留言",
+    "comments": "留言（複數）",
+    "couldn't": "不能（could not）",
+    "cup": "盃賽",
+    "days": "天（複數）",
+    "decided": "決定",
+    "disappear": "消失",
+    "down": "向下",
+    "dozens": "幾十個（dozen 一打）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "expected": "預期（過去式）",
+    "explained": "解釋",
+    "explaining": "解釋",
+    "eyes": "眼睛",
+    "failures": "失敗（複數）",
+    "fan": "粉絲（fan site 粉絲網站）",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "forgot": "忘記了（forget 的過去式）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friend": "朋友",
+    "friendly": "友善的",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funniest": "最好笑的",
+    "game": "比賽；一盤棋；遊戲",
+    "gave": "給（過去式）",
+    "genius": "天才；太厲害了",
+    "gets": "變得（gets better 變得更好）",
+    "gold": "金色的",
+    "good": "好的",
+    "hard": "困難的；用力地",
+    "harder": "更難的",
+    "hardly": "幾乎不",
+    "have": "有",
+    "helped": "幫忙",
+    "himself": "他自己",
+    "if": "如果（what if 萬一）",
+    "included": "包括；放進（過去式）",
+    "kept": "保留（kept it to himself 藏在心裡）",
+    "knew": "知道；會（know 的過去式）",
+    "laughed": "笑了",
+    "learn": "學習",
+    "learned": "學會了",
+    "left": "留下（leave 的過去式）",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "m": "（p.m. 下午；晚上）",
+    "make": "做；製作",
+    "message": "訊息",
+    "microphone": "麥克風",
+    "minutes": "分鐘",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "morning": "早上",
+    "motion": "動作（slow motion 慢動作）",
+    "name": "名字",
+    "need": "需要",
+    "new": "新的",
+    "next": "旁邊（next to 在…旁邊）",
+    "now": "現在",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "only": "只有",
+    "other": "其他的",
+    "p": "（p.m. 下午；晚上）",
+    "pass": "超過；超越",
+    "people": "人們",
+    "person": "人",
+    "phone": "手機",
+    "players": "玩家（複數）",
+    "popped": "突然出現（pop up 跳出來）",
+    "posted": "貼上；發布（過去式）",
+    "practiced": "練習了",
+    "probably": "大概",
+    "read": "讀",
+    "realized": "明白；意識到（過去式）",
+    "remembered": "想起；記得",
+    "room": "房間；（遊戲的）關卡",
+    "rule": "規定；規矩",
+    "said": "說（say 的過去式）",
+    "save": "省下",
+    "saw": "看到了（see 的過去式）",
+    "second": "第二",
+    "seconds": "秒（複數）",
+    "secret": "祕密",
+    "seven": "七",
+    "several": "幾個",
+    "share": "分享",
+    "shared": "分享（過去式）",
+    "show": "呈現；給…看",
+    "showed": "給…看",
+    "sit": "坐",
+    "site": "網站",
+    "slide": "滑行",
+    "slow": "慢的",
+    "small": "小的",
+    "speedrunning": "速通（用最快速度破關）",
+    "spoke": "說話（speak 的過去式）",
+    "star": "星星",
+    "step": "一步（step by step 一步一步地）",
+    "still": "還是；仍然",
+    "stuck": "卡住的",
+    "suggested": "建議（過去式）",
+    "talk": "談談",
+    "third": "第三",
+    "thousand": "一千",
+    "three": "三",
+    "thumbs": "大拇指（thumbs-up 比讚）",
+    "time": "時間；次",
+    "timing": "時機",
+    "together": "一起",
+    "trick": "技巧；招式",
+    "try": "嘗試；一次（錄）",
+    "turn": "打開（turn on）",
+    "tutorial": "教學影片",
+    "twice": "兩次",
+    "two": "二",
+    "understand": "懂",
+    "use": "使用",
+    "used": "使用",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "views": "觀看次數",
+    "wall": "牆壁",
+    "watched": "看著",
+    "went": "去（go 的過去式）",
+    "willing": "願意的",
+    "without": "沒有；不帶",
+    "worked": "成功；有用（過去式）",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"advantage\" mean?",
+     "options": [
+      "缺點",
+      "冒險",
+      "廣告",
+      "優勢；好處"
+     ],
+     "answer": 3,
+     "explain": "advantage = 優勢。如果大家都會這招，Felix 的優勢就不見了。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"tutorial\" mean?",
+     "options": [
+      "電影預告片",
+      "教學（影片）",
+      "比賽規則",
+      "新聞報導"
+     ],
+     "answer": 1,
+     "explain": "tutorial = 教學。Felix 做了一支教大家牆壁滑行的影片。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "stuck",
+      "stock",
+      "struck",
+      "stack"
+     ],
+     "answer": 0,
+     "explain": "stuck 是「卡住的」。沒有 Quickstep 的影片，Felix 可能還卡在 22 分鐘。",
+     "speak": "stuck"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Slow down, and show your mistakes too,\" Lucy ____.",
+     "options": [
+      "swallowed",
+      "surprised",
+      "suggested",
+      "subtracted"
+     ],
+     "answer": 2,
+     "explain": "suggest = 建議。Lucy 建議 Felix 講慢一點，也把失誤放進去。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What went wrong in Felix's second try?",
+     "options": [
+      "He spoke too fast.",
+      "He forgot to turn on the microphone.",
+      "The video was too long.",
+      "Lucy walked in and turned off the light."
+     ],
+     "answer": 1,
+     "explain": "文中說：In his second try, he forgot to turn on the microphone. 講太快是第一次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many views did the video have the next morning?",
+     "options": [
+      "About forty",
+      "Exactly seven hundred",
+      "Fewer than one hundred",
+      "More than four thousand"
+     ],
+     "answer": 3,
+     "explain": "文中說：The video had more than four thousand views."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Felix decide to share the wall slide?",
+     "options": [
+      "Victor asked him to share it.",
+      "Mom said he had to post a video.",
+      "He realized he had learned a lot from people like Quickstep who shared their tricks.",
+      "He didn't think the trick was very useful."
+     ],
+     "answer": 2,
+     "explain": "他想起 Quickstep 總是分享技巧，自己學到的也都來自願意分享的人，所以決定分享。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Without her videos, Felix would probably still be stuck at 22 minutes.\" What does \"stuck\" mean here?",
+     "options": [
+      "卡住；沒辦法進步",
+      "很開心",
+      "很生氣",
+      "生病了"
+     ],
+     "answer": 0,
+     "explain": "沒有 Quickstep 的教學，Felix 的時間就會一直停在 22 分鐘、「卡住」不前。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Felix keeps the wall slide secret until the Cup.",
+      "Lucy makes a video about her piano competitions.",
+      "Quickstep teaches Felix how to use a microphone.",
+      "Felix chooses to share his new trick in a tutorial video, and many players love it."
+     ],
+     "answer": 3,
+     "explain": "這一課講 Felix 決定把新技巧做成教學影片分享出去，大受歡迎。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Final Run",
+   "zhTitle": "最後一次通關",
+   "words": [
+    {
+     "en": "fake",
+     "pos": "v.",
+     "ipa": "/feɪk/",
+     "zh": "假造；假裝",
+     "exEn": "He faked a smile, but he was really sad.",
+     "exZh": "他假裝微笑，其實很難過。"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/brɛθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath before you start.",
+     "exZh": "開始之前先深呼吸。"
+    },
+    {
+     "en": "compare",
+     "pos": "v.",
+     "ipa": "/kəmˈpɛr/",
+     "zh": "比較",
+     "exEn": "Let's compare our answers.",
+     "exZh": "我們來對一下答案吧。"
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ipa": "/ˈɑːnɪst/",
+     "zh": "誠實的",
+     "exEn": "Thank you for being honest with me.",
+     "exZh": "謝謝你對我說實話。"
+    },
+    {
+     "en": "gather",
+     "pos": "v.",
+     "ipa": "/ˈɡæðɚ/",
+     "zh": "聚集",
+     "exEn": "People gathered to watch the fireworks.",
+     "exZh": "大家聚在一起看煙火。"
+    },
+    {
+     "en": "organizer",
+     "pos": "n.",
+     "ipa": "/ˈɔːrɡənaɪzɚ/",
+     "zh": "主辦人；主辦單位",
+     "exEn": "The organizers set up the chairs before the show.",
+     "exZh": "主辦單位在表演前擺好了椅子。"
+    },
+    {
+     "en": "remove",
+     "pos": "v.",
+     "ipa": "/rɪˈmuːv/",
+     "zh": "移除；拿掉",
+     "exEn": "Please remove your shoes before you come in.",
+     "exZh": "進來之前請脫鞋。"
+    },
+    {
+     "en": "speech",
+     "pos": "n.",
+     "ipa": "/spiːtʃ/",
+     "zh": "演講；致詞",
+     "exEn": "She gave a short speech at the party.",
+     "exZh": "她在派對上簡短地說了幾句話。"
+    },
+    {
+     "en": "community",
+     "pos": "n.",
+     "ipa": "/kəˈmjuːnəti/",
+     "zh": "社群；社區",
+     "exEn": "Our school has a friendly community.",
+     "exZh": "我們學校是一個友善的大家庭。"
+    },
+    {
+     "en": "award",
+     "pos": "n.",
+     "ipa": "/əˈwɔːrd/",
+     "zh": "獎；獎項",
+     "exEn": "He won an award for his science project.",
+     "exZh": "他的科學專題得了獎。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You found a real trick and gave it away for free, while I was using a tool to fake my runs.",
+     "zh": "你找到一個真正的技巧，還免費送給大家，而我卻在用工具假造我的通關。",
+     "breakdown": [
+      [
+       "gave it away for free",
+       "免費送出去"
+      ],
+      [
+       "while",
+       "而；然而（表示對比）"
+      ],
+      [
+       "to fake my runs",
+       "來假造我的通關"
+      ]
+     ]
+    },
+    {
+     "en": "It wasn't the time he had dreamed of, but it was honest.",
+     "zh": "這不是他夢想中的時間，但這是誠實的時間。",
+     "breakdown": [
+      [
+       "the time he had dreamed of",
+       "他夢想過的那個時間"
+      ],
+      [
+       "but",
+       "但是"
+      ],
+      [
+       "it was honest",
+       "它是誠實的"
+      ]
+     ]
+    },
+    {
+     "en": "I couldn't have broken the record without it.",
+     "zh": "沒有它，我不可能破紀錄。",
+     "breakdown": [
+      [
+       "couldn't have broken",
+       "不可能打破（對過去的假設）"
+      ],
+      [
+       "the record",
+       "紀錄"
+      ],
+      [
+       "without it",
+       "沒有它的話"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Victor was waiting at the school gate the next morning, and he looked as if he hadn't slept. \"I deleted the program,\" he said before Felix could say anything. \"I watched your video three times. You found a real trick and gave it away for free, while I was using a tool to fake my runs. I felt terrible.\" He took a deep breath. \"I'm going to send the Cup a new run with my real time.\"",
+     "zh": "隔天早上，Victor 在校門口等著，看起來好像一整晚沒睡。「我把那個程式刪了，」Felix 還沒開口，他就先說了，「你的影片我看了三遍。你找到一個真正的技巧，還免費送給大家，而我卻在用工具假造我的通關。我覺得糟透了。」他深深吸了一口氣。「我要寄一個新的通關給比賽，用我真正的時間。」"
+    },
+    {
+     "en": "The last two weeks went by quickly. Felix followed his schedule, finished his science report, and even got an 88 on the next math quiz. He practiced for one hour every day, and sometimes he and Victor practiced together, comparing routes and laughing at each other's falls. On April 29, Felix recorded his final run. Room 9 went perfectly, but in Room 11 he missed a jump and lost almost four seconds. The timer stopped at 19:47. It wasn't the time he had dreamed of, but it was honest.",
+     "zh": "最後兩個禮拜過得很快。Felix 照著時間表作息，寫完了自然科報告，下一次數學小考甚至考了 88 分。他每天練習一小時，有時候還跟 Victor 一起練，互相比較路線，笑對方摔下去的樣子。4 月 29 日，Felix 錄下了他的最後一次通關。第 9 關非常完美，但在第 11 關他沒跳好，損失了將近四秒。計時器停在 19:47。這不是他夢想中的時間，但這是誠實的時間。"
+    },
+    {
+     "en": "On the day of the live stream, the whole family gathered in front of the TV. The organizers announced that they had checked every video carefully and had removed four runs, because those players had used programs to slow down the game. Felix and Victor looked at each other. Victor's new time, 21:15, was much slower than his old one, but his name was still on the list, and he was smiling.",
+     "zh": "直播那天，全家人都聚在電視前。主辦單位宣布，他們仔細檢查了每一支影片，並且刪除了四個通關紀錄，因為那些玩家用了讓遊戲變慢的程式。Felix 和 Victor 互看了一眼。Victor 的新時間 21:15 比他以前的慢很多，但他的名字還在名單上，而且他在笑。"
+    },
+    {
+     "en": "Quickstep won the Cup with a new world record of 18:30. In her speech, she thanked one person by name. \"This month, a new runner taught all of us a wall slide in Room 9,\" she said. \"I couldn't have broken the record without it. Thank you, Felix.\" Felix finished in seventh place, so he wasn't in the top five. But at the end of the stream, the organizers gave him a special prize, the Bright Lantern Award, for helping the community more than anyone else.",
+     "zh": "Quickstep 以 18:30 的世界新紀錄贏得了比賽。在致詞時，她點名感謝了一個人。「這個月，有一位新跑者教了我們大家第 9 關的牆壁滑行，」她說，「沒有它，我不可能破紀錄。謝謝你，Felix。」Felix 最後是第七名，所以沒有進前五名。但在直播最後，主辦單位頒給他一個特別獎——「明亮燈籠獎」，表揚他對這個社群的幫助比任何人都多。"
+    },
+    {
+     "en": "That night, Felix opened his notebook to the first page. Under Quickstep's old advice, \"A slower step is often the faster choice,\" he wrote a new sentence of his own: \"The best time is the one that is really yours.\" Then he closed the notebook, plugged in his tablet, and went to bed at ten thirty. Tomorrow, he would start planning his next video.",
+     "zh": "那天晚上，Felix 把筆記本翻到第一頁。在 Quickstep 那句舊建議「慢一點的一步，常常是比較快的選擇」下面，他寫下了一句屬於自己的話：「最好的時間，是真正屬於你的那一個。」然後他闔上筆記本，把平板插上充電，十點半就上床睡覺。明天，他要開始計畫下一支影片了。"
+    }
+   ],
+   "gloss": {
+    "advice": "建議；忠告",
+    "all": "全部",
+    "almost": "幾乎",
+    "announced": "宣布（過去式）",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "april": "四月",
+    "award": "獎；獎項",
+    "away": "（give away 送出去）",
+    "because": "因為",
+    "bed": "床",
+    "before": "在…之前",
+    "best": "最好的",
+    "breath": "呼吸；一口氣",
+    "bright": "明亮的",
+    "broken": "打破（break 的過去分詞）",
+    "carefully": "小心地",
+    "checked": "檢查",
+    "choice": "選擇",
+    "closed": "閉上；關上",
+    "community": "社群",
+    "comparing": "比較",
+    "couldn't": "不能（could not）",
+    "cup": "盃賽",
+    "day": "天",
+    "deep": "深的",
+    "deleted": "刪除（過去式）",
+    "down": "向下",
+    "dreamed": "夢想（過去式；dream of 夢想）",
+    "each": "每一個",
+    "else": "其他",
+    "end": "結尾",
+    "even": "甚至；連",
+    "every": "每一個",
+    "fake": "假造",
+    "falls": "跌落；摔下去（複數）",
+    "family": "家庭；家人",
+    "faster": "更快",
+    "felt": "覺得（feel 的過去式）",
+    "final": "最後的",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "followed": "遵循（過去式）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "free": "免費（for free）",
+    "front": "前面",
+    "game": "比賽；一盤棋；遊戲",
+    "gate": "大門（school gate 校門）",
+    "gathered": "聚集（過去式）",
+    "gave": "給（過去式）",
+    "going": "將要（be going to）",
+    "got": "得到（got an 88 考了 88 分）",
+    "hadn't": "還沒有（had not）",
+    "have": "有",
+    "helping": "幫忙",
+    "honest": "誠實的",
+    "hour": "小時",
+    "if": "如果（what if 萬一）",
+    "jump": "跳",
+    "lantern": "燈籠",
+    "last": "最後的",
+    "laughing": "在笑",
+    "list": "名單",
+    "live": "直播的",
+    "looked": "看了",
+    "lost": "損失（lose 的過去式）",
+    "math": "數學",
+    "missed": "沒跳好；錯過（過去式）",
+    "month": "月",
+    "more": "更多",
+    "morning": "早上",
+    "much": "很多",
+    "name": "名字",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "often": "常常",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "organizers": "主辦單位（複數）",
+    "other": "其他的",
+    "other's": "each other's 彼此的",
+    "own": "自己的",
+    "page": "頁",
+    "perfectly": "完美地",
+    "person": "人",
+    "place": "名次（seventh place 第七名）",
+    "planning": "計畫；規劃",
+    "players": "玩家（複數）",
+    "plugged": "插上（plug in 插上電源）",
+    "practiced": "練習了",
+    "prize": "獎",
+    "program": "程式",
+    "programs": "程式（複數）",
+    "quickly": "很快地",
+    "quiz": "小考",
+    "real": "真的",
+    "really": "真的",
+    "record": "紀錄",
+    "recorded": "錄製（過去式）",
+    "removed": "移除；刪除（過去式）",
+    "report": "報告",
+    "room": "房間；（遊戲的）關卡",
+    "routes": "路線（複數）",
+    "run": "（一次）通關",
+    "runner": "跑者；速通玩家",
+    "runs": "（幾次）通關",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "schedule": "時間表",
+    "school": "學校",
+    "science": "自然科學",
+    "seconds": "秒",
+    "send": "傳送",
+    "sentence": "句子",
+    "seventh": "第七",
+    "slept": "睡了（sleep 的過去式）",
+    "slide": "滑行",
+    "slow": "慢的",
+    "slower": "更慢",
+    "smiling": "微笑",
+    "sometimes": "有時候",
+    "special": "特別的",
+    "speech": "致詞；演講",
+    "start": "開始",
+    "step": "一步；舞步",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "stream": "直播（live stream）",
+    "tablet": "平板電腦",
+    "taught": "教了（teach 的過去式）",
+    "ten": "十",
+    "terrible": "很糟的",
+    "thank": "謝謝",
+    "thanked": "道謝",
+    "thirty": "三十（ten thirty 十點半）",
+    "three": "三",
+    "time": "時間；次",
+    "timer": "計時器",
+    "times": "次",
+    "together": "一起",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "tool": "工具",
+    "top": "前面的（top five 前五名）",
+    "trick": "技巧；招式",
+    "tv": "電視",
+    "two": "二",
+    "under": "在…下面",
+    "used": "使用",
+    "using": "使用",
+    "video": "影片",
+    "waiting": "等待",
+    "wall": "牆",
+    "watched": "看著",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "won": "贏了（win 的過去式）",
+    "world": "世界",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"gather\" mean?",
+     "options": [
+      "分開",
+      "抱怨",
+      "聚集",
+      "打掃"
+     ],
+     "answer": 2,
+     "explain": "gather = 聚集。直播那天全家人聚在電視前。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"remove\" mean?",
+     "options": [
+      "移除；拿掉",
+      "增加",
+      "修理",
+      "拍攝"
+     ],
+     "answer": 0,
+     "explain": "remove = 移除。主辦單位刪除了四個用作弊程式的通關紀錄。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "breathe",
+      "bread",
+      "brush",
+      "breath"
+     ],
+     "answer": 3,
+     "explain": "breath 是名詞「呼吸；一口氣」，讀 /brɛθ/；breathe 是動詞，讀 /briːð/。Victor 深深吸了一口氣。",
+     "speak": "breath"
+    },
+    {
+     "type": "cloze",
+     "prompt": "In her ____, Quickstep thanked one person by name.",
+     "options": [
+      "sleep",
+      "speech",
+      "spoon",
+      "space"
+     ],
+     "answer": 1,
+     "explain": "speech = 致詞。Quickstep 在致詞中點名感謝 Felix。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Felix's time in his final run?",
+     "options": [
+      "19:47",
+      "18:30",
+      "21:15",
+      "20:31"
+     ],
+     "answer": 0,
+     "explain": "文中說：The timer stopped at 19:47. 18:30 是 Quickstep，21:15 是 Victor。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the organizers remove four runs?",
+     "options": [
+      "Their videos were too long.",
+      "They sent their videos after April 30.",
+      "Those players had used programs to slow down the game.",
+      "They didn't use the wall slide."
+     ],
+     "answer": 2,
+     "explain": "主辦單位說，那些玩家用了讓遊戲變慢的程式。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Victor smiling, even though his new time was much slower?",
+     "options": [
+      "He thought he had won the Cup.",
+      "He felt good because his time was finally real and honest.",
+      "He didn't understand the results.",
+      "His old run was still on the list."
+     ],
+     "answer": 1,
+     "explain": "Victor 這次沒有作弊，雖然慢很多，但名字還在名單上，他覺得心安、開心。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The organizers gave him a special prize for helping the community more than anyone else.\" What does \"community\" mean here?",
+     "options": [
+      "學校的老師",
+      "Felix 的家人",
+      "一家遊戲公司",
+      "一起玩這款遊戲、互相交流的一群人"
+     ],
+     "answer": 3,
+     "explain": "Felix 的教學影片幫助了很多玩家，這裡的 community 指這款遊戲的玩家「社群」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Victor wins the Cup with his helper program.",
+      "Felix breaks the world record in Room 9.",
+      "Felix doesn't win the Cup, but his honesty and sharing earn him respect and a special award.",
+      "Quickstep decides to stop making videos."
+     ],
+     "answer": 2,
+     "explain": "這一課講 Felix 雖然沒有得名，卻因為誠實和分享得到大家的尊重和特別獎。"
+    }
+   ]
+  }
+ ]
+}

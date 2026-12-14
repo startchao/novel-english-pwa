@@ -1,0 +1,1825 @@
+{
+ "id": "class-pet",
+ "level": 1,
+ "title": "The Class Hamster",
+ "titleZh": "班上的倉鼠",
+ "author": "原創故事",
+ "levelNote": "L1・國一入門・每課約 210–240 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#8bb174",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "粗心又愛打電動的 Finn 輪到週末帶班上的倉鼠 Button 回家。沒想到隔天一早，籠子空了！冰箱底下、鞋子裡、弟弟的玩具箱……Button 到底躲去哪裡了？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Pet for the Weekend",
+   "zhTitle": "週末的小寵物",
+   "words": [
+    {
+     "en": "hamster",
+     "pos": "n.",
+     "ipa": "/ˈhæmstɚ/",
+     "zh": "倉鼠",
+     "exEn": "My cousin has a white hamster.",
+     "exZh": "我表哥有一隻白色的倉鼠。"
+    },
+    {
+     "en": "pet",
+     "pos": "n.",
+     "ipa": "/pɛt/",
+     "zh": "寵物",
+     "exEn": "Do you have a pet at home?",
+     "exZh": "你家裡有養寵物嗎？"
+    },
+    {
+     "en": "cage",
+     "pos": "n.",
+     "ipa": "/keɪdʒ/",
+     "zh": "籠子",
+     "exEn": "The bird sings in its cage.",
+     "exZh": "那隻鳥在籠子裡唱歌。"
+    },
+    {
+     "en": "weekend",
+     "pos": "n.",
+     "ipa": "/ˈwikˌɛnd/",
+     "zh": "週末",
+     "exEn": "We often visit Grandma on the weekend.",
+     "exZh": "我們週末常常去看奶奶。"
+    },
+    {
+     "en": "careless",
+     "pos": "adj.",
+     "ipa": "/ˈkɛrləs/",
+     "zh": "粗心的",
+     "exEn": "Don't be careless on the test.",
+     "exZh": "考試的時候不要粗心。"
+    },
+    {
+     "en": "list",
+     "pos": "n.",
+     "ipa": "/lɪst/",
+     "zh": "清單；名單",
+     "exEn": "Mom has a shopping list.",
+     "exZh": "媽媽有一張購物清單。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Every Friday, one student takes Button home for the weekend.",
+     "zh": "每個星期五，會有一個同學帶 Button 回家過週末。",
+     "breakdown": [
+      [
+       "every Friday",
+       "每個星期五"
+      ],
+      [
+       "takes Button home",
+       "帶 Button 回家"
+      ],
+      [
+       "for the weekend",
+       "過週末"
+      ]
+     ]
+    },
+    {
+     "en": "But Finn is a little careless.",
+     "zh": "可是 Finn 有一點粗心。",
+     "breakdown": [
+      [
+       "but",
+       "可是"
+      ],
+      [
+       "a little",
+       "有一點"
+      ],
+      [
+       "careless",
+       "粗心的"
+      ]
+     ]
+    },
+    {
+     "en": "Take good care of her.",
+     "zh": "要好好照顧她喔。",
+     "breakdown": [
+      [
+       "take care of",
+       "照顧"
+      ],
+      [
+       "good",
+       "好好地"
+      ],
+      [
+       "her",
+       "她"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Class 7C has a class pet. Her name is Button. Button is a hamster. She is small, round, and brown, just like a button. She lives in a cage on the back table. She sleeps a lot in the day. Everyone in the class loves her.",
+     "zh": "7C 班有一隻班寵。她的名字叫 Button（鈕扣）。Button 是一隻倉鼠。她小小的、圓圓的、咖啡色的，就像一顆鈕扣。她住在教室後面桌子上的一個籠子裡。她白天很愛睡覺。班上每個人都好愛她。"
+    },
+    {
+     "en": "Every Friday, one student takes Button home for the weekend. On Monday, the student brings her back. Ms. Lin, the teacher, has a list on the wall. This week, the name on the list is Finn.",
+     "zh": "每個星期五，會有一個同學帶 Button 回家過週末。星期一，那位同學再把她帶回來。導師林老師在牆上貼了一張名單。這個星期，名單上的名字是 Finn。"
+    },
+    {
+     "en": "Finn is twelve. He loves games on his tablet. He can play for hours. But Finn is a little careless. He loses pencils. He forgets his homework. One day, he came to school in two different shoes! So when Ms. Lin reads his name, the class goes quiet.",
+     "zh": "Finn 十二歲。他超愛玩平板上的遊戲，一玩就是好幾個小時。可是 Finn 有一點粗心。他常常弄丟鉛筆，常常忘記寫作業。有一天，他還穿了兩隻不一樣的鞋子來上學！所以當林老師唸出他的名字時，全班一下子安靜了下來。"
+    },
+    {
+     "en": "\"Finn?\" says Ruby. She sits next to him. Ruby is very careful. Her pencils are always in a straight line. \"Are you sure?\" Finn smiles. \"Don't worry,\" he says. \"I can make a list.\" Ms. Lin gives him the cage. \"Button is your job this weekend,\" she says. \"Take good care of her.\"",
+     "zh": "「Finn？」Ruby 說。她坐在 Finn 旁邊。Ruby 做事非常仔細，她的鉛筆永遠排成一直線。「你確定嗎？」Finn 笑了笑。「別擔心，」他說，「我可以列一張清單。」林老師把籠子交給他。「這個週末，Button 就交給你了，」她說，「要好好照顧她喔。」"
+    },
+    {
+     "en": "On the bus, Finn holds the cage on his lap. Button looks at him with tiny black eyes. Finn takes out a pen and a piece of paper. At the top, he writes \"Button's List.\" He feels very grown-up. But this little hamster has a big plan too.",
+     "zh": "在公車上，Finn 把籠子放在腿上抱著。Button 用小小的黑眼睛看著他。Finn 拿出一枝筆和一張紙，在最上面寫下「Button 的清單」。他覺得自己好像大人一樣。可是，這隻小倉鼠也有一個大計畫。"
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "back": "後面的；回來",
+    "big": "大的",
+    "black": "黑色的",
+    "brings": "帶（回）",
+    "brown": "棕色的",
+    "bus": "公車",
+    "button": "鈕扣（Button 也是倉鼠的名字）",
+    "button's": "Button 的",
+    "c": "（班級代號 C）",
+    "cage": "籠子",
+    "came": "來（come 的過去式）",
+    "care": "照顧（take care of）",
+    "careful": "小心的",
+    "careless": "粗心的",
+    "class": "全班；班級",
+    "day": "天",
+    "different": "不一樣的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "feels": "覺得",
+    "forgets": "忘記",
+    "friday": "星期五",
+    "games": "遊戲",
+    "gives": "給",
+    "goes": "變得（goes quiet 安靜下來）",
+    "good": "好的",
+    "grown": "（grown-up 像大人的）",
+    "hamster": "倉鼠",
+    "has": "有",
+    "holds": "拿著",
+    "home": "家",
+    "homework": "功課",
+    "hours": "小時（複數）",
+    "job": "工作",
+    "lap": "（坐著時的）大腿上",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "list": "清單；名單",
+    "little": "一點；小的",
+    "lives": "住",
+    "looks": "看；看起來",
+    "loses": "弄丟",
+    "lot": "很多（a lot of）",
+    "loves": "很愛",
+    "make": "做；製作",
+    "monday": "星期一",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "next": "旁邊；下一個",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "pen": "筆",
+    "pencils": "鉛筆",
+    "pet": "寵物",
+    "piece": "一張（a piece of paper）",
+    "plan": "計畫",
+    "play": "玩；下（棋）",
+    "quiet": "安靜的",
+    "reads": "讀",
+    "round": "圓的",
+    "says": "說",
+    "school": "學校",
+    "shoes": "鞋子",
+    "sits": "坐",
+    "sleeps": "睡覺",
+    "small": "小的",
+    "smiles": "微笑",
+    "straight": "正的；直的",
+    "student": "學生",
+    "sure": "確定的",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "take": "（take care of 照顧）",
+    "takes": "帶（take…home 帶…回家）；拿",
+    "teacher": "老師",
+    "tiny": "很小的",
+    "top": "最上面",
+    "twelve": "十二",
+    "two": "二",
+    "wall": "牆",
+    "week": "星期",
+    "weekend": "週末",
+    "worry": "擔心",
+    "writes": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"careless\" mean?",
+     "options": [
+      "小心的",
+      "害羞的",
+      "生氣的",
+      "粗心的"
+     ],
+     "answer": 3,
+     "explain": "careless = 粗心的。Finn 常弄丟鉛筆、忘記寫作業，所以很粗心。注意 careful 才是「小心的」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "hamper",
+      "master",
+      "hamster",
+      "hammer"
+     ],
+     "answer": 2,
+     "explain": "hamster 是「倉鼠」。hammer 是鐵鎚，hamper 是籃子，master 是主人。",
+     "speak": "hamster"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Every Friday, one student takes Button home for the ____.",
+     "options": [
+      "game",
+      "weekend",
+      "bus",
+      "wall"
+     ],
+     "answer": 1,
+     "explain": "星期五帶回家、星期一帶回來，所以是 for the weekend（過週末）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Button live at school?",
+     "options": [
+      "In a cage on the back table",
+      "In Ms. Lin's desk",
+      "In a box by the door",
+      "In the library"
+     ],
+     "answer": 0,
+     "explain": "She lives in a cage on the back table.（她住在教室後面桌子上的籠子裡。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Finn love?",
+     "options": [
+      "Drawing cats",
+      "Reading books",
+      "Playing basketball",
+      "Games on his tablet"
+     ],
+     "answer": 3,
+     "explain": "He loves games on his tablet.（他很愛玩平板上的遊戲。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the class go quiet when Ms. Lin reads Finn's name?",
+     "options": [
+      "Ms. Lin is angry.",
+      "Finn is not in class.",
+      "They know Finn is a little careless.",
+      "They are very sleepy."
+     ],
+     "answer": 2,
+     "explain": "Finn 很粗心，大家擔心他照顧不好 Button，所以全班突然安靜下來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Ms. Lin makes a list of games.",
+      "Finn gets the class hamster for the weekend.",
+      "Finn loses his tablet on the bus.",
+      "Ruby gets a new hamster."
+     ],
+     "answer": 1,
+     "explain": "這課講粗心的 Finn 輪到週末帶班上的倉鼠 Button 回家。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Finn's Checklist",
+   "zhTitle": "Finn 的照顧清單",
+   "words": [
+    {
+     "en": "feed",
+     "pos": "v.",
+     "ipa": "/fid/",
+     "zh": "餵",
+     "exEn": "I feed my dog twice a day.",
+     "exZh": "我一天餵我的狗兩次。",
+     "forms": "feeds"
+    },
+    {
+     "en": "fresh",
+     "pos": "adj.",
+     "ipa": "/frɛʃ/",
+     "zh": "新鮮的",
+     "exEn": "These apples are very fresh.",
+     "exZh": "這些蘋果非常新鮮。"
+    },
+    {
+     "en": "cheek",
+     "pos": "n.",
+     "ipa": "/tʃik/",
+     "zh": "臉頰",
+     "exEn": "The baby has red cheeks.",
+     "exZh": "那個寶寶的臉頰紅紅的。",
+     "forms": "cheeks"
+    },
+    {
+     "en": "wheel",
+     "pos": "n.",
+     "ipa": "/wil/",
+     "zh": "（倉鼠的）滾輪；輪子",
+     "exEn": "My bike has a new front wheel.",
+     "exZh": "我的腳踏車換了一個新的前輪。"
+    },
+    {
+     "en": "awake",
+     "pos": "adj.",
+     "ipa": "/əˈweɪk/",
+     "zh": "醒著的",
+     "exEn": "Are you still awake?",
+     "exZh": "你還醒著嗎？"
+    },
+    {
+     "en": "forget",
+     "pos": "v.",
+     "ipa": "/fɚˈɡɛt/",
+     "zh": "忘記",
+     "exEn": "Don't forget your umbrella.",
+     "exZh": "別忘了帶你的雨傘。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Hamsters sleep in the day and play at night.",
+     "zh": "倉鼠白天睡覺、晚上玩。",
+     "breakdown": [
+      [
+       "hamsters",
+       "倉鼠（複數）"
+      ],
+      [
+       "sleep in the day",
+       "白天睡覺"
+      ],
+      [
+       "play at night",
+       "晚上玩"
+      ]
+     ]
+    },
+    {
+     "en": "Her cheeks get big and round.",
+     "zh": "她的臉頰變得又大又圓。",
+     "breakdown": [
+      [
+       "her cheeks",
+       "她的臉頰"
+      ],
+      [
+       "get big and round",
+       "變得又大又圓"
+      ]
+     ]
+    },
+    {
+     "en": "The little door is open.",
+     "zh": "小門是開著的。",
+     "breakdown": [
+      [
+       "the little door",
+       "那扇小門"
+      ],
+      [
+       "is open",
+       "是開著的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "At home, Finn puts the cage on his desk. His little brother, Milo, runs in. Milo is five. \"A mouse!\" he shouts. \"No, a hamster,\" Finn says. \"Her name is Button. Be gentle.\" Milo puts his face near the cage. \"Hi, Button,\" he whispers.",
+     "zh": "回到家，Finn 把籠子放在書桌上。他的弟弟 Milo 跑了進來。Milo 五歲。「有老鼠！」他大叫。「不是啦，是倉鼠，」Finn 說，「她叫 Button。動作要輕一點。」Milo 把臉湊到籠子旁邊。「嗨，Button，」他小聲地說。"
+    },
+    {
+     "en": "Then Finn writes his list. One: Feed Button every morning. Two: Give her fresh water every day. Three: Let her sleep in the day. Four: Close the cage door! He puts the list on the wall. \"Good list,\" Mom says. \"Now do it.\"",
+     "zh": "接著 Finn 寫下他的清單。第一：每天早上餵 Button。第二：每天給她新鮮的水。第三：白天讓她睡覺。第四：關好籠子的門！他把清單貼在牆上。「清單寫得不錯，」媽媽說，「現在要做到喔。」"
+    },
+    {
+     "en": "Finn feeds Button. He gives her fresh water. Button puts food in her cheeks. Hamsters carry food this way. Her cheeks get big and round. Milo laughs and laughs. \"She has a lunch box in her face!\"",
+     "zh": "Finn 餵了 Button，也給她新鮮的水。Button 把食物塞進臉頰裡。倉鼠就是用這種方式搬運食物的。她的臉頰變得又大又圓。Milo 笑個不停。「她的臉裡面有一個便當盒耶！」"
+    },
+    {
+     "en": "After dinner, Finn plays a dragon game on his tablet. \"Just one more level,\" he says. Then one more. And one more. At ten o'clock, Mom says, \"Bed, Finn!\" Now Button is awake. Hamsters sleep in the day and play at night. She runs on her wheel. Squeak, squeak, squeak.",
+     "zh": "晚餐後，Finn 在平板上玩一個龍的遊戲。「再一關就好，」他說。然後又一關，再一關。到了十點，媽媽說：「Finn，去睡覺！」這時 Button 醒來了。倉鼠白天睡覺、晚上玩。她在滾輪上跑啊跑。吱、吱、吱。"
+    },
+    {
+     "en": "Finn says good night to Button. He does not forget that. Then he jumps into bed. He does not look at his list. In the morning, the room is very quiet. Too quiet. Finn looks at the cage. The little door is open. The cage is empty.",
+     "zh": "Finn 跟 Button 說晚安，這件事他沒有忘記。然後他跳上床，沒有看他的清單。到了早上，房間好安靜。安靜得太過頭了。Finn 看向籠子，小門是開著的。籠子裡空空的。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "awake": "醒著的",
+    "bed": "床",
+    "big": "大的",
+    "box": "盒子（lunch box 便當盒）",
+    "brother": "弟弟；哥哥",
+    "button": "鈕扣（這裡是倉鼠的名字 Button）",
+    "cage": "籠子",
+    "carry": "搬運；帶",
+    "cheeks": "臉頰",
+    "close": "關上",
+    "day": "天",
+    "desk": "書桌",
+    "dinner": "晚餐",
+    "door": "門",
+    "dragon": "龍",
+    "empty": "空的",
+    "every": "每一個",
+    "face": "臉",
+    "feed": "餵",
+    "feeds": "餵",
+    "five": "五",
+    "food": "食物",
+    "forget": "忘記",
+    "four": "四",
+    "fresh": "新鮮的",
+    "game": "比賽；一盤棋；遊戲",
+    "gentle": "溫柔的；輕輕的",
+    "get": "變得",
+    "give": "給",
+    "gives": "給",
+    "good": "好的",
+    "hamster": "倉鼠",
+    "hamsters": "倉鼠（複數）",
+    "has": "有",
+    "hi": "嗨",
+    "home": "家",
+    "jumps": "跳",
+    "laughs": "笑",
+    "let": "讓（let's 我們一起…吧）",
+    "level": "（遊戲的）關卡",
+    "list": "清單",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lunch": "午餐",
+    "mom": "媽媽",
+    "more": "更多",
+    "morning": "早上",
+    "mouse": "老鼠",
+    "name": "名字",
+    "near": "近的",
+    "night": "晚上",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "open": "開著的",
+    "play": "玩；下（棋）",
+    "plays": "玩；下（棋）",
+    "puts": "放",
+    "quiet": "安靜的",
+    "room": "房間",
+    "round": "圓的",
+    "runs": "跑",
+    "says": "說",
+    "shouts": "大喊",
+    "sleep": "睡覺",
+    "squeak": "吱（滾輪的聲音）",
+    "tablet": "平板電腦",
+    "ten": "十",
+    "three": "三",
+    "two": "二",
+    "wall": "牆",
+    "water": "水",
+    "way": "方式",
+    "wheel": "（倉鼠的）滾輪",
+    "whispers": "小聲說",
+    "writes": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"awake\" mean?",
+     "options": [
+      "餓的",
+      "安靜的",
+      "醒著的",
+      "睡著的"
+     ],
+     "answer": 2,
+     "explain": "awake = 醒著的。晚上 Button 醒來了，在滾輪上跑。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "well",
+      "wheel",
+      "while",
+      "whale"
+     ],
+     "answer": 1,
+     "explain": "wheel 是「輪子、滾輪」。while 是「當…的時候」，whale 是鯨魚，well 是「很好地」。",
+     "speak": "wheel"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Two: Give her ____ water every day.",
+     "options": [
+      "fresh",
+      "dark",
+      "loud",
+      "tired"
+     ],
+     "answer": 0,
+     "explain": "給倉鼠的水要是 fresh water（新鮮的水）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Milo think Button is at first?",
+     "options": [
+      "A rabbit",
+      "A cat",
+      "A bird",
+      "A mouse"
+     ],
+     "answer": 3,
+     "explain": "Milo 一看到就大叫：A mouse!（有老鼠！）"
+    },
+    {
+     "type": "reading",
+     "prompt": "When does Finn stop playing his game?",
+     "options": [
+      "Before dinner",
+      "At midnight",
+      "At ten o'clock, when Mom says \"Bed!\"",
+      "After one level"
+     ],
+     "answer": 2,
+     "explain": "At ten o'clock, Mom says, \"Bed, Finn!\" 他一直玩「再一關」，玩到十點。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Finn probably forget to do?",
+     "options": [
+      "Write his list",
+      "Close the cage door",
+      "Feed Button",
+      "Say good night to Button"
+     ],
+     "answer": 1,
+     "explain": "他有餵 Button、有寫清單、有說晚安，但沒看清單上的第四條，早上籠子的門是開的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Finn's first night with Button and the empty cage in the morning",
+      "Milo's new pet mouse",
+      "A dragon game that Finn wins",
+      "Mom's list for Finn"
+     ],
+     "answer": 0,
+     "explain": "這課講 Finn 照顧 Button 的第一個晚上，結果早上籠子空了。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Where Is Button?",
+   "zhTitle": "Button 在哪裡？",
+   "words": [
+    {
+     "en": "search",
+     "pos": "v.",
+     "ipa": "/sɝtʃ/",
+     "zh": "搜尋；仔細找",
+     "exEn": "We search the park for my lost ball.",
+     "exZh": "我們在公園裡到處找我弄丟的球。",
+     "forms": "searches"
+    },
+    {
+     "en": "fridge",
+     "pos": "n.",
+     "ipa": "/frɪdʒ/",
+     "zh": "冰箱",
+     "exEn": "The milk is in the fridge.",
+     "exZh": "牛奶在冰箱裡。"
+    },
+    {
+     "en": "flashlight",
+     "pos": "n.",
+     "ipa": "/ˈflæʃˌlaɪt/",
+     "zh": "手電筒",
+     "exEn": "Take a flashlight when you go camping.",
+     "exZh": "去露營的時候要帶手電筒。"
+    },
+    {
+     "en": "dust",
+     "pos": "n.",
+     "ipa": "/dʌst/",
+     "zh": "灰塵",
+     "exEn": "There is dust on the old books.",
+     "exZh": "那些舊書上有灰塵。"
+    },
+    {
+     "en": "inside",
+     "pos": "prep.",
+     "ipa": "/ɪnˈsaɪd/",
+     "zh": "在…裡面",
+     "exEn": "The keys are inside my bag.",
+     "exZh": "鑰匙在我的包包裡面。"
+    },
+    {
+     "en": "fault",
+     "pos": "n.",
+     "ipa": "/fɔlt/",
+     "zh": "錯；過錯",
+     "exEn": "It is not your fault.",
+     "exZh": "這不是你的錯。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He looks under the fridge.",
+     "zh": "他往冰箱底下看。",
+     "breakdown": [
+      [
+       "looks under",
+       "往…底下看"
+      ],
+      [
+       "the fridge",
+       "冰箱"
+      ]
+     ]
+    },
+    {
+     "en": "She looks inside every shoe.",
+     "zh": "每一隻鞋子裡面她都看了。",
+     "breakdown": [
+      [
+       "looks inside",
+       "往…裡面看"
+      ],
+      [
+       "every shoe",
+       "每一隻鞋子"
+      ]
+     ]
+    },
+    {
+     "en": "\"This is my fault,\" he says quietly.",
+     "zh": "「都是我的錯，」他小聲地說。",
+     "breakdown": [
+      [
+       "this is my fault",
+       "這是我的錯"
+      ],
+      [
+       "says quietly",
+       "小聲地說"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"Mom! Dad! Button is gone!\" Finn runs down the stairs in his pajamas. Dad drops his toast. Mom puts down her coffee. Milo starts to cry. \"Is Button lost?\" \"We can find her,\" Mom says. \"Everyone, search the house!\"",
+     "zh": "「媽！爸！Button 不見了！」Finn 穿著睡衣衝下樓梯。爸爸的吐司掉了下去，媽媽放下了咖啡，Milo 哭了起來。「Button 走丟了嗎？」「我們找得到她的，」媽媽說，「大家一起把家裡找一遍！」"
+    },
+    {
+     "en": "Dad gets a flashlight and lies on the kitchen floor. He looks under the fridge. \"I see something!\" he says. He pulls out a toy car, an old grape, and a lot of dust. But no Button. Dad sneezes three times. \"Achoo! Not here.\"",
+     "zh": "爸爸拿了一支手電筒，趴在廚房地板上，往冰箱底下看。「我看到東西了！」他說。他拉出了一台玩具車、一顆放很久的葡萄，還有一大堆灰塵。可是沒有 Button。爸爸連打了三個噴嚏。「哈啾！不在這裡。」"
+    },
+    {
+     "en": "Mom checks the shoes by the front door. She looks inside every shoe. In Dad's big brown shoe, she finds a sock. In Finn's sneaker, she finds a cookie. \"Finn, why is there a cookie in your shoe?\" Finn shrugs. \"I don't know. I'm careless, remember?\"",
+     "zh": "媽媽檢查前門旁邊的鞋子，每一隻鞋子裡面她都看了。在爸爸那雙咖啡色大鞋裡，她找到一隻襪子。在 Finn 的運動鞋裡，她找到一片餅乾。「Finn，你的鞋子裡為什麼有餅乾？」Finn 聳聳肩。「我也不知道。我很粗心嘛，記得嗎？」"
+    },
+    {
+     "en": "Milo searches his toy box. \"Button loves my dinosaurs,\" he says. He pulls out toy after toy. A green dinosaur. A red ball. A robot with one arm. Then Milo holds up something small, round, and brown. \"I found her!\" Everyone runs to him. It is a teddy bear.",
+     "zh": "Milo 翻找他的玩具箱。「Button 最喜歡我的恐龍了，」他說。他把玩具一個接一個拿出來。一隻綠色恐龍。一顆紅色的球。一個只有一隻手臂的機器人。接著，Milo 舉起一個小小的、圓圓的、咖啡色的東西。「我找到她了！」大家都衝了過去。結果是一隻泰迪熊。"
+    },
+    {
+     "en": "Finn sits on the stairs. He looks at his list. Number four says, \"Close the cage door!\" His face gets hot. \"This is my fault,\" he says quietly. Then Milo points at the floor. \"Look!\" There is a tiny seed on the floor. And another one. And another one.",
+     "zh": "Finn 坐在樓梯上，看著他的清單。第四條寫著：「關好籠子的門！」他的臉一陣發燙。「都是我的錯，」他小聲地說。這時 Milo 指著地板。「你看！」地上有一顆小小的種子。還有一顆。又一顆。"
+    }
+   ],
+   "gloss": {
+    "achoo": "哈啾（打噴嚏的聲音）",
+    "after": "在…之後",
+    "another": "另一個",
+    "arm": "手臂",
+    "ball": "球",
+    "bear": "熊（teddy bear 泰迪熊）",
+    "big": "大的",
+    "box": "箱子（toy box 玩具箱）",
+    "brown": "咖啡色的；棕色的",
+    "button": "鈕扣（這裡是倉鼠的名字 Button）",
+    "cage": "籠子",
+    "car": "車",
+    "careless": "粗心的",
+    "checks": "檢查",
+    "close": "近的；接近的",
+    "coffee": "咖啡（coffee table 茶几）",
+    "cookie": "餅乾",
+    "cry": "哭",
+    "dad": "爸爸",
+    "dad's": "爸爸的",
+    "dinosaur": "恐龍",
+    "dinosaurs": "恐龍（複數）",
+    "door": "門",
+    "down": "往下",
+    "drops": "掉下",
+    "dust": "灰塵",
+    "every": "每一個",
+    "everyone": "每個人",
+    "face": "臉",
+    "fault": "錯；過錯",
+    "find": "找到",
+    "finds": "找到",
+    "flashlight": "手電筒",
+    "floor": "地板",
+    "found": "找到（過去式）",
+    "four": "四",
+    "fridge": "冰箱",
+    "front": "前面的",
+    "gets": "變得",
+    "gone": "不見了",
+    "grape": "葡萄",
+    "green": "綠色的",
+    "here": "這裡",
+    "holds": "舉起；拿著",
+    "hot": "熱的",
+    "house": "房子",
+    "inside": "在…裡面",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "lies": "躺；趴",
+    "list": "清單",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lost": "走丟的；迷路的",
+    "lot": "很多（a lot of）",
+    "loves": "很愛",
+    "mom": "媽媽",
+    "number": "第…條；號碼",
+    "old": "放很久的；舊的",
+    "one": "一；一個",
+    "pajamas": "睡衣",
+    "points": "指著",
+    "pulls": "拉出",
+    "puts": "放",
+    "quietly": "小聲地",
+    "red": "紅色的",
+    "remember": "記得",
+    "robot": "機器人",
+    "round": "圓的",
+    "runs": "跑",
+    "says": "說",
+    "search": "搜尋；仔細找",
+    "searches": "翻找；搜尋",
+    "see": "看見",
+    "seed": "種子",
+    "shoe": "鞋子",
+    "shoes": "鞋子",
+    "shrugs": "聳肩",
+    "sits": "坐",
+    "small": "小的",
+    "sneaker": "運動鞋",
+    "sneezes": "打噴嚏",
+    "sock": "襪子",
+    "something": "某個東西",
+    "stairs": "樓梯",
+    "starts": "開始",
+    "teddy": "（teddy bear 泰迪熊）",
+    "three": "三",
+    "times": "次",
+    "tiny": "很小的",
+    "toast": "吐司",
+    "toy": "玩具",
+    "under": "在…下面"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"fridge\" mean?",
+     "options": [
+      "書包",
+      "冰箱",
+      "沙發",
+      "樓梯"
+     ],
+     "answer": 1,
+     "explain": "fridge = 冰箱。爸爸趴在廚房地板上，往冰箱底下看。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "flashlight",
+      "flashcard",
+      "highlight",
+      "sunlight"
+     ],
+     "answer": 0,
+     "explain": "flashlight 是「手電筒」。flashcard 是字卡，highlight 是重點，sunlight 是陽光。",
+     "speak": "flashlight"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Button is lost. Mom says, \"Everyone, ____ the house to find her!\"",
+     "options": [
+      "sell",
+      "paint",
+      "leave",
+      "search"
+     ],
+     "answer": 3,
+     "explain": "要找到 Button，就要 search the house（把家裡仔細找一遍）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Dad find under the fridge?",
+     "options": [
+      "A teddy bear",
+      "Button",
+      "A toy car, an old grape, and dust",
+      "A sock and a cookie"
+     ],
+     "answer": 2,
+     "explain": "He pulls out a toy car, an old grape, and a lot of dust. 但沒有 Button。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is in Finn's sneaker?",
+     "options": [
+      "A toy car",
+      "A cookie",
+      "A sock",
+      "A seed"
+     ],
+     "answer": 1,
+     "explain": "In Finn's sneaker, she finds a cookie.（媽媽在 Finn 的運動鞋裡找到一片餅乾。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Finn's face get hot?",
+     "options": [
+      "He knows he did not close the cage door.",
+      "The kitchen is very hot.",
+      "He runs up and down the stairs.",
+      "He is angry with Milo."
+     ],
+     "answer": 0,
+     "explain": "他看到清單第四條「關好籠子的門」，知道是自己的錯，覺得很難為情。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Dad cleans the fridge.",
+      "Milo gets a new teddy bear.",
+      "Mom buys new shoes.",
+      "The family searches the house for Button."
+     ],
+     "answer": 3,
+     "explain": "這課講全家人在冰箱底下、鞋子裡、玩具箱裡到處找 Button。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "A Trail of Seeds",
+   "zhTitle": "一路的種子",
+   "words": [
+    {
+     "en": "follow",
+     "pos": "v.",
+     "ipa": "/ˈfɑloʊ/",
+     "zh": "跟著；沿著走",
+     "exEn": "Follow me to the library.",
+     "exZh": "跟著我去圖書館。"
+    },
+    {
+     "en": "hide",
+     "pos": "v.",
+     "ipa": "/haɪd/",
+     "zh": "躲藏；藏",
+     "exEn": "My cat likes to hide under the bed.",
+     "exZh": "我的貓喜歡躲在床底下。"
+    },
+    {
+     "en": "dark",
+     "pos": "adj.",
+     "ipa": "/dɑrk/",
+     "zh": "暗的",
+     "exEn": "It gets dark at six in winter.",
+     "exZh": "冬天六點天就黑了。"
+    },
+    {
+     "en": "probably",
+     "pos": "adv.",
+     "ipa": "/ˈprɑbəbli/",
+     "zh": "大概；很可能",
+     "exEn": "It will probably rain today.",
+     "exZh": "今天大概會下雨。"
+    },
+    {
+     "en": "midnight",
+     "pos": "n.",
+     "ipa": "/ˈmɪdˌnaɪt/",
+     "zh": "半夜；午夜十二點",
+     "exEn": "I never stay up until midnight.",
+     "exZh": "我從來不會熬夜到半夜。"
+    },
+    {
+     "en": "sound",
+     "pos": "n.",
+     "ipa": "/saʊnd/",
+     "zh": "聲音",
+     "exEn": "I like the sound of the rain.",
+     "exZh": "我喜歡雨的聲音。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Hamsters like to hide in small, dark places.",
+     "zh": "倉鼠喜歡躲在又小又暗的地方。",
+     "breakdown": [
+      [
+       "like to hide",
+       "喜歡躲"
+      ],
+      [
+       "in small, dark places",
+       "在又小又暗的地方"
+      ]
+     ]
+    },
+    {
+     "en": "If some seeds are gone, she is in that room.",
+     "zh": "如果哪個房間的種子不見了，她就在那個房間裡。",
+     "breakdown": [
+      [
+       "if",
+       "如果"
+      ],
+      [
+       "some seeds are gone",
+       "有些種子不見了"
+      ],
+      [
+       "she is in that room",
+       "她就在那個房間"
+      ]
+     ]
+    },
+    {
+     "en": "The house is dark and quiet.",
+     "zh": "家裡又暗又安靜。",
+     "breakdown": [
+      [
+       "the house",
+       "家裡；房子"
+      ],
+      [
+       "dark and quiet",
+       "又暗又安靜"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Finn and Milo follow the seeds. They go past the kitchen, past the sofa, and up the stairs. Then the seeds stop. There are no more. \"Where are you, Button?\" Finn calls. Nobody answers. Of course not. Hamsters can't talk.",
+     "zh": "Finn 和 Milo 沿著種子一路找。他們經過廚房、經過沙發，再走上樓梯。然後種子就沒了，一顆也不剩。「Button，你在哪裡？」Finn 喊著。沒有人回答。當然沒有，倉鼠又不會講話。"
+    },
+    {
+     "en": "Finn calls Ruby on video. Ruby has two hamsters at home. \"Don't worry,\" she says. \"Hamsters like to hide in small, dark places. In the day, Button is probably asleep.\" \"So how can I find her?\" Finn asks.",
+     "zh": "Finn 打視訊電話給 Ruby。Ruby 家裡養了兩隻倉鼠。「別擔心，」她說，「倉鼠喜歡躲在又小又暗的地方。白天的時候，Button 大概在睡覺。」「那我要怎麼找到她？」Finn 問。"
+    },
+    {
+     "en": "\"She wakes up at night,\" Ruby says. \"So put a few seeds in every room. In the morning, check the seeds. If some seeds are gone, she is in that room.\" Finn writes it down. For once, he does not lose the paper.",
+     "zh": "「她晚上會醒來，」Ruby 說，「所以在每個房間都放幾顆種子。早上再去檢查。如果哪個房間的種子不見了，她就在那個房間裡。」Finn 把這些寫了下來。這一次，他難得沒有把紙弄丟。"
+    },
+    {
+     "en": "That evening, Finn puts a few seeds in every room. The kitchen, the bathroom, Milo's room, his own room. He puts a little water near the seeds too. Milo draws a picture of Button with a big heart. He puts it next to his bed.",
+     "zh": "那天傍晚，Finn 在每個房間都放了幾顆種子：廚房、浴室、Milo 的房間，還有他自己的房間。他也在種子旁邊放了一點水。Milo 畫了一張 Button 的圖，旁邊畫了一顆大大的愛心，放在他的床邊。"
+    },
+    {
+     "en": "Finn does not play games that night. He sits on his bed with a flashlight. What can he say to Ms. Lin on Monday? \"I'm sorry, Button,\" he whispers. Slowly, his eyes close. At midnight, Finn wakes up. The house is dark and quiet. Then he hears a small sound. Crunch, crunch, crunch. The sound is very close. It is in his room.",
+     "zh": "那天晚上，Finn 沒有玩遊戲。他拿著手電筒坐在床上。星期一他要怎麼跟林老師說？「對不起，Button，」他小聲地說。慢慢地，他的眼睛閉上了。到了半夜，Finn 醒了過來。家裡又暗又安靜。接著，他聽到一個小小的聲音。喀滋、喀滋、喀滋。那個聲音很近，就在他的房間裡。"
+    }
+   ],
+   "gloss": {
+    "answers": "回答",
+    "asks": "問",
+    "asleep": "睡著的",
+    "bathroom": "浴室",
+    "bed": "床",
+    "big": "大的",
+    "button": "鈕扣（這裡是倉鼠的名字 Button）",
+    "calls": "打電話給；大喊",
+    "check": "檢查",
+    "close": "近的；接近的",
+    "course": "（of course 當然）",
+    "crunch": "喀滋（咬東西的聲音）",
+    "dark": "暗的",
+    "day": "天",
+    "down": "向下",
+    "draws": "畫",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "eyes": "眼睛",
+    "few": "幾個（a few 一些）",
+    "find": "找到",
+    "flashlight": "手電筒",
+    "follow": "跟著；沿著走",
+    "games": "遊戲",
+    "go": "去；圍棋（Go）",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "hamsters": "倉鼠（複數）",
+    "has": "有",
+    "hears": "聽到",
+    "heart": "愛心；心",
+    "hide": "躲藏；藏",
+    "home": "家",
+    "house": "房子",
+    "if": "如果（what if 萬一）",
+    "kitchen": "廚房",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lose": "弄丟",
+    "midnight": "半夜；午夜十二點",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "ms": "女士（稱呼）",
+    "near": "近的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "once": "一次（for once 難得一次）",
+    "own": "自己的",
+    "paper": "紙；考卷",
+    "past": "經過",
+    "picture": "圖畫",
+    "places": "地方",
+    "play": "玩；下（棋）",
+    "probably": "大概；很可能",
+    "put": "放",
+    "puts": "放",
+    "quiet": "安靜的",
+    "room": "房間",
+    "say": "說",
+    "says": "說",
+    "seeds": "種子（複數）",
+    "sits": "坐",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "sofa": "沙發",
+    "some": "一些",
+    "sorry": "抱歉",
+    "sound": "聲音",
+    "stairs": "樓梯",
+    "stop": "（到這裡就）沒了；停止",
+    "talk": "說話",
+    "two": "二",
+    "video": "視訊；影片",
+    "wakes": "醒來",
+    "water": "水",
+    "whispers": "小聲說",
+    "worry": "擔心",
+    "writes": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"hide\" mean?",
+     "options": [
+      "躲藏",
+      "跳舞",
+      "打掃",
+      "生氣"
+     ],
+     "answer": 0,
+     "explain": "hide = 躲藏。倉鼠喜歡躲在又小又暗的地方。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "midday",
+      "moonlight",
+      "nightlight",
+      "midnight"
+     ],
+     "answer": 3,
+     "explain": "midnight 是「半夜」。midday 是中午，moonlight 是月光，nightlight 是小夜燈。",
+     "speak": "midnight"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Hamsters like to hide in small, ____ places.",
+     "options": [
+      "busy",
+      "sunny",
+      "dark",
+      "loud"
+     ],
+     "answer": 2,
+     "explain": "倉鼠喜歡躲在又小又暗（dark）的地方。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who does Finn call for help?",
+     "options": [
+      "Milo",
+      "Ruby",
+      "Ms. Lin",
+      "Dad"
+     ],
+     "answer": 1,
+     "explain": "Finn calls Ruby on video. Ruby 家裡養了兩隻倉鼠。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Ruby's plan?",
+     "options": [
+      "Put a few seeds in every room and check them in the morning.",
+      "Buy a new hamster.",
+      "Call Ms. Lin.",
+      "Look under the fridge again."
+     ],
+     "answer": 0,
+     "explain": "Ruby 說：在每個房間放幾顆種子，早上再檢查哪裡的種子不見了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"For once, he does not lose the paper.\" What does \"for once\" mean here?",
+     "options": [
+      "每一次",
+      "從來沒有",
+      "第一名",
+      "難得這一次"
+     ],
+     "answer": 3,
+     "explain": "Finn 平常很粗心、常弄丟東西，這次卻沒弄丟，所以 for once 是「難得這一次」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Finn plays games all night.",
+      "Milo learns to draw hearts.",
+      "Finn makes a plan to find Button and hears a sound at night.",
+      "Ruby takes Button home."
+     ],
+     "answer": 2,
+     "explain": "這課講 Finn 照 Ruby 的方法放種子，半夜聽到喀滋喀滋的聲音。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Crunch, Crunch",
+   "zhTitle": "喀滋喀滋",
+   "words": [
+    {
+     "en": "shine",
+     "pos": "v.",
+     "ipa": "/ʃaɪn/",
+     "zh": "照（光）；發光",
+     "exEn": "Shine the light on the map, please.",
+     "exZh": "請用燈照一下地圖。",
+     "forms": "shines"
+    },
+    {
+     "en": "schoolbag",
+     "pos": "n.",
+     "ipa": "/ˈskulˌbæɡ/",
+     "zh": "書包",
+     "exEn": "My schoolbag is very heavy today.",
+     "exZh": "我今天的書包好重。"
+    },
+    {
+     "en": "nest",
+     "pos": "n.",
+     "ipa": "/nɛst/",
+     "zh": "窩；巢",
+     "exEn": "There are three eggs in the nest.",
+     "exZh": "鳥巢裡有三顆蛋。"
+    },
+    {
+     "en": "chew",
+     "pos": "v.",
+     "ipa": "/tʃu/",
+     "zh": "咬；嚼",
+     "exEn": "Dogs like to chew shoes.",
+     "exZh": "狗喜歡咬鞋子。",
+     "forms": "chewed"
+    },
+    {
+     "en": "homework",
+     "pos": "n.",
+     "ipa": "/ˈhoʊmˌwɝk/",
+     "zh": "回家作業；功課",
+     "exEn": "I do my homework after dinner.",
+     "exZh": "我晚餐後寫功課。"
+    },
+    {
+     "en": "twice",
+     "pos": "adv.",
+     "ipa": "/twaɪs/",
+     "zh": "兩次",
+     "exEn": "I brush my teeth twice a day.",
+     "exZh": "我一天刷兩次牙。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He shines it around the room.",
+     "zh": "他用手電筒往房間四周照。",
+     "breakdown": [
+      [
+       "shines it",
+       "用它照"
+      ],
+      [
+       "around the room",
+       "房間四周"
+      ]
+     ]
+    },
+    {
+     "en": "Button chewed it into little pieces.",
+     "zh": "Button 把它咬成了一小片一小片。",
+     "breakdown": [
+      [
+       "chewed it",
+       "把它咬"
+      ],
+      [
+       "into little pieces",
+       "成小碎片"
+      ]
+     ]
+    },
+    {
+     "en": "Then he checks it twice.",
+     "zh": "接著他檢查了兩次。",
+     "breakdown": [
+      [
+       "then",
+       "接著"
+      ],
+      [
+       "checks it",
+       "檢查它"
+      ],
+      [
+       "twice",
+       "兩次"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Finn takes his flashlight. He shines it around the room. First, he checks the seeds by his door. They are gone! Button is here. But where? He looks under his bed. Only socks. He looks behind his desk. Only dust. Crunch, crunch. The sound comes again.",
+     "zh": "Finn 拿起手電筒，往房間四周照。首先，他檢查門邊的種子。種子不見了！Button 就在這裡。可是在哪裡呢？他往床底下看，只有襪子。他往書桌後面看，只有灰塵。喀滋、喀滋。那個聲音又出現了。"
+    },
+    {
+     "en": "Finn moves very slowly. The sound is near his chair. His schoolbag is on the chair, and it is a little open. Crunch, crunch. Finn opens the bag and shines the light inside. Two tiny black eyes look up at him.",
+     "zh": "Finn 非常慢地移動。聲音就在他的椅子附近。他的書包放在椅子上，開了一個小縫。喀滋、喀滋。Finn 打開書包，用手電筒往裡面照。兩顆小小的黑眼睛正抬頭看著他。"
+    },
+    {
+     "en": "It is Button! She is sitting on his math book. Her cheeks are full of seeds. Around her is a soft nest of tiny paper pieces. Finn looks closer. The paper is his math homework. Button chewed it into little pieces. Now it is her bed.",
+     "zh": "是 Button！她正坐在他的數學課本上，臉頰裡塞滿了種子。她的身邊有一個用小紙片堆成的軟軟的窩。Finn 靠近一看，那些紙是他的數學作業。Button 把它咬成了一小片一小片，現在變成她的床了。"
+    },
+    {
+     "en": "Finn laughs quietly. He picks Button up with both hands. She is warm and soft. He puts her back in the cage and closes the door. Then he checks it twice. Then he checks it one more time. \"Good night, Button,\" he says. Button runs to her wheel. Squeak, squeak.",
+     "zh": "Finn 輕輕地笑了。他用兩隻手把 Button 捧起來，她暖暖的、軟軟的。他把她放回籠子，關上門。接著他檢查了兩次，然後又再檢查了一次。「晚安，Button，」他說。Button 跑向她的滾輪。吱、吱。"
+    },
+    {
+     "en": "In the morning, the whole family cheers. Milo says hello to Button again and again. Dad laughs. \"So the hamster really ate your homework!\" Everyone laughs. But Finn looks at the paper pieces. What can he tell Ms. Lin? Then he looks at his tablet. He has an idea.",
+     "zh": "到了早上，全家人都歡呼了起來。Milo 一直跟 Button 打招呼，說了一次又一次。爸爸笑著說：「所以倉鼠真的把你的作業吃掉了！」大家都笑了。可是 Finn 看著那些紙片。他要怎麼跟林老師說呢？接著，他看了看他的平板。他想到一個點子。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "around": "在…周圍；到處",
+    "ate": "吃掉（eat 的過去式）",
+    "back": "回（原處）",
+    "bag": "包包；書包",
+    "bed": "床",
+    "behind": "在…後面",
+    "black": "黑色的",
+    "book": "書",
+    "both": "兩個都",
+    "button": "鈕扣（這裡是倉鼠的名字 Button）",
+    "cage": "籠子",
+    "chair": "椅子",
+    "checks": "檢查",
+    "cheeks": "臉頰",
+    "cheers": "歡呼",
+    "chewed": "咬；嚼（chew 的過去式）",
+    "closer": "更靠近地",
+    "closes": "關閉",
+    "comes": "來",
+    "crunch": "喀滋（咬東西的聲音）",
+    "dad": "爸爸",
+    "desk": "書桌",
+    "door": "門",
+    "dust": "灰塵",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "family": "家人；家庭",
+    "first": "第一",
+    "flashlight": "手電筒",
+    "full": "滿的",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "good": "好的",
+    "hamster": "倉鼠",
+    "hands": "手（複數）",
+    "has": "有",
+    "hello": "喂；哈囉",
+    "here": "這裡",
+    "homework": "回家作業；功課",
+    "idea": "點子",
+    "inside": "在裡面",
+    "laughs": "笑",
+    "light": "光；燈光",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "math": "數學",
+    "more": "更多",
+    "morning": "早上",
+    "moves": "移動",
+    "ms": "女士（稱呼）",
+    "near": "近的",
+    "nest": "窩；巢",
+    "night": "晚上",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "開著的",
+    "opens": "打開",
+    "paper": "紙；考卷",
+    "picks": "（pick up 拿起；捧起）",
+    "pieces": "碎片；小片",
+    "puts": "放",
+    "quietly": "小聲地",
+    "really": "真的",
+    "room": "房間",
+    "runs": "跑",
+    "says": "說",
+    "schoolbag": "書包",
+    "seeds": "種子（複數）",
+    "shines": "照（光）",
+    "sitting": "坐著",
+    "slowly": "慢慢地",
+    "socks": "襪子",
+    "soft": "軟的",
+    "sound": "聲音",
+    "squeak": "吱（滾輪的聲音）",
+    "tablet": "平板電腦",
+    "takes": "拿；花（時間）",
+    "tell": "說；告訴",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "twice": "兩次",
+    "two": "二",
+    "under": "在…下面",
+    "warm": "溫暖的",
+    "wheel": "（倉鼠的）滾輪",
+    "whole": "整個"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"chew\" mean?",
+     "options": [
+      "喝",
+      "唱",
+      "跑",
+      "咬；嚼"
+     ],
+     "answer": 3,
+     "explain": "chew = 咬、嚼。Button 把 Finn 的數學作業咬成小碎片。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "price",
+      "slice",
+      "twice",
+      "twist"
+     ],
+     "answer": 2,
+     "explain": "twice 是「兩次」。twist 是扭轉，price 是價格，slice 是一片。",
+     "speak": "twice"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He closes the cage door. Then he checks it ____. Then he checks it one more time.",
+     "options": [
+      "nobody",
+      "twice",
+      "angry",
+      "under"
+     ],
+     "answer": 1,
+     "explain": "檢查 twice（兩次），然後再檢查一次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where is Button?",
+     "options": [
+      "In Finn's schoolbag",
+      "Under Finn's bed",
+      "Behind the desk",
+      "In Milo's toy box"
+     ],
+     "answer": 0,
+     "explain": "Finn 打開椅子上的書包，看到兩顆小黑眼睛，Button 就在書包裡。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Button's nest made of?",
+     "options": [
+      "Socks",
+      "Seeds",
+      "Dad's toast",
+      "Finn's math homework"
+     ],
+     "answer": 3,
+     "explain": "The paper is his math homework. Button 把它咬碎，做成了窩。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Dad say, \"So the hamster really ate your homework!\"?",
+     "options": [
+      "Button is very hungry.",
+      "Dad likes math.",
+      "Button chewed Finn's homework into pieces.",
+      "Finn forgot his homework at school."
+     ],
+     "answer": 2,
+     "explain": "大家常開玩笑說「作業被狗吃了」，這次 Button 真的把作業咬碎了，所以爸爸這樣說。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Dad buys a new schoolbag.",
+      "Finn finds Button in his schoolbag.",
+      "Finn finishes his math homework.",
+      "Button runs away again."
+     ],
+     "answer": 1,
+     "explain": "這課講 Finn 半夜循著聲音，在自己的書包裡找到 Button。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Button's Big Video",
+   "zhTitle": "Button 的教學影片",
+   "words": [
+    {
+     "en": "video",
+     "pos": "n.",
+     "ipa": "/ˈvɪdioʊ/",
+     "zh": "影片；視訊",
+     "exEn": "We watch a funny video in class.",
+     "exZh": "我們在課堂上看了一支好笑的影片。"
+    },
+    {
+     "en": "film",
+     "pos": "v.",
+     "ipa": "/fɪlm/",
+     "zh": "拍攝",
+     "exEn": "Dad films my piano show.",
+     "exZh": "爸爸拍下我的鋼琴表演。",
+     "forms": "films"
+    },
+    {
+     "en": "truth",
+     "pos": "n.",
+     "ipa": "/truθ/",
+     "zh": "實話；真相",
+     "exEn": "Please tell me the truth.",
+     "exZh": "請跟我說實話。"
+    },
+    {
+     "en": "clap",
+     "pos": "v.",
+     "ipa": "/klæp/",
+     "zh": "拍手",
+     "exEn": "The kids clap after the song.",
+     "exZh": "歌唱完後，孩子們都拍手。",
+     "forms": "claps"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "I am proud of my little sister.",
+     "exZh": "我以我妹妹為榮。"
+    },
+    {
+     "en": "responsible",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɑnsəbəl/",
+     "zh": "負責任的",
+     "exEn": "A pet owner must be responsible.",
+     "exZh": "養寵物的人一定要負責任。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He tells Ms. Lin the truth.",
+     "zh": "他把實話告訴林老師。",
+     "breakdown": [
+      [
+       "tells",
+       "告訴"
+      ],
+      [
+       "Ms. Lin",
+       "林老師"
+      ],
+      [
+       "the truth",
+       "實話"
+      ]
+     ]
+    },
+    {
+     "en": "Everyone laughs at the schoolbag part.",
+     "zh": "看到書包那一段，大家都笑了。",
+     "breakdown": [
+      [
+       "laughs at",
+       "因為…而笑"
+      ],
+      [
+       "the schoolbag part",
+       "書包那一段"
+      ]
+     ]
+    },
+    {
+     "en": "But Finn is learning to be responsible.",
+     "zh": "但 Finn 正在學著負責任。",
+     "breakdown": [
+      [
+       "is learning to",
+       "正在學著"
+      ],
+      [
+       "be responsible",
+       "負責任"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Sunday, Finn does not play any games. He uses his tablet to make a short video: \"How to Take Care of Button.\" Milo holds the tablet and films. Finn talks to the camera like a real host.",
+     "zh": "星期天，Finn 一個遊戲都沒玩。他用平板拍了一支短片：「如何照顧 Button」。Milo 拿著平板負責拍。Finn 對著鏡頭講話，就像一個真正的主持人。"
+    },
+    {
+     "en": "\"Step one,\" Finn says. \"Give Button fresh water every day.\" \"Step two: hamsters sleep in the day. So please let her sleep!\" Milo films Button. She is asleep with her nose in her food. \"Step three is the most important. Close the cage door. Check it twice. Then check it again!\" At the end, Finn holds up his schoolbag. \"Or Button can make your homework into a bed!\"",
+     "zh": "「第一步，」Finn 說，「每天給 Button 新鮮的水。」「第二步：倉鼠白天要睡覺，所以請讓她好好睡！」Milo 拍下 Button，她正睡得香，鼻子還埋在食物裡。「第三步最重要：關好籠子的門。檢查兩次，然後再檢查一次！」影片最後，Finn 舉起他的書包。「不然 Button 會把你的作業做成一張床喔！」"
+    },
+    {
+     "en": "On Monday, Finn brings Button back to school. He tells Ms. Lin the truth. He shows her the paper pieces. \"I'm sorry,\" he says. \"I forgot to close the door. It was my fault.\" Ms. Lin tries not to laugh. \"Thank you for telling me the truth,\" she says.",
+     "zh": "星期一，Finn 把 Button 帶回學校。他把實話告訴林老師，還給她看那些紙片。「對不起，」他說，「我忘了關門，是我的錯。」林老師努力忍住不笑。「謝謝你跟我說實話，」她說。"
+    },
+    {
+     "en": "Then Finn shows her the video. Ms. Lin plays it for the whole class. Everyone laughs at the schoolbag part. At the end, the class claps. Ruby gives him a thumbs-up. \"That is really useful,\" she says.",
+     "zh": "接著 Finn 給她看那支影片。林老師把它播給全班看。看到書包那一段，大家都笑了。影片結束時，全班一起拍手。Ruby 對他比了一個讚。「這真的很實用耶，」她說。"
+    },
+    {
+     "en": "Ms. Lin smiles. \"Every student can watch this before they take Button home. Finn, you are our new Button helper.\" Finn feels proud. Being careful is not easy. But Finn is learning to be responsible. And Button? She is fast asleep in her cage. The door is closed.",
+     "zh": "林老師笑了。「以後每個同學帶 Button 回家之前，都可以先看這支影片。Finn，你就是我們新的 Button 小幫手。」Finn 覺得好驕傲。要細心並不容易，但 Finn 正在學著負責任。那 Button 呢？她正在籠子裡呼呼大睡。籠子的門，關得好好的。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "any": "任何",
+    "asleep": "睡著的",
+    "back": "回來；回去",
+    "bed": "床",
+    "before": "在…之前",
+    "brings": "帶（回）",
+    "button": "鈕扣（這裡是倉鼠的名字 Button）",
+    "cage": "籠子",
+    "camera": "鏡頭；相機",
+    "care": "照顧（take care of）",
+    "careful": "細心的；小心的",
+    "check": "檢查",
+    "claps": "拍手",
+    "class": "全班；班級",
+    "close": "關上",
+    "closed": "關著的",
+    "day": "天",
+    "door": "門",
+    "easy": "簡單的",
+    "end": "結尾",
+    "every": "每一個",
+    "everyone": "每個人",
+    "fast": "（fast asleep 睡得很熟）",
+    "fault": "錯；過失",
+    "feels": "覺得",
+    "films": "拍攝",
+    "food": "食物",
+    "forgot": "忘記（forget 的過去式）",
+    "fresh": "新鮮的",
+    "games": "遊戲",
+    "give": "給",
+    "gives": "給",
+    "hamsters": "倉鼠（複數）",
+    "helper": "幫手；小幫手",
+    "holds": "拿著",
+    "home": "家",
+    "homework": "功課",
+    "host": "主持人",
+    "important": "重要的",
+    "laugh": "笑",
+    "laughs": "笑",
+    "learning": "正在學",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "make": "做；製作",
+    "monday": "星期一",
+    "most": "最（the most important 最重要的）",
+    "ms": "女士（稱呼）",
+    "new": "新的",
+    "nose": "鼻子",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "part": "（影片的）一段",
+    "pieces": "碎片；小片",
+    "play": "玩；下（棋）",
+    "plays": "播放",
+    "please": "請；拜託",
+    "proud": "驕傲的；自豪的",
+    "real": "真正的",
+    "really": "真的",
+    "responsible": "負責任的",
+    "says": "說",
+    "school": "學校",
+    "schoolbag": "書包",
+    "short": "短的",
+    "shows": "給…看",
+    "sleep": "睡覺",
+    "smiles": "微笑",
+    "sorry": "抱歉",
+    "step": "步驟",
+    "student": "學生",
+    "sunday": "星期天",
+    "tablet": "平板電腦",
+    "take": "帶；（take care of 照顧）",
+    "talks": "說話",
+    "telling": "告訴；說",
+    "tells": "說",
+    "thank": "謝謝",
+    "three": "三",
+    "thumbs": "大拇指（thumbs-up 比讚）",
+    "tries": "努力；試著",
+    "truth": "實話；真相",
+    "twice": "兩次",
+    "two": "二",
+    "useful": "有用的",
+    "uses": "使用",
+    "video": "影片；視訊",
+    "watch": "看",
+    "water": "水",
+    "whole": "整個"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"truth\" mean?",
+     "options": [
+      "作業",
+      "祕密",
+      "實話；真相",
+      "謊話"
+     ],
+     "answer": 2,
+     "explain": "truth = 實話。Finn 把籠子沒關好的事老實告訴林老師。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "slap",
+      "clap",
+      "clip",
+      "clamp"
+     ],
+     "answer": 1,
+     "explain": "clap 是「拍手」。clip 是夾子，clamp 是夾鉗，slap 是打一巴掌。",
+     "speak": "clap"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Finn tells Ms. Lin the ____: \"I forgot to close the door.\"",
+     "options": [
+      "truth",
+      "joke",
+      "game",
+      "name"
+     ],
+     "answer": 0,
+     "explain": "他老實說出自己忘了關門，是 tell the truth（說實話）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Finn make on Sunday?",
+     "options": [
+      "A new cage",
+      "A dragon game",
+      "A poster",
+      "A short video about Button"
+     ],
+     "answer": 3,
+     "explain": "He uses his tablet to make a short video: \"How to Take Care of Button.\""
+    },
+    {
+     "type": "reading",
+     "prompt": "What is step three in the video?",
+     "options": [
+      "Let Button sleep in the day.",
+      "Play games with Button.",
+      "Close the cage door and check it twice.",
+      "Give Button fresh water."
+     ],
+     "answer": 2,
+     "explain": "Step three is the most important. Close the cage door. Check it twice."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ms. Lin make Finn the new Button helper?",
+     "options": [
+      "He never loses things.",
+      "He told the truth and made a useful video.",
+      "He has two hamsters at home.",
+      "He plays a lot of games."
+     ],
+     "answer": 1,
+     "explain": "Finn 誠實認錯，又做了實用的照顧影片，所以老師讓他當小幫手。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Finn tells the truth and helps the class with his video.",
+      "Finn gets a new tablet.",
+      "Ruby makes a video about her hamsters.",
+      "Button runs away at school."
+     ],
+     "answer": 0,
+     "explain": "這課講 Finn 拍了照顧倉鼠的影片、誠實認錯，學會負責任。"
+    }
+   ]
+  }
+ ]
+}

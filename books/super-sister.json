@@ -1,0 +1,1918 @@
+{
+ "id": "super-sister",
+ "level": 1,
+ "title": "My Super Sister",
+ "titleZh": "我的超級姊姊",
+ "author": "原創故事",
+ "levelNote": "L1・國一入門・每課約 210–240 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#e0607e",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "12 歲的 Luke 有個 16 歲的姊姊 Lily：每天霸佔浴室、手機不離手、一有空就跳 NOVA9 的舞，兩人天天鬥嘴。可是姊姊書桌上那個寫著「祕密！不准碰！」的罐子，到底藏著什麼？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Bathroom Queen",
+   "zhTitle": "浴室女王",
+   "words": [
+    {
+     "en": "knock",
+     "pos": "v.",
+     "ipa": "/nɑk/",
+     "zh": "敲（門）",
+     "exEn": "Please knock before you come in.",
+     "exZh": "進來之前請先敲門。",
+     "forms": "knocks"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "The cat looks at itself in the mirror.",
+     "exZh": "那隻貓看著鏡子裡的自己。"
+    },
+    {
+     "en": "hurry",
+     "pos": "v.",
+     "ipa": "/ˈhɝi/",
+     "zh": "趕快（hurry up 快一點）",
+     "exEn": "Hurry, or we will miss the bus!",
+     "exZh": "快一點，不然我們會趕不上公車！"
+    },
+    {
+     "en": "practice",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "Our soccer practice is on Tuesday.",
+     "exZh": "我們的足球練習在星期二。",
+     "forms": "practices"
+    },
+    {
+     "en": "annoying",
+     "pos": "adj.",
+     "ipa": "/əˈnɔɪɪŋ/",
+     "zh": "煩人的；惹人厭的",
+     "exEn": "That loud noise is so annoying.",
+     "exZh": "那個很大的噪音真的好煩。"
+    },
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑrɡju/",
+     "zh": "爭吵；吵架",
+     "exEn": "My friends argue about the game.",
+     "exZh": "我的朋友們為了那場比賽吵架。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She always says five more minutes.",
+     "zh": "她永遠都說再五分鐘。",
+     "breakdown": [
+      [
+       "always says",
+       "總是說"
+      ],
+      [
+       "five more minutes",
+       "再五分鐘"
+      ]
+     ]
+    },
+    {
+     "en": "We argue like this every day.",
+     "zh": "我們每天都這樣吵來吵去。",
+     "breakdown": [
+      [
+       "argue",
+       "吵架"
+      ],
+      [
+       "like this",
+       "像這樣"
+      ],
+      [
+       "every day",
+       "每天"
+      ]
+     ]
+    },
+    {
+     "en": "Then someone knocks on my door.",
+     "zh": "這時候，有人敲我的門。",
+     "breakdown": [
+      [
+       "then",
+       "這時候；接著"
+      ],
+      [
+       "someone",
+       "某個人"
+      ],
+      [
+       "knocks on my door",
+       "敲我的門"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Luke, and I am twelve. My big sister, Lily, is sixteen. She is in high school. Lily loves NOVA9, a K-pop group with nine members. Their posters are all over her room. She knows every song and every dance.",
+     "zh": "我叫 Luke，今年十二歲。我姊姊 Lily 十六歲，在讀高中。Lily 超愛 NOVA9，一個有九個成員的韓團。她房間裡到處都貼著他們的海報。每一首歌、每一支舞她都會。"
+    },
+    {
+     "en": "Every morning, it is the same. At seven o'clock, Lily goes into the bathroom. She sings NOVA9 songs. She dances in front of the mirror. She does her hair for a long, long time. I need to brush my teeth! I knock on the door. \"Lily, hurry up!\" \"Five more minutes!\" she says. She always says five more minutes.",
+     "zh": "每天早上都一樣。七點一到，Lily 就走進浴室。她唱 NOVA9 的歌，在鏡子前面跳舞，弄頭髮弄好久好久。我要刷牙啊！我敲敲門：「Lily，快一點啦！」「再五分鐘！」她說。她永遠都說再五分鐘。"
+    },
+    {
+     "en": "At breakfast, Lily eats her toast with one hand. Her phone is in the other hand. She watches dance videos. \"Lily, no phones at the table,\" Dad says. \"It's for dance practice, Dad!\" she says. Mom and Dad look at each other.",
+     "zh": "吃早餐的時候，Lily 一手拿吐司，另一手拿手機，一直在看舞蹈影片。「Lily，吃飯不准滑手機，」爸爸說。「爸，這是為了練舞啦！」她說。爸媽互相看了一眼。"
+    },
+    {
+     "en": "After school, Lily practices in the living room. She moves the chairs and turns the music up loud. I want to play chess on my tablet, but I can't think. \"Can you be quiet?\" I ask. \"Can you be less annoying?\" she asks. We argue like this every day.",
+     "zh": "放學後，Lily 在客廳練舞。她把椅子搬開，把音樂開得超大聲。我想用平板下西洋棋，可是根本沒辦法思考。「你可以安靜一點嗎？」我問。「你可以不要那麼煩嗎？」她回我。我們每天都這樣吵來吵去。"
+    },
+    {
+     "en": "Tonight, I have a bigger problem. My English test is on Friday. There are fifty new words, and I only know ten. I put my head down on my desk. Then someone knocks on my door. It is Lily, with a notebook in her hand. What does she want?",
+     "zh": "今天晚上，我有一個更大的問題。我星期五要考英文，有五十個新單字，我只會十個。我把頭趴在書桌上。這時候，有人敲我的門。是 Lily，她手上拿著一本筆記本。她想幹嘛？"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "always": "總是；永遠",
+    "annoying": "煩人的；惹人厭的",
+    "argue": "爭吵；吵架",
+    "ask": "問；要求",
+    "asks": "問",
+    "bathroom": "浴室",
+    "big": "大的",
+    "bigger": "更大的",
+    "breakfast": "早餐",
+    "brush": "刷（brush my teeth 刷牙）",
+    "chairs": "椅子",
+    "chess": "西洋棋",
+    "dad": "爸爸",
+    "dance": "舞蹈；跳舞",
+    "dances": "跳舞",
+    "day": "天",
+    "desk": "書桌",
+    "door": "門",
+    "down": "向下",
+    "each": "每一個",
+    "eats": "吃",
+    "english": "英文",
+    "every": "每一個",
+    "fifty": "五十",
+    "five": "五",
+    "friday": "星期五",
+    "front": "前面（in front of 在…前面）",
+    "goes": "去；走進",
+    "group": "團體；一群",
+    "hair": "頭髮",
+    "hand": "手",
+    "have": "有",
+    "head": "頭",
+    "high": "高的（high school 高中）",
+    "hurry": "趕快（hurry up 快一點）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "knock": "敲（門）",
+    "knocks": "敲（門）",
+    "know": "認識；知道",
+    "knows": "知道",
+    "less": "比較不…",
+    "like": "喜歡；像",
+    "living": "生活的（living room 客廳）",
+    "long": "長的；很久",
+    "look": "看（look at 看著）",
+    "loud": "大聲的",
+    "loves": "很愛",
+    "members": "成員；社員",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "mom": "媽媽",
+    "more": "更多",
+    "morning": "早上",
+    "moves": "移動",
+    "music": "音樂",
+    "name": "名字",
+    "need": "需要",
+    "new": "新的",
+    "nine": "九",
+    "notebook": "筆記本",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "另一個",
+    "phone": "手機",
+    "phones": "手機",
+    "play": "玩；下（棋）",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "posters": "海報（複數）",
+    "practice": "練習",
+    "practices": "練習",
+    "problem": "問題",
+    "put": "放",
+    "quiet": "安靜的",
+    "room": "房間",
+    "same": "一樣的",
+    "says": "說",
+    "school": "學校",
+    "seven": "七",
+    "sings": "唱歌",
+    "sister": "姊妹",
+    "sixteen": "十六",
+    "someone": "某人",
+    "song": "歌",
+    "songs": "歌（複數）",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "teeth": "牙齒（tooth 的複數）",
+    "ten": "十",
+    "test": "考試；測試",
+    "think": "想；思考",
+    "time": "時間；次",
+    "toast": "吐司",
+    "tonight": "今晚",
+    "turns": "轉（turn up 把音量開大）",
+    "twelve": "十二",
+    "videos": "影片（複數）",
+    "want": "想要",
+    "watches": "看",
+    "words": "單字"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"annoying\" mean?",
+     "options": [
+      "好笑的",
+      "安靜的",
+      "聰明的",
+      "煩人的"
+     ],
+     "answer": 3,
+     "explain": "annoying = 煩人的。Lily 說：Can you be less annoying?（你可以不要那麼煩嗎？）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "mister",
+      "horror",
+      "mirror",
+      "minor"
+     ],
+     "answer": 2,
+     "explain": "mirror 是「鏡子」。Lily 在鏡子前面跳舞。",
+     "speak": "mirror"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Lily, ____ up!\" I say. I need to brush my teeth.",
+     "options": [
+      "heavy",
+      "hurry",
+      "hungry",
+      "happy"
+     ],
+     "answer": 1,
+     "explain": "hurry up = 快一點。Luke 急著刷牙，所以叫姊姊快一點。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Lily do in the bathroom?",
+     "options": [
+      "She sings and dances in front of the mirror.",
+      "She plays chess on her tablet.",
+      "She reads her English book.",
+      "She watches videos with Dad."
+     ],
+     "answer": 0,
+     "explain": "文中說她在浴室唱 NOVA9 的歌，還在鏡子前跳舞。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many new words are on Luke's English test?",
+     "options": [
+      "Ten",
+      "Five",
+      "Nine",
+      "Fifty"
+     ],
+     "answer": 3,
+     "explain": "There are fifty new words, and I only know ten.（有五十個新單字，他只會十個。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Dad say \"no phones at the table\"?",
+     "options": [
+      "Lily wants a new phone.",
+      "Luke is playing chess at the table.",
+      "Lily is looking at her phone while she eats.",
+      "Lily's phone is broken."
+     ],
+     "answer": 2,
+     "explain": "Lily 一手拿吐司、一手拿手機看影片，所以爸爸叫她吃飯不要滑手機。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Luke's chess games with Dad",
+      "Luke's busy, noisy life with his big sister",
+      "Lily's first day at a new school",
+      "A NOVA9 concert in the city"
+     ],
+     "answer": 1,
+     "explain": "這課介紹 Luke 和愛跳舞、霸佔浴室的姊姊 Lily，兩人每天鬥嘴。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Words Are Dance Steps",
+   "zhTitle": "單字就像舞步",
+   "words": [
+    {
+     "en": "vocabulary",
+     "pos": "n.",
+     "ipa": "/voʊˈkæbjəˌlɛri/",
+     "zh": "字彙；單字",
+     "exEn": "Reading every day helps your vocabulary.",
+     "exZh": "每天閱讀對你的字彙量有幫助。"
+    },
+    {
+     "en": "remember",
+     "pos": "v.",
+     "ipa": "/rɪˈmɛmbɚ/",
+     "zh": "記得；記住",
+     "exEn": "I can't remember his name.",
+     "exZh": "我記不起來他的名字。",
+     "forms": "remembers"
+    },
+    {
+     "en": "card",
+     "pos": "n.",
+     "ipa": "/kɑrd/",
+     "zh": "卡片（flash card 單字卡）",
+     "exEn": "I write a birthday card to my friend.",
+     "exZh": "我寫一張生日卡片給我的朋友。",
+     "forms": "cards"
+    },
+    {
+     "en": "spell",
+     "pos": "v.",
+     "ipa": "/spɛl/",
+     "zh": "拼（字）",
+     "exEn": "How do you spell your name?",
+     "exZh": "你的名字怎麼拼？"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；低語",
+     "exEn": "Please whisper in the library.",
+     "exZh": "在圖書館裡請小聲說話。"
+    },
+    {
+     "en": "score",
+     "pos": "n.",
+     "ipa": "/skɔr/",
+     "zh": "分數",
+     "exEn": "Her score on the math test is very high.",
+     "exZh": "她數學考試的分數很高。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My brain is full of chess.",
+     "zh": "我的腦袋裝滿了西洋棋。",
+     "breakdown": [
+      [
+       "my brain",
+       "我的腦袋"
+      ],
+      [
+       "is full of",
+       "裝滿了"
+      ],
+      [
+       "chess",
+       "西洋棋"
+      ]
+     ]
+    },
+    {
+     "en": "Do them again and again, and your body remembers.",
+     "zh": "一做再做，身體就會記住。",
+     "breakdown": [
+      [
+       "do them",
+       "做這些（動作）"
+      ],
+      [
+       "again and again",
+       "一次又一次"
+      ],
+      [
+       "your body remembers",
+       "你的身體會記住"
+      ]
+     ]
+    },
+    {
+     "en": "She gives me a high five.",
+     "zh": "她跟我擊了個掌。",
+     "breakdown": [
+      [
+       "gives me",
+       "給我"
+      ],
+      [
+       "a high five",
+       "一個擊掌"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"What do you want?\" I ask. \"I can hear you through the wall,\" Lily says. \"You have a test on Friday, right?\" She opens my English book. \"Wow. Fifty words. That is a lot of vocabulary.\" \"I can't remember them,\" I say. \"My brain is full of chess.\"",
+     "zh": "「你要幹嘛？」我問。「隔著牆我都聽得到你，」Lily 說，「你星期五要考試，對吧？」她翻開我的英文課本。「哇，五十個字，單字量很多耶。」「我就是記不起來，」我說，「我的腦袋裝滿了西洋棋。」"
+    },
+    {
+     "en": "Lily takes some paper and cuts it into small cards. On the front of each card, she writes an English word. On the back, she draws a little picture. \"These are flash cards,\" she says.",
+     "zh": "Lily 拿了幾張紙，剪成一張張小卡片。她在每張卡片的正面寫一個英文單字，背面畫一個小圖。「這叫單字卡，」她說。"
+    },
+    {
+     "en": "She also makes a funny dance move for every word. For \"jump,\" she jumps. For \"whisper,\" she puts a finger on her lips. For \"enormous,\" she opens her arms very wide. \"Words are like dance steps,\" she says. \"Do them again and again, and your body remembers.\" I laugh, but I try it too.",
+     "zh": "她還幫每個單字都編了一個好笑的舞蹈動作。「jump」，她就跳一下；「whisper」，她就把手指放在嘴唇上；「enormous」，她就把手臂張得超開。「單字就像舞步，」她說，「一做再做，身體就會記住。」我笑了出來，不過我也跟著做。"
+    },
+    {
+     "en": "Every night that week, we practice for twenty minutes. Lily shows me the cards, and I spell each word out loud. When I get a word right, she does a little NOVA9 dance. When I get it wrong, she makes a sad face. By Thursday, I know forty-eight words. \"Not bad, little brother,\" she says.",
+     "zh": "那個星期每天晚上，我們都練習二十分鐘。Lily 拿卡片給我看，我把每個字大聲拼出來。拼對了，她就跳一小段 NOVA9 的舞；拼錯了，她就扮一個哭臉。到了星期四，我已經會四十八個字了。「還不錯嘛，小老弟，」她說。"
+    },
+    {
+     "en": "On Friday, I see \"enormous\" on the test. I almost open my arms in class! On Monday, I get my test back. My score is ninety-two! I run home and show Lily. She gives me a high five. \"Now, what about your chess tournament?\" she asks. Oh no. It is this Saturday!",
+     "zh": "星期五，我在考卷上看到「enormous」，差點就在教室裡張開手臂！星期一，考卷發回來了，我考九十二分！我一路跑回家拿給 Lily 看，她跟我擊了個掌。「那你的西洋棋比賽呢？」她問。完了，就是這個星期六！"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "almost": "幾乎",
+    "arms": "手臂",
+    "ask": "問；要求",
+    "asks": "問",
+    "back": "背面；回來",
+    "bad": "壞的；不好的",
+    "body": "身體",
+    "book": "書",
+    "brain": "大腦",
+    "brother": "弟弟；兄弟",
+    "card": "卡片（flash card 單字卡）",
+    "cards": "卡片（複數）",
+    "chess": "西洋棋",
+    "class": "課堂；班上",
+    "cuts": "剪；切",
+    "dance": "舞蹈；跳舞",
+    "draws": "畫",
+    "each": "每一個",
+    "eight": "八",
+    "english": "英文",
+    "enormous": "巨大的",
+    "every": "每一個",
+    "face": "臉",
+    "fifty": "五十",
+    "finger": "手指",
+    "five": "五",
+    "flash": "閃現（flash card 單字卡）",
+    "forty": "四十",
+    "friday": "星期五",
+    "front": "前面",
+    "full": "滿的",
+    "funny": "好笑的",
+    "get": "得到（get it right 答對；get back 拿回）",
+    "gives": "給",
+    "have": "有",
+    "hear": "聽到",
+    "high": "高的（high five 擊掌）",
+    "home": "家",
+    "jump": "跳",
+    "jumps": "跳",
+    "know": "認識；知道",
+    "laugh": "笑",
+    "like": "喜歡；像",
+    "lips": "嘴唇（複數）",
+    "little": "一點；小的",
+    "lot": "很多（a lot of）",
+    "loud": "大聲的",
+    "makes": "做；扮（make a sad face 扮哭臉）",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "move": "動作",
+    "night": "晚上",
+    "ninety": "九十",
+    "now": "現在",
+    "oh": "噢",
+    "open": "打開",
+    "opens": "打開",
+    "paper": "紙",
+    "picture": "照片；圖片",
+    "practice": "練習",
+    "puts": "放",
+    "remember": "記得；記住",
+    "remembers": "記得",
+    "right": "對的",
+    "run": "跑",
+    "sad": "難過的",
+    "saturday": "星期六",
+    "say": "說",
+    "says": "說",
+    "score": "分數",
+    "see": "看見",
+    "show": "給…看",
+    "shows": "給…看",
+    "small": "小的",
+    "some": "一些",
+    "spell": "拼（字）",
+    "steps": "舞步；步伐",
+    "takes": "拿",
+    "test": "考試；測試",
+    "through": "穿過",
+    "thursday": "星期四",
+    "tournament": "比賽；錦標賽",
+    "try": "試",
+    "twenty": "二十",
+    "two": "二",
+    "vocabulary": "字彙；單字",
+    "wall": "牆",
+    "want": "想要",
+    "week": "星期",
+    "whisper": "小聲說；低語",
+    "wide": "寬的；張得很開",
+    "word": "單字",
+    "words": "單字",
+    "wow": "哇",
+    "writes": "寫",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"score\" mean?",
+     "options": [
+      "卡片",
+      "比賽",
+      "分數",
+      "座位"
+     ],
+     "answer": 2,
+     "explain": "score = 分數。Luke 考了 ninety-two（九十二分）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "shell",
+      "spell",
+      "spill",
+      "smell"
+     ],
+     "answer": 1,
+     "explain": "spell 是「拼（字）」。Luke 把每個字大聲拼出來。",
+     "speak": "spell"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On the front of each ____, Lily writes an English word.",
+     "options": [
+      "card",
+      "door",
+      "phone",
+      "mirror"
+     ],
+     "answer": 0,
+     "explain": "Lily 把紙剪成小卡片，在每張 card（卡片）正面寫一個單字。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Lily do for the word \"whisper\"?",
+     "options": [
+      "She jumps.",
+      "She opens her arms very wide.",
+      "She makes a sad face.",
+      "She puts a finger on her lips."
+     ],
+     "answer": 3,
+     "explain": "For \"whisper,\" she puts a finger on her lips.（手指放在嘴唇上，表示小聲說話。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Luke's score on the test?",
+     "options": [
+      "Fifty",
+      "Twenty",
+      "Ninety-two",
+      "Forty-eight"
+     ],
+     "answer": 2,
+     "explain": "My score is ninety-two!（我考九十二分！）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Luke almost open his arms in class?",
+     "options": [
+      "He wants to dance to a NOVA9 song.",
+      "He remembers Lily's dance move for \"enormous.\"",
+      "He wants to ask the teacher a question.",
+      "He is very tired."
+     ],
+     "answer": 1,
+     "explain": "考卷上出現 enormous，他想起 Lily 教的動作是把手臂張開，所以差點在教室裡做出來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Lily helps Luke study for his English test.",
+      "Luke teaches Lily to play chess.",
+      "Lily makes a NOVA9 dance video.",
+      "Luke loses his English book."
+     ],
+     "answer": 0,
+     "explain": "這課講 Lily 用單字卡和舞蹈動作幫 Luke 準備英文考試，結果他考了九十二分。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "One Bad Move",
+   "zhTitle": "一步壞棋",
+   "words": [
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtɝnəmənt/",
+     "zh": "錦標賽；比賽",
+     "exEn": "Our school has a basketball tournament every spring.",
+     "exZh": "我們學校每年春天都有籃球錦標賽。"
+    },
+    {
+     "en": "knight",
+     "pos": "n.",
+     "ipa": "/naɪt/",
+     "zh": "（西洋棋的）騎士",
+     "exEn": "In chess, the knight moves like the letter L.",
+     "exZh": "在西洋棋裡，騎士走的是 L 字形。"
+    },
+    {
+     "en": "board",
+     "pos": "n.",
+     "ipa": "/bɔrd/",
+     "zh": "棋盤",
+     "exEn": "Put the chess pieces on the board.",
+     "exZh": "把棋子放到棋盤上。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "Everyone makes mistakes.",
+     "exZh": "每個人都會犯錯。"
+    },
+    {
+     "en": "lose",
+     "pos": "v.",
+     "ipa": "/luz/",
+     "zh": "輸",
+     "exEn": "Our team does not want to lose the game.",
+     "exZh": "我們隊不想輸掉這場比賽。",
+     "forms": "losing"
+    },
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "ipa": "/ˈtɛrəbəl/",
+     "zh": "很糟的；很爛的",
+     "exEn": "The weather is terrible today.",
+     "exZh": "今天的天氣糟透了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Then I see a chance to take his queen with my knight.",
+     "zh": "接著，我看到一個可以用騎士吃掉他皇后的機會。",
+     "breakdown": [
+      [
+       "I see a chance",
+       "我看到一個機會"
+      ],
+      [
+       "to take his queen",
+       "吃掉他的皇后"
+      ],
+      [
+       "with my knight",
+       "用我的騎士"
+      ]
+     ]
+    },
+    {
+     "en": "It is only one bad move, but it is a big mistake.",
+     "zh": "只是一步壞棋，卻是一個大錯。",
+     "breakdown": [
+      [
+       "only one bad move",
+       "只有一步壞棋"
+      ],
+      [
+       "but",
+       "但是"
+      ],
+      [
+       "a big mistake",
+       "一個大錯"
+      ]
+     ]
+    },
+    {
+     "en": "Losing is part of learning, Luke.",
+     "zh": "輸也是學習的一部分喔，Luke。",
+     "breakdown": [
+      [
+       "losing",
+       "輸"
+      ],
+      [
+       "is part of",
+       "是……的一部分"
+      ],
+      [
+       "learning",
+       "學習"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday, Dad drives me to the chess tournament. Sixty kids sit in a big, quiet room. I only hear the clocks. Tick, tick, tick. My hands are cold. Lily is at dance practice today.",
+     "zh": "星期六，爸爸開車載我去西洋棋比賽。六十個小孩坐在一個又大又安靜的房間裡，我只聽得到棋鐘的聲音。滴答、滴答、滴答。我的手冷冰冰的。Lily 今天要練舞，沒有來。"
+    },
+    {
+     "en": "I win my first two games. In the last game, I play a tall boy named Felix. He never smiles. The game is long, but I am winning. Then I see a chance to take his queen with my knight. I move fast. Too fast.",
+     "zh": "前兩盤我都贏了。最後一盤，我的對手是一個叫 Felix 的高個子男生，他從來不笑。這盤棋下得很久，不過我是領先的。接著，我看到一個可以用騎士吃掉他皇后的機會。我下得很快。太快了。"
+    },
+    {
+     "en": "Felix looks at the board. Then he moves his bishop. \"Checkmate,\" he says quietly. I look and look. It is true. I lose. It is only one bad move, but it is a big mistake. I shake his hand and walk out. My eyes are wet.",
+     "zh": "Felix 盯著棋盤看，然後移動了他的主教。「將死，」他小聲地說。我看了又看，是真的。我輸了。只是一步壞棋，卻是一個大錯。我跟他握了手，走了出去，眼眶濕濕的。"
+    },
+    {
+     "en": "At home, I go to my room and close the door. I don't want dinner. After a while, there is a knock. It is Lily, with two cups of hot chocolate. \"I lose sometimes too,\" she says. \"Last year, I tried out for the dance club. I fell down on the stage. They said no.\"",
+     "zh": "回到家，我走進房間把門關上。我不想吃晚餐。過了一會兒，有人敲門。是 Lily，她端著兩杯熱可可。「我有時候也會輸啊，」她說，「去年我去考熱舞社，在台上跌倒了，他們沒有收我。」"
+    },
+    {
+     "en": "\"Really?\" I ask. \"Really. I cried for two days. Then I practiced every day for a year. Now I am in the club. Losing is part of learning, Luke.\" Then I teach her chess. She is terrible. Her knight dances all over the board. Finally, I laugh. When she stands up, I see something in her bag. It is a glass jar full of coins.",
+     "zh": "「真的嗎？」我問。「真的。我哭了兩天，然後每天練習，練了一整年。現在我進社團了。輸也是學習的一部分喔，Luke。」接著我教她下西洋棋。她下得超爛，她的騎士在棋盤上到處亂跳舞。我終於笑了。她站起來的時候，我看到她包包裡有個東西——一個裝滿硬幣的玻璃罐。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "ask": "問；要求",
+    "bad": "壞的；不好的",
+    "bag": "書包；袋子",
+    "big": "大的",
+    "bishop": "（西洋棋的）主教",
+    "board": "棋盤",
+    "boy": "男孩",
+    "chance": "機會",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "chocolate": "巧克力",
+    "clocks": "時鐘（這裡指比賽用的棋鐘）",
+    "close": "關上",
+    "club": "社團",
+    "coins": "硬幣（複數）",
+    "cold": "冰冷的",
+    "cried": "哭了",
+    "cups": "杯子",
+    "dad": "爸爸",
+    "dance": "舞蹈；跳舞",
+    "dances": "跳舞",
+    "day": "天",
+    "days": "天（複數）",
+    "dinner": "晚餐",
+    "door": "門",
+    "down": "向下",
+    "drives": "開車載",
+    "every": "每一個",
+    "eyes": "眼睛",
+    "fast": "快的；很快地",
+    "fell": "跌倒（過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "full": "滿的",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "比賽；棋局（複數）",
+    "glass": "玻璃",
+    "go": "去；圍棋（Go）",
+    "hand": "手",
+    "hands": "手（複數）",
+    "hear": "聽到",
+    "home": "家",
+    "hot": "熱的",
+    "jar": "罐子",
+    "kids": "小孩（複數）",
+    "knight": "（西洋棋的）騎士",
+    "knock": "敲門聲",
+    "last": "最後的；去年（last year）",
+    "laugh": "笑",
+    "learning": "學習",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lose": "輸",
+    "losing": "輸",
+    "mistake": "錯誤",
+    "move": "（下棋的）一步；移動",
+    "moves": "移動",
+    "named": "名叫",
+    "never": "從來沒有",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "part": "部分；一段",
+    "play": "玩；下（棋）",
+    "practice": "練習",
+    "practiced": "練習了",
+    "queen": "女王；（西洋棋的）皇后",
+    "quiet": "安靜的",
+    "quietly": "小聲地",
+    "really": "真的",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "says": "說",
+    "see": "看見",
+    "shake": "搖；握（手）",
+    "sit": "坐",
+    "sixty": "六十",
+    "smiles": "微笑",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "stage": "舞台",
+    "stands": "站（stand up 站起來）",
+    "take": "拿；吃掉（棋子）",
+    "tall": "高的",
+    "teach": "教",
+    "terrible": "很糟的；很爛的",
+    "tick": "滴答（時鐘聲）",
+    "today": "今天",
+    "tournament": "錦標賽；比賽",
+    "tried": "試過",
+    "true": "真的",
+    "two": "二",
+    "walk": "走",
+    "want": "想要",
+    "wet": "濕的",
+    "while": "一段時間（after a while 過了一會兒）",
+    "win": "贏",
+    "winning": "贏；領先",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"mistake\" mean?",
+     "options": [
+      "祕密",
+      "錯誤",
+      "機會",
+      "比賽"
+     ],
+     "answer": 1,
+     "explain": "mistake = 錯誤。Luke 只下錯一步，卻是 a big mistake（一個大錯）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "knight",
+      "knife",
+      "knit",
+      "kite"
+     ],
+     "answer": 0,
+     "explain": "knight 是西洋棋裡的「騎士」，k 不發音。",
+     "speak": "knight"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Lily is ____ at chess. Her knight dances all over the board.",
+     "options": [
+      "famous",
+      "quiet",
+      "careful",
+      "terrible"
+     ],
+     "answer": 3,
+     "explain": "文中說 She is terrible.，她的騎士在棋盤上亂跳，表示她下得很爛。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who does Luke play in the last game?",
+     "options": [
+      "Dad",
+      "A girl from the dance club",
+      "A tall boy named Felix",
+      "Lily"
+     ],
+     "answer": 2,
+     "explain": "In the last game, I play a tall boy named Felix."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Lily bring to Luke's room?",
+     "options": [
+      "Some flash cards",
+      "Two cups of hot chocolate",
+      "His dinner",
+      "A chess set"
+     ],
+     "answer": 1,
+     "explain": "It is Lily, with two cups of hot chocolate."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Lily tell Luke about the dance club?",
+     "options": [
+      "She wants to show him that everyone loses sometimes.",
+      "She wants him to join the dance club.",
+      "She is angry about the tournament.",
+      "She does not want to eat dinner."
+     ],
+     "answer": 0,
+     "explain": "她說自己去年考熱舞社也失敗過，是要讓 Luke 知道每個人都會輸，輸也是學習的一部分。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Luke wins the chess tournament.",
+      "Lily joins a chess club.",
+      "Felix and Luke become best friends.",
+      "Luke loses a chess game, and Lily helps him feel better."
+     ],
+     "answer": 3,
+     "explain": "這課講 Luke 在比賽中因為一步壞棋輸了，Lily 用自己的故事安慰他。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Secret Jar",
+   "zhTitle": "祕密罐子",
+   "words": [
+    {
+     "en": "jar",
+     "pos": "n.",
+     "ipa": "/dʒɑr/",
+     "zh": "罐子；廣口瓶",
+     "exEn": "There are cookies in the jar.",
+     "exZh": "罐子裡有餅乾。"
+    },
+    {
+     "en": "secret",
+     "pos": "n.",
+     "ipa": "/ˈsikrɪt/",
+     "zh": "祕密",
+     "exEn": "Can you keep a secret?",
+     "exZh": "你能保守祕密嗎？"
+    },
+    {
+     "en": "expensive",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspɛnsɪv/",
+     "zh": "昂貴的",
+     "exEn": "This phone is too expensive for me.",
+     "exZh": "這支手機對我來說太貴了。"
+    },
+    {
+     "en": "save",
+     "pos": "v.",
+     "ipa": "/seɪv/",
+     "zh": "存（錢）；省下",
+     "exEn": "I save some money every week.",
+     "exZh": "我每個星期都存一點錢。",
+     "forms": "saving"
+    },
+    {
+     "en": "strange",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/",
+     "zh": "奇怪的",
+     "exEn": "I hear a strange sound at night.",
+     "exZh": "我晚上聽到一個奇怪的聲音。"
+    },
+    {
+     "en": "count",
+     "pos": "v.",
+     "ipa": "/kaʊnt/",
+     "zh": "數；計算",
+     "exEn": "Can you count to one hundred in English?",
+     "exZh": "你可以用英文從一數到一百嗎？",
+     "forms": "counting"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She is saving money for a ticket.",
+     "zh": "她在存錢買門票。",
+     "breakdown": [
+      [
+       "is saving money",
+       "正在存錢"
+      ],
+      [
+       "for a ticket",
+       "為了買一張門票"
+      ]
+     ]
+    },
+    {
+     "en": "But then some strange things happen.",
+     "zh": "可是接著，發生了一些奇怪的事。",
+     "breakdown": [
+      [
+       "but then",
+       "可是接著"
+      ],
+      [
+       "some strange things",
+       "一些奇怪的事"
+      ],
+      [
+       "happen",
+       "發生"
+      ]
+     ]
+    },
+    {
+     "en": "Lily is counting the money in the jar.",
+     "zh": "Lily 正在數罐子裡的錢。",
+     "breakdown": [
+      [
+       "is counting",
+       "正在數"
+      ],
+      [
+       "the money",
+       "錢"
+      ],
+      [
+       "in the jar",
+       "在罐子裡"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next day, I see the jar again on Lily's desk. A piece of paper on it says, \"SECRET! DO NOT TOUCH!\" The jar is half full of coins and paper money. What is it for?",
+     "zh": "第二天，我又在 Lily 的書桌上看到那個罐子。上面貼了一張紙，寫著：「祕密！不准碰！」罐子裡裝了半滿的硬幣和紙鈔。這到底是要做什麼的？"
+    },
+    {
+     "en": "I think about it all day at school. Maybe it is for NOVA9. Their concert is next month, and the tickets are very expensive. Lily talks about the concert all the time. Yes, I think. That is it. She is saving money for a ticket.",
+     "zh": "我在學校想了一整天。也許是為了 NOVA9 吧。他們的演唱會在下個月，門票超貴的。Lily 一天到晚都在講那場演唱會。對，我想，一定是這樣。她在存錢買門票。"
+    },
+    {
+     "en": "But then some strange things happen. Lily usually buys bubble tea after school. This week, she buys nothing. On Wednesday, we go to the mall with Mom. Lily sees a new NOVA9 poster. She holds it for a long time. Then she puts it back. \"Don't you want it?\" Mom asks. \"No, I'm fine,\" Lily says.",
+     "zh": "可是接著，發生了一些奇怪的事。Lily 平常放學都會買珍珠奶茶，這個星期她什麼都沒買。星期三，我們跟媽媽去逛購物中心。Lily 看到一張新的 NOVA9 海報，她拿在手上看了好久，然後又放回去。「你不想要嗎？」媽媽問。「不用，沒關係，」Lily 說。"
+    },
+    {
+     "en": "At the mall, we also walk past a game store. In the window, there is a Silver Dragon card. It is the best card in my favorite card game. \"I want that card so much,\" I say. Lily looks at the card. Then she looks at me. She doesn't say anything.",
+     "zh": "在購物中心裡，我們也經過一家遊戲店。櫥窗裡有一張「銀龍卡」，那是我最喜歡的卡牌遊戲裡最強的一張卡。「我好想要那張卡喔，」我說。Lily 看看卡片，又看看我。她什麼都沒說。"
+    },
+    {
+     "en": "On Friday night, I walk past her room. The door is open a little. Lily is counting the money in the jar. \"Almost there,\" she whispers. Then she sees me and closes the door fast. Almost there? What does that mean? Tomorrow is my birthday, but I don't think Lily remembers.",
+     "zh": "星期五晚上，我經過她房間。門開了一條縫，Lily 正在數罐子裡的錢。「快到了，」她小聲地說。接著她看到我，馬上把門關上。快到了？那是什麼意思？明天是我的生日，不過我想 Lily 應該不記得吧。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "anything": "任何事物",
+    "asks": "問",
+    "back": "回去（put back 放回去）",
+    "best": "最好的；最強的",
+    "birthday": "生日",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "buys": "買",
+    "card": "卡片",
+    "closes": "關閉",
+    "coins": "硬幣（複數）",
+    "concert": "演唱會",
+    "counting": "數（錢）",
+    "day": "天",
+    "desk": "書桌",
+    "door": "門",
+    "dragon": "龍",
+    "expensive": "昂貴的",
+    "fast": "快的；很快地",
+    "favorite": "最喜歡的",
+    "fine": "沒事的；還好的",
+    "friday": "星期五",
+    "full": "滿的",
+    "game": "遊戲",
+    "go": "去；圍棋（Go）",
+    "half": "一半",
+    "happen": "發生",
+    "holds": "拿著",
+    "jar": "罐子",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "mall": "購物中心",
+    "maybe": "也許",
+    "mean": "意思是",
+    "mom": "媽媽",
+    "money": "錢",
+    "month": "月",
+    "much": "很多",
+    "new": "新的",
+    "next": "下一個（next month 下個月）",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "open": "開著的",
+    "paper": "紙",
+    "past": "經過（walk past 走過）",
+    "piece": "一張；一塊（a piece of paper 一張紙）",
+    "poster": "海報",
+    "puts": "放",
+    "remembers": "記得",
+    "room": "房間",
+    "saving": "存錢",
+    "say": "說",
+    "says": "說",
+    "school": "學校",
+    "secret": "祕密",
+    "see": "看見",
+    "sees": "看到",
+    "silver": "銀色的",
+    "some": "一些",
+    "store": "商店",
+    "strange": "奇怪的",
+    "talks": "說話；談論",
+    "tea": "茶",
+    "things": "事情",
+    "think": "想；思考",
+    "ticket": "票",
+    "tickets": "票（複數）",
+    "time": "時間；次",
+    "tomorrow": "明天",
+    "touch": "碰觸",
+    "usually": "通常",
+    "walk": "走路",
+    "want": "想要",
+    "wednesday": "星期三",
+    "week": "星期",
+    "whispers": "小聲說",
+    "window": "櫥窗；窗戶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"expensive\" mean?",
+     "options": [
+      "昂貴的",
+      "便宜的",
+      "奇怪的",
+      "有趣的"
+     ],
+     "answer": 0,
+     "explain": "expensive = 昂貴的。NOVA9 演唱會的門票 very expensive（很貴）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "coat",
+      "court",
+      "cloud",
+      "count"
+     ],
+     "answer": 3,
+     "explain": "count 是「數」。Lily 在數罐子裡的錢。",
+     "speak": "count"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Lily usually buys bubble tea, but this week she buys ____.",
+     "options": [
+      "two cups",
+      "a cake",
+      "nothing",
+      "everything"
+     ],
+     "answer": 2,
+     "explain": "This week, she buys nothing.（這星期她什麼都沒買。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the paper on the jar say?",
+     "options": [
+      "FIVE MORE MINUTES!",
+      "SECRET! DO NOT TOUCH!",
+      "HAPPY BIRTHDAY!",
+      "GO, LILY!"
+     ],
+     "answer": 1,
+     "explain": "罐子上的紙寫著 \"SECRET! DO NOT TOUCH!\"（祕密！不准碰！）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Luke want at the game store?",
+     "options": [
+      "A Silver Dragon card",
+      "A NOVA9 poster",
+      "A new tablet",
+      "A chess set"
+     ],
+     "answer": 0,
+     "explain": "櫥窗裡有一張 Silver Dragon card，Luke 說 I want that card so much."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Lily stop buying bubble tea?",
+     "options": [
+      "She does not like bubble tea now.",
+      "Mom says no bubble tea.",
+      "The bubble tea shop is closed.",
+      "She is saving money in the jar."
+     ],
+     "answer": 3,
+     "explain": "她在存錢，所以連珍奶和喜歡的海報都不買了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Luke and Mom buy a new poster.",
+      "Luke loses his favorite card.",
+      "Luke tries to find out the secret of Lily's jar.",
+      "Lily buys a NOVA9 concert ticket."
+     ],
+     "answer": 2,
+     "explain": "這課講 Luke 一直在猜 Lily 的祕密罐子到底是存錢要做什麼。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "A Box on My Bed",
+   "zhTitle": "床上的盒子",
+   "words": [
+    {
+     "en": "note",
+     "pos": "n.",
+     "ipa": "/noʊt/",
+     "zh": "紙條；便條",
+     "exEn": "Mom leaves a note on the table.",
+     "exZh": "媽媽在桌上留了一張紙條。"
+    },
+    {
+     "en": "slowly",
+     "pos": "adv.",
+     "ipa": "/ˈsloʊli/",
+     "zh": "慢慢地",
+     "exEn": "The old dog walks slowly.",
+     "exZh": "那隻老狗走得很慢。"
+    },
+    {
+     "en": "complain",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/",
+     "zh": "抱怨",
+     "exEn": "He always complains about his homework.",
+     "exZh": "他總是抱怨他的功課。"
+    },
+    {
+     "en": "center",
+     "pos": "n.",
+     "ipa": "/ˈsɛntɚ/",
+     "zh": "中間；中央",
+     "exEn": "There is a big tree in the center of the park.",
+     "exZh": "公園中央有一棵大樹。"
+    },
+    {
+     "en": "solo",
+     "pos": "n.",
+     "ipa": "/ˈsoʊloʊ/",
+     "zh": "獨舞；獨唱；獨奏",
+     "exEn": "She plays a piano solo at the concert.",
+     "exZh": "她在音樂會上彈了一段鋼琴獨奏。"
+    },
+    {
+     "en": "quit",
+     "pos": "v.",
+     "ipa": "/kwɪt/",
+     "zh": "放棄；退出",
+     "exEn": "Don't quit. You can do it!",
+     "exZh": "別放棄，你做得到的！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "So the money is for my favorite little brother.",
+     "zh": "所以這些錢就給我最喜歡的弟弟啦。",
+     "breakdown": [
+      [
+       "so",
+       "所以"
+      ],
+      [
+       "the money is for",
+       "這些錢是給……的"
+      ],
+      [
+       "my favorite little brother",
+       "我最喜歡的弟弟"
+      ]
+     ]
+    },
+    {
+     "en": "But she gives up her bubble tea for me.",
+     "zh": "可是她為了我，連珍奶都不喝了。",
+     "breakdown": [
+      [
+       "gives up",
+       "放棄"
+      ],
+      [
+       "her bubble tea",
+       "她的珍奶"
+      ],
+      [
+       "for me",
+       "為了我"
+      ]
+     ]
+    },
+    {
+     "en": "What if I fall again?",
+     "zh": "要是我又跌倒怎麼辦？",
+     "breakdown": [
+      [
+       "what if",
+       "要是……怎麼辦"
+      ],
+      [
+       "fall again",
+       "又跌倒"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday morning, I wake up and see a small box on my bed. It has blue paper and a big bow. A note on top says, \"Happy birthday! From your annoying sister.\" I open the box slowly. Inside is the Silver Dragon card!",
+     "zh": "星期六早上，我一醒來就看到床上有一個小盒子，包著藍色的紙，還綁了一個大蝴蝶結。上面的小紙條寫著：「生日快樂！你那個很煩的姊姊送的。」我慢慢打開盒子。裡面是那張銀龍卡！"
+    },
+    {
+     "en": "I run to Lily's room. She is still in bed. \"The jar is for me?\" I ask. \"What about the concert?\" \"It is on a school night,\" Lily says. \"Mom says no. So the money is for my favorite little brother.\" \"I am your only little brother,\" I say. \"That's why you are my favorite,\" she says.",
+     "zh": "我衝到 Lily 的房間。她還躺在床上。「那個罐子是為了我？」我問，「那演唱會呢？」「演唱會在要上學的晚上，」Lily 說，「媽媽說不行。所以這些錢就給我最喜歡的弟弟啦。」「我是你唯一的弟弟耶，」我說。「所以你才是我最喜歡的啊，」她說。"
+    },
+    {
+     "en": "I hold the card and feel a little bad. I always call her the Bathroom Queen. I complain about her loud music. But she gives up her bubble tea for me. \"Thank you,\" I say. My voice sounds funny. Lily pats my head. \"Okay, okay. Don't cry on my bed.\"",
+     "zh": "我拿著卡片，心裡有點過意不去。我老是叫她「浴室女王」，老是抱怨她音樂太大聲。可是她為了我，連珍奶都不喝了。「謝謝，」我說，聲音怪怪的。Lily 拍拍我的頭。「好啦好啦，不要在我床上哭。」"
+    },
+    {
+     "en": "Next Friday is a big day for Lily. Her dance group is going to dance to a NOVA9 song in the school show. Lily is in the center, and she has a short solo. All week, she practices day and night, even in the bathroom. Now I don't complain. Well, not much.",
+     "zh": "下星期五對 Lily 來說是個大日子。她的舞團要在學校的表演上跳一首 NOVA9 的歌。Lily 站中間，還有一小段獨舞。整個星期她日夜都在練，連在浴室也在練。現在我不抱怨了。嗯，沒抱怨太多啦。"
+    },
+    {
+     "en": "But on Thursday night, there is no music in the living room. I find Lily on her bed. Her face is white. \"I can't do it, Luke,\" she says. \"What if I fall again? Everyone will see me. I'm going to quit.\"",
+     "zh": "可是到了星期四晚上，客廳裡沒有音樂。我發現 Lily 坐在床上，臉色發白。「我做不到，Luke，」她說，「要是我又跌倒怎麼辦？大家都會看到。我要退出。」"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "always": "總是；永遠",
+    "annoying": "煩人的",
+    "ask": "問；要求",
+    "bad": "過意不去的；不好的",
+    "bathroom": "浴室",
+    "bed": "床",
+    "big": "大的",
+    "birthday": "生日",
+    "blue": "藍色的",
+    "bow": "蝴蝶結",
+    "box": "盒子",
+    "brother": "弟弟；兄弟",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "call": "叫；打電話",
+    "card": "卡片",
+    "center": "中間；中央",
+    "complain": "抱怨",
+    "concert": "演唱會",
+    "cry": "哭",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "dragon": "龍",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "face": "臉",
+    "fall": "跌倒；落下",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "find": "找到",
+    "friday": "星期五",
+    "funny": "好笑的",
+    "gives": "給",
+    "going": "將要（be going to）",
+    "group": "團體；一群",
+    "happy": "開心的",
+    "has": "有",
+    "head": "頭",
+    "hold": "拿；握",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "jar": "罐子",
+    "little": "一點；小的",
+    "living": "生活的（living room 客廳）",
+    "loud": "大聲的",
+    "mom": "媽媽",
+    "money": "錢",
+    "morning": "早上",
+    "much": "很多",
+    "music": "音樂",
+    "next": "下一個（next Friday 下星期五）",
+    "night": "晚上",
+    "note": "紙條；便條",
+    "now": "現在",
+    "okay": "好的",
+    "only": "只有",
+    "open": "打開",
+    "paper": "包裝紙；紙",
+    "pats": "輕拍",
+    "practices": "練習",
+    "queen": "女王（Bathroom Queen 浴室女王）",
+    "quit": "放棄；退出",
+    "room": "房間",
+    "run": "跑",
+    "saturday": "星期六",
+    "say": "說",
+    "says": "說",
+    "school": "學校",
+    "see": "看見",
+    "short": "短的",
+    "show": "表演",
+    "silver": "銀色的",
+    "sister": "姊妹",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "solo": "獨舞；獨唱；獨奏",
+    "song": "歌",
+    "sounds": "聽起來",
+    "still": "還是；仍然",
+    "tea": "茶",
+    "thank": "謝謝",
+    "thursday": "星期四",
+    "top": "上面",
+    "voice": "聲音",
+    "wake": "醒來（wake up）",
+    "week": "星期",
+    "well": "嗯（語氣詞）",
+    "white": "白色的；（臉色）蒼白",
+    "will": "將會"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"quit\" mean?",
+     "options": [
+      "安靜的",
+      "開始",
+      "練習",
+      "放棄；退出"
+     ],
+     "answer": 3,
+     "explain": "quit = 放棄、退出。Lily 太緊張，說 I'm going to quit.（我要退出。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "sold",
+      "soda",
+      "solo",
+      "slow"
+     ],
+     "answer": 2,
+     "explain": "solo 是「獨舞、獨唱」。Lily 在表演裡有一小段 solo。",
+     "speak": "solo"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Lily is in the ____ of the group, and she has a short solo.",
+     "options": [
+      "bottom",
+      "center",
+      "corner",
+      "kitchen"
+     ],
+     "answer": 1,
+     "explain": "Lily is in the center.（Lily 站中間。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is inside the box?",
+     "options": [
+      "The Silver Dragon card",
+      "A NOVA9 poster",
+      "Some bubble tea",
+      "A chess knight"
+     ],
+     "answer": 0,
+     "explain": "Inside is the Silver Dragon card!（盒子裡就是那張銀龍卡！）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why can't Lily go to the NOVA9 concert?",
+     "options": [
+      "The tickets are all gone.",
+      "She is sick that day.",
+      "She has a chess tournament.",
+      "It is on a school night, and Mom says no."
+     ],
+     "answer": 3,
+     "explain": "Lily 說演唱會在要上學的晚上，媽媽說不行。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Luke's voice \"sound funny\" when he says thank you?",
+     "options": [
+      "He is drinking bubble tea.",
+      "He is angry with Lily.",
+      "He is so moved that he almost cries.",
+      "He has a bad cold."
+     ],
+     "answer": 2,
+     "explain": "他發現姊姊為了他省錢，很感動，快要哭了，所以聲音怪怪的。Lily 也說 Don't cry on my bed."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Lily wins a dance contest.",
+      "Luke gets a gift from Lily, and then Lily gets scared about her show.",
+      "Lily goes to the NOVA9 concert.",
+      "Luke buys a birthday gift for Lily."
+     ],
+     "answer": 1,
+     "explain": "這課前半講 Lily 送 Luke 銀龍卡當生日禮物，後半講她在表演前緊張到想退出。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "My Super Sister",
+   "zhTitle": "我的超級姊姊",
+   "words": [
+    {
+     "en": "advice",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/",
+     "zh": "建議；忠告",
+     "exEn": "My teacher gives me good advice.",
+     "exZh": "我的老師給我很好的建議。"
+    },
+    {
+     "en": "lucky",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/",
+     "zh": "幸運的",
+     "exEn": "Seven is my lucky number.",
+     "exZh": "七是我的幸運數字。"
+    },
+    {
+     "en": "fear",
+     "pos": "n.",
+     "ipa": "/fɪr/",
+     "zh": "害怕；恐懼",
+     "exEn": "She has a fear of dogs.",
+     "exZh": "她很怕狗。"
+    },
+    {
+     "en": "amazing",
+     "pos": "adj.",
+     "ipa": "/əˈmeɪzɪŋ/",
+     "zh": "很棒的；令人驚嘆的",
+     "exEn": "The view from the mountain is amazing.",
+     "exZh": "從山上看出去的景色太棒了。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɔdiəns/",
+     "zh": "觀眾",
+     "exEn": "The audience laughs at the funny movie.",
+     "exZh": "觀眾被那部好笑的電影逗笑了。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；加油",
+     "exEn": "We cheer for our school team.",
+     "exZh": "我們幫學校的隊伍加油。",
+     "forms": "cheers"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Knights can jump over anything.",
+     "zh": "騎士可以跳過任何東西。",
+     "breakdown": [
+      [
+       "knights",
+       "騎士們"
+      ],
+      [
+       "can jump over",
+       "可以跳過"
+      ],
+      [
+       "anything",
+       "任何東西"
+      ]
+     ]
+    },
+    {
+     "en": "You can jump over your fear too.",
+     "zh": "你也可以跳過你的害怕。",
+     "breakdown": [
+      [
+       "you can",
+       "你可以"
+      ],
+      [
+       "jump over your fear",
+       "跳過你的害怕"
+      ],
+      [
+       "too",
+       "也"
+      ]
+     ]
+    },
+    {
+     "en": "I stand up and cheer the loudest of all.",
+     "zh": "我站起來，叫得比誰都大聲。",
+     "breakdown": [
+      [
+       "stand up",
+       "站起來"
+      ],
+      [
+       "cheer",
+       "歡呼"
+      ],
+      [
+       "the loudest of all",
+       "所有人當中最大聲"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I sit down next to Lily. Little brothers don't usually give advice, but tonight I have to try. \"Remember my chess tournament?\" I ask. \"You said losing is part of learning. You also said your body remembers dance steps. You do your dance a hundred times a day. Your body knows it.\"",
+     "zh": "我在 Lily 旁邊坐下。弟弟通常不會給人建議，可是今天晚上，我一定要試試看。「記得我的西洋棋比賽嗎？」我問，「你說輸也是學習的一部分。你還說，身體會記住舞步。你每天都跳那支舞一百遍，你的身體早就記住了。」"
+    },
+    {
+     "en": "Then I pull something out of my pocket. It is the white knight from my chess set. \"This is my lucky knight,\" I say. \"Knights can jump over anything. You can jump over your fear too.\" Lily looks at it quietly. Then she gives me a big hug. \"When did you get so smart?\" she asks.",
+     "zh": "接著我從口袋裡拿出一個東西，是我棋組裡的白色騎士。「這是我的幸運騎士，」我說，「騎士可以跳過任何東西，你也可以跳過你的害怕。」Lily 靜靜地看著它，然後給了我一個大大的擁抱。「你什麼時候變得這麼聰明啦？」她問。"
+    },
+    {
+     "en": "On Friday evening, the school hall is full. Mom, Dad, and I sit in the third row. I have a sign that says \"GO, LILY!\" in big pink letters. The lights go down, and the music starts. My hands are cold, just like at my tournament.",
+     "zh": "星期五傍晚，學校禮堂坐滿了人。媽媽、爸爸和我坐在第三排。我舉著一張牌子，上面用粉紅色的大字寫著「LILY 加油！」燈光暗下來，音樂開始了。我的手冷冰冰的，就跟我比賽那天一樣。"
+    },
+    {
+     "en": "Lily walks to the center of the stage. For one second, she does not move. Then she touches her pocket and starts to dance. She is amazing. She spins, jumps, and smiles. During her solo, the audience claps and cheers. I stand up and cheer the loudest of all.",
+     "zh": "Lily 走到舞台中央。有一秒鐘，她一動也不動。接著，她摸了摸口袋，開始跳舞。她太厲害了！她旋轉、跳躍，臉上帶著笑容。她跳獨舞的時候，觀眾都在拍手歡呼。我站起來，叫得比誰都大聲。"
+    },
+    {
+     "en": "After the show, Lily runs to us with the white knight in her hand. \"It works!\" she says. The next morning, she is in the bathroom again, singing and singing. I knock on the door. \"Five more minutes!\" she says. I smile. Super sisters need a little more time.",
+     "zh": "表演結束後，Lily 手裡握著那隻白色騎士朝我們跑過來。「真的有用耶！」她說。隔天早上，她又在浴室裡唱個不停。我敲敲門。「再五分鐘！」她說。我笑了。超級姊姊本來就需要多一點時間。"
+    }
+   ],
+   "gloss": {
+    "advice": "建議；忠告",
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "amazing": "很棒的；令人驚嘆的",
+    "anything": "任何事物",
+    "ask": "問；要求",
+    "asks": "問",
+    "audience": "觀眾",
+    "bathroom": "浴室",
+    "big": "大的",
+    "body": "身體",
+    "brothers": "弟弟；兄弟（複數）",
+    "center": "中央",
+    "cheer": "歡呼；加油",
+    "cheers": "歡呼",
+    "chess": "西洋棋",
+    "claps": "拍手",
+    "cold": "冰冷的",
+    "dad": "爸爸",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "door": "門",
+    "down": "向下（go down 暗下來）",
+    "during": "在…期間",
+    "evening": "傍晚；晚上",
+    "fear": "害怕；恐懼",
+    "five": "五",
+    "friday": "星期五",
+    "full": "滿的",
+    "get": "變得（get so smart 變得這麼聰明）",
+    "give": "給",
+    "gives": "給",
+    "go": "去；加油（GO, LILY! Lily 加油）",
+    "hall": "禮堂；大廳",
+    "hand": "手",
+    "hands": "手（複數）",
+    "have": "有",
+    "hug": "擁抱",
+    "hundred": "一百",
+    "jump": "跳",
+    "jumps": "跳",
+    "knight": "騎士（西洋棋的棋子）",
+    "knights": "騎士（複數）",
+    "knock": "敲（門）",
+    "knows": "知道",
+    "learning": "學習",
+    "letters": "字母",
+    "lights": "燈光",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looks": "看；看起來",
+    "losing": "輸",
+    "loudest": "最大聲的",
+    "lucky": "幸運的",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "more": "更多",
+    "morning": "早上",
+    "move": "移動",
+    "music": "音樂",
+    "need": "需要",
+    "next": "旁邊（next to 在…旁邊）",
+    "one": "一；一個",
+    "part": "部分；一段",
+    "pink": "粉紅色的",
+    "pocket": "口袋",
+    "pull": "拉；拿出（pull out）",
+    "quietly": "小聲地",
+    "remember": "記得",
+    "remembers": "記得",
+    "row": "排",
+    "runs": "跑",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "says": "說",
+    "school": "學校",
+    "second": "一秒",
+    "set": "一組（chess set 一副西洋棋）",
+    "show": "表演",
+    "sign": "牌子；標語",
+    "singing": "唱歌",
+    "sisters": "姊妹（複數）",
+    "sit": "坐",
+    "smart": "聰明的",
+    "smile": "微笑",
+    "smiles": "微笑",
+    "solo": "獨舞；獨唱",
+    "something": "某個東西",
+    "spins": "旋轉",
+    "stage": "舞台",
+    "stand": "站",
+    "starts": "開始",
+    "steps": "步驟；舞步",
+    "super": "超級",
+    "third": "第三",
+    "time": "時間；次",
+    "times": "次",
+    "tonight": "今晚",
+    "touches": "摸；碰",
+    "tournament": "比賽；錦標賽",
+    "try": "試",
+    "usually": "通常",
+    "walks": "走",
+    "white": "白色的",
+    "works": "有用；有效"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"audience\" mean?",
+     "options": [
+      "樂團",
+      "禮物",
+      "觀眾",
+      "舞台"
+     ],
+     "answer": 2,
+     "explain": "audience = 觀眾。Lily 跳獨舞時，the audience claps and cheers（觀眾拍手歡呼）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "cheek",
+      "cheer",
+      "chair",
+      "check"
+     ],
+     "answer": 1,
+     "explain": "cheer 是「歡呼、加油」。Luke 站起來幫姊姊歡呼。",
+     "speak": "cheer"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"This is my ____ knight,\" I say. \"Knights can jump over anything.\"",
+     "options": [
+      "lucky",
+      "angry",
+      "sleepy",
+      "hungry"
+     ],
+     "answer": 0,
+     "explain": "Luke 把 lucky knight（幸運騎士）送給姊姊，讓她帶去表演。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Luke give Lily?",
+     "options": [
+      "His Silver Dragon card",
+      "Some flowers",
+      "A NOVA9 poster",
+      "His white knight"
+     ],
+     "answer": 3,
+     "explain": "Luke 從口袋拿出 the white knight from my chess set（他棋組裡的白色騎士）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Luke's sign say?",
+     "options": [
+      "SUPER SISTER!",
+      "HAPPY BIRTHDAY!",
+      "GO, LILY!",
+      "FIVE MORE MINUTES!"
+     ],
+     "answer": 2,
+     "explain": "I have a sign that says \"GO, LILY!\" in big pink letters."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Lily touch her pocket before she dances?",
+     "options": [
+      "Her pocket is wet.",
+      "The lucky knight is in it, and it makes her feel brave.",
+      "She is looking for her phone.",
+      "She wants to get some money."
+     ],
+     "answer": 1,
+     "explain": "Luke 給她的幸運騎士在口袋裡，她摸一摸給自己勇氣。表演完她也說 It works!"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Luke helps Lily feel brave, and she dances well at the show.",
+      "Lily quits the school show.",
+      "Luke wins a chess game at school.",
+      "The family goes to a NOVA9 concert."
+     ],
+     "answer": 0,
+     "explain": "這課講弟弟反過來幫姊姊打氣，Lily 在表演中跳得很棒。"
+    }
+   ]
+  }
+ ]
+}

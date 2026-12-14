@@ -1,0 +1,3431 @@
+{
+ "id": "kid-reviews",
+ "kind": "shorts",
+ "level": 2,
+ "title": "Kid Reviews",
+ "titleZh": "小小評論家",
+ "author": "原創短文",
+ "levelNote": "L2・國一下・英檢初級・每篇約 160–185 字、5 個生字",
+ "passLine": 0.8,
+ "accent": "#4f86c6",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "十二位 12–15 歲的小評論家，替雞排攤、球鞋、棋類 App、策略遊戲、小說、動畫電影、K-pop MV、密室逃脫、夏令營等打星評分。邊讀邊學怎麼用英文說「我認為」「最棒的是」「不過」「我會推薦給…」，換你也來寫一篇評論吧！",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Biggest Chicken Cutlet",
+   "zhTitle": "比臉還大的雞排",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "stall",
+     "pos": "n.",
+     "ipa": "/stɔl/",
+     "zh": "攤位；小攤子",
+     "exEn": "My aunt has a fruit stall at the market.",
+     "exZh": "我阿姨在市場有一個水果攤。"
+    },
+    {
+     "en": "crispy",
+     "pos": "adj.",
+     "ipa": "/ˈkrɪspi/",
+     "zh": "酥脆的",
+     "exEn": "I like crispy fries more than soft ones.",
+     "exZh": "比起軟軟的薯條，我比較喜歡酥脆的。"
+    },
+    {
+     "en": "juicy",
+     "pos": "adj.",
+     "ipa": "/ˈdʒusi/",
+     "zh": "多汁的",
+     "exEn": "This orange is sweet and juicy.",
+     "exZh": "這顆柳橙又甜又多汁。"
+    },
+    {
+     "en": "rating",
+     "pos": "n.",
+     "ipa": "/ˈreɪtɪŋ/",
+     "zh": "評分；等級",
+     "exEn": "The hotel has a high rating online.",
+     "exZh": "那家飯店在網路上的評分很高。"
+    },
+    {
+     "en": "oily",
+     "pos": "adj.",
+     "ipa": "/ˈɔɪli/",
+     "zh": "油膩的；多油的",
+     "exEn": "Wash the oily pan with hot water.",
+     "exZh": "用熱水洗那個油膩的鍋子。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The line was so long because people say his chicken cutlets are the best in town.",
+     "zh": "隊伍會這麼長，是因為大家都說他的雞排是全鎮最好吃的。",
+     "breakdown": [
+      [
+       "so long",
+       "這麼長"
+      ],
+      [
+       "the best in town",
+       "全鎮最好的"
+      ]
+     ]
+    },
+    {
+     "en": "In my opinion, the price is fair, too.",
+     "zh": "我認為價錢也很公道。",
+     "breakdown": [
+      [
+       "In my opinion",
+       "依我看；我認為"
+      ],
+      [
+       "fair",
+       "公道的；公平的"
+      ]
+     ]
+    },
+    {
+     "en": "If you like crispy food, I would recommend Uncle Wu's Chicken.",
+     "zh": "如果你喜歡酥脆的食物，我會推薦吳伯伯雞排。",
+     "breakdown": [
+      [
+       "If you like...",
+       "如果你喜歡…"
+      ],
+      [
+       "I would recommend...",
+       "我會推薦…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Amy, and I am twelve. Last Friday, my family went to the night market near our home. We waited in a long line at Uncle Wu's Chicken. The line was so long because people say his chicken cutlets are the best in town.",
+     "zh": "我叫 Amy，十二歲。上星期五，我們全家去了我家附近的夜市。我們在「吳伯伯雞排」前面排了好長的隊。隊伍會這麼長，是因為大家都說他的雞排是全鎮最好吃的。"
+    },
+    {
+     "en": "My rating: 4/5 stars. The best part is the size. The cutlet was bigger than my face! It was hot, crispy, and very juicy inside. Uncle Wu also added a little pepper, and it smelled wonderful. In my opinion, the price is fair, too. It cost only 90 dollars.",
+     "zh": "我的評分：4/5 顆星。最棒的是它的大小。那塊雞排比我的臉還大！它熱熱的、很酥脆，裡面非常多汁。吳伯伯還撒了一點胡椒，聞起來超香。我認為價錢也很公道，只要 90 元。"
+    },
+    {
+     "en": "However, there is one problem. We waited for thirty minutes, and my legs got tired. Also, the cutlet was very oily, so my hands were messy after I finished it. Bring some tissues!",
+     "zh": "不過，有一個問題。我們等了三十分鐘，腿都站累了。還有，雞排很油，我吃完以後手都油油髒髒的。記得帶面紙！"
+    },
+    {
+     "en": "I think this stall is great for hungry kids and families. If you like crispy food, I would recommend Uncle Wu's Chicken. Just don't go there when you are in a hurry!",
+     "zh": "我覺得這個攤位很適合肚子餓的孩子和全家人。如果你喜歡酥脆的食物，我會推薦吳伯伯雞排。只是趕時間的時候不要去！"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "after": "在…之後",
+    "because": "因為",
+    "best": "最好的",
+    "bigger": "更大的",
+    "bring": "帶來",
+    "chicken": "雞肉",
+    "cost": "花費（cost 的過去式）",
+    "crispy": "酥脆的",
+    "cutlet": "雞排；肉排",
+    "cutlets": "雞排；肉排（複數）",
+    "dollars": "美元",
+    "face": "臉",
+    "fair": "公道的；公平的",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "finished": "完成了",
+    "food": "食物",
+    "friday": "星期五",
+    "go": "去；圍棋（Go）",
+    "got": "得到；起來（過去式）",
+    "great": "很棒的",
+    "hands": "手（複數）",
+    "home": "家",
+    "hot": "熱的",
+    "however": "然而；不過",
+    "hungry": "餓的",
+    "hurry": "匆忙（in a hurry 趕時間）",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "juicy": "多汁的",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "legs": "腿（複數）",
+    "like": "喜歡；像",
+    "line": "隊伍；一排",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "market": "市場",
+    "messy": "髒髒的；亂七八糟的",
+    "minutes": "分鐘",
+    "name": "名字",
+    "near": "近的",
+    "night": "晚上",
+    "oily": "油膩的；多油的",
+    "one": "一；一個",
+    "only": "只有",
+    "opinion": "意見；看法",
+    "part": "部分；一段",
+    "people": "人們",
+    "pepper": "胡椒",
+    "price": "價錢",
+    "problem": "問題",
+    "rating": "評分",
+    "recommend": "建議；推薦",
+    "say": "說",
+    "size": "大小",
+    "smelled": "聞起來（smell 的過去式）",
+    "some": "一些",
+    "stall": "攤位；小攤子",
+    "stars": "星（評分的星等）",
+    "think": "想；思考",
+    "thirty": "三十",
+    "tired": "累的",
+    "tissues": "面紙（複數）",
+    "town": "城鎮",
+    "twelve": "十二",
+    "uncle": "叔叔；伯伯；舅舅",
+    "waited": "等待",
+    "went": "去（go 的過去式）",
+    "wonderful": "很棒的；美妙的",
+    "wu's": "吳家的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"juicy\" mean?",
+     "options": [
+      "多汁的",
+      "酥脆的",
+      "油膩的",
+      "辣的"
+     ],
+     "answer": 0,
+     "explain": "juicy 是「多汁的」，文中 very juicy inside（裡面非常多汁）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "stall",
+      "still",
+      "small",
+      "stale"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 stall（攤位）。",
+     "speak": "stall"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The cutlet was very ____, so my hands were messy after I finished it.",
+     "options": [
+      "oily",
+      "quiet",
+      "fair",
+      "empty"
+     ],
+     "answer": 0,
+     "explain": "雞排很「油」，所以吃完手髒髒的，用 oily。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did Amy's family wait in line?",
+     "options": [
+      "About ten minutes",
+      "About thirty minutes",
+      "About an hour",
+      "They did not wait."
+     ],
+     "answer": 1,
+     "explain": "文中說 We waited for thirty minutes（我們等了三十分鐘）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Amy say about the price?",
+     "options": [
+      "It is fair.",
+      "It is too high.",
+      "It is free.",
+      "She doesn't know the price."
+     ],
+     "answer": 0,
+     "explain": "Amy 說 the price is fair（價錢很公道），只要 90 元。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Amy recommend this stall to?",
+     "options": [
+      "A hungry family who loves crispy food",
+      "Someone who is in a hurry",
+      "Someone who doesn't eat chicken",
+      "A person who hates waiting in any line"
+     ],
+     "answer": 0,
+     "explain": "Amy 說適合 hungry kids and families，也推薦給喜歡酥脆食物的人；但趕時間的人不要去。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Amy's review of a chicken cutlet stall",
+      "How to cook chicken at home",
+      "Amy's favorite night market games",
+      "Why Amy's legs got tired"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Amy 評論夜市雞排攤：優點、缺點和推薦給誰。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Shoes That Feel Like Wings",
+   "zhTitle": "穿起來像有翅膀的鞋",
+   "topic": "運動",
+   "words": [
+    {
+     "en": "pair",
+     "pos": "n.",
+     "ipa": "/pɛr/",
+     "zh": "一雙；一對",
+     "exEn": "I need a new pair of socks.",
+     "exZh": "我需要一雙新襪子。"
+    },
+    {
+     "en": "review",
+     "pos": "n.",
+     "ipa": "/rɪˈvju/",
+     "zh": "評論；心得",
+     "exEn": "I read some reviews before I bought the game.",
+     "exZh": "我買那款遊戲之前先看了一些評論。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice the new sign at the school gate?",
+     "exZh": "你有注意到校門口的新牌子嗎？"
+    },
+    {
+     "en": "perfect",
+     "pos": "adj.",
+     "ipa": "/ˈpɝfɪkt/",
+     "zh": "完美的",
+     "exEn": "Nobody is perfect, so it's okay to make mistakes.",
+     "exZh": "沒有人是完美的，所以犯錯沒關係。"
+    },
+    {
+     "en": "comfortable",
+     "pos": "adj.",
+     "ipa": "/ˈkʌmftɚbəl/",
+     "zh": "舒適的；舒服的",
+     "exEn": "This sofa is very comfortable.",
+     "exZh": "這張沙發非常舒服。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When I wore them for the first time, I felt like I could fly.",
+     "zh": "我第一次穿的時候，感覺自己好像能飛起來。",
+     "breakdown": [
+      [
+       "for the first time",
+       "第一次"
+      ],
+      [
+       "felt like...",
+       "感覺好像…"
+      ]
+     ]
+    },
+    {
+     "en": "However, they are not perfect.",
+     "zh": "不過，它並不完美。",
+     "breakdown": [
+      [
+       "However",
+       "不過；然而"
+      ],
+      [
+       "not perfect",
+       "不完美"
+      ]
+     ]
+    },
+    {
+     "en": "In my opinion, these shoes are best for kids who run or play sports every day.",
+     "zh": "我認為這雙鞋最適合每天跑步或做運動的孩子。",
+     "breakdown": [
+      [
+       "be best for...",
+       "最適合…"
+      ],
+      [
+       "kids who...",
+       "…的孩子"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi, I'm Ben, and I'm thirteen. I play basketball and run every morning, so I need good shoes. Last month, I bought a pair of ZoomLeaf Runner 3 sneakers with my birthday money. Now I want to share my review.",
+     "zh": "嗨，我是 Ben，十三歲。我打籃球，每天早上也會跑步，所以我需要一雙好鞋。上個月，我用生日收到的錢買了一雙 ZoomLeaf Runner 3 球鞋。現在我想分享我的評論。"
+    },
+    {
+     "en": "I give them 4/5 stars. First, they are very light. When I wore them for the first time, I felt like I could fly. They are also soft and comfortable, so my feet did not hurt after a long run. I love the color, too. They are bright orange, and my friends noticed them right away.",
+     "zh": "我給它 4/5 顆星。首先，它非常輕。我第一次穿的時候，感覺自己好像能飛起來。它也又軟又舒服，所以跑了很久之後腳也不會痛。我也很愛它的顏色，是亮橘色的，我的朋友們馬上就注意到了。"
+    },
+    {
+     "en": "However, they are not perfect. They got dirty very fast, and they are hard to clean. Also, they cost a lot of money, and my mom was not happy about the price.",
+     "zh": "不過，它並不完美。它很快就髒了，而且很難清理。還有，它很貴，我媽媽對這個價錢不太開心。"
+    },
+    {
+     "en": "In my opinion, these shoes are best for kids who run or play sports every day. If you only walk to school, you can buy cheaper shoes. But if you want comfortable shoes for sports, I would recommend ZoomLeaf!",
+     "zh": "我認為這雙鞋最適合每天跑步或做運動的孩子。如果你只是走路上學，可以買便宜一點的鞋。但如果你想要一雙運動時穿起來舒服的鞋，我會推薦 ZoomLeaf！"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "away": "（right away 馬上）",
+    "basketball": "籃球",
+    "best": "最好的",
+    "birthday": "生日",
+    "bought": "買（buy 的過去式）",
+    "bright": "明亮的",
+    "buy": "買",
+    "cheaper": "比較便宜的",
+    "clean": "乾淨的",
+    "color": "顏色",
+    "comfortable": "舒適的",
+    "cost": "花費（錢）",
+    "day": "天",
+    "dirty": "髒的",
+    "every": "每一個",
+    "fast": "快的；很快地",
+    "feet": "腳",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "fly": "飛",
+    "friends": "朋友們",
+    "give": "給",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "happy": "開心的",
+    "hard": "困難的；用力地",
+    "hi": "嗨",
+    "however": "然而；不過",
+    "hurt": "痛；受傷",
+    "if": "如果（what if 萬一）",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "light": "輕的",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "love": "愛；超喜歡",
+    "mom": "媽媽",
+    "money": "錢",
+    "month": "月",
+    "morning": "早上",
+    "need": "需要",
+    "noticed": "注意到",
+    "now": "現在",
+    "only": "只有",
+    "opinion": "意見；看法",
+    "orange": "橘色的",
+    "pair": "一雙；一對",
+    "perfect": "完美的",
+    "play": "玩；下（棋）",
+    "price": "價錢",
+    "recommend": "建議；推薦",
+    "review": "評論",
+    "right": "（right away 馬上）",
+    "run": "跑",
+    "school": "學校",
+    "share": "分享",
+    "shoes": "鞋子",
+    "sneakers": "球鞋；運動鞋",
+    "soft": "輕柔的",
+    "sports": "運動",
+    "stars": "星（評分的星等）",
+    "thirteen": "十三",
+    "time": "時間；次",
+    "walk": "走路",
+    "want": "想要",
+    "wore": "穿（wear 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"notice\" mean?",
+     "options": [
+      "注意到",
+      "忘記",
+      "清理",
+      "分享"
+     ],
+     "answer": 0,
+     "explain": "notice 是「注意到」，文中 my friends noticed them right away（朋友馬上注意到了）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pair",
+      "pain",
+      "paid",
+      "hair"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 pair（一雙）。",
+     "speak": "pair"
+    },
+    {
+     "type": "cloze",
+     "prompt": "They are also soft and ____, so my feet did not hurt after a long run.",
+     "options": [
+      "comfortable",
+      "dirty",
+      "heavy",
+      "bright"
+     ],
+     "answer": 0,
+     "explain": "又軟又「舒服」，所以腳不會痛，用 comfortable。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What color are Ben's new shoes?",
+     "options": [
+      "White",
+      "Bright orange",
+      "Black",
+      "Light blue"
+     ],
+     "answer": 1,
+     "explain": "文中說 They are bright orange（是亮橘色的）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is one problem with the shoes?",
+     "options": [
+      "They are too heavy.",
+      "They get dirty fast.",
+      "They are too small.",
+      "They hurt Ben's feet."
+     ],
+     "answer": 1,
+     "explain": "Ben 說 They got dirty very fast（很快就髒了）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Ben recommend ZoomLeaf shoes to?",
+     "options": [
+      "Kids who play sports every day",
+      "Kids who only walk to school",
+      "People who want cheap shoes",
+      "People who never run"
+     ],
+     "answer": 0,
+     "explain": "Ben 說這雙鞋 best for kids who run or play sports every day；只走路上學的人可以買便宜的鞋。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of Ben's review?",
+     "options": [
+      "The shoes are light and comfortable, but they get dirty fast and cost a lot.",
+      "Ben's mom bought him a new phone.",
+      "Ben wants to be a basketball star.",
+      "Running every morning is easy."
+     ],
+     "answer": 0,
+     "explain": "整篇在說這雙鞋的優點（輕、舒服）和缺點（容易髒、很貴）。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "A Chess Coach in My Pocket",
+   "zhTitle": "口袋裡的西洋棋教練",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "download",
+     "pos": "v.",
+     "ipa": "/ˈdaʊnˌloʊd/",
+     "zh": "下載",
+     "exEn": "You can download the song for free.",
+     "exZh": "你可以免費下載這首歌。"
+    },
+    {
+     "en": "beginner",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɚ/",
+     "zh": "初學者",
+     "exEn": "This swimming class is for beginners.",
+     "exZh": "這堂游泳課是給初學者上的。"
+    },
+    {
+     "en": "hint",
+     "pos": "n.",
+     "ipa": "/hɪnt/",
+     "zh": "提示",
+     "exEn": "I can't guess it. Can you give me a hint?",
+     "exZh": "我猜不到，你可以給我一點提示嗎？"
+    },
+    {
+     "en": "stuck",
+     "pos": "adj.",
+     "ipa": "/stʌk/",
+     "zh": "卡住的；被難倒的",
+     "exEn": "I got stuck on the last math question.",
+     "exZh": "我被最後一題數學卡住了。"
+    },
+    {
+     "en": "annoying",
+     "pos": "adj.",
+     "ipa": "/əˈnɔɪɪŋ/",
+     "zh": "煩人的；討厭的",
+     "exEn": "The noise from the street is really annoying.",
+     "exZh": "街上的噪音真的很煩人。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "At level six, the computer beat me five times in a row!",
+     "zh": "到了第六級，電腦連續贏了我五次！",
+     "breakdown": [
+      [
+       "beat",
+       "打敗；贏過"
+      ],
+      [
+       "in a row",
+       "連續"
+      ]
+     ]
+    },
+    {
+     "en": "When I am stuck, it shows me a good move with a green arrow.",
+     "zh": "當我卡住的時候，它會用綠色箭頭告訴我一步好棋。",
+     "breakdown": [
+      [
+       "be stuck",
+       "卡住"
+      ],
+      [
+       "a good move",
+       "一步好棋"
+      ]
+     ]
+    },
+    {
+     "en": "They are a little annoying, but you can skip them after five seconds.",
+     "zh": "廣告有點煩人，不過五秒後就可以跳過。",
+     "breakdown": [
+      [
+       "a little",
+       "有點"
+      ],
+      [
+       "skip",
+       "跳過"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Leo. I am twelve, and I love chess. My dad usually plays with me, but he is busy these days. So last week, I downloaded a free chess app called Pawn Pal.",
+     "zh": "我叫 Leo，十二歲，我很愛西洋棋。爸爸平常會陪我下棋，但他最近很忙。所以上星期，我下載了一個叫 Pawn Pal 的免費西洋棋 App。"
+    },
+    {
+     "en": "My rating is 5/5 stars. The app has ten levels, from beginner to master. I started at level three and won my first game easily. At level six, the computer beat me five times in a row! The best part is the hint button. When I am stuck, it shows me a good move with a green arrow. It also explains my mistakes after every game, so I learn something each time.",
+     "zh": "我的評分是 5/5 顆星。這個 App 有十個等級，從初學者到大師都有。我從第三級開始，輕鬆贏了第一盤。到了第六級，電腦連續贏了我五次！最棒的是提示按鈕。當我卡住的時候，它會用綠色箭頭告訴我一步好棋。每盤棋結束後，它也會解釋我哪裡下錯，所以我每次都能學到東西。"
+    },
+    {
+     "en": "There is one small problem. Sometimes the app shows short ads after a game. They are a little annoying, but you can skip them after five seconds.",
+     "zh": "有一個小問題。有時候下完一盤棋，App 會跳出短短的廣告。廣告有點煩人，不過五秒後就可以跳過。"
+    },
+    {
+     "en": "I think Pawn Pal is perfect for beginners and kids who want to get better at chess. If you don't have a chess partner at home, I would recommend this app. Maybe I can beat my dad next month!",
+     "zh": "我覺得 Pawn Pal 非常適合初學者，還有想把西洋棋下得更好的孩子。如果你家裡沒有人陪你下棋，我會推薦這個 App。說不定下個月我就能贏我爸了！"
+    }
+   ],
+   "gloss": {
+    "ads": "廣告（複數）",
+    "after": "在…之後",
+    "annoying": "煩人的",
+    "app": "應用程式；App",
+    "arrow": "箭頭",
+    "beat": "打敗；贏過",
+    "beginner": "初學者",
+    "beginners": "初學者（複數）",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "busy": "忙碌的",
+    "button": "按鈕",
+    "called": "叫做；名為",
+    "chess": "西洋棋",
+    "computer": "電腦",
+    "dad": "爸爸",
+    "days": "天（複數）",
+    "downloaded": "下載（過去式）",
+    "each": "每一個",
+    "easily": "容易地",
+    "every": "每一個",
+    "explains": "解釋",
+    "first": "第一",
+    "five": "五",
+    "free": "免費的；空閒的",
+    "game": "比賽；一盤棋；遊戲",
+    "get": "得到",
+    "good": "好的",
+    "green": "綠色的",
+    "has": "有",
+    "have": "有",
+    "hint": "提示",
+    "home": "家",
+    "if": "如果（what if 萬一）",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "learn": "學習",
+    "level": "等級；關卡",
+    "levels": "等級；關卡（複數）",
+    "little": "一點；小的",
+    "love": "愛；超喜歡",
+    "master": "大師；高手",
+    "maybe": "也許",
+    "mistakes": "錯誤",
+    "month": "月",
+    "move": "（下棋的）一步",
+    "name": "名字",
+    "next": "旁邊；下一個",
+    "one": "一；一個",
+    "part": "部分；一段",
+    "partner": "夥伴；搭檔",
+    "pawn": "小兵（西洋棋的棋子）",
+    "perfect": "完美的",
+    "plays": "玩；下（棋）",
+    "problem": "問題",
+    "rating": "評分",
+    "recommend": "建議；推薦",
+    "row": "排（in a row 連續）",
+    "seconds": "秒",
+    "short": "短的",
+    "shows": "顯示；畫出",
+    "six": "六",
+    "skip": "跳過",
+    "small": "小的",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "stars": "星（評分的星等）",
+    "started": "開始",
+    "stuck": "卡住的",
+    "ten": "十",
+    "think": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "twelve": "十二",
+    "usually": "通常",
+    "want": "想要",
+    "week": "星期",
+    "won": "贏了（win 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"hint\" mean?",
+     "options": [
+      "提示",
+      "廣告",
+      "等級",
+      "箭頭"
+     ],
+     "answer": 0,
+     "explain": "hint 是「提示」，文中 the hint button（提示按鈕）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "skip",
+      "ship",
+      "skin",
+      "slip"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 skip（跳過）。",
+     "speak": "skip"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At level six, the computer beat me five times in a ____!",
+     "options": [
+      "row",
+      "hint",
+      "move",
+      "level"
+     ],
+     "answer": 0,
+     "explain": "in a row 是「連續」，five times in a row = 連續五次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Leo download the app?",
+     "options": [
+      "His dad was busy and couldn't play with him.",
+      "His teacher told him to.",
+      "He wanted to watch ads.",
+      "He lost his chess set."
+     ],
+     "answer": 0,
+     "explain": "文中說爸爸平常陪他下棋，but he is busy these days，所以他下載了 App。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the hint button do?",
+     "options": [
+      "It shows a good move with a green arrow.",
+      "It makes the ads go away.",
+      "It lets Leo play with his dad online.",
+      "It changes the level to beginner."
+     ],
+     "answer": 0,
+     "explain": "文中說 it shows me a good move with a green arrow。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"When I am stuck, it shows me a good move.\" Here, \"stuck\" means Leo ____.",
+     "options": [
+      "doesn't know what to do next",
+      "is very happy",
+      "is very tired",
+      "has already won"
+     ],
+     "answer": 0,
+     "explain": "卡住了才需要提示一步好棋，所以 stuck 是「不知道下一步怎麼走」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Leo most likely recommend Pawn Pal to?",
+     "options": [
+      "A beginner with no chess partner at home",
+      "A chess master who wants no help at all",
+      "Someone who hates board games",
+      "Someone who wants an app with no ads at all"
+     ],
+     "answer": 0,
+     "explain": "Leo 說它 perfect for beginners，也推薦給家裡沒有對手的人。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Leo's review of a chess app",
+      "How to beat your dad at chess",
+      "The history of chess",
+      "Why ads are annoying"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Leo 評論 Pawn Pal 這個西洋棋 App。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Every Choice Matters",
+   "zhTitle": "每個選擇都很重要",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "strategy",
+     "pos": "n.",
+     "ipa": "/ˈstrætədʒi/",
+     "zh": "策略",
+     "exEn": "Our team needs a new strategy to win.",
+     "exZh": "我們隊需要新的策略才能贏。"
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "ipa": "/prəˈtɛkt/",
+     "zh": "保護",
+     "exEn": "A helmet protects your head.",
+     "exZh": "安全帽會保護你的頭。"
+    },
+    {
+     "en": "choice",
+     "pos": "n.",
+     "ipa": "/tʃɔɪs/",
+     "zh": "選擇",
+     "exEn": "You made a good choice.",
+     "exZh": "你做了一個好選擇。"
+    },
+    {
+     "en": "matter",
+     "pos": "v.",
+     "ipa": "/ˈmætɚ/",
+     "zh": "重要；要緊",
+     "exEn": "Your ideas matter to the team.",
+     "exZh": "你的想法對團隊很重要。"
+    },
+    {
+     "en": "overall",
+     "pos": "adv.",
+     "ipa": "/ˌoʊvɚˈɔl/",
+     "zh": "整體來說",
+     "exEn": "Overall, it was a great trip.",
+     "exZh": "整體來說，那是一趟很棒的旅行。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I really liked this part, because every choice matters.",
+     "zh": "我真的很喜歡這個部分，因為每個選擇都很重要。",
+     "breakdown": [
+      [
+       "this part",
+       "這個部分"
+      ],
+      [
+       "every choice matters",
+       "每個選擇都很重要"
+      ]
+     ]
+    },
+    {
+     "en": "I lost the same level eight times, and I almost gave up.",
+     "zh": "同一關我輸了八次，差點就放棄了。",
+     "breakdown": [
+      [
+       "the same level",
+       "同一關"
+      ],
+      [
+       "gave up",
+       "放棄（give up 的過去式）"
+      ]
+     ]
+    },
+    {
+     "en": "If you like thinking before you act, I would recommend this game.",
+     "zh": "如果你喜歡先想清楚再行動，我會推薦這款遊戲。",
+     "breakdown": [
+      [
+       "thinking before you act",
+       "先想再行動"
+      ],
+      [
+       "I would recommend",
+       "我會推薦"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I'm Kevin, and I'm thirteen. I play games on my tablet almost every weekend, and my favorite kind is strategy games. Last month, I tried a new one called Tower Tactics: Moon Island. I played it for about ten hours, so I think I can give a fair review.",
+     "zh": "我是 Kevin，十三歲。我幾乎每個週末都會在平板上玩遊戲，我最喜歡的類型是策略遊戲。上個月，我試玩了一款叫 Tower Tactics: Moon Island 的新遊戲。我大概玩了十個小時，所以我想我可以給出公正的評論。"
+    },
+    {
+     "en": "In the game, you build towers on a small island and protect it from robots. You must choose where to put each tower, and you only have a little gold. I really liked this part, because every choice matters. If you make one bad choice, the robots break through. The music and the colorful pictures are great, too.",
+     "zh": "在遊戲裡，你要在一座小島上蓋塔，保護小島不被機器人入侵。你必須決定每座塔要蓋在哪裡，而且你只有一點點金幣。我真的很喜歡這個部分，因為每個選擇都很重要。只要做錯一個選擇，機器人就會衝進來。音樂和色彩繽紛的畫面也很棒。"
+    },
+    {
+     "en": "However, the game gets very hard after level twenty. I lost the same level eight times, and I almost gave up. Also, some special towers cost real money. In my opinion, that is not fair for kids.",
+     "zh": "不過，過了第二十關以後，遊戲變得非常難。同一關我輸了八次，差點就放棄了。還有，有些特別的塔要花真的錢才能買。我認為這對孩子來說不公平。"
+    },
+    {
+     "en": "Overall, I give it 3.5/5 stars. If you like thinking before you act, I would recommend this game. But if you get angry easily, maybe choose something easier!",
+     "zh": "整體來說，我給它 3.5/5 顆星。如果你喜歡先想清楚再行動，我會推薦這款遊戲。但如果你很容易生氣，也許選一款簡單一點的吧！"
+    }
+   ],
+   "gloss": {
+    "act": "行動",
+    "after": "在…之後",
+    "almost": "幾乎",
+    "angry": "生氣的",
+    "bad": "壞的；不好的",
+    "because": "因為",
+    "before": "在…之前",
+    "break": "（break through 衝破；衝進來）",
+    "build": "建立",
+    "called": "叫做；名為",
+    "choice": "選擇",
+    "choose": "選擇",
+    "colorful": "色彩繽紛的",
+    "cost": "花費（錢）",
+    "each": "每一個",
+    "easier": "比較簡單的",
+    "easily": "容易地",
+    "eight": "八",
+    "every": "每一個",
+    "fair": "公平的",
+    "favorite": "最喜歡的",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "gets": "得到",
+    "give": "給",
+    "gold": "金幣；金子",
+    "great": "很棒的",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "island": "島",
+    "kids": "小孩（複數）",
+    "kind": "種類",
+    "last": "最後的",
+    "level": "關卡；等級",
+    "like": "喜歡；像",
+    "liked": "按讚；喜歡（過去式）",
+    "little": "一點；小的",
+    "lost": "輸了（lose 的過去式）",
+    "make": "做；製作",
+    "matters": "重要；要緊",
+    "maybe": "也許",
+    "money": "錢",
+    "month": "月",
+    "moon": "月亮",
+    "music": "音樂",
+    "must": "必須",
+    "new": "新的",
+    "one": "一；一個",
+    "only": "只有",
+    "opinion": "意見；看法",
+    "overall": "整體來說",
+    "part": "部分；一段",
+    "pictures": "照片（複數）",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "protect": "保護",
+    "put": "放",
+    "real": "真的",
+    "really": "真的",
+    "recommend": "建議；推薦",
+    "review": "評論",
+    "robots": "機器人（複數）",
+    "same": "一樣的",
+    "small": "小的",
+    "some": "一些",
+    "something": "某個東西",
+    "special": "特別的",
+    "stars": "星（評分的星等）",
+    "strategy": "策略",
+    "tablet": "平板電腦",
+    "ten": "十",
+    "think": "想；思考",
+    "thinking": "想；思考",
+    "thirteen": "十三",
+    "through": "穿過",
+    "times": "次",
+    "tower": "塔",
+    "towers": "塔（複數）",
+    "tried": "試過",
+    "twenty": "二十",
+    "weekend": "週末"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"protect\" mean?",
+     "options": [
+      "保護",
+      "攻擊",
+      "建造",
+      "選擇"
+     ],
+     "answer": 0,
+     "explain": "protect 是「保護」，文中 protect it from robots（保護小島不被機器人入侵）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "choice",
+      "voice",
+      "chose",
+      "juice"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 choice（選擇）。",
+     "speak": "choice"
+    },
+    {
+     "type": "cloze",
+     "prompt": "You only have a little gold, so every ____ matters.",
+     "options": [
+      "choice",
+      "robot",
+      "island",
+      "song"
+     ],
+     "answer": 0,
+     "explain": "金幣很少，所以每個「選擇」都很重要，用 choice。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do players build in the game?",
+     "options": [
+      "Towers",
+      "Robots",
+      "Boats",
+      "Schools"
+     ],
+     "answer": 0,
+     "explain": "文中說 you build towers on a small island（在小島上蓋塔）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Kevin think is not fair for kids?",
+     "options": [
+      "Some special towers cost real money.",
+      "The music is too loud.",
+      "The island is too small.",
+      "The game is too easy."
+     ],
+     "answer": 0,
+     "explain": "Kevin 說 some special towers cost real money，並說 that is not fair for kids。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is Kevin's overall opinion of the game?",
+     "options": [
+      "He likes it, but he sees some problems.",
+      "He thinks it is perfect.",
+      "He hated it and quit after one hour.",
+      "He has never played it."
+     ],
+     "answer": 0,
+     "explain": "他喜歡選擇很重要的玩法和畫面，但覺得後面太難、要花錢，所以給 3.5 顆星。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Kevin's review of a tablet strategy game",
+      "How to build a real robot",
+      "Why Kevin plays on weekends",
+      "A trip to a real island"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Kevin 評論一款平板策略遊戲。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "A Book I Couldn't Put Down",
+   "zhTitle": "一本讓我停不下來的書",
+   "topic": "書",
+   "words": [
+    {
+     "en": "spoil",
+     "pos": "v.",
+     "ipa": "/spɔɪl/",
+     "zh": "破壞；（電影、故事）爆雷",
+     "exEn": "Don't tell me the ending! You'll spoil the movie.",
+     "exZh": "別告訴我結局！你會對我爆雷。"
+    },
+    {
+     "en": "chapter",
+     "pos": "n.",
+     "ipa": "/ˈtʃæptɚ/",
+     "zh": "（書的）章",
+     "exEn": "I read one chapter before bed.",
+     "exZh": "我睡前讀了一章。"
+    },
+    {
+     "en": "clue",
+     "pos": "n.",
+     "ipa": "/klu/",
+     "zh": "線索",
+     "exEn": "The detective found a clue under the table.",
+     "exZh": "偵探在桌子底下找到一個線索。"
+    },
+    {
+     "en": "character",
+     "pos": "n.",
+     "ipa": "/ˈkærɪktɚ/",
+     "zh": "角色；人物",
+     "exEn": "Who is your favorite character in the story?",
+     "exZh": "故事裡你最喜歡哪個角色？"
+    },
+    {
+     "en": "patient",
+     "pos": "adj.",
+     "ipa": "/ˈpeɪʃənt/",
+     "zh": "有耐心的",
+     "exEn": "Be patient. The bus will come soon.",
+     "exZh": "要有耐心，公車很快就來了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I won't tell you the ending, because that would spoil the fun.",
+     "zh": "我不會告訴你結局，因為那會破壞樂趣。",
+     "breakdown": [
+      [
+       "won't",
+       "不會（will not）"
+      ],
+      [
+       "spoil the fun",
+       "破壞樂趣"
+      ]
+     ]
+    },
+    {
+     "en": "Each chapter has a clue, and I tried to solve it before the brothers did.",
+     "zh": "每一章都有一個線索，我會試著在兩兄弟之前解開它。",
+     "breakdown": [
+      [
+       "tried to",
+       "試著"
+      ],
+      [
+       "before the brothers did",
+       "在兄弟倆解開之前"
+      ]
+     ]
+    },
+    {
+     "en": "Be patient with the first few chapters.",
+     "zh": "前幾章要有耐心。",
+     "breakdown": [
+      [
+       "be patient with",
+       "對…有耐心"
+      ],
+      [
+       "the first few",
+       "前幾個"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Grace, and I'm fourteen. I don't usually read long books, but my aunt gave me The Map Under the Bridge for my birthday. It has 260 pages. I thought it would take a month, but I finished it in five days!",
+     "zh": "我叫 Grace，十四歲。我平常不太讀很長的書，但阿姨送了我一本《橋下的地圖》當生日禮物。這本書有 260 頁。我以為要花一個月才讀得完，結果五天就讀完了！"
+    },
+    {
+     "en": "The story is about two brothers, Sam and Toby. One rainy day, they find an old map under a bridge near their town. The map leads them to a forest, a cave, and finally a hidden library. I won't tell you the ending, because that would spoil the fun.",
+     "zh": "故事是關於兩兄弟 Sam 和 Toby。一個下雨天，他們在小鎮附近的一座橋下發現了一張舊地圖。地圖帶著他們走進一片森林、一個洞穴，最後來到一座隱藏的圖書館。我不會告訴你結局，因為那會破壞樂趣。"
+    },
+    {
+     "en": "The best part is the puzzles. Each chapter has a clue, and I tried to solve it before the brothers did. I felt like a detective! The characters are funny, too. Toby is always hungry, and he makes bad jokes at the worst times.",
+     "zh": "最棒的是書裡的謎題。每一章都有一個線索，我會試著在兩兄弟之前解開它。我覺得自己像個偵探！角色也很有趣。Toby 總是肚子餓，而且老是在最不對的時候講很冷的笑話。"
+    },
+    {
+     "en": "However, the beginning is a little slow. The first three chapters are mostly about the brothers' school. My rating is 4/5 stars. If you enjoy mysteries and adventures, I would recommend this book. Be patient with the first few chapters. It gets much better!",
+     "zh": "不過，開頭有點慢。前三章大多在講兄弟倆的學校生活。我的評分是 4/5 顆星。如果你喜歡推理和冒險故事，我會推薦這本書。前幾章要有耐心，後面會精彩很多！"
+    }
+   ],
+   "gloss": {
+    "adventures": "冒險（故事）",
+    "always": "總是；永遠",
+    "aunt": "阿姨；姑姑",
+    "bad": "壞的；不好的",
+    "because": "因為",
+    "before": "在…之前",
+    "beginning": "開頭",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "birthday": "生日",
+    "book": "書",
+    "books": "書",
+    "bridge": "橋",
+    "brothers": "兄弟（複數）",
+    "brothers'": "兄弟倆的",
+    "cave": "洞穴",
+    "chapter": "（書的）章",
+    "chapters": "章（複數）",
+    "characters": "角色（複數）",
+    "clue": "線索",
+    "day": "天",
+    "days": "天（複數）",
+    "detective": "偵探",
+    "each": "每一個",
+    "ending": "結局",
+    "enjoy": "喜歡；享受",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "finally": "最後",
+    "find": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "forest": "森林",
+    "fourteen": "十四",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funny": "好笑的",
+    "gave": "給（過去式）",
+    "gets": "得到",
+    "has": "有",
+    "hidden": "隱藏的；祕密的",
+    "however": "然而；不過",
+    "hungry": "餓的",
+    "if": "如果（what if 萬一）",
+    "jokes": "笑話",
+    "leads": "帶領；帶路",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "makes": "做",
+    "map": "地圖",
+    "month": "月",
+    "mostly": "大部分",
+    "much": "很多",
+    "mysteries": "推理故事；謎",
+    "name": "名字",
+    "near": "近的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "pages": "頁（複數）",
+    "part": "部分；一段",
+    "patient": "有耐心的",
+    "puzzles": "謎題",
+    "rainy": "下雨的",
+    "rating": "評分",
+    "read": "讀",
+    "recommend": "建議；推薦",
+    "school": "學校",
+    "slow": "慢的",
+    "solve": "解決；解開",
+    "spoil": "破壞；爆雷",
+    "stars": "星（評分的星等）",
+    "story": "故事",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "tell": "說；告訴",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "times": "次",
+    "town": "城鎮",
+    "tried": "試過",
+    "two": "二",
+    "under": "在…下面",
+    "usually": "通常",
+    "worst": "最糟的（at the worst times 在最不對的時候）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"clue\" mean?",
+     "options": [
+      "線索",
+      "章節",
+      "角色",
+      "結局"
+     ],
+     "answer": 0,
+     "explain": "clue 是「線索」，文中 Each chapter has a clue（每章都有一個線索）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "clue",
+      "club",
+      "close",
+      "clean"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 clue（線索）。",
+     "speak": "clue"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I won't tell you the ending, because that would ____ the fun.",
+     "options": [
+      "spoil",
+      "solve",
+      "find",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "說出結局會「破壞」樂趣，用 spoil。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where do the brothers find the old map?",
+     "options": [
+      "Under a bridge",
+      "In a library",
+      "In a cave",
+      "At school"
+     ],
+     "answer": 0,
+     "explain": "文中說 they find an old map under a bridge。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did it take Grace to finish the book?",
+     "options": [
+      "Five days",
+      "One month",
+      "Two weeks",
+      "One day"
+     ],
+     "answer": 0,
+     "explain": "她以為要一個月，but I finished it in five days。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Toby makes bad jokes at the worst times.\" \"At the worst times\" means ____.",
+     "options": [
+      "at times when jokes are not a good idea",
+      "when he is very happy",
+      "every morning",
+      "after school"
+     ],
+     "answer": 0,
+     "explain": "worst 是「最糟的」，at the worst times 就是在最不適合開玩笑的時候。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What would Grace most likely tell a friend who starts this book?",
+     "options": [
+      "Keep reading after the slow first chapters.",
+      "Skip all the puzzles.",
+      "Read only the last chapter.",
+      "Don't read it because it's too long."
+     ],
+     "answer": 0,
+     "explain": "Grace 說開頭有點慢，Be patient with the first few chapters. It gets much better!"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Grace's review of an adventure novel",
+      "How to draw a map",
+      "A true story about two brothers",
+      "Why libraries are important"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Grace 評論一本冒險小說的優缺點，並推薦給喜歡推理冒險的人。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Funny, Sweet, and a Little Too Long",
+   "zhTitle": "好笑、溫馨，但有點太長",
+   "topic": "電影",
+   "words": [
+    {
+     "en": "animation",
+     "pos": "n.",
+     "ipa": "/ˌænəˈmeɪʃən/",
+     "zh": "動畫",
+     "exEn": "She wants to study animation in college.",
+     "exZh": "她想在大學讀動畫。"
+    },
+    {
+     "en": "theater",
+     "pos": "n.",
+     "ipa": "/ˈθiətɚ/",
+     "zh": "電影院；劇院",
+     "exEn": "The movie theater was very cold.",
+     "exZh": "電影院裡非常冷。"
+    },
+    {
+     "en": "rocket",
+     "pos": "n.",
+     "ipa": "/ˈrɑkɪt/",
+     "zh": "火箭",
+     "exEn": "The rocket flew into space.",
+     "exZh": "火箭飛向太空。"
+    },
+    {
+     "en": "grumpy",
+     "pos": "adj.",
+     "ipa": "/ˈɡrʌmpi/",
+     "zh": "脾氣暴躁的；愛發牢騷的",
+     "exEn": "My brother is always grumpy in the morning.",
+     "exZh": "我哥哥早上總是脾氣很差。"
+    },
+    {
+     "en": "simple",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpəl/",
+     "zh": "簡單的",
+     "exEn": "The rules of this game are simple.",
+     "exZh": "這個遊戲的規則很簡單。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My sister laughed so hard that she dropped her popcorn.",
+     "zh": "我妹妹笑到連爆米花都掉了。",
+     "breakdown": [
+      [
+       "so hard that...",
+       "太用力以致於…"
+      ],
+      [
+       "dropped",
+       "掉了；弄掉"
+      ]
+     ]
+    },
+    {
+     "en": "In the middle, my sister fell asleep, and I checked the time twice.",
+     "zh": "看到一半，我妹妹睡著了，我也看了兩次時間。",
+     "breakdown": [
+      [
+       "in the middle",
+       "在中間；看到一半"
+      ],
+      [
+       "fell asleep",
+       "睡著了"
+      ]
+     ]
+    },
+    {
+     "en": "Older students may find the story too simple.",
+     "zh": "年紀大一點的學生可能會覺得故事太簡單。",
+     "breakdown": [
+      [
+       "may",
+       "可能"
+      ],
+      [
+       "find...too simple",
+       "覺得…太簡單"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I'm Daniel, and I'm thirteen. Last Saturday, I watched the animated movie Pepper and the Paper Moon with my little sister. The theater was full of families, and many kids were wearing paper moon hats.",
+     "zh": "我是 Daniel，十三歲。上星期六，我和妹妹去看了動畫電影《Pepper 與紙月亮》。電影院裡坐滿了一家一家的觀眾，很多小孩都戴著紙做的月亮帽子。"
+    },
+    {
+     "en": "The movie is about a small mouse named Pepper. She lives in a toy shop and dreams of visiting the moon. One night, she builds a rocket out of paper, glue, and old pencils. Her trip is full of problems, but her friends help her.",
+     "zh": "這部電影在講一隻叫 Pepper 的小老鼠。她住在一家玩具店裡，夢想著能去月球。有一天晚上，她用紙、膠水和舊鉛筆做了一架火箭。她的旅程遇到很多問題，但她的朋友們都來幫她。"
+    },
+    {
+     "en": "In my opinion, the animation is beautiful. The colors are bright, and the moon looks like it is made of real paper. The funniest character is a grumpy old clock. Every time he spoke, the whole theater laughed. My sister laughed so hard that she dropped her popcorn.",
+     "zh": "我認為動畫畫得很漂亮。顏色很鮮豔，月亮看起來就像真的紙做的。最好笑的角色是一個脾氣暴躁的老時鐘。他每次一開口，整個電影院都在笑。我妹妹笑到連爆米花都掉了。"
+    },
+    {
+     "en": "However, the movie is almost two hours long. In the middle, my sister fell asleep, and I checked the time twice. My rating is 3.5/5 stars. I would recommend it to families with young kids. Older students may find the story too simple.",
+     "zh": "不過，這部電影將近兩個小時。看到一半，我妹妹睡著了，我也看了兩次時間。我的評分是 3.5/5 顆星。我會推薦給有年幼孩子的家庭。年紀大一點的學生可能會覺得故事太簡單。"
+    }
+   ],
+   "gloss": {
+    "almost": "幾乎",
+    "animated": "動畫的",
+    "animation": "動畫",
+    "asleep": "睡著的",
+    "beautiful": "美麗的",
+    "bright": "明亮的",
+    "builds": "建立；累積",
+    "character": "角色",
+    "checked": "檢查",
+    "clock": "時鐘",
+    "colors": "顏色",
+    "dreams": "夢想（dream of 夢想著）",
+    "dropped": "掉落（過去式）",
+    "every": "每一個",
+    "families": "家庭",
+    "fell": "（fell asleep 睡著了）",
+    "find": "找到",
+    "friends": "朋友們",
+    "full": "滿的",
+    "funniest": "最好笑的",
+    "glue": "膠水",
+    "grumpy": "脾氣暴躁的",
+    "hard": "困難的；用力地",
+    "hats": "帽子（複數）",
+    "help": "幫忙",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lives": "住",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "made": "做（過去式）",
+    "many": "很多",
+    "middle": "中間",
+    "moon": "月亮",
+    "mouse": "老鼠",
+    "movie": "電影",
+    "named": "名叫",
+    "night": "晚上",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "opinion": "意見；看法",
+    "paper": "紙；考卷",
+    "pencils": "鉛筆",
+    "popcorn": "爆米花",
+    "problems": "題目；問題（複數）",
+    "rating": "評分",
+    "real": "真的",
+    "recommend": "建議；推薦",
+    "rocket": "火箭",
+    "saturday": "星期六",
+    "shop": "店",
+    "simple": "簡單的",
+    "sister": "姊妹",
+    "small": "小的",
+    "spoke": "說話（speak 的過去式）",
+    "stars": "星（評分的星等）",
+    "story": "故事",
+    "students": "學生們",
+    "theater": "電影院",
+    "thirteen": "十三",
+    "time": "時間；次",
+    "toy": "玩具",
+    "trip": "出門；旅程",
+    "twice": "兩次",
+    "two": "二",
+    "visiting": "去；拜訪（visit 的 -ing）",
+    "watched": "看著",
+    "wearing": "戴著；穿著",
+    "whole": "整個",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"grumpy\" mean?",
+     "options": [
+      "脾氣暴躁的",
+      "可愛的",
+      "安靜的",
+      "聰明的"
+     ],
+     "answer": 0,
+     "explain": "grumpy 是「脾氣暴躁的」，文中 a grumpy old clock（脾氣暴躁的老時鐘）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rocket",
+      "pocket",
+      "racket",
+      "rock"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 rocket（火箭）。",
+     "speak": "rocket"
+    },
+    {
+     "type": "cloze",
+     "prompt": "One night, she builds a ____ out of paper, glue, and old pencils.",
+     "options": [
+      "rocket",
+      "theater",
+      "clock",
+      "popcorn"
+     ],
+     "answer": 0,
+     "explain": "Pepper 想去月球，所以用紙、膠水和鉛筆做了一架「火箭」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who is the funniest character, according to Daniel?",
+     "options": [
+      "A grumpy old clock",
+      "Pepper the mouse",
+      "A toy robot",
+      "The moon"
+     ],
+     "answer": 0,
+     "explain": "文中說 The funniest character is a grumpy old clock。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Daniel check the time twice?",
+     "options": [
+      "The movie felt too long to him.",
+      "He was late for school.",
+      "He wanted to see the clock character.",
+      "His phone was ringing."
+     ],
+     "answer": 0,
+     "explain": "他說電影將近兩小時，妹妹看到一半睡著，所以他看時間是因為覺得太長。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Daniel recommend this movie to?",
+     "options": [
+      "Families with young kids",
+      "High school students who like hard stories",
+      "People who don't like animation",
+      "Only adults"
+     ],
+     "answer": 0,
+     "explain": "Daniel 說 I would recommend it to families with young kids。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Daniel's review of an animated movie",
+      "How to make a paper rocket",
+      "A real trip to the moon",
+      "Why mice live in toy shops"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Daniel 評論一部動畫電影：畫面漂亮、角色好笑，但太長、太簡單。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Blue Signal: A Fan's Review",
+   "zhTitle": "《Blue Signal》：粉絲來評分",
+   "topic": "K-pop",
+   "words": [
+    {
+     "en": "member",
+     "pos": "n.",
+     "ipa": "/ˈmɛmbɚ/",
+     "zh": "成員",
+     "exEn": "Our chess club has twenty members.",
+     "exZh": "我們西洋棋社有二十個成員。"
+    },
+    {
+     "en": "chorus",
+     "pos": "n.",
+     "ipa": "/ˈkɔrəs/",
+     "zh": "副歌；合唱",
+     "exEn": "Everyone sang the chorus together.",
+     "exZh": "大家一起唱副歌。"
+    },
+    {
+     "en": "signal",
+     "pos": "n.",
+     "ipa": "/ˈsɪɡnəl/",
+     "zh": "訊號；信號",
+     "exEn": "My phone has no signal in the mountains.",
+     "exZh": "我的手機在山上沒有訊號。"
+    },
+    {
+     "en": "shade",
+     "pos": "n.",
+     "ipa": "/ʃeɪd/",
+     "zh": "（顏色的）深淺；色調",
+     "exEn": "I like this shade of green.",
+     "exZh": "我喜歡這種深淺的綠色。"
+    },
+    {
+     "en": "deserve",
+     "pos": "v.",
+     "ipa": "/dɪˈzɝv/",
+     "zh": "值得；應得",
+     "exEn": "You worked hard, so you deserve a break.",
+     "exZh": "你很努力，所以值得休息一下。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "All nine members move together perfectly, like one big wave.",
+     "zh": "九個成員的動作完美同步，就像一道大浪。",
+     "breakdown": [
+      [
+       "move together",
+       "一起動作"
+      ],
+      [
+       "like one big wave",
+       "像一道大浪"
+      ]
+     ]
+    },
+    {
+     "en": "It looks cool, and it is easy to copy.",
+     "zh": "看起來很酷，而且很容易模仿。",
+     "breakdown": [
+      [
+       "looks cool",
+       "看起來很酷"
+      ],
+      [
+       "easy to copy",
+       "容易模仿"
+      ]
+     ]
+    },
+    {
+     "en": "In my opinion, it deserves 4.5/5 stars.",
+     "zh": "我認為它值得 4.5/5 顆星。",
+     "breakdown": [
+      [
+       "In my opinion",
+       "我認為"
+      ],
+      [
+       "deserve",
+       "值得"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi, I'm Chloe, and I'm fifteen. I became a NOVA9 fan three years ago, so I waited all week for their new music video, Blue Signal. It came out on Friday night, and I watched it five times before bed.",
+     "zh": "嗨，我是 Chloe，十五歲。我三年前成為 NOVA9 的粉絲，所以我等了一整個星期，就為了他們的新 MV《Blue Signal》。MV 在星期五晚上上線，我睡前就看了五遍。"
+    },
+    {
+     "en": "Here is my review. The best part is the dance. All nine members move together perfectly, like one big wave. In the chorus, they make the shape of a radio signal with their arms. It looks cool, and it is easy to copy. My friends and I already learned it at lunch break!",
+     "zh": "這是我的評論。最棒的是舞蹈。九個成員的動作完美同步，就像一道大浪。副歌的時候，他們用手臂比出無線電訊號的形狀。看起來很酷，而且很容易模仿。我和朋友已經在午休時學會了！"
+    },
+    {
+     "en": "The video is also beautiful. Each member wears a different shade of blue, and the stage changes from a busy city street to a quiet beach.",
+     "zh": "MV 的畫面也很美。每個成員穿著深淺不同的藍色，舞台從熱鬧的城市街道換成安靜的海灘。"
+    },
+    {
+     "en": "However, the song is a little short. It is only two minutes and forty seconds long, and I wanted more. Also, the rap part is too fast, so I can't catch the words. In my opinion, it deserves 4.5/5 stars. If you like strong dance songs, I would recommend Blue Signal. Watch it once, and the chorus will stay in your head all day!",
+     "zh": "不過，這首歌有點短，只有兩分四十秒，我還想再聽更多。還有，饒舌的部分太快了，我聽不清楚歌詞。我認為它值得 4.5/5 顆星。如果你喜歡節奏強烈的舞曲，我會推薦《Blue Signal》。看一次，副歌就會在你腦袋裡轉一整天！"
+    }
+   ],
+   "gloss": {
+    "ago": "…以前",
+    "all": "全部",
+    "already": "已經",
+    "arms": "手臂",
+    "beach": "海灘",
+    "beautiful": "美麗的",
+    "became": "變成（過去式）",
+    "bed": "床",
+    "before": "在…之前",
+    "best": "最好的",
+    "big": "大的",
+    "blue": "藍色的",
+    "break": "休息（lunch break 午休）",
+    "busy": "忙碌的",
+    "came": "來（過去式）",
+    "catch": "聽清楚；聽懂",
+    "changes": "改變",
+    "chorus": "副歌",
+    "city": "城市",
+    "cool": "酷的；很棒的",
+    "copy": "模仿；跟著做",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "deserves": "值得（deserve 的第三人稱單數）",
+    "different": "不一樣的",
+    "each": "每一個",
+    "easy": "簡單的",
+    "fan": "粉絲",
+    "fast": "快的；很快地",
+    "fifteen": "十五",
+    "five": "五",
+    "forty": "四十",
+    "friday": "星期五",
+    "friends": "朋友們",
+    "head": "頭；腦袋",
+    "here": "這裡",
+    "hi": "嗨",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "learned": "學會了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lunch": "午餐",
+    "make": "做；製作",
+    "member": "成員；社員",
+    "members": "成員（複數）",
+    "minutes": "分鐘",
+    "more": "更多",
+    "move": "移動",
+    "music": "音樂",
+    "new": "新的",
+    "night": "晚上",
+    "nine": "九",
+    "once": "一次",
+    "one": "一；一個",
+    "only": "只有",
+    "opinion": "意見；看法",
+    "part": "部分；一段",
+    "perfectly": "完美地",
+    "quiet": "安靜的",
+    "radio": "無線電；收音機",
+    "rap": "饒舌",
+    "recommend": "建議；推薦",
+    "review": "評論",
+    "seconds": "秒",
+    "shade": "（顏色的）深淺；色調",
+    "shape": "形狀",
+    "short": "短的",
+    "signal": "訊號；方向燈",
+    "song": "歌",
+    "songs": "歌（複數）",
+    "stage": "舞台；場景",
+    "stars": "星（評分的星等）",
+    "stay": "住；待",
+    "street": "街道",
+    "strong": "強烈的",
+    "three": "三",
+    "times": "次",
+    "together": "一起",
+    "two": "二",
+    "video": "影片",
+    "waited": "等待",
+    "wanted": "想要（過去式）",
+    "watch": "看",
+    "watched": "看著",
+    "wave": "浪；波浪",
+    "wears": "穿著",
+    "week": "星期",
+    "will": "將會",
+    "words": "話；字",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"deserve\" mean?",
+     "options": [
+      "值得；應得",
+      "跳舞",
+      "等待",
+      "模仿"
+     ],
+     "answer": 0,
+     "explain": "deserve 是「值得」，文中 it deserves 4.5/5 stars（值得 4.5 顆星）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "shade",
+      "shape",
+      "shake",
+      "share"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 shade（顏色的深淺）。",
+     "speak": "shade"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Each member wears a different ____ of blue.",
+     "options": [
+      "shade",
+      "signal",
+      "chorus",
+      "stage"
+     ],
+     "answer": 0,
+     "explain": "a different shade of blue = 不同深淺的藍色。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Chloe and her friends learn the dance?",
+     "options": [
+      "At lunch break",
+      "At a dance school",
+      "At the beach",
+      "At a concert"
+     ],
+     "answer": 0,
+     "explain": "文中說 My friends and I already learned it at lunch break。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Chloe think the song is a little short?",
+     "options": [
+      "It is only two minutes and forty seconds long.",
+      "It has no chorus.",
+      "Only two members sing.",
+      "The video stops in the middle."
+     ],
+     "answer": 0,
+     "explain": "文中說 It is only two minutes and forty seconds long, and I wanted more。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Chloe recommend Blue Signal to?",
+     "options": [
+      "People who like strong dance songs",
+      "People who only like slow, quiet songs",
+      "People who never watch music videos",
+      "People who want very long songs"
+     ],
+     "answer": 0,
+     "explain": "Chloe 說 If you like strong dance songs, I would recommend Blue Signal。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Chloe's review of a new K-pop music video",
+      "How to become a K-pop star",
+      "NOVA9's first concert",
+      "A trip to the beach"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Chloe 評論 NOVA9 的新 MV：舞蹈和畫面很棒，但歌太短、饒舌太快。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Can an App Teach You English?",
+   "zhTitle": "App 能教你英文嗎？",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "practice",
+     "pos": "v.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "I practice the piano every evening.",
+     "exZh": "我每天晚上練鋼琴。"
+    },
+    {
+     "en": "correct",
+     "pos": "adj.",
+     "ipa": "/kəˈrɛkt/",
+     "zh": "正確的",
+     "exEn": "Is this answer correct?",
+     "exZh": "這個答案正確嗎？"
+    },
+    {
+     "en": "streak",
+     "pos": "n.",
+     "ipa": "/strik/",
+     "zh": "連續紀錄；連勝",
+     "exEn": "Our team has a five-game winning streak.",
+     "exZh": "我們隊已經連贏五場了。"
+    },
+    {
+     "en": "version",
+     "pos": "n.",
+     "ipa": "/ˈvɝʒən/",
+     "zh": "版本",
+     "exEn": "The new version of the app is faster.",
+     "exZh": "這個 App 的新版本比較快。"
+    },
+    {
+     "en": "habit",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/",
+     "zh": "習慣",
+     "exEn": "Reading before bed is a good habit.",
+     "exZh": "睡前閱讀是個好習慣。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If your answer is correct, a bubble pops and you get points.",
+     "zh": "如果答對了，一個泡泡會「啵」一聲破掉，你就能得到分數。",
+     "breakdown": [
+      [
+       "If...",
+       "如果…"
+      ],
+      [
+       "pops",
+       "啵一聲破掉"
+      ]
+     ]
+    },
+    {
+     "en": "The app also keeps a streak, which shows how many days in a row you practiced.",
+     "zh": "這個 App 也會記錄「連續天數」，顯示你已經連續練習了幾天。",
+     "breakdown": [
+      [
+       "keeps a streak",
+       "記錄連續天數"
+      ],
+      [
+       "in a row",
+       "連續"
+      ]
+     ]
+    },
+    {
+     "en": "The best part is that it doesn't feel like homework.",
+     "zh": "最棒的是它感覺不像作業。",
+     "breakdown": [
+      [
+       "The best part is that...",
+       "最棒的是…"
+      ],
+      [
+       "feel like",
+       "感覺像"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Ethan, and I'm thirteen. My English teacher told our class to practice ten minutes a day, so I tried an app called Bubble Words. I used it every day for two months, and here is what I think.",
+     "zh": "我叫 Ethan，十三歲。我的英文老師要我們班每天練習十分鐘，所以我試用了一個叫 Bubble Words 的 App。我連續兩個月每天都用，下面是我的想法。"
+    },
+    {
+     "en": "Each lesson is like a small game. You hear a word, choose the right picture, and then say the word out loud. If your answer is correct, a bubble pops and you get points. The app also keeps a streak, which shows how many days in a row you practiced. My streak is now sixty days, and I don't want to lose it!",
+     "zh": "每一課都像一個小遊戲。你先聽一個單字，選出正確的圖片，然後把單字大聲唸出來。如果答對了，一個泡泡會「啵」一聲破掉，你就能得到分數。這個 App 也會記錄「連續天數」，顯示你已經連續練習了幾天。我現在已經連續六十天了，我可不想斷掉！"
+    },
+    {
+     "en": "The best part is that it doesn't feel like homework. I learned many words about food, sports, and travel. However, the speaking part is not very smart. Once, I said \"banana\" clearly, but the app said I was wrong. Also, the free version has only five lessons a day.",
+     "zh": "最棒的是它感覺不像作業。我學到很多跟食物、運動和旅行有關的單字。不過，口說的部分不太聰明。有一次，我很清楚地說了「banana」，App 卻說我唸錯了。還有，免費版一天只有五課。"
+    },
+    {
+     "en": "I would give Bubble Words 4/5 stars. If you want a fun habit, I would recommend it. But don't use only an app. Reading books and talking with people are important, too.",
+     "zh": "我會給 Bubble Words 4/5 顆星。如果你想養成一個有趣的習慣，我會推薦它。但不要只用 App。讀書和跟人聊天也很重要。"
+    }
+   ],
+   "gloss": {
+    "answer": "答案；回答",
+    "app": "應用程式；App",
+    "banana": "香蕉",
+    "best": "最好的",
+    "books": "書",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "called": "叫做；名為",
+    "choose": "選擇",
+    "class": "班級",
+    "clearly": "顯然",
+    "correct": "正確的",
+    "day": "天",
+    "days": "天（複數）",
+    "each": "每一個",
+    "english": "英文",
+    "every": "每一個",
+    "feel": "覺得",
+    "five": "五",
+    "food": "食物",
+    "free": "免費的；空閒的",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "比賽；一盤棋；遊戲",
+    "get": "得到",
+    "give": "給",
+    "habit": "習慣",
+    "has": "有",
+    "hear": "聽到",
+    "here": "這裡",
+    "homework": "功課",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "keeps": "保持；記錄",
+    "learned": "學會了",
+    "lesson": "一課",
+    "lessons": "課（複數）",
+    "like": "喜歡；像",
+    "lose": "輸",
+    "loud": "大聲的",
+    "many": "很多",
+    "minutes": "分鐘",
+    "months": "月（複數）",
+    "name": "名字",
+    "now": "現在",
+    "once": "一次",
+    "only": "只有",
+    "part": "部分；一段",
+    "people": "人們",
+    "picture": "照片；圖片",
+    "points": "分數",
+    "pops": "啵一聲破掉（pop 的第三人稱單數）",
+    "practice": "練習",
+    "practiced": "練習了",
+    "reading": "閱讀",
+    "recommend": "建議；推薦",
+    "right": "右邊；對的",
+    "row": "排（in a row 連續）",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "shows": "顯示；畫出",
+    "sixty": "六十",
+    "small": "小的",
+    "smart": "聰明的",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "sports": "運動",
+    "stars": "星（評分的星等）",
+    "streak": "連續紀錄",
+    "talking": "說話",
+    "teacher": "老師",
+    "ten": "十",
+    "think": "想；思考",
+    "thirteen": "十三",
+    "told": "告訴（tell 的過去式）",
+    "travel": "差旅",
+    "tried": "試過",
+    "two": "二",
+    "use": "使用",
+    "used": "使用",
+    "version": "版本",
+    "want": "想要",
+    "word": "字",
+    "words": "話；字",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"habit\" mean?",
+     "options": [
+      "習慣",
+      "版本",
+      "分數",
+      "作業"
+     ],
+     "answer": 0,
+     "explain": "habit 是「習慣」，文中 If you want a fun habit（如果你想養成有趣的習慣）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "streak",
+      "street",
+      "strike",
+      "steak"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 streak（連續紀錄）。",
+     "speak": "streak"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The free ____ has only five lessons a day.",
+     "options": [
+      "version",
+      "streak",
+      "habit",
+      "bubble"
+     ],
+     "answer": 0,
+     "explain": "the free version = 免費版。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens when your answer is correct?",
+     "options": [
+      "A bubble pops and you get points.",
+      "The app plays a long song.",
+      "You lose your streak.",
+      "The teacher sends you a message."
+     ],
+     "answer": 0,
+     "explain": "文中說 If your answer is correct, a bubble pops and you get points。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What problem did Ethan have with the speaking part?",
+     "options": [
+      "The app said his clear \"banana\" was wrong.",
+      "The app was too loud.",
+      "It only taught Chinese words.",
+      "It needed a teacher to work."
+     ],
+     "answer": 0,
+     "explain": "Ethan 很清楚地說了 banana，but the app said I was wrong。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is Ethan's overall opinion of Bubble Words?",
+     "options": [
+      "It's fun and useful, but you should also read and talk with people.",
+      "It's the only way to learn English.",
+      "It's boring, just like homework.",
+      "It's not worth using at all."
+     ],
+     "answer": 0,
+     "explain": "他給 4 顆星、說不像作業，但最後提醒 don't use only an app，讀書和跟人聊天也重要。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Ethan's review of an English-learning app",
+      "How to keep a winning streak in sports",
+      "Why bananas are good food",
+      "Ethan's English teacher's class rules"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Ethan 評論學英文的 App Bubble Words。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Our Last Sports Day",
+   "zhTitle": "國中最後一次運動會",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "relay",
+     "pos": "n.",
+     "ipa": "/ˈrileɪ/",
+     "zh": "接力賽",
+     "exEn": "Our class won the relay this year.",
+     "exZh": "我們班今年贏了接力賽。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；加油",
+     "exEn": "The fans cheered when the team scored.",
+     "exZh": "球隊得分時，球迷們歡呼起來。"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "My parents were proud of me.",
+     "exZh": "我爸媽以我為榮。"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝvəs/",
+     "zh": "緊張的",
+     "exEn": "I always feel nervous before a test.",
+     "exZh": "考試前我總是覺得很緊張。"
+    },
+    {
+     "en": "tent",
+     "pos": "n.",
+     "ipa": "/tɛnt/",
+     "zh": "帳篷",
+     "exEn": "We put up a tent by the lake.",
+     "exZh": "我們在湖邊搭了一頂帳篷。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Since this was my last sports day in junior high, I want to write a review of it.",
+     "zh": "因為這是我國中最後一次運動會，所以我想寫一篇評論。",
+     "breakdown": [
+      [
+       "Since...",
+       "因為…"
+      ],
+      [
+       "junior high",
+       "國中"
+      ]
+     ]
+    },
+    {
+     "en": "Our class dressed as superheroes, and the younger students cheered loudly for us.",
+     "zh": "我們班打扮成超級英雄，學弟妹們都大聲幫我們加油。",
+     "breakdown": [
+      [
+       "dressed as",
+       "打扮成"
+      ],
+      [
+       "cheer for",
+       "為…加油"
+      ]
+     ]
+    },
+    {
+     "en": "In my opinion, the school should set up more tents next year.",
+     "zh": "我認為學校明年應該多搭一些帳篷。",
+     "breakdown": [
+      [
+       "should",
+       "應該"
+      ],
+      [
+       "set up",
+       "搭起；架設"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I'm Mei, and I'm fourteen. Last Thursday, our school held its sports day. Every class joined races, games, and a big relay at the end. Since this was my last sports day in junior high, I want to write a review of it.",
+     "zh": "我是 Mei，十四歲。上星期四，我們學校舉辦了運動會。每個班級都參加了賽跑、遊戲，最後還有一場大型接力賽。因為這是我國中最後一次運動會，所以我想寫一篇評論。"
+    },
+    {
+     "en": "The opening was the best part. Each class walked onto the field with a sign and a short cheer. Our class dressed as superheroes, and the younger students cheered loudly for us. I felt proud and a little nervous.",
+     "zh": "開幕是最精彩的部分。每個班都拿著一塊牌子走進操場，喊一段簡短的口號。我們班打扮成超級英雄，學弟妹們都大聲幫我們加油。我覺得很驕傲，也有一點緊張。"
+    },
+    {
+     "en": "The relay was exciting, too. Our class ran fast, but we lost to Class 9-3 in the final. Still, everybody laughed and gave each other high fives.",
+     "zh": "接力賽也很刺激。我們班跑得很快，但在決賽輸給了九年三班。不過，大家還是笑著互相擊掌。"
+    },
+    {
+     "en": "However, some things were not great. It was very hot, and there was not enough shade for the students. Some kids felt sick and had to rest. Also, the speakers were so loud that they hurt my ears. My rating is 4/5 stars. In my opinion, the school should set up more tents next year. I would recommend bringing a hat and lots of water!",
+     "zh": "不過，有些地方不太好。天氣很熱，學生能待的陰涼處不夠。有些同學覺得不舒服，必須休息。還有，喇叭太大聲，吵得我耳朵好痛。我的評分是 4/5 顆星。我認為學校明年應該多搭一些帳篷。我會建議大家帶帽子和很多水！"
+    }
+   ],
+   "gloss": {
+    "best": "最好的",
+    "big": "大的",
+    "bringing": "帶（bring 的 -ing）",
+    "cheer": "口號；歡呼",
+    "cheered": "歡呼",
+    "class": "班級",
+    "day": "天",
+    "dressed": "打扮（dressed as 打扮成）",
+    "each": "每一個",
+    "ears": "耳朵",
+    "end": "結尾",
+    "enough": "足夠的",
+    "every": "每一個",
+    "everybody": "每個人",
+    "exciting": "令人興奮的",
+    "fast": "快的；很快地",
+    "felt": "覺得（feel 的過去式）",
+    "field": "球場；操場",
+    "final": "決賽",
+    "fives": "（high fives 擊掌）",
+    "fourteen": "十四",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "great": "很棒的",
+    "hat": "帽子",
+    "held": "舉辦（hold 的過去式）",
+    "high": "（high five 擊掌）",
+    "hot": "熱的",
+    "however": "然而；不過",
+    "hurt": "痛；受傷",
+    "joined": "加入",
+    "junior": "（junior high 國中）",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "little": "一點；小的",
+    "lost": "輸了（lose 的過去式）",
+    "lots": "（lots of 很多）",
+    "loud": "大聲的",
+    "loudly": "大聲地",
+    "more": "更多",
+    "nervous": "緊張的",
+    "next": "旁邊；下一個",
+    "onto": "到…上面",
+    "opening": "開幕；開場",
+    "opinion": "意見；看法",
+    "other": "其他的",
+    "part": "部分；一段",
+    "proud": "以…為榮",
+    "races": "賽跑（複數）",
+    "ran": "跑（run 的過去式）",
+    "rating": "評分",
+    "recommend": "建議；推薦",
+    "relay": "接力賽",
+    "rest": "休息",
+    "review": "評論",
+    "school": "學校",
+    "set": "（set up 搭起）",
+    "shade": "陰涼處；遮蔭",
+    "short": "短的",
+    "should": "應該",
+    "sick": "不舒服的",
+    "sign": "牌子",
+    "since": "自從",
+    "some": "一些",
+    "speakers": "喇叭；擴音器",
+    "sports": "運動",
+    "stars": "星（評分的星等）",
+    "still": "還是；仍然",
+    "students": "學生們",
+    "superheroes": "超級英雄（複數）",
+    "tents": "帳篷（複數）",
+    "things": "事情",
+    "thursday": "星期四",
+    "walked": "走",
+    "want": "想要",
+    "water": "水",
+    "write": "寫",
+    "year": "年",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"proud\" mean?",
+     "options": [
+      "驕傲的；自豪的",
+      "緊張的",
+      "生氣的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "proud 是「驕傲的」，文中 I felt proud and a little nervous。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "tent",
+      "test",
+      "ten",
+      "tend"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 tent（帳篷）。",
+     "speak": "tent"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Our class ran fast, but we lost to Class 9-3 in the ____.",
+     "options": [
+      "final",
+      "tent",
+      "cheer",
+      "shade"
+     ],
+     "answer": 0,
+     "explain": "in the final = 在決賽中。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Mei's class dress as?",
+     "options": [
+      "Superheroes",
+      "Animals",
+      "Robots",
+      "Doctors"
+     ],
+     "answer": 0,
+     "explain": "文中說 Our class dressed as superheroes。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was one problem at the sports day?",
+     "options": [
+      "There was not enough shade.",
+      "The races were cancelled.",
+      "The field was too small.",
+      "It rained all day."
+     ],
+     "answer": 0,
+     "explain": "文中說 there was not enough shade for the students（陰涼處不夠）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is Mei's overall opinion of the sports day?",
+     "options": [
+      "It was fun, but the school can make it better.",
+      "It was boring from start to end.",
+      "It was perfect with no problems.",
+      "She didn't go to it."
+     ],
+     "answer": 0,
+     "explain": "她給 4 顆星，喜歡開幕和接力，但建議學校明年多搭帳篷。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Mei's review of her school's sports day",
+      "How to win a relay race",
+      "How to make a superhero costume",
+      "Mei's plans for high school"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Mei 評論國中最後一次運動會的優點和缺點。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Sixty Minutes to Get Out",
+   "zhTitle": "六十分鐘逃出去",
+   "topic": "推理",
+   "words": [
+    {
+     "en": "escape",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/",
+     "zh": "逃脫；逃出",
+     "exEn": "The cat escaped through the open window.",
+     "exZh": "那隻貓從開著的窗戶逃了出去。"
+    },
+    {
+     "en": "clever",
+     "pos": "adj.",
+     "ipa": "/ˈklɛvɚ/",
+     "zh": "聰明的；巧妙的",
+     "exEn": "That's a clever idea!",
+     "exZh": "那是個聰明的點子！"
+    },
+    {
+     "en": "detail",
+     "pos": "n.",
+     "ipa": "/ˈditeɪl/",
+     "zh": "細節",
+     "exEn": "She remembers every detail of the trip.",
+     "exZh": "她記得那趟旅行的每個細節。"
+    },
+    {
+     "en": "honestly",
+     "pos": "adv.",
+     "ipa": "/ˈɑnɪstli/",
+     "zh": "老實說；誠實地",
+     "exEn": "Honestly, I didn't like the ending.",
+     "exZh": "老實說，我不喜歡那個結局。"
+    },
+    {
+     "en": "lock",
+     "pos": "n.",
+     "ipa": "/lɑk/",
+     "zh": "鎖",
+     "exEn": "I forgot the code for my bike lock.",
+     "exZh": "我忘了腳踏車鎖的密碼。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The best part was when a whole bookshelf moved and opened a secret room.",
+     "zh": "最棒的是整個書櫃移開，出現一間祕密房間。",
+     "breakdown": [
+      [
+       "The best part was when...",
+       "最棒的是…的時候"
+      ],
+      [
+       "a whole bookshelf",
+       "整個書櫃"
+      ]
+     ]
+    },
+    {
+     "en": "I was the leader, but honestly, I made some mistakes.",
+     "zh": "我是隊長，但老實說，我犯了一些錯。",
+     "breakdown": [
+      [
+       "leader",
+       "隊長；領導者"
+      ],
+      [
+       "made some mistakes",
+       "犯了一些錯"
+      ]
+     ]
+    },
+    {
+     "en": "We escaped with only two minutes left!",
+     "zh": "我們逃出來的時候只剩兩分鐘！",
+     "breakdown": [
+      [
+       "escaped",
+       "逃出來了"
+      ],
+      [
+       "with only two minutes left",
+       "只剩兩分鐘"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Ryan, and I'm fourteen. For my birthday, four friends and I tried an escape room called The Lost Lab. The story was simple: a scientist disappeared, and we had sixty minutes to find his secret notebook and unlock the door.",
+     "zh": "我叫 Ryan，十四歲。生日那天，我和四個朋友去玩了一間叫「消失的實驗室」的密室逃脫。故事很簡單：一位科學家失蹤了，我們有六十分鐘找到他的祕密筆記本，然後打開門鎖。"
+    },
+    {
+     "en": "In my opinion, the puzzles were clever. We had to mix colored water, follow footprints with a flashlight, and find numbers hidden in a poster. The best part was when a whole bookshelf moved and opened a secret room. Everyone shouted with excitement!",
+     "zh": "我認為這些謎題設計得很巧妙。我們要把有顏色的水混在一起、拿手電筒跟著腳印走，還要找出藏在海報裡的數字。最棒的是整個書櫃移開，出現一間祕密房間。大家都興奮得大叫！"
+    },
+    {
+     "en": "Teamwork was important. Jason was good at math, and Lily noticed small details. I was the leader, but honestly, I made some mistakes. When we got stuck, the staff gave us hints through a speaker.",
+     "zh": "團隊合作很重要。Jason 數學很好，Lily 會注意到很小的細節。我是隊長，但老實說，我犯了一些錯。我們卡住的時候，工作人員會透過喇叭給我們提示。"
+    },
+    {
+     "en": "However, the room was small for five people, and some locks were hard to open even with the right code. We escaped with only two minutes left! I give it 4.5/5 stars. If you enjoy puzzles and working in a team, I would recommend The Lost Lab. Groups of three or four are perfect.",
+     "zh": "不過，這個房間對五個人來說有點小，而且有些鎖就算密碼正確也很難打開。我們逃出來的時候只剩兩分鐘！我給它 4.5/5 顆星。如果你喜歡解謎和團隊合作，我會推薦「消失的實驗室」。三到四個人一組最剛好。"
+    }
+   ],
+   "gloss": {
+    "best": "最好的",
+    "birthday": "生日",
+    "bookshelf": "書櫃；書架",
+    "called": "叫做；名為",
+    "clever": "聰明的；巧妙的",
+    "code": "密碼",
+    "colored": "有顏色的",
+    "details": "細節（複數）",
+    "disappeared": "消失；失蹤（過去式）",
+    "door": "門",
+    "enjoy": "喜歡；享受",
+    "escape": "逃脫（escape room 密室逃脫）",
+    "escaped": "逃出（escape 的過去式）",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "excitement": "興奮",
+    "find": "找到",
+    "five": "五",
+    "flashlight": "手電筒",
+    "follow": "跟著",
+    "footprints": "腳印（複數）",
+    "four": "四",
+    "fourteen": "十四",
+    "friends": "朋友們",
+    "gave": "給（過去式）",
+    "give": "給",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "groups": "團體；組",
+    "hard": "困難的；用力地",
+    "hidden": "藏起來的",
+    "hints": "提示（複數）",
+    "honestly": "誠實地",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "lab": "實驗室",
+    "leader": "隊長；領導者",
+    "left": "剩下",
+    "locks": "鎖",
+    "lost": "失落的；消失的（The Lost Lab 消失的實驗室）",
+    "made": "做（過去式）",
+    "math": "數學",
+    "minutes": "分鐘",
+    "mistakes": "錯誤",
+    "mix": "混合；串燒",
+    "moved": "移動了",
+    "name": "名字",
+    "notebook": "筆記本",
+    "noticed": "注意到",
+    "numbers": "數字",
+    "only": "只有",
+    "open": "打開",
+    "opened": "打開了",
+    "opinion": "意見；看法",
+    "part": "部分；一段",
+    "people": "人們",
+    "perfect": "完美的",
+    "poster": "海報",
+    "puzzles": "謎題（複數）",
+    "recommend": "建議；推薦",
+    "right": "右邊；對的",
+    "room": "房間",
+    "scientist": "科學家",
+    "secret": "祕密",
+    "shouted": "大喊",
+    "simple": "簡單的",
+    "sixty": "六十",
+    "small": "小的",
+    "some": "一些",
+    "speaker": "喇叭；擴音器",
+    "staff": "工作人員",
+    "stars": "星（評分的星等）",
+    "story": "故事",
+    "stuck": "卡住的",
+    "team": "隊伍",
+    "teamwork": "團隊合作",
+    "three": "三",
+    "through": "穿過",
+    "tried": "試過",
+    "two": "二",
+    "unlock": "打開（鎖）",
+    "water": "水",
+    "whole": "整個",
+    "working": "運作"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"clever\" mean?",
+     "options": [
+      "聰明的；巧妙的",
+      "危險的",
+      "無聊的",
+      "安靜的"
+     ],
+     "answer": 0,
+     "explain": "clever 是「聰明的；巧妙的」，文中 the puzzles were clever（謎題很巧妙）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "lock",
+      "look",
+      "luck",
+      "rock"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 lock（鎖）。",
+     "speak": "lock"
+    },
+    {
+     "type": "cloze",
+     "prompt": "When we got stuck, the staff gave us ____ through a speaker.",
+     "options": [
+      "hints",
+      "locks",
+      "footprints",
+      "bookshelves"
+     ],
+     "answer": 0,
+     "explain": "卡住時工作人員給「提示」，用 hints。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much time was left when the group escaped?",
+     "options": [
+      "Two minutes",
+      "Ten minutes",
+      "Sixty minutes",
+      "Thirty minutes"
+     ],
+     "answer": 0,
+     "explain": "文中說 We escaped with only two minutes left!"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Jason good at?",
+     "options": [
+      "Math",
+      "Noticing small details",
+      "Being the leader",
+      "Mixing colors"
+     ],
+     "answer": 0,
+     "explain": "文中說 Jason was good at math；注意細節的是 Lily。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Ryan recommend The Lost Lab to?",
+     "options": [
+      "A group of three or four friends who like puzzles",
+      "Someone who wants to play alone",
+      "A group of ten people",
+      "People who don't like puzzles"
+     ],
+     "answer": 0,
+     "explain": "Ryan 推薦給喜歡解謎和團隊合作的人，並說 Groups of three or four are perfect。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Ryan's review of an escape room",
+      "How to become a scientist",
+      "Ryan's math homework",
+      "How to build a secret room at home"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Ryan 評論一間密室逃脫的優點和缺點。"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Five Days Without Wi-Fi",
+   "zhTitle": "沒有 Wi-Fi 的五天",
+   "topic": "戶外",
+   "words": [
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuz/",
+     "zh": "拒絕",
+     "exEn": "My little brother refused to eat his vegetables.",
+     "exZh": "我弟弟不肯吃他的青菜。"
+    },
+    {
+     "en": "activity",
+     "pos": "n.",
+     "ipa": "/ækˈtɪvəti/",
+     "zh": "活動",
+     "exEn": "Swimming is my favorite summer activity.",
+     "exZh": "游泳是我最喜歡的夏天活動。"
+    },
+    {
+     "en": "counselor",
+     "pos": "n.",
+     "ipa": "/ˈkaʊnsəlɚ/",
+     "zh": "（營隊的）輔導員",
+     "exEn": "The camp counselor taught us a new song.",
+     "exZh": "營隊輔導員教我們一首新歌。"
+    },
+    {
+     "en": "crowded",
+     "pos": "adj.",
+     "ipa": "/ˈkraʊdɪd/",
+     "zh": "擁擠的",
+     "exEn": "The train is always crowded in the morning.",
+     "exZh": "早上的火車總是很擠。"
+    },
+    {
+     "en": "curious",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊriəs/",
+     "zh": "好奇的",
+     "exEn": "Cats are curious animals.",
+     "exZh": "貓是很好奇的動物。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I thought I would be bored without my phone.",
+     "zh": "我以為沒有手機會很無聊。",
+     "breakdown": [
+      [
+       "I thought I would...",
+       "我以為我會…"
+      ],
+      [
+       "without",
+       "沒有"
+      ]
+     ]
+    },
+    {
+     "en": "The counselors were friendly and patient, even when my canoe kept turning in circles.",
+     "zh": "輔導員們都很親切又有耐心，就連我的獨木舟一直在原地打轉時也一樣。",
+     "breakdown": [
+      [
+       "even when",
+       "即使在…的時候"
+      ],
+      [
+       "kept turning in circles",
+       "一直原地打轉"
+      ]
+     ]
+    },
+    {
+     "en": "If you are curious about nature and want a break from screens, I would recommend this camp.",
+     "zh": "如果你對大自然很好奇，又想暫時離開螢幕，我會推薦這個營隊。",
+     "breakdown": [
+      [
+       "be curious about",
+       "對…好奇"
+      ],
+      [
+       "a break from screens",
+       "暫時離開螢幕"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I'm Annie, and I'm fifteen. Last summer, my parents sent me to Green Hill Summer Camp for five days. When I learned there was no Wi-Fi, I almost refused to go. I thought I would be bored without my phone. I was wrong, but not completely.",
+     "zh": "我是 Annie，十五歲。去年夏天，爸媽送我去參加為期五天的「綠丘夏令營」。當我知道那裡沒有 Wi-Fi 時，我差點拒絕去。我以為沒有手機會很無聊。我錯了，但也不是完全錯。"
+    },
+    {
+     "en": "Every day was full of activities. We hiked to a waterfall, learned to paddle a canoe, and cooked dinner over a campfire. The counselors were friendly and patient, even when my canoe kept turning in circles. At night, we lay on the grass and saw far more stars than we ever see in the city.",
+     "zh": "每天都排滿了活動。我們健行到一座瀑布、學划獨木舟，還在營火上煮晚餐。輔導員們都很親切又有耐心，就連我的獨木舟一直在原地打轉時也一樣。晚上，我們躺在草地上，看到的星星比在城市裡多太多了。"
+    },
+    {
+     "en": "There were some downsides, though. The cabins were crowded, and the showers were often cold. Also, there were mosquitoes everywhere, so remember to bring bug spray.",
+     "zh": "不過，也有一些缺點。小木屋很擠，淋浴的水常常是冷的。還有，到處都是蚊子，所以記得帶防蚊液。"
+    },
+    {
+     "en": "Overall, I give Green Hill 4/5 stars. I made three new friends, and we still chat online every week. If you are curious about nature and want a break from screens, I would recommend this camp. Just pack warm clothes, because the mountain nights are chilly!",
+     "zh": "整體來說，我給綠丘 4/5 顆星。我交了三個新朋友，我們現在每個星期還會在網路上聊天。如果你對大自然很好奇，又想暫時離開螢幕，我會推薦這個營隊。記得帶保暖的衣服，因為山上的晚上很冷！"
+    }
+   ],
+   "gloss": {
+    "activities": "活動",
+    "almost": "幾乎",
+    "because": "因為",
+    "bored": "無聊的",
+    "break": "暫停；休息（a break from 暫時離開）",
+    "bring": "帶來",
+    "bug": "蟲（bug spray 防蚊液）",
+    "cabins": "小木屋（複數）",
+    "camp": "營隊；營地",
+    "campfire": "營火",
+    "canoe": "獨木舟",
+    "chat": "聊天",
+    "chilly": "冷颼颼的；寒冷的",
+    "circles": "圓圈（複數）",
+    "city": "城市",
+    "clothes": "衣服",
+    "cold": "冰冷的",
+    "completely": "完全地",
+    "cooked": "煮",
+    "counselors": "輔導員（複數）",
+    "crowded": "擁擠的",
+    "curious": "好奇的",
+    "day": "天",
+    "days": "天（複數）",
+    "dinner": "晚餐",
+    "downsides": "缺點（複數）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everywhere": "到處",
+    "far": "（far more 多得多）",
+    "fifteen": "十五",
+    "five": "五",
+    "friendly": "友善的",
+    "friends": "朋友們",
+    "full": "滿的",
+    "give": "給",
+    "go": "去；圍棋（Go）",
+    "grass": "草地；草",
+    "green": "綠色的",
+    "hiked": "健行（hike 的過去式）",
+    "if": "如果（what if 萬一）",
+    "kept": "一直（kept turning 一直轉）",
+    "last": "最後的",
+    "lay": "躺（lie 的過去式）",
+    "learned": "學會了",
+    "made": "做（過去式）",
+    "more": "更多",
+    "mosquitoes": "蚊子（複數）",
+    "mountain": "山",
+    "nature": "大自然",
+    "new": "新的",
+    "night": "晚上",
+    "nights": "晚上",
+    "often": "常常",
+    "online": "網路上",
+    "pack": "打包；帶上",
+    "paddle": "划（槳）",
+    "parents": "父母",
+    "patient": "有耐心的",
+    "phone": "手機",
+    "recommend": "建議；推薦",
+    "refused": "拒絕（refuse 的過去式）",
+    "remember": "記得",
+    "saw": "看到了（see 的過去式）",
+    "screens": "螢幕（複數）",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "showers": "淋浴（複數）",
+    "some": "一些",
+    "spray": "噴霧（bug spray 防蚊液）",
+    "stars": "星星；（評分的）星",
+    "still": "還是；仍然",
+    "summer": "夏天；暑假",
+    "though": "雖然（even though 即使）",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "turning": "轉動；打轉",
+    "want": "想要",
+    "warm": "溫暖的",
+    "waterfall": "瀑布",
+    "week": "星期",
+    "without": "沒有；不帶",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"crowded\" mean?",
+     "options": [
+      "擁擠的",
+      "寬敞的",
+      "乾淨的",
+      "安靜的"
+     ],
+     "answer": 0,
+     "explain": "crowded 是「擁擠的」，文中 The cabins were crowded（小木屋很擠）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "camp",
+      "cap",
+      "lamp",
+      "came"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 camp（營隊）。",
+     "speak": "camp"
+    },
+    {
+     "type": "cloze",
+     "prompt": "When I learned there was no Wi-Fi, I almost ____ to go.",
+     "options": [
+      "refused",
+      "paddled",
+      "hiked",
+      "cooked"
+     ],
+     "answer": 0,
+     "explain": "知道沒有 Wi-Fi，差點「拒絕」去，用 refused。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Annie NOT like about the camp?",
+     "options": [
+      "The crowded cabins and cold showers",
+      "The friendly counselors",
+      "The stars at night",
+      "The hike to the waterfall"
+     ],
+     "answer": 0,
+     "explain": "她說的缺點是 The cabins were crowded, and the showers were often cold，還有蚊子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Annie still do with her new friends?",
+     "options": [
+      "Chat online every week",
+      "Go camping every month",
+      "Paddle canoes on weekends",
+      "Write letters every day"
+     ],
+     "answer": 0,
+     "explain": "文中說 we still chat online every week。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Annie mean by \"I was wrong, but not completely\"?",
+     "options": [
+      "Camp was not boring, but it did have some problems.",
+      "She really was bored the whole time.",
+      "She forgot her phone at home.",
+      "She never went to the camp."
+     ],
+     "answer": 0,
+     "explain": "她以為會很無聊，結果活動很多、不無聊（她錯了）；但營隊也有擠、冷水、蚊子等缺點（不是完全錯）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Annie recommend this camp to?",
+     "options": [
+      "Someone who is curious about nature and wants a break from screens",
+      "Someone who can't live without Wi-Fi",
+      "Someone who hates being outside",
+      "Someone who wants a quiet hotel room"
+     ],
+     "answer": 0,
+     "explain": "Annie 說 If you are curious about nature and want a break from screens, I would recommend this camp。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Annie's review of a summer camp",
+      "How to paddle a canoe",
+      "Why phones are bad for kids",
+      "Annie's trip to a big city"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Annie 評論一個沒有 Wi-Fi 的夏令營。"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "The Channel That Got Me Reading",
+   "zhTitle": "讓我愛上閱讀的頻道",
+   "topic": "影片",
+   "words": [
+    {
+     "en": "introduce",
+     "pos": "v.",
+     "ipa": "/ˌɪntrəˈdus/",
+     "zh": "介紹",
+     "exEn": "Let me introduce my friend Sam to you.",
+     "exZh": "讓我把我的朋友 Sam 介紹給你。"
+    },
+    {
+     "en": "scene",
+     "pos": "n.",
+     "ipa": "/sin/",
+     "zh": "場景；（電影、書的）一幕",
+     "exEn": "The first scene of the play happens in a park.",
+     "exZh": "這齣戲的第一幕發生在公園裡。"
+    },
+    {
+     "en": "describe",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪb/",
+     "zh": "描述",
+     "exEn": "Can you describe your new house?",
+     "exZh": "你可以描述一下你的新家嗎？"
+    },
+    {
+     "en": "suggest",
+     "pos": "v.",
+     "ipa": "/səɡˈdʒɛst/",
+     "zh": "建議；推薦",
+     "exEn": "My teacher suggested a good book for the summer.",
+     "exZh": "老師推薦了一本適合暑假讀的好書。"
+    },
+    {
+     "en": "prefer",
+     "pos": "v.",
+     "ipa": "/prɪˈfɝ/",
+     "zh": "比較喜歡；偏好",
+     "exEn": "I prefer cats to dogs.",
+     "exZh": "比起狗，我比較喜歡貓。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She never gives away the ending.",
+     "zh": "她從來不爆雷結局。",
+     "breakdown": [
+      [
+       "give away",
+       "洩露；透露"
+      ],
+      [
+       "the ending",
+       "結局"
+      ]
+     ]
+    },
+    {
+     "en": "If she dislikes a book, she explains why politely and suggests a better choice.",
+     "zh": "如果她不喜歡某本書，她會有禮貌地說明原因，並推薦一個更好的選擇。",
+     "breakdown": [
+      [
+       "dislike",
+       "不喜歡"
+      ],
+      [
+       "politely",
+       "有禮貌地"
+      ]
+     ]
+    },
+    {
+     "en": "I would recommend it to anyone who wants to read more but doesn't know where to start.",
+     "zh": "我會推薦給任何想多讀點書、卻不知道從哪裡開始的人。",
+     "breakdown": [
+      [
+       "recommend...to...",
+       "把…推薦給…"
+      ],
+      [
+       "where to start",
+       "從哪裡開始"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Oliver, and I'm fifteen. Two years ago, I read only comics. Then my friend showed me a video channel called Shelf Spark, and it changed my reading life. On the channel, a college student named Ruby introduces one novel every week in about eight minutes.",
+     "zh": "我叫 Oliver，十五歲。兩年前，我只看漫畫。後來朋友給我看了一個叫 Shelf Spark 的影片頻道，它改變了我的閱讀生活。在這個頻道上，一位叫 Ruby 的大學生每週用大約八分鐘介紹一本小說。"
+    },
+    {
+     "en": "What makes Shelf Spark special is how Ruby explains books. She never gives away the ending. Instead, she reads one exciting scene out loud, describes the main characters, and asks a question that makes you curious. After her video about a space mystery, I borrowed the book from the library that afternoon.",
+     "zh": "Shelf Spark 特別的地方在於 Ruby 介紹書的方式。她從來不爆雷結局。她會大聲朗讀一段精彩的場景、描述主要角色，然後問一個讓你很好奇的問題。看完她介紹一本太空推理小說的影片後，我當天下午就去圖書館借了那本書。"
+    },
+    {
+     "en": "She also rates every book honestly. If she dislikes a book, she explains why politely and suggests a better choice.",
+     "zh": "她也會誠實地替每本書評分。如果她不喜歡某本書，她會有禮貌地說明原因，並推薦一個更好的選擇。"
+    },
+    {
+     "en": "However, the channel has a few weak points. New videos come out only on Sundays, and sometimes they are late. Also, most of her books are fantasy or mystery, so readers who prefer true stories may not find much. In my opinion, Shelf Spark deserves 5/5 stars. I would recommend it to anyone who wants to read more but doesn't know where to start.",
+     "zh": "不過，這個頻道也有幾個缺點。新影片只在星期天上傳，而且有時候會晚。另外，她介紹的書大多是奇幻或推理類，所以比較喜歡真實故事的讀者可能找不到太多。我認為 Shelf Spark 值得 5/5 顆星。我會推薦給任何想多讀點書、卻不知道從哪裡開始的人。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "ago": "…以前",
+    "anyone": "任何人",
+    "asks": "問",
+    "away": "（give away 透露；爆雷）",
+    "better": "更好的；比較",
+    "book": "書",
+    "books": "書",
+    "borrowed": "借來的",
+    "called": "叫做；名為",
+    "changed": "改變（過去式）",
+    "channel": "頻道",
+    "characters": "角色（複數）",
+    "choice": "選擇",
+    "college": "大學",
+    "come": "來",
+    "comics": "漫畫（複數）",
+    "curious": "好奇的",
+    "describes": "描述（describe 的第三人稱單數）",
+    "deserves": "值得（deserve 的第三人稱單數）",
+    "dislikes": "不喜歡（dislike 的第三人稱單數）",
+    "eight": "八",
+    "ending": "結局",
+    "every": "每一個",
+    "exciting": "令人興奮的",
+    "explains": "解釋",
+    "fantasy": "奇幻（故事）",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "find": "找到",
+    "friend": "朋友",
+    "gives": "（give away 透露；爆雷）",
+    "has": "有",
+    "honestly": "誠實地",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "introduces": "介紹（introduce 的第三人稱單數）",
+    "know": "認識；知道",
+    "late": "晚的",
+    "library": "圖書館",
+    "life": "生活；人生",
+    "loud": "大聲的",
+    "main": "主要的",
+    "makes": "做",
+    "minutes": "分鐘",
+    "more": "更多",
+    "most": "大部分",
+    "much": "很多",
+    "mystery": "推理（故事）；謎",
+    "name": "名字",
+    "named": "名叫",
+    "never": "從來沒有",
+    "new": "新的",
+    "novel": "小說",
+    "one": "一；一個",
+    "only": "只有",
+    "opinion": "意見；看法",
+    "points": "（weak points 缺點）",
+    "politely": "有禮貌地",
+    "prefer": "偏好",
+    "question": "題目；問題",
+    "rates": "評分；打分數",
+    "read": "讀",
+    "readers": "讀者（複數）",
+    "reading": "閱讀",
+    "reads": "讀",
+    "recommend": "建議；推薦",
+    "scene": "場景；一幕",
+    "shelf": "架子",
+    "showed": "給…看",
+    "sometimes": "有時候",
+    "space": "太空",
+    "special": "特別的",
+    "stars": "星（評分的星等）",
+    "start": "開始",
+    "stories": "故事",
+    "student": "學生",
+    "suggests": "建議；推薦（suggest 的第三人稱單數）",
+    "true": "真實的",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "wants": "想要",
+    "weak": "弱的（weak points 缺點）",
+    "week": "星期",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"prefer\" mean?",
+     "options": [
+      "比較喜歡；偏好",
+      "介紹",
+      "描述",
+      "借"
+     ],
+     "answer": 0,
+     "explain": "prefer 是「比較喜歡」，文中 readers who prefer true stories（比較喜歡真實故事的讀者）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "scene",
+      "screen",
+      "seem",
+      "sense"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 scene（場景）。",
+     "speak": "scene"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She reads one exciting ____ out loud and describes the main characters.",
+     "options": [
+      "scene",
+      "channel",
+      "library",
+      "college"
+     ],
+     "answer": 0,
+     "explain": "她朗讀一段精彩的「場景」，用 scene。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How often does Ruby post a new video?",
+     "options": [
+      "Once a week, on Sundays",
+      "Every day",
+      "Once a month",
+      "Twice a week"
+     ],
+     "answer": 0,
+     "explain": "文中說 one novel every week，而且 New videos come out only on Sundays。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"She never gives away the ending.\" Here, \"gives away\" means ____.",
+     "options": [
+      "tells people",
+      "gives as a gift",
+      "throws away",
+      "buys"
+     ],
+     "answer": 0,
+     "explain": "影片介紹書但不說出結局，所以 give away 是「透露、洩露」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Shelf Spark change Oliver?",
+     "options": [
+      "He started reading novels, not just comics.",
+      "He stopped reading books.",
+      "He started his own channel.",
+      "He became a college student."
+     ],
+     "answer": 0,
+     "explain": "他兩年前只看漫畫，看了頻道後去借小說來讀，閱讀生活改變了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who would Oliver recommend Shelf Spark to?",
+     "options": [
+      "Anyone who wants to read more but doesn't know where to start",
+      "Only people who already read every day",
+      "People who don't like watching videos",
+      "People who only want true stories"
+     ],
+     "answer": 0,
+     "explain": "Oliver 說 I would recommend it to anyone who wants to read more but doesn't know where to start。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Oliver's review of a book-introduction video channel",
+      "How to write a fantasy novel",
+      "Ruby's life in college",
+      "Why comics are better than novels"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Oliver 評論介紹小說的影片頻道 Shelf Spark。"
+    }
+   ]
+  }
+ ]
+}

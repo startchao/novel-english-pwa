@@ -1,0 +1,2219 @@
+{
+ "id": "exchange-week",
+ "level": 2,
+ "title": "Exchange Week",
+ "titleZh": "交換學生週",
+ "author": "原創故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 260–290 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#d97b29",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "美國男生 Tyler 要來國一生 Andy 家住一個星期！臭豆腐、捷運、打掃和午睡、圍棋對決，還有夜市裡的中文大誤會……整整七天都要講英文的 Andy，撐得過去嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Guest from Far Away",
+   "zhTitle": "遠方來的客人",
+   "words": [
+    {
+     "en": "host",
+     "pos": "n.",
+     "ipa": "/hoʊst/",
+     "zh": "主人；接待者（host family 接待家庭）",
+     "exEn": "Our class was the host of the school party.",
+     "exZh": "我們班是學校派對的主辦人。"
+    },
+    {
+     "en": "practice",
+     "pos": "v.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "I practice the piano for thirty minutes a day.",
+     "exZh": "我每天練鋼琴三十分鐘。"
+    },
+    {
+     "en": "worry",
+     "pos": "v.",
+     "ipa": "/ˈwɝːi/",
+     "zh": "擔心",
+     "exEn": "Don't worry. The test is easy.",
+     "exZh": "別擔心，這次考試很簡單。"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "She looked in the mirror and fixed her hair.",
+     "exZh": "她照了照鏡子，整理一下頭髮。"
+    },
+    {
+     "en": "bow",
+     "pos": "v.",
+     "ipa": "/baʊ/",
+     "zh": "鞠躬",
+     "exEn": "The actors bowed at the end of the show.",
+     "exZh": "演員們在表演結束時鞠躬。"
+    },
+    {
+     "en": "scooter",
+     "pos": "n.",
+     "ipa": "/ˈskuːtɚ/",
+     "zh": "機車；速克達",
+     "exEn": "My uncle rides a scooter to work.",
+     "exZh": "我叔叔騎機車去上班。"
+    },
+    {
+     "en": "smell",
+     "pos": "n.",
+     "ipa": "/smɛl/",
+     "zh": "味道；氣味",
+     "exEn": "I love the smell of fresh bread.",
+     "exZh": "我喜歡剛出爐麵包的香味。"
+    },
+    {
+     "en": "special",
+     "pos": "adj.",
+     "ipa": "/ˈspɛʃəl/",
+     "zh": "特別的",
+     "exEn": "Today is a special day for my family.",
+     "exZh": "今天對我們家來說是特別的一天。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I raised my hand before I could think.",
+     "zh": "我還沒想清楚就舉手了。",
+     "breakdown": [
+      [
+       "raised my hand",
+       "舉起我的手"
+      ],
+      [
+       "before I could think",
+       "在我能思考之前；還沒想就…"
+      ]
+     ]
+    },
+    {
+     "en": "What if he didn't understand me?",
+     "zh": "要是他聽不懂我說的話怎麼辦？",
+     "breakdown": [
+      [
+       "What if...?",
+       "要是……怎麼辦？"
+      ],
+      [
+       "didn't understand me",
+       "聽不懂我"
+      ]
+     ]
+    },
+    {
+     "en": "My first English joke worked!",
+     "zh": "我的第一個英文笑話成功了！",
+     "breakdown": [
+      [
+       "My first English joke",
+       "我的第一個英文笑話"
+      ],
+      [
+       "worked",
+       "成功了；有效"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Andy, and that year I was in seventh grade. One day, our English teacher, Ms. Lin, had big news. \"Next month, twelve American students are coming to our school for one week,\" she said. \"We need host families.\" I raised my hand before I could think. That night, Mom smiled when I told her. \"Good idea. You can practice your English every day.\"",
+     "zh": "我叫 Andy，那一年我讀國一。有一天，我們的英文老師林老師宣布了一個大消息。「下個月，有十二個美國學生要來我們學校一個星期，」她說，「我們需要一些接待家庭。」我還沒想清楚就舉手了。那天晚上，我告訴媽媽，她笑了：「好主意。你可以每天練英文。」"
+    },
+    {
+     "en": "Then I started to worry. Every day? For a whole week? I was good at English tests, but I almost never spoke English out loud. What if he didn't understand me? I stood in front of the mirror and practiced. \"Hello. Welcome to Taiwan. Are you hungry?\" I said it again and again.",
+     "zh": "接著我開始擔心了。每天？整整一個星期？我英文考試考得不錯，但我幾乎從來沒有大聲說過英文。要是他聽不懂我說的話怎麼辦？我站在鏡子前面練習。「哈囉。歡迎來到台灣。你餓了嗎？」我一遍又一遍地說。"
+    },
+    {
+     "en": "On Saturday, we went to school to meet the students. They all looked tired after the long flight. A tall boy with red hair walked over to me. \"Hi! You must be Andy. I'm Tyler,\" he said. Then he bowed a little and said, \"Ni hao!\" very slowly, like a robot. I laughed, and suddenly I wasn't so nervous.",
+     "zh": "星期六，我們到學校去接那些學生。他們坐了很久的飛機，看起來都很累。一個紅頭髮的高個子男生朝我走過來。「嗨！你一定是 Andy。我是 Tyler，」他說。接著他微微鞠了個躬，很慢很慢地說：「你——好！」像機器人一樣。我笑了出來，突然就沒那麼緊張了。"
+    },
+    {
+     "en": "Tyler was thirteen, just like me. He came from a small town in Colorado, and this was his first time in Asia. In the car, he looked at everything outside: the scooters, the signs, and the buildings. \"There are so many scooters!\" he said. \"Is it always this busy?\" \"Only on weekdays and weekends,\" I said. He laughed. My first English joke worked!",
+     "zh": "Tyler 十三歲，跟我一樣。他來自科羅拉多州的一個小鎮，這是他第一次來亞洲。在車上，他看著外面的一切：機車、招牌，還有大樓。「好多機車喔！」他說，「這裡一直都這麼忙嗎？」「只有平日和週末而已，」我說。他笑了。我的第一個英文笑話成功了！"
+    },
+    {
+     "en": "Near my home, Tyler suddenly stopped and covered his nose. \"Andy, what is that smell? Is something burning?\" I looked at the small food stand on the corner and smiled. \"That,\" I said, \"is a very special Taiwanese food. You'll try it tomorrow.\"",
+     "zh": "快到我家時，Tyler 突然停下腳步，摀住鼻子。「Andy，那是什麼味道？有東西燒焦了嗎？」我看了看轉角那個小吃攤，笑了。「那個啊，」我說，「是一種很特別的台灣食物。你明天就會吃到了。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "american": "美國的；美國人",
+    "andy": "Andy（人名）",
+    "asia": "亞洲",
+    "before": "在…之前",
+    "big": "大的",
+    "bowed": "鞠躬（過去式）",
+    "boy": "男孩",
+    "buildings": "大樓；建築物（複數）",
+    "burning": "燒焦；燃燒",
+    "busy": "忙碌的",
+    "came": "來（過去式）",
+    "car": "車",
+    "colorado": "科羅拉多州（美國的一州）",
+    "coming": "來；快到了",
+    "corner": "角落",
+    "covered": "遮住；摀住",
+    "day": "天",
+    "english": "英文",
+    "every": "每一個",
+    "everything": "每件事",
+    "families": "家庭",
+    "first": "第一",
+    "flight": "班機",
+    "food": "食物",
+    "front": "前面",
+    "good": "好的",
+    "grade": "年級",
+    "hair": "頭髮",
+    "hand": "手",
+    "hao": "好（ni hao 你好；hao chi 好吃）",
+    "hello": "喂；哈囉",
+    "hi": "嗨",
+    "home": "家",
+    "host": "接待的（host family 接待家庭）",
+    "hungry": "餓的",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "joke": "玩笑",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "lin": "林（姓氏；Ms. Lin 林老師）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looked": "看了",
+    "loud": "大聲的（out loud 出聲地）",
+    "many": "很多",
+    "meet": "認識；碰面",
+    "mirror": "鏡子",
+    "mom": "媽媽",
+    "month": "月",
+    "ms": "女士；老師（Ms. Lin 林老師）",
+    "must": "必須",
+    "name": "名字",
+    "near": "近的",
+    "need": "需要",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "ni": "你（ni hao 你好）",
+    "night": "晚上",
+    "nose": "鼻子",
+    "one": "一；一個",
+    "only": "只有",
+    "outside": "在…外面",
+    "practice": "練習",
+    "practiced": "練習（過去式）",
+    "raised": "舉起",
+    "red": "紅色的",
+    "robot": "機器人",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "school": "學校",
+    "scooters": "機車（複數）",
+    "seventh": "第七的（seventh grade 七年級＝國一）",
+    "signs": "招牌（複數）",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smell": "味道；氣味",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "special": "特別的",
+    "spoke": "說話（speak 的過去式）",
+    "stand": "攤位",
+    "started": "開始",
+    "stood": "站（stand 的過去式）",
+    "stopped": "停止了",
+    "students": "學生們",
+    "suddenly": "突然",
+    "taiwan": "台灣",
+    "taiwanese": "台灣的；台灣人",
+    "tall": "高的",
+    "teacher": "老師",
+    "tests": "考卷",
+    "think": "想；思考",
+    "thirteen": "十三",
+    "time": "時間；次",
+    "tired": "累的",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "town": "小鎮",
+    "try": "試",
+    "twelve": "十二",
+    "tyler": "Tyler（人名）",
+    "understand": "懂",
+    "walked": "走",
+    "week": "星期",
+    "weekdays": "平日（星期一到五）",
+    "weekends": "週末（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "worked": "成功；奏效",
+    "worry": "擔心",
+    "year": "年",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"mirror\" mean?",
+     "options": [
+      "窗戶",
+      "鏡子",
+      "機車",
+      "招牌"
+     ],
+     "answer": 1,
+     "explain": "mirror 是「鏡子」。Andy 站在鏡子前面練習說英文。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "shooter",
+      "skater",
+      "scooter",
+      "scatter"
+     ],
+     "answer": 2,
+     "explain": "scooter 是「機車」，Tyler 看到台灣路上有好多 scooters。",
+     "speak": "scooter"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many American students came to Andy's school?",
+     "options": [
+      "Thirteen",
+      "Seven",
+      "Twenty",
+      "Twelve"
+     ],
+     "answer": 3,
+     "explain": "林老師說 twelve American students are coming。13 是 Tyler 的年紀，7 是 Andy 的年級。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where is Tyler from?",
+     "options": [
+      "A small town in Colorado",
+      "A big city in Asia",
+      "Taipei",
+      "A small town in Canada"
+     ],
+     "answer": 0,
+     "explain": "第四段說 He came from a small town in Colorado."
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Good idea. You can ____ your English every day,\" Mom said.",
+     "options": [
+      "worry",
+      "practice",
+      "bow",
+      "smell"
+     ],
+     "answer": 1,
+     "explain": "practice your English = 練習你的英文，最符合媽媽的意思。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Andy said the streets were busy \"only on weekdays and weekends.\" What did he really mean?",
+     "options": [
+      "They are busy only on Sundays.",
+      "They are never busy.",
+      "They are busy all the time.",
+      "They are busy only at night."
+     ],
+     "answer": 2,
+     "explain": "平日加上週末就是每一天，所以 Andy 是在開玩笑說「一直都很忙」，Tyler 聽懂後笑了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Tyler covered his nose and asked, \"Is something burning?\" What does \"burning\" mean here?",
+     "options": [
+      "Very cold",
+      "Very quiet",
+      "Very sweet",
+      "On fire and making smoke"
+     ],
+     "answer": 3,
+     "explain": "Tyler 聞到很重的味道、摀住鼻子，所以他以為有東西「燒焦了」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Andy becomes a host and meets Tyler, a boy from America.",
+      "Andy goes to America for one week.",
+      "Ms. Lin teaches the class how to cook.",
+      "Tyler gets lost in Taipei."
+     ],
+     "answer": 0,
+     "explain": "這課講 Andy 自願當接待家庭，緊張地練英文，然後第一次見到美國男生 Tyler。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A Very Strong Smell",
+   "zhTitle": "好重的味道",
+   "words": [
+    {
+     "en": "station",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃən/",
+     "zh": "車站",
+     "exEn": "The bus station is next to the park.",
+     "exZh": "公車站在公園旁邊。"
+    },
+    {
+     "en": "platform",
+     "pos": "n.",
+     "ipa": "/ˈplætfɔːrm/",
+     "zh": "月台",
+     "exEn": "We waited for the train on the platform.",
+     "exZh": "我們在月台上等火車。"
+    },
+    {
+     "en": "bottle",
+     "pos": "n.",
+     "ipa": "/ˈbɑːtəl/",
+     "zh": "瓶子；水壺",
+     "exEn": "Please put the empty bottle in the box.",
+     "exZh": "請把空瓶子放進箱子裡。"
+    },
+    {
+     "en": "explain",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋；說明",
+     "exEn": "Can you explain this math problem to me?",
+     "exZh": "你可以跟我解釋這題數學嗎？"
+    },
+    {
+     "en": "stinky",
+     "pos": "adj.",
+     "ipa": "/ˈstɪŋki/",
+     "zh": "臭的",
+     "exEn": "My brother's socks are really stinky.",
+     "exZh": "我哥哥的襪子真的好臭。"
+    },
+    {
+     "en": "fried",
+     "pos": "adj.",
+     "ipa": "/fraɪd/",
+     "zh": "油炸的",
+     "exEn": "I had fried rice for lunch.",
+     "exZh": "我午餐吃了炒飯。"
+    },
+    {
+     "en": "chew",
+     "pos": "v.",
+     "ipa": "/tʃuː/",
+     "zh": "嚼；咀嚼",
+     "exEn": "Chew your food well before you eat it.",
+     "exZh": "吃東西前要好好咀嚼。"
+    },
+    {
+     "en": "crispy",
+     "pos": "adj.",
+     "ipa": "/ˈkrɪspi/",
+     "zh": "酥脆的",
+     "exEn": "The cookies are hot and crispy.",
+     "exZh": "這些餅乾熱熱的、脆脆的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "So that's why it's so clean!",
+     "zh": "原來這就是它這麼乾淨的原因！",
+     "breakdown": [
+      [
+       "that's why...",
+       "這就是……的原因"
+      ],
+      [
+       "it's so clean",
+       "它這麼乾淨"
+      ]
+     ]
+    },
+    {
+     "en": "It smells bad, but it tastes great.",
+     "zh": "它聞起來很臭，但吃起來超棒。",
+     "breakdown": [
+      [
+       "smells bad",
+       "聞起來很糟"
+      ],
+      [
+       "tastes great",
+       "嚐起來很棒"
+      ]
+     ]
+    },
+    {
+     "en": "It's crispy outside and soft inside!",
+     "zh": "外面酥酥的，裡面軟軟的！",
+     "breakdown": [
+      [
+       "crispy outside",
+       "外面酥脆"
+      ],
+      [
+       "soft inside",
+       "裡面柔軟"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Sunday morning, Dad took Tyler and me on the MRT, Taipei's subway. Tyler walked into the station and looked around with big eyes. \"Wow, it's so clean,\" he said. \"And so quiet.\" People waited in neat lines on the platform, and nobody pushed.",
+     "zh": "星期天早上，爸爸帶 Tyler 和我去搭捷運，也就是台北的地鐵。Tyler 走進車站，睜大眼睛到處看。「哇，好乾淨喔，」他說，「而且好安靜。」大家在月台上排著整齊的隊伍，沒有人推擠。"
+    },
+    {
+     "en": "On the train, Tyler took out his water bottle. I grabbed his arm. \"Wait! You can't drink on the MRT,\" I said. \"No eating and no drinking. Not even water.\" Tyler looked surprised, but he put the bottle away. \"Okay, okay. So that's why it's so clean!\" Then he pointed at some dark blue seats. \"Why is nobody sitting there?\" \"Those are priority seats,\" I explained. \"They're for people who need them more, like old people.\" Tyler nodded. \"Cool. I like that.\"",
+     "zh": "在車上，Tyler 拿出他的水壺。我一把抓住他的手臂。「等一下！捷運上不能喝東西，」我說，「不能吃也不能喝，連水都不行。」Tyler 看起來很驚訝，但還是把水壺收起來。「好啦好啦。原來這就是它這麼乾淨的原因！」接著他指著幾個深藍色的座位。「為什麼都沒人坐那裡？」「那是博愛座，」我解釋，「是給比較需要的人坐的，像是老人家。」Tyler 點點頭。「酷，我喜歡這樣。」"
+    },
+    {
+     "en": "By evening, we were really hungry. Dad stopped in front of the food stand near our home, the one with the strong smell. \"Tyler,\" he said, \"this is stinky tofu.\" Tyler looked at me. \"Stinky? That's really the name?\" \"Yes,\" I said. \"It smells bad, but it tastes great. Trust me.\"",
+     "zh": "到了傍晚，我們都餓壞了。爸爸在我家附近那個小吃攤前停下來，就是味道很重的那一攤。「Tyler，」他說，「這是臭豆腐。」Tyler 看著我。「臭？名字真的就叫這個？」「對，」我說，「它聞起來很臭，但吃起來超棒。相信我。」"
+    },
+    {
+     "en": "The tofu came on a small plate. It was fried, brown, and hot, with sour cabbage on top. Tyler held his nose and took a tiny bite. He chewed slowly. Dad and I watched his face. Then his eyes got wide. \"Hey, this is good!\" he said. \"It's crispy outside and soft inside!\" He finished the whole plate and asked for more. Dad laughed. \"Now you're a little bit Taiwanese.\"",
+     "zh": "豆腐裝在一個小盤子裡端上來。它炸得金黃、熱騰騰的，上面還放了酸酸的泡菜。Tyler 捏著鼻子，咬了一小口，慢慢地嚼。爸爸和我盯著他的臉看。接著他的眼睛睜得好大。「嘿，這個好好吃！」他說，「外面酥酥的，裡面軟軟的！」他把整盤吃光，還要再來一份。爸爸笑了：「現在你有一點點台灣人的樣子了。」"
+    },
+    {
+     "en": "That night, Tyler asked me, \"So what's school like here? Is it the same as in America?\" \"Not really,\" I said. \"You'll see tomorrow. Oh, and don't worry. We have nap time.\" Tyler stared at me. \"Wait. A nap? At school?\"",
+     "zh": "那天晚上，Tyler 問我：「那這裡的學校是什麼樣子？跟美國一樣嗎？」「不太一樣，」我說，「你明天就知道了。喔對了，別擔心，我們有午睡時間。」Tyler 瞪著我。「等等。睡午覺？在學校？」"
+    }
+   ],
+   "gloss": {
+    "america": "美國",
+    "arm": "手臂",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "bad": "壞的；不好的",
+    "big": "大的",
+    "bit": "一點點（a little bit 有一點點）",
+    "bite": "一口",
+    "blue": "藍色的",
+    "bottle": "瓶子；水壺",
+    "brown": "棕色的",
+    "cabbage": "高麗菜（sour cabbage 酸泡菜）",
+    "came": "來（過去式）",
+    "chewed": "嚼（過去式）",
+    "clean": "乾淨的",
+    "cool": "酷的；很棒的",
+    "crispy": "酥脆的",
+    "dad": "爸爸",
+    "dark": "暗的；深色的",
+    "drink": "喝",
+    "drinking": "飲用的",
+    "eating": "吃",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "explained": "解釋（過去式）",
+    "eyes": "眼睛",
+    "face": "臉",
+    "finished": "完成了",
+    "food": "食物",
+    "fried": "油炸的",
+    "front": "前面",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "grabbed": "抓住（過去式）",
+    "great": "很棒的",
+    "have": "有",
+    "held": "捏住；握著（hold 的過去式）",
+    "here": "這裡",
+    "hey": "嘿",
+    "home": "家",
+    "hot": "熱的",
+    "hungry": "餓的",
+    "inside": "在裡面",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "lines": "隊伍（複數）",
+    "little": "一點；小的",
+    "looked": "看了",
+    "more": "更多",
+    "morning": "早上",
+    "mrt": "捷運",
+    "name": "名字",
+    "nap": "午睡；小睡",
+    "near": "近的",
+    "neat": "整齊的",
+    "need": "需要",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "nose": "鼻子",
+    "now": "現在",
+    "oh": "噢",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "outside": "在…外面",
+    "people": "人們",
+    "plate": "盤子",
+    "platform": "月台",
+    "pointed": "指（過去式）",
+    "priority": "優先的（priority seats 博愛座）",
+    "pushed": "推（過去式）",
+    "put": "放",
+    "quiet": "安靜的",
+    "really": "真的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "school": "學校",
+    "seats": "座位（複數）",
+    "see": "看見",
+    "sitting": "坐",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smell": "聞；味道",
+    "smells": "聞；聞起來",
+    "soft": "輕柔的",
+    "some": "一些",
+    "sour": "酸的",
+    "stand": "攤位",
+    "stared": "瞪著看；盯著看",
+    "station": "車站",
+    "stinky": "臭的",
+    "stopped": "停止了",
+    "strong": "強烈的",
+    "subway": "地鐵",
+    "sunday": "星期天",
+    "surprised": "驚訝的",
+    "taipei's": "台北的",
+    "taiwanese": "台灣的；台灣人",
+    "tastes": "嚐起來",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "tofu": "豆腐",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "top": "上面；頂端",
+    "train": "訓練",
+    "trust": "信任",
+    "tyler": "Tyler（人名）",
+    "wait": "等",
+    "waited": "等待",
+    "walked": "走",
+    "watched": "看著",
+    "water": "水",
+    "whole": "整個",
+    "wide": "睜大的",
+    "worry": "擔心",
+    "wow": "哇",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"crispy\" mean?",
+     "options": [
+      "軟軟的",
+      "酸的",
+      "酥脆的",
+      "臭的"
+     ],
+     "answer": 2,
+     "explain": "crispy = 酥脆的。Tyler 說臭豆腐 crispy outside and soft inside（外酥內軟）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "button",
+      "bottom",
+      "beetle",
+      "bottle"
+     ],
+     "answer": 3,
+     "explain": "bottle 是「瓶子；水壺」，Tyler 在捷運上拿出他的 water bottle。",
+     "speak": "bottle"
+    },
+    {
+     "type": "reading",
+     "prompt": "What can't people do on the MRT?",
+     "options": [
+      "Drink water",
+      "Sit down",
+      "Talk quietly",
+      "Stand in line"
+     ],
+     "answer": 0,
+     "explain": "Andy 說 No eating and no drinking. Not even water.（連水都不能喝。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who are the priority seats for?",
+     "options": [
+      "Students from other countries",
+      "People who need them more, like old people",
+      "People with big bags",
+      "Only the train driver"
+     ],
+     "answer": 1,
+     "explain": "Andy 解釋：They're for people who need them more, like old people."
+    },
+    {
+     "type": "cloze",
+     "prompt": "Tyler took a tiny bite. He ____ slowly. Then his eyes got wide.",
+     "options": [
+      "pushed",
+      "explained",
+      "chewed",
+      "stared"
+     ],
+     "answer": 2,
+     "explain": "咬了一口之後要「嚼」，所以是 chewed（chew 的過去式）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Tyler say, \"So that's why it's so clean!\"?",
+     "options": [
+      "Because there are no people on the MRT.",
+      "Because Andy cleaned the train.",
+      "Because it was raining that day.",
+      "Because nobody eats or drinks on the MRT."
+     ],
+     "answer": 3,
+     "explain": "捷運上不能吃喝，所以不會弄髒，Tyler 才恍然大悟捷運為什麼這麼乾淨。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"It smells bad, but it tastes great.\" From this, what does \"stinky\" probably mean?",
+     "options": [
+      "Having a bad smell",
+      "Tasting very sweet",
+      "Very cold",
+      "Very small"
+     ],
+     "answer": 0,
+     "explain": "Andy 說它 smells bad（聞起來很糟），所以 stinky 是「臭的」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Tyler cooks dinner for Andy's family.",
+      "Tyler rides the MRT and tries stinky tofu for the first time.",
+      "Andy gets lost at the MRT station.",
+      "Dad buys a new water bottle."
+     ],
+     "answer": 1,
+     "explain": "這課講 Tyler 第一次搭捷運，學到捷運的規矩，還第一次吃了臭豆腐。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Brooms and Naps",
+   "zhTitle": "掃把和午睡",
+   "words": [
+    {
+     "en": "excited",
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪd/",
+     "zh": "興奮的",
+     "exEn": "The kids were excited about the school trip.",
+     "exZh": "孩子們對校外教學感到很興奮。"
+    },
+    {
+     "en": "broom",
+     "pos": "n.",
+     "ipa": "/bruːm/",
+     "zh": "掃把",
+     "exEn": "He used a broom to clean the kitchen floor.",
+     "exZh": "他用掃把打掃廚房的地板。"
+    },
+    {
+     "en": "mop",
+     "pos": "n.",
+     "ipa": "/mɑːp/",
+     "zh": "拖把",
+     "exEn": "Can you get the mop? I spilled some juice.",
+     "exZh": "你可以拿拖把來嗎？我打翻果汁了。"
+    },
+    {
+     "en": "bucket",
+     "pos": "n.",
+     "ipa": "/ˈbʌkɪt/",
+     "zh": "水桶",
+     "exEn": "She filled the bucket with water.",
+     "exZh": "她把水桶裝滿水。"
+    },
+    {
+     "en": "sweep",
+     "pos": "v.",
+     "ipa": "/swiːp/",
+     "zh": "掃（地）（過去式 swept）",
+     "exEn": "I sweep my room every Saturday.",
+     "exZh": "我每個星期六掃我的房間。",
+     "forms": "sweep, swept, swept"
+    },
+    {
+     "en": "serve",
+     "pos": "v.",
+     "ipa": "/sɝːv/",
+     "zh": "盛（飯菜）；端上",
+     "exEn": "Dad served the soup in small bowls.",
+     "exZh": "爸爸用小碗盛湯。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；耳語",
+     "exEn": "Please whisper. The baby is sleeping.",
+     "exZh": "請小聲說話，寶寶在睡覺。"
+    },
+    {
+     "en": "snore",
+     "pos": "v.",
+     "ipa": "/snɔːr/",
+     "zh": "打呼",
+     "exEn": "My dad snores when he is very tired.",
+     "exZh": "我爸爸很累的時候會打呼。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When you clean a place yourself, you don't want to make it dirty again.",
+     "zh": "當你自己打掃一個地方，你就不會想再把它弄髒。",
+     "breakdown": [
+      [
+       "When you clean a place yourself",
+       "當你自己打掃一個地方"
+      ],
+      [
+       "you don't want to",
+       "你就不會想"
+      ],
+      [
+       "make it dirty again",
+       "再把它弄髒"
+      ]
+     ]
+    },
+    {
+     "en": "Five minutes later, he was asleep.",
+     "zh": "五分鐘後，他睡著了。",
+     "breakdown": [
+      [
+       "Five minutes later",
+       "五分鐘之後"
+      ],
+      [
+       "was asleep",
+       "睡著了"
+      ]
+     ]
+    },
+    {
+     "en": "The whole class tried not to laugh, but it was too hard.",
+     "zh": "全班都努力忍住不笑，但實在太難了。",
+     "breakdown": [
+      [
+       "tried not to laugh",
+       "努力不笑出來"
+      ],
+      [
+       "it was too hard",
+       "實在太難了"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday, Tyler came to school with me. My classmates were very excited. They all wanted to talk to him, but most of them were shy, just like me. Some only said \"Hi!\" and then ran away. Tyler didn't mind. He shook hands with everyone and tried to remember their names.",
+     "zh": "星期一，Tyler 跟我一起去上學。我的同學們都超興奮的。大家都想跟他說話，可是大部分的人都很害羞，就跟我一樣。有些人只說了一聲「嗨！」就跑掉了。Tyler 一點也不介意。他跟每個人握手，還努力記住大家的名字。"
+    },
+    {
+     "en": "Later that morning, it was cleaning time. Everyone stood up and got brooms, mops, and buckets. Some students cleaned the windows, and others cleaned the bathroom. Tyler looked at me. \"Wait. Students clean the school? Where are the cleaners?\" \"We are the cleaners,\" I said, and I gave him a broom.",
+     "zh": "那天早上晚一點，到了打掃時間。大家都站起來，拿起掃把、拖把和水桶。有些同學去擦窗戶，有些去掃廁所。Tyler 看著我。「等等。學生要打掃學校？清潔人員在哪裡？」「我們就是清潔人員，」我說，然後遞給他一支掃把。"
+    },
+    {
+     "en": "At first, Tyler swept the floor like he was playing hockey. But soon he worked hard, and our classroom looked great. \"At my school, we never do this,\" he said. \"But I think it's a good idea. When you clean a place yourself, you don't want to make it dirty again.\"",
+     "zh": "一開始，Tyler 掃地的樣子像在打曲棍球。但很快他就認真做了，我們的教室變得好乾淨。「在我的學校，我們從來不做這個，」他說，「不過我覺得這是個好主意。當你自己打掃一個地方，你就不會想再把它弄髒。」"
+    },
+    {
+     "en": "At lunch, we ate in our classroom. Some students served the food from big pots: rice, vegetables, chicken, and soup. Tyler liked everything. After lunch, the lights went off, and everyone put their heads down on their desks. \"Nap time,\" I whispered. Tyler's mouth fell open. \"Are you serious?\" he whispered back. \"In America, only little kids take naps!\"",
+     "zh": "午餐時間，我們在教室裡吃飯。幾個同學從大鍋子裡幫大家盛飯菜：白飯、青菜、雞肉，還有湯。Tyler 每樣都喜歡。吃完午餐，燈關掉了，大家都趴在桌上。「午睡時間，」我小聲說。Tyler 嘴巴張得大大的。「你是認真的嗎？」他也小聲回我，「在美國，只有小小孩才睡午覺耶！」"
+    },
+    {
+     "en": "Tyler said he couldn't sleep on a desk. Five minutes later, he was asleep. Ten minutes later, he started to snore, loudly. The whole class tried not to laugh, but it was too hard. When Tyler woke up, he had a red line on his face. \"Did I miss anything?\" he asked, and everyone laughed again. After school, Grandpa was waiting for us at home. On the table were an old wooden board and two bowls of black and white stones.",
+     "zh": "Tyler 說他沒辦法趴在桌上睡。五分鐘後，他睡著了。十分鐘後，他開始打呼，而且很大聲。全班都努力忍住不笑，但實在太難了。Tyler 醒來時，臉上還有一條紅紅的壓痕。「我錯過什麼了嗎？」他問，大家又笑成一團。放學後，爺爺在家裡等我們。桌上擺著一個舊舊的木頭棋盤，還有兩碗黑色和白色的棋子。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "america": "美國",
+    "anything": "任何事物",
+    "asked": "問；請求",
+    "asleep": "睡著的",
+    "ate": "吃（eat 的過去式）",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bathroom": "浴室",
+    "big": "大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "bowls": "碗",
+    "broom": "掃把",
+    "brooms": "掃把（複數）",
+    "buckets": "水桶（複數）",
+    "came": "來（過去式）",
+    "chicken": "雞肉",
+    "class": "班級",
+    "classmates": "同學",
+    "classroom": "教室",
+    "clean": "乾淨的",
+    "cleaned": "打掃；擦（過去式）",
+    "cleaners": "清潔人員（複數）",
+    "cleaning": "打掃（cleaning time 打掃時間）",
+    "couldn't": "不能（could not）",
+    "desk": "書桌",
+    "desks": "書桌",
+    "dirty": "髒的",
+    "down": "向下",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "excited": "興奮的",
+    "face": "臉",
+    "fell": "掉下（fall 的過去式；mouth fell open 嘴巴張大）",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "food": "食物",
+    "gave": "給（過去式）",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "grandpa": "爺爺",
+    "great": "很棒的",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "heads": "頭（複數）",
+    "hi": "嗨",
+    "hockey": "曲棍球",
+    "home": "家",
+    "idea": "點子",
+    "kids": "小孩（複數）",
+    "later": "之後",
+    "laugh": "笑",
+    "laughed": "笑了",
+    "lights": "燈（複數）",
+    "like": "喜歡；像",
+    "liked": "按讚；喜歡（過去式）",
+    "line": "一條痕跡；一條線",
+    "little": "一點；小的",
+    "looked": "看了",
+    "loudly": "大聲地",
+    "lunch": "午餐",
+    "make": "做；製作",
+    "mind": "介意",
+    "minutes": "分鐘",
+    "miss": "錯過",
+    "monday": "星期一",
+    "mops": "拖把（複數）",
+    "morning": "早上",
+    "most": "大部分",
+    "mouth": "嘴巴",
+    "names": "名字（複數）",
+    "nap": "午睡；小睡",
+    "naps": "午睡（複數；take naps 睡午覺）",
+    "never": "從來沒有",
+    "old": "舊的；老的",
+    "only": "只有",
+    "open": "張開的",
+    "others": "其他人",
+    "place": "名次；地方",
+    "playing": "玩；下（棋）",
+    "pots": "鍋子（複數）",
+    "put": "放",
+    "ran": "跑（run 的過去式）",
+    "red": "紅色的",
+    "remember": "記得",
+    "rice": "米飯",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "serious": "認真的",
+    "served": "盛（飯菜）；端上",
+    "shook": "握（手）（shake 的過去式；shook hands 握手）",
+    "shy": "害羞的",
+    "sleep": "睡覺",
+    "snore": "打呼",
+    "some": "一些",
+    "soon": "很快",
+    "soup": "湯",
+    "started": "開始",
+    "stones": "棋子（複數）",
+    "stood": "站（stand 的過去式）",
+    "students": "學生們",
+    "swept": "掃（sweep 的過去式）",
+    "table": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talk": "說話",
+    "ten": "十",
+    "think": "想；思考",
+    "time": "時間；次",
+    "tried": "試過",
+    "two": "二",
+    "tyler": "Tyler（人名）",
+    "tyler's": "Tyler 的",
+    "vegetables": "蔬菜（複數）",
+    "wait": "等",
+    "waiting": "等待",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "went": "去（go 的過去式）",
+    "whispered": "小聲說（過去式）",
+    "white": "白色的",
+    "whole": "整個",
+    "windows": "窗戶（複數）",
+    "woke": "醒來（wake 的過去式）",
+    "wooden": "木頭做的",
+    "worked": "工作",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"broom\" mean?",
+     "options": [
+      "水桶",
+      "拖把",
+      "鍋子",
+      "掃把"
+     ],
+     "answer": 3,
+     "explain": "broom 是「掃把」。Andy 遞給 Tyler 一支 broom 叫他掃地。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "whisper",
+      "whistle",
+      "whisker",
+      "wiper"
+     ],
+     "answer": 0,
+     "explain": "whisper 是「小聲說」，午睡時間 Andy 小聲地說 Nap time。",
+     "speak": "whisper"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did the students eat lunch?",
+     "options": [
+      "In a restaurant",
+      "In their classroom",
+      "At home",
+      "On the playground"
+     ],
+     "answer": 1,
+     "explain": "第四段說 At lunch, we ate in our classroom."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was on Tyler's face when he woke up?",
+     "options": [
+      "Some rice",
+      "A drawing",
+      "A red line",
+      "Some water"
+     ],
+     "answer": 2,
+     "explain": "When Tyler woke up, he had a red line on his face.（趴在桌上睡出了壓痕。）"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Five minutes later, he was asleep. Ten minutes later, he started to ____, loudly.",
+     "options": [
+      "sweep",
+      "serve",
+      "whisper",
+      "snore"
+     ],
+     "answer": 3,
+     "explain": "睡著之後大聲發出聲音，就是 snore（打呼）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Tyler think cleaning the school was a good idea?",
+     "options": [
+      "If you clean a place yourself, you won't want to make it dirty.",
+      "He wanted to be the class leader.",
+      "He liked playing hockey with brooms.",
+      "There were no cleaners in Taiwan."
+     ],
+     "answer": 0,
+     "explain": "Tyler 說 When you clean a place yourself, you don't want to make it dirty again."
+    },
+    {
+     "type": "guess",
+     "prompt": "When Andy said \"Nap time,\" Tyler's mouth fell open. What does this show?",
+     "options": [
+      "He was very hungry.",
+      "He was very surprised.",
+      "He was very sleepy.",
+      "He was very angry."
+     ],
+     "answer": 1,
+     "explain": "嘴巴張得大大的表示非常驚訝，因為美國學校沒有午睡時間。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Tyler teaching Andy's class how to play hockey",
+      "Andy's classmates visiting America",
+      "Tyler's first day at a Taiwanese school: cleaning, lunch, and nap time",
+      "A math test that everyone failed"
+     ],
+     "answer": 2,
+     "explain": "這課講 Tyler 第一天到台灣學校，看到學生打掃、在教室吃午餐和午睡而大吃一驚。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Black Stones, White Stones",
+   "zhTitle": "黑子與白子",
+   "words": [
+    {
+     "en": "translate",
+     "pos": "v.",
+     "ipa": "/trænsˈleɪt/",
+     "zh": "翻譯",
+     "exEn": "Can you translate this sentence into English?",
+     "exZh": "你可以把這個句子翻成英文嗎？"
+    },
+    {
+     "en": "cross",
+     "pos": "v.",
+     "ipa": "/krɔːs/",
+     "zh": "交叉；穿越",
+     "exEn": "Look both ways before you cross the street.",
+     "exZh": "過馬路前要先看看兩邊。"
+    },
+    {
+     "en": "beginner",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɚ/",
+     "zh": "初學者",
+     "exEn": "This class is for beginners.",
+     "exZh": "這堂課是給初學者上的。"
+    },
+    {
+     "en": "surround",
+     "pos": "v.",
+     "ipa": "/səˈraʊnd/",
+     "zh": "包圍；圍住",
+     "exEn": "Tall trees surround our school.",
+     "exZh": "高高的樹圍繞著我們學校。"
+    },
+    {
+     "en": "capture",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃɚ/",
+     "zh": "吃掉（棋子）；抓住",
+     "exEn": "In chess, you can capture your friend's pieces.",
+     "exZh": "下西洋棋時，你可以吃掉朋友的棋子。"
+    },
+    {
+     "en": "attack",
+     "pos": "v.",
+     "ipa": "/əˈtæk/",
+     "zh": "進攻；攻擊",
+     "exEn": "Our team attacked in the last five minutes.",
+     "exZh": "我們隊在最後五分鐘發動進攻。"
+    },
+    {
+     "en": "greedy",
+     "pos": "adj.",
+     "ipa": "/ˈɡriːdi/",
+     "zh": "貪心的",
+     "exEn": "Don't be greedy. Share the cake with your sister.",
+     "exZh": "別貪心，把蛋糕分給你妹妹。"
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "ipa": "/prəˈtɛkt/",
+     "zh": "保護",
+     "exEn": "A helmet protects your head.",
+     "exZh": "安全帽能保護你的頭。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You put a stone on a point where two lines cross.",
+     "zh": "你把棋子放在兩條線交叉的點上。",
+     "breakdown": [
+      [
+       "put a stone",
+       "放一顆棋子"
+      ],
+      [
+       "on a point",
+       "在一個點上"
+      ],
+      [
+       "where two lines cross",
+       "兩條線交叉的地方"
+      ]
+     ]
+    },
+    {
+     "en": "Don't be greedy. Think about the whole board, not just one corner.",
+     "zh": "不要貪心。要想著整個棋盤，不要只看一個角落。",
+     "breakdown": [
+      [
+       "Don't be greedy",
+       "不要貪心"
+      ],
+      [
+       "the whole board",
+       "整個棋盤"
+      ],
+      [
+       "not just one corner",
+       "不只是一個角落"
+      ]
+     ]
+    },
+    {
+     "en": "I had no idea how funny tomorrow night was going to be.",
+     "zh": "我完全沒想到，明天晚上會有多好笑。",
+     "breakdown": [
+      [
+       "I had no idea",
+       "我完全不知道"
+      ],
+      [
+       "how funny",
+       "有多好笑"
+      ],
+      [
+       "was going to be",
+       "將會是"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"Andy says you play chess,\" Grandpa said in Chinese, and I translated for Tyler. \"Then try this game.\" The board had nineteen lines each way. \"This is weiqi,\" I told Tyler. \"In English, people call it Go.\" \"So how do the pieces move?\" Tyler asked. \"They don't move,\" I said. \"You put a stone on a point where two lines cross. Then it stays there.\"",
+     "zh": "「Andy 說你會下西洋棋，」爺爺用中文說，我翻譯給 Tyler 聽，「那就來試試這個遊戲吧。」棋盤上橫直各有十九條線。「這是圍棋，」我告訴 Tyler，「英文叫做 Go。」「那棋子要怎麼走？」Tyler 問。「它們不會走，」我說，「你把棋子放在兩條線交叉的點上，然後它就一直待在那裡。」"
+    },
+    {
+     "en": "Grandpa brought out a smaller board for beginners, with only nine lines each way. I explained the rules. \"Black goes first, and then we take turns. If you surround my stones and leave them no empty points, you capture them. At the end, the player with more area wins.\" \"Sounds easy,\" Tyler said.",
+     "zh": "爺爺拿出一個給初學者用的小棋盤，橫直都只有九條線。我解釋規則：「黑棋先下，然後輪流。如果你把我的棋子圍住，讓它們沒有任何空的點，你就可以把它們吃掉。最後，圍到比較多地盤的人贏。」「聽起來很簡單嘛，」Tyler 說。"
+    },
+    {
+     "en": "It was not easy. Every time Tyler tried to attack, Grandpa's white stones closed around his black ones. Soon, Grandpa took six of Tyler's stones off the board. \"How did that happen?\" Tyler cried. Grandpa smiled and said something, and I translated. \"Don't be greedy. Think about the whole board, not just one corner.\"",
+     "zh": "一點也不簡單。每次 Tyler 想要進攻，爺爺的白子就把他的黑子包圍起來。很快地，爺爺就從棋盤上拿走了 Tyler 六顆棋子。「怎麼會這樣？」Tyler 大叫。爺爺笑著說了幾句話，我翻譯給 Tyler 聽：「不要貪心。要想著整個棋盤，不要只看一個角落。」"
+    },
+    {
+     "en": "After dinner, Tyler took out his chess set. \"Okay, my turn to teach you,\" he said. I knew how the pieces moved, but I didn't know any good plans. Tyler showed me how to protect my king. He beat me in fifteen minutes. \"Don't worry,\" he said. \"In chess, you also have to think about the whole board.\" Grandpa laughed when I translated that.",
+     "zh": "吃完晚餐，Tyler 拿出他的西洋棋。「好，換我教你了，」他說。我知道每個棋子怎麼走，但完全不懂什麼好戰術。Tyler 教我怎麼保護國王。他十五分鐘就贏了我。「別擔心，」他說，「下西洋棋也要想著整個棋盤喔。」我把這句話翻譯給爺爺聽，爺爺哈哈大笑。"
+    },
+    {
+     "en": "Then I noticed something. I was speaking English all evening, and I wasn't nervous at all. When I didn't know a word, I drew a picture. Before bed, Tyler said, \"Andy, can you teach me some Chinese tomorrow? I want to order food by myself at the night market.\" \"Sure,\" I said. I had no idea how funny tomorrow night was going to be.",
+     "zh": "然後我發現了一件事：我整個晚上都在說英文，卻一點也不緊張。不知道某個字怎麼說的時候，我就畫圖。睡覺前，Tyler 說：「Andy，你明天可以教我一點中文嗎？我想在夜市自己點東西吃。」「當然好，」我說。我完全沒想到，明天晚上會有多好笑。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "andy": "Andy（人名）",
+    "any": "任何",
+    "area": "地盤；面積",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "attack": "進攻；攻擊",
+    "beat": "打敗；贏過（過去式也是 beat）",
+    "bed": "床",
+    "before": "在…之前",
+    "beginners": "初學者（複數）",
+    "black": "黑色的",
+    "board": "棋盤",
+    "brought": "帶來（bring 的過去式）",
+    "call": "叫；打電話",
+    "capture": "吃掉（棋子）",
+    "chess": "西洋棋",
+    "chinese": "中文；中國的",
+    "closed": "圍起來（closed around 包圍住）",
+    "corner": "角落",
+    "cried": "大叫",
+    "cross": "交叉",
+    "dinner": "晚餐",
+    "drew": "畫（draw 的過去式）",
+    "each": "每一",
+    "easy": "簡單的",
+    "empty": "空的",
+    "end": "結尾",
+    "english": "英文",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "explained": "解釋",
+    "fifteen": "十五",
+    "first": "第一",
+    "food": "食物",
+    "funny": "好笑的",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "圍棋（Go）；去",
+    "goes": "去；通往",
+    "going": "去；進行",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "grandpa's": "爺爺",
+    "greedy": "貪心的",
+    "happen": "發生",
+    "have": "有",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "king": "國王（西洋棋的棋子）",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "laughed": "笑了",
+    "leave": "離開",
+    "lines": "線（複數）",
+    "market": "市場（night market 夜市）",
+    "minutes": "分鐘",
+    "more": "更多",
+    "move": "移動",
+    "moved": "移動了",
+    "myself": "我自己",
+    "nervous": "緊張的",
+    "night": "晚上",
+    "nine": "九",
+    "nineteen": "十九",
+    "noticed": "注意到；發現",
+    "okay": "好的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "only": "只有",
+    "order": "點（餐）",
+    "people": "人們",
+    "picture": "圖畫",
+    "pieces": "棋子（複數）",
+    "plans": "計畫（複數）",
+    "play": "玩；下（棋）",
+    "player": "玩家；下棋的人",
+    "point": "點（線交叉的地方）",
+    "points": "點（複數）",
+    "protect": "保護",
+    "put": "放",
+    "rules": "規則（複數）",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "set": "一副；一組（chess set 一副西洋棋；Go set 一副圍棋）",
+    "showed": "給…看",
+    "six": "六",
+    "smaller": "比較小的",
+    "smiled": "微笑",
+    "some": "一些",
+    "something": "某個東西",
+    "soon": "很快",
+    "sounds": "聽起來",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "stays": "停留；待著",
+    "stone": "棋子",
+    "stones": "棋子（複數）",
+    "sure": "當然好",
+    "surround": "包圍；圍住",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "teach": "教",
+    "think": "想；思考",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "translated": "翻譯（過去式）",
+    "tried": "試過",
+    "try": "試",
+    "turn": "輪到的機會；轉動；變成",
+    "turns": "輪流（take turns）",
+    "two": "二",
+    "tyler": "Tyler（人名）",
+    "tyler's": "Tyler 的",
+    "want": "想要",
+    "way": "方向（each way 每個方向）",
+    "weiqi": "圍棋（中文發音）",
+    "white": "白色的",
+    "whole": "整個",
+    "wins": "贏",
+    "word": "字",
+    "worry": "擔心"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"greedy\" mean?",
+     "options": [
+      "貪心的",
+      "大方的",
+      "害羞的",
+      "生氣的"
+     ],
+     "answer": 0,
+     "explain": "greedy 是「貪心的」。爺爺說下圍棋不要貪心，要看整個棋盤。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "captain",
+      "capture",
+      "picture",
+      "culture"
+     ],
+     "answer": 1,
+     "explain": "capture 是「吃掉（棋子）」，把對方的棋子圍住就能 capture them。",
+     "speak": "capture"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many lines did the beginners' board have each way?",
+     "options": [
+      "Nineteen",
+      "Six",
+      "Nine",
+      "Fifteen"
+     ],
+     "answer": 2,
+     "explain": "給初學者的小棋盤 with only nine lines each way。19 條是大棋盤。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who goes first in Go?",
+     "options": [
+      "White",
+      "The older player",
+      "The guest",
+      "Black"
+     ],
+     "answer": 3,
+     "explain": "Andy 解釋規則：Black goes first, and then we take turns."
+    },
+    {
+     "type": "cloze",
+     "prompt": "Tyler showed me how to ____ my king.",
+     "options": [
+      "protect",
+      "capture",
+      "translate",
+      "cross"
+     ],
+     "answer": 0,
+     "explain": "教人怎麼「保護」國王，所以是 protect。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Grandpa laugh when Andy translated Tyler's chess advice?",
+     "options": [
+      "Tyler told a joke about old people.",
+      "Tyler gave the same advice that Grandpa gave him earlier.",
+      "Andy translated it wrong on purpose.",
+      "Grandpa won the chess game."
+     ],
+     "answer": 1,
+     "explain": "Tyler 說下西洋棋也要 think about the whole board，跟爺爺先前教他的話一模一樣，所以爺爺覺得很好笑。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Every time Tyler tried to attack, Grandpa's white stones closed around his black ones.\" What does \"closed around\" mean here?",
+     "options": [
+      "Ran away from them",
+      "Jumped over them",
+      "Went all around them",
+      "Helped them"
+     ],
+     "answer": 2,
+     "explain": "圍棋是用棋子把對方圍住，所以 closed around 是「包圍住」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Grandpa learns to speak English.",
+      "Tyler wins every game against Grandpa.",
+      "Andy buys a new Go board at the night market.",
+      "Andy and Tyler teach each other Go and chess, and Andy speaks English without fear."
+     ],
+     "answer": 3,
+     "explain": "這課講爺爺和 Andy 教 Tyler 下圍棋、Tyler 教 Andy 下西洋棋，Andy 也發現自己說英文不再緊張。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "I Want to Sleep!",
+   "zhTitle": "我要睡覺！",
+   "words": [
+    {
+     "en": "tone",
+     "pos": "n.",
+     "ipa": "/toʊn/",
+     "zh": "聲調；語氣",
+     "exEn": "Chinese has four main tones.",
+     "exZh": "中文有四個主要的聲調。"
+    },
+    {
+     "en": "delicious",
+     "pos": "adj.",
+     "ipa": "/dɪˈlɪʃəs/",
+     "zh": "好吃的；美味的",
+     "exEn": "Grandma's beef noodles are delicious.",
+     "exZh": "奶奶做的牛肉麵很好吃。"
+    },
+    {
+     "en": "grill",
+     "pos": "v.",
+     "ipa": "/ɡrɪl/",
+     "zh": "烤；燒烤",
+     "exEn": "We grilled fish on the beach.",
+     "exZh": "我們在海邊烤魚。"
+    },
+    {
+     "en": "owner",
+     "pos": "n.",
+     "ipa": "/ˈoʊnɚ/",
+     "zh": "老闆；主人",
+     "exEn": "The owner of the shop is very friendly.",
+     "exZh": "這家店的老闆很親切。"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/brɛθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath and relax.",
+     "exZh": "深呼吸，放輕鬆。"
+    },
+    {
+     "en": "extra",
+     "pos": "adj.",
+     "ipa": "/ˈɛkstrə/",
+     "zh": "額外的；多的",
+     "exEn": "Can I have an extra pencil?",
+     "exZh": "我可以多拿一支鉛筆嗎？"
+    },
+    {
+     "en": "farewell",
+     "pos": "n.",
+     "ipa": "/ˌfɛrˈwɛl/",
+     "zh": "告別；歡送（farewell party 歡送會）",
+     "exEn": "We had a farewell party for our teacher.",
+     "exZh": "我們為老師辦了一場歡送會。"
+    },
+    {
+     "en": "speech",
+     "pos": "n.",
+     "ipa": "/spiːtʃ/",
+     "zh": "演講",
+     "exEn": "She gave a short speech at the meeting.",
+     "exZh": "她在會議上做了簡短的演講。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "With the wrong tones, it sounds like the word for sleep.",
+     "zh": "聲調用錯的話，聽起來就像「睡覺」這個字。",
+     "breakdown": [
+      [
+       "With the wrong tones",
+       "聲調錯的話"
+      ],
+      [
+       "sounds like",
+       "聽起來像"
+      ],
+      [
+       "the word for sleep",
+       "表示「睡覺」的字"
+      ]
+     ]
+    },
+    {
+     "en": "Then he laughed so hard that he almost dropped his spoon.",
+     "zh": "接著他笑到差點把湯匙掉在地上。",
+     "breakdown": [
+      [
+       "laughed so hard that...",
+       "笑得太厲害以至於……"
+      ],
+      [
+       "almost dropped",
+       "差點掉了"
+      ]
+     ]
+    },
+    {
+     "en": "After that, Tyler wasn't afraid to try Chinese.",
+     "zh": "從那之後，Tyler 就不怕說中文了。",
+     "breakdown": [
+      [
+       "After that",
+       "從那之後"
+      ],
+      [
+       "wasn't afraid to",
+       "不害怕去……"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next day, I taught Tyler some Chinese at lunch. \"Xie xie\" means \"thank you,\" and \"hao chi\" means \"delicious.\" \"Wo yao\" means \"I want.\" \"And dumplings are shui jiao,\" I said. \"But be careful. Chinese has tones. With the wrong tones, it sounds like the word for sleep.\" Tyler wrote everything in his notebook and practiced all afternoon.",
+     "zh": "隔天午餐時，我教 Tyler 一些中文。「謝謝」是 thank you，「好吃」是 delicious，「我要」是 I want。「還有，水餃叫做 shuǐ jiǎo，」我說，「不過要小心，中文有聲調。聲調用錯的話，聽起來就像『睡覺』。」Tyler 把每個字都寫在筆記本上，練習了一整個下午。"
+    },
+    {
+     "en": "That evening, my family took Tyler to the night market. It was full of lights, noise, and people. There were food stands everywhere, with grilled corn, sausages, fried chicken, and bubble tea. \"This is the best place in the world,\" Tyler said.",
+     "zh": "那天傍晚，我們全家帶 Tyler 去逛夜市。夜市裡滿滿的燈光、聲音和人潮。到處都是小吃攤，有烤玉米、香腸、炸雞，還有珍珠奶茶。「這是全世界最棒的地方，」Tyler 說。"
+    },
+    {
+     "en": "Tyler walked to a dumpling stand by himself. The owner, an old man, looked up. Tyler took a deep breath and said loudly, \"Wo yao shui jiao!\" But his tones were all wrong. The man stared. Then he laughed so hard that he almost dropped his spoon. He said something in Chinese, and I translated. \"He says, 'You want to sleep? Then go home! But eat some dumplings first.'\"",
+     "zh": "Tyler 自己走到一個水餃攤前面。老闆是一位老伯伯，他抬起頭。Tyler 深吸一口氣，大聲地說：「Wo yao shui jiao！」可是他的聲調全錯了，聽起來變成「我要睡覺」。老闆愣住了，接著笑到差點把湯匙掉在地上。他用中文說了幾句話，我翻譯給 Tyler 聽：「他說：『你要睡覺？那就回家啊！不過先吃點水餃吧。』」"
+    },
+    {
+     "en": "Everyone laughed, even Tyler. His face turned red, but he said \"xie xie\" with perfect tones, and the man gave him two extra dumplings. \"Hao chi!\" Tyler said with his mouth full. After that, Tyler wasn't afraid to try Chinese. He ordered bubble tea all by himself, and he even won a toy bear at a game stand. He gave it to my little sister, Lulu, and she hugged it all night.",
+     "zh": "大家都笑了，連 Tyler 也是。他的臉紅了，但他用完美的聲調說了「謝謝」，老闆還多送他兩顆水餃。「好吃！」Tyler 滿嘴食物地說。從那之後，Tyler 就不怕說中文了。他自己一個人點了珍珠奶茶，還在遊戲攤贏了一隻小熊玩偶。他把小熊送給我妹妹 Lulu，她整晚都抱著它。"
+    },
+    {
+     "en": "On the way home, my phone buzzed. It was a message from Ms. Lin. \"Andy, at the farewell party on Friday, I want one student to give a speech in English. I chose you! Please speak for about two minutes.\" I stopped walking. Two minutes? In English? In front of the whole school?",
+     "zh": "回家的路上，我的手機震動了。是林老師傳來的訊息：「Andy，星期五的歡送會上，我想請一位學生用英文發表演講。我選了你！請講大約兩分鐘。」我停下了腳步。兩分鐘？用英文？在全校面前？"
+    }
+   ],
+   "gloss": {
+    "afraid": "害怕的",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "almost": "幾乎",
+    "andy": "Andy（人名）",
+    "bear": "熊（toy bear 小熊玩偶）",
+    "best": "最好的",
+    "breath": "呼吸（take a deep breath 深呼吸）",
+    "bubble": "bubble tea 珍珠奶茶",
+    "buzzed": "（手機）震動（過去式）",
+    "careful": "小心的",
+    "chi": "吃（hao chi 好吃）",
+    "chicken": "雞肉",
+    "chinese": "中文；中國的",
+    "chose": "選擇（choose 的過去式）",
+    "corn": "玉米",
+    "day": "天",
+    "deep": "深的",
+    "delicious": "好吃的；美味的",
+    "dropped": "掉落（過去式）",
+    "dumpling": "水餃",
+    "dumplings": "水餃（複數）",
+    "eat": "吃",
+    "english": "英文",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "everywhere": "到處",
+    "extra": "額外的；多的",
+    "face": "臉",
+    "family": "家庭（host family 寄宿家庭）",
+    "farewell": "歡送的；告別的",
+    "first": "第一",
+    "food": "食物",
+    "friday": "星期五",
+    "fried": "油炸的（fried chicken 炸雞）",
+    "front": "前面",
+    "full": "塞滿的（with his mouth full 滿嘴食物）",
+    "game": "比賽；一盤棋；遊戲",
+    "gave": "給（過去式）",
+    "give": "給",
+    "go": "圍棋（Go）；去",
+    "grilled": "烤的",
+    "hao": "好（ni hao 你好；hao chi 好吃）",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "himself": "他自己",
+    "home": "家",
+    "hugged": "抱著（過去式）",
+    "jiao": "餃；覺（shui jiao 水餃／睡覺）",
+    "laughed": "笑了",
+    "lights": "燈光",
+    "like": "喜歡；像",
+    "lin": "林（姓氏；Ms. Lin 林老師）",
+    "little": "一點；小的",
+    "looked": "看了",
+    "loudly": "大聲地",
+    "lulu": "Lulu（人名）",
+    "lunch": "午餐",
+    "man": "男人",
+    "market": "市場",
+    "means": "意思是",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "mouth": "嘴巴",
+    "ms": "女士；老師（Ms. Lin 林老師）",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noise": "吵鬧聲",
+    "notebook": "筆記本",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "ordered": "點（餐）（過去式）",
+    "owner": "老闆",
+    "party": "派對",
+    "people": "人們",
+    "perfect": "完美的",
+    "phone": "手機",
+    "place": "名次；地方",
+    "please": "請；拜託",
+    "practiced": "練習了",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "sausages": "香腸（複數）",
+    "says": "說",
+    "school": "學校",
+    "shui": "水；睡（shui jiao 依聲調可以是「水餃」或「睡覺」）",
+    "sister": "姊妹",
+    "sleep": "睡覺",
+    "some": "一些",
+    "something": "某個東西",
+    "sounds": "聽起來",
+    "speak": "說話",
+    "speech": "演講",
+    "spoon": "湯匙",
+    "stand": "攤位",
+    "stands": "攤位（複數）",
+    "stared": "愣住；盯著看",
+    "stopped": "停止了",
+    "student": "學生",
+    "taught": "教了（teach 的過去式）",
+    "tea": "茶（bubble tea 珍珠奶茶）",
+    "thank": "謝謝",
+    "tones": "聲調（複數）",
+    "took": "拿；花（時間）；負責",
+    "toy": "玩具",
+    "translated": "翻譯（過去式）",
+    "try": "試",
+    "turned": "變得",
+    "two": "二",
+    "tyler": "Tyler（人名）",
+    "walked": "走",
+    "walking": "走路",
+    "want": "想要",
+    "way": "路途（on the way home 回家的路上）",
+    "whole": "整個",
+    "wo": "我（wo yao 我要）",
+    "won": "贏了（win 的過去式）",
+    "word": "字",
+    "world": "世界",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "xie": "謝（xie xie 謝謝）",
+    "yao": "要（wo yao 我要）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"tone\" mean in this story?",
+     "options": [
+      "味道",
+      "聲調",
+      "訊息",
+      "演講"
+     ],
+     "answer": 1,
+     "explain": "tone 在這裡是「聲調」。中文有聲調，說錯了意思就會不一樣。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "speed",
+      "speak",
+      "speech",
+      "peach"
+     ],
+     "answer": 2,
+     "explain": "speech 是「演講」，林老師要 Andy 在歡送會上 give a speech。",
+     "speak": "speech"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Tyler really want at the stand?",
+     "options": [
+      "To go to sleep",
+      "Bubble tea",
+      "A toy bear",
+      "Dumplings"
+     ],
+     "answer": 3,
+     "explain": "Tyler 想點水餃（shui jiao），只是聲調說錯，聽起來變成「睡覺」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Tyler give to Lulu?",
+     "options": [
+      "A toy bear",
+      "Two dumplings",
+      "A cup of bubble tea",
+      "His notebook"
+     ],
+     "answer": 0,
+     "explain": "He won a toy bear at a game stand. He gave it to my little sister, Lulu."
+    },
+    {
+     "type": "cloze",
+     "prompt": "He said \"xie xie\" with perfect tones, and the man gave him two ____ dumplings.",
+     "options": [
+      "empty",
+      "extra",
+      "angry",
+      "wooden"
+     ],
+     "answer": 1,
+     "explain": "老闆多送他兩顆水餃，extra 是「額外的；多的」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the owner laugh so hard?",
+     "options": [
+      "Tyler dropped all the dumplings.",
+      "Tyler spoke perfect Chinese.",
+      "Tyler's wrong tones made it sound like \"I want to sleep.\"",
+      "Tyler had no money."
+     ],
+     "answer": 2,
+     "explain": "Tyler 想說「我要水餃」，但聲調錯了，聽起來像「我要睡覺」，老闆才會笑說「那就回家啊」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"On the way home, my phone buzzed. It was a message from Ms. Lin.\" What does \"buzzed\" mean?",
+     "options": [
+      "Fell on the ground",
+      "Ran out of power",
+      "Took a photo",
+      "Made a short sound because a message came"
+     ],
+     "answer": 3,
+     "explain": "下一句說是林老師傳來的訊息，所以 buzzed 是手機收到訊息時「震動、嗡嗡響」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Tyler learns some Chinese, makes a funny mistake at the night market, and Andy gets big news.",
+      "Andy learns to make dumplings.",
+      "Lulu wins a game at the night market.",
+      "Ms. Lin visits the night market with Tyler."
+     ],
+     "answer": 0,
+     "explain": "這課講 Tyler 學中文、在夜市因為聲調鬧笑話，最後 Andy 收到要上台演講的消息。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Two Minutes of English",
+   "zhTitle": "兩分鐘的英文",
+   "words": [
+    {
+     "en": "perfect",
+     "pos": "adj.",
+     "ipa": "/ˈpɝːfɪkt/",
+     "zh": "完美的",
+     "exEn": "Nobody is perfect. Everyone makes mistakes.",
+     "exZh": "沒有人是完美的，每個人都會犯錯。"
+    },
+    {
+     "en": "stage",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/",
+     "zh": "舞台；講台",
+     "exEn": "The singer walked onto the stage.",
+     "exZh": "歌手走上了舞台。"
+    },
+    {
+     "en": "shake",
+     "pos": "v.",
+     "ipa": "/ʃeɪk/",
+     "zh": "發抖；搖動",
+     "exEn": "My hands shake when I am cold.",
+     "exZh": "我冷的時候手會發抖。"
+    },
+    {
+     "en": "row",
+     "pos": "n.",
+     "ipa": "/roʊ/",
+     "zh": "排；列",
+     "exEn": "We sat in the last row of the classroom.",
+     "exZh": "我們坐在教室的最後一排。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "I made a mistake on my homework.",
+     "exZh": "我的作業寫錯了一個地方。"
+    },
+    {
+     "en": "scary",
+     "pos": "adj.",
+     "ipa": "/ˈskɛri/",
+     "zh": "可怕的",
+     "exEn": "The dark hallway looked a little scary.",
+     "exZh": "黑漆漆的走廊看起來有點可怕。"
+    },
+    {
+     "en": "clap",
+     "pos": "v.",
+     "ipa": "/klæp/",
+     "zh": "拍手；鼓掌",
+     "exEn": "Everyone clapped at the end of the song.",
+     "exZh": "歌曲結束時，大家都鼓掌了。"
+    },
+    {
+     "en": "wave",
+     "pos": "v.",
+     "ipa": "/weɪv/",
+     "zh": "揮手",
+     "exEn": "She waved to me from the window.",
+     "exZh": "她從窗戶對我揮手。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mistakes are not scary.",
+     "zh": "犯錯並不可怕。",
+     "breakdown": [
+      [
+       "Mistakes",
+       "錯誤"
+      ],
+      [
+       "are not scary",
+       "並不可怕"
+      ]
+     ]
+    },
+    {
+     "en": "They are often the start of a good story.",
+     "zh": "錯誤常常是一個好故事的開始。",
+     "breakdown": [
+      [
+       "are often",
+       "常常是"
+      ],
+      [
+       "the start of",
+       "……的開始"
+      ],
+      [
+       "a good story",
+       "一個好故事"
+      ]
+     ]
+    },
+    {
+     "en": "Later, Ms. Lin told me that I spoke for almost three minutes without looking at my paper once.",
+     "zh": "後來林老師告訴我，我講了將近三分鐘，而且一次都沒看稿。",
+     "breakdown": [
+      [
+       "spoke for almost three minutes",
+       "講了將近三分鐘"
+      ],
+      [
+       "without looking at",
+       "沒有看……"
+      ],
+      [
+       "once",
+       "一次"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For the next two days, I worried about my speech. I wrote it, threw it away, and wrote it again. Tyler helped me every night. \"Don't try to sound perfect,\" he said. \"Just tell them what really happened.\"",
+     "zh": "接下來兩天，我一直為演講煩惱。我寫好了，丟掉，又重寫一次。Tyler 每天晚上都來幫我。「不要想著講得很完美，」他說，「就告訴大家真正發生了什麼事。」"
+    },
+    {
+     "en": "On Friday, the school hall was full of people. Ms. Lin called my name, and my legs felt like noodles. I walked up to the stage, and my hands were shaking. Then I saw Tyler in the front row. He gave me a thumbs-up and said quietly, \"Hao chi!\" I almost laughed, and I felt better.",
+     "zh": "星期五，學校禮堂坐滿了人。林老師叫了我的名字，我的腿軟得像麵條一樣。我走上台，雙手一直發抖。接著我看到坐在第一排的 Tyler。他對我比了個讚，小聲地說：「好吃！」我差點笑出來，覺得好多了。"
+    },
+    {
+     "en": "I put my paper down and began. \"One week ago, I was afraid of speaking English. I practiced in front of a mirror fifty times. Then Tyler came. He ate stinky tofu. He swept our classroom. He snored during nap time.\" Everyone laughed, and Tyler laughed the loudest. \"He lost to my grandpa at Go, and I lost to him at chess. And at the night market, he told a man that he wanted to sleep.\"",
+     "zh": "我把稿子放下，開始說：「一個星期前，我很怕說英文。我對著鏡子練習了五十遍。然後 Tyler 來了。他吃了臭豆腐，他掃了我們的教室，他在午睡時間打呼。」大家都笑了，Tyler 笑得最大聲。「他下圍棋輸給我爺爺，我下西洋棋輸給他。還有，在夜市，他跟一位老闆說他想睡覺。」"
+    },
+    {
+     "en": "\"This week, I didn't only teach Tyler about Taiwan. He also taught me something. Mistakes are not scary. They are often the start of a good story. Thank you, Tyler, for being my friend.\" When I finished, everyone clapped. Later, Ms. Lin told me that I spoke for almost three minutes without looking at my paper once. My English was really getting better.",
+     "zh": "「這個星期，不只是我教 Tyler 認識台灣，他也教會我一件事：犯錯並不可怕，錯誤常常是一個好故事的開始。Tyler，謝謝你當我的朋友。」我講完的時候，全場都鼓掌。後來林老師告訴我，我講了將近三分鐘，而且一次都沒看稿。我的英文真的進步了。"
+    },
+    {
+     "en": "The next morning, we said goodbye before the bus left for the airport. I gave Tyler a small Go set with a note: \"Keep practicing! Grandpa is waiting.\" He gave me his chess set. \"Come to Colorado next summer,\" he said. \"I'll teach you to ski.\" Then he waved from the bus window and shouted, \"Xie xie, Andy!\" This time, his tones were perfect.",
+     "zh": "隔天早上，在巴士開往機場之前，我們互相道別。我送給 Tyler 一副小小的圍棋，附上一張紙條：「要繼續練習喔！爺爺在等你。」他把他的西洋棋送給我。「明年夏天來科羅拉多吧，」他說，「我教你滑雪。」接著他從巴士的窗戶揮手，大聲喊：「謝謝你，Andy！」這一次，他的聲調完美極了。"
+    }
+   ],
+   "gloss": {
+    "afraid": "害怕的",
+    "again": "再一次",
+    "ago": "…以前",
+    "airport": "機場",
+    "almost": "幾乎",
+    "andy": "Andy（人名）",
+    "ate": "吃（eat 的過去式）",
+    "away": "離開；遠離",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "better": "更好的；比較",
+    "bus": "公車",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "chess": "西洋棋",
+    "chi": "吃（hao chi 好吃）",
+    "clapped": "鼓掌（過去式）",
+    "classroom": "教室",
+    "colorado": "科羅拉多州（美國的一州）",
+    "come": "來",
+    "days": "天（複數）",
+    "down": "向下",
+    "during": "在…期間",
+    "english": "英文",
+    "every": "每一個",
+    "everyone": "每個人",
+    "felt": "覺得（feel 的過去式）",
+    "fifty": "五十",
+    "finished": "完成了",
+    "friday": "星期五",
+    "friend": "朋友",
+    "front": "前面",
+    "full": "滿的",
+    "gave": "給（過去式）",
+    "getting": "變得（getting better 越來越好）",
+    "go": "圍棋（Go）；去",
+    "good": "好的",
+    "goodbye": "再見",
+    "grandpa": "爺爺",
+    "hall": "禮堂；大廳",
+    "hands": "手（複數）",
+    "hao": "好（ni hao 你好；hao chi 好吃）",
+    "happened": "發生",
+    "helped": "幫忙",
+    "keep": "一直（keep + V-ing）；保留",
+    "later": "之後",
+    "laughed": "笑了",
+    "left": "離開（leave 的過去式）",
+    "legs": "腿（複數）",
+    "like": "喜歡；像",
+    "lin": "林（姓氏；Ms. Lin 林老師）",
+    "looking": "看",
+    "lost": "輸給（lose 的過去式）",
+    "loudest": "最大聲地",
+    "man": "男人",
+    "market": "市場",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "mistakes": "錯誤（複數）",
+    "morning": "早上",
+    "ms": "女士；老師（Ms. Lin 林老師）",
+    "name": "名字",
+    "nap": "午睡；小睡",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noodles": "麵條（複數）",
+    "note": "紙條",
+    "often": "常常",
+    "once": "一次",
+    "one": "一；一個",
+    "only": "只有",
+    "paper": "稿子；紙",
+    "people": "人們",
+    "perfect": "完美的",
+    "practiced": "練習了",
+    "practicing": "練習（keep practicing 繼續練習）",
+    "put": "放",
+    "quietly": "小聲地",
+    "really": "真的",
+    "row": "排（front row 第一排）",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "scary": "可怕的",
+    "school": "學校",
+    "set": "一副；一組（chess set 一副西洋棋；Go set 一副圍棋）",
+    "shaking": "發抖",
+    "shouted": "大喊",
+    "ski": "滑雪",
+    "sleep": "睡覺",
+    "small": "小的",
+    "snored": "打呼（過去式）",
+    "something": "某個東西",
+    "sound": "聽起來（sound perfect 聽起來很完美）",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "speech": "演講",
+    "spoke": "說話（speak 的過去式）",
+    "stage": "舞台；講台",
+    "start": "開始",
+    "stinky": "臭的",
+    "story": "故事",
+    "summer": "夏天；暑假",
+    "swept": "掃（sweep 的過去式）",
+    "taiwan": "台灣",
+    "taught": "教了（teach 的過去式）",
+    "teach": "教",
+    "tell": "說；告訴",
+    "thank": "謝謝",
+    "three": "三",
+    "threw": "丟掉（throw 的過去式）",
+    "thumbs": "大拇指（thumbs-up 比讚）",
+    "time": "時間；次",
+    "times": "次",
+    "tofu": "豆腐",
+    "told": "告訴（tell 的過去式）",
+    "tones": "聲調（複數）",
+    "try": "試",
+    "two": "二",
+    "tyler": "Tyler（人名）",
+    "waiting": "等待",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "waved": "揮手（過去式）",
+    "week": "星期",
+    "window": "窗戶",
+    "without": "沒有；不帶",
+    "worried": "擔心的",
+    "wrote": "寫（write 的過去式）",
+    "xie": "謝（xie xie 謝謝）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"scary\" mean?",
+     "options": [
+      "好笑的",
+      "完美的",
+      "可怕的",
+      "無聊的"
+     ],
+     "answer": 2,
+     "explain": "scary 是「可怕的」。Andy 在演講中說 Mistakes are not scary.（犯錯並不可怕。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "state",
+      "stack",
+      "cage",
+      "stage"
+     ],
+     "answer": 3,
+     "explain": "stage 是「舞台；講台」，Andy walked up to the stage。",
+     "speak": "stage"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Tyler sit at the farewell party?",
+     "options": [
+      "In the front row",
+      "On the stage",
+      "At the back of the hall",
+      "Next to Ms. Lin"
+     ],
+     "answer": 0,
+     "explain": "第二段說 Then I saw Tyler in the front row."
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did Andy speak?",
+     "options": [
+      "Exactly two minutes",
+      "Almost three minutes",
+      "About one minute",
+      "Fifty minutes"
+     ],
+     "answer": 1,
+     "explain": "林老師說 I spoke for almost three minutes，比原本要求的兩分鐘還久。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "When I finished, everyone ____.",
+     "options": [
+      "snored",
+      "captured",
+      "clapped",
+      "explained"
+     ],
+     "answer": 2,
+     "explain": "演講結束後大家「鼓掌」，所以是 clapped。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Andy feel better when Tyler said \"Hao chi!\"?",
+     "options": [
+      "He knew dinner was ready.",
+      "Tyler wanted to leave the hall.",
+      "Ms. Lin gave him some food.",
+      "It reminded him of their funny week and made him almost laugh."
+     ],
+     "answer": 3,
+     "explain": "Tyler 小聲說「好吃！」讓 Andy 想起這週好笑的事，差點笑出來，緊張就消失了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Ms. Lin called my name, and my legs felt like noodles.\" What does this mean?",
+     "options": [
+      "His legs felt weak because he was nervous.",
+      "He was hungry for noodles.",
+      "His legs hurt from running.",
+      "He had very long legs."
+     ],
+     "answer": 0,
+     "explain": "麵條軟軟的，「腿軟得像麵條」是形容非常緊張、腿發軟。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Tyler gives a speech in perfect Chinese.",
+      "Andy gives an English speech, sees how much he has grown, and says goodbye to Tyler.",
+      "Andy forgets his speech and runs away.",
+      "Andy moves to Colorado with Tyler."
+     ],
+     "answer": 1,
+     "explain": "這課講 Andy 在歡送會用英文演講、發現自己英文進步了，最後和 Tyler 互相送禮道別。"
+    }
+   ]
+  }
+ ]
+}

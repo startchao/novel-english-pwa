@@ -1,0 +1,2685 @@
+{
+ "id": "debate-team",
+ "level": 3,
+ "title": "Speak Up, Claire!",
+ "titleZh": "說出來吧，Claire！",
+ "author": "原創故事",
+ "levelNote": "L3・國二到國三・每課約 350–400 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#6b4e9b",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十五歲的 Claire 從台中到美國俄亥俄州當交換學生，英文閱讀考全班最高分，卻連一句話都不敢說。被拉進辯論社後，她得學會立場、證據和反駁，還要跟愛搞笑卻從不準備的搭檔 Victor 一起上台——第一次上場，她的腦袋竟然一片空白……",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Voice on Paper",
+   "zhTitle": "只在紙上說話的女孩",
+   "words": [
+    {
+     "en": "exchange student",
+     "pos": "phr.",
+     "ipa": "/ɪksˈtʃeɪndʒ ˈstuːdənt/",
+     "zh": "交換學生",
+     "exEn": "An exchange student from Japan joined our class this year.",
+     "exZh": "今年有一位從日本來的交換學生加入我們班。"
+    },
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/",
+     "zh": "拒絕；不肯",
+     "exEn": "The little boy refused to eat his vegetables.",
+     "exZh": "那個小男孩不肯吃青菜。"
+    },
+    {
+     "en": "courage",
+     "pos": "n.",
+     "ipa": "/ˈkɝːɪdʒ/",
+     "zh": "勇氣",
+     "exEn": "It takes courage to say sorry first.",
+     "exZh": "先開口道歉需要勇氣。"
+    },
+    {
+     "en": "majority",
+     "pos": "n.",
+     "ipa": "/məˈdʒɔːrəti/",
+     "zh": "大多數",
+     "exEn": "The majority of students voted for a longer lunch break.",
+     "exZh": "大多數學生投票支持延長午休時間。"
+    },
+    {
+     "en": "opinion",
+     "pos": "n.",
+     "ipa": "/əˈpɪnjən/",
+     "zh": "意見；看法",
+     "exEn": "In my opinion, the movie was too long.",
+     "exZh": "依我看，那部電影太長了。"
+    },
+    {
+     "en": "debate",
+     "pos": "n.",
+     "ipa": "/dɪˈbeɪt/",
+     "zh": "辯論",
+     "exEn": "Our class had a debate about school uniforms.",
+     "exZh": "我們班針對學校制服辦了一場辯論。"
+    },
+    {
+     "en": "argument",
+     "pos": "n.",
+     "ipa": "/ˈɑːrɡjəmənt/",
+     "zh": "論點；論述",
+     "exEn": "Her argument was clear and easy to follow.",
+     "exZh": "她的論點清楚又好懂。"
+    },
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtʊrnəmənt/",
+     "zh": "比賽；錦標賽",
+     "exEn": "Our chess club won the city tournament.",
+     "exZh": "我們的西洋棋社贏了全市錦標賽。"
+    },
+    {
+     "en": "nightmare",
+     "pos": "n.",
+     "ipa": "/ˈnaɪtmer/",
+     "zh": "惡夢；極可怕的事",
+     "exEn": "Losing my phone on the trip was a nightmare.",
+     "exZh": "旅行時弄丟手機真是一場惡夢。"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "忽視；不理會",
+     "exEn": "He ignored the message and kept playing his game.",
+     "exZh": "他不理那則訊息，繼續玩他的遊戲。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It was not because her English was poor.",
+     "zh": "這不是因為她的英文不好。",
+     "breakdown": [
+      [
+       "It was not because ...",
+       "不是因為……"
+      ],
+      [
+       "her English was poor",
+       "她的英文不好"
+      ]
+     ]
+    },
+    {
+     "en": "It was the best argument I've read all year.",
+     "zh": "那是我今年讀過最好的論述。",
+     "breakdown": [
+      [
+       "the best argument",
+       "最好的論述"
+      ],
+      [
+       "I've read",
+       "我讀過的（現在完成式）"
+      ],
+      [
+       "all year",
+       "這一整年；今年以來"
+      ]
+     ]
+    },
+    {
+     "en": "Talking is the easy part. Thinking is the hard part, and you're already good at that.",
+     "zh": "說話是簡單的部分，思考才是難的部分，而你已經很擅長了。",
+     "breakdown": [
+      [
+       "the easy part",
+       "簡單的部分"
+      ],
+      [
+       "the hard part",
+       "困難的部分"
+      ],
+      [
+       "be good at",
+       "擅長……"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Claire Lin, a fifteen-year-old exchange student from Taichung, Taiwan, had been in Ohio for three weeks, and she had not said more than fifty words at school. It was not because her English was poor. Back home, she had read hundreds of English novels, and she got the highest score in her class on her first reading test at Hollis Valley High School. The problem was speaking. Every time she wanted to say something, the words lined up in her head like perfect students, and then they refused to come out.",
+     "zh": "林 Claire 是來自台灣台中的十五歲交換學生。她來俄亥俄州已經三個星期了，在學校說過的話卻還不到五十個字。這不是因為她的英文不好。在台灣時，她讀過好幾百本英文小說；在霍利斯谷高中（Hollis Valley High School）的第一次閱讀測驗，她還拿了全班最高分。問題出在「說」。每次她想說些什麼，那些字就在腦袋裡排得整整齊齊，像一群模範生，然後卻怎麼也不肯出來。"
+    },
+    {
+     "en": "Her host family, the Bells, were very kind. Her host sister, Brooke, even showed her how to open her locker without kicking it. But at dinner, when Mr. Bell asked, \"So, what do you think of America?\" Claire just smiled and said, \"It's nice.\" She had a hundred more interesting answers. She simply could not find the courage to say them.",
+     "zh": "她的寄宿家庭貝爾一家人都很親切。寄宿家庭的姊妹 Brooke 甚至教她怎麼不用踢就能打開置物櫃。可是吃晚餐時，貝爾先生問：「那麼，你覺得美國怎麼樣？」Claire 只是笑了笑，說：「很好。」她心裡其實有一百個更有趣的答案，只是沒有勇氣說出口。"
+    },
+    {
+     "en": "On Tuesday, Mr. Okafor, her history teacher, asked the class a question. \"Should a government always do what the majority wants? Claire, what's your opinion?\" Twenty-eight faces turned toward her, and her heart started to race. \"I... I agree,\" she said quietly. \"Agree with what?\" he asked gently. Claire looked down at her desk and did not answer. Somebody in the back laughed, and her face turned hot.",
+     "zh": "星期二，她的歷史老師 Okafor 老師問了全班一個問題：「政府是不是應該永遠照大多數人想要的去做？Claire，你的看法呢？」二十八張臉一起轉向她，她的心臟開始狂跳。「我……我同意。」她小聲地說。「同意什麼呢？」老師溫和地問。Claire 低頭看著桌子，沒有回答。後面有人笑了出來，她的臉一下子發燙。"
+    },
+    {
+     "en": "After class, a tall girl stopped her in the hallway. \"I'm Rachel. I'm a senior, and I'm the captain of the debate team,\" she said. \"Mr. Okafor showed me your essay about voting. It was the best argument I've read all year.\" Claire blinked. \"But I can't talk,\" she said. Rachel laughed. \"Talking is the easy part. Thinking is the hard part, and you're already good at that. We need one more member for the regional tournament in March.\"",
+     "zh": "下課後，一個高個子女生在走廊上攔住她。「我是 Rachel，十二年級，辯論社的社長，」她說，「Okafor 老師給我看了你那篇關於投票的作文。那是我今年讀過最好的論述。」Claire 眨了眨眼。「可是我不會說話。」她說。Rachel 笑了。「說話是簡單的部分，思考才是難的部分，而你已經很擅長了。我們三月的地區賽還差一個社員。」"
+    },
+    {
+     "en": "Claire shook her head. Debate meant standing up, speaking fast, and having strangers stare at her. It was her worst nightmare. Rachel didn't argue. She just pulled a yellow flyer from her notebook and put it in Claire's hand. \"First meeting is tomorrow after school, Room 214. Just come and listen. You don't have to say a single word.\" That night, Claire put the flyer on her desk and tried to ignore it. But at three o'clock the next afternoon, she found herself standing outside Room 214 with her hand on the door.",
+     "zh": "Claire 搖搖頭。辯論就是要站起來、講得很快，還要被一堆陌生人盯著看。那是她最可怕的惡夢。Rachel 沒有跟她爭。她只是從筆記本裡抽出一張黃色傳單，放到 Claire 手上。「第一次社課是明天放學後，在 214 教室。來聽聽就好，你一個字都不用說。」那天晚上，Claire 把傳單放在書桌上，想假裝沒看到。可是隔天下午三點，她發現自己站在 214 教室外面，手已經放在門上了。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "agree": "同意",
+    "all": "全部",
+    "already": "已經",
+    "always": "總是；永遠",
+    "america": "美國",
+    "answer": "答案；回答",
+    "answers": "回答",
+    "argue": "爭論",
+    "argument": "論點；論述",
+    "asked": "問；請求",
+    "back": "後面；（back home 在家鄉）",
+    "because": "因為",
+    "bell": "貝爾（人名；Mr. Bell 貝爾先生）",
+    "bells": "貝爾一家（the Bells）",
+    "best": "最好的",
+    "blinked": "眨眼（blink 的過去式）",
+    "captain": "隊長；社長",
+    "class": "班級",
+    "come": "來",
+    "courage": "勇氣",
+    "debate": "辯論",
+    "desk": "書桌",
+    "dinner": "晚餐",
+    "door": "門",
+    "down": "向下",
+    "easy": "簡單的",
+    "eight": "八",
+    "english": "英文",
+    "essay": "作文；短文",
+    "even": "甚至；連",
+    "every": "每一個",
+    "exchange": "交換（exchange student 交換學生）",
+    "face": "臉",
+    "faces": "臉；表情（複數）",
+    "family": "家庭（host family 寄宿家庭）",
+    "fast": "快的；很快地",
+    "fifteen": "十五",
+    "fifty": "五十",
+    "find": "找到",
+    "first": "第一",
+    "flyer": "傳單",
+    "found": "找到（過去式）",
+    "gently": "溫和地",
+    "girl": "女孩",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "government": "政府",
+    "hallway": "走廊",
+    "hand": "手",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "head": "頭",
+    "heart": "心",
+    "herself": "她自己",
+    "high": "高的（high school 高中）",
+    "highest": "最高的",
+    "history": "歷史",
+    "hollis": "霍利斯（校名的一部分）",
+    "home": "家",
+    "host": "寄宿（host family 寄宿家庭；host sister 寄宿家庭的姊妹）",
+    "hot": "熱的",
+    "hundred": "百",
+    "hundreds": "好幾百",
+    "ignore": "忽視",
+    "interesting": "有趣的",
+    "kicking": "踢",
+    "kind": "善良的；親切的",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "lined": "排列（line up 排隊；排好）",
+    "listen": "聽",
+    "locker": "置物櫃",
+    "looked": "看了",
+    "majority": "大多數",
+    "march": "三月",
+    "meant": "意思是（過去式）",
+    "meeting": "會議",
+    "member": "成員；社員",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "nice": "好的；友善的",
+    "night": "晚上",
+    "nightmare": "惡夢",
+    "notebook": "筆記本",
+    "novels": "小說（複數）",
+    "o'clock": "點鐘",
+    "ohio": "俄亥俄州（美國的一州）",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "open": "打開",
+    "opinion": "意見；看法",
+    "outside": "在…外面",
+    "part": "部分；一段",
+    "perfect": "完美的",
+    "poor": "差的；不好的",
+    "problem": "問題",
+    "pulled": "拉；抽出",
+    "put": "放",
+    "question": "題目；問題",
+    "quietly": "小聲地",
+    "race": "（心臟）狂跳；快速跑",
+    "read": "讀",
+    "reading": "閱讀",
+    "refused": "拒絕（過去式）",
+    "regional": "地區的（regional tournament 地區賽）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "score": "比分；得分",
+    "senior": "（高中）四年級生",
+    "shook": "搖（shake 的過去式）",
+    "should": "應該",
+    "showed": "給…看",
+    "simply": "只是",
+    "single": "單一的；not a single 一個也沒有",
+    "sister": "姊妹",
+    "smiled": "微笑",
+    "somebody": "某人",
+    "something": "某個東西",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "standing": "站著",
+    "stare": "盯著看",
+    "started": "開始",
+    "stopped": "停止了",
+    "strangers": "陌生人",
+    "student": "學生",
+    "students": "學生們",
+    "taichung": "台中",
+    "taiwan": "台灣",
+    "talk": "說話",
+    "talking": "說話",
+    "tall": "高的",
+    "teacher": "老師",
+    "team": "隊伍",
+    "test": "考試；測試",
+    "think": "想；思考",
+    "thinking": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "tomorrow": "明天",
+    "tournament": "比賽；錦標賽",
+    "toward": "朝向",
+    "tried": "試過",
+    "tuesday": "星期二",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "valley": "山谷（Hollis Valley 校名）",
+    "voting": "投票",
+    "wanted": "想要（過去式）",
+    "wants": "想要",
+    "weeks": "星期（複數）",
+    "without": "沒有；不帶",
+    "word": "字",
+    "words": "話；字",
+    "worst": "最糟的；最可怕的",
+    "year": "年",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"courage\" mean?",
+     "options": [
+      "耐心",
+      "禮貌",
+      "好奇心",
+      "勇氣"
+     ],
+     "answer": 3,
+     "explain": "courage 是「勇氣」。Claire 有很多答案，卻 could not find the courage to say them（沒有勇氣說出口）。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"majority\" mean?",
+     "options": [
+      "少數人",
+      "大多數",
+      "政府",
+      "選舉"
+     ],
+     "answer": 1,
+     "explain": "majority 是「大多數」。老師問政府是否應該永遠照 the majority（大多數人）想要的去做。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "ignite",
+      "injure",
+      "ignore",
+      "inform"
+     ],
+     "answer": 2,
+     "explain": "ignore 是「忽視、不理會」。ignite 是「點燃」，injure 是「使受傷」，inform 是「通知」。",
+     "speak": "ignore"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Claire had been in Ohio ____ three weeks.",
+     "options": [
+      "since",
+      "during",
+      "for",
+      "ago"
+     ],
+     "answer": 2,
+     "explain": "後面接一段時間（three weeks），搭配完成式要用 for。since 後面要接時間點，例如 since September。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Claire say so little at school?",
+     "options": [
+      "The words would not come out when she tried to speak.",
+      "Her English was poor.",
+      "She did not like her classmates.",
+      "Her teacher told her to be quiet."
+     ],
+     "answer": 0,
+     "explain": "文中說 It was not because her English was poor，問題是她想說話時，字 refused to come out（說不出口）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Rachel put in Claire's hand?",
+     "options": [
+      "Her essay about voting",
+      "A yellow flyer",
+      "A reading test",
+      "A notebook full of notes"
+     ],
+     "answer": 1,
+     "explain": "Rachel pulled a yellow flyer from her notebook and put it in Claire's hand. 她給的是一張黃色傳單。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Rachel want Claire on the debate team?",
+     "options": [
+      "Claire was the loudest student in class.",
+      "Claire's essay showed that she was a strong thinker.",
+      "Mr. Bell asked Rachel to help Claire.",
+      "Claire had won a debate in Taiwan."
+     ],
+     "answer": 1,
+     "explain": "Rachel 讀了 Claire 的作文，說那是今年最好的論述，又說 Thinking is the hard part, and you're already good at that。她看重的是 Claire 的思考能力。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Twenty-eight faces turned toward her, and her heart started to race.\" What does \"race\" mean here?",
+     "options": [
+      "Run in a competition",
+      "Stop for a moment",
+      "Feel calm",
+      "Beat very fast"
+     ],
+     "answer": 3,
+     "explain": "全班盯著她看，她很緊張，所以心臟「狂跳」。race 在這裡不是「賽跑」，而是跳得很快。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "A shy exchange student who writes well but cannot speak up is invited to join the debate team.",
+      "Claire wins her first debate tournament in March.",
+      "Claire learns how to open her locker at her new school.",
+      "Rachel and Claire argue about voting in history class."
+     ],
+     "answer": 0,
+     "explain": "這課介紹 Claire：閱讀和寫作很強，卻不敢說話。Rachel 邀她加入辯論社，最後她還是走到了 214 教室門口。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Claim, Reason, Evidence",
+   "zhTitle": "主張、理由、證據",
+   "words": [
+    {
+     "en": "position",
+     "pos": "n.",
+     "ipa": "/pəˈzɪʃən/",
+     "zh": "立場",
+     "exEn": "What is your position on school uniforms?",
+     "exZh": "你對學校制服的立場是什麼？"
+    },
+    {
+     "en": "claim",
+     "pos": "n.",
+     "ipa": "/kleɪm/",
+     "zh": "主張；說法",
+     "exEn": "His claim sounded interesting, but he had no proof.",
+     "exZh": "他的說法聽起來很有趣，但他拿不出證明。"
+    },
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ipa": "/ˈevɪdəns/",
+     "zh": "證據",
+     "exEn": "Do you have any evidence for that?",
+     "exZh": "你有任何證據可以證明嗎？"
+    },
+    {
+     "en": "rebuttal",
+     "pos": "n.",
+     "ipa": "/rɪˈbʌtl/",
+     "zh": "反駁",
+     "exEn": "Her rebuttal showed that the other team's numbers were wrong.",
+     "exZh": "她的反駁指出對方的數字是錯的。"
+    },
+    {
+     "en": "limit",
+     "pos": "n.",
+     "ipa": "/ˈlɪmɪt/",
+     "zh": "限制；上限",
+     "exEn": "There is a thirty-minute time limit for the test.",
+     "exZh": "這個測驗有三十分鐘的時間限制。"
+    },
+    {
+     "en": "distract",
+     "pos": "v.",
+     "ipa": "/dɪˈstrækt/",
+     "zh": "使分心",
+     "exEn": "Loud music distracts me when I study.",
+     "exZh": "讀書時，大聲的音樂會讓我分心。"
+    },
+    {
+     "en": "emergency",
+     "pos": "n.",
+     "ipa": "/ɪˈmɝːdʒənsi/",
+     "zh": "緊急狀況",
+     "exEn": "Call this number in an emergency.",
+     "exZh": "遇到緊急狀況時，請打這支電話。"
+    },
+    {
+     "en": "reasonable",
+     "pos": "adj.",
+     "ipa": "/ˈriːzənəbəl/",
+     "zh": "合理的；有道理的",
+     "exEn": "Ten dollars is a reasonable price for this book.",
+     "exZh": "這本書賣十美元算是合理的價格。"
+    },
+    {
+     "en": "partner",
+     "pos": "n.",
+     "ipa": "/ˈpɑːrtnɚ/",
+     "zh": "搭檔；夥伴",
+     "exEn": "Please choose a partner for the science project.",
+     "exZh": "請為科學專題找一位搭檔。"
+    },
+    {
+     "en": "relieved",
+     "pos": "adj.",
+     "ipa": "/rɪˈliːvd/",
+     "zh": "鬆了一口氣的",
+     "exEn": "I was relieved when I found my keys.",
+     "exZh": "找到鑰匙的時候，我鬆了一口氣。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mr. Okafor, who turned out to be the debate coach, clapped his hands.",
+     "zh": "原來 Okafor 老師就是辯論社的指導老師，他拍了拍手。",
+     "breakdown": [
+      [
+       "who turned out to be ...",
+       "結果原來是……（補充說明的關係子句）"
+      ],
+      [
+       "the debate coach",
+       "辯論社指導老師"
+      ],
+      [
+       "clapped his hands",
+       "拍手"
+      ]
+     ]
+    },
+    {
+     "en": "Your job is to make the strongest case for your side.",
+     "zh": "你們的工作，就是替自己這一方提出最有力的論述。",
+     "breakdown": [
+      [
+       "Your job is to ...",
+       "你的工作是……"
+      ],
+      [
+       "make the strongest case",
+       "提出最有力的論述"
+      ],
+      [
+       "for your side",
+       "替你這一方"
+      ]
+     ]
+    },
+    {
+     "en": "Claire was surprised that both sides sounded so reasonable.",
+     "zh": "Claire 很驚訝，兩邊聽起來都那麼有道理。",
+     "breakdown": [
+      [
+       "be surprised that ...",
+       "對……感到驚訝"
+      ],
+      [
+       "both sides",
+       "雙方"
+      ],
+      [
+       "sounded so reasonable",
+       "聽起來那麼有道理"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Room 214 was louder than Claire had imagined. About fifteen students were moving desks and arguing about whether a hot dog is a sandwich. Mr. Okafor, who turned out to be the debate coach, clapped his hands. \"We have a new face today. Welcome, Claire.\" Claire gave a tiny wave and sat in the corner, which was exactly where she wanted to be.",
+     "zh": "214 教室比 Claire 想像的吵多了。大約十五個學生正在搬桌子，還在爭論熱狗到底算不算三明治。原來 Okafor 老師就是辯論社的指導老師，他拍了拍手。「今天我們有一張新面孔。歡迎你，Claire。」Claire 輕輕揮了一下手，坐到角落——那正是她想待的位置。"
+    },
+    {
+     "en": "\"Let's review the basics for our new members,\" Mr. Okafor said, and he wrote five words on the board: POSITION, CLAIM, REASON, EVIDENCE, REBUTTAL. \"In a debate, each team gets a position. One side argues for the topic, and the other side argues against it. You don't get to choose. Your job is to make the strongest case for your side.\" A claim, he explained, is what you want people to believe. A reason explains why, and evidence proves it with facts, numbers, examples, or expert opinions. \"A rebuttal is your answer to the other team. You show where their argument is weak. And remember, every speech has a time limit. When your time is up, you stop, even in the middle of a sentence.\"",
+     "zh": "「我們先幫新社員複習一下基本概念。」Okafor 老師說著，在黑板上寫了五個字：立場（POSITION）、主張（CLAIM）、理由（REASON）、證據（EVIDENCE）、反駁（REBUTTAL）。「辯論時，每一隊會分到一個立場。一方支持辯題，另一方反對。你們不能自己選。你們的工作，就是替自己這一方提出最有力的論述。」他解釋，主張是你希望別人相信的事；理由說明為什麼；證據則用事實、數字、例子或專家意見來證明它。「反駁就是你對另一隊的回應，你要指出他們的論點哪裡站不住腳。還有，記住：每一段發言都有時間限制。時間一到就停，就算話講到一半也一樣。」"
+    },
+    {
+     "en": "For practice, he gave them a topic: Schools should ban phones in class. Rachel listed points for the ban on the board. Phones distract students, they make cheating easier, and students talk to each other more without screens. Then she listed points against it. Phones can be useful learning tools, parents may need to contact their children in an emergency, and teenagers need to learn self-control, not just follow rules. Claire was surprised that both sides sounded so reasonable.",
+     "zh": "練習時，他給了一個辯題：學校應該禁止上課使用手機。Rachel 在黑板上列出支持禁令的論點：手機會讓學生分心、讓作弊變得更容易，而且沒有螢幕的時候，學生彼此交談得更多。接著她列出反對的論點：手機可以是有用的學習工具；遇到緊急狀況時，家長可能需要聯絡孩子；青少年需要學會自制，而不只是遵守規定。Claire 很驚訝，兩邊聽起來都那麼有道理。"
+    },
+    {
+     "en": "\"Now, partners,\" Mr. Okafor said. \"Claire, you'll work with Victor.\" A boy with messy hair and a basketball jersey spun around in his chair. \"Hey, partner!\" he said with a huge grin. \"I'm amazing at talking. I once talked my little brother into eating broccoli.\" Rachel leaned over to Claire. \"He's a junior,\" she whispered. \"He has also never finished reading a single article.\"",
+     "zh": "「好，現在分搭檔，」Okafor 老師說，「Claire，你跟 Victor 一組。」一個頭髮亂糟糟、穿著籃球衣的男生在椅子上轉了一圈。「嘿，搭檔！」他咧嘴大笑，「我超會講話的。我曾經說服我弟弟吃綠花椰菜。」Rachel 湊到 Claire 旁邊。「他是十一年級，」她小聲說，「而且他從來沒有把一篇文章讀完過。」"
+    },
+    {
+     "en": "Victor leaned back. \"Here's my plan. You do the reading, and I do the talking.\" Claire felt a little relieved. Maybe she really wouldn't have to speak. But then Mr. Okafor looked at his list. \"Next Friday, we'll have a practice round in front of the whole team. Claire and Victor will argue for the phone ban.\" He smiled at her. \"Claire, you'll give the opening speech.\"",
+     "zh": "Victor 往椅背一靠。「我的計畫是這樣：你負責讀資料，我負責講。」Claire 有點鬆了一口氣。也許她真的不用開口了。可是接著 Okafor 老師看了看手上的名單。「下週五，我們要在全社面前進行一場練習賽。Claire 和 Victor 是支持禁用手機的一方。」他對她笑了笑。「Claire，開場申論由你來講。」"
+    }
+   ],
+   "gloss": {
+    "against": "反對",
+    "amazing": "超棒的",
+    "answer": "答案；回答",
+    "argue": "爭論",
+    "argues": "主張；爭論",
+    "arguing": "爭論",
+    "argument": "爭執；論點",
+    "around": "在…周圍；到處",
+    "article": "文章",
+    "back": "後面",
+    "ban": "禁止；禁令",
+    "basics": "基本概念",
+    "basketball": "籃球",
+    "believe": "相信",
+    "board": "黑板",
+    "both": "兩個都",
+    "boy": "男孩",
+    "broccoli": "花椰菜",
+    "brother": "兄弟；弟弟",
+    "case": "論述；理由（make a case 提出論述）",
+    "chair": "椅子",
+    "cheating": "作弊",
+    "children": "孩子們",
+    "choose": "選擇",
+    "claim": "主張",
+    "clapped": "鼓掌（過去式）",
+    "class": "班級",
+    "coach": "（社團的）指導老師；教練",
+    "contact": "聯絡",
+    "control": "控制（self-control 自制力）",
+    "corner": "角落",
+    "debate": "辯論",
+    "desks": "書桌",
+    "distract": "使分心",
+    "dog": "狗",
+    "each": "每一個",
+    "easier": "更容易的",
+    "eating": "吃",
+    "emergency": "緊急狀況",
+    "even": "甚至；連",
+    "every": "每一個",
+    "evidence": "證據",
+    "exactly": "完全地；正好",
+    "examples": "例子（複數）",
+    "expert": "專家",
+    "explained": "解釋",
+    "explains": "解釋",
+    "face": "面孔；臉",
+    "facts": "事實（複數）",
+    "felt": "覺得（feel 的過去式）",
+    "fifteen": "十五",
+    "finished": "完成了",
+    "five": "五",
+    "follow": "跟著",
+    "friday": "星期五",
+    "front": "前面",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "gets": "得到",
+    "give": "給",
+    "grin": "咧嘴笑",
+    "hair": "頭髮",
+    "hands": "手（複數）",
+    "has": "有",
+    "have": "有",
+    "here": "這裡",
+    "hey": "嘿",
+    "hot": "熱的（hot dog 熱狗）",
+    "huge": "巨大的",
+    "imagined": "想像",
+    "jersey": "球衣",
+    "job": "工作",
+    "junior": "（高中）三年級生",
+    "leaned": "靠過去",
+    "learn": "學習",
+    "learning": "正在學",
+    "limit": "限制；上限",
+    "list": "名單",
+    "listed": "列出（過去式）",
+    "little": "一點；小的",
+    "looked": "看了",
+    "louder": "更大聲",
+    "make": "做；製作",
+    "maybe": "也許",
+    "members": "成員；社員",
+    "messy": "亂糟糟的",
+    "middle": "中間",
+    "more": "更多",
+    "moving": "在動",
+    "mr": "先生（稱呼）",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "now": "現在",
+    "numbers": "數字",
+    "once": "曾經；一次",
+    "one": "一；一個",
+    "opening": "開場的（opening speech 開場申論）",
+    "opinions": "意見（複數）",
+    "other": "其他的",
+    "parents": "父母",
+    "partner": "夥伴；搭檔",
+    "partners": "搭檔（複數）",
+    "people": "人們",
+    "phone": "手機",
+    "phones": "手機",
+    "plan": "計畫",
+    "points": "論點；重點",
+    "position": "立場",
+    "practice": "練習",
+    "proves": "證明",
+    "reading": "閱讀",
+    "really": "真的",
+    "reason": "理由",
+    "reasonable": "合理的",
+    "rebuttal": "反駁",
+    "relieved": "鬆了一口氣的",
+    "remember": "記得",
+    "review": "複習",
+    "room": "房間",
+    "round": "一場；一回合（practice round 練習賽）",
+    "rules": "規定；規則",
+    "said": "說（say 的過去式）",
+    "sandwich": "三明治",
+    "sat": "坐（sit 的過去式）",
+    "schools": "學校（複數）",
+    "screens": "螢幕",
+    "self": "自己（self-control 自制力）",
+    "sentence": "句子",
+    "should": "應該",
+    "show": "指出；顯示",
+    "side": "一方；陣營",
+    "sides": "雙方；（辯論的）方",
+    "single": "單一的；not a single 一個也沒有",
+    "smiled": "微笑",
+    "sounded": "聽起來",
+    "speak": "說話",
+    "speech": "演講；申論",
+    "spun": "旋轉（spin 的過去式）",
+    "stop": "停止；阻止",
+    "strongest": "最有力的",
+    "students": "學生們",
+    "surprised": "驚訝的",
+    "talk": "說話",
+    "talked": "講話",
+    "talking": "說話",
+    "team": "隊伍",
+    "teenagers": "青少年（複數）",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "today": "今天",
+    "tools": "工具",
+    "topic": "題目",
+    "turned": "轉；變成",
+    "useful": "有用的",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "wave": "揮手",
+    "we'll": "我們會（we will）",
+    "weak": "弱的",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "whether": "是否",
+    "whispered": "小聲說",
+    "whole": "整個",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "words": "話；字",
+    "work": "工作；作品",
+    "wouldn't": "不會（would not）",
+    "wrote": "寫（write 的過去式）",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"evidence\" mean?",
+     "options": [
+      "意見",
+      "題目",
+      "證據",
+      "規則"
+     ],
+     "answer": 2,
+     "explain": "evidence 是「證據」。Okafor 老師說，證據要用事實、數字、例子或專家意見來證明你的主張。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"distract\" mean?",
+     "options": [
+      "使分心",
+      "使安心",
+      "使驚訝",
+      "使生氣"
+     ],
+     "answer": 0,
+     "explain": "distract 是「使分心」。Phones distract students = 手機讓學生分心。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "clean",
+      "claim",
+      "climb",
+      "calm"
+     ],
+     "answer": 1,
+     "explain": "claim 是「主張」。clean 是「乾淨的」，climb 是「爬」，calm 是「冷靜的」。",
+     "speak": "claim"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mr. Okafor, ____ turned out to be the debate coach, clapped his hands.",
+     "options": [
+      "which",
+      "who",
+      "what",
+      "whose"
+     ],
+     "answer": 1,
+     "explain": "先行詞 Mr. Okafor 是人，後面缺主詞，所以用關係代名詞 who。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which point was on Rachel's list AGAINST the phone ban?",
+     "options": [
+      "Phones make cheating easier.",
+      "Phones distract students.",
+      "Students talk to each other more without screens.",
+      "Parents may need to contact their children in an emergency."
+     ],
+     "answer": 3,
+     "explain": "反對禁令的論點有：手機是學習工具、緊急時家長要聯絡孩子、青少年要學自制。其他三個是支持禁令的論點。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Mr. Okafor, what does a rebuttal do?",
+     "options": [
+      "It shows where the other team's argument is weak.",
+      "It tells the judge which side you want.",
+      "It lists the facts you found online.",
+      "It ends the debate when time is up."
+     ],
+     "answer": 0,
+     "explain": "老師說 A rebuttal is your answer to the other team. You show where their argument is weak."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Claire feel relieved when Victor explained his plan?",
+     "options": [
+      "She thought she might not have to speak.",
+      "She liked Victor's broccoli story.",
+      "She wanted to be the team captain.",
+      "She knew Victor always prepared well."
+     ],
+     "answer": 0,
+     "explain": "Victor 說「你讀、我講」，Claire 想到 Maybe she really wouldn't have to speak，所以鬆了一口氣。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"When your time is up, you stop, even in the middle of a sentence.\" What does \"your time is up\" mean?",
+     "options": [
+      "You have more time.",
+      "The clock is broken.",
+      "Your time is finished.",
+      "You should speak louder."
+     ],
+     "answer": 2,
+     "explain": "time is up 是「時間到了」。所以就算話沒講完，也要停下來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Claire and Victor win their first debate about phones.",
+      "Mr. Okafor explains why hot dogs are sandwiches.",
+      "Rachel decides to ban phones in the debate club.",
+      "Claire learns the basic parts of a debate, meets her partner, and finds out she must speak first."
+     ],
+     "answer": 3,
+     "explain": "這課 Claire 學到立場、主張、證據、反駁與時間限制，認識搭檔 Victor，最後發現開場申論要由她來講。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Twenty Seconds of Nothing",
+   "zhTitle": "空白的二十秒",
+   "words": [
+    {
+     "en": "prepare",
+     "pos": "v.",
+     "ipa": "/prɪˈper/",
+     "zh": "準備",
+     "exEn": "We need to prepare for the English test.",
+     "exZh": "我們得為英文考試做準備。"
+    },
+    {
+     "en": "relaxed",
+     "pos": "adj.",
+     "ipa": "/rɪˈlækst/",
+     "zh": "放鬆的",
+     "exEn": "She looked relaxed before the race.",
+     "exZh": "比賽前她看起來很放鬆。"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審；裁判",
+     "exEn": "The judges gave her the highest score.",
+     "exZh": "評審給了她最高分。"
+    },
+    {
+     "en": "announce",
+     "pos": "v.",
+     "ipa": "/əˈnaʊns/",
+     "zh": "宣布",
+     "exEn": "The principal announced the winners on Monday.",
+     "exZh": "校長在星期一宣布了得獎者。"
+    },
+    {
+     "en": "blank",
+     "pos": "adj.",
+     "ipa": "/blæŋk/",
+     "zh": "空白的",
+     "exEn": "Please write your name on the blank line.",
+     "exZh": "請把你的名字寫在空白線上。"
+    },
+    {
+     "en": "completely",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/",
+     "zh": "完全地",
+     "exEn": "I completely forgot about the meeting.",
+     "exZh": "我完全忘了那場會議。"
+    },
+    {
+     "en": "shake",
+     "pos": "v.",
+     "ipa": "/ʃeɪk/",
+     "zh": "發抖；搖動",
+     "exEn": "My legs were shaking before the race.",
+     "exZh": "賽跑前我的腿一直在發抖。"
+    },
+    {
+     "en": "lean",
+     "pos": "v.",
+     "ipa": "/liːn/",
+     "zh": "傾身；靠",
+     "exEn": "Don't lean on the door. It might open.",
+     "exZh": "別靠在門上，它可能會打開。"
+    },
+    {
+     "en": "opponent",
+     "pos": "n.",
+     "ipa": "/əˈpoʊnənt/",
+     "zh": "對手",
+     "exEn": "She shook hands with her opponent after the match.",
+     "exZh": "比賽結束後，她和對手握了手。"
+    },
+    {
+     "en": "quit",
+     "pos": "v.",
+     "ipa": "/kwɪt/",
+     "zh": "放棄；退出",
+     "exEn": "He almost quit the team, but his coach helped him.",
+     "exZh": "他差點退出球隊，但教練幫了他。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Claire's hands were shaking so badly that two cards fell on the floor.",
+     "zh": "Claire 的手抖得好厲害，有兩張卡片掉到了地上。",
+     "breakdown": [
+      [
+       "were shaking",
+       "正在發抖"
+      ],
+      [
+       "so badly that ...",
+       "如此厲害，以致於……"
+      ],
+      [
+       "fell on the floor",
+       "掉到地上"
+      ]
+     ]
+    },
+    {
+     "en": "Their arguments were clearer, and their evidence was much stronger.",
+     "zh": "她們的論點更清楚，證據也有力得多。",
+     "breakdown": [
+      [
+       "clearer",
+       "更清楚（clear 的比較級）"
+      ],
+      [
+       "much stronger",
+       "強得多（much 加強比較級）"
+      ]
+     ]
+    },
+    {
+     "en": "Are you going to quit, or are you coming back?",
+     "zh": "你要放棄，還是要回來？",
+     "breakdown": [
+      [
+       "be going to quit",
+       "打算放棄"
+      ],
+      [
+       "or",
+       "還是"
+      ],
+      [
+       "be coming back",
+       "要回來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Claire spent the whole week preparing. She read six articles, wrote her speech three times, and copied it onto small note cards. She even timed herself in her bedroom: three minutes and fifty seconds, just under the four-minute limit. Victor, on the other hand, spent the week practicing jokes. \"Judges like it when you're relaxed,\" he said. \"Trust me.\"",
+     "zh": "Claire 花了一整個星期準備。她讀了六篇文章，把講稿寫了三遍，再抄到小小的提詞卡上。她甚至在房間裡幫自己計時：三分五十秒，剛好在四分鐘的限制內。另一方面，Victor 這一週都在練笑話。「評審喜歡看到你很放鬆的樣子，」他說，「相信我。」"
+    },
+    {
+     "en": "On Friday, the room was full. Rachel and another senior were on the other side, arguing against the ban. Mr. Okafor sat at a desk with a timer and acted as the judge. \"Opening speech for the ban,\" he announced. \"Four minutes. Begin.\" Claire stood up and looked at her first card. It said, \"Good afternoon. Today we will argue that...\" She had practiced that line twenty times. But when she opened her mouth, nothing came out. Her mind was completely blank.",
+     "zh": "星期五，教室裡坐滿了人。Rachel 和另一位十二年級生是另一方，反對禁令。Okafor 老師坐在一張擺著計時器的桌子前，擔任評審。「支持禁令方，開場申論，」他宣布，「四分鐘。開始。」Claire 站起來，看著第一張卡片，上面寫著：「午安。今天我們要主張……」這句話她已經練了二十遍。可是她一張開嘴，什麼都說不出來。她的腦袋一片空白。"
+    },
+    {
+     "en": "Five seconds passed. Then ten. Then twenty. Claire's hands were shaking so badly that two cards fell on the floor. Finally, she picked them up and began to read, so quickly and quietly that people in the back had to lean forward to hear. When she sat down, the timer showed only one minute and forty seconds. She had not even reached her best evidence.",
+     "zh": "五秒過去了。然後十秒。然後二十秒。Claire 的手抖得好厲害，有兩張卡片掉到了地上。最後，她撿起卡片開始唸，唸得又快又小聲，坐在後面的人得把身體往前傾才聽得到。她坐下時，計時器上只顯示一分四十秒。她甚至還沒講到她最有力的證據。"
+    },
+    {
+     "en": "Victor jumped up for the rebuttal. He was loud and funny. \"My opponents say phones are learning tools,\" he said. \"Sure. I've learned a lot from my phone, like how to beat level ninety of a puzzle game during math class.\" Everyone laughed. But when Rachel asked him for evidence that phones hurt grades, he just shrugged and said, \"Everyone knows that.\" Rachel's team won easily. Their arguments were clearer, and their evidence was much stronger.",
+     "zh": "Victor 跳起來進行反駁。他講話又大聲又好笑。「對方說手機是學習工具，」他說，「沒錯，我從手機學到很多，像是怎麼在數學課上破解益智遊戲的第九十關。」大家都笑了。可是當 Rachel 要他拿出「手機會害成績變差」的證據時，他只聳聳肩說：「大家都知道啊。」Rachel 那隊輕鬆獲勝。她們的論點更清楚，證據也有力得多。"
+    },
+    {
+     "en": "Afterward, Claire hid in the library behind a tall shelf of encyclopedias. Rachel found her there twenty minutes later and sat down next to her. \"Can I tell you a secret? At my first debate, my hands shook so much that I dropped all my cards, too. Then I called my opponent by the wrong name. Twice.\" Claire almost smiled. \"What did you do?\" \"I started practicing speaking, not just writing. Out loud, every single day, to anyone who would listen. Even my cat.\" Rachel stood up. \"The next topic comes out on Monday. Are you going to quit, or are you coming back?\" Claire looked at the cards in her hand for a long time.",
+     "zh": "結束後，Claire 躲進圖書館，藏在一排高高的百科全書書架後面。二十分鐘後，Rachel 找到她，在她旁邊坐下。「我可以跟你說個祕密嗎？我第一次辯論的時候，手抖到把所有卡片都弄掉了。後來我還叫錯對手的名字，叫錯兩次。」Claire 差點笑出來。「那你怎麼辦？」「我開始練習『說』，而不只是『寫』。大聲說出來，每天都練，對任何願意聽的人說。連我的貓都算。」Rachel 站了起來。「下一個辯題星期一公布。你要放棄，還是要回來？」Claire 盯著手上的卡片看了好久。"
+    }
+   ],
+   "gloss": {
+    "acted": "擔任；扮演",
+    "afternoon": "下午",
+    "afterward": "之後",
+    "against": "反對",
+    "all": "全部",
+    "almost": "幾乎",
+    "announced": "宣布（過去式）",
+    "another": "另一個",
+    "anyone": "任何人",
+    "argue": "爭論",
+    "arguing": "爭論",
+    "arguments": "論點（複數）",
+    "articles": "文章（複數）",
+    "asked": "問；請求",
+    "back": "回來；往後",
+    "badly": "嚴重地；厲害地",
+    "ban": "禁止；禁令",
+    "beat": "破（關）；打敗",
+    "bedroom": "臥室",
+    "began": "開始（begin 的過去式）",
+    "begin": "開始",
+    "behind": "在…後面",
+    "best": "最好的",
+    "blank": "空白的",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "card": "卡片",
+    "cards": "卡片（note cards 提詞卡）",
+    "cat": "貓",
+    "class": "班級",
+    "clearer": "更清楚的",
+    "comes": "來（come out 公布）",
+    "coming": "來；快到了",
+    "completely": "完全地",
+    "copied": "複製（過去式）",
+    "day": "天",
+    "debate": "辯論",
+    "desk": "書桌",
+    "down": "向下",
+    "dropped": "掉落（過去式）",
+    "during": "在…期間",
+    "easily": "容易地",
+    "encyclopedias": "百科全書（複數）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "evidence": "證據",
+    "fell": "跌倒（過去式）",
+    "fifty": "五十",
+    "finally": "最後",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "forty": "四十",
+    "forward": "向前",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friday": "星期五",
+    "full": "滿的",
+    "funny": "好笑的",
+    "game": "比賽；一盤棋；遊戲",
+    "going": "去；進行",
+    "good": "好的",
+    "grades": "成績",
+    "hand": "手（on the other hand 另一方面）",
+    "hands": "手（複數）",
+    "hear": "聽到",
+    "herself": "她自己",
+    "hid": "躲（hide 的過去式）",
+    "hurt": "傷害；使變差",
+    "jokes": "笑話",
+    "judge": "評審；評判",
+    "judges": "評審",
+    "jumped": "跳了一下",
+    "knows": "知道",
+    "later": "之後",
+    "laughed": "笑了",
+    "lean": "傾身；靠",
+    "learned": "學會了",
+    "learning": "正在學",
+    "level": "關卡；等級",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "limit": "限制；上限",
+    "line": "一句話；一行",
+    "listen": "聽",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lot": "很多（a lot of）",
+    "loud": "大聲的",
+    "math": "數學",
+    "mind": "腦袋；心思",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "much": "很多",
+    "name": "名字",
+    "next": "旁邊；下一個",
+    "ninety": "九十",
+    "note": "筆記（note cards 提詞卡）",
+    "nothing": "沒有東西",
+    "one": "一；一個",
+    "only": "只有",
+    "onto": "到…上面",
+    "opened": "打開了",
+    "opening": "開場的（opening speech 開場申論）",
+    "opponent": "對手",
+    "opponents": "對手",
+    "other": "其他的",
+    "passed": "（時間）過去",
+    "people": "人們",
+    "phone": "手機",
+    "phones": "手機",
+    "picked": "撿起（pick up）",
+    "practiced": "練習了",
+    "practicing": "練習",
+    "preparing": "準備",
+    "puzzle": "謎題",
+    "quickly": "很快地",
+    "quietly": "小聲地",
+    "quit": "放棄；退出",
+    "reached": "講到；到達",
+    "read": "讀",
+    "rebuttal": "反駁",
+    "relaxed": "放鬆的",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "say": "說",
+    "seconds": "秒",
+    "secret": "祕密",
+    "senior": "（高中）四年級生",
+    "shaking": "發抖",
+    "shelf": "架子",
+    "shook": "搖（shake 的過去式）",
+    "showed": "顯示",
+    "shrugged": "聳肩（過去式）",
+    "side": "一方；陣營",
+    "single": "單一的；not a single 一個也沒有",
+    "six": "六",
+    "small": "小的",
+    "smiled": "微笑",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "speech": "演講；申論",
+    "spent": "花（時間）",
+    "started": "開始",
+    "stood": "站（stand 的過去式）",
+    "stronger": "更強的；更牢固的",
+    "sure": "當然好",
+    "tall": "高的",
+    "team": "隊伍",
+    "tell": "說；告訴",
+    "ten": "十",
+    "three": "三",
+    "time": "時間；次",
+    "timed": "計時",
+    "timer": "計時器",
+    "times": "次",
+    "today": "今天",
+    "tools": "工具",
+    "topic": "題目",
+    "trust": "信任",
+    "twenty": "二十",
+    "twice": "兩次",
+    "two": "二",
+    "under": "在…下面",
+    "week": "星期",
+    "whole": "整個",
+    "will": "將會",
+    "won": "贏了（win 的過去式）",
+    "writing": "寫",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"blank\" mean?",
+     "options": [
+      "緊張的",
+      "空白的",
+      "安靜的",
+      "清楚的"
+     ],
+     "answer": 1,
+     "explain": "blank 是「空白的」。Her mind was completely blank = 她的腦袋一片空白。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"opponent\" mean?",
+     "options": [
+      "搭檔",
+      "評審",
+      "觀眾",
+      "對手"
+     ],
+     "answer": 3,
+     "explain": "opponent 是「對手」，也就是辯論中另一方的人。搭檔是 partner，評審是 judge。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "judge",
+      "juggle",
+      "jungle",
+      "nudge"
+     ],
+     "answer": 0,
+     "explain": "judge 是「評審」。juggle 是「拋接雜耍」，jungle 是「叢林」，nudge 是「輕推」。",
+     "speak": "judge"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Claire's hands were shaking ____ badly that two cards fell on the floor.",
+     "options": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "answer": 0,
+     "explain": "so + 副詞 + that ... 表示「如此……以致於……」。such 後面要接名詞，too 和 very 不能接 that 子句。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did Claire's opening speech last?",
+     "options": [
+      "Three minutes and fifty seconds",
+      "Exactly four minutes",
+      "One minute and forty seconds",
+      "Twenty seconds"
+     ],
+     "answer": 2,
+     "explain": "When she sat down, the timer showed only one minute and forty seconds. 三分五十秒是她在家練習時的時間。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Rachel's team win easily?",
+     "options": [
+      "Victor's jokes were not funny at all.",
+      "Claire did not come to the practice round.",
+      "Mr. Okafor was on Rachel's team.",
+      "Their arguments were clearer and their evidence was stronger."
+     ],
+     "answer": 3,
+     "explain": "文中說 Their arguments were clearer, and their evidence was much stronger。Victor 的笑話其實讓大家笑了，但他拿不出證據。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Rachel tell Claire about her own first debate?",
+     "options": [
+      "To make fun of Claire's mistake",
+      "To explain why she has a cat",
+      "To ask Claire to be her partner",
+      "To show Claire that a bad start does not mean she can't improve"
+     ],
+     "answer": 3,
+     "explain": "Rachel 說自己第一次也把卡片弄掉、叫錯對手名字，後來靠每天練習進步。她是在鼓勵 Claire 不要放棄。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"I've learned a lot from my phone, like how to beat level ninety of a puzzle game.\" What does \"beat\" mean here?",
+     "options": [
+      "Hit again and again",
+      "Pass or finish",
+      "Make music with",
+      "Lose to"
+     ],
+     "answer": 1,
+     "explain": "在遊戲裡 beat a level 是「破關」，也就是過了那一關。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Victor wins the practice round with his funny jokes.",
+      "Claire finds a great book in the library.",
+      "Claire freezes during her first debate, and her team loses, but Rachel encourages her not to give up.",
+      "Rachel and Claire argue about phones in math class."
+     ],
+     "answer": 2,
+     "explain": "這課 Claire 第一次上場腦袋空白，隊伍輸了；Rachel 分享自己的經驗，問她要放棄還是回來。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Where Is That Number From?",
+   "zhTitle": "那個數字是哪裡來的？",
+   "words": [
+    {
+     "en": "elective",
+     "pos": "n.",
+     "ipa": "/ɪˈlektɪv/",
+     "zh": "選修課",
+     "exEn": "I'm taking photography as an elective this year.",
+     "exZh": "我今年選修攝影課。"
+    },
+    {
+     "en": "motivated",
+     "pos": "adj.",
+     "ipa": "/ˈmoʊtəveɪtɪd/",
+     "zh": "有動力的；積極的",
+     "exEn": "She is very motivated to learn Korean.",
+     "exZh": "她學韓文非常有動力。"
+    },
+    {
+     "en": "discover",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvɚ/",
+     "zh": "發現",
+     "exEn": "I discovered a great bookstore near my school.",
+     "exZh": "我在學校附近發現了一家很棒的書店。"
+    },
+    {
+     "en": "career",
+     "pos": "n.",
+     "ipa": "/kəˈrɪr/",
+     "zh": "職業；生涯",
+     "exEn": "He wants a career in science.",
+     "exZh": "他想從事科學相關的工作。"
+    },
+    {
+     "en": "core",
+     "pos": "adj.",
+     "ipa": "/kɔːr/",
+     "zh": "核心的；主要的",
+     "exEn": "English and math are core subjects at our school.",
+     "exZh": "英文和數學是我們學校的核心科目。"
+    },
+    {
+     "en": "appointment",
+     "pos": "n.",
+     "ipa": "/əˈpɔɪntmənt/",
+     "zh": "預約；約診",
+     "exEn": "I have a doctor's appointment at four.",
+     "exZh": "我四點跟醫生有約診。"
+    },
+    {
+     "en": "improvise",
+     "pos": "v.",
+     "ipa": "/ˈɪmprəvaɪz/",
+     "zh": "臨場發揮；即興表演",
+     "exEn": "She forgot her notes, so she had to improvise.",
+     "exZh": "她忘了帶筆記，只好臨場發揮。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskedʒuːl/",
+     "zh": "課表；時間表",
+     "exEn": "My schedule is very full this week.",
+     "exZh": "我這週的行程排得很滿。"
+    },
+    {
+     "en": "confidently",
+     "pos": "adv.",
+     "ipa": "/ˈkɑːnfədəntli/",
+     "zh": "自信地",
+     "exEn": "He walked confidently onto the stage.",
+     "exZh": "他自信地走上舞台。"
+    },
+    {
+     "en": "frown",
+     "pos": "v.",
+     "ipa": "/fraʊn/",
+     "zh": "皺眉",
+     "exEn": "My mom frowned when she saw my messy room.",
+     "exZh": "我媽看到我亂七八糟的房間時皺起了眉頭。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Students who can choose classes they enjoy, such as coding, cooking, or filmmaking, are often more motivated.",
+     "zh": "能選自己喜歡的課——像是寫程式、烹飪或拍電影——的學生，往往更有學習動力。",
+     "breakdown": [
+      [
+       "Students who can choose ...",
+       "能選擇……的學生（關係子句）"
+      ],
+      [
+       "classes they enjoy",
+       "他們喜歡的課"
+      ],
+      [
+       "such as ...",
+       "像是……"
+      ],
+      [
+       "are often more motivated",
+       "往往更有動力"
+      ]
+     ]
+    },
+    {
+     "en": "It was the loudest she had spoken since she arrived in America.",
+     "zh": "這是她來美國以後講話最大聲的一次。",
+     "breakdown": [
+      [
+       "the loudest",
+       "最大聲（最高級）"
+      ],
+      [
+       "she had spoken",
+       "她曾說過話（過去完成式）"
+      ],
+      [
+       "since she arrived",
+       "自從她抵達"
+      ]
+     ]
+    },
+    {
+     "en": "The words hurt more than Claire expected.",
+     "zh": "這些話比 Claire 預想的更傷人。",
+     "breakdown": [
+      [
+       "The words hurt",
+       "這些話很傷人"
+      ],
+      [
+       "more than ... expected",
+       "比……預想的更"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Claire came back. On Monday, Mr. Okafor announced the new topic: Students should have more elective classes. Claire and Victor were on the \"for\" side again, and in two weeks they would face a team from Lakeview High at a practice tournament. This time, Claire had a plan. Every morning, she read her speech out loud to the bathroom mirror. Every evening, she explained one argument to Brooke, who usually said \"Slower\" or \"Louder\" while she ate her cereal.",
+     "zh": "Claire 回來了。星期一，Okafor 老師公布了新辯題：學生應該有更多選修課。Claire 和 Victor 又是支持方，兩週後要在一場練習賽中對上湖景高中（Lakeview High）的隊伍。這一次，Claire 有計畫了。每天早上，她對著浴室的鏡子大聲唸講稿。每天晚上，她向 Brooke 解釋一個論點，而 Brooke 通常一邊吃麥片，一邊說「慢一點」或「大聲一點」。"
+    },
+    {
+     "en": "The arguments for more electives were interesting. Students who can choose classes they enjoy, such as coding, cooking, or filmmaking, are often more motivated. Electives can also help students discover possible careers. However, the other side had good points, too. If students take more electives, they may have less time for core subjects like math and science. Also, schools need more teachers and more money to offer extra classes. Claire wrote all of this down carefully. She wanted to be ready for every question.",
+     "zh": "支持多開選修課的論點很有意思。能選自己喜歡的課——像是寫程式、烹飪或拍電影——的學生，往往更有學習動力。選修課也能幫學生發現未來可能的職業。不過，另一方也有不錯的論點。如果學生修更多選修課，花在數學、自然這些核心科目的時間就可能變少。而且，學校需要更多老師和經費，才能多開課。Claire 把這些都仔細寫下來。她想把每一個可能的問題都準備好。"
+    },
+    {
+     "en": "Victor, however, kept missing practice. On Tuesday, he said he had a dentist appointment. On Thursday, he said he forgot. When Claire gave him a folder of evidence, he put it in his backpack without opening it. \"Relax,\" he said. \"I'll improvise. That's my superpower.\"",
+     "zh": "然而，Victor 一直缺席練習。星期二，他說要去看牙醫。星期四，他說他忘了。Claire 給他一個裝滿證據資料的資料夾，他連打開都沒打開就塞進背包。「放輕鬆，」他說，「我會臨場發揮。那是我的超能力。」"
+    },
+    {
+     "en": "At the practice tournament, Claire's opening speech was much better than her first one. Her voice shook a little, but she finished on time. Then Victor stood up for the rebuttal. \"Studies show that ninety percent of students hate their schedules,\" he said confidently. A girl from Lakeview raised her hand. \"Where is that number from?\" Victor opened his mouth, closed it, and finally said, \"The internet.\" A few people laughed, but this time they weren't laughing with him. The judge frowned and wrote something down. They lost the round.",
+     "zh": "練習賽上，Claire 的開場申論比第一次好多了。她的聲音有點抖，但她準時講完了。接著 Victor 站起來反駁。「研究顯示，百分之九十的學生討厭自己的課表。」他自信滿滿地說。一個湖景高中的女生舉起手。「這個數字是從哪裡來的？」Victor 張開嘴，又閉上，最後說：「網路上。」有幾個人笑了，但這一次，他們不是跟著他一起笑。評審皺起眉頭，寫下了一些東西。他們輸了這一場。"
+    },
+    {
+     "en": "In the parking lot, Claire couldn't hold it in anymore. \"You can't just make things up!\" she said. It was the loudest she had spoken since she arrived in America. Victor stared at her. \"Wow. So now you can talk?\" he said. \"At least I say something up there. You just read your cards like a robot.\" The words hurt more than Claire expected. Before she could answer, Victor threw his bag over his shoulder. \"Maybe you should find a new partner,\" he said, and walked away. The regional tournament was only three weeks away.",
+     "zh": "在停車場，Claire 再也忍不住了。「你不能隨便亂編東西！」她說。這是她來美國以後講話最大聲的一次。Victor 瞪著她。「哇，所以你現在會講話了？」他說，「至少我上台還有說話。你只會像機器人一樣唸卡片。」這些話比 Claire 預想的更傷人。她還來不及回答，Victor 就把包包甩上肩膀。「也許你該找個新搭檔。」他說完就走了。地區賽只剩三個星期了。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "america": "美國",
+    "announced": "宣布（過去式）",
+    "answer": "答案；回答",
+    "anymore": "不再",
+    "appointment": "約診；預約",
+    "argument": "論點；論述",
+    "arguments": "論點（複數）",
+    "arrived": "抵達",
+    "ate": "吃（eat 的過去式）",
+    "away": "離開；遠離",
+    "back": "回來",
+    "backpack": "背包",
+    "bag": "書包；袋子",
+    "bathroom": "浴室",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "came": "來（過去式）",
+    "cards": "卡片（提詞卡）",
+    "careers": "職業（複數）",
+    "carefully": "小心地",
+    "cereal": "麥片",
+    "choose": "選擇",
+    "classes": "課（複數）",
+    "closed": "閉上；關上",
+    "coding": "寫程式",
+    "confidently": "自信地",
+    "cooking": "烹飪",
+    "core": "核心的",
+    "couldn't": "不能（could not）",
+    "dentist": "牙醫",
+    "discover": "發現",
+    "down": "向下",
+    "elective": "選修的；選修課",
+    "electives": "選修課（複數）",
+    "enjoy": "喜歡；享受",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "evidence": "證據",
+    "expected": "預期；料想",
+    "explained": "解釋",
+    "extra": "額外的",
+    "face": "面對；對上",
+    "few": "一些；少數",
+    "filmmaking": "拍電影；電影製作",
+    "finally": "最後",
+    "find": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "folder": "資料夾",
+    "forgot": "忘記了（forget 的過去式）",
+    "frowned": "皺眉",
+    "gave": "給（過去式）",
+    "girl": "女孩",
+    "good": "好的",
+    "hand": "手",
+    "hate": "討厭",
+    "have": "有",
+    "help": "幫忙",
+    "high": "高的（high school 高中）",
+    "hold": "忍住（hold it in 忍住情緒）",
+    "however": "然而；不過",
+    "hurt": "傷人；使難過",
+    "if": "如果（what if 萬一）",
+    "improvise": "即興表演",
+    "interesting": "有趣的",
+    "internet": "網路",
+    "judge": "評審；評判",
+    "kept": "一直（keep 的過去式；kept missing 一直缺席）",
+    "laughed": "笑了",
+    "laughing": "在笑",
+    "least": "至少（at least）",
+    "less": "更少的",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "lost": "輸了（lose 的過去式）",
+    "lot": "場地（parking lot 停車場）",
+    "loud": "大聲的",
+    "louder": "更大聲",
+    "loudest": "最大聲的",
+    "make": "做（make things up 編造）",
+    "math": "數學",
+    "maybe": "也許",
+    "mirror": "鏡子",
+    "missing": "錯過；缺席（miss 的 -ing 形）",
+    "monday": "星期一",
+    "money": "錢",
+    "more": "更多",
+    "morning": "早上",
+    "motivated": "有動力的",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "much": "很多",
+    "need": "需要",
+    "new": "新的",
+    "ninety": "九十",
+    "now": "現在",
+    "number": "數字",
+    "offer": "提議；提供",
+    "often": "常常",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "opening": "開場的（opening speech 開場申論）",
+    "other": "其他的",
+    "parking": "停車（parking lot 停車場）",
+    "partner": "夥伴；搭檔",
+    "people": "人們",
+    "percent": "百分之…",
+    "plan": "計畫",
+    "points": "論點",
+    "possible": "可能的",
+    "practice": "練習",
+    "put": "放",
+    "question": "題目；問題",
+    "raised": "舉起",
+    "read": "讀",
+    "ready": "準備好的",
+    "rebuttal": "反駁",
+    "regional": "地區的（regional tournament 地區賽）",
+    "relax": "放輕鬆",
+    "robot": "機器人",
+    "round": "一場；一回合",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "schedules": "課表；時間表（複數）",
+    "schools": "學校（複數）",
+    "science": "自然科學",
+    "shook": "搖（shake 的過去式）",
+    "should": "應該",
+    "shoulder": "肩膀",
+    "show": "顯示",
+    "side": "一方；陣營",
+    "since": "自從",
+    "slower": "更慢",
+    "something": "某個東西",
+    "speech": "演講；申論",
+    "spoken": "說話（speak 的過去分詞）",
+    "stared": "瞪著；盯著",
+    "stood": "站（stand 的過去式）",
+    "students": "學生們",
+    "studies": "研究（study 的複數）",
+    "subjects": "科目（複數）",
+    "such": "像是（such as）",
+    "superpower": "超能力",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talk": "說話",
+    "teachers": "老師們",
+    "team": "隊伍",
+    "things": "事情",
+    "three": "三",
+    "threw": "丟；傳（throw 的過去式）",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "topic": "題目",
+    "tournament": "比賽；錦標賽",
+    "tuesday": "星期二",
+    "two": "二",
+    "up": "（make up 編造）",
+    "usually": "通常",
+    "voice": "聲音",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "weeks": "星期（複數）",
+    "while": "而；當…的時候",
+    "without": "沒有；不帶",
+    "words": "話；字",
+    "wow": "哇",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"elective\" mean?",
+     "options": [
+      "選修課",
+      "必修課",
+      "課後輔導",
+      "期末考"
+     ],
+     "answer": 0,
+     "explain": "elective 是「選修課」，學生可以自己選的課。必修的核心科目叫 core subjects。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"improvise\" mean?",
+     "options": [
+      "事先準備",
+      "仔細閱讀",
+      "臨場發揮",
+      "大聲朗讀"
+     ],
+     "answer": 2,
+     "explain": "improvise 是「臨場發揮、即興」。Victor 不讀資料，說自己上台再即興講就好。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "carrier",
+      "caring",
+      "corner",
+      "career"
+     ],
+     "answer": 3,
+     "explain": "career 是「職業」，重音在後面 /kəˈrɪr/。carrier 是「運送者」，caring 是「關心人的」，corner 是「角落」。",
+     "speak": "career"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Students ____ can choose classes they enjoy are often more motivated.",
+     "options": [
+      "which",
+      "whose",
+      "what",
+      "who"
+     ],
+     "answer": 3,
+     "explain": "先行詞 Students 是人，後面缺主詞，所以用 who。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which is an argument AGAINST having more electives?",
+     "options": [
+      "Students can discover possible careers.",
+      "Students may have less time for core subjects.",
+      "Students are more motivated in classes they enjoy.",
+      "Students can learn coding and cooking."
+     ],
+     "answer": 1,
+     "explain": "另一方的論點是：選修課多了，花在數學、自然等核心科目的時間就可能變少，而且學校需要更多老師和經費。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Victor do with Claire's folder of evidence?",
+     "options": [
+      "He read it on the bus.",
+      "He gave it to the judge.",
+      "He put it in his backpack without opening it.",
+      "He left it in the parking lot."
+     ],
+     "answer": 2,
+     "explain": "文中說 he put it in his backpack without opening it。他連打開都沒有。"
+    },
+    {
+     "type": "infer",
+     "prompt": "\"A few people laughed, but this time they weren't laughing with him.\" What does this mean?",
+     "options": [
+      "They were laughing at Claire's speech.",
+      "They didn't hear what Victor said.",
+      "They were laughing at Victor's mistake, not enjoying his joke.",
+      "They thought Victor's number was correct."
+     ],
+     "answer": 2,
+     "explain": "laugh with someone 是跟著對方一起笑；這次大家是在笑他亂編數字被抓到，是在嘲笑他（laugh at him）。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"In the parking lot, Claire couldn't hold it in anymore.\" What does \"hold it in\" mean?",
+     "options": [
+      "Keep her feelings inside",
+      "Carry her bag",
+      "Remember the evidence",
+      "Wait for the car"
+     ],
+     "answer": 0,
+     "explain": "Claire 一直壓著不滿，這次終於大聲說出來。hold it in 是「把情緒忍在心裡」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Claire decides to take more elective classes.",
+      "Victor's poor preparation costs them a round, and he and Claire have a big fight.",
+      "Victor teaches Claire how to improvise.",
+      "Claire and Victor win the practice tournament."
+     ],
+     "answer": 1,
+     "explain": "這課 Claire 認真準備，Victor 卻沒準備還亂編數字，害他們輸了；兩人大吵，Victor 叫她找新搭檔。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "What Victor Didn't Say",
+   "zhTitle": "Victor 沒說出口的事",
+   "words": [
+    {
+     "en": "skip",
+     "pos": "v.",
+     "ipa": "/skɪp/",
+     "zh": "翹掉；不去參加",
+     "exEn": "Don't skip breakfast on the day of a big test.",
+     "exZh": "大考那天別不吃早餐。"
+    },
+    {
+     "en": "realize",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/",
+     "zh": "了解到；意識到",
+     "exEn": "I didn't realize it was so late.",
+     "exZh": "我沒發現已經這麼晚了。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbærəst/",
+     "zh": "尷尬的；難為情的",
+     "exEn": "I was embarrassed when I called my teacher \"Mom.\"",
+     "exZh": "我把老師叫成「媽」的時候，覺得超尷尬。"
+    },
+    {
+     "en": "terrified",
+     "pos": "adj.",
+     "ipa": "/ˈterəfaɪd/",
+     "zh": "非常害怕的",
+     "exEn": "My little sister is terrified of thunder.",
+     "exZh": "我妹妹非常害怕打雷。"
+    },
+    {
+     "en": "blush",
+     "pos": "v.",
+     "ipa": "/blʌʃ/",
+     "zh": "臉紅",
+     "exEn": "She blushed when everyone sang to her.",
+     "exZh": "大家對她唱歌的時候，她臉紅了。"
+    },
+    {
+     "en": "summary",
+     "pos": "n.",
+     "ipa": "/ˈsʌməri/",
+     "zh": "摘要",
+     "exEn": "Please write a short summary of the story.",
+     "exZh": "請寫一段這個故事的簡短摘要。"
+    },
+    {
+     "en": "in return",
+     "pos": "phr.",
+     "ipa": "/ɪn rɪˈtɝːn/",
+     "zh": "作為回報",
+     "exEn": "She helped me with math, and in return I helped her with English.",
+     "exZh": "她教我數學，作為回報，我教她英文。"
+    },
+    {
+     "en": "coach",
+     "pos": "v.",
+     "ipa": "/koʊtʃ/",
+     "zh": "指導；訓練",
+     "exEn": "My cousin coaches a kids' soccer team.",
+     "exZh": "我表哥在指導一支兒童足球隊。"
+    },
+    {
+     "en": "require",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪr/",
+     "zh": "要求；規定",
+     "exEn": "Our school requires students to wear uniforms.",
+     "exZh": "我們學校規定學生要穿制服。"
+    },
+    {
+     "en": "champion",
+     "pos": "n.",
+     "ipa": "/ˈtʃæmpiən/",
+     "zh": "冠軍",
+     "exEn": "The champions held up their trophy.",
+     "exZh": "冠軍隊舉起了他們的獎盃。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Since then, Victor has worked at his family's restaurant every evening, and he takes care of his little brother after school.",
+     "zh": "從那時候起，Victor 每天晚上都在家裡的餐廳工作，放學後還要照顧弟弟。",
+     "breakdown": [
+      [
+       "Since then",
+       "從那時候起"
+      ],
+      [
+       "has worked",
+       "一直在工作（現在完成式）"
+      ],
+      [
+       "take care of",
+       "照顧"
+      ]
+     ]
+    },
+    {
+     "en": "He doesn't skip practice because he's lazy.",
+     "zh": "他不是因為懶才翹掉練習。",
+     "breakdown": [
+      [
+       "doesn't ... because ...",
+       "不是因為……才……"
+      ],
+      [
+       "skip practice",
+       "翹掉練習"
+      ],
+      [
+       "lazy",
+       "懶惰的"
+      ]
+     ]
+    },
+    {
+     "en": "For once, she had something to say that nobody else in the room could say.",
+     "zh": "這一次，她終於有一件只有她說得出來的事。",
+     "breakdown": [
+      [
+       "For once",
+       "難得一次；這一次終於"
+      ],
+      [
+       "something to say",
+       "要說的事"
+      ],
+      [
+       "that nobody else ... could say",
+       "沒有其他人說得出來的（關係子句）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For two days, Victor didn't come to practice, and Claire didn't look at him in the hallway. Then on Wednesday, Rachel sat next to her at lunch. \"Did you know that Victor's dad hurt his back in January?\" she asked. Claire shook her head. \"Since then, Victor has worked at his family's restaurant every evening, and he takes care of his little brother after school. He doesn't skip practice because he's lazy. He just doesn't have time.\" She paused. \"He makes jokes when he's nervous, and he's been nervous all year.\"",
+     "zh": "有兩天，Victor 沒來練習，Claire 在走廊上也不看他。到了星期三，Rachel 在午餐時坐到她旁邊。「你知道 Victor 的爸爸一月的時候傷到背嗎？」她問。Claire 搖搖頭。「從那時候起，Victor 每天晚上都在家裡的餐廳工作，放學後還要照顧弟弟。他不是因為懶才翹掉練習，他只是沒有時間。」她停了一下。「他一緊張就開玩笑，而他這一整年都很緊張。」"
+    },
+    {
+     "en": "Claire felt terrible. She remembered the angry words she had shouted in the parking lot. She also realized something else. She had never told Victor how scared she was, either. They had both been hiding behind something. Victor hid behind his jokes, and she hid behind her note cards.",
+     "zh": "Claire 覺得很難受。她想起自己在停車場吼出的那些氣話。她也發現了另一件事：她也從來沒告訴 Victor 自己有多害怕。他們兩個都一直躲在某樣東西後面——Victor 躲在笑話後面，而她躲在提詞卡後面。"
+    },
+    {
+     "en": "That evening, she asked Mr. Bell to drive her to the restaurant. Victor was wiping tables, and a small boy was doing homework in a booth. When Victor saw her, he looked surprised and then embarrassed. \"I'm sorry,\" Claire said, before she could lose her courage. \"I didn't know about your dad. And I never told you that I'm terrified of speaking. That's why I hold my cards so tightly.\" Victor was quiet for a moment. Then he sat down across from her. \"I'm sorry about the robot thing,\" he said. \"You're not a robot. Robots don't blush.\"",
+     "zh": "那天晚上，她請貝爾先生載她去那家餐廳。Victor 正在擦桌子，一個小男孩坐在卡座裡寫功課。Victor 看到她，先是很驚訝，接著顯得很尷尬。「對不起。」Claire 趁自己還沒失去勇氣，先開口說，「我不知道你爸爸的事。而且我從來沒告訴你，我非常害怕講話。所以我才會把卡片抓得那麼緊。」Victor 沉默了一下，然後在她對面坐下。「機器人那件事，對不起，」他說，「你不是機器人。機器人不會臉紅。」"
+    },
+    {
+     "en": "They made a deal. Claire would write short summaries of the evidence that Victor could read on his phone during his breaks. In return, Victor would coach her on speaking. \"Don't read to people. Talk to them, like you're telling a story,\" he said. That week, Claire practiced her arguments in the noisy cafeteria, with Victor's little brother Mateo, and even at dinner with the Bells. \"Mr. Bell,\" she said one night, \"I'd like to share my opinion of America. It's going to take more than two words.\" Everyone at the table cheered.",
+     "zh": "他們談好了一個約定。Claire 會把證據寫成簡短的摘要，讓 Victor 可以在休息時用手機看。作為回報，Victor 會指導她怎麼說話。「不要唸給大家聽。要跟大家說話，就像你在講故事一樣。」他說。那個星期，Claire 在吵鬧的學生餐廳練習她的論點，也對著 Victor 的弟弟 Mateo 練，甚至在跟貝爾一家吃晚餐時也練。「貝爾先生，」有一天晚上她說，「我想分享我對美國的看法。這會需要不只兩個字。」餐桌上的每個人都歡呼起來。"
+    },
+    {
+     "en": "The topic for the regional tournament arrived by email: High schools should require students to learn a second language. Claire read it twice and felt her heart beat faster, but not because of fear. For once, she had something to say that nobody else in the room could say. Then the first-round schedule came out. Victor read it and groaned. \"Westfield,\" he said. \"Last year's champions.\"",
+     "zh": "地區賽的辯題用電子郵件寄來了：高中應該要求學生學習第二語言。Claire 讀了兩遍，覺得心跳加快，但不是因為害怕。這一次，她終於有一件只有她說得出來的事。接著，第一輪的對戰表公布了。Victor 看了一眼就哀嚎起來。「Westfield，」他說，「去年的冠軍。」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "all": "全部",
+    "america": "美國",
+    "angry": "生氣的",
+    "arguments": "論點（複數）",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "back": "背部",
+    "beat": "（心臟）跳動",
+    "because": "因為",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "bell": "貝爾（人名；Mr. Bell 貝爾先生）",
+    "bells": "貝爾一家（the Bells）",
+    "blush": "臉紅",
+    "booth": "（餐廳的）卡座",
+    "both": "兩個都",
+    "boy": "男孩",
+    "breaks": "休息時間（break 的複數）",
+    "brother": "兄弟；弟弟",
+    "cafeteria": "學生餐廳",
+    "came": "來（過去式）",
+    "cards": "卡片（提詞卡）",
+    "care": "照顧（take care of 照顧）",
+    "champions": "冠軍（複數）",
+    "cheered": "歡呼",
+    "coach": "指導",
+    "come": "來",
+    "courage": "勇氣",
+    "dad": "爸爸",
+    "days": "天（複數）",
+    "deal": "約定；協議（make a deal 談好條件）",
+    "dinner": "晚餐",
+    "doing": "做",
+    "down": "向下",
+    "drive": "開車；車程",
+    "during": "在…期間",
+    "either": "也（不）",
+    "else": "其他",
+    "email": "電子郵件",
+    "embarrassed": "尷尬的",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everyone": "每個人",
+    "evidence": "證據",
+    "family": "家庭（host family 寄宿家庭）",
+    "faster": "更快",
+    "fear": "恐懼",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "going": "去；進行",
+    "groaned": "哀嚎；抱怨",
+    "hallway": "走廊",
+    "has": "有",
+    "have": "有",
+    "head": "頭",
+    "heart": "心",
+    "hid": "躲（hide 的過去式）",
+    "hiding": "躲藏",
+    "high": "高的（high school 高中）",
+    "hold": "拿；握",
+    "homework": "功課",
+    "hurt": "痛；受傷",
+    "january": "一月",
+    "jokes": "笑話",
+    "know": "認識；知道",
+    "language": "語言",
+    "last": "最後的",
+    "lazy": "懶惰的",
+    "learn": "學習",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looked": "看了",
+    "lose": "失去",
+    "lot": "場地（parking lot 停車場）",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "makes": "做",
+    "moment": "一下子",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "noisy": "吵鬧的",
+    "note": "紙條；筆記",
+    "once": "一次（for once 難得一次；這一次終於）",
+    "one": "一；一個",
+    "opinion": "意見；看法",
+    "parking": "停車",
+    "paused": "暫停（過去式）",
+    "people": "人們",
+    "phone": "手機",
+    "practice": "練習",
+    "practiced": "練習了",
+    "quiet": "安靜的",
+    "read": "讀",
+    "realized": "發現；意識到",
+    "regional": "地區的（regional tournament 地區賽）",
+    "remembered": "想起；記得",
+    "require": "要求；規定",
+    "restaurant": "餐廳",
+    "return": "回報（in return 作為回報）",
+    "robot": "機器人",
+    "robots": "機器人（複數）",
+    "room": "房間",
+    "round": "一輪；一場",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "scared": "害怕的",
+    "schedule": "賽程表；時間表",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "second": "第二；一秒",
+    "share": "分享",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "should": "應該",
+    "shouted": "大喊",
+    "since": "自從",
+    "skip": "翹掉；不去",
+    "small": "小的",
+    "something": "某個東西",
+    "sorry": "抱歉",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "story": "故事",
+    "students": "學生們",
+    "summaries": "摘要（複數）",
+    "surprised": "驚訝的",
+    "table": "桌子",
+    "tables": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "takes": "拿；花（時間）",
+    "talk": "說話",
+    "telling": "說",
+    "terrible": "很糟的",
+    "terrified": "非常害怕的",
+    "thing": "事情（the robot thing 機器人那件事）",
+    "tightly": "緊緊地",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "topic": "題目",
+    "tournament": "比賽；錦標賽",
+    "twice": "兩次",
+    "two": "二",
+    "wednesday": "星期三",
+    "week": "星期",
+    "wiping": "擦",
+    "words": "話；字",
+    "worked": "工作",
+    "write": "寫",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"terrified\" mean?",
+     "options": [
+      "非常興奮的",
+      "非常疲倦的",
+      "非常生氣的",
+      "非常害怕的"
+     ],
+     "answer": 3,
+     "explain": "terrified 是「非常害怕的」，比 scared 更強烈。Claire 說 I'm terrified of speaking。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"summary\" mean?",
+     "options": [
+      "證據",
+      "摘要",
+      "賽程表",
+      "辯題"
+     ],
+     "answer": 1,
+     "explain": "summary 是「摘要」，把長的內容寫成短短的重點。Claire 幫 Victor 寫證據摘要。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "brush",
+      "flush",
+      "blush",
+      "bless"
+     ],
+     "answer": 2,
+     "explain": "blush 是「臉紅」。brush 是「刷子；刷」，flush 是「沖（馬桶）」，bless 是「祝福」。",
+     "speak": "blush"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Since January, Victor ____ at his family's restaurant every evening.",
+     "options": [
+      "have worked",
+      "was work",
+      "has worked",
+      "working"
+     ],
+     "answer": 2,
+     "explain": "Since + 過去時間點，表示從過去持續到現在，用現在完成式；主詞 Victor 是單數，所以是 has worked。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Victor miss practice so often?",
+     "options": [
+      "He worked at his family's restaurant and took care of his brother.",
+      "He thought debate was boring.",
+      "He was too lazy to come.",
+      "He had a dentist appointment every week."
+     ],
+     "answer": 0,
+     "explain": "Rachel 說 Victor 的爸爸受傷後，他每天晚上在餐廳工作、放學照顧弟弟。He just doesn't have time."
+    },
+    {
+     "type": "reading",
+     "prompt": "What deal did Claire and Victor make?",
+     "options": [
+      "Victor would do all the speaking at the tournament.",
+      "Claire would write evidence summaries, and Victor would coach her on speaking.",
+      "Claire would work at the restaurant with Victor.",
+      "They would find new partners."
+     ],
+     "answer": 1,
+     "explain": "Claire 寫證據摘要給 Victor 看，In return, Victor would coach her on speaking。"
+    },
+    {
+     "type": "infer",
+     "prompt": "\"They had both been hiding behind something.\" What did Claire realize?",
+     "options": [
+      "Both of them were hiding from Rachel.",
+      "Both of them were covering their fears, Victor with jokes and Claire with note cards.",
+      "Both of them liked to hide in the library.",
+      "Both of them were tired of debate."
+     ],
+     "answer": 1,
+     "explain": "下一句說 Victor hid behind his jokes, and she hid behind her note cards。兩人都在用某種方式掩飾自己的害怕。"
+    },
+    {
+     "type": "infer",
+     "prompt": "When Victor says \"Robots don't blush,\" what does he mean?",
+     "options": [
+      "Robots are better at debate than people.",
+      "Claire should stop blushing on stage.",
+      "He wants Claire to read her cards faster.",
+      "Claire is not a robot because she has real feelings."
+     ],
+     "answer": 3,
+     "explain": "Claire 剛剛臉紅了。Victor 用這句話收回「你像機器人」的那句傷人的話：會臉紅就表示她有真實的感受。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Claire learns why Victor has been struggling, they apologize to each other, and they start working as a team.",
+      "Victor quits the debate team to work at the restaurant.",
+      "Claire teaches Mateo how to read English.",
+      "Rachel becomes Claire's new partner."
+     ],
+     "answer": 0,
+     "explain": "這課 Claire 知道了 Victor 的處境，兩人互相道歉、談好分工，一起準備地區賽，最後還抽到去年的冠軍隊。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Most Improved Speaker",
+   "zhTitle": "最佳進步獎",
+   "words": [
+    {
+     "en": "stomach",
+     "pos": "n.",
+     "ipa": "/ˈstʌmək/",
+     "zh": "胃；肚子",
+     "exEn": "My stomach hurts when I eat too fast.",
+     "exZh": "我吃太快的時候會胃痛。"
+    },
+    {
+     "en": "memorize",
+     "pos": "v.",
+     "ipa": "/ˈmeməraɪz/",
+     "zh": "背誦；記住",
+     "exEn": "I memorized twenty new words today.",
+     "exZh": "我今天背了二十個新單字。"
+    },
+    {
+     "en": "vocabulary",
+     "pos": "n.",
+     "ipa": "/voʊˈkæbjəleri/",
+     "zh": "字彙",
+     "exEn": "Reading novels helps you build your vocabulary.",
+     "exZh": "讀小說可以幫你累積字彙。"
+    },
+    {
+     "en": "present",
+     "pos": "v.",
+     "ipa": "/prɪˈzent/",
+     "zh": "提出；呈現",
+     "exEn": "Each group will present its project on Friday.",
+     "exZh": "每一組會在星期五發表他們的專題。"
+    },
+    {
+     "en": "besides",
+     "pos": "adv.",
+     "ipa": "/bɪˈsaɪdz/",
+     "zh": "而且；此外",
+     "exEn": "I don't want to go out. Besides, it's raining.",
+     "exZh": "我不想出門。而且外面在下雨。"
+    },
+    {
+     "en": "neighborhood",
+     "pos": "n.",
+     "ipa": "/ˈneɪbɚhʊd/",
+     "zh": "社區；住家附近",
+     "exEn": "There is a nice park in our neighborhood.",
+     "exZh": "我們家附近有一座很棒的公園。"
+    },
+    {
+     "en": "decision",
+     "pos": "n.",
+     "ipa": "/dɪˈsɪʒən/",
+     "zh": "判定；決定",
+     "exEn": "The judges made their decision after ten minutes.",
+     "exZh": "評審在十分鐘後做出了判定。"
+    },
+    {
+     "en": "semifinal",
+     "pos": "n.",
+     "ipa": "/ˈsemifaɪnl/",
+     "zh": "準決賽",
+     "exEn": "Our team lost in the semifinal.",
+     "exZh": "我們隊在準決賽輸了。"
+    },
+    {
+     "en": "disappointed",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+     "zh": "失望的",
+     "exEn": "He was disappointed when the trip was canceled.",
+     "exZh": "旅行取消的時候，他很失望。"
+    },
+    {
+     "en": "ceremony",
+     "pos": "n.",
+     "ipa": "/ˈserəmoʊni/",
+     "zh": "典禮",
+     "exEn": "My parents came to the graduation ceremony.",
+     "exZh": "我爸媽來參加了畢業典禮。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Without a second language, I would not be in Ohio, and I would not be speaking to you today.",
+     "zh": "如果沒有第二語言，我不會在俄亥俄州，今天也不會站在這裡跟各位說話。",
+     "breakdown": [
+      [
+       "Without ...",
+       "如果沒有……"
+      ],
+      [
+       "I would not be ...",
+       "我就不會……（假設語氣）"
+      ],
+      [
+       "be speaking to you",
+       "正在對你們說話"
+      ]
+     ]
+    },
+    {
+     "en": "One story alone is not enough, and that is why we also gave you research.",
+     "zh": "只有一個故事確實不夠，所以我們也提供了研究資料。",
+     "breakdown": [
+      [
+       "One story alone",
+       "光是一個故事"
+      ],
+      [
+       "is not enough",
+       "不夠"
+      ],
+      [
+       "that is why ...",
+       "這就是為什麼……"
+      ]
+     ]
+    },
+    {
+     "en": "In the semifinal, they lost to a team whose evidence was simply stronger.",
+     "zh": "準決賽時，他們輸給了一支證據就是比較強的隊伍。",
+     "breakdown": [
+      [
+       "lose to ...",
+       "輸給……"
+      ],
+      [
+       "a team whose evidence ...",
+       "一支證據……的隊伍（whose 表所有）"
+      ],
+      [
+       "simply stronger",
+       "就是比較強"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The regional tournament was held at a large high school two hours away. Teams from twenty schools had come, and the hallways were full of students in suits, practicing speeches to the walls. Claire's stomach was doing flips. Victor handed her a granola bar. \"Eat something. Nobody wins on an empty stomach,\" he said. Then, more seriously, he added, \"Don't read. Just tell them.\"",
+     "zh": "地區賽在兩小時車程外的一所大型高中舉行。來自二十所學校的隊伍都到了，走廊上擠滿穿著西裝的學生，對著牆壁練習講稿。Claire 緊張得胃都在翻跟斗。Victor 遞給她一條燕麥棒。「吃點東西。空著肚子沒有人贏得了。」他說。接著，他比較認真地補了一句：「不要唸。直接告訴他們。」"
+    },
+    {
+     "en": "Against Westfield, Claire gave the opening speech for the \"for\" side. She looked at her cards only twice. \"First of all, learning a second language opens doors,\" she said. \"I know this because I walked through one of those doors to get here. In Taiwan, I started English classes in elementary school. At first, I hated memorizing vocabulary. But later, English books let me travel before I ever got on a plane. Without a second language, I would not be in Ohio, and I would not be speaking to you today.\" Then she presented the evidence from her research and finished with three seconds left.",
+     "zh": "對上 Westfield 時，Claire 代表支持方發表開場申論。她只看了卡片兩次。「首先，學習第二語言能為人打開一扇扇門，」她說，「我知道這一點，因為我就是走過其中一扇門，才來到這裡的。在台灣，我從國小就開始上英文課。一開始，我很討厭背單字。可是後來，英文書讓我在搭上飛機之前，就已經去旅行了。如果沒有第二語言，我不會在俄亥俄州，今天也不會站在這裡跟各位說話。」接著，她提出研究中找到的證據，講完時還剩三秒。"
+    },
+    {
+     "en": "In their rebuttal, a Westfield speaker said, \"One student's story is not evidence. Besides, not every student wants to travel.\" Claire was ready. \"That's a fair point,\" she answered. \"One story alone is not enough, and that is why we also gave you research. However, a story shows what the numbers mean for a real person. And you don't need to travel to use a second language. Many people use one at work, online, or in their own neighborhoods.\" The judge nodded and wrote quickly.",
+     "zh": "在反駁時，一位 Westfield 的辯士說：「一個學生的故事不算證據。何況，不是每個學生都想去旅行。」Claire 早就準備好了。「這一點很合理，」她回答，「只有一個故事確實不夠，所以我們也提供了研究資料。然而，故事能讓人看見那些數字對一個真實的人代表什麼。而且，不必出遠門也能用到第二語言。很多人在工作上、網路上，或在自己住的社區裡都會用到。」評審點點頭，飛快地寫著。"
+    },
+    {
+     "en": "Claire and Victor beat Westfield in a close decision, and they won their second round, too. In the semifinal, they lost to a team whose evidence was simply stronger. Claire was disappointed, but she wasn't crushed. She had spoken clearly in every round, and Victor had not made up a single number.",
+     "zh": "Claire 和 Victor 以些微的差距擊敗了 Westfield，第二輪也贏了。準決賽時，他們輸給了一支證據就是比較強的隊伍。Claire 很失望，但並沒有被打垮。她每一場都講得很清楚，而 Victor 也沒有再編出任何一個數字。"
+    },
+    {
+     "en": "At the award ceremony, the trophies went to other teams. Then the announcer said, \"This year's Most Improved Speaker award goes to Claire Lin from Hollis Valley!\" Claire didn't move until Victor pushed her out of her seat, and he cheered louder than anyone as she walked to the stage. Two weeks later, a quiet freshman stood outside Room 214, holding a yellow flyer. Claire smiled and opened the door for her. \"Just come and listen,\" she said. \"You don't have to say a single word. Not yet.\"",
+     "zh": "頒獎典禮上，獎盃都頒給了別的隊伍。接著，主持人說：「今年的『最佳進步獎』得主是——霍利斯谷高中的林 Claire！」Claire 一動也不動，直到 Victor 把她從座位上推起來；她走向舞台時，他歡呼得比全場任何人都大聲。兩個星期後，一個安靜的九年級新生站在 214 教室外面，手上拿著一張黃色傳單。Claire 笑了笑，替她把門打開。「來聽聽就好，」她說，「你一個字都不用說。現在還不用。」"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "alone": "單獨；光是（one story alone 光是一個故事）",
+    "announcer": "主持人；播報員",
+    "answered": "回答；回覆",
+    "anyone": "任何人",
+    "award": "獎項",
+    "away": "離開；遠離",
+    "bar": "條（granola bar 燕麥棒）",
+    "beat": "打敗",
+    "because": "因為",
+    "before": "在…之前",
+    "besides": "而且；此外",
+    "books": "書",
+    "cards": "卡片（提詞卡）",
+    "ceremony": "典禮",
+    "cheered": "歡呼",
+    "classes": "課（複數）",
+    "clearly": "清楚地",
+    "close": "差距很小的；勢均力敵的",
+    "come": "來",
+    "crushed": "被打垮的；極度沮喪的",
+    "decision": "判定；決定",
+    "disappointed": "失望的",
+    "doing": "做",
+    "door": "門",
+    "doors": "門（比喻機會）",
+    "eat": "吃",
+    "elementary": "初級的（elementary school 小學）",
+    "empty": "空的",
+    "english": "英文",
+    "enough": "足夠的",
+    "ever": "曾經",
+    "every": "每一個",
+    "evidence": "證據",
+    "fair": "合理的；公平的（a fair point 很合理的一點）",
+    "finished": "完成了",
+    "first": "第一",
+    "flips": "翻轉（doing flips 翻跟斗）",
+    "flyer": "傳單",
+    "freshman": "（高中、大學）一年級生",
+    "full": "滿的",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "goes": "（獎項）頒給",
+    "got": "得到；起來（過去式）",
+    "granola": "燕麥（granola bar 燕麥棒）",
+    "hallways": "走廊",
+    "handed": "遞給",
+    "hated": "討厭（過去式）",
+    "have": "有",
+    "held": "舉辦（hold 的過去分詞）",
+    "here": "這裡",
+    "high": "高的（high school 高中）",
+    "holding": "拿著；舉著",
+    "hollis": "霍利斯（校名的一部分）",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "improved": "進步的（Most Improved 最佳進步）",
+    "judge": "評審；評判",
+    "know": "認識；知道",
+    "language": "語言",
+    "large": "大的",
+    "later": "之後",
+    "learning": "正在學",
+    "left": "剩下",
+    "let": "讓（let's 我們一起…吧）",
+    "listen": "聽",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "louder": "更大聲",
+    "made": "做（過去式）",
+    "many": "很多",
+    "mean": "代表；意味著",
+    "memorizing": "背誦",
+    "more": "更多",
+    "most": "大部分",
+    "move": "移動",
+    "need": "需要",
+    "neighborhoods": "社區",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "number": "數字",
+    "numbers": "數字",
+    "ohio": "俄亥俄州（美國的一州）",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opened": "打開了",
+    "opening": "開場的（opening speech 開場申論）",
+    "opens": "打開",
+    "other": "其他的",
+    "outside": "在…外面",
+    "own": "自己的",
+    "people": "人們",
+    "person": "人",
+    "plane": "飛機",
+    "point": "論點；看法（a fair point 很合理的一點）",
+    "practicing": "練習",
+    "presented": "提出；呈現",
+    "pushed": "推",
+    "quickly": "很快地",
+    "quiet": "安靜的",
+    "read": "讀",
+    "ready": "準備好的",
+    "real": "真的",
+    "rebuttal": "反駁",
+    "regional": "地區的（regional tournament 地區賽）",
+    "research": "研究；查資料",
+    "room": "房間",
+    "round": "一輪；一場",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "seat": "座位",
+    "second": "第二；一秒",
+    "seconds": "秒",
+    "semifinal": "準決賽",
+    "seriously": "認真地",
+    "shows": "顯示；畫出",
+    "side": "一方；陣營",
+    "simply": "只是",
+    "single": "單一的（not a single 一個也沒有）",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "speaker": "辯士；發言者",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "speech": "演講；申論",
+    "speeches": "講稿；演講（複數）",
+    "spoken": "說話（speak 的過去分詞）",
+    "stage": "舞台",
+    "started": "開始",
+    "stomach": "胃",
+    "stood": "站（stand 的過去式）",
+    "story": "故事",
+    "stronger": "更強的；更牢固的",
+    "student": "學生",
+    "students": "學生們",
+    "suits": "西裝（複數）",
+    "taiwan": "台灣",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "tell": "說；告訴",
+    "three": "三",
+    "through": "穿過",
+    "today": "今天",
+    "tournament": "比賽；錦標賽",
+    "travel": "旅行",
+    "trophies": "獎盃（複數）",
+    "twenty": "二十",
+    "twice": "兩次",
+    "two": "二",
+    "until": "直到",
+    "use": "使用",
+    "valley": "山谷（Hollis Valley 校名）",
+    "vocabulary": "字彙",
+    "walked": "走",
+    "walls": "牆壁（複數）",
+    "wants": "想要",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "wins": "贏",
+    "without": "沒有；不帶",
+    "won": "贏了（win 的過去式）",
+    "word": "字",
+    "work": "工作；作品",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "yellow": "黃色的",
+    "yet": "還（not yet 還沒）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"disappointed\" mean?",
+     "options": [
+      "驚訝的",
+      "放心的",
+      "失望的",
+      "驕傲的"
+     ],
+     "answer": 2,
+     "explain": "disappointed 是「失望的」。他們在準決賽輸了，Claire 很失望，但沒有被打垮。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"ceremony\" mean?",
+     "options": [
+      "典禮",
+      "比賽",
+      "會議",
+      "練習"
+     ],
+     "answer": 0,
+     "explain": "ceremony 是「典禮」。award ceremony 是頒獎典禮。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "division",
+      "decision",
+      "revision",
+      "precision"
+     ],
+     "answer": 1,
+     "explain": "decision 是「判定、決定」。division 是「除法；部門」，revision 是「修改」，precision 是「精確」。",
+     "speak": "decision"
+    },
+    {
+     "type": "cloze",
+     "prompt": "In the semifinal, they lost to a team ____ evidence was simply stronger.",
+     "options": [
+      "who",
+      "whose",
+      "which",
+      "what"
+     ],
+     "answer": 1,
+     "explain": "「那支隊伍的證據」表示所有關係，要用 whose + 名詞。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What example did Claire use in her opening speech?",
+     "options": [
+      "A story about Victor's restaurant",
+      "A survey of students at Westfield",
+      "Her host sister's Spanish class",
+      "Her own experience of learning English in Taiwan"
+     ],
+     "answer": 3,
+     "explain": "Claire 說自己在台灣從國小開始學英文，英文讓她來到俄亥俄州。她用自己的經驗當例子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Claire answer the Westfield speaker who said one story is not evidence?",
+     "options": [
+      "She agreed that one story is not enough but said they also gave research.",
+      "She said that stories are always better than numbers.",
+      "She asked the judge to stop the debate.",
+      "She told a funny joke instead."
+     ],
+     "answer": 0,
+     "explain": "Claire 說 That's a fair point. One story alone is not enough, and that is why we also gave you research. 先承認對方的點，再補上自己的證據，是很好的反駁方式。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Claire's stomach was doing flips.\" What does this mean?",
+     "options": [
+      "She felt very nervous.",
+      "She was very hungry.",
+      "She was doing exercise.",
+      "She felt sick from the food."
+     ],
+     "answer": 0,
+     "explain": "比賽前大家都在練習，Claire 很緊張，好像胃在翻跟斗一樣。這是形容緊張的說法。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Claire open the door for the quiet freshman at the end?",
+     "options": [
+      "She wanted the freshman to be Victor's new partner.",
+      "She was the new captain of the debate team.",
+      "She remembered how Rachel helped her, and she wanted to help someone shy like her.",
+      "Mr. Okafor told her to wait at the door."
+     ],
+     "answer": 2,
+     "explain": "她說的話跟 Rachel 當初對她說的一模一樣：Just come and listen. 她想像 Rachel 幫助她一樣，幫助另一個害羞的新生。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Claire and Victor win the regional tournament.",
+      "Victor gets an award for his funny jokes.",
+      "Claire decides to leave the debate team.",
+      "Claire uses her own story at the tournament, and though her team doesn't win, she wins the Most Improved Speaker award."
+     ],
+     "answer": 3,
+     "explain": "這課 Claire 在地區賽用自己在台灣學英文的經驗做例子，雖然隊伍在準決賽輸了，她拿到最佳進步獎。"
+    }
+   ]
+  }
+ ]
+}

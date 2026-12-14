@@ -1,0 +1,2715 @@
+{
+ "id": "what-am-i",
+ "kind": "shorts",
+ "level": 1,
+ "title": "What Am I?",
+ "titleZh": "猜猜我是誰？",
+ "author": "原創短文",
+ "levelNote": "L1・國一入門・每篇約 120–135 字、4 個生字",
+ "passLine": 0.8,
+ "accent": "#f2b134",
+ "quizCount": 4,
+ "hideZhDefault": true,
+ "blurb": "十二個用「我」說話的猜謎短文：鉛筆、雨傘、貓、鬧鐘、雲、月亮，還有西洋棋和圍棋裡的棋子……一邊讀線索一邊猜，最後一句才揭曉答案！",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Riddle 1: I Get Shorter Every Day",
+   "zhTitle": "謎題 1：我每天都變短一點",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "thin",
+     "pos": "adj.",
+     "ipa": "/θɪn/",
+     "zh": "細的；薄的；瘦的",
+     "exEn": "The cat is very thin.",
+     "exZh": "那隻貓很瘦。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "Everyone makes mistakes.",
+     "exZh": "每個人都會犯錯。"
+    },
+    {
+     "en": "rub",
+     "pos": "v.",
+     "ipa": "/rʌb/",
+     "zh": "擦；揉",
+     "exEn": "Don't rub your eyes.",
+     "exZh": "不要揉眼睛。"
+    },
+    {
+     "en": "sharpener",
+     "pos": "n.",
+     "ipa": "/ˈʃɑːrpənɚ/",
+     "zh": "削鉛筆機；削尖的工具",
+     "exEn": "Can I use your sharpener?",
+     "exZh": "我可以用你的削鉛筆機嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My body is yellow, but my words are gray.",
+     "zh": "我的身體是黃色的，可是我寫出來的字是灰色的。",
+     "breakdown": [
+      [
+       "body",
+       "身體"
+      ],
+      [
+       "but",
+       "可是"
+      ],
+      [
+       "gray",
+       "灰色的"
+      ]
+     ]
+    },
+    {
+     "en": "My hat rubs the mistake away.",
+     "zh": "我的帽子把錯誤擦掉。",
+     "breakdown": [
+      [
+       "rub...away",
+       "把…擦掉"
+      ],
+      [
+       "mistake",
+       "錯誤"
+      ]
+     ]
+    },
+    {
+     "en": "It hurts a little, and I get shorter every day.",
+     "zh": "有一點痛，而且我每天都變短一點。",
+     "breakdown": [
+      [
+       "hurt",
+       "痛"
+      ],
+      [
+       "a little",
+       "一點點"
+      ],
+      [
+       "get shorter",
+       "變短"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I am long and thin. My body is yellow, but my words are gray. I live in a small case with my friends. Every morning, a girl takes me out. She writes her name with me. Then she writes math and English.",
+     "zh": "我又長又細。我的身體是黃色的，可是我寫出來的字是灰色的。我和朋友們住在一個小盒子裡。每天早上，一個女生把我拿出來，用我寫她的名字，然後寫數學和英文。"
+    },
+    {
+     "en": "I have a little pink hat on my head. It is very useful. When the girl makes a mistake, she turns me over. My hat rubs the mistake away. Then she can try again.",
+     "zh": "我頭上戴著一頂粉紅色的小帽子，它非常好用。女生寫錯的時候，就把我翻過來，用我的帽子把錯誤擦掉，然後她就可以再試一次。"
+    },
+    {
+     "en": "My life is not always easy. Sometimes the girl bites me when she thinks. Sometimes I fall on the floor, and my point breaks. Then she puts me in a sharpener. It turns and turns. It hurts a little, and I get shorter every day. But I am happy, because I help the girl learn. I am a pencil!",
+     "zh": "我的生活不一定輕鬆。有時候女生想事情的時候會咬我。有時候我掉到地上，筆尖就斷了。這時她就把我放進削鉛筆機，它一直轉、一直轉。有一點痛，而且我每天都變短一點。可是我很開心，因為我幫助女生學習。我是一枝鉛筆！"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "always": "總是；永遠",
+    "away": "離開；遠離",
+    "because": "因為",
+    "bites": "咬",
+    "body": "身體",
+    "breaks": "斷掉",
+    "case": "盒子；箱子",
+    "day": "天",
+    "easy": "簡單的",
+    "english": "英文",
+    "every": "每一個",
+    "fall": "掉落",
+    "floor": "地板",
+    "friends": "朋友們",
+    "get": "變得",
+    "girl": "女孩",
+    "gray": "灰色的",
+    "happy": "開心的",
+    "hat": "帽子",
+    "have": "有",
+    "head": "頭",
+    "help": "幫忙",
+    "hurts": "痛",
+    "learn": "學習",
+    "life": "生活；人生",
+    "little": "一點；小的",
+    "live": "居住",
+    "long": "長的；很久",
+    "makes": "做",
+    "math": "數學",
+    "mistake": "錯誤",
+    "morning": "早上",
+    "name": "名字",
+    "pencil": "鉛筆",
+    "pink": "粉紅色的",
+    "point": "尖端；筆尖",
+    "puts": "放",
+    "rubs": "擦",
+    "sharpener": "削鉛筆機",
+    "shorter": "比較短的",
+    "small": "小的",
+    "sometimes": "有時候",
+    "takes": "拿（takes me out 把我拿出來）",
+    "thin": "細的；薄的",
+    "thinks": "想",
+    "try": "試",
+    "turns": "翻轉；轉動",
+    "useful": "有用的",
+    "words": "話；字",
+    "writes": "寫",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"mistake\" mean?",
+     "options": [
+      "帽子",
+      "地板",
+      "名字",
+      "錯誤"
+     ],
+     "answer": 3,
+     "explain": "mistake 是「錯誤」。女生寫錯的時候，就用我頭上的「帽子」把錯誤擦掉。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "thing",
+      "tin",
+      "thin",
+      "think"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 thin（細的）。I am long and thin. 我又長又細。",
+     "speak": "thin"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens when the girl makes a mistake?",
+     "options": [
+      "She asks her friend for help.",
+      "She turns me over and rubs it away.",
+      "She throws me on the floor.",
+      "She puts me in a sharpener."
+     ],
+     "answer": 1,
+     "explain": "文中說 she turns me over. My hat rubs the mistake away. 她把我翻過來，用帽子擦掉錯誤。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A pencil",
+      "A pen",
+      "A crayon",
+      "An eraser"
+     ],
+     "answer": 0,
+     "explain": "又長又細、寫出灰色的字、頭上有粉紅色的「帽子」（橡皮擦）、要用削鉛筆機削，所以是鉛筆。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "A girl learns math and English.",
+      "How to buy a good pencil case.",
+      "Why a pink hat is useful on rainy days.",
+      "A pencil talks about its life at school."
+     ],
+     "answer": 3,
+     "explain": "整篇都是鉛筆用「我」介紹自己每天的生活：寫字、擦錯字、被削短。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Riddle 2: I Love Rainy Days",
+   "zhTitle": "謎題 2：我最愛下雨天",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "corner",
+     "pos": "n.",
+     "ipa": "/ˈkɔːrnɚ/",
+     "zh": "角落",
+     "exEn": "Put the box in the corner.",
+     "exZh": "把箱子放在角落。"
+    },
+    {
+     "en": "button",
+     "pos": "n.",
+     "ipa": "/ˈbʌtən/",
+     "zh": "按鈕；鈕扣",
+     "exEn": "Push the red button to start.",
+     "exZh": "按紅色按鈕開始。"
+    },
+    {
+     "en": "dry",
+     "pos": "adj.",
+     "ipa": "/draɪ/",
+     "zh": "乾的",
+     "exEn": "My shoes are dry now.",
+     "exZh": "我的鞋子現在乾了。"
+    },
+    {
+     "en": "inside out",
+     "pos": "phr.",
+     "ipa": "/ˌɪnsaɪd ˈaʊt/",
+     "zh": "裡面翻到外面",
+     "exEn": "Your shirt is inside out!",
+     "exZh": "你的上衣穿反了！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I stand in a corner by the door.",
+     "zh": "我站在門邊的角落。",
+     "breakdown": [
+      [
+       "stand",
+       "站"
+      ],
+      [
+       "in a corner",
+       "在角落"
+      ],
+      [
+       "by the door",
+       "在門旁邊"
+      ]
+     ]
+    },
+    {
+     "en": "Pop! I open wide, like a big flower.",
+     "zh": "啪！我張得大大的，像一朵大花。",
+     "breakdown": [
+      [
+       "open wide",
+       "張得很開"
+      ],
+      [
+       "like...",
+       "像…"
+      ]
+     ]
+    },
+    {
+     "en": "Sometimes a strong wind turns me inside out.",
+     "zh": "有時候強風會把我整個吹得翻過去。",
+     "breakdown": [
+      [
+       "strong wind",
+       "強風"
+      ],
+      [
+       "turn...inside out",
+       "把…裡外翻過來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On sunny days, I sleep. I stand in a corner by the door. Nobody looks at me, and nobody needs me. I am thin and quiet, like a long stick.",
+     "zh": "晴天的時候，我在睡覺。我站在門邊的角落，沒有人看我，也沒有人需要我。我又細又安靜，像一根長棍子。"
+    },
+    {
+     "en": "But then the sky turns dark. Drops of water hit the window. Now everyone looks for me! Someone takes me outside and pushes my button. Pop! I open wide, like a big flower. The rain runs off my back, and the people under me stay dry.",
+     "zh": "可是接著天空變暗了，水滴打在窗戶上。現在大家都在找我！有人把我帶到外面，按下我的按鈕。啪！我張得大大的，像一朵大花。雨水從我的背上流下去，我下面的人都保持乾乾的。"
+    },
+    {
+     "en": "I love rainy days, but the wind is not my friend. Sometimes a strong wind turns me inside out. And people often forget me. They leave me on the bus or at school. Then I wait and wait. Please don't forget me! I am an umbrella!",
+     "zh": "我喜歡下雨天，可是風不是我的朋友。有時候強風會把我整個吹得翻過去。而且人們常常忘了我，把我留在公車上或學校裡。然後我就一直等、一直等。拜託不要忘了我！我是一把雨傘！"
+    }
+   ],
+   "gloss": {
+    "back": "背",
+    "big": "大的",
+    "bus": "公車",
+    "button": "按鈕",
+    "corner": "角落",
+    "dark": "暗的；深色的",
+    "days": "天（複數）",
+    "door": "門",
+    "drops": "滴（drops of water 水滴）",
+    "dry": "乾的",
+    "everyone": "每個人",
+    "flower": "花",
+    "forget": "忘記",
+    "friend": "朋友",
+    "hit": "打到",
+    "inside": "裡面（inside out 裡外翻過來）",
+    "leave": "留下；忘在",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "love": "愛；超喜歡",
+    "needs": "需要",
+    "nobody": "沒有人",
+    "now": "現在",
+    "often": "常常",
+    "open": "打開",
+    "outside": "在…外面",
+    "people": "人們",
+    "please": "請；拜託",
+    "pop": "啪（打開時的聲音）",
+    "pushes": "按；推",
+    "quiet": "安靜的",
+    "rain": "雨",
+    "rainy": "下雨的",
+    "runs": "流（runs off 從…流下）",
+    "school": "學校",
+    "sky": "天空",
+    "sleep": "睡覺",
+    "someone": "某人",
+    "sometimes": "有時候",
+    "stand": "站",
+    "stay": "保持",
+    "stick": "棍子",
+    "strong": "強的",
+    "sunny": "晴朗的",
+    "takes": "帶；拿",
+    "thin": "細的",
+    "turns": "變成；把…翻轉",
+    "umbrella": "雨傘",
+    "under": "在…下面",
+    "wait": "等",
+    "water": "水",
+    "wide": "寬地；張得很開",
+    "wind": "風",
+    "window": "窗戶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"dry\" mean?",
+     "options": [
+      "冷的",
+      "暗的",
+      "乾的",
+      "溼的"
+     ],
+     "answer": 2,
+     "explain": "dry 是「乾的」。雨傘下面的人都保持乾乾的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "corn",
+      "corner",
+      "cover",
+      "color"
+     ],
+     "answer": 1,
+     "explain": "聽到的是 corner（角落）。晴天時，我站在門邊的角落。",
+     "speak": "corner"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where do people often forget me?",
+     "options": [
+      "On the bus or at school",
+      "In the kitchen",
+      "At the park",
+      "In the bathroom"
+     ],
+     "answer": 0,
+     "explain": "文中說 They leave me on the bus or at school. 人們常把我忘在公車上或學校。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A raincoat",
+      "A window",
+      "A flower",
+      "An umbrella"
+     ],
+     "answer": 3,
+     "explain": "晴天沒人理、下雨大家都找、按按鈕會「啪」一聲打開、風大會被吹得翻過去，所以是雨傘。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "How to make a big flower.",
+      "Why the wind is strong in the fall.",
+      "An umbrella tells us about sunny days and rainy days.",
+      "A boy loses his bus card on a rainy day."
+     ],
+     "answer": 2,
+     "explain": "整篇是雨傘介紹自己：晴天在睡覺，雨天大家都需要它，還常常被忘記。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Riddle 3: I Sleep Most of the Day",
+   "zhTitle": "謎題 3：我一天大部分都在睡",
+   "topic": "動物",
+   "words": [
+    {
+     "en": "fur",
+     "pos": "n.",
+     "ipa": "/fɝː/",
+     "zh": "（動物的）毛",
+     "exEn": "The dog has white fur.",
+     "exZh": "那隻狗有白色的毛。"
+    },
+    {
+     "en": "tail",
+     "pos": "n.",
+     "ipa": "/teɪl/",
+     "zh": "尾巴",
+     "exEn": "The fish has a big tail.",
+     "exZh": "那條魚有一條大尾巴。"
+    },
+    {
+     "en": "tongue",
+     "pos": "n.",
+     "ipa": "/tʌŋ/",
+     "zh": "舌頭",
+     "exEn": "Don't show me your tongue!",
+     "exZh": "不要對我吐舌頭！"
+    },
+    {
+     "en": "belly",
+     "pos": "n.",
+     "ipa": "/ˈbeli/",
+     "zh": "肚子",
+     "exEn": "My belly is full after dinner.",
+     "exZh": "吃完晚餐我的肚子好飽。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I have soft fur and a long tail.",
+     "zh": "我有軟軟的毛和一條長尾巴。",
+     "breakdown": [
+      [
+       "soft",
+       "軟的"
+      ],
+      [
+       "fur",
+       "毛"
+      ],
+      [
+       "tail",
+       "尾巴"
+      ]
+     ]
+    },
+    {
+     "en": "I clean myself with my tongue.",
+     "zh": "我用舌頭把自己舔乾淨。",
+     "breakdown": [
+      [
+       "clean myself",
+       "把自己弄乾淨"
+      ],
+      [
+       "with my tongue",
+       "用我的舌頭"
+      ]
+     ]
+    },
+    {
+     "en": "A big box or a small box, I sit in all of them.",
+     "zh": "大箱子、小箱子，我每個都要坐進去。",
+     "breakdown": [
+      [
+       "sit in...",
+       "坐進…裡"
+      ],
+      [
+       "all of them",
+       "全部"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I live with a family in a small apartment. I have soft fur and a long tail. I have four legs, but I don't go to school. I sleep most of the day. I sleep on the sofa, on the bed, and sometimes on your homework!",
+     "zh": "我和一家人住在一間小公寓裡。我有軟軟的毛和一條長尾巴。我有四條腿，可是我不用上學。我一天大部分的時間都在睡覺。我睡在沙發上、床上，有時候還睡在你的作業上！"
+    },
+    {
+     "en": "I don't need a bath. I clean myself with my tongue. When I am happy, I make a soft sound. It goes, \"Purr, purr.\" When you touch my belly, I may bite you. That is just a game. Well, most of the time.",
+     "zh": "我不需要洗澡，我用舌頭把自己舔乾淨。我開心的時候，會發出一種輕輕的聲音：「呼嚕、呼嚕。」你摸我肚子的時候，我可能會咬你。那只是在玩啦。嗯，大部分的時候是。"
+    },
+    {
+     "en": "I love boxes. A big box or a small box, I sit in all of them. At night, I run around the home. Why? I don't know. In the morning, I sit on your face. That means, \"Get up! Give me breakfast!\" I am a cat!",
+     "zh": "我超愛箱子。大箱子、小箱子，我每個都要坐進去。晚上，我在家裡跑來跑去。為什麼？我也不知道。早上，我坐在你的臉上，意思是：「起床！給我早餐！」我是一隻貓！"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "apartment": "公寓",
+    "around": "在…周圍；到處",
+    "bath": "洗澡",
+    "bed": "床",
+    "belly": "肚子",
+    "big": "大的",
+    "bite": "咬",
+    "box": "盒子",
+    "boxes": "箱子（複數）",
+    "breakfast": "早餐",
+    "cat": "貓",
+    "clean": "清潔；弄乾淨",
+    "day": "天",
+    "face": "臉",
+    "family": "家人；家庭",
+    "four": "四",
+    "fur": "（動物的）毛",
+    "game": "遊戲",
+    "get": "起（get up 起床）",
+    "give": "給",
+    "go": "去",
+    "goes": "（聲音）是這樣的",
+    "happy": "開心的",
+    "have": "有",
+    "home": "家",
+    "homework": "功課；作業",
+    "know": "認識；知道",
+    "legs": "腿（複數）",
+    "live": "居住",
+    "long": "長的；很久",
+    "love": "愛；超喜歡",
+    "make": "做；製作",
+    "means": "意思是",
+    "morning": "早上",
+    "most": "大部分",
+    "myself": "我自己",
+    "need": "需要",
+    "night": "晚上",
+    "purr": "呼嚕（貓開心時的聲音）",
+    "run": "跑",
+    "school": "學校",
+    "sit": "坐",
+    "sleep": "睡覺",
+    "small": "小的",
+    "sofa": "沙發",
+    "soft": "柔軟的；輕柔的",
+    "sometimes": "有時候",
+    "sound": "聲音",
+    "tail": "尾巴",
+    "time": "時間；次",
+    "tongue": "舌頭",
+    "touch": "碰觸",
+    "well": "好地；嗯"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"belly\" mean?",
+     "options": [
+      "毛",
+      "肚子",
+      "尾巴",
+      "舌頭"
+     ],
+     "answer": 1,
+     "explain": "belly 是「肚子」。你摸我肚子的時候，我可能會咬你。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "belly",
+      "bell",
+      "jelly",
+      "berry"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 belly（肚子）。When you touch my belly, I may bite you.",
+     "speak": "belly"
+    },
+    {
+     "type": "reading",
+     "prompt": "How do I clean myself?",
+     "options": [
+      "With water",
+      "With a brush",
+      "With my tail",
+      "With my tongue"
+     ],
+     "answer": 3,
+     "explain": "文中說 I don't need a bath. I clean myself with my tongue. 我用舌頭把自己舔乾淨。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A rabbit",
+      "A bird",
+      "A cat",
+      "A dog"
+     ],
+     "answer": 2,
+     "explain": "有軟毛和長尾巴、很愛睡、用舌頭清潔、開心時會「呼嚕呼嚕」、愛坐箱子，所以是貓。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "Why boxes are good for homework.",
+      "A cat tells us about its day and the funny things it does.",
+      "A family moves to a new apartment.",
+      "How to give a pet a bath."
+     ],
+     "answer": 1,
+     "explain": "整篇是貓用「我」介紹自己：愛睡、舔毛、咬人、坐箱子、早上叫你起床。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Riddle 4: I Ride on Your Back",
+   "zhTitle": "謎題 4：我騎在你背上",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "strap",
+     "pos": "n.",
+     "ipa": "/stræp/",
+     "zh": "帶子；背帶",
+     "exEn": "The strap of my bag is broken.",
+     "exZh": "我包包的背帶斷了。"
+    },
+    {
+     "en": "shoulder",
+     "pos": "n.",
+     "ipa": "/ˈʃoʊldɚ/",
+     "zh": "肩膀",
+     "exEn": "He puts his hand on my shoulder.",
+     "exZh": "他把手放在我的肩膀上。"
+    },
+    {
+     "en": "zipper",
+     "pos": "n.",
+     "ipa": "/ˈzɪpɚ/",
+     "zh": "拉鍊",
+     "exEn": "My coat has a long zipper.",
+     "exZh": "我的外套有一條長長的拉鍊。"
+    },
+    {
+     "en": "heavy",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/",
+     "zh": "重的",
+     "exEn": "This box is too heavy for me.",
+     "exZh": "這個箱子對我來說太重了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I have two straps. They go over your shoulders.",
+     "zh": "我有兩條背帶，掛在你的肩膀上。",
+     "breakdown": [
+      [
+       "strap",
+       "背帶"
+      ],
+      [
+       "go over...",
+       "越過…；掛在…上"
+      ],
+      [
+       "shoulder",
+       "肩膀"
+      ]
+     ]
+    },
+    {
+     "en": "It opens and closes my big mouth.",
+     "zh": "它可以打開和關上我的大嘴巴。",
+     "breakdown": [
+      [
+       "open",
+       "打開"
+      ],
+      [
+       "close",
+       "關上"
+      ]
+     ]
+    },
+    {
+     "en": "Please clean me out this weekend!",
+     "zh": "這個週末請把我清乾淨吧！",
+     "breakdown": [
+      [
+       "clean...out",
+       "把…清空、清乾淨"
+      ],
+      [
+       "this weekend",
+       "這個週末"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I go to school with you every day. But I never sit at a desk. I ride on your back! I have two straps. They go over your shoulders. I also have a zipper. It opens and closes my big mouth.",
+     "zh": "我每天都跟你一起去上學，可是我從來不坐在書桌前。我騎在你的背上！我有兩條背帶，掛在你的肩膀上。我還有一條拉鍊，它可以打開和關上我的大嘴巴。"
+    },
+    {
+     "en": "What is inside me? Books, notebooks, and a pencil case. A water bottle and your lunch. On Monday, I am very heavy, because your gym clothes are in me too. Sometimes your mom checks me. She finds a test with a low score. Uh-oh.",
+     "zh": "我裡面有什麼？課本、筆記本和鉛筆盒，還有一個水壺和你的午餐。星期一我特別重，因為你的體育服也在我裡面。有時候你媽媽會檢查我，結果找到一張分數很低的考卷。糟糕。"
+    },
+    {
+     "en": "At the very bottom, there are many old things. There is a broken eraser and a cookie from last month. There is also a note from your best friend. You forget about all of them. Please clean me out this weekend! I am a backpack!",
+     "zh": "在我的最底下，有很多舊東西：一個斷掉的橡皮擦、一塊上個月的餅乾，還有一張你好朋友寫給你的紙條。這些你全都忘了。這個週末請把我清乾淨吧！我是一個書包！"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "back": "背",
+    "backpack": "背包；書包",
+    "because": "因為",
+    "best": "最好的",
+    "big": "大的",
+    "books": "書",
+    "bottle": "瓶子（water bottle 水壺）",
+    "bottom": "底部（at the very bottom 在最底下）",
+    "broken": "壞掉的；斷掉的",
+    "case": "盒子（pencil case 鉛筆盒）",
+    "checks": "檢查",
+    "clean": "清理（clean out 清乾淨）",
+    "closes": "關閉",
+    "clothes": "衣服",
+    "cookie": "餅乾",
+    "day": "天",
+    "desk": "書桌",
+    "eraser": "橡皮擦",
+    "every": "每一個",
+    "finds": "找到",
+    "forget": "忘記",
+    "friend": "朋友",
+    "go": "跨過（go over 掛在…上）",
+    "gym": "體育館（gym clothes 體育服）",
+    "have": "有",
+    "heavy": "重的",
+    "inside": "在裡面",
+    "last": "上一個（last month 上個月）",
+    "low": "低的",
+    "lunch": "午餐",
+    "many": "很多",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "month": "月",
+    "mouth": "嘴巴",
+    "never": "從來沒有",
+    "note": "紙條",
+    "notebooks": "筆記本（複數）",
+    "oh": "（uh-oh 糟糕）",
+    "old": "舊的；老的",
+    "opens": "打開",
+    "pencil": "鉛筆",
+    "please": "請；拜託",
+    "ride": "騎；搭乘",
+    "school": "學校",
+    "score": "分數",
+    "shoulders": "肩膀（複數）",
+    "sit": "坐",
+    "sometimes": "有時候",
+    "straps": "背帶（複數）",
+    "test": "考試；考卷",
+    "things": "東西",
+    "two": "二",
+    "uh": "糟糕（uh-oh）",
+    "very": "最…的；非常",
+    "water": "水",
+    "weekend": "週末",
+    "zipper": "拉鍊"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"heavy\" mean?",
+     "options": [
+      "重的",
+      "輕的",
+      "髒的",
+      "大的"
+     ],
+     "answer": 0,
+     "explain": "heavy 是「重的」。星期一多裝了體育服，所以書包特別重。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "heaven",
+      "happy",
+      "healthy",
+      "heavy"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 heavy（重的）。On Monday, I am very heavy.",
+     "speak": "heavy"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why am I very heavy on Monday?",
+     "options": [
+      "Your mom puts her books in me.",
+      "I have a broken zipper.",
+      "Your gym clothes are in me too.",
+      "There is a big cookie in me."
+     ],
+     "answer": 2,
+     "explain": "文中說 On Monday, I am very heavy, because your gym clothes are in me too."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A school desk",
+      "A backpack",
+      "A pencil case",
+      "A lunch box"
+     ],
+     "answer": 1,
+     "explain": "每天跟你上學、騎在你背上、有兩條背帶和拉鍊、裡面裝課本和午餐，所以是書包。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "A backpack tells us what it does and what is inside it.",
+      "A student gets a low score on a test.",
+      "How to make a lunch for school.",
+      "Why gym class is on Monday."
+     ],
+     "answer": 0,
+     "explain": "整篇是書包介紹自己：怎麼揹、裡面裝了什麼、底下藏了哪些舊東西。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Riddle 5: I Have a Tongue but Never Talk",
+   "zhTitle": "謎題 5：我有舌頭卻不說話",
+   "topic": "運動",
+   "words": [
+    {
+     "en": "lace",
+     "pos": "n.",
+     "ipa": "/leɪs/",
+     "zh": "鞋帶",
+     "exEn": "Your laces are long.",
+     "exZh": "你的鞋帶好長。"
+    },
+    {
+     "en": "twin",
+     "pos": "n.",
+     "ipa": "/twɪn/",
+     "zh": "雙胞胎之一",
+     "exEn": "Amy has a twin sister.",
+     "exZh": "Amy 有一個雙胞胎姊妹。"
+    },
+    {
+     "en": "mud",
+     "pos": "n.",
+     "ipa": "/mʌd/",
+     "zh": "泥巴",
+     "exEn": "The dog plays in the mud.",
+     "exZh": "那隻狗在泥巴裡玩。"
+    },
+    {
+     "en": "puddle",
+     "pos": "n.",
+     "ipa": "/ˈpʌdəl/",
+     "zh": "水坑",
+     "exEn": "There is a big puddle on the road.",
+     "exZh": "路上有一個大水坑。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I have a tongue, but I never talk.",
+     "zh": "我有舌頭，可是我從來不說話。",
+     "breakdown": [
+      [
+       "tongue",
+       "舌頭（也指鞋舌）"
+      ],
+      [
+       "never",
+       "從不"
+      ]
+     ]
+    },
+    {
+     "en": "We work hard, so we sometimes smell bad.",
+     "zh": "我們工作很辛苦，所以有時候會很臭。",
+     "breakdown": [
+      [
+       "work hard",
+       "努力工作"
+      ],
+      [
+       "smell bad",
+       "聞起來很臭"
+      ]
+     ]
+    },
+    {
+     "en": "You walk carefully and jump over every puddle.",
+     "zh": "你走路很小心，每個水坑都跳過去。",
+     "breakdown": [
+      [
+       "carefully",
+       "小心地"
+      ],
+      [
+       "jump over...",
+       "跳過…"
+      ],
+      [
+       "puddle",
+       "水坑"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I have a tongue, but I never talk. I have laces, and you tie them every morning. I also have a twin. We look almost the same, but I am for your left foot, and my twin is for your right foot.",
+     "zh": "我有舌頭，可是我從來不說話。我有鞋帶，你每天早上都把它們綁好。我還有一個雙胞胎。我們看起來幾乎一模一樣，不過我是給你的左腳，我的雙胞胎是給你的右腳。"
+    },
+    {
+     "en": "We go everywhere with you. We run on the field and jump on the basketball court. We walk in the rain and the mud. We work hard, so we sometimes smell bad. Please don't put your nose near me!",
+     "zh": "我們跟著你到處跑。我們在操場上跑步，在籃球場上跳。我們在雨裡和泥巴裡走路。我們工作非常辛苦，所以有時候會很臭。拜託不要把鼻子靠近我！"
+    },
+    {
+     "en": "When I am new, I am white and clean. You walk carefully and jump over every puddle. But after a few months, I am gray. My sole is thin, and my laces are dirty. Then you get a new pair, and I sit in the closet with my twin. I am a sneaker!",
+     "zh": "我是新的時候，又白又乾淨。你走路非常小心，每個水坑都跳過去。可是過了幾個月，我就變灰了。我的鞋底變薄，鞋帶也髒了。然後你買了一雙新的，我就和我的雙胞胎待在衣櫃裡。我是一隻球鞋！"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "almost": "幾乎",
+    "bad": "壞的；不好的",
+    "basketball": "籃球",
+    "carefully": "小心地",
+    "clean": "乾淨的",
+    "closet": "衣櫃",
+    "court": "球場",
+    "dirty": "髒的",
+    "every": "每一個",
+    "everywhere": "到處",
+    "few": "一些；少數",
+    "field": "操場",
+    "foot": "腳",
+    "get": "買；得到",
+    "go": "去",
+    "gray": "灰色的",
+    "hard": "努力地；辛苦地",
+    "have": "有",
+    "jump": "跳",
+    "laces": "鞋帶（複數）",
+    "left": "左邊的",
+    "look": "看起來",
+    "months": "月（複數）",
+    "morning": "早上",
+    "mud": "泥巴",
+    "near": "近的",
+    "never": "從來沒有",
+    "new": "新的",
+    "nose": "鼻子",
+    "pair": "一雙；一對",
+    "please": "請；拜託",
+    "puddle": "水坑",
+    "put": "放",
+    "rain": "雨",
+    "right": "右邊的",
+    "run": "跑",
+    "same": "一樣的",
+    "sit": "坐",
+    "smell": "聞起來",
+    "sneaker": "球鞋；運動鞋",
+    "sole": "鞋底",
+    "sometimes": "有時候",
+    "talk": "說話",
+    "thin": "薄的",
+    "tie": "綁",
+    "tongue": "舌頭（這裡指鞋舌）",
+    "twin": "雙胞胎之一",
+    "walk": "走路",
+    "white": "白色的",
+    "work": "工作；作品"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"puddle\" mean?",
+     "options": [
+      "泥巴",
+      "鞋帶",
+      "衣櫃",
+      "水坑"
+     ],
+     "answer": 3,
+     "explain": "puddle 是「水坑」。鞋子新的時候，你會小心跳過每個水坑。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pudding",
+      "poodle",
+      "puddle",
+      "paddle"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 puddle（水坑）。You jump over every puddle.",
+     "speak": "puddle"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens to me after a few months?",
+     "options": [
+      "I can talk.",
+      "I am gray, and my sole is thin.",
+      "I am white and clean again.",
+      "I get a new tongue."
+     ],
+     "answer": 1,
+     "explain": "文中說 after a few months, I am gray. My sole is thin, and my laces are dirty."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A sneaker",
+      "A sock",
+      "A glove",
+      "A basketball"
+     ],
+     "answer": 0,
+     "explain": "有鞋舌、有鞋帶、一左一右成對、會在操場跑、穿久了鞋底變薄，所以是球鞋。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "Two twins play basketball in the rain.",
+      "How to wash dirty clothes.",
+      "Why people like white shoes.",
+      "A sneaker tells us about its life, from new to old."
+     ],
+     "answer": 3,
+     "explain": "整篇是球鞋介紹自己：跟著你到處跑，從新的白鞋一直穿到變舊。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Riddle 6: I Am Always Cold Inside",
+   "zhTitle": "謎題 6：我的裡面一直都很冷",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "quiet",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/",
+     "zh": "安靜的；小聲的",
+     "exEn": "Please be quiet in the library.",
+     "exZh": "在圖書館請保持安靜。"
+    },
+    {
+     "en": "fresh",
+     "pos": "adj.",
+     "ipa": "/freʃ/",
+     "zh": "新鮮的",
+     "exEn": "I like fresh fruit.",
+     "exZh": "我喜歡新鮮的水果。"
+    },
+    {
+     "en": "magnet",
+     "pos": "n.",
+     "ipa": "/ˈmæɡnɪt/",
+     "zh": "磁鐵",
+     "exEn": "The magnet holds the photo on the door.",
+     "exZh": "磁鐵把照片固定在門上。"
+    },
+    {
+     "en": "calendar",
+     "pos": "n.",
+     "ipa": "/ˈkæləndɚ/",
+     "zh": "日曆；行事曆",
+     "exEn": "Look at the calendar. Today is Friday.",
+     "exZh": "看看日曆，今天是星期五。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Thanks to me, food stays fresh for days.",
+     "zh": "多虧了我，食物可以新鮮好幾天。",
+     "breakdown": [
+      [
+       "thanks to...",
+       "多虧了…"
+      ],
+      [
+       "stay fresh",
+       "保持新鮮"
+      ],
+      [
+       "for days",
+       "好幾天"
+      ]
+     ]
+    },
+    {
+     "en": "When you open my door, a little light turns on.",
+     "zh": "你打開我的門時，一盞小燈會亮起來。",
+     "breakdown": [
+      [
+       "turn on",
+       "打開（燈）；亮起"
+      ]
+     ]
+    },
+    {
+     "en": "Ten minutes later, he comes back and does it again.",
+     "zh": "十分鐘後，他又回來，再做一次一樣的事。",
+     "breakdown": [
+      [
+       "...later",
+       "…之後"
+      ],
+      [
+       "come back",
+       "回來"
+      ],
+      [
+       "do it again",
+       "再做一次"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I stand in the kitchen all day and all night. I never sleep. I make a quiet sound, like \"Mmmm.\" Inside me, it is always cold. I keep milk, eggs, fruit, and last night's dinner. Thanks to me, food stays fresh for days.",
+     "zh": "我白天晚上都站在廚房裡，從來不睡覺。我會發出很小的聲音，像是「嗯——」。我的裡面一直都很冷。我裝著牛奶、蛋、水果，還有昨天晚上的剩菜。多虧了我，食物可以新鮮好幾天。"
+    },
+    {
+     "en": "My door is a busy place. It has magnets, photos, and a school calendar. When you open my door, a little light turns on. When you close it, the light turns off. Is it really off? You can't see it, so you never know!",
+     "zh": "我的門是個很熱鬧的地方，上面有磁鐵、照片，還有學校的行事曆。你打開我的門時，一盞小燈會亮起來；你關上門時，燈就關掉了。它真的關掉了嗎？你看不到，所以你永遠不會知道！"
+    },
+    {
+     "en": "People are funny. A boy opens my door. He looks inside for a long time. Then he closes it. He takes nothing. Ten minutes later, he comes back and does it again. Please close my door fast! The cold air gets out. I am a fridge!",
+     "zh": "人類很好笑。一個男生打開我的門，往裡面看了好久，然後把門關上，什麼都沒拿。十分鐘後，他又回來，再做一次一樣的事。請快點關上我的門！冷空氣會跑出去。我是一台冰箱！"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "air": "空氣",
+    "all": "全部",
+    "always": "總是；永遠",
+    "back": "回來（come back）",
+    "boy": "男孩",
+    "busy": "熱鬧的；東西很多的",
+    "calendar": "行事曆；日曆",
+    "close": "關上",
+    "closes": "關上",
+    "cold": "冰冷的",
+    "comes": "來",
+    "day": "天",
+    "days": "天（複數）",
+    "dinner": "晚餐",
+    "door": "門",
+    "eggs": "蛋（複數）",
+    "fast": "快的；很快地",
+    "food": "食物",
+    "fresh": "新鮮的",
+    "fridge": "冰箱",
+    "fruit": "水果",
+    "funny": "好笑的",
+    "gets": "跑（出去）（gets out）",
+    "has": "有",
+    "inside": "裡面",
+    "keep": "存放；保存",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "last": "昨（last night 昨晚）",
+    "later": "之後",
+    "light": "燈",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "magnets": "磁鐵（複數）",
+    "make": "做；製作",
+    "milk": "牛奶",
+    "minutes": "分鐘",
+    "mmmm": "嗯——（低低的聲音）",
+    "never": "從來沒有",
+    "night": "晚上",
+    "night's": "晚上的（last night's dinner 昨晚的晚餐）",
+    "nothing": "沒有東西",
+    "open": "打開",
+    "opens": "打開",
+    "people": "人們",
+    "photos": "照片（複數）",
+    "place": "地方",
+    "please": "請；拜託",
+    "quiet": "安靜的；小聲的",
+    "really": "真的",
+    "school": "學校",
+    "see": "看見",
+    "sleep": "睡覺",
+    "sound": "聲音",
+    "stand": "站",
+    "stays": "保持",
+    "takes": "拿；花（時間）",
+    "ten": "十",
+    "thanks": "多虧（thanks to）",
+    "time": "時間；次",
+    "turns": "（燈）打開／關掉（turn on/off）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"fresh\" mean?",
+     "options": [
+      "安靜的",
+      "好笑的",
+      "新鮮的",
+      "冷的"
+     ],
+     "answer": 2,
+     "explain": "fresh 是「新鮮的」。Thanks to me, food stays fresh for days."
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "fish",
+      "fresh",
+      "flesh",
+      "French"
+     ],
+     "answer": 1,
+     "explain": "聽到的是 fresh（新鮮的）。食物可以新鮮好幾天。",
+     "speak": "fresh"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is on my door?",
+     "options": [
+      "Magnets, photos, and a school calendar",
+      "A clock and a mirror",
+      "Books and pencils",
+      "A big TV"
+     ],
+     "answer": 0,
+     "explain": "文中說 It has magnets, photos, and a school calendar."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "An oven",
+      "A washing machine",
+      "A closet",
+      "A fridge"
+     ],
+     "answer": 3,
+     "explain": "站在廚房、整天不睡、裡面一直很冷、放牛奶和剩菜、開門燈會亮，所以是冰箱。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "How to make a school calendar.",
+      "Why lights turn off at night.",
+      "A fridge tells us what it does and what people do with it.",
+      "A boy cooks dinner for his family."
+     ],
+     "answer": 2,
+     "explain": "整篇是冰箱介紹自己：保冷保鮮、門上貼滿東西，還有人一直開門又關門。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Riddle 7: I Have a Face and Two Hands",
+   "zhTitle": "謎題 7：我有臉也有兩隻手",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "hand",
+     "pos": "n.",
+     "ipa": "/hænd/",
+     "zh": "手；（鐘錶的）指針",
+     "exEn": "The short hand is on the three.",
+     "exZh": "短針指在三。"
+    },
+    {
+     "en": "ring",
+     "pos": "v.",
+     "ipa": "/rɪŋ/",
+     "zh": "（鈴）響",
+     "exEn": "The phone rings in the kitchen.",
+     "exZh": "電話在廚房響了。"
+    },
+    {
+     "en": "loud",
+     "pos": "adj.",
+     "ipa": "/laʊd/",
+     "zh": "大聲的",
+     "exEn": "The music is too loud.",
+     "exZh": "音樂太大聲了。"
+    },
+    {
+     "en": "shout",
+     "pos": "v.",
+     "ipa": "/ʃaʊt/",
+     "zh": "大喊",
+     "exEn": "Don't shout in the classroom.",
+     "exZh": "不要在教室大喊。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "They go around and around my face all day.",
+     "zh": "它們整天在我的臉上繞啊繞。",
+     "breakdown": [
+      [
+       "go around",
+       "繞著轉"
+      ],
+      [
+       "all day",
+       "一整天"
+      ]
+     ]
+    },
+    {
+     "en": "I want you to get up for school.",
+     "zh": "我要你起床去上學。",
+     "breakdown": [
+      [
+       "want sb. to...",
+       "要某人去做…"
+      ],
+      [
+       "get up",
+       "起床"
+      ]
+     ]
+    },
+    {
+     "en": "At last, you jump out of bed and shout, \"I'm late!\"",
+     "zh": "最後，你從床上跳起來大喊：「我遲到了！」",
+     "breakdown": [
+      [
+       "at last",
+       "最後；終於"
+      ],
+      [
+       "jump out of bed",
+       "從床上跳起來"
+      ],
+      [
+       "shout",
+       "大喊"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I have a face, but no eyes or nose. I have two hands, but no fingers. One hand is short, and one hand is long. They go around and around my face all day. I sit next to your bed.",
+     "zh": "我有一張臉，可是沒有眼睛也沒有鼻子。我有兩隻手，可是沒有手指。一隻手短，一隻手長，它們整天在我的臉上繞啊繞。我就待在你的床旁邊。"
+    },
+    {
+     "en": "At night, I am very quiet. I only say, \"Tick, tock, tick, tock.\" But at seven in the morning, I ring. \"Ring! Ring! Ring!\" I am loud, and I don't stop. That is my job. I want you to get up for school.",
+     "zh": "晚上我很安靜，只會說：「滴答、滴答。」可是早上七點，我就響了：「鈴！鈴！鈴！」我很大聲，而且不會停。那是我的工作，我要你起床去上學。"
+    },
+    {
+     "en": "But you don't love me. You hit the button on my head. You say, \"Five more minutes.\" Then you sleep again. Five minutes later, I ring again. And again. At last, you jump out of bed and shout, \"I'm late!\" Don't be angry with me. I am an alarm clock!",
+     "zh": "可是你不喜歡我。你拍了一下我頭上的按鈕，說：「再五分鐘就好。」然後又睡著了。五分鐘後，我又響了，一次又一次。最後，你從床上跳起來大喊：「我遲到了！」不要生我的氣。我是一個鬧鐘！"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "alarm": "鬧鈴（alarm clock 鬧鐘）",
+    "all": "全部",
+    "angry": "生氣的",
+    "around": "在…周圍；到處",
+    "bed": "床",
+    "button": "按鈕",
+    "clock": "時鐘",
+    "day": "天",
+    "eyes": "眼睛",
+    "face": "臉；（鐘的）錶面",
+    "fingers": "手指（複數）",
+    "five": "五",
+    "get": "起（get up 起床）",
+    "go": "繞（go around 繞著轉）",
+    "hand": "指針；手",
+    "hands": "（鐘錶的）指針；手",
+    "have": "有",
+    "head": "頭",
+    "hit": "打；拍",
+    "job": "工作",
+    "jump": "跳",
+    "last": "最後（at last 終於）",
+    "late": "遲到的",
+    "later": "之後",
+    "long": "長的；很久",
+    "loud": "大聲的",
+    "love": "愛；超喜歡",
+    "minutes": "分鐘（複數）",
+    "more": "再（five more minutes 再五分鐘）",
+    "morning": "早上",
+    "next": "在…旁邊（next to）",
+    "night": "晚上",
+    "nose": "鼻子",
+    "one": "一；一個",
+    "only": "只有",
+    "quiet": "安靜的",
+    "ring": "（鈴）響；鈴聲",
+    "say": "說",
+    "school": "學校",
+    "seven": "七",
+    "short": "短的",
+    "shout": "大喊",
+    "sit": "坐",
+    "sleep": "睡覺",
+    "stop": "停止；阻止",
+    "tick": "滴答（時鐘聲）",
+    "tock": "答（滴答的「答」）",
+    "two": "二",
+    "want": "想要"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"loud\" mean?",
+     "options": [
+      "短的",
+      "大聲的",
+      "安靜的",
+      "生氣的"
+     ],
+     "answer": 1,
+     "explain": "loud 是「大聲的」。早上七點，鬧鐘響得很大聲，而且不會停。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "loud",
+      "load",
+      "cloud",
+      "round"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 loud（大聲的）。I am loud, and I don't stop.",
+     "speak": "loud"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do you do when I ring?",
+     "options": [
+      "You give me breakfast.",
+      "You turn on the light.",
+      "You put me in a box.",
+      "You hit the button on my head."
+     ],
+     "answer": 3,
+     "explain": "文中說 You hit the button on my head. You say, \"Five more minutes.\""
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A radio",
+      "A doorbell",
+      "An alarm clock",
+      "A phone"
+     ],
+     "answer": 2,
+     "explain": "有「臉」和長短兩根「手」（指針）、會滴答響、早上七點大響叫你起床、頭上有按鈕，所以是鬧鐘。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "Why people need five more minutes.",
+      "An alarm clock tells us about its job and how people feel about it.",
+      "A student is late for a test.",
+      "How to tell the time."
+     ],
+     "answer": 1,
+     "explain": "整篇是鬧鐘介紹自己：負責叫人起床，可是大家都不喜歡它。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Riddle 8: I Feed a Hungry Friend",
+   "zhTitle": "謎題 8：我餵飽一位肚子餓的朋友",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "energy",
+     "pos": "n.",
+     "ipa": "/ˈenɚdʒi/",
+     "zh": "能量；精力",
+     "exEn": "Kids have a lot of energy.",
+     "exZh": "小孩有很多精力。"
+    },
+    {
+     "en": "screen",
+     "pos": "n.",
+     "ipa": "/skriːn/",
+     "zh": "螢幕",
+     "exEn": "The TV has a big screen.",
+     "exZh": "那台電視的螢幕很大。"
+    },
+    {
+     "en": "battery",
+     "pos": "n.",
+     "ipa": "/ˈbætəri/",
+     "zh": "電池",
+     "exEn": "My watch needs a new battery.",
+     "exZh": "我的手錶需要換新電池。"
+    },
+    {
+     "en": "percent",
+     "pos": "n.",
+     "ipa": "/pɚˈsent/",
+     "zh": "百分比；百分之…",
+     "exEn": "Fifty percent of the students are girls.",
+     "exZh": "學生裡百分之五十是女生。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "One end of me goes into the wall.",
+     "zh": "我的一頭插在牆上。",
+     "breakdown": [
+      [
+       "one end",
+       "一端；一頭"
+      ],
+      [
+       "go into...",
+       "插進…"
+      ]
+     ]
+    },
+    {
+     "en": "When its battery is low, it shows a red line.",
+     "zh": "它的電池快沒電時，會出現一條紅線。",
+     "breakdown": [
+      [
+       "battery",
+       "電池"
+      ],
+      [
+       "low",
+       "低的；不足的"
+      ],
+      [
+       "show",
+       "顯示"
+      ]
+     ]
+    },
+    {
+     "en": "In the morning, its battery is full again, at one hundred percent.",
+     "zh": "到了早上，它的電池又滿了，百分之百。",
+     "breakdown": [
+      [
+       "full",
+       "滿的"
+      ],
+      [
+       "one hundred percent",
+       "百分之百"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I have a long, thin body. One end of me goes into the wall. The other end goes into a phone. I don't move or talk, but I do an important job. I give energy to my friend with the bright screen.",
+     "zh": "我有一個又長又細的身體。我的一頭插在牆上，另一頭插進手機。我不會動也不會說話，可是我做的是一件很重要的工作：我把能量送給我那位有著明亮螢幕的朋友。"
+    },
+    {
+     "en": "My friend is popular. People use it to watch videos, play games, and send messages. So it gets hungry fast. When its battery is low, it shows a red line. Then everyone looks for me. \"Where is it?\"",
+     "zh": "我的朋友非常受歡迎。大家用它看影片、玩遊戲、傳訊息，所以它很快就餓了。它的電池快沒電時，會出現一條紅線。這時大家都開始找我：「在哪裡？」"
+    },
+    {
+     "en": "At night, we rest together next to the bed. In the morning, its battery is full again, at one hundred percent. But people often lose me. They leave me at hotels or at school. Some families have five of me in one drawer, but they still can't find one! I am a phone charger!",
+     "zh": "晚上，我們一起在床邊休息。到了早上，它的電池又滿了，百分之百。可是人們常常把我弄丟，把我留在飯店或學校。有些家庭一個抽屜裡就有五個我，可是需要的時候還是找不到！我是一個手機充電器！"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "battery": "電池",
+    "bed": "床",
+    "body": "身體",
+    "bright": "明亮的",
+    "charger": "充電器",
+    "drawer": "抽屜",
+    "end": "一端；末端",
+    "energy": "能量",
+    "everyone": "每個人",
+    "families": "家庭",
+    "fast": "快的；很快地",
+    "find": "找到",
+    "five": "五",
+    "friend": "朋友",
+    "full": "滿的",
+    "games": "遊戲",
+    "gets": "變得",
+    "give": "給",
+    "goes": "插進（goes into）",
+    "have": "有",
+    "hotels": "飯店（複數）",
+    "hundred": "百",
+    "hungry": "餓的",
+    "important": "重要的",
+    "job": "工作",
+    "leave": "留下；忘在",
+    "line": "一排；一條線",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lose": "弄丟",
+    "low": "低的；（電量）不足的",
+    "messages": "訊息（複數）",
+    "morning": "早上",
+    "move": "移動",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "often": "常常",
+    "one": "一；一個",
+    "other": "其他的",
+    "people": "人們",
+    "percent": "百分之…",
+    "phone": "手機",
+    "play": "玩；下（棋）",
+    "popular": "受歡迎的",
+    "red": "紅色的",
+    "rest": "休息",
+    "school": "學校",
+    "screen": "螢幕",
+    "send": "傳送",
+    "shows": "顯示",
+    "some": "一些",
+    "still": "還是；仍然",
+    "talk": "說話",
+    "thin": "細的",
+    "together": "一起",
+    "use": "使用",
+    "videos": "影片（複數）",
+    "wall": "牆",
+    "watch": "看"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"battery\" mean?",
+     "options": [
+      "電池",
+      "螢幕",
+      "抽屜",
+      "牆壁"
+     ],
+     "answer": 0,
+     "explain": "battery 是「電池」。電池快沒電時，手機會出現一條紅線。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "butter",
+      "bakery",
+      "batter",
+      "battery"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 battery（電池）。In the morning, its battery is full again.",
+     "speak": "battery"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens when my friend's battery is low?",
+     "options": [
+      "It turns off the light.",
+      "It sends me a message.",
+      "It shows a red line, and everyone looks for me.",
+      "It plays a song."
+     ],
+     "answer": 2,
+     "explain": "文中說 When its battery is low, it shows a red line. Then everyone looks for me."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A remote",
+      "A phone charger",
+      "A phone",
+      "A lamp"
+     ],
+     "answer": 1,
+     "explain": "一頭插牆壁、一頭插手機、幫有螢幕的朋友補充能量、常常被弄丟，所以是手機充電器。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "A phone charger tells us about its job and how people often lose it.",
+      "A family buys a new phone.",
+      "How to play games on a phone.",
+      "Why hotels have big drawers."
+     ],
+     "answer": 0,
+     "explain": "整篇是充電器介紹自己：幫手機充電，大家需要它，卻又常常找不到。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Riddle 9: I Can Look Like a Dragon",
+   "zhTitle": "謎題 9：我可以變成一條龍",
+   "topic": "自然",
+   "words": [
+    {
+     "en": "travel",
+     "pos": "v.",
+     "ipa": "/ˈtrævəl/",
+     "zh": "旅行；移動",
+     "exEn": "We travel to Tainan by train.",
+     "exZh": "我們搭火車去台南旅行。"
+    },
+    {
+     "en": "shape",
+     "pos": "n.",
+     "ipa": "/ʃeɪp/",
+     "zh": "形狀",
+     "exEn": "This cookie has a heart shape.",
+     "exZh": "這塊餅乾是愛心的形狀。"
+    },
+    {
+     "en": "tiny",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/",
+     "zh": "很小的",
+     "exEn": "A tiny bug is on my desk.",
+     "exZh": "我的桌上有一隻很小的蟲。"
+    },
+    {
+     "en": "fluffy",
+     "pos": "adj.",
+     "ipa": "/ˈflʌfi/",
+     "zh": "蓬鬆柔軟的",
+     "exEn": "The puppy is white and fluffy.",
+     "exZh": "那隻小狗白白的，毛很蓬鬆。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I have no feet, but I travel far.",
+     "zh": "我沒有腳，卻可以去很遠的地方。",
+     "breakdown": [
+      [
+       "feet",
+       "腳（foot 的複數）"
+      ],
+      [
+       "travel far",
+       "移動到很遠的地方"
+      ]
+     ]
+    },
+    {
+     "en": "I change my shape all the time.",
+     "zh": "我的形狀一直在變。",
+     "breakdown": [
+      [
+       "change",
+       "改變"
+      ],
+      [
+       "shape",
+       "形狀"
+      ],
+      [
+       "all the time",
+       "一直；總是"
+      ]
+     ]
+    },
+    {
+     "en": "But without me, there is no rain, and plants cannot grow.",
+     "zh": "可是沒有我，就不會下雨，植物也沒辦法長大。",
+     "breakdown": [
+      [
+       "without...",
+       "沒有…"
+      ],
+      [
+       "plants",
+       "植物"
+      ],
+      [
+       "grow",
+       "生長"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I live high up in the sky. I have no feet, but I travel far. The wind pushes me from city to city. I change my shape all the time. I can look like a sheep, a dragon, or an ice cream cone.",
+     "zh": "我住在高高的天空上。我沒有腳，卻可以去很遠的地方。風把我從一個城市推到另一個城市。我的形狀一直在變，我可以看起來像一隻羊、一條龍，或是一支冰淇淋甜筒。"
+    },
+    {
+     "en": "What am I made of? Tiny drops of water or tiny pieces of ice. Each drop is very small, but I have millions of them. On a nice day, I am white and fluffy. But when I get thick and heavy with water, I turn dark gray.",
+     "zh": "我是什麼做成的？我是由很小很小的水滴或小冰晶組成的。每一顆水滴都非常小，可是我裡面有好幾百萬顆。天氣好的時候，我白白的、蓬蓬的。可是當我變得很厚、裝滿了水，我就變成深灰色。"
+    },
+    {
+     "en": "My drops get bigger and heavier. They fall to the ground. People open their umbrellas and run inside. Sometimes I cover the sun all day, and people feel sad. But without me, there is no rain, and plants cannot grow. I am a cloud!",
+     "zh": "我的水滴變得更大、更重，落到地面上。人們撐開雨傘，跑進室內。有時候我整天把太陽遮住，大家會覺得難過。可是沒有我，就不會下雨，植物也沒辦法長大。我是一朵雲！"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "bigger": "更大的",
+    "cannot": "不能",
+    "change": "改變",
+    "city": "城市",
+    "cloud": "雲",
+    "cone": "甜筒",
+    "cover": "遮住；蓋住",
+    "cream": "奶油（ice cream 冰淇淋）",
+    "dark": "暗的；深色的",
+    "day": "天",
+    "dragon": "龍",
+    "drop": "滴；水滴",
+    "drops": "滴（水滴）",
+    "each": "每一個",
+    "fall": "跌倒；落下",
+    "far": "遠的",
+    "feel": "覺得",
+    "feet": "腳（複數）",
+    "fluffy": "蓬鬆柔軟的",
+    "get": "變得",
+    "gray": "灰色的",
+    "ground": "地面",
+    "grow": "生長；長大",
+    "have": "有",
+    "heavier": "更重的",
+    "heavy": "重的",
+    "high": "高高地",
+    "ice": "冰",
+    "inside": "到室內",
+    "like": "喜歡；像",
+    "live": "居住",
+    "look": "看起來",
+    "made": "做成的（be made of 由…組成）",
+    "millions": "好幾百萬",
+    "nice": "好的；友善的",
+    "open": "打開",
+    "people": "人們",
+    "pieces": "小塊（tiny pieces of ice 小冰晶）",
+    "plants": "植物（複數）",
+    "pushes": "推",
+    "rain": "雨",
+    "run": "跑",
+    "sad": "難過的",
+    "shape": "形狀",
+    "sheep": "羊",
+    "sky": "天空",
+    "small": "小的",
+    "sometimes": "有時候",
+    "sun": "太陽",
+    "thick": "厚的",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "travel": "旅行；移動",
+    "turn": "變成",
+    "umbrellas": "雨傘（複數）",
+    "water": "水",
+    "white": "白色的",
+    "wind": "風",
+    "without": "沒有；不帶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"tiny\" mean?",
+     "options": [
+      "很重的",
+      "很厚的",
+      "很遠的",
+      "很小的"
+     ],
+     "answer": 3,
+     "explain": "tiny 是「很小的」。雲是由很小很小的水滴或冰晶組成的。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"On a nice day, I am white and fluffy.\" What does \"fluffy\" mean?",
+     "options": [
+      "Hot and dry",
+      "Thin and long",
+      "Soft and light, like cotton",
+      "Dark and heavy"
+     ],
+     "answer": 2,
+     "explain": "天氣好的時候，雲白白的、像棉花一樣蓬蓬軟軟的，所以 fluffy 是「蓬鬆柔軟的」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When do I turn dark gray?",
+     "options": [
+      "When children look at me",
+      "When I get thick and heavy with water",
+      "When the wind pushes me",
+      "On a nice day"
+     ],
+     "answer": 1,
+     "explain": "文中說 when I get thick and heavy with water, I turn dark gray."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A cloud",
+      "The wind",
+      "The sun",
+      "A bird"
+     ],
+     "answer": 0,
+     "explain": "住在天上、被風推著走、形狀一直變、由小水滴或冰晶組成、會變灰然後下雨，所以是雲。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "Children draw dragons on a nice day.",
+      "How to make ice cream at home.",
+      "Why plants need the sun.",
+      "A cloud tells us what it is made of and how it gives us rain."
+     ],
+     "answer": 3,
+     "explain": "整篇是雲介紹自己：會飄、會變形狀、由水滴組成，最後變成雨落下來。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Riddle 10: I Shine, but I Have No Light",
+   "zhTitle": "謎題 10：我會發亮，卻沒有自己的光",
+   "topic": "自然",
+   "words": [
+    {
+     "en": "half",
+     "pos": "n.",
+     "ipa": "/hæf/",
+     "zh": "一半",
+     "exEn": "I eat half of the cake.",
+     "exZh": "我吃了一半的蛋糕。"
+    },
+    {
+     "en": "circle",
+     "pos": "n.",
+     "ipa": "/ˈsɝːkəl/",
+     "zh": "圓形；圓圈",
+     "exEn": "Draw a circle on the paper.",
+     "exZh": "在紙上畫一個圓。"
+    },
+    {
+     "en": "shine",
+     "pos": "v.",
+     "ipa": "/ʃaɪn/",
+     "zh": "發光；照耀",
+     "exEn": "The stars shine at night.",
+     "exZh": "星星在夜裡閃耀。"
+    },
+    {
+     "en": "footprint",
+     "pos": "n.",
+     "ipa": "/ˈfʊtprɪnt/",
+     "zh": "腳印",
+     "exEn": "I see footprints in the snow.",
+     "exZh": "我看到雪地上的腳印。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I am round, but I don't always look round.",
+     "zh": "我是圓的，可是我看起來不一定是圓的。",
+     "breakdown": [
+      [
+       "round",
+       "圓的"
+      ],
+      [
+       "not always",
+       "不一定；不總是"
+      ],
+      [
+       "look...",
+       "看起來…"
+      ]
+     ]
+    },
+    {
+     "en": "I shine in the dark sky, but I have no light of my own.",
+     "zh": "我在黑暗的天空中發亮，可是我自己並不會發光。",
+     "breakdown": [
+      [
+       "shine",
+       "發亮"
+      ],
+      [
+       "of my own",
+       "我自己的"
+      ]
+     ]
+    },
+    {
+     "en": "Their footprints are still here, because no wind blows them away.",
+     "zh": "他們的腳印到現在還在，因為沒有風把它們吹走。",
+     "breakdown": [
+      [
+       "footprints",
+       "腳印"
+      ],
+      [
+       "still",
+       "仍然"
+      ],
+      [
+       "blow...away",
+       "把…吹走"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "You can see me at night, and sometimes in the day too. I am round, but I don't always look round. Some nights, I look like a thin smile. Some nights, I look like half a cookie. About once a month, I look like a full circle.",
+     "zh": "你晚上看得到我，有時候白天也看得到。我是圓的，可是我看起來不一定是圓的。有些晚上，我看起來像一個細細的微笑；有些晚上，我看起來像半塊餅乾。大約每個月一次，我看起來是一個完整的圓。"
+    },
+    {
+     "en": "I shine in the dark sky, but I have no light of my own. The sun shines on me, and I send its light back to you. I am much smaller than the earth. I go around the earth again and again.",
+     "zh": "我在黑暗的天空中發亮，可是我自己並不會發光。太陽照在我身上，我再把它的光反射給你。我比地球小很多。我繞著地球轉了一圈又一圈。"
+    },
+    {
+     "en": "On me, there is no air, no rain, and no wind. A few people visited me a long time ago. Their footprints are still here, because no wind blows them away. In Taiwan, families look at me and eat mooncakes in the fall. I am the moon!",
+     "zh": "我這裡沒有空氣、沒有雨，也沒有風。很久以前，有幾個人來拜訪過我。他們的腳印到現在還在，因為沒有風把它們吹走。在台灣，秋天的時候，一家人會一起看著我吃月餅。我是月亮！"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "ago": "…以前",
+    "air": "空氣",
+    "always": "總是；永遠",
+    "around": "在…周圍；到處",
+    "away": "離開；遠離",
+    "back": "回去（send back 反射回去）",
+    "because": "因為",
+    "blows": "吹",
+    "circle": "圓形",
+    "cookie": "餅乾",
+    "dark": "黑暗的",
+    "day": "天",
+    "earth": "地球",
+    "eat": "吃",
+    "fall": "秋天",
+    "families": "家庭",
+    "few": "一些；少數",
+    "footprints": "腳印（複數）",
+    "full": "完整的",
+    "go": "繞（go around 繞著轉）",
+    "half": "一半",
+    "have": "有",
+    "here": "這裡",
+    "light": "光",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "look": "看起來",
+    "month": "月",
+    "moon": "月亮",
+    "mooncakes": "月餅（複數）",
+    "much": "很多",
+    "night": "晚上",
+    "nights": "晚上",
+    "once": "一次",
+    "own": "自己的（of my own）",
+    "people": "人們",
+    "rain": "雨",
+    "round": "圓的",
+    "see": "看見",
+    "send": "送（send back 反射回去）",
+    "shine": "發光；照耀",
+    "shines": "照耀",
+    "sky": "天空",
+    "smaller": "比較小的",
+    "smile": "微笑",
+    "some": "一些",
+    "sometimes": "有時候",
+    "still": "還是；仍然",
+    "sun": "太陽",
+    "taiwan": "台灣",
+    "thin": "細的",
+    "time": "時間；次",
+    "visited": "拜訪過",
+    "wind": "風"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"footprint\" mean?",
+     "options": [
+      "圓圈",
+      "微笑",
+      "腳印",
+      "月餅"
+     ],
+     "answer": 2,
+     "explain": "footprint 是「腳印」。很久以前有人來過，他們的腳印到現在還在。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "shy",
+      "shine",
+      "shin",
+      "spine"
+     ],
+     "answer": 1,
+     "explain": "聽到的是 shine（發光）。I shine in the dark sky.",
+     "speak": "shine"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why are the footprints still here?",
+     "options": [
+      "Because no wind blows them away",
+      "Because people visit every year",
+      "Because it rains every day",
+      "Because the sun is very hot"
+     ],
+     "answer": 0,
+     "explain": "文中說 Their footprints are still here, because no wind blows them away."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "The sun",
+      "A star",
+      "The earth",
+      "The moon"
+     ],
+     "answer": 3,
+     "explain": "晚上看得到、形狀會變、大約每個月圓一次、自己不會發光、繞著地球轉，中秋節大家會看著它吃月餅，所以是月亮。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "How to make mooncakes.",
+      "Why the earth is bigger than the sun.",
+      "The moon tells us how it looks, how it shines, and what is on it.",
+      "Some people take a trip to the sun."
+     ],
+     "answer": 2,
+     "explain": "整篇是月亮介紹自己：形狀會變、反射太陽光、上面沒有空氣和風。"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Riddle 11: I Am Slow, but I Am the Most Important",
+   "zhTitle": "謎題 11：我很慢，卻是最重要的",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "square",
+     "pos": "n.",
+     "ipa": "/skwer/",
+     "zh": "正方形；方格",
+     "exEn": "Cut the paper into small squares.",
+     "exZh": "把紙剪成小方格。"
+    },
+    {
+     "en": "piece",
+     "pos": "n.",
+     "ipa": "/piːs/",
+     "zh": "（棋）子；一塊",
+     "exEn": "Each player has sixteen pieces.",
+     "exZh": "每位棋手都有十六個棋子。"
+    },
+    {
+     "en": "direction",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃən/",
+     "zh": "方向",
+     "exEn": "Which direction is the station?",
+     "exZh": "車站在哪個方向？"
+    },
+    {
+     "en": "escape",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/",
+     "zh": "逃走；逃脫",
+     "exEn": "The bird escapes from the cage.",
+     "exZh": "那隻鳥從籠子裡逃走了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I can only move one square at a time, but I can go in any direction.",
+     "zh": "我一次只能走一格，不過我可以往任何方向走。",
+     "breakdown": [
+      [
+       "only",
+       "只"
+      ],
+      [
+       "at a time",
+       "一次"
+      ],
+      [
+       "in any direction",
+       "往任何方向"
+      ]
+     ]
+    },
+    {
+     "en": "The other team wants to trap me, and my team must keep me safe.",
+     "zh": "對方想要困住我，我的隊伍一定要保護我的安全。",
+     "breakdown": [
+      [
+       "trap",
+       "困住"
+      ],
+      [
+       "must",
+       "必須"
+      ],
+      [
+       "keep...safe",
+       "保護…的安全"
+      ]
+     ]
+    },
+    {
+     "en": "When I cannot escape, the game is over.",
+     "zh": "當我逃不掉的時候，棋局就結束了。",
+     "breakdown": [
+      [
+       "escape",
+       "逃脫"
+      ],
+      [
+       "be over",
+       "結束"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I live on a board with sixty-four squares. Half of them are light, and half are dark. My team has sixteen pieces, and I am one of them. I am the tallest one, with a small cross on top of my head.",
+     "zh": "我住在一個有六十四個格子的棋盤上。其中一半是淺色的，一半是深色的。我的隊伍有十六個棋子，我是其中一個，而且是最高的那一個。我的頭頂上有一個小小的十字架。"
+    },
+    {
+     "en": "I am not fast or strong. I can only move one square at a time, but I can go in any direction. My queen is much stronger. She can fly across the whole board! But I am still the most important piece.",
+     "zh": "我跑不快，也不強壯。我一次只能走一格，不過我可以往任何方向走。我的皇后比我強多了，她可以飛過整個棋盤！可是我仍然是最重要的棋子。"
+    },
+    {
+     "en": "Why am I so important? Because the game is all about me. The other team wants to trap me, and my team must keep me safe. When I am in danger, someone says, \"Check!\" When I cannot escape, the game is over. That is \"checkmate.\" I am the king in chess!",
+     "zh": "為什麼我這麼重要？因為整盤棋都圍繞著我。對方想要困住我，我的隊伍一定要保護我的安全。我有危險的時候，有人會說：「將軍！」當我逃不掉的時候，棋局就結束了，那就是「將死」。我是西洋棋裡的國王！"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "all": "全部",
+    "any": "任何",
+    "because": "因為",
+    "board": "棋盤",
+    "cannot": "不能",
+    "check": "將軍（西洋棋用語）",
+    "checkmate": "將死（西洋棋用語）",
+    "chess": "西洋棋",
+    "cross": "十字形",
+    "danger": "危險",
+    "dark": "暗的；深色的",
+    "direction": "方向",
+    "escape": "逃脫",
+    "fast": "快的；很快地",
+    "fly": "飛",
+    "four": "四",
+    "game": "一盤棋；遊戲",
+    "go": "走；移動",
+    "half": "一半",
+    "has": "有",
+    "head": "頭",
+    "important": "重要的",
+    "keep": "保持（keep me safe 保護我的安全）",
+    "king": "國王",
+    "light": "淺色的",
+    "live": "居住",
+    "most": "大部分",
+    "move": "移動",
+    "much": "很多",
+    "must": "必須",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "piece": "棋子",
+    "pieces": "棋子（複數）",
+    "queen": "皇后",
+    "safe": "安全的",
+    "says": "說",
+    "sixteen": "十六",
+    "sixty": "六十",
+    "sixty-four": "六十四",
+    "small": "小的",
+    "someone": "某人",
+    "square": "方格",
+    "squares": "方格（複數）",
+    "still": "還是；仍然",
+    "strong": "強壯的",
+    "stronger": "更強的",
+    "tallest": "最高的",
+    "team": "隊伍",
+    "time": "時間；次",
+    "top": "上面；頂端",
+    "trap": "困住",
+    "wants": "想要",
+    "whole": "整個的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"escape\" mean?",
+     "options": [
+      "贏",
+      "逃走；逃脫",
+      "保護",
+      "困住"
+     ],
+     "answer": 1,
+     "explain": "escape 是「逃走」。When I cannot escape, the game is over. 我逃不掉，棋局就結束了。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "escape",
+      "estate",
+      "scrape",
+      "escort"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 escape（逃脫）。When I cannot escape, the game is over.",
+     "speak": "escape"
+    },
+    {
+     "type": "reading",
+     "prompt": "How do I move?",
+     "options": [
+      "Across the whole board",
+      "Only forward",
+      "Two squares at a time, only to the left",
+      "One square at a time, in any direction"
+     ],
+     "answer": 3,
+     "explain": "文中說 I can only move one square at a time, but I can go in any direction."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A black Go stone",
+      "A pawn in chess",
+      "The king in chess",
+      "The queen in chess"
+     ],
+     "answer": 2,
+     "explain": "走得慢、一次只走一格、是最高的棋子、頭上有十字、整盤棋的目標就是困住它（將死），所以是西洋棋的國王。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "Why the board has sixty-four squares.",
+      "The chess king explains how it moves and why it is so important.",
+      "Two teams play a game of basketball.",
+      "How the queen wins every game."
+     ],
+     "answer": 1,
+     "explain": "整篇是國王介紹自己：走得很慢，但它被將死就輸了，所以是最重要的棋子。"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Riddle 12: I Have No Name, and I Never Move",
+   "zhTitle": "謎題 12：我沒有名字，也從來不動",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "smooth",
+     "pos": "adj.",
+     "ipa": "/smuːð/",
+     "zh": "光滑的",
+     "exEn": "The table feels smooth.",
+     "exZh": "這張桌子摸起來很光滑。"
+    },
+    {
+     "en": "wooden",
+     "pos": "adj.",
+     "ipa": "/ˈwʊdən/",
+     "zh": "木頭做的",
+     "exEn": "We sit on a wooden bench.",
+     "exZh": "我們坐在一張木頭長椅上。"
+    },
+    {
+     "en": "surround",
+     "pos": "v.",
+     "ipa": "/səˈraʊnd/",
+     "zh": "包圍；圍住",
+     "exEn": "Trees surround the small house.",
+     "exZh": "樹木圍繞著那間小房子。"
+    },
+    {
+     "en": "breathe",
+     "pos": "v.",
+     "ipa": "/briːð/",
+     "zh": "呼吸",
+     "exEn": "Fish breathe under water.",
+     "exZh": "魚在水裡呼吸。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I sit where two lines meet.",
+     "zh": "我放在兩條線交叉的地方。",
+     "breakdown": [
+      [
+       "where...",
+       "在…的地方"
+      ],
+      [
+       "meet",
+       "相交；碰在一起"
+      ]
+     ]
+    },
+    {
+     "en": "Once I am there, I never move again.",
+     "zh": "一旦放好，我就再也不會移動。",
+     "breakdown": [
+      [
+       "once...",
+       "一旦…"
+      ],
+      [
+       "never...again",
+       "再也不…"
+      ]
+     ]
+    },
+    {
+     "en": "At the end, the player with more space on the board wins.",
+     "zh": "最後，在棋盤上佔到比較多空間的人就贏了。",
+     "breakdown": [
+      [
+       "at the end",
+       "最後"
+      ],
+      [
+       "with more space",
+       "有比較多空間的"
+      ],
+      [
+       "win",
+       "贏"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "I am small, round, and smooth. I am a little flat, like a tiny bun. I live in a wooden bowl with more than one hundred brothers and sisters. We all look the same, and none of us have names.",
+     "zh": "我又小、又圓、又光滑，有點扁扁的，像一個迷你小饅頭。我和一百多個兄弟姊妹住在一個木頭碗裡。我們看起來全都一樣，誰都沒有名字。"
+    },
+    {
+     "en": "My color always goes first. A player puts me on the board. But I don't go inside a square. I sit where two lines meet. Once I am there, I never move again. My team grows slowly across the board.",
+     "zh": "我這個顏色永遠先下。棋手把我放到棋盤上。可是我不是放在格子裡面，而是放在兩條線交叉的地方。一旦放好，我就再也不會移動。我的隊伍就這樣慢慢在棋盤上長大。"
+    },
+    {
+     "en": "The other team is white. When white pieces surround me, I have no space to breathe. Then I must leave the board. So I stay close to my friends. Together, we build strong walls. At the end, the player with more space on the board wins. I am a black stone in the game of Go!",
+     "zh": "對方的隊伍是白色的。當白子把我包圍，我就沒有空間可以呼吸（沒氣了）。接著我就得離開棋盤。所以我會待在朋友旁邊，一起築起堅固的牆。最後，在棋盤上佔到比較多空間的人就贏了。我是圍棋裡的一顆黑子！"
+    }
+   ],
+   "gloss": {
+    "across": "遍及；橫越",
+    "again": "再一次",
+    "all": "全部",
+    "always": "總是；永遠",
+    "black": "黑色的",
+    "board": "棋盤",
+    "bowl": "碗",
+    "breathe": "呼吸",
+    "brothers": "兄弟（複數）",
+    "build": "建立",
+    "bun": "小圓麵包；饅頭",
+    "close": "靠近的",
+    "color": "顏色",
+    "end": "最後（at the end）",
+    "first": "先；第一",
+    "flat": "扁的；平的",
+    "friends": "朋友們",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "去；放（go inside 放進）；Go 圍棋",
+    "goes": "下（棋）（goes first 先下）",
+    "grows": "成長；變大",
+    "have": "有",
+    "hundred": "百",
+    "inside": "在裡面",
+    "leave": "離開",
+    "like": "喜歡；像",
+    "lines": "線（複數）",
+    "little": "有點（a little 有一點）",
+    "live": "居住",
+    "look": "看起來",
+    "meet": "相交",
+    "more": "更多",
+    "move": "移動",
+    "must": "必須",
+    "names": "名字（複數）",
+    "never": "從來沒有",
+    "none": "沒有一個",
+    "once": "一旦",
+    "one": "一；一個",
+    "other": "其他的",
+    "pieces": "棋子（複數）",
+    "player": "棋手；玩家",
+    "puts": "放",
+    "round": "圓的",
+    "same": "一樣的",
+    "sisters": "姊妹（複數）",
+    "sit": "坐",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smooth": "光滑的",
+    "space": "空間",
+    "square": "方格",
+    "stay": "待；保持",
+    "stone": "石頭（這裡指棋子）",
+    "strong": "堅固的",
+    "surround": "包圍",
+    "team": "隊伍",
+    "tiny": "很小的",
+    "together": "一起",
+    "two": "二",
+    "walls": "牆（複數）",
+    "white": "白色的",
+    "wins": "贏",
+    "wooden": "木頭做的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"surround\" mean?",
+     "options": [
+      "包圍",
+      "呼吸",
+      "移動",
+      "離開"
+     ],
+     "answer": 0,
+     "explain": "surround 是「包圍」。白子把我包圍，我就沒有空間呼吸了。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "smoke",
+      "mouth",
+      "smell",
+      "smooth"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 smooth（光滑的）。I am small, round, and smooth.",
+     "speak": "smooth"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where do I sit on the board?",
+     "options": [
+      "On top of another piece",
+      "Next to the bowl",
+      "Where two lines meet",
+      "Inside a square"
+     ],
+     "answer": 2,
+     "explain": "文中說 I don't go inside a square. I sit where two lines meet."
+    },
+    {
+     "type": "infer",
+     "prompt": "What am I?",
+     "options": [
+      "A chess board",
+      "A black stone in the game of Go",
+      "The king in chess",
+      "A white stone in the game of Go"
+     ],
+     "answer": 1,
+     "explain": "又小又圓、住在木碗裡、沒有名字、下在線的交叉點、下了就不再移動、被白子包圍會被拿走、黑色先下，所以是圍棋的黑子。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this riddle mostly about?",
+     "options": [
+      "A Go stone tells us how it is played and how a player wins.",
+      "Two friends build a wall with stones.",
+      "How to make a wooden bowl.",
+      "Why white always goes first in Go."
+     ],
+     "answer": 0,
+     "explain": "整篇是圍棋黑子介紹自己：怎麼下、被包圍會怎樣，以及最後怎麼分勝負。"
+    }
+   ]
+  }
+ ]
+}
