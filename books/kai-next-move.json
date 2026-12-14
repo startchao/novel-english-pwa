@@ -1,0 +1,291 @@
+{
+ "id": "kai-next-move",
+ "level": 1,
+ "title": "Kai's Next Move",
+ "titleZh": "Kai 的下一步",
+ "author": "原創分級故事",
+ "levelNote": "L1・國一入門・每課約 260 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#2f6fb3",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "愛下圍棋、愛玩 iPad 的國一生 Kai，加入學校的西洋棋社，還開了自己的影片頻道。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Chess Club",
+   "zhTitle": "西洋棋社",
+   "words": [
+    {
+     "en": "club",
+     "pos": "n.",
+     "ipa": "/klʌb/",
+     "zh": "社團",
+     "exEn": "I join the art club.",
+     "exZh": "我參加美術社。"
+    },
+    {
+     "en": "board",
+     "pos": "n.",
+     "ipa": "/bɔːrd/",
+     "zh": "棋盤；板子",
+     "exEn": "Put the board on the table.",
+     "exZh": "把棋盤放在桌上。"
+    },
+    {
+     "en": "move",
+     "pos": "n./v.",
+     "ipa": "/muːv/",
+     "zh": "一步棋；移動",
+     "exEn": "It is your move.",
+     "exZh": "輪到你下了。"
+    },
+    {
+     "en": "beat",
+     "pos": "v.",
+     "ipa": "/biːt/",
+     "zh": "打敗",
+     "exEn": "Can you beat me at chess?",
+     "exZh": "你下西洋棋贏得了我嗎？"
+    },
+    {
+     "en": "lose",
+     "pos": "v.",
+     "ipa": "/luːz/",
+     "zh": "輸",
+     "exEn": "I don't like to lose.",
+     "exZh": "我不喜歡輸。"
+    },
+    {
+     "en": "video",
+     "pos": "n.",
+     "ipa": "/ˈvɪdioʊ/",
+     "zh": "影片",
+     "exEn": "I watch a video every night.",
+     "exZh": "我每天晚上看一部影片。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "There is only a chess club.",
+     "zh": "只有西洋棋社。"
+    },
+    {
+     "en": "Everyone loses to me the first time.",
+     "zh": "每個人第一次都會輸給我。"
+    },
+    {
+     "en": "One day, I will win.",
+     "zh": "總有一天，我會贏。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Kai is twelve years old. He loves two things: games on his iPad and Go. Every Sunday, he plays Go with his grandpa. Grandpa is very good, but Kai wins sometimes. At his new school, Kai looks for a Go club. There is no Go club. There is only a chess club.",
+     "zh": "Kai 十二歲。他喜歡兩件事：玩 iPad 遊戲和下圍棋。每個星期天，他都跟爺爺下圍棋。爺爺很厲害，但 Kai 有時候也會贏。在新學校裡，Kai 找圍棋社，可是沒有圍棋社，只有西洋棋社。"
+    },
+    {
+     "en": "\"Chess? Okay, why not,\" Kai says. On Tuesday, he opens the door of the chess club. Ten students sit at small tables. Each table has a black and white board. A tall girl looks up. \"Hi, I'm Zoe,\" she says. \"Do you want to play?\" Kai sits down. \"Sure. I know the rules.\"",
+     "zh": "「西洋棋？好吧，有何不可，」Kai 說。星期二，他打開西洋棋社的門。十個學生坐在小桌子前，每張桌子上都有一個黑白棋盤。一個高高的女生抬起頭。「嗨，我是 Zoe，」她說，「你想下一盤嗎？」Kai 坐下來：「好啊，我知道規則。」"
+    },
+    {
+     "en": "Kai makes his first move. Zoe makes a move, fast. Kai thinks and moves again. Then Zoe moves her queen. \"Checkmate,\" she says. Kai looks at the board. He cannot believe it. The game is over in five moves! \"You beat me so fast,\" he says. Zoe smiles. \"Everyone loses to me the first time.\"",
+     "zh": "Kai 下了第一步。Zoe 很快就回了一步。Kai 想了想，又走一步。接著 Zoe 移動她的皇后。「將死，」她說。Kai 看著棋盤，不敢相信。五步就結束了！「你贏得好快，」他說。Zoe 笑了：「每個人第一次都會輸給我。」"
+    },
+    {
+     "en": "That night, Kai does not feel sad. He feels excited. He wants to play again. He takes out his iPad and makes a short video. \"Hi, I'm Kai,\" he says to the camera. \"Today I lost a chess game in five moves. Tomorrow I will lose in ten moves. Then twenty. One day, I will win.\" He calls the video \"Day 1.\" Only three people watch it: his mom, his dad, and his grandpa. But that is a good start.",
+     "zh": "那天晚上，Kai 並不難過，反而很興奮，他還想再下。他拿出 iPad 錄了一段短片。「嗨，我是 Kai，」他對著鏡頭說，「今天我五步就輸掉一盤西洋棋。明天我會撐到十步才輸，然後二十步。總有一天，我會贏。」他把影片取名叫「第 1 天」。只有三個人看：他媽媽、爸爸和爺爺。但這是個好的開始。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「beat」是什麼意思？",
+     "options": [
+      "打敗",
+      "幫助",
+      "教",
+      "等待"
+     ],
+     "answer": 0,
+     "explain": "beat 是打敗。Zoe 很快就 beat 了 Kai。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「lose」是什麼意思？",
+     "options": [
+      "輸",
+      "贏",
+      "找到",
+      "玩"
+     ],
+     "answer": 0,
+     "explain": "lose 是輸，過去式是 lost。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "board",
+      "bird",
+      "bread",
+      "ball"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 board（棋盤）。",
+     "speak": "board"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I watch a funny ______ on YouTube every night.",
+     "options": [
+      "video",
+      "board",
+      "club",
+      "move"
+     ],
+     "answer": 0,
+     "explain": "在 YouTube 上看的是 video（影片）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 每個星期天跟誰下圍棋？",
+     "options": [
+      "爺爺",
+      "爸爸",
+      "Zoe",
+      "老師"
+     ],
+     "answer": 0,
+     "explain": "文章說：Every Sunday, he plays Go with his grandpa."
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 第一盤西洋棋幾步就輸了？",
+     "options": [
+      "五步",
+      "十步",
+      "二十步",
+      "一步"
+     ],
+     "answer": 0,
+     "explain": "文章說：The game is over in five moves!"
+    },
+    {
+     "type": "reading",
+     "prompt": "影片「Day 1」有幾個人看？",
+     "options": [
+      "三個",
+      "十個",
+      "一百個",
+      "沒有人"
+     ],
+     "answer": 0,
+     "explain": "文章說：Only three people watch it."
+    },
+    {
+     "type": "infer",
+     "prompt": "輸了棋之後，Kai 的心情是？",
+     "options": [
+      "很興奮，還想再下",
+      "很難過，不想再去",
+      "很生氣，想罵 Zoe",
+      "很累，只想睡覺"
+     ],
+     "answer": 0,
+     "explain": "文章說：He feels excited. He wants to play again."
+    }
+   ],
+   "gloss": {
+    "twelve": "十二",
+    "years": "年；歲",
+    "old": "舊的；老的",
+    "loves": "很愛",
+    "things": "事情",
+    "games": "遊戲",
+    "ipad": "iPad 平板",
+    "go": "去；圍棋（Go）",
+    "every": "每一個",
+    "sunday": "星期天",
+    "plays": "玩；下（棋）",
+    "grandpa": "爺爺",
+    "good": "好的",
+    "wins": "贏",
+    "sometimes": "有時候",
+    "new": "新的",
+    "school": "學校",
+    "looks": "看；看起來",
+    "club": "社團",
+    "only": "只有",
+    "chess": "西洋棋",
+    "okay": "好的",
+    "says": "說",
+    "tuesday": "星期二",
+    "opens": "打開",
+    "door": "門",
+    "students": "學生們",
+    "sit": "坐",
+    "small": "小的",
+    "tables": "桌子",
+    "each": "每一個",
+    "table": "桌子",
+    "has": "有",
+    "black": "黑色的",
+    "white": "白色的",
+    "board": "棋盤",
+    "tall": "高的",
+    "girl": "女孩",
+    "hi": "嗨",
+    "i'm": "我是（I am）",
+    "want": "想要",
+    "play": "玩；下（棋）",
+    "sits": "坐",
+    "sure": "當然好",
+    "know": "認識；知道",
+    "rules": "規則",
+    "makes": "做",
+    "first": "第一",
+    "move": "移動",
+    "fast": "快的；很快地",
+    "thinks": "想",
+    "moves": "移動",
+    "again": "再一次",
+    "queen": "皇后（西洋棋的棋子）",
+    "checkmate": "將死（西洋棋獲勝）",
+    "cannot": "不能",
+    "believe": "相信",
+    "game": "遊戲；一盤棋",
+    "five": "五",
+    "beat": "打敗",
+    "smiles": "微笑",
+    "everyone": "每個人",
+    "loses": "輸",
+    "time": "時間；次",
+    "night": "晚上",
+    "feel": "覺得",
+    "sad": "難過的",
+    "feels": "覺得",
+    "excited": "興奮的",
+    "wants": "想要",
+    "takes": "拿",
+    "short": "短的",
+    "video": "影片",
+    "camera": "鏡頭；相機",
+    "today": "今天",
+    "lost": "輸了（lose 的過去式）",
+    "tomorrow": "明天",
+    "will": "將會",
+    "lose": "輸",
+    "twenty": "二十",
+    "day": "天",
+    "win": "贏",
+    "calls": "取名為；叫",
+    "people": "人們",
+    "watch": "看",
+    "mom": "媽媽",
+    "dad": "爸爸",
+    "start": "開始"
+   }
+  }
+ ]
+}

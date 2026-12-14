@@ -1,0 +1,457 @@
+{
+ "id": "hello-lincoln-high",
+ "level": 3,
+ "title": "Hello, Lincoln High",
+ "titleZh": "哈囉，林肯高中",
+ "author": "原創分級故事",
+ "levelNote": "L3・國三到高一・每課約 470 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#c2407a",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "台北高一生林安到美國加州當一年交換學生：置物櫃打不開、學生餐廳沒位子坐，還有 K-pop 舞蹈社的甄選。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The First Day",
+   "zhTitle": "開學第一天",
+   "words": [
+    {
+     "en": "exchange student",
+     "pos": "n.",
+     "ipa": "/ɪksˈtʃeɪndʒ ˈstuːdənt/",
+     "zh": "交換學生",
+     "exEn": "She is an exchange student from Japan.",
+     "exZh": "她是從日本來的交換學生。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskɛdʒuːl/",
+     "zh": "課表；行程",
+     "exEn": "My schedule is full on Monday.",
+     "exZh": "我星期一的行程很滿。"
+    },
+    {
+     "en": "locker",
+     "pos": "n.",
+     "ipa": "/ˈlɑːkɚ/",
+     "zh": "置物櫃",
+     "exEn": "I keep my books in my locker.",
+     "exZh": "我把書放在置物櫃裡。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbærəst/",
+     "zh": "尷尬的；難為情的",
+     "exEn": "I was embarrassed when I fell down.",
+     "exZh": "我跌倒時覺得好丟臉。",
+     "forms": "embarrass（使尷尬）→ embarrassed（感到尷尬的）→ embarrassing（令人尷尬的）"
+    },
+    {
+     "en": "elective",
+     "pos": "n.",
+     "ipa": "/ɪˈlɛktɪv/",
+     "zh": "選修課",
+     "exEn": "Cooking is my favorite elective.",
+     "exZh": "烹飪是我最喜歡的選修課。"
+    },
+    {
+     "en": "audition",
+     "pos": "n.",
+     "ipa": "/ɔːˈdɪʃən/",
+     "zh": "試鏡；甄選",
+     "exEn": "The audition for the play is on Friday.",
+     "exZh": "話劇的甄選在星期五。"
+    },
+    {
+     "en": "cafeteria",
+     "pos": "n.",
+     "ipa": "/ˌkæfəˈtɪriə/",
+     "zh": "學生餐廳",
+     "exEn": "We eat lunch in the cafeteria.",
+     "exZh": "我們在學生餐廳吃午餐。"
+    },
+    {
+     "en": "recognize",
+     "pos": "v.",
+     "ipa": "/ˈrɛkəɡnaɪz/",
+     "zh": "認出",
+     "exEn": "I didn't recognize you with short hair.",
+     "exZh": "你剪短頭髮，我差點認不出來。",
+     "forms": "recognize – recognized – recognized"
+    },
+    {
+     "en": "introduce",
+     "pos": "v.",
+     "ipa": "/ˌɪntrəˈduːs/",
+     "zh": "介紹",
+     "exEn": "Let me introduce my sister to you.",
+     "exZh": "我來介紹我妹妹給你認識。",
+     "forms": "introduce – introduced；名詞 introduction"
+    },
+    {
+     "en": "confident",
+     "pos": "adj.",
+     "ipa": "/ˈkɑːnfədənt/",
+     "zh": "有自信的",
+     "exEn": "She feels confident before the test.",
+     "exZh": "考試前她很有自信。",
+     "forms": "confident（形）→ confidence（名，自信）"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She felt so embarrassed that she wanted to disappear.",
+     "zh": "她尷尬到想消失。",
+     "breakdown": "so + 形容詞 + that + 子句：「太…以至於…」"
+    },
+    {
+     "en": "Every table seemed to belong to a group of friends.",
+     "zh": "每一桌好像都屬於某一群朋友。",
+     "breakdown": "seem to + 原形動詞「似乎…」；belong to「屬於」"
+    },
+    {
+     "en": "Ann was surprised that someone recognized it.",
+     "zh": "安很驚訝有人認得這首歌。",
+     "breakdown": "be surprised that + 子句「對…感到驚訝」"
+    },
+    {
+     "en": "Everybody starts somewhere.",
+     "zh": "每個人都是從某個地方開始的。",
+     "breakdown": "用來鼓勵別人的常用句"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ann Lin had practiced her English for years, but nothing prepared her for the noise of an American high school. On her first morning at Lincoln High in San Diego, hundreds of students rushed through the hallways, shouting, laughing, and slamming metal doors. Ann was an exchange student from Taipei, and she would stay with a host family for one whole school year. She held her new schedule tightly in one hand. According to the paper, her first class, English 10, started in six minutes.",
+     "zh": "林安練英文練了好幾年，但沒有什麼能讓她準備好面對美國高中的吵鬧。在聖地牙哥林肯高中的第一個早上，好幾百個學生衝過走廊，大喊、大笑、用力甩上金屬櫃門。安是從台北來的交換學生，她會在寄宿家庭住上整整一個學年。她一手緊緊抓著新課表。上面寫著，她的第一堂課「十年級英文」再六分鐘就要開始了。"
+    },
+    {
+     "en": "First, she had to find her locker. Number 214 was at the end of a long hallway, and it had a small lock with numbers on it. Ann turned the dial to the right, then to the left, then to the right again. Nothing happened. She tried a second time, and then a third. A boy at the next locker watched her with a smile. Ann's face turned red. She felt so embarrassed that she wanted to disappear. \"These locks are terrible,\" the boy said kindly. \"Turn it to the right two times first. I'm Marcus, by the way.\" The lock clicked open.",
+     "zh": "首先，她得找到自己的置物櫃。214 號在一條長走廊的盡頭，上面有一個帶數字的小鎖。安把轉盤往右轉，再往左，再往右。什麼都沒發生。她試了第二次，又試了第三次。隔壁櫃子的一個男生笑著看她。安的臉紅了，她尷尬到想消失。「這些鎖真的很爛，」那個男生好心地說，「先往右轉兩圈。對了，我叫 Marcus。」鎖喀一聲打開了。"
+    },
+    {
+     "en": "The morning passed quickly. Ann understood most of what her teachers said, but the students spoke fast and used a lot of slang. In third period, her counselor asked her to choose an elective. There were many choices, such as photography, cooking, and coding. On the counselor's wall, Ann noticed a bright pink poster: \"K-Pop Dance Club: Auditions this Friday!\" Her heart jumped. Back in Taiwan, she had learned every dance by her favorite group, NOVA9, in her bedroom. However, she had never danced in front of anyone.",
+     "zh": "早上過得很快。老師說的話安大部分聽得懂，但同學講話很快，還用了很多俚語。第三節課，輔導老師請她選一門選修課。選擇很多，像是攝影、烹飪和寫程式。安注意到輔導老師牆上有一張亮粉紅色的海報：「K-pop 舞蹈社：本週五甄選！」她的心跳了一下。在台灣時，她在自己房間裡學會了最喜歡的團體 NOVA9 的每一支舞。不過，她從來沒有在任何人面前跳過。"
+    },
+    {
+     "en": "Lunch was the hardest part of the day. The cafeteria was huge, and every table seemed to belong to a group of friends. Ann stood in the middle of the room with her tray and did not know where to sit. Finally, she found an empty seat near the window and took out her phone. A NOVA9 song began to play from her earphones, a little too loudly. The girl across the table looked up. \"Wait, is that 'Starlight'?\" she asked. \"I love that song!\" Ann was surprised that someone recognized it. \"I'm Jasmine,\" the girl said. \"Let me introduce you to my friends.\"",
+     "zh": "午餐是一天中最難的部分。學生餐廳超大，每一桌好像都屬於某一群朋友。安端著餐盤站在餐廳中間，不知道該坐哪裡。最後，她在窗邊找到一個空位，拿出手機。一首 NOVA9 的歌從她的耳機傳出來，有點太大聲了。對面的女生抬起頭：「等等，那是〈Starlight〉嗎？」她問，「我超愛那首歌！」安很驚訝有人認得這首歌。「我是 Jasmine，」那個女生說，「我來介紹我的朋友給你認識。」"
+    },
+    {
+     "en": "Jasmine's friends were all members of the K-Pop Dance Club. When they heard that Ann knew the dances, they wanted her to show them right there. Ann shook her head and laughed. \"I'm not confident enough,\" she said. \"I've only danced alone.\" Jasmine leaned closer. \"Everybody starts somewhere. Come to the audition on Friday. We'll practice with you.\" That evening, Ann wrote in her diary: \"Day 1. I couldn't open my locker, but I found friends. Maybe Friday is my next challenge.\"",
+     "zh": "Jasmine 的朋友全都是 K-pop 舞蹈社的社員。她們一聽說安會跳那些舞，就想要她當場跳給她們看。安搖搖頭笑了。「我沒那麼有自信，」她說，「我只有自己一個人跳過。」Jasmine 靠過來：「每個人都是從某個地方開始的。星期五來甄選吧，我們會陪你練習。」那天晚上，安在日記裡寫：「第 1 天。我打不開置物櫃，但我交到了朋友。也許星期五就是我的下一個挑戰。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"embarrassed\" mean?",
+     "options": [
+      "尷尬的；難為情的",
+      "興奮的",
+      "生氣的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "embarrassed 是尷尬的。Ann 打不開鎖又被人看著，覺得很 embarrassed。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, Ann's \"heart jumped.\" What does this mean?",
+     "options": [
+      "She suddenly felt excited.",
+      "She felt sick.",
+      "She was afraid of the counselor.",
+      "She started to run."
+     ],
+     "answer": 0,
+     "explain": "看到 K-pop 舞蹈社的海報，她突然很興奮，心跳了一下。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen and choose the word you hear.",
+     "options": [
+      "cafeteria",
+      "category",
+      "calendar",
+      "camera"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 cafeteria（學生餐廳）。",
+     "speak": "cafeteria"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I can't open my ______. I forgot the numbers on the lock.",
+     "options": [
+      "locker",
+      "schedule",
+      "elective",
+      "audition"
+     ],
+     "answer": 0,
+     "explain": "有密碼鎖、放書的是 locker（置物櫃）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Ann's face turn red at her locker?",
+     "options": [
+      "She could not open the lock, and a boy was watching.",
+      "She was late for her first class.",
+      "She lost her schedule.",
+      "Marcus laughed at her English."
+     ],
+     "answer": 0,
+     "explain": "文章說她試了三次打不開，隔壁男生一直看著她。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Ann see on the counselor's wall?",
+     "options": [
+      "A poster about K-pop dance auditions",
+      "A photo of NOVA9",
+      "A list of electives",
+      "A map of the school"
+     ],
+     "answer": 0,
+     "explain": "文章說：a bright pink poster: K-Pop Dance Club: Auditions this Friday!"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Ann meet Jasmine?",
+     "options": [
+      "Jasmine recognized the song on Ann's phone.",
+      "They were in the same English class.",
+      "Marcus introduced them.",
+      "They sat together on the bus."
+     ],
+     "answer": 0,
+     "explain": "Ann 耳機裡的 NOVA9 歌太大聲，Jasmine 認出那首歌。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the story?",
+     "options": [
+      "On a hard first day, Ann finds new friends and a new challenge.",
+      "Ann wants to go back to Taiwan.",
+      "Ann learns how to cook in her elective.",
+      "Ann becomes the leader of the dance club."
+     ],
+     "answer": 0,
+     "explain": "第一天很不順，但她交到朋友，也看到星期五的甄選這個新挑戰。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ann say she is \"not confident enough\"?",
+     "options": [
+      "She has never danced in front of other people.",
+      "She does not like K-pop.",
+      "She is too tired after school.",
+      "Her host family says no."
+     ],
+     "answer": 0,
+     "explain": "第 3 段說：she had never danced in front of anyone."
+    }
+   ],
+   "gloss": {
+    "practiced": "練習了",
+    "english": "英文",
+    "years": "年",
+    "nothing": "沒有東西",
+    "prepared": "使準備好",
+    "noise": "吵鬧聲",
+    "american": "美國的",
+    "high": "高的（high school 高中）",
+    "school": "學校",
+    "first": "第一",
+    "morning": "早上",
+    "hundreds": "好幾百",
+    "students": "學生們",
+    "rushed": "衝；趕",
+    "through": "穿過",
+    "hallways": "走廊",
+    "shouting": "大喊",
+    "laughing": "在笑",
+    "slamming": "用力甩上",
+    "metal": "金屬",
+    "doors": "門",
+    "exchange": "交換",
+    "student": "學生",
+    "stay": "住；待",
+    "host": "主人（host family 寄宿家庭）",
+    "family": "家庭（host family 寄宿家庭）",
+    "whole": "整個",
+    "year": "年",
+    "held": "抓著（hold 的過去式）",
+    "new": "新的",
+    "schedule": "課表",
+    "tightly": "緊緊地",
+    "hand": "手",
+    "according": "根據（according to）",
+    "paper": "紙；考卷",
+    "class": "班級",
+    "started": "開始",
+    "six": "六",
+    "minutes": "分鐘",
+    "find": "找到",
+    "locker": "置物櫃",
+    "number": "號碼",
+    "end": "結尾",
+    "long": "長的；很久",
+    "hallway": "走廊",
+    "small": "小的",
+    "lock": "鎖",
+    "numbers": "數字",
+    "turned": "轉；變成",
+    "dial": "轉盤",
+    "right": "對吧",
+    "left": "左邊",
+    "again": "再一次",
+    "happened": "發生",
+    "tried": "試過",
+    "second": "第二；一秒",
+    "time": "時間；次",
+    "third": "第三",
+    "boy": "男孩",
+    "next": "旁邊；下一個",
+    "watched": "看著",
+    "smile": "微笑",
+    "face": "臉",
+    "red": "紅色的",
+    "felt": "覺得（feel 的過去式）",
+    "embarrassed": "尷尬的",
+    "wanted": "想要（過去式）",
+    "disappear": "消失",
+    "locks": "鎖",
+    "terrible": "很糟的",
+    "said": "說（say 的過去式）",
+    "kindly": "好心地",
+    "turn": "變成",
+    "times": "次",
+    "i'm": "我是（I am）",
+    "way": "方式（by the way 對了）",
+    "clicked": "喀一聲",
+    "open": "打開",
+    "passed": "（時間）過去",
+    "quickly": "很快地",
+    "understood": "聽懂（understand 的過去式）",
+    "most": "大部分",
+    "teachers": "老師們",
+    "spoke": "說話（speak 的過去式）",
+    "fast": "快的；很快地",
+    "used": "使用",
+    "lot": "很多（a lot of）",
+    "slang": "俚語",
+    "period": "一節課",
+    "counselor": "輔導老師",
+    "asked": "問；請求",
+    "choose": "選擇",
+    "elective": "選修課",
+    "many": "很多",
+    "choices": "選擇",
+    "such": "像是（such as）",
+    "photography": "攝影",
+    "cooking": "烹飪",
+    "coding": "寫程式",
+    "counselor's": "輔導老師的",
+    "wall": "牆",
+    "noticed": "注意到",
+    "bright": "明亮的",
+    "pink": "粉紅色的",
+    "poster": "海報",
+    "dance": "舞蹈；跳舞",
+    "club": "社團",
+    "auditions": "甄選",
+    "friday": "星期五",
+    "heart": "心",
+    "jumped": "跳了一下",
+    "back": "後面",
+    "learned": "學會了",
+    "every": "每一個",
+    "favorite": "最喜歡的",
+    "group": "團體；一群",
+    "bedroom": "臥室",
+    "however": "然而；不過",
+    "never": "從來沒有",
+    "danced": "跳舞（過去式）",
+    "front": "前面",
+    "anyone": "任何人",
+    "lunch": "午餐",
+    "hardest": "最難的",
+    "part": "零件；部分",
+    "day": "天",
+    "cafeteria": "學生餐廳",
+    "huge": "巨大的",
+    "table": "桌子",
+    "seemed": "似乎",
+    "belong": "屬於（belong to）",
+    "friends": "朋友們",
+    "stood": "站（stand 的過去式）",
+    "middle": "中間",
+    "room": "房間",
+    "tray": "餐盤",
+    "know": "認識；知道",
+    "sit": "坐",
+    "finally": "最後",
+    "found": "找到（過去式）",
+    "empty": "空的",
+    "seat": "座位",
+    "near": "近的",
+    "window": "窗戶",
+    "took": "拿走（過去式）",
+    "phone": "手機",
+    "song": "歌",
+    "began": "開始（begin 的過去式）",
+    "play": "播放",
+    "earphones": "耳機",
+    "little": "一點；小的",
+    "loudly": "大聲地",
+    "girl": "女孩",
+    "across": "橫越；穿過",
+    "looked": "看了",
+    "wait": "等",
+    "love": "愛；超喜歡",
+    "surprised": "驚訝的",
+    "someone": "某人",
+    "recognized": "認出（過去式）",
+    "let": "讓（let's 我們一起…吧）",
+    "introduce": "介紹",
+    "members": "成員；社員",
+    "heard": "聽說（hear 的過去式）",
+    "knew": "知道；會（know 的過去式）",
+    "dances": "舞蹈",
+    "show": "表演給…看",
+    "shook": "搖（shake 的過去式）",
+    "head": "頭",
+    "laughed": "笑了",
+    "confident": "有自信的",
+    "enough": "足夠的",
+    "i've": "我已經（I have）",
+    "only": "只有",
+    "alone": "獨自",
+    "leaned": "靠過去",
+    "closer": "更靠近",
+    "everybody": "每個人",
+    "starts": "開始",
+    "somewhere": "某個地方",
+    "come": "來",
+    "audition": "甄選",
+    "we'll": "我們會（we will）",
+    "practice": "練習",
+    "evening": "傍晚；晚上",
+    "wrote": "寫（write 的過去式）",
+    "diary": "日記",
+    "couldn't": "不能（could not）",
+    "maybe": "也許",
+    "challenge": "挑戰",
+    "taipei": "台北",
+    "taiwan": "台灣",
+    "san": "（San Diego 聖地牙哥）",
+    "diego": "（San Diego 聖地牙哥）"
+   }
+  }
+ ]
+}

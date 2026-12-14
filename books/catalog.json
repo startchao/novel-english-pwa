@@ -1,7 +1,31 @@
 {
   "books": [
-    { "id": "pip-and-me", "level": 1, "file": "books/pip-and-me.json" },
-    { "id": "junior", "level": 2, "legacy": true, "file": "books/junior.json" },
-    { "id": "senior", "level": 4, "legacy": true, "file": "books/senior.json" }
+    {
+      "id": "pip-and-me",
+      "level": 1,
+      "file": "books/pip-and-me.json"
+    },
+    {
+      "id": "kai-next-move",
+      "level": 1,
+      "file": "books/kai-next-move.json"
+    },
+    {
+      "id": "junior",
+      "level": 2,
+      "legacy": true,
+      "file": "books/junior.json"
+    },
+    {
+      "id": "hello-lincoln-high",
+      "level": 3,
+      "file": "books/hello-lincoln-high.json"
+    },
+    {
+      "id": "senior",
+      "level": 4,
+      "legacy": true,
+      "file": "books/senior.json"
+    }
   ]
 }

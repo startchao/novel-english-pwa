@@ -371,7 +371,7 @@
   var IRREGULAR = {
     choose: ["chose", "chosen", "choosing"], freeze: ["froze", "frozen", "freezing"], hang: ["hung", "hanging", "hangs"],
     stand: ["stood", "standing", "stands"], lie: ["lying", "lied"], eat: ["ate", "eating", "eats"], teach: ["taught"], "catch": ["caught"],
-    fall: ["fell", "fallen", "falling"], win: ["won", "winning"], hide: ["hid", "hidden", "hiding"], leave: ["left", "leaving"], fix: ["fixes", "fixed", "fixing"]
+    fall: ["fell", "fallen", "falling"], win: ["won", "winning"], hide: ["hid", "hidden", "hiding"], leave: ["left", "leaving"], fix: ["fixes", "fixed", "fixing"], lose: ["lost", "losing", "loses"]
   };
   function inflect(base) {
     var f = {};
