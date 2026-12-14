@@ -4,7 +4,7 @@
  "title": "Pip and Me",
  "titleZh": "我的機器人同學",
  "author": "原創分級故事",
- "levelNote": "L1・國一入門・每課約 250 字、6 個生字",
+ "levelNote": "L1・國一入門・每課約 220–250 字、6 個生字",
  "passLine": 0.8,
  "accent": "#3e9b7a",
  "quizCount": 5,
@@ -16,54 +16,2701 @@
    "title": "A Strange New Classmate",
    "zhTitle": "奇怪的新同學",
    "words": [
-    {"en": "nervous", "pos": "adj.", "ipa": "/ˈnɝːvəs/", "zh": "緊張的", "exEn": "I feel nervous before a test.", "exZh": "考試前我會緊張。"},
-    {"en": "special", "pos": "adj.", "ipa": "/ˈspɛʃəl/", "zh": "特別的", "exEn": "Today is a special day.", "exZh": "今天是特別的一天。"},
-    {"en": "robot", "pos": "n.", "ipa": "/ˈroʊbɑːt/", "zh": "機器人", "exEn": "The robot can talk.", "exZh": "這個機器人會說話。"},
-    {"en": "scared", "pos": "adj.", "ipa": "/skɛrd/", "zh": "害怕的", "exEn": "My little sister is scared of dogs.", "exZh": "我妹妹怕狗。"},
-    {"en": "whisper", "pos": "v.", "ipa": "/ˈwɪspɚ/", "zh": "小聲說話", "exEn": "Please whisper in the library.", "exZh": "在圖書館請小聲說話。"},
-    {"en": "neighbor", "pos": "n.", "ipa": "/ˈneɪbɚ/", "zh": "鄰居；旁邊的人", "exEn": "My neighbor has a big dog.", "exZh": "我的鄰居養了一隻大狗。"}
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I feel nervous before a test.",
+     "exZh": "考試前我會緊張。"
+    },
+    {
+     "en": "special",
+     "pos": "adj.",
+     "ipa": "/ˈspɛʃəl/",
+     "zh": "特別的",
+     "exEn": "Today is a special day.",
+     "exZh": "今天是特別的一天。"
+    },
+    {
+     "en": "robot",
+     "pos": "n.",
+     "ipa": "/ˈroʊbɑːt/",
+     "zh": "機器人",
+     "exEn": "The robot can talk.",
+     "exZh": "這個機器人會說話。"
+    },
+    {
+     "en": "scared",
+     "pos": "adj.",
+     "ipa": "/skɛrd/",
+     "zh": "害怕的",
+     "exEn": "My little sister is scared of dogs.",
+     "exZh": "我妹妹怕狗。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說話",
+     "exEn": "Please whisper in the library.",
+     "exZh": "在圖書館請小聲說話。"
+    },
+    {
+     "en": "neighbor",
+     "pos": "n.",
+     "ipa": "/ˈneɪbɚ/",
+     "zh": "鄰居；旁邊的人",
+     "exEn": "My neighbor has a big dog.",
+     "exZh": "我的鄰居養了一隻大狗。"
+    }
    ],
    "sentences": [
-    {"en": "He sits in the last row, next to the window.", "zh": "他坐在最後一排，靠窗。"},
-    {"en": "Everyone stops talking.", "zh": "大家都安靜下來。"},
-    {"en": "Maybe is a good start.", "zh": "「也許」是個好的開始。"}
+    {
+     "en": "He sits in the last row, next to the window.",
+     "zh": "他坐在最後一排，靠窗。"
+    },
+    {
+     "en": "Everyone stops talking.",
+     "zh": "大家都安靜下來。"
+    },
+    {
+     "en": "Maybe is a good start.",
+     "zh": "「也許」是個好的開始。"
+    }
    ],
    "reading": [
-    {"en": "It is the first day of seventh grade. Leo walks into Room 7 and feels nervous. The classroom is big and bright. He does not know many people here. So he sits in the last row, next to the window. He takes out his pencil and starts to draw a small cat.",
-     "zh": "今天是國一開學第一天。Leo 走進七號教室，覺得很緊張。教室又大又明亮，這裡他認識的人不多。所以他坐到最後一排，靠窗的位子。他拿出鉛筆，開始畫一隻小貓。"},
-    {"en": "The bell rings. Ms. Chen, the teacher, smiles at the class. \"Good morning, everyone,\" she says. \"Today we have a special new student.\" The door opens, and everyone stops talking. A small silver robot rolls into the room. It has round blue eyes and two short metal arms.",
-     "zh": "鐘聲響了。陳老師對全班微笑。「大家早安，」她說，「今天我們有一位特別的新同學。」門打開了，大家都安靜下來。一個銀色的小機器人滑進教室。它有圓圓的藍眼睛，還有兩隻短短的金屬手臂。"},
-    {"en": "\"Hello,\" says the robot. \"My name is Pip. I am here to learn.\" Its voice sounds a little funny. Some students laugh. Some students look scared. A girl in the front row turns to her friend. \"Is this a joke?\" she whispers. Ms. Chen shakes her head. \"It is not a joke. Pip will study with us this year.\"",
-     "zh": "「哈囉，」機器人說，「我的名字是 Pip，我是來學習的。」它的聲音聽起來有點好笑。有些同學笑了，有些同學看起來很害怕。前排一個女生轉頭對朋友小聲說：「這是在開玩笑嗎？」陳老師搖搖頭：「不是開玩笑。Pip 今年會跟我們一起上課。」"},
-    {"en": "Then Ms. Chen points to the empty seat next to Leo. \"Pip, you can sit there.\" The robot rolls to the back of the room. It stops next to Leo's desk, and its blue eyes blink twice. \"Hello, neighbor,\" Pip says. \"Are you my friend?\" Leo does not know what to say. He looks at the robot. Then he looks at his cat drawing. Finally, he says, \"Um... maybe?\" Pip's eyes turn bright yellow. \"Maybe is a good start,\" it says.",
-     "zh": "接著陳老師指向 Leo 旁邊的空位：「Pip，你可以坐那裡。」機器人滑到教室後面，停在 Leo 的桌子旁，藍眼睛眨了兩下。「哈囉，鄰座，」Pip 說，「你是我的朋友嗎？」Leo 不知道該說什麼。他看看機器人，又看看自己畫的貓。最後他說：「呃……也許吧？」Pip 的眼睛變成亮黃色。「『也許』是個好的開始，」它說。"}
+    {
+     "en": "It is the first day of seventh grade. Leo walks into Room 7 and feels nervous. The classroom is big and bright. He does not know many people here. So he sits in the last row, next to the window. He takes out his pencil and starts to draw a small cat.",
+     "zh": "今天是國一開學第一天。Leo 走進七號教室，覺得很緊張。教室又大又明亮，這裡他認識的人不多。所以他坐到最後一排，靠窗的位子。他拿出鉛筆，開始畫一隻小貓。"
+    },
+    {
+     "en": "The bell rings. Ms. Chen, the teacher, smiles at the class. \"Good morning, everyone,\" she says. \"Today we have a special new student.\" The door opens, and everyone stops talking. A small silver robot rolls into the room. It has round blue eyes and two short metal arms.",
+     "zh": "鐘聲響了。陳老師對全班微笑。「大家早安，」她說，「今天我們有一位特別的新同學。」門打開了，大家都安靜下來。一個銀色的小機器人滑進教室。它有圓圓的藍眼睛，還有兩隻短短的金屬手臂。"
+    },
+    {
+     "en": "\"Hello,\" says the robot. \"My name is Pip. I am here to learn.\" Its voice sounds a little funny. Some students laugh. Some students look scared. A girl in the front row turns to her friend. \"Is this a joke?\" she whispers. Ms. Chen shakes her head. \"It is not a joke. Pip will study with us this year.\"",
+     "zh": "「哈囉，」機器人說，「我的名字是 Pip，我是來學習的。」它的聲音聽起來有點好笑。有些同學笑了，有些同學看起來很害怕。前排一個女生轉頭對朋友小聲說：「這是在開玩笑嗎？」陳老師搖搖頭：「不是開玩笑。Pip 今年會跟我們一起上課。」"
+    },
+    {
+     "en": "Then Ms. Chen points to the empty seat next to Leo. \"Pip, you can sit there.\" The robot rolls to the back of the room. It stops next to Leo's desk, and its blue eyes blink twice. \"Hello, neighbor,\" Pip says. \"Are you my friend?\" Leo does not know what to say. He looks at the robot. Then he looks at his cat drawing. Finally, he says, \"Um... maybe?\" Pip's eyes turn bright yellow. \"Maybe is a good start,\" it says.",
+     "zh": "接著陳老師指向 Leo 旁邊的空位：「Pip，你可以坐那裡。」機器人滑到教室後面，停在 Leo 的桌子旁，藍眼睛眨了兩下。「哈囉，鄰座，」Pip 說，「你是我的朋友嗎？」Leo 不知道該說什麼。他看看機器人，又看看自己畫的貓。最後他說：「呃……也許吧？」Pip 的眼睛變成亮黃色。「『也許』是個好的開始，」它說。"
+    }
    ],
    "gloss": {
-    "first": "第一", "seventh": "第七", "grade": "年級", "walks": "走", "feels": "覺得", "classroom": "教室",
-    "bright": "明亮的", "know": "認識；知道", "sits": "坐", "last": "最後的", "row": "排", "window": "窗戶",
-    "takes": "拿", "pencil": "鉛筆", "starts": "開始", "draw": "畫", "bell": "鐘", "rings": "（鐘）響",
-    "teacher": "老師", "smiles": "微笑", "class": "班級", "student": "學生", "students": "學生們", "door": "門",
-    "opens": "打開", "everyone": "每個人", "stops": "停止", "talking": "說話", "silver": "銀色的",
-    "rolls": "滾動；滑行", "round": "圓的", "eyes": "眼睛", "short": "短的", "metal": "金屬", "arms": "手臂",
-    "learn": "學習", "voice": "聲音", "sounds": "聽起來", "funny": "好笑的", "laugh": "笑", "front": "前面",
-    "girl": "女孩", "turns": "轉身；變成", "turn": "變成", "friend": "朋友", "joke": "玩笑", "shakes": "搖",
-    "head": "頭", "study": "讀書；學習", "year": "年", "points": "指向", "empty": "空的", "seat": "座位",
-    "back": "後面", "room": "房間", "desk": "書桌", "blink": "眨眼", "twice": "兩次", "finally": "最後",
-    "drawing": "圖畫", "maybe": "也許", "yellow": "黃色的", "good": "好的", "start": "開始", "small": "小的",
-    "cat": "貓", "says": "說", "say": "說", "looks": "看；看起來", "look": "看起來", "many": "很多",
-    "people": "人們", "morning": "早上", "today": "今天", "new": "新的", "little": "一點；小的", "some": "一些",
-    "blue": "藍色的", "next": "旁邊；下一個", "big": "大的", "day": "天", "will": "將會", "name": "名字"
+    "first": "第一",
+    "seventh": "第七",
+    "grade": "年級",
+    "walks": "走",
+    "feels": "覺得",
+    "classroom": "教室",
+    "bright": "明亮的",
+    "know": "認識；知道",
+    "sits": "坐",
+    "last": "最後的",
+    "row": "排",
+    "window": "窗戶",
+    "takes": "拿",
+    "pencil": "鉛筆",
+    "starts": "開始",
+    "draw": "畫",
+    "bell": "鐘",
+    "rings": "（鐘）響",
+    "teacher": "老師",
+    "smiles": "微笑",
+    "class": "班級",
+    "student": "學生",
+    "students": "學生們",
+    "door": "門",
+    "opens": "打開",
+    "everyone": "每個人",
+    "stops": "停止",
+    "talking": "說話",
+    "silver": "銀色的",
+    "rolls": "滾動；滑行",
+    "round": "圓的",
+    "eyes": "眼睛",
+    "short": "短的",
+    "metal": "金屬",
+    "arms": "手臂",
+    "learn": "學習",
+    "voice": "聲音",
+    "sounds": "聽起來",
+    "funny": "好笑的",
+    "laugh": "笑",
+    "front": "前面",
+    "girl": "女孩",
+    "turns": "轉身；變成",
+    "turn": "變成",
+    "friend": "朋友",
+    "joke": "玩笑",
+    "shakes": "搖",
+    "head": "頭",
+    "study": "讀書；學習",
+    "year": "年",
+    "points": "指向",
+    "empty": "空的",
+    "seat": "座位",
+    "back": "後面",
+    "room": "房間",
+    "desk": "書桌",
+    "blink": "眨眼",
+    "twice": "兩次",
+    "finally": "最後",
+    "drawing": "圖畫",
+    "maybe": "也許",
+    "yellow": "黃色的",
+    "good": "好的",
+    "start": "開始",
+    "small": "小的",
+    "cat": "貓",
+    "says": "說",
+    "say": "說",
+    "looks": "看；看起來",
+    "look": "看起來",
+    "many": "很多",
+    "people": "人們",
+    "morning": "早上",
+    "today": "今天",
+    "new": "新的",
+    "little": "一點；小的",
+    "some": "一些",
+    "blue": "藍色的",
+    "next": "旁邊；下一個",
+    "big": "大的",
+    "day": "天",
+    "will": "將會",
+    "name": "名字"
    },
    "quiz": [
-    {"type": "meaning", "prompt": "「nervous」是什麼意思？", "options": ["緊張的", "生氣的", "開心的", "累的"], "answer": 0, "explain": "nervous 是緊張的。Leo 第一天上學覺得 nervous。"},
-    {"type": "meaning", "prompt": "「whisper」是什麼意思？", "options": ["小聲說話", "大聲唱歌", "跑步", "寫字"], "answer": 0, "explain": "whisper 是小聲說話，像在圖書館裡那樣。"},
-    {"type": "listen", "prompt": "聽一聽，選出你聽到的單字。", "options": ["robot", "rabbit", "rocket", "ribbon"], "answer": 0, "explain": "你聽到的是 robot（機器人）。", "speak": "robot"},
-    {"type": "cloze", "prompt": "My ______ lives next door.", "options": ["neighbor", "robot", "pencil", "bell"], "answer": 0, "explain": "住在隔壁的人是 neighbor（鄰居）。"},
-    {"type": "reading", "prompt": "Leo 坐在教室的哪裡？", "options": ["最後一排，靠窗", "第一排，正中間", "老師旁邊", "門口旁邊"], "answer": 0, "explain": "文章說：he sits in the last row, next to the window."},
-    {"type": "reading", "prompt": "Pip 長什麼樣子？", "options": ["銀色的小機器人，有藍色圓眼睛", "很高的金色機器人", "一隻會說話的小貓", "戴眼鏡的新老師"], "answer": 0, "explain": "文章說：A small silver robot... round blue eyes."},
-    {"type": "reading", "prompt": "Pip 問「你是我的朋友嗎？」，Leo 怎麼回答？", "options": ["也許吧", "當然是", "不是", "他沒有說話"], "answer": 0, "explain": "Leo 說：Um... maybe?"},
-    {"type": "infer", "prompt": "Pip 的眼睛變成亮黃色，最可能表示什麼？", "options": ["它很開心", "它壞掉了", "它很生氣", "它想睡覺"], "answer": 0, "explain": "Pip 接著說「Maybe is a good start」，可見它很高興。"}
+    {
+     "type": "meaning",
+     "prompt": "「nervous」是什麼意思？",
+     "options": [
+      "緊張的",
+      "生氣的",
+      "開心的",
+      "累的"
+     ],
+     "answer": 0,
+     "explain": "nervous 是緊張的。Leo 第一天上學覺得 nervous。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「whisper」是什麼意思？",
+     "options": [
+      "小聲說話",
+      "大聲唱歌",
+      "跑步",
+      "寫字"
+     ],
+     "answer": 0,
+     "explain": "whisper 是小聲說話，像在圖書館裡那樣。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "robot",
+      "rabbit",
+      "rocket",
+      "ribbon"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 robot（機器人）。",
+     "speak": "robot"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My ______ lives next door.",
+     "options": [
+      "neighbor",
+      "robot",
+      "pencil",
+      "bell"
+     ],
+     "answer": 0,
+     "explain": "住在隔壁的人是 neighbor（鄰居）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 坐在教室的哪裡？",
+     "options": [
+      "最後一排，靠窗",
+      "第一排，正中間",
+      "老師旁邊",
+      "門口旁邊"
+     ],
+     "answer": 0,
+     "explain": "文章說：he sits in the last row, next to the window."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 長什麼樣子？",
+     "options": [
+      "銀色的小機器人，有藍色圓眼睛",
+      "很高的金色機器人",
+      "一隻會說話的小貓",
+      "戴眼鏡的新老師"
+     ],
+     "answer": 0,
+     "explain": "文章說：A small silver robot... round blue eyes."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 問「你是我的朋友嗎？」，Leo 怎麼回答？",
+     "options": [
+      "也許吧",
+      "當然是",
+      "不是",
+      "他沒有說話"
+     ],
+     "answer": 0,
+     "explain": "Leo 說：Um... maybe?"
+    },
+    {
+     "type": "infer",
+     "prompt": "Pip 的眼睛變成亮黃色，最可能表示什麼？",
+     "options": [
+      "它很開心",
+      "它壞掉了",
+      "它很生氣",
+      "它想睡覺"
+     ],
+     "answer": 0,
+     "explain": "Pip 接著說「Maybe is a good start」，可見它很高興。"
+    }
    ]
+  },
+  {
+   "n": 2,
+   "title": "Pip Eats Lunch?",
+   "zhTitle": "Pip 要吃午餐？",
+   "words": [
+    {
+     "en": "hungry",
+     "pos": "adj.",
+     "ipa": "/ˈhʌŋɡri/",
+     "zh": "餓的",
+     "exEn": "I am hungry after school.",
+     "exZh": "放學後我很餓。"
+    },
+    {
+     "en": "battery",
+     "pos": "n.",
+     "ipa": "/ˈbætəri/",
+     "zh": "電池",
+     "exEn": "My phone battery is low.",
+     "exZh": "我的手機快沒電了。"
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "ipa": "/ʃɛr/",
+     "zh": "分享",
+     "exEn": "Let's share this cake.",
+     "exZh": "我們一起分這塊蛋糕吧。"
+    },
+    {
+     "en": "smell",
+     "pos": "v.",
+     "ipa": "/smɛl/",
+     "zh": "聞；聞起來",
+     "exEn": "The bread smells good.",
+     "exZh": "麵包聞起來很香。"
+    },
+    {
+     "en": "delicious",
+     "pos": "adj.",
+     "ipa": "/dɪˈlɪʃəs/",
+     "zh": "美味的",
+     "exEn": "Mom's soup is delicious.",
+     "exZh": "媽媽煮的湯很好喝。"
+    },
+    {
+     "en": "polite",
+     "pos": "adj.",
+     "ipa": "/pəˈlaɪt/",
+     "zh": "有禮貌的",
+     "exEn": "It is polite to say thank you.",
+     "exZh": "說謝謝是有禮貌的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Pip does not have a lunchbox.",
+     "zh": "Pip 沒有便當盒。"
+    },
+    {
+     "en": "That lunch looks terrible!",
+     "zh": "那個午餐看起來好難吃！"
+    },
+    {
+     "en": "Humans share food with friends.",
+     "zh": "人類會跟朋友分享食物。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "At twelve o'clock, the lunch bell rings. Everyone is hungry. The students open their lunchboxes. Leo has rice, chicken, and an egg. His mom makes his lunch every day. Pip sits next to Leo and watches him. Pip does not have a lunchbox.",
+     "zh": "十二點，午餐鐘響了。大家都餓了。同學們打開便當盒。Leo 的便當有飯、雞肉和一顆蛋。他媽媽每天幫他做午餐。Pip 坐在 Leo 旁邊看著他。Pip 沒有便當盒。"
+    },
+    {
+     "en": "\"Are you hungry, Pip?\" Leo asks. \"I do not eat food,\" Pip says. \"I eat electricity.\" Pip opens a small door on its back. Inside, there is a big battery. \"This is my lunch,\" Pip says. A boy named Ben laughs. \"That lunch looks terrible!\"",
+     "zh": "「Pip，你餓嗎？」Leo 問。「我不吃食物，」Pip 說，「我吃電。」Pip 打開背後的一扇小門，裡面有一顆大電池。「這就是我的午餐，」Pip 說。一個叫 Ben 的男生笑了：「那個午餐看起來好難吃！」"
+    },
+    {
+     "en": "Pip looks at Leo's rice. It moves closer and smells it. \"What is this smell?\" Pip asks. \"It is my lunch,\" Leo says. \"It smells good, right?\" Pip's eyes turn yellow. \"I cannot taste it, but I like the smell. Is it delicious?\" \"Very delicious,\" Leo says with a smile.",
+     "zh": "Pip 看著 Leo 的飯，靠過去聞了聞。「這是什麼味道？」Pip 問。「這是我的午餐，」Leo 說，「很香對吧？」Pip 的眼睛變黃了。「我嚐不到，但我喜歡這個味道。它好吃嗎？」「非常好吃，」Leo 笑著說。"
+    },
+    {
+     "en": "Then Leo has an idea. He gives Pip a small piece of egg. \"Here. Let's share.\" Pip holds the egg and looks at it for a long time. \"I cannot eat this,\" it says. \"But thank you, Leo. Humans share food with friends. Now I know.\" Pip puts the egg back in Leo's lunchbox. \"You are very polite,\" Leo says. \"I am learning,\" Pip answers.",
+     "zh": "接著 Leo 想到一個點子。他給 Pip 一小塊蛋。「給你，我們一起分。」Pip 拿著那塊蛋看了很久。「我不能吃這個，」它說，「但是謝謝你，Leo。人類會跟朋友分享食物。現在我知道了。」Pip 把蛋放回 Leo 的便當盒。「你好有禮貌，」Leo 說。「我正在學，」Pip 回答。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「hungry」是什麼意思？",
+     "options": [
+      "餓的",
+      "渴的",
+      "冷的",
+      "胖的"
+     ],
+     "answer": 0,
+     "explain": "hungry 是餓的。午餐時間大家都 hungry。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「polite」是什麼意思？",
+     "options": [
+      "有禮貌的",
+      "很吵的",
+      "很懶的",
+      "很高的"
+     ],
+     "answer": 0,
+     "explain": "polite 是有禮貌的，例如會說謝謝。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "battery",
+      "bakery",
+      "better",
+      "bottle"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 battery（電池）。",
+     "speak": "battery"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The cake ______ so good. I want to eat it now.",
+     "options": [
+      "smells",
+      "shares",
+      "hungry",
+      "polite"
+     ],
+     "answer": 0,
+     "explain": "蛋糕「聞起來」很香，用 smells。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 的「午餐」是什麼？",
+     "options": [
+      "一顆大電池",
+      "雞肉和飯",
+      "一顆蛋",
+      "一塊麵包"
+     ],
+     "answer": 0,
+     "explain": "文章說：Inside, there is a big battery. \"This is my lunch.\""
+    },
+    {
+     "type": "reading",
+     "prompt": "誰幫 Leo 做午餐？",
+     "options": [
+      "他的媽媽",
+      "他的爸爸",
+      "陳老師",
+      "他自己"
+     ],
+     "answer": 0,
+     "explain": "文章說：His mom makes his lunch every day."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 給了 Pip 什麼？",
+     "options": [
+      "一小塊蛋",
+      "一碗飯",
+      "一顆電池",
+      "一枝鉛筆"
+     ],
+     "answer": 0,
+     "explain": "文章說：He gives Pip a small piece of egg."
+    },
+    {
+     "type": "infer",
+     "prompt": "Pip 從午餐時間學到了什麼？",
+     "options": [
+      "人類會跟朋友分享食物",
+      "機器人也要吃飯",
+      "蛋是用電做的",
+      "便當一定要自己做"
+     ],
+     "answer": 0,
+     "explain": "Pip 說：Humans share food with friends. Now I know."
+    }
+   ],
+   "gloss": {
+    "twelve": "十二",
+    "o'clock": "點鐘",
+    "lunch": "午餐",
+    "bell": "鐘",
+    "rings": "（鐘）響",
+    "everyone": "每個人",
+    "hungry": "餓的",
+    "students": "學生們",
+    "open": "打開",
+    "lunchboxes": "便當盒",
+    "has": "有",
+    "rice": "米飯",
+    "chicken": "雞肉",
+    "egg": "蛋",
+    "mom": "媽媽",
+    "makes": "做",
+    "every": "每一個",
+    "day": "天",
+    "sits": "坐",
+    "next": "旁邊；下一個",
+    "watches": "看著",
+    "have": "有",
+    "lunchbox": "便當盒",
+    "asks": "問",
+    "eat": "吃",
+    "food": "食物",
+    "says": "說",
+    "electricity": "電",
+    "opens": "打開",
+    "small": "小的",
+    "door": "門",
+    "back": "後面",
+    "inside": "在裡面",
+    "big": "大的",
+    "battery": "電池",
+    "boy": "男孩",
+    "named": "名叫",
+    "laughs": "笑",
+    "looks": "看；看起來",
+    "terrible": "很糟的",
+    "moves": "移動",
+    "closer": "更靠近",
+    "smells": "聞；聞起來",
+    "smell": "聞；味道",
+    "good": "好的",
+    "right": "對吧",
+    "eyes": "眼睛",
+    "turn": "變成",
+    "yellow": "黃色的",
+    "cannot": "不能",
+    "taste": "嚐",
+    "delicious": "美味的",
+    "smile": "微笑",
+    "idea": "點子",
+    "gives": "給",
+    "piece": "一塊",
+    "let's": "我們一起…吧",
+    "share": "分享",
+    "holds": "拿著",
+    "long": "長的；很久",
+    "time": "時間；次",
+    "thank": "謝謝",
+    "humans": "人類",
+    "friends": "朋友們",
+    "now": "現在",
+    "know": "認識；知道",
+    "puts": "放",
+    "polite": "有禮貌的",
+    "learning": "正在學",
+    "answers": "回答"
+   }
+  },
+  {
+   "n": 3,
+   "title": "The Math Test",
+   "zhTitle": "數學小考",
+   "words": [
+    {
+     "en": "answer",
+     "pos": "n./v.",
+     "ipa": "/ˈænsɚ/",
+     "zh": "答案；回答",
+     "exEn": "I know the answer.",
+     "exZh": "我知道答案。"
+    },
+    {
+     "en": "easy",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/",
+     "zh": "簡單的",
+     "exEn": "This question is easy.",
+     "exZh": "這一題很簡單。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "I made a mistake in my homework.",
+     "exZh": "我的作業寫錯了一個地方。"
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ipa": "/ˈɑːnɪst/",
+     "zh": "誠實的",
+     "exEn": "Please be honest with me.",
+     "exZh": "請對我誠實。"
+    },
+    {
+     "en": "worry",
+     "pos": "v.",
+     "ipa": "/ˈwɝːi/",
+     "zh": "擔心",
+     "exEn": "Don't worry. You can do it.",
+     "exZh": "別擔心，你做得到。"
+    },
+    {
+     "en": "practice",
+     "pos": "v./n.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "I practice English every day.",
+     "exZh": "我每天練習英文。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Math is easy for me.",
+     "zh": "數學對我來說很簡單。"
+    },
+    {
+     "en": "Mistakes help me learn.",
+     "zh": "錯誤能幫我學習。"
+    },
+    {
+     "en": "We can do this together.",
+     "zh": "我們可以一起做到。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Wednesday, Ms. Chen gives the class a math test. Leo does not like math. He looks at the first question and feels worried. Numbers, numbers, numbers! His head hurts. Next to him, Pip is very quiet. Its blue eyes move fast across the paper.",
+     "zh": "星期三，陳老師給全班考數學。Leo 不喜歡數學。他看著第一題，覺得很擔心。數字、數字、還是數字！他的頭好痛。在他旁邊，Pip 很安靜。它的藍眼睛在考卷上快速移動。"
+    },
+    {
+     "en": "After one minute, Pip puts down its pencil. \"Done,\" it says. Leo is still on question two. \"How?\" he whispers. \"Math is easy for me,\" Pip whispers back. \"I am a computer. Do you want my answers?\" Pip moves its paper closer to Leo.",
+     "zh": "一分鐘後，Pip 放下鉛筆。「寫完了，」它說。Leo 還在第二題。「怎麼可能？」他小聲說。「數學對我來說很簡單，」Pip 小聲回答，「我是電腦。你要我的答案嗎？」Pip 把考卷推近 Leo。"
+    },
+    {
+     "en": "Leo looks at Pip's paper. All the answers are there. It is very easy to copy them. But Leo stops. \"No, thank you,\" he says. \"That is not honest. I want to do it myself.\" Pip's eyes blink. \"But you will make mistakes.\" \"That is okay,\" Leo says. \"Mistakes help me learn.\"",
+     "zh": "Leo 看著 Pip 的考卷，所有答案都在上面。要抄真的很容易。但是 Leo 停了下來。「不用了，謝謝，」他說，「那樣不誠實。我想自己寫。」Pip 眨了眨眼：「可是你會寫錯。」「沒關係，」Leo 說，「錯誤能幫我學習。」"
+    },
+    {
+     "en": "The next day, Ms. Chen gives back the tests. Pip gets 100. Leo gets 72. He is not happy, but he is not very sad. After school, Pip rolls over to him. \"Leo, I can help you practice. Every day, ten minutes.\" Leo smiles. \"Really? Okay, teacher Pip.\" Pip's eyes turn yellow. \"Do not worry. We can do this together.\"",
+     "zh": "隔天，陳老師發回考卷。Pip 考 100 分，Leo 考 72 分。他不開心，但也沒有很難過。放學後，Pip 滑到他旁邊。「Leo，我可以幫你練習。每天十分鐘。」Leo 笑了：「真的嗎？好啊，Pip 老師。」Pip 的眼睛變黃了。「別擔心，我們可以一起做到。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「honest」是什麼意思？",
+     "options": [
+      "誠實的",
+      "聰明的",
+      "有趣的",
+      "安靜的"
+     ],
+     "answer": 0,
+     "explain": "honest 是誠實的。Leo 不抄答案，因為那樣不 honest。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「mistake」是什麼意思？",
+     "options": [
+      "錯誤",
+      "答案",
+      "考試",
+      "數字"
+     ],
+     "answer": 0,
+     "explain": "mistake 是錯誤。Leo 說 Mistakes help me learn."
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "practice",
+      "palace",
+      "prince",
+      "promise"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 practice（練習）。",
+     "speak": "practice"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Don't ______. The test is easy.",
+     "options": [
+      "worry",
+      "answer",
+      "honest",
+      "mistake"
+     ],
+     "answer": 0,
+     "explain": "Don't worry. 是「別擔心」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 多快寫完考卷？",
+     "options": [
+      "一分鐘",
+      "十分鐘",
+      "一整節課",
+      "一整天"
+     ],
+     "answer": 0,
+     "explain": "文章說：After one minute, Pip puts down its pencil."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 考了幾分？",
+     "options": [
+      "72 分",
+      "100 分",
+      "50 分",
+      "90 分"
+     ],
+     "answer": 0,
+     "explain": "文章說：Pip gets 100. Leo gets 72."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 說要怎麼幫 Leo？",
+     "options": [
+      "每天陪他練習十分鐘",
+      "考試時給他答案",
+      "幫他寫作業",
+      "跟老師說他很棒"
+     ],
+     "answer": 0,
+     "explain": "文章說：I can help you practice. Every day, ten minutes."
+    },
+    {
+     "type": "infer",
+     "prompt": "Leo 為什麼不抄 Pip 的答案？",
+     "options": [
+      "他覺得那樣不誠實",
+      "他看不懂 Pip 的字",
+      "老師在旁邊看",
+      "Pip 的答案都是錯的"
+     ],
+     "answer": 0,
+     "explain": "Leo 說：That is not honest. I want to do it myself."
+    }
+   ],
+   "gloss": {
+    "wednesday": "星期三",
+    "gives": "給",
+    "class": "班級",
+    "math": "數學",
+    "test": "考試；測試",
+    "looks": "看；看起來",
+    "first": "第一",
+    "question": "題目；問題",
+    "feels": "覺得",
+    "worried": "擔心的",
+    "numbers": "數字",
+    "head": "頭",
+    "hurts": "痛",
+    "next": "旁邊；下一個",
+    "quiet": "安靜的",
+    "blue": "藍色的",
+    "eyes": "眼睛",
+    "move": "移動",
+    "fast": "快的；很快地",
+    "across": "橫越；穿過",
+    "paper": "紙；考卷",
+    "minute": "分鐘",
+    "puts": "放",
+    "pencil": "鉛筆",
+    "done": "完成了",
+    "says": "說",
+    "still": "還是；仍然",
+    "whispers": "小聲說",
+    "easy": "簡單的",
+    "back": "後面",
+    "computer": "電腦",
+    "want": "想要",
+    "answers": "回答",
+    "moves": "移動",
+    "closer": "更靠近",
+    "copy": "抄；複製",
+    "stops": "停止",
+    "thank": "謝謝",
+    "honest": "誠實的",
+    "myself": "我自己",
+    "blink": "眨眼",
+    "will": "將會",
+    "make": "做；製作",
+    "mistakes": "錯誤",
+    "okay": "好的",
+    "help": "幫忙",
+    "learn": "學習",
+    "day": "天",
+    "tests": "考卷",
+    "gets": "得到",
+    "happy": "開心的",
+    "sad": "難過的",
+    "school": "學校",
+    "rolls": "滾動；滑行",
+    "practice": "練習",
+    "every": "每一個",
+    "minutes": "分鐘",
+    "smiles": "微笑",
+    "really": "真的",
+    "teacher": "老師",
+    "turn": "變成",
+    "yellow": "黃色的",
+    "worry": "擔心",
+    "together": "一起"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Pip Tells a Joke",
+   "zhTitle": "Pip 說笑話",
+   "words": [
+    {
+     "en": "understand",
+     "pos": "v.",
+     "ipa": "/ˌʌndɚˈstænd/",
+     "zh": "了解；懂",
+     "exEn": "I don't understand this word.",
+     "exZh": "我不懂這個字。"
+    },
+    {
+     "en": "silly",
+     "pos": "adj.",
+     "ipa": "/ˈsɪli/",
+     "zh": "傻氣的；好笑的",
+     "exEn": "My dog is a little silly.",
+     "exZh": "我的狗有點傻。"
+    },
+    {
+     "en": "explain",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋",
+     "exEn": "Can you explain the rule?",
+     "exZh": "你可以解釋這個規則嗎？"
+    },
+    {
+     "en": "try",
+     "pos": "v.",
+     "ipa": "/traɪ/",
+     "zh": "嘗試",
+     "exEn": "Try again. You can do it.",
+     "exZh": "再試一次，你做得到。"
+    },
+    {
+     "en": "quiet",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/",
+     "zh": "安靜的",
+     "exEn": "The room is very quiet.",
+     "exZh": "房間很安靜。"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；以…為榮",
+     "exEn": "I am proud of my sister.",
+     "exZh": "我以我妹妹為榮。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Why do people laugh?",
+     "zh": "人為什麼會笑？"
+    },
+    {
+     "en": "People like true stories.",
+     "zh": "大家喜歡真實的故事。"
+    },
+    {
+     "en": "I am proud of you.",
+     "zh": "我以你為榮。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Pip wants to be more human. One day, it asks Leo a question. \"Why do people laugh?\" Leo thinks for a moment. \"We laugh at funny things. Like jokes.\" \"What is a joke?\" Pip asks. Leo tries to explain. \"A joke is a short, silly story. The end is a surprise.\"",
+     "zh": "Pip 想更像人類。有一天它問 Leo 一個問題：「人為什麼會笑？」Leo 想了一下：「我們會因為好笑的事情笑，像是笑話。」「什麼是笑話？」Pip 問。Leo 試著解釋：「笑話是一個短短的、傻傻的故事，結尾會讓人意想不到。」"
+    },
+    {
+     "en": "Pip reads one hundred joke books in one night. The next morning, it stands in front of the class. \"I have a joke,\" it says. Everyone looks up. \"Why did the robot go to school?\" Pip asks. The room is quiet. \"Because it wanted to be smart!\" Nobody laughs. Ben yawns. Pip's eyes turn gray.",
+     "zh": "Pip 一個晚上讀了一百本笑話書。隔天早上，它站到全班面前。「我有一個笑話，」它說。大家都抬起頭。「機器人為什麼要去上學？」Pip 問。教室很安靜。「因為它想變聰明！」沒有人笑。Ben 打了個哈欠。Pip 的眼睛變成灰色。"
+    },
+    {
+     "en": "At lunch, Pip sits alone. \"I do not understand,\" it says to Leo. \"The joke was in the book. Why did nobody laugh?\" Leo smiles. \"Jokes are hard, even for humans. Try again, but tell a joke about you. People like true stories.\" Pip thinks. Its eyes blink three times.",
+     "zh": "午餐時，Pip 一個人坐著。「我不懂，」它對 Leo 說，「那個笑話是書上的。為什麼沒有人笑？」Leo 笑了：「笑話很難，連人類都覺得難。再試一次，不過說一個跟你自己有關的笑話。大家喜歡真實的故事。」Pip 想了想，眼睛眨了三下。"
+    },
+    {
+     "en": "In the afternoon, Pip tries again. \"Last week, I tried to eat an egg,\" it says. \"But I do not have a mouth. So I looked at the egg for ten minutes. Now the egg and I are friends.\" For a second, the room is quiet. Then Ben laughs. Mia, the girl in the front row, laughs too. Soon the whole class is laughing. Pip's eyes turn bright yellow. \"Leo, they laughed!\" Leo gives Pip a high five. \"I am proud of you, Pip.\"",
+     "zh": "下午，Pip 又試了一次。「上星期，我想吃一顆蛋，」它說，「可是我沒有嘴巴。所以我盯著那顆蛋看了十分鐘。現在我跟那顆蛋是朋友了。」有那麼一秒，教室很安靜。接著 Ben 笑了，坐前排的女生 Mia 也笑了。很快全班都在笑。Pip 的眼睛變成亮黃色。「Leo，他們笑了！」Leo 跟 Pip 擊掌：「Pip，我以你為榮。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「understand」是什麼意思？",
+     "options": [
+      "了解；懂",
+      "忘記",
+      "回答",
+      "站起來"
+     ],
+     "answer": 0,
+     "explain": "understand 是了解、懂。Pip 說 I do not understand."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「proud」是什麼意思？",
+     "options": [
+      "驕傲的；以…為榮",
+      "害羞的",
+      "生氣的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "I am proud of you. 是「我以你為榮」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "quiet",
+      "quite",
+      "quick",
+      "quit"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 quiet（安靜的）。",
+     "speak": "quiet"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Can you ______ this word to me? I don't know what it means.",
+     "options": [
+      "explain",
+      "proud",
+      "silly",
+      "quiet"
+     ],
+     "answer": 0,
+     "explain": "請別人「解釋」一個字，用 explain。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 一個晚上讀了多少本笑話書？",
+     "options": [
+      "一百本",
+      "十本",
+      "一本",
+      "三本"
+     ],
+     "answer": 0,
+     "explain": "文章說：Pip reads one hundred joke books in one night."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 第一次講笑話時，大家怎麼樣？",
+     "options": [
+      "沒有人笑",
+      "全班大笑",
+      "老師生氣了",
+      "Leo 哭了"
+     ],
+     "answer": 0,
+     "explain": "文章說：Nobody laughs. Ben yawns."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 給 Pip 什麼建議？",
+     "options": [
+      "說一個跟自己有關的笑話",
+      "再讀一百本書",
+      "不要再講笑話了",
+      "講大聲一點"
+     ],
+     "answer": 0,
+     "explain": "Leo 說：Try again, but tell a joke about you."
+    },
+    {
+     "type": "infer",
+     "prompt": "Pip 的眼睛變成灰色，表示它覺得怎樣？",
+     "options": [
+      "難過、失望",
+      "很開心",
+      "很餓",
+      "想睡覺"
+     ],
+     "answer": 0,
+     "explain": "Pip 開心時眼睛變黃，講笑話沒人笑時變灰，表示它很失望。"
+    }
+   ],
+   "gloss": {
+    "wants": "想要",
+    "more": "更多",
+    "human": "人類（的）",
+    "day": "天",
+    "asks": "問",
+    "question": "題目；問題",
+    "people": "人們",
+    "laugh": "笑",
+    "thinks": "想",
+    "moment": "一下子",
+    "funny": "好笑的",
+    "things": "事情",
+    "jokes": "笑話",
+    "joke": "玩笑",
+    "tries": "嘗試",
+    "explain": "解釋",
+    "short": "短的",
+    "silly": "傻氣的",
+    "story": "故事",
+    "end": "結尾",
+    "surprise": "驚喜；意外",
+    "reads": "讀",
+    "hundred": "百",
+    "books": "書",
+    "night": "晚上",
+    "next": "旁邊；下一個",
+    "morning": "早上",
+    "stands": "站",
+    "front": "前面",
+    "class": "班級",
+    "have": "有",
+    "says": "說",
+    "everyone": "每個人",
+    "looks": "看；看起來",
+    "robot": "機器人",
+    "go": "去",
+    "school": "學校",
+    "room": "房間",
+    "quiet": "安靜的",
+    "because": "因為",
+    "wanted": "想要（過去式）",
+    "smart": "聰明的",
+    "nobody": "沒有人",
+    "laughs": "笑",
+    "yawns": "打哈欠",
+    "eyes": "眼睛",
+    "turn": "變成",
+    "gray": "灰色的",
+    "lunch": "午餐",
+    "sits": "坐",
+    "alone": "獨自",
+    "understand": "懂",
+    "book": "書",
+    "smiles": "微笑",
+    "hard": "困難的；用力地",
+    "even": "甚至；連",
+    "humans": "人類",
+    "try": "試",
+    "again": "再一次",
+    "tell": "說；告訴",
+    "true": "真實的",
+    "stories": "故事",
+    "blink": "眨眼",
+    "times": "次",
+    "afternoon": "下午",
+    "last": "最後的",
+    "week": "星期",
+    "tried": "試過",
+    "eat": "吃",
+    "egg": "蛋",
+    "mouth": "嘴巴",
+    "looked": "看了",
+    "minutes": "分鐘",
+    "now": "現在",
+    "friends": "朋友們",
+    "second": "第二；一秒",
+    "girl": "女孩",
+    "row": "排",
+    "soon": "很快",
+    "whole": "整個",
+    "laughing": "在笑",
+    "bright": "明亮的",
+    "yellow": "黃色的",
+    "laughed": "笑了",
+    "gives": "給",
+    "high": "高的（high five 擊掌）",
+    "five": "五",
+    "proud": "以…為榮"
+   }
+  },
+  {
+   "n": 5,
+   "title": "Sports Day",
+   "zhTitle": "運動會",
+   "words": [
+    {
+     "en": "race",
+     "pos": "n.",
+     "ipa": "/reɪs/",
+     "zh": "賽跑；比賽",
+     "exEn": "Who won the race?",
+     "exZh": "誰贏了賽跑？"
+    },
+    {
+     "en": "team",
+     "pos": "n.",
+     "ipa": "/tiːm/",
+     "zh": "隊伍",
+     "exEn": "Our team has five players.",
+     "exZh": "我們隊上有五個球員。"
+    },
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/ruːl/",
+     "zh": "規則",
+     "exEn": "Every game has rules.",
+     "exZh": "每個遊戲都有規則。"
+    },
+    {
+     "en": "fall",
+     "pos": "v.",
+     "ipa": "/fɔːl/",
+     "zh": "跌倒；落下",
+     "exEn": "The baby may fall off the bed.",
+     "exZh": "寶寶可能會從床上掉下來。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；加油",
+     "exEn": "We cheer for our class.",
+     "exZh": "我們幫我們班加油。"
+    },
+    {
+     "en": "win",
+     "pos": "v.",
+     "ipa": "/wɪn/",
+     "zh": "贏",
+     "exEn": "I want to win the game.",
+     "exZh": "我想贏這場比賽。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Every team needs four runners.",
+     "zh": "每一隊需要四個跑者。"
+    },
+    {
+     "en": "I want a fair race.",
+     "zh": "我想要公平的比賽。"
+    },
+    {
+     "en": "That is what a team does.",
+     "zh": "這就是團隊會做的事。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Today is Sports Day. The sun is hot, and the field is full of students. Leo's class is on the red team. The big race is at ten o'clock. Every team needs four runners. Ms. Chen looks at her list. \"Leo, Mia, Ben, and... Pip!\" Pip's eyes turn yellow. \"I will do my best.\"",
+     "zh": "今天是運動會。太陽很大，操場上都是學生。Leo 的班是紅隊。大隊接力在十點。每一隊需要四個跑者。陳老師看著她的名單：「Leo、Mia、Ben，還有……Pip！」Pip 的眼睛變黃了。「我會盡力的。」"
+    },
+    {
+     "en": "Some students on the blue team are not happy. \"That is not fair,\" a tall boy says. \"A robot is too fast!\" Ms. Chen checks the rules. \"Pip can run,\" she says, \"but only at human speed.\" Pip nods. \"Okay. I will not go too fast. I want a fair race.\"",
+     "zh": "藍隊有些同學不太高興。「這不公平，」一個高個子男生說，「機器人太快了！」陳老師查了一下規則。「Pip 可以跑，」她說，「但只能用人類的速度。」Pip 點點頭：「好。我不會跑太快，我想要公平的比賽。」"
+    },
+    {
+     "en": "The race starts. Mia runs first. She is fast! Then Ben runs, and then Leo. Leo runs hard, but suddenly he falls. His knee hits the ground. The blue team runs past him. Leo gets up fast and keeps running. He gives the stick to Pip. \"Go, Pip!\" everyone cheers.",
+     "zh": "比賽開始。Mia 跑第一棒，她好快！接著是 Ben，然後是 Leo。Leo 很用力地跑，但突然跌倒了，膝蓋撞到地上。藍隊從他旁邊超過去。Leo 很快爬起來繼續跑，把接力棒交給 Pip。「Pip 加油！」大家歡呼。"
+    },
+    {
+     "en": "Pip runs at human speed, just like the rule says. It cannot catch the blue team. The red team does not win. They come in second. Leo looks at his knee and feels bad. \"Sorry, everyone. I fell.\" But Mia smiles. \"You got up and kept running. That is what a team does.\" Pip puts a small bandage on Leo's knee. \"Second place,\" Pip says. \"But first place in my heart.\"",
+     "zh": "Pip 用人類的速度跑，就像規則說的那樣。它追不上藍隊。紅隊沒有贏，得了第二名。Leo 看著自己的膝蓋，覺得很過意不去：「對不起大家，我跌倒了。」但 Mia 笑了：「你爬起來繼續跑了，這就是團隊會做的事。」Pip 在 Leo 的膝蓋上貼了一個小 OK 繃。「第二名，」Pip 說，「但在我心裡是第一名。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「cheer」是什麼意思？",
+     "options": [
+      "歡呼；加油",
+      "哭泣",
+      "睡覺",
+      "生氣"
+     ],
+     "answer": 0,
+     "explain": "cheer 是歡呼、加油。大家喊 Go, Pip!"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「rule」是什麼意思？",
+     "options": [
+      "規則",
+      "尺",
+      "比賽",
+      "名單"
+     ],
+     "answer": 0,
+     "explain": "rule 是規則。老師查了 rules，Pip 只能用人類速度跑。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "race",
+      "rice",
+      "rose",
+      "rest"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 race（賽跑）。",
+     "speak": "race"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Our class wants to ______ the game.",
+     "options": [
+      "win",
+      "fall",
+      "rule",
+      "team"
+     ],
+     "answer": 0,
+     "explain": "想要「贏」比賽，用 win。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 的班是哪一隊？",
+     "options": [
+      "紅隊",
+      "藍隊",
+      "綠隊",
+      "黃隊"
+     ],
+     "answer": 0,
+     "explain": "文章說：Leo's class is on the red team."
+    },
+    {
+     "type": "reading",
+     "prompt": "老師說 Pip 可以怎麼跑？",
+     "options": [
+      "只能用人類的速度",
+      "想跑多快就跑多快",
+      "只能用走的",
+      "不能參加"
+     ],
+     "answer": 0,
+     "explain": "文章說：Pip can run, but only at human speed."
+    },
+    {
+     "type": "reading",
+     "prompt": "紅隊最後得到第幾名？",
+     "options": [
+      "第二名",
+      "第一名",
+      "第三名",
+      "最後一名"
+     ],
+     "answer": 0,
+     "explain": "文章說：They come in second."
+    },
+    {
+     "type": "infer",
+     "prompt": "Mia 說 That is what a team does. 她的意思是？",
+     "options": [
+      "Leo 跌倒後繼續跑，很有團隊精神",
+      "Leo 不應該參加比賽",
+      "紅隊一定會贏",
+      "藍隊作弊"
+     ],
+     "answer": 0,
+     "explain": "Mia 在稱讚 Leo 跌倒了還爬起來跑完，這就是團隊精神。"
+    }
+   ],
+   "gloss": {
+    "today": "今天",
+    "sports": "運動",
+    "day": "天",
+    "sun": "太陽",
+    "hot": "熱的",
+    "field": "操場",
+    "full": "滿的",
+    "students": "學生們",
+    "class": "班級",
+    "red": "紅色的",
+    "team": "隊伍",
+    "big": "大的",
+    "race": "賽跑",
+    "o'clock": "點鐘",
+    "every": "每一個",
+    "needs": "需要",
+    "four": "四",
+    "runners": "跑者",
+    "looks": "看；看起來",
+    "list": "名單",
+    "eyes": "眼睛",
+    "turn": "變成",
+    "yellow": "黃色的",
+    "will": "將會",
+    "best": "最好的",
+    "some": "一些",
+    "blue": "藍色的",
+    "happy": "開心的",
+    "fair": "公平的",
+    "tall": "高的",
+    "boy": "男孩",
+    "says": "說",
+    "robot": "機器人",
+    "fast": "快的；很快地",
+    "checks": "檢查",
+    "rules": "規則",
+    "run": "跑",
+    "only": "只有",
+    "human": "人類（的）",
+    "speed": "速度",
+    "nods": "點頭",
+    "okay": "好的",
+    "go": "去",
+    "want": "想要",
+    "starts": "開始",
+    "runs": "跑",
+    "first": "第一",
+    "hard": "困難的；用力地",
+    "suddenly": "突然",
+    "falls": "落下；跌倒",
+    "knee": "膝蓋",
+    "hits": "撞到",
+    "ground": "地面",
+    "past": "經過",
+    "gets": "得到",
+    "keeps": "持續",
+    "running": "跑",
+    "gives": "給",
+    "stick": "棒子（接力棒）",
+    "everyone": "每個人",
+    "cheers": "歡呼",
+    "rule": "規則",
+    "cannot": "不能",
+    "catch": "追上；抓到",
+    "win": "贏",
+    "come": "來",
+    "second": "第二；一秒",
+    "feels": "覺得",
+    "bad": "壞的；不好的",
+    "sorry": "抱歉",
+    "fell": "跌倒（過去式）",
+    "smiles": "微笑",
+    "got": "得到；起來（過去式）",
+    "kept": "持續（過去式）",
+    "puts": "放",
+    "small": "小的",
+    "bandage": "繃帶；OK 繃",
+    "place": "名次；地方",
+    "heart": "心"
+   }
+  },
+  {
+   "n": 6,
+   "title": "Rain and Rust",
+   "zhTitle": "下雨天",
+   "words": [
+    {
+     "en": "umbrella",
+     "pos": "n.",
+     "ipa": "/ʌmˈbrɛlə/",
+     "zh": "雨傘",
+     "exEn": "Take an umbrella. It may rain.",
+     "exZh": "帶把傘，可能會下雨。"
+    },
+    {
+     "en": "wet",
+     "pos": "adj.",
+     "ipa": "/wɛt/",
+     "zh": "濕的",
+     "exEn": "My shoes are wet.",
+     "exZh": "我的鞋子濕了。"
+    },
+    {
+     "en": "careful",
+     "pos": "adj.",
+     "ipa": "/ˈkɛrfəl/",
+     "zh": "小心的",
+     "exEn": "Be careful on the stairs.",
+     "exZh": "下樓梯要小心。"
+    },
+    {
+     "en": "hurry",
+     "pos": "v.",
+     "ipa": "/ˈhɝːi/",
+     "zh": "趕快",
+     "exEn": "Hurry! The bus is here.",
+     "exZh": "快點！公車來了。"
+    },
+    {
+     "en": "towel",
+     "pos": "n.",
+     "ipa": "/ˈtaʊəl/",
+     "zh": "毛巾",
+     "exEn": "I need a towel after swimming.",
+     "exZh": "游完泳我需要一條毛巾。"
+    },
+    {
+     "en": "dry",
+     "pos": "v./adj.",
+     "ipa": "/draɪ/",
+     "zh": "弄乾；乾的",
+     "exEn": "Dry your hair before bed.",
+     "exZh": "睡前把頭髮弄乾。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Pip moves slower and slower.",
+     "zh": "Pip 越來越慢。"
+    },
+    {
+     "en": "Rain is dangerous for me.",
+     "zh": "雨對我來說很危險。"
+    },
+    {
+     "en": "Next time, share my umbrella.",
+     "zh": "下次就跟我共撐一把傘吧。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "It is Friday afternoon. Dark clouds are in the sky. Then the rain comes, very hard. School is over, and the students wait at the door. Leo opens his big green umbrella. Pip looks at the rain. Its eyes are blue, then a little gray. \"Pip, do you have an umbrella?\" Leo asks.",
+     "zh": "星期五下午，天上都是烏雲。接著下起了大雨。放學了，同學們在門口等。Leo 撐開他的綠色大雨傘。Pip 看著雨，眼睛從藍色變得有點灰。「Pip，你有帶傘嗎？」Leo 問。"
+    },
+    {
+     "en": "\"No,\" Pip says. \"But my home is near. I can go fast.\" Before Leo can stop it, Pip rolls into the rain. \"Pip, be careful!\" Leo shouts. After ten meters, Pip moves slower and slower. Then it stops. Its eyes go dark. Water runs down its silver body.",
+     "zh": "「沒有，」Pip 說，「但是我家很近，我可以很快回去。」Leo 還來不及阻止，Pip 就滑進雨裡了。「Pip，小心！」Leo 大喊。過了十公尺，Pip 越來越慢，然後停了下來。它的眼睛暗掉了，雨水順著它銀色的身體流下來。"
+    },
+    {
+     "en": "Leo runs to Pip with his umbrella. \"Pip! Are you okay?\" Pip makes a small sound. \"Too... wet... I... cannot... move.\" Leo is scared, but he thinks fast. \"Mia! Ben! Hurry! Help me!\" Mia and Ben run over. Together, they push Pip back into the school. Pip is very heavy.",
+     "zh": "Leo 撐著傘跑向 Pip。「Pip！你還好嗎？」Pip 發出小小的聲音：「太……濕了……我……動不了。」Leo 很害怕，但他很快想到辦法。「Mia！Ben！快點！幫幫我！」Mia 和 Ben 跑過來。他們一起把 Pip 推回學校。Pip 好重。"
+    },
+    {
+     "en": "Inside, Mia brings some towels from the classroom. They dry Pip's arms, eyes, and wheels. Ben gets a hair dryer from the nurse's office. After twenty minutes, Pip's eyes turn on again. They are yellow. \"Thank you, my friends,\" Pip says. \"Rain is dangerous for me.\" Leo laughs. \"Then next time, share my umbrella.\" \"Yes,\" Pip says. \"Sharing is a human thing. I like it.\"",
+     "zh": "進到室內，Mia 從教室拿來幾條毛巾。他們把 Pip 的手臂、眼睛和輪子擦乾。Ben 從保健室借來吹風機。二十分鐘後，Pip 的眼睛又亮了，是黃色的。「謝謝你們，我的朋友，」Pip 說，「雨對我來說很危險。」Leo 笑了：「那下次就跟我共撐一把傘吧。」「好，」Pip 說，「分享是人類會做的事，我喜歡。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「wet」是什麼意思？",
+     "options": [
+      "濕的",
+      "乾的",
+      "熱的",
+      "髒的"
+     ],
+     "answer": 0,
+     "explain": "wet 是濕的。Pip 淋雨後太 wet，動不了。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「hurry」是什麼意思？",
+     "options": [
+      "趕快",
+      "慢慢走",
+      "休息",
+      "等待"
+     ],
+     "answer": 0,
+     "explain": "Hurry! 是「快點！」"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "towel",
+      "tower",
+      "travel",
+      "table"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 towel（毛巾）。",
+     "speak": "towel"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Take your ______. It is raining.",
+     "options": [
+      "umbrella",
+      "towel",
+      "careful",
+      "hurry"
+     ],
+     "answer": 0,
+     "explain": "下雨要帶 umbrella（雨傘）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "那天天氣怎麼樣？",
+     "options": [
+      "下大雨",
+      "大太陽",
+      "下雪",
+      "颳大風"
+     ],
+     "answer": 0,
+     "explain": "文章說：Then the rain comes, very hard."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 淋雨後怎麼了？",
+     "options": [
+      "停下來不能動",
+      "跑得更快",
+      "開始唱歌",
+      "變成紅色"
+     ],
+     "answer": 0,
+     "explain": "文章說：Then it stops. Its eyes go dark."
+    },
+    {
+     "type": "reading",
+     "prompt": "大家用什麼把 Pip 弄乾？",
+     "options": [
+      "毛巾和吹風機",
+      "雨傘",
+      "電風扇和報紙",
+      "太陽"
+     ],
+     "answer": 0,
+     "explain": "文章說：some towels... a hair dryer."
+    },
+    {
+     "type": "infer",
+     "prompt": "Leo 說 next time, share my umbrella. 他的意思是？",
+     "options": [
+      "下次下雨，Pip 可以跟他一起撐傘",
+      "Pip 應該買一把新傘",
+      "他不想再幫 Pip",
+      "下次不要來上學"
+     ],
+     "answer": 0,
+     "explain": "share my umbrella 就是一起撐他的傘。"
+    }
+   ],
+   "gloss": {
+    "friday": "星期五",
+    "afternoon": "下午",
+    "dark": "暗的；深色的",
+    "clouds": "雲",
+    "sky": "天空",
+    "rain": "雨",
+    "comes": "來",
+    "hard": "困難的；用力地",
+    "school": "學校",
+    "students": "學生們",
+    "wait": "等",
+    "door": "門",
+    "opens": "打開",
+    "big": "大的",
+    "green": "綠色的",
+    "umbrella": "雨傘",
+    "looks": "看；看起來",
+    "eyes": "眼睛",
+    "blue": "藍色的",
+    "little": "一點；小的",
+    "gray": "灰色的",
+    "have": "有",
+    "asks": "問",
+    "says": "說",
+    "home": "家",
+    "near": "近的",
+    "go": "去",
+    "fast": "快的；很快地",
+    "stop": "停止；阻止",
+    "rolls": "滾動；滑行",
+    "careful": "小心的",
+    "shouts": "大喊",
+    "meters": "公尺",
+    "moves": "移動",
+    "slower": "更慢",
+    "stops": "停止",
+    "water": "水",
+    "runs": "跑",
+    "silver": "銀色的",
+    "body": "身體",
+    "okay": "好的",
+    "makes": "做",
+    "small": "小的",
+    "sound": "聲音",
+    "wet": "濕的",
+    "cannot": "不能",
+    "move": "移動",
+    "scared": "害怕的",
+    "thinks": "想",
+    "hurry": "趕快",
+    "help": "幫忙",
+    "run": "跑",
+    "together": "一起",
+    "push": "推",
+    "back": "後面",
+    "heavy": "重的",
+    "inside": "在裡面",
+    "brings": "帶來",
+    "some": "一些",
+    "towels": "毛巾",
+    "classroom": "教室",
+    "dry": "弄乾；乾的",
+    "arms": "手臂",
+    "wheels": "輪子",
+    "gets": "得到",
+    "hair": "頭髮",
+    "dryer": "吹風機（hair dryer）",
+    "nurse's": "護士的（nurse's office 保健室）",
+    "office": "辦公室",
+    "twenty": "二十",
+    "minutes": "分鐘",
+    "turn": "變成",
+    "again": "再一次",
+    "yellow": "黃色的",
+    "thank": "謝謝",
+    "friends": "朋友們",
+    "dangerous": "危險的",
+    "laughs": "笑",
+    "next": "旁邊；下一個",
+    "time": "時間；次",
+    "share": "分享",
+    "sharing": "分享",
+    "human": "人類（的）",
+    "thing": "事情；東西"
+   }
+  },
+  {
+   "n": 7,
+   "title": "The Missing Lunchbox",
+   "zhTitle": "不見的便當",
+   "words": [
+    {
+     "en": "missing",
+     "pos": "adj.",
+     "ipa": "/ˈmɪsɪŋ/",
+     "zh": "不見的；失蹤的",
+     "exEn": "My cat is missing.",
+     "exZh": "我的貓不見了。"
+    },
+    {
+     "en": "search",
+     "pos": "v.",
+     "ipa": "/sɝːtʃ/",
+     "zh": "搜尋；找",
+     "exEn": "We search the room for the key.",
+     "exZh": "我們在房間裡找鑰匙。"
+    },
+    {
+     "en": "clue",
+     "pos": "n.",
+     "ipa": "/kluː/",
+     "zh": "線索",
+     "exEn": "The detective finds a clue.",
+     "exZh": "偵探找到一條線索。"
+    },
+    {
+     "en": "follow",
+     "pos": "v.",
+     "ipa": "/ˈfɑːloʊ/",
+     "zh": "跟著",
+     "exEn": "Follow me, please.",
+     "exZh": "請跟我來。"
+    },
+    {
+     "en": "hide",
+     "pos": "v.",
+     "ipa": "/haɪd/",
+     "zh": "躲藏；藏",
+     "exEn": "The cat likes to hide under the bed.",
+     "exZh": "貓喜歡躲在床底下。"
+    },
+    {
+     "en": "surprise",
+     "pos": "n.",
+     "ipa": "/sɚˈpraɪz/",
+     "zh": "驚喜；意外",
+     "exEn": "This gift is a surprise.",
+     "exZh": "這份禮物是個驚喜。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My lunchbox is missing.",
+     "zh": "我的便當不見了。"
+    },
+    {
+     "en": "I found a clue.",
+     "zh": "我找到一條線索。"
+    },
+    {
+     "en": "Something is hiding there.",
+     "zh": "那裡躲著某個東西。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday, Ben comes into the classroom with a sad face. \"My lunchbox is missing,\" he says. \"It was on my desk this morning. Now it is gone.\" Everyone looks around. Ben's lunchbox is blue, with a big yellow star on it. \"Who took it?\" Mia asks. Nobody answers.",
+     "zh": "星期一，Ben 一臉難過地走進教室。「我的便當不見了，」他說，「今天早上還在我桌上，現在不見了。」大家四處看。Ben 的便當盒是藍色的，上面有一顆大大的黃色星星。「誰拿走的？」Mia 問。沒有人回答。"
+    },
+    {
+     "en": "\"Do not worry,\" Pip says. \"I can search for it. I have very good eyes.\" Pip rolls slowly around the room. It looks under desks and behind the door. Then it stops near the window. \"I found a clue,\" Pip says. On the floor, there are small pieces of rice. They make a line to the back door.",
+     "zh": "「別擔心，」Pip 說，「我可以幫忙找。我的眼睛很好。」Pip 慢慢在教室裡繞。它看了桌子底下，也看了門後面。接著它在窗邊停下來。「我找到一條線索，」Pip 說。地上有一粒一粒的飯，排成一條線，通往後門。"
+    },
+    {
+     "en": "\"Let's follow the rice,\" Leo says. Leo, Mia, Ben, and Pip go out the back door. The line of rice goes across the hallway and out to the garden. It stops under a big tree behind the school. Behind the tree, something is moving. \"Shh,\" Pip whispers. \"Something is hiding there.\"",
+     "zh": "「我們跟著飯粒走吧，」Leo 說。Leo、Mia、Ben 和 Pip 走出後門。那條飯粒線穿過走廊，一路通到花園，停在學校後面的一棵大樹下。樹的後面，有東西在動。「噓，」Pip 小聲說，「那裡躲著某個東西。」"
+    },
+    {
+     "en": "Leo looks behind the tree. It is a little brown dog! Ben's lunchbox is open next to it. The dog is eating the last piece of chicken. Ben cannot be angry. \"Oh, you are so cute,\" he says. The dog wags its tail. Pip's eyes turn yellow. \"What a surprise. The thief is a dog.\" Ben laughs. \"Okay, little thief. You can have my lunch today.\" Then Mia gives Ben half of her sandwich.",
+     "zh": "Leo 往樹後面一看，是一隻小小的棕色狗！Ben 的便當盒打開放在牠旁邊，那隻狗正在吃最後一塊雞肉。Ben 根本生不了氣。「噢，你好可愛，」他說。小狗搖搖尾巴。Pip 的眼睛變黃了：「真是意外，小偷是一隻狗。」Ben 笑了：「好吧，小偷，今天我的午餐就給你吃。」接著 Mia 把她的三明治分了一半給 Ben。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「clue」是什麼意思？",
+     "options": [
+      "線索",
+      "鑰匙",
+      "小偷",
+      "禮物"
+     ],
+     "answer": 0,
+     "explain": "clue 是線索。Pip 找到的 clue 是地上的飯粒。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「search」是什麼意思？",
+     "options": [
+      "搜尋；找",
+      "丟掉",
+      "吃掉",
+      "打開"
+     ],
+     "answer": 0,
+     "explain": "search 是找、搜尋。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "follow",
+      "fellow",
+      "yellow",
+      "hollow"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 follow（跟著）。",
+     "speak": "follow"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My key is ______. I can't find it anywhere.",
+     "options": [
+      "missing",
+      "surprise",
+      "clue",
+      "follow"
+     ],
+     "answer": 0,
+     "explain": "找不到的東西是 missing（不見的）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Ben 的便當盒長什麼樣子？",
+     "options": [
+      "藍色，有一顆黃色大星星",
+      "紅色，有一隻貓",
+      "綠色，有一棵樹",
+      "黃色，有一顆藍色星星"
+     ],
+     "answer": 0,
+     "explain": "文章說：Ben's lunchbox is blue, with a big yellow star on it."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 找到的線索是什麼？",
+     "options": [
+      "地上一粒一粒的飯",
+      "一張紙條",
+      "一個腳印",
+      "一枝鉛筆"
+     ],
+     "answer": 0,
+     "explain": "文章說：On the floor, there are small pieces of rice."
+    },
+    {
+     "type": "reading",
+     "prompt": "誰拿走了 Ben 的便當？",
+     "options": [
+      "一隻小棕狗",
+      "Leo",
+      "陳老師",
+      "一隻小貓"
+     ],
+     "answer": 0,
+     "explain": "文章說：It is a little brown dog!"
+    },
+    {
+     "type": "infer",
+     "prompt": "Mia 為什麼把三明治分一半給 Ben？",
+     "options": [
+      "Ben 的午餐被狗吃掉了",
+      "她不喜歡三明治",
+      "老師叫她這樣做",
+      "Ben 跟她借錢"
+     ],
+     "answer": 0,
+     "explain": "Ben 把午餐讓給小狗，自己沒得吃，所以 Mia 分他一半。"
+    }
+   ],
+   "gloss": {
+    "monday": "星期一",
+    "comes": "來",
+    "classroom": "教室",
+    "sad": "難過的",
+    "face": "臉",
+    "lunchbox": "便當盒",
+    "missing": "不見的",
+    "says": "說",
+    "desk": "書桌",
+    "morning": "早上",
+    "now": "現在",
+    "gone": "不見了",
+    "everyone": "每個人",
+    "looks": "看；看起來",
+    "around": "在…周圍；到處",
+    "blue": "藍色的",
+    "big": "大的",
+    "yellow": "黃色的",
+    "star": "星星",
+    "took": "拿走（過去式）",
+    "asks": "問",
+    "nobody": "沒有人",
+    "answers": "回答",
+    "worry": "擔心",
+    "search": "找",
+    "have": "有",
+    "good": "好的",
+    "eyes": "眼睛",
+    "rolls": "滾動；滑行",
+    "slowly": "慢慢地",
+    "room": "房間",
+    "under": "在…下面",
+    "desks": "書桌",
+    "behind": "在…後面",
+    "door": "門",
+    "stops": "停止",
+    "near": "近的",
+    "window": "窗戶",
+    "found": "找到（過去式）",
+    "clue": "線索",
+    "floor": "地板",
+    "small": "小的",
+    "pieces": "一塊塊",
+    "rice": "米飯",
+    "make": "做；製作",
+    "line": "一條線",
+    "back": "後面",
+    "let's": "我們一起…吧",
+    "follow": "跟著",
+    "go": "去",
+    "goes": "去；通往",
+    "across": "橫越；穿過",
+    "hallway": "走廊",
+    "garden": "花園",
+    "tree": "樹",
+    "school": "學校",
+    "something": "某個東西",
+    "moving": "在動",
+    "shh": "噓",
+    "whispers": "小聲說",
+    "hiding": "躲藏",
+    "little": "一點；小的",
+    "brown": "棕色的",
+    "dog": "狗",
+    "open": "打開",
+    "next": "旁邊；下一個",
+    "eating": "吃",
+    "last": "最後的",
+    "piece": "一塊",
+    "chicken": "雞肉",
+    "cannot": "不能",
+    "angry": "生氣的",
+    "oh": "噢",
+    "cute": "可愛的",
+    "wags": "搖（尾巴）",
+    "tail": "尾巴",
+    "turn": "變成",
+    "surprise": "驚喜；意外",
+    "thief": "小偷",
+    "laughs": "笑",
+    "okay": "好的",
+    "lunch": "午餐",
+    "today": "今天",
+    "gives": "給",
+    "half": "一半",
+    "sandwich": "三明治"
+   }
+  },
+  {
+   "n": 8,
+   "title": "Leo's Drawing",
+   "zhTitle": "Leo 的畫",
+   "words": [
+    {
+     "en": "contest",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntɛst/",
+     "zh": "比賽",
+     "exEn": "She wins the singing contest.",
+     "exZh": "她贏了歌唱比賽。"
+    },
+    {
+     "en": "prize",
+     "pos": "n.",
+     "ipa": "/praɪz/",
+     "zh": "獎品；獎",
+     "exEn": "The first prize is a bike.",
+     "exZh": "頭獎是一台腳踏車。"
+    },
+    {
+     "en": "brave",
+     "pos": "adj.",
+     "ipa": "/breɪv/",
+     "zh": "勇敢的",
+     "exEn": "The brave boy saves the cat.",
+     "exZh": "勇敢的男孩救了那隻貓。"
+    },
+    {
+     "en": "idea",
+     "pos": "n.",
+     "ipa": "/aɪˈdiːə/",
+     "zh": "想法；點子",
+     "exEn": "That is a great idea!",
+     "exZh": "這是個好點子！"
+    },
+    {
+     "en": "paint",
+     "pos": "v./n.",
+     "ipa": "/peɪnt/",
+     "zh": "（用顏料）畫；顏料",
+     "exEn": "We paint the wall white.",
+     "exZh": "我們把牆漆成白色。"
+    },
+    {
+     "en": "finish",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃ/",
+     "zh": "完成",
+     "exEn": "I finish my homework at eight.",
+     "exZh": "我八點寫完作業。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My drawings are not good enough.",
+     "zh": "我畫得不夠好。"
+    },
+    {
+     "en": "I will be brave like you.",
+     "zh": "我會像你一樣勇敢。"
+    },
+    {
+     "en": "Now I have an idea!",
+     "zh": "我有點子了！"
+    }
+   ],
+   "reading": [
+    {
+     "en": "There is a drawing contest at school. The topic is \"My Best Friend.\" The first prize is a big box of paints. Leo loves to draw, but he does not want to join. \"My drawings are not good enough,\" he says. Pip looks at Leo's notebook. It is full of cats, trees, and people. \"Leo, these are very good,\" Pip says.",
+     "zh": "學校要辦畫畫比賽，題目是「我最好的朋友」。第一名的獎品是一大盒顏料。Leo 很愛畫畫，但他不想參加。「我畫得不夠好，」他說。Pip 看著 Leo 的筆記本，裡面畫滿了貓、樹和人。「Leo，這些畫得很好，」Pip 說。"
+    },
+    {
+     "en": "\"Maybe,\" Leo says. \"But many people will see my drawing. What if they laugh?\" Pip thinks. \"On the first day, I was a robot in a human school. Some people laughed. I was scared too. But I came in. Now I have friends.\" Leo is quiet for a long time. Then he says, \"Okay. I will be brave like you.\"",
+     "zh": "「也許吧，」Leo 說，「可是很多人會看到我的畫。萬一他們笑我怎麼辦？」Pip 想了想：「第一天，我是一個在人類學校裡的機器人。有些人笑了，我也很害怕。但我還是走進來了，現在我有朋友了。」Leo 沉默了很久，然後說：「好，我會像你一樣勇敢。」"
+    },
+    {
+     "en": "But what should he draw? Leo has no idea. He sits at his desk for an hour. His paper is still empty. Then Pip rolls by the window. The sun shines on its silver body. Its eyes are bright yellow. Leo smiles. \"Now I have an idea!\" He starts to paint. He works every night for a week.",
+     "zh": "可是他該畫什麼呢？Leo 一點想法都沒有。他在書桌前坐了一個小時，紙上還是空白的。這時 Pip 從窗邊滑過，陽光照在它銀色的身體上，它的眼睛是亮黃色的。Leo 笑了：「我有點子了！」他開始畫。他每天晚上畫，畫了一個星期。"
+    },
+    {
+     "en": "Finally, Leo finishes his painting. It shows a boy and a silver robot under a big umbrella. Rain falls around them, but they are both smiling. On the day of the contest, many students stop and look at it. Leo does not get first prize. He gets third. But Ms. Chen puts his painting on the classroom wall. Pip looks at it every morning. \"That robot is very handsome,\" it says.",
+     "zh": "終於，Leo 畫完了。畫裡是一個男孩和一個銀色機器人，一起撐著一把大傘。雨在他們四周落下，但他們兩個都在笑。比賽那天，很多同學停下來看這幅畫。Leo 沒有拿到第一名，他得了第三名。但陳老師把他的畫掛在教室牆上。Pip 每天早上都會去看。「那個機器人好帥，」它說。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「brave」是什麼意思？",
+     "options": [
+      "勇敢的",
+      "害怕的",
+      "懶惰的",
+      "聰明的"
+     ],
+     "answer": 0,
+     "explain": "brave 是勇敢的。Leo 說 I will be brave like you."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「prize」是什麼意思？",
+     "options": [
+      "獎品；獎",
+      "價錢",
+      "比賽",
+      "顏色"
+     ],
+     "answer": 0,
+     "explain": "prize 是獎品。第一名的 prize 是一大盒顏料。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "paint",
+      "pain",
+      "point",
+      "print"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 paint（用顏料畫）。",
+     "speak": "paint"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I have a great ______! Let's make a cake for Mom.",
+     "options": [
+      "idea",
+      "prize",
+      "contest",
+      "brave"
+     ],
+     "answer": 0,
+     "explain": "想到好點子：a great idea。"
+    },
+    {
+     "type": "reading",
+     "prompt": "畫畫比賽的題目是什麼？",
+     "options": [
+      "我最好的朋友",
+      "我的家",
+      "下雨天",
+      "我的學校"
+     ],
+     "answer": 0,
+     "explain": "文章說：The topic is \"My Best Friend.\""
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 最後得到第幾名？",
+     "options": [
+      "第三名",
+      "第一名",
+      "第二名",
+      "沒有得名"
+     ],
+     "answer": 0,
+     "explain": "文章說：Leo does not get first prize. He gets third."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 的畫裡有什麼？",
+     "options": [
+      "一個男孩和銀色機器人一起撐傘",
+      "一隻貓和一棵樹",
+      "全班同學在跑步",
+      "陳老師在上課"
+     ],
+     "answer": 0,
+     "explain": "文章說：a boy and a silver robot under a big umbrella."
+    },
+    {
+     "type": "infer",
+     "prompt": "Pip 說「那個機器人好帥」，其實它在說什麼？",
+     "options": [
+      "它很喜歡 Leo 畫的自己",
+      "它想要一個新身體",
+      "它不喜歡這幅畫",
+      "它在說另一個機器人"
+     ],
+     "answer": 0,
+     "explain": "畫裡的機器人就是 Pip，它在開心地誇自己。"
+    }
+   ],
+   "gloss": {
+    "drawing": "圖畫",
+    "contest": "比賽",
+    "school": "學校",
+    "topic": "題目",
+    "best": "最好的",
+    "friend": "朋友",
+    "first": "第一",
+    "prize": "獎",
+    "big": "大的",
+    "box": "盒子",
+    "paints": "顏料",
+    "loves": "很愛",
+    "draw": "畫",
+    "want": "想要",
+    "join": "參加",
+    "drawings": "圖畫",
+    "good": "好的",
+    "enough": "足夠的",
+    "says": "說",
+    "looks": "看；看起來",
+    "notebook": "筆記本",
+    "full": "滿的",
+    "cats": "貓",
+    "trees": "樹",
+    "people": "人們",
+    "maybe": "也許",
+    "many": "很多",
+    "will": "將會",
+    "see": "看見",
+    "if": "如果（what if 萬一）",
+    "laugh": "笑",
+    "thinks": "想",
+    "day": "天",
+    "robot": "機器人",
+    "human": "人類（的）",
+    "some": "一些",
+    "laughed": "笑了",
+    "scared": "害怕的",
+    "came": "來（過去式）",
+    "now": "現在",
+    "have": "有",
+    "friends": "朋友們",
+    "quiet": "安靜的",
+    "long": "長的；很久",
+    "time": "時間；次",
+    "okay": "好的",
+    "brave": "勇敢的",
+    "should": "應該",
+    "has": "有",
+    "idea": "點子",
+    "sits": "坐",
+    "desk": "書桌",
+    "hour": "小時",
+    "paper": "紙；考卷",
+    "still": "還是；仍然",
+    "empty": "空的",
+    "rolls": "滾動；滑行",
+    "window": "窗戶",
+    "sun": "太陽",
+    "shines": "照耀",
+    "silver": "銀色的",
+    "body": "身體",
+    "eyes": "眼睛",
+    "bright": "明亮的",
+    "yellow": "黃色的",
+    "smiles": "微笑",
+    "starts": "開始",
+    "paint": "（用顏料）畫",
+    "works": "工作",
+    "every": "每一個",
+    "night": "晚上",
+    "week": "星期",
+    "finally": "最後",
+    "finishes": "完成",
+    "painting": "畫作",
+    "shows": "顯示；畫出",
+    "boy": "男孩",
+    "under": "在…下面",
+    "umbrella": "雨傘",
+    "rain": "雨",
+    "falls": "落下；跌倒",
+    "around": "在…周圍；到處",
+    "both": "兩個都",
+    "smiling": "微笑",
+    "students": "學生們",
+    "stop": "停止；阻止",
+    "look": "看起來",
+    "get": "得到",
+    "gets": "得到",
+    "third": "第三",
+    "puts": "放",
+    "classroom": "教室",
+    "wall": "牆",
+    "morning": "早上",
+    "handsome": "帥的"
+   }
+  },
+  {
+   "n": 9,
+   "title": "Pip Is Broken",
+   "zhTitle": "Pip 壞掉了",
+   "words": [
+    {
+     "en": "broken",
+     "pos": "adj.",
+     "ipa": "/ˈbroʊkən/",
+     "zh": "壞掉的",
+     "exEn": "My watch is broken.",
+     "exZh": "我的手錶壞了。"
+    },
+    {
+     "en": "lonely",
+     "pos": "adj.",
+     "ipa": "/ˈloʊnli/",
+     "zh": "寂寞的",
+     "exEn": "I feel lonely without my friends.",
+     "exZh": "朋友不在，我覺得很寂寞。"
+    },
+    {
+     "en": "miss",
+     "pos": "v.",
+     "ipa": "/mɪs/",
+     "zh": "想念",
+     "exEn": "I miss my old school.",
+     "exZh": "我想念以前的學校。"
+    },
+    {
+     "en": "visit",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪt/",
+     "zh": "拜訪；探望",
+     "exEn": "We visit Grandma every Sunday.",
+     "exZh": "我們每個星期天去看奶奶。"
+    },
+    {
+     "en": "fix",
+     "pos": "v.",
+     "ipa": "/fɪks/",
+     "zh": "修理",
+     "exEn": "Dad can fix my bike.",
+     "exZh": "爸爸會修我的腳踏車。"
+    },
+    {
+     "en": "hope",
+     "pos": "v.",
+     "ipa": "/hoʊp/",
+     "zh": "希望",
+     "exEn": "I hope you feel better soon.",
+     "exZh": "希望你早日康復。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Without Pip, school feels different.",
+     "zh": "沒有 Pip，學校感覺不一樣了。"
+    },
+    {
+     "en": "I miss Pip.",
+     "zh": "我好想 Pip。"
+    },
+    {
+     "en": "Why are you all crying?",
+     "zh": "你們為什麼都在哭？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "One Tuesday morning, Pip's seat is empty. Leo waits and waits, but Pip does not come. Ms. Chen comes in with a sad face. \"Class, I have some bad news. Pip is broken. Its arm stopped working last night. It is at the robot lab now.\" The classroom is very quiet.",
+     "zh": "某個星期二早上，Pip 的座位是空的。Leo 等了又等，Pip 都沒有來。陳老師一臉難過地走進來。「各位同學，我有個壞消息。Pip 壞掉了，它的手臂昨天晚上不能動了。它現在在機器人實驗室。」教室裡非常安靜。"
+    },
+    {
+     "en": "Without Pip, school feels different. In math class, nobody helps Leo practice. At lunch, nobody asks about his food. Leo looks at the empty seat next to him. He feels lonely. \"I miss Pip,\" he says to Mia. \"Me too,\" Mia says. Even Ben says, \"The class is boring without its jokes.\"",
+     "zh": "沒有 Pip，學校感覺不一樣了。數學課沒有人陪 Leo 練習，午餐時也沒有人問他吃什麼。Leo 看著旁邊空空的座位，覺得很寂寞。「我好想 Pip，」他對 Mia 說。「我也是，」Mia 說。連 Ben 都說：「沒有它的笑話，班上好無聊。」"
+    },
+    {
+     "en": "After school, the three friends visit the robot lab. A woman in a white coat opens the door. \"I am Dr. Wu,\" she says. \"I made Pip.\" Pip is on a big table. Its eyes are dark. \"Can you fix it?\" Leo asks. \"I hope so,\" Dr. Wu says. \"But I need a small part. It is hard to find.\"",
+     "zh": "放學後，三個好朋友去機器人實驗室探望 Pip。一位穿白袍的女士打開門。「我是吳博士，」她說，「Pip 是我做的。」Pip 躺在一張大桌子上，眼睛是暗的。「你能修好它嗎？」Leo 問。「希望可以，」吳博士說，「但我需要一個小零件，很難找。」"
+    },
+    {
+     "en": "Leo thinks hard. Then he opens his bag and takes out a small box. Inside, there is an old toy robot. \"My grandpa gave me this,\" he says. \"Maybe it has the part.\" Dr. Wu opens the toy. Her eyes get big. \"Yes! This is it!\" She works for one hour. Then Pip's eyes blink once, twice, and turn bright yellow. \"Leo? Mia? Ben?\" Pip says. \"Why are you all crying?\" Leo laughs and wipes his eyes. \"Because we are happy, Pip.\"",
+     "zh": "Leo 努力想。接著他打開書包，拿出一個小盒子，裡面是一個舊的玩具機器人。「這是我爺爺送我的，」他說，「也許裡面有那個零件。」吳博士打開玩具，眼睛睜得好大：「對！就是這個！」她修了一個小時。然後 Pip 的眼睛眨了一下、兩下，變成亮黃色。「Leo？Mia？Ben？」Pip 說，「你們為什麼都在哭？」Leo 一邊笑一邊擦眼淚：「因為我們很開心啊，Pip。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「broken」是什麼意思？",
+     "options": [
+      "壞掉的",
+      "新的",
+      "乾淨的",
+      "很重的"
+     ],
+     "answer": 0,
+     "explain": "broken 是壞掉的。Pip is broken."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「lonely」是什麼意思？",
+     "options": [
+      "寂寞的",
+      "開心的",
+      "忙碌的",
+      "生病的"
+     ],
+     "answer": 0,
+     "explain": "lonely 是寂寞的。Pip 不在，Leo feels lonely."
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "visit",
+      "video",
+      "very",
+      "village"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 visit（探望）。",
+     "speak": "visit"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My bike is broken. Can you ______ it?",
+     "options": [
+      "fix",
+      "miss",
+      "hope",
+      "lonely"
+     ],
+     "answer": 0,
+     "explain": "東西壞了要 fix（修理）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 為什麼沒有來上學？",
+     "options": [
+      "它壞掉了，在機器人實驗室",
+      "它去旅行了",
+      "它生 Leo 的氣",
+      "它換到別的班"
+     ],
+     "answer": 0,
+     "explain": "文章說：Pip is broken... It is at the robot lab now."
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 是誰做的？",
+     "options": [
+      "吳博士",
+      "陳老師",
+      "Leo 的爺爺",
+      "Ben"
+     ],
+     "answer": 0,
+     "explain": "文章說：I am Dr. Wu. I made Pip."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 拿出了什麼來幫忙？",
+     "options": [
+      "爺爺送的舊玩具機器人",
+      "一盒顏料",
+      "他的數學考卷",
+      "一把雨傘"
+     ],
+     "answer": 0,
+     "explain": "文章說：an old toy robot. My grandpa gave me this."
+    },
+    {
+     "type": "infer",
+     "prompt": "大家為什麼在哭？",
+     "options": [
+      "Pip 修好了，他們太開心了",
+      "Pip 不認得他們",
+      "實驗室很冷",
+      "他們被老師罵了"
+     ],
+     "answer": 0,
+     "explain": "Leo 說：Because we are happy, Pip."
+    }
+   ],
+   "gloss": {
+    "tuesday": "星期二",
+    "morning": "早上",
+    "seat": "座位",
+    "empty": "空的",
+    "waits": "等",
+    "come": "來",
+    "comes": "來",
+    "sad": "難過的",
+    "face": "臉",
+    "class": "班級",
+    "have": "有",
+    "some": "一些",
+    "bad": "壞的；不好的",
+    "news": "消息",
+    "broken": "壞掉的",
+    "arm": "手臂",
+    "stopped": "停止了",
+    "working": "運作",
+    "last": "最後的",
+    "night": "晚上",
+    "robot": "機器人",
+    "lab": "實驗室",
+    "now": "現在",
+    "classroom": "教室",
+    "quiet": "安靜的",
+    "without": "沒有",
+    "school": "學校",
+    "feels": "覺得",
+    "different": "不一樣的",
+    "math": "數學",
+    "nobody": "沒有人",
+    "helps": "幫忙",
+    "practice": "練習",
+    "lunch": "午餐",
+    "asks": "問",
+    "food": "食物",
+    "looks": "看；看起來",
+    "next": "旁邊；下一個",
+    "lonely": "寂寞的",
+    "miss": "想念",
+    "says": "說",
+    "even": "甚至；連",
+    "boring": "無聊的",
+    "jokes": "笑話",
+    "friends": "朋友們",
+    "visit": "探望",
+    "woman": "女士",
+    "white": "白色的",
+    "coat": "外套",
+    "opens": "打開",
+    "door": "門",
+    "made": "做（過去式）",
+    "big": "大的",
+    "table": "桌子",
+    "eyes": "眼睛",
+    "dark": "暗的；深色的",
+    "fix": "修理",
+    "hope": "希望",
+    "need": "需要",
+    "small": "小的",
+    "part": "零件；部分",
+    "hard": "困難的；用力地",
+    "find": "找到",
+    "thinks": "想",
+    "bag": "書包；袋子",
+    "takes": "拿",
+    "box": "盒子",
+    "inside": "在裡面",
+    "old": "舊的；老的",
+    "toy": "玩具",
+    "grandpa": "爺爺",
+    "gave": "給（過去式）",
+    "maybe": "也許",
+    "has": "有",
+    "get": "得到",
+    "works": "工作",
+    "hour": "小時",
+    "blink": "眨眼",
+    "once": "一次",
+    "twice": "兩次",
+    "turn": "變成",
+    "bright": "明亮的",
+    "yellow": "黃色的",
+    "crying": "哭",
+    "laughs": "笑",
+    "wipes": "擦",
+    "because": "因為",
+    "happy": "開心的"
+   }
+  },
+  {
+   "n": 10,
+   "title": "Friends Forever?",
+   "zhTitle": "永遠的朋友？",
+   "words": [
+    {
+     "en": "leave",
+     "pos": "v.",
+     "ipa": "/liːv/",
+     "zh": "離開",
+     "exEn": "We leave home at seven.",
+     "exZh": "我們七點出門。"
+    },
+    {
+     "en": "remember",
+     "pos": "v.",
+     "ipa": "/rɪˈmɛmbɚ/",
+     "zh": "記得",
+     "exEn": "I remember your name.",
+     "exZh": "我記得你的名字。"
+    },
+    {
+     "en": "promise",
+     "pos": "v./n.",
+     "ipa": "/ˈprɑːmɪs/",
+     "zh": "答應；承諾",
+     "exEn": "I promise to come back.",
+     "exZh": "我答應會回來。"
+    },
+    {
+     "en": "goodbye",
+     "pos": "n.",
+     "ipa": "/ɡʊdˈbaɪ/",
+     "zh": "再見",
+     "exEn": "It is hard to say goodbye.",
+     "exZh": "說再見很難。"
+    },
+    {
+     "en": "together",
+     "pos": "adv.",
+     "ipa": "/təˈɡɛðɚ/",
+     "zh": "一起",
+     "exEn": "Let's eat lunch together.",
+     "exZh": "我們一起吃午餐吧。"
+    },
+    {
+     "en": "forever",
+     "pos": "adv.",
+     "ipa": "/fɚˈɛvɚ/",
+     "zh": "永遠",
+     "exEn": "I will love you forever.",
+     "exZh": "我會永遠愛你。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Summer is coming.",
+     "zh": "暑假快到了。"
+    },
+    {
+     "en": "I remember every day with you.",
+     "zh": "我記得跟你在一起的每一天。"
+    },
+    {
+     "en": "Not maybe this time.",
+     "zh": "這次不是「也許」了。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "It is the last week of the school year. The weather is hot, and summer is coming. One day, Dr. Wu visits the class. \"Pip's test is over,\" she says. \"Next month, Pip must leave. It will go to a new school in another city.\" Leo cannot say a word. He looks at Pip. Pip's eyes are gray.",
+     "zh": "這是這學年的最後一週。天氣很熱，暑假快到了。有一天，吳博士來到班上。「Pip 的測試結束了，」她說，「下個月 Pip 必須離開，它會去另一個城市的新學校。」Leo 一句話都說不出來。他看著 Pip，Pip 的眼睛是灰色的。"
+    },
+    {
+     "en": "After school, Leo and Pip sit under the big tree in the garden. \"I do not want to leave,\" Pip says. \"Here, I learned to share. I learned to tell jokes. I learned that rain is dangerous.\" Leo looks at the ground. \"And I learned math,\" he says. They both laugh a little. Then they are quiet.",
+     "zh": "放學後，Leo 和 Pip 坐在花園的大樹下。「我不想離開，」Pip 說，「在這裡，我學會了分享，學會了講笑話，也學到下雨很危險。」Leo 看著地上：「我也學會了數學，」他說。他們兩個都笑了一下，然後安靜下來。"
+    },
+    {
+     "en": "\"Will you remember me?\" Leo asks. \"My memory is very big,\" Pip says. \"I remember every day with you. The first day, the egg, the race, the rain, and the little dog.\" Leo smiles. \"Then promise me one thing. Write to me every week.\" Pip's eyes turn yellow. \"I promise.\"",
+     "zh": "「你會記得我嗎？」Leo 問。「我的記憶體很大，」Pip 說，「我記得跟你在一起的每一天。第一天、那顆蛋、賽跑、下雨，還有那隻小狗。」Leo 笑了：「那你答應我一件事，每個星期寫信給我。」Pip 的眼睛變黃了：「我答應你。」"
+    },
+    {
+     "en": "On the last day, the whole class comes to say goodbye. Mia gives Pip a card. Ben tells Pip one last joke, and it is terrible. Everyone laughs. Then Leo gives Pip a gift. It is his painting of a boy and a robot under an umbrella. \"Keep it,\" Leo says. \"Then we are always together.\" Pip holds the painting carefully. \"Friends forever?\" it asks. Leo smiles. \"Not maybe this time. Yes. Friends forever.\"",
+     "zh": "最後一天，全班都來跟 Pip 說再見。Mia 送給 Pip 一張卡片。Ben 跟 Pip 講了最後一個笑話，超級難笑，大家都笑了。接著 Leo 送 Pip 一份禮物，就是他畫的那幅男孩和機器人一起撐傘的畫。「你留著，」Leo 說，「這樣我們就永遠在一起了。」Pip 小心地拿著那幅畫。「永遠的朋友？」它問。Leo 笑了：「這次不是『也許』了。是的，永遠的朋友。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「promise」是什麼意思？",
+     "options": [
+      "答應；承諾",
+      "忘記",
+      "離開",
+      "擔心"
+     ],
+     "answer": 0,
+     "explain": "promise 是答應。Pip 說 I promise."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「together」是什麼意思？",
+     "options": [
+      "一起",
+      "分開",
+      "永遠",
+      "很快"
+     ],
+     "answer": 0,
+     "explain": "together 是一起。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "leave",
+      "live",
+      "leaf",
+      "love"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 leave（離開）。",
+     "speak": "leave"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Please ______ to bring your book tomorrow. Don't forget!",
+     "options": [
+      "remember",
+      "leave",
+      "goodbye",
+      "together"
+     ],
+     "answer": 0,
+     "explain": "不要忘記，就是要 remember（記得）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Pip 下個月要去哪裡？",
+     "options": [
+      "另一個城市的新學校",
+      "吳博士的家",
+      "美國",
+      "機器人工廠"
+     ],
+     "answer": 0,
+     "explain": "文章說：It will go to a new school in another city."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 要 Pip 答應他什麼？",
+     "options": [
+      "每個星期寫信給他",
+      "不要離開",
+      "再講一個笑話",
+      "幫他寫數學作業"
+     ],
+     "answer": 0,
+     "explain": "文章說：Write to me every week."
+    },
+    {
+     "type": "reading",
+     "prompt": "Leo 送 Pip 什麼禮物？",
+     "options": [
+      "他畫的那幅撐傘的畫",
+      "一張卡片",
+      "一顆蛋",
+      "一盒顏料"
+     ],
+     "answer": 0,
+     "explain": "文章說：It is his painting of a boy and a robot under an umbrella."
+    },
+    {
+     "type": "infer",
+     "prompt": "Leo 最後說 Not maybe this time.，是在呼應哪一課？",
+     "options": [
+      "第 1 課他回答「也許吧」",
+      "第 3 課的數學考試",
+      "第 5 課的運動會",
+      "第 7 課的小狗"
+     ],
+     "answer": 0,
+     "explain": "第 1 課 Pip 問「你是我的朋友嗎？」Leo 回答 maybe。這次他說 Yes。"
+    }
+   ],
+   "gloss": {
+    "last": "最後的",
+    "week": "星期",
+    "school": "學校",
+    "year": "年",
+    "weather": "天氣",
+    "hot": "熱的",
+    "summer": "夏天；暑假",
+    "coming": "來；快到了",
+    "day": "天",
+    "visits": "拜訪",
+    "class": "班級",
+    "test": "考試；測試",
+    "says": "說",
+    "next": "旁邊；下一個",
+    "month": "月",
+    "must": "必須",
+    "leave": "離開",
+    "will": "將會",
+    "go": "去",
+    "new": "新的",
+    "another": "另一個",
+    "city": "城市",
+    "cannot": "不能",
+    "say": "說",
+    "word": "字",
+    "looks": "看；看起來",
+    "eyes": "眼睛",
+    "gray": "灰色的",
+    "sit": "坐",
+    "under": "在…下面",
+    "big": "大的",
+    "tree": "樹",
+    "garden": "花園",
+    "want": "想要",
+    "learned": "學會了",
+    "share": "分享",
+    "tell": "說；告訴",
+    "jokes": "笑話",
+    "rain": "雨",
+    "dangerous": "危險的",
+    "ground": "地面",
+    "math": "數學",
+    "both": "兩個都",
+    "laugh": "笑",
+    "little": "一點；小的",
+    "quiet": "安靜的",
+    "remember": "記得",
+    "asks": "問",
+    "memory": "記憶；記憶體",
+    "every": "每一個",
+    "first": "第一",
+    "egg": "蛋",
+    "race": "賽跑",
+    "dog": "狗",
+    "smiles": "微笑",
+    "promise": "答應",
+    "thing": "事情；東西",
+    "write": "寫",
+    "turn": "變成",
+    "yellow": "黃色的",
+    "whole": "整個",
+    "comes": "來",
+    "goodbye": "再見",
+    "gives": "給",
+    "card": "卡片",
+    "tells": "說",
+    "joke": "玩笑",
+    "terrible": "很糟的",
+    "everyone": "每個人",
+    "laughs": "笑",
+    "gift": "禮物",
+    "painting": "畫作",
+    "boy": "男孩",
+    "robot": "機器人",
+    "umbrella": "雨傘",
+    "keep": "保留",
+    "always": "總是；永遠",
+    "together": "一起",
+    "holds": "拿著",
+    "carefully": "小心地",
+    "friends": "朋友們",
+    "forever": "永遠",
+    "maybe": "也許",
+    "time": "時間；次"
+   }
   }
  ]
 }

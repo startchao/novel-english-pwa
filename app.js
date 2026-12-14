@@ -370,7 +370,8 @@
   /* 閱讀長文：本課單字用底線標出；有字表的書，其他字也能點 */
   var IRREGULAR = {
     choose: ["chose", "chosen", "choosing"], freeze: ["froze", "frozen", "freezing"], hang: ["hung", "hanging", "hangs"],
-    stand: ["stood", "standing", "stands"], lie: ["lying", "lied"], eat: ["ate", "eating", "eats"], teach: ["taught"], "catch": ["caught"]
+    stand: ["stood", "standing", "stands"], lie: ["lying", "lied"], eat: ["ate", "eating", "eats"], teach: ["taught"], "catch": ["caught"],
+    fall: ["fell", "fallen", "falling"], win: ["won", "winning"], hide: ["hid", "hidden", "hiding"], leave: ["left", "leaving"], fix: ["fixes", "fixed", "fixing"]
   };
   function inflect(base) {
     var f = {};
