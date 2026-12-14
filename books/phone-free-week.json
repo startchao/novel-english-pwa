@@ -1,0 +1,1853 @@
+{
+ "id": "phone-free-week",
+ "level": 2,
+ "title": "My Week Without a Phone",
+ "titleZh": "沒有手機的一週",
+ "author": "原創分級故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 250–300 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#d0812b",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "班導出了一個挑戰：七天不玩手機和平板。愛打電動、愛看影片的 Ryan 撐得過去嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Challenge",
+   "zhTitle": "挑戰",
+   "words": [
+    {
+     "en": "challenge",
+     "pos": "n.",
+     "ipa": "/ˈtʃælɪndʒ/",
+     "zh": "挑戰",
+     "exEn": "This game is a big challenge.",
+     "exZh": "這個遊戲是很大的挑戰。"
+    },
+    {
+     "en": "screen",
+     "pos": "n.",
+     "ipa": "/skriːn/",
+     "zh": "螢幕",
+     "exEn": "Don't sit too close to the screen.",
+     "exZh": "不要坐得離螢幕太近。"
+    },
+    {
+     "en": "without",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/",
+     "zh": "沒有；不帶",
+     "exEn": "I can't live without music.",
+     "exZh": "我沒有音樂活不下去。"
+    },
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/ruːl/",
+     "zh": "規則",
+     "exEn": "What are the rules of the game?",
+     "exZh": "這個遊戲的規則是什麼？"
+    },
+    {
+     "en": "prize",
+     "pos": "n.",
+     "ipa": "/praɪz/",
+     "zh": "獎品",
+     "exEn": "The prize is a movie ticket.",
+     "exZh": "獎品是一張電影票。"
+    },
+    {
+     "en": "impossible",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɑːsəbəl/",
+     "zh": "不可能的",
+     "exEn": "That's impossible!",
+     "exZh": "那是不可能的！"
+    },
+    {
+     "en": "bored",
+     "pos": "adj.",
+     "ipa": "/bɔːrd/",
+     "zh": "無聊的（感到）",
+     "exEn": "I'm bored. Let's go out.",
+     "exZh": "我好無聊，我們出去吧。"
+    },
+    {
+     "en": "hour",
+     "pos": "n.",
+     "ipa": "/aʊr/",
+     "zh": "小時",
+     "exEn": "I sleep eight hours a night.",
+     "exZh": "我每晚睡八個小時。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Seven days without a phone?",
+     "zh": "七天不用手機？"
+    },
+    {
+     "en": "That's impossible!",
+     "zh": "那是不可能的！"
+    },
+    {
+     "en": "Phones for homework only.",
+     "zh": "手機只能用來寫作業。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "My name is Ryan, and I am twelve. I love my phone and my iPad. I play games, I watch videos, and I chat with my friends. Last week, I checked my screen time. It said five hours a day. My mom saw it too. Her face was not happy.",
+     "zh": "我叫 Ryan，今年十二歲。我很愛我的手機和 iPad。我打電動、看影片，也跟朋友聊天。上個星期，我看了一下螢幕使用時間，上面寫著一天五個小時。我媽也看到了，她的表情一點也不開心。"
+    },
+    {
+     "en": "Then, on Monday, our homeroom teacher, Mr. Tsai, stood in front of the class with a big smile. \"I have a challenge for you,\" he said. \"Seven days without a phone, an iPad, or a computer. Phones for homework only. No games, no videos, no chatting.\" The whole class made a loud noise. \"Seven days without a phone? That's impossible!\" I shouted.",
+     "zh": "結果星期一，我們的班導蔡老師帶著大大的笑容站在全班面前。「我要給你們一個挑戰，」他說，「七天不用手機、iPad 或電腦。手機只能用來寫作業，不准打電動、不准看影片、不准聊天。」全班發出好大的哀嚎聲。「七天不用手機？那是不可能的！」我大喊。"
+    },
+    {
+     "en": "Mr. Tsai laughed. \"Here are the rules,\" he said. \"Write in a notebook every day. Tell me what you do with your free time. If you finish the challenge, there is a prize.\" Everyone wanted to know the prize. \"It's a surprise,\" he said. Everyone made the loud noise again.",
+     "zh": "蔡老師笑了。「規則是這樣的，」他說，「每天在筆記本上寫一篇，告訴我你空閒時間做了什麼。如果完成挑戰，就有獎品。」大家都想知道獎品是什麼。「是驚喜，」他說。全班又哀嚎了一次。"
+    },
+    {
+     "en": "At home, I told my mom. I wanted her to say, \"That's a silly idea.\" But she said, \"That's a great idea! I'll keep your phone in my room.\" She held out her hand. I looked at my phone for a long time. Then I gave it to her. It felt like saying goodbye to a friend.",
+     "zh": "回到家，我跟媽媽說了。我希望她會說：「這個主意好蠢。」但她說：「這個主意太棒了！我幫你把手機放在我房間。」她伸出手。我盯著我的手機看了好久，然後把它交給她。感覺就像跟朋友說再見一樣。"
+    },
+    {
+     "en": "That night, I sat on my bed. It was only eight o'clock. Usually, I watch videos until I fall asleep. Now I had nothing to do. I looked at the wall. I looked at the ceiling. I was so bored. I opened my notebook and wrote: \"Day 1. I am bored. This is going to be the longest week of my life.\"",
+     "zh": "那天晚上，我坐在床上。才八點而已。平常我會一直看影片看到睡著，現在我什麼事都沒得做。我看著牆壁，看著天花板，無聊死了。我打開筆記本寫下：「第一天。我好無聊。這會是我人生中最長的一週。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"impossible\" mean?",
+     "options": [
+      "不可能的",
+      "無聊的",
+      "有趣的",
+      "簡單的"
+     ],
+     "answer": 0,
+     "explain": "impossible = 不可能的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "challenge",
+      "change",
+      "channel",
+      "chance"
+     ],
+     "answer": 0,
+     "explain": "challenge 是「挑戰」。",
+     "speak": "challenge"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Seven days ____ a phone?\" Ryan shouted.",
+     "options": [
+      "without",
+      "with",
+      "for",
+      "from"
+     ],
+     "answer": 0,
+     "explain": "without = 沒有。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much screen time did Ryan have every day?",
+     "options": [
+      "Five hours",
+      "Two hours",
+      "Eight hours",
+      "One hour"
+     ],
+     "answer": 0,
+     "explain": "It said five hours a day."
+    },
+    {
+     "type": "reading",
+     "prompt": "What do students have to do every day?",
+     "options": [
+      "Write in a notebook",
+      "Play a game",
+      "Call Mr. Tsai",
+      "Read a book"
+     ],
+     "answer": 0,
+     "explain": "Write in a notebook every day."
+    },
+    {
+     "type": "infer",
+     "prompt": "How does Ryan feel when he gives his phone to Mom?",
+     "options": [
+      "Sad, like losing a friend",
+      "Very happy",
+      "Angry at Mr. Tsai",
+      "Hungry"
+     ],
+     "answer": 0,
+     "explain": "It felt like saying goodbye to a friend."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the challenge?",
+     "options": [
+      "Seven days without phones and screens for fun",
+      "Seven days without homework",
+      "Reading seven books",
+      "Sleeping seven hours"
+     ],
+     "answer": 0,
+     "explain": "七天不用手機、平板、電腦娛樂。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "asleep": "睡著的",
+    "bed": "床",
+    "big": "大的",
+    "bored": "無聊的",
+    "ceiling": "天花板",
+    "challenge": "挑戰",
+    "chat": "聊天",
+    "chatting": "聊天",
+    "checked": "檢查",
+    "class": "班級",
+    "computer": "電腦",
+    "day": "天",
+    "days": "天（複數）",
+    "eight": "八",
+    "every": "每一個",
+    "everyone": "每個人",
+    "face": "臉",
+    "fall": "跌倒；落下",
+    "felt": "覺得（feel 的過去式）",
+    "finish": "完成",
+    "five": "五",
+    "free": "免費的；空閒的",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "front": "前面",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "going": "去；進行",
+    "goodbye": "再見",
+    "great": "很棒的",
+    "hand": "手",
+    "happy": "開心的",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "here": "這裡",
+    "home": "家",
+    "homeroom": "導師班教室；班級時間",
+    "homework": "功課",
+    "hours": "小時（複數）",
+    "i'll": "我會（I will）",
+    "idea": "點子",
+    "ipad": "iPad 平板",
+    "it's": "它是（it is）",
+    "keep": "一直（keep + V-ing）；保留",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughed": "笑了",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "longest": "最長的",
+    "looked": "看了",
+    "loud": "大聲的",
+    "love": "愛；超喜歡",
+    "made": "做（過去式）",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "night": "晚上",
+    "noise": "吵鬧聲",
+    "notebook": "筆記本",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "opened": "打開了",
+    "phone": "手機",
+    "phones": "手機",
+    "play": "玩；下（棋）",
+    "prize": "獎",
+    "room": "房間",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "saying": "說",
+    "screen": "螢幕；銀幕",
+    "seven": "七",
+    "shouted": "大喊",
+    "silly": "傻氣的",
+    "smile": "微笑",
+    "stood": "站（stand 的過去式）",
+    "surprise": "驚喜；意外",
+    "teacher": "老師",
+    "tell": "說；告訴",
+    "that's": "那是（that is）",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "twelve": "十二",
+    "until": "直到",
+    "usually": "通常",
+    "videos": "影片（複數）",
+    "wall": "牆",
+    "wanted": "想要（過去式）",
+    "watch": "看",
+    "week": "星期",
+    "whole": "整個",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Day 2 and Day 3",
+   "zhTitle": "第二天和第三天",
+   "words": [
+    {
+     "en": "comic",
+     "pos": "n.",
+     "ipa": "/ˈkɑːmɪk/",
+     "zh": "漫畫",
+     "exEn": "I read comics on the bus.",
+     "exZh": "我在公車上看漫畫。"
+    },
+    {
+     "en": "dusty",
+     "pos": "adj.",
+     "ipa": "/ˈdʌsti/",
+     "zh": "滿是灰塵的",
+     "exEn": "The old box is dusty.",
+     "exZh": "那個舊箱子滿是灰塵。"
+    },
+    {
+     "en": "habit",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/",
+     "zh": "習慣",
+     "exEn": "Reading is a good habit.",
+     "exZh": "閱讀是好習慣。"
+    },
+    {
+     "en": "reach",
+     "pos": "v.",
+     "ipa": "/riːtʃ/",
+     "zh": "伸手（拿）",
+     "exEn": "I reached for the cookie.",
+     "exZh": "我伸手去拿餅乾。"
+    },
+    {
+     "en": "pocket",
+     "pos": "n.",
+     "ipa": "/ˈpɑːkɪt/",
+     "zh": "口袋",
+     "exEn": "My hands are in my pockets.",
+     "exZh": "我的手插在口袋裡。"
+    },
+    {
+     "en": "story",
+     "pos": "n.",
+     "ipa": "/ˈstɔːri/",
+     "zh": "故事",
+     "exEn": "Tell me a story.",
+     "exZh": "說個故事給我聽。"
+    },
+    {
+     "en": "ending",
+     "pos": "n.",
+     "ipa": "/ˈendɪŋ/",
+     "zh": "結局",
+     "exEn": "I didn't like the ending.",
+     "exZh": "我不喜歡那個結局。"
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "ipa": "/ˈbɑːroʊ/",
+     "zh": "借（入）",
+     "exEn": "Can I borrow your comic?",
+     "exZh": "我可以借你的漫畫嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My hand reached for my pocket.",
+     "zh": "我的手伸向口袋。"
+    },
+    {
+     "en": "It was just a habit.",
+     "zh": "那只是個習慣。"
+    },
+    {
+     "en": "I wanted to know the ending.",
+     "zh": "我想知道結局。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Day 2 was hard. On the bus to school, I didn't know what to do with my hands. Every five minutes, my hand reached for my pocket. But my pocket was empty. It was just a habit. My friend Jason had the same problem. \"I keep checking my phone,\" he said. \"And I don't even have it!\"",
+     "zh": "第二天很難熬。坐公車上學時，我不知道手要放哪裡。每隔五分鐘，我的手就伸向口袋，但口袋是空的。那只是個習慣。我朋友 Jason 也有一樣的問題。「我一直想看手機，」他說，「可是我根本沒帶！」"
+    },
+    {
+     "en": "After school, I was bored again. I walked around the house. In the closet, I found a dusty box. Inside, there were my old comics, the ones from when I was eight. I took one out. It was called \"Captain Rice Ball.\" I laughed at the name. Then I started to read it.",
+     "zh": "放學後，我又無聊了。我在家裡走來走去，在衣櫃裡找到一個滿是灰塵的箱子。裡面是我的舊漫畫，是我八歲時看的那些。我拿出一本，叫做《飯糰隊長》。我被這個名字逗笑了，然後開始看。"
+    },
+    {
+     "en": "The story was funny. Captain Rice Ball fights a giant robot made of old phones. I read the first book, then the second, then the third. When Mom called me for dinner, I was surprised. Two hours were gone! \"What were you doing so quietly?\" Mom asked. \"Reading,\" I said. She looked at me like I was a stranger.",
+     "zh": "故事很好笑。飯糰隊長對抗一個用舊手機做成的巨大機器人。我看完第一集，接著第二集、第三集。媽媽叫我吃晚餐時，我嚇了一跳，兩個小時就這樣過去了！「你剛剛在做什麼，這麼安靜？」媽媽問。「看書，」我說。她看著我的表情，好像在看一個陌生人。"
+    },
+    {
+     "en": "On Day 3, I had a problem. There were only three books in the box, and the story wasn't finished. I wanted to know the ending. Does Captain Rice Ball beat the robot? At school, I asked Jason, \"Do you have any comics?\" He didn't. But the girl behind me, Amber, heard me. \"My brother has all of Captain Rice Ball,\" she said. \"You can borrow them.\"",
+     "zh": "第三天，我遇到一個問題。箱子裡只有三本，故事還沒完。我想知道結局：飯糰隊長到底有沒有打敗機器人？在學校，我問 Jason：「你有漫畫嗎？」他沒有。但坐我後面的女生 Amber 聽到了。「我哥有整套《飯糰隊長》，」她說，「可以借你。」"
+    },
+    {
+     "en": "The next morning, she brought six books in a bag. I said thank you about ten times. In my notebook that night, I wrote: \"Day 3. I read four comics. I talked to Amber for the first time. She sits right behind me, but I never noticed her before. Maybe because I was always looking at my phone.\"",
+     "zh": "隔天早上，她用袋子裝了六本來。我大概說了十次謝謝。那天晚上，我在筆記本上寫：「第三天。我看了四本漫畫。我第一次跟 Amber 說話。她就坐在我正後方，但我以前從來沒注意過她。也許是因為我總是在看手機。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"habit\" mean?",
+     "options": [
+      "習慣",
+      "故事",
+      "口袋",
+      "結局"
+     ],
+     "answer": 0,
+     "explain": "habit = 習慣。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "dusty",
+      "dirty",
+      "duty",
+      "tasty"
+     ],
+     "answer": 0,
+     "explain": "dusty 是「滿是灰塵的」。",
+     "speak": "dusty"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Every five minutes, my hand ____ for my pocket.",
+     "options": [
+      "reached",
+      "read",
+      "ran",
+      "rained"
+     ],
+     "answer": 0,
+     "explain": "My hand reached for my pocket."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Ryan find his old comics?",
+     "options": [
+      "In a dusty box in the closet",
+      "At the library",
+      "In Amber's bag",
+      "Under his bed"
+     ],
+     "answer": 0,
+     "explain": "In the closet, I found a dusty box."
+    },
+    {
+     "type": "reading",
+     "prompt": "Who lent Ryan more comics?",
+     "options": [
+      "Amber",
+      "Jason",
+      "Mom",
+      "Mr. Tsai"
+     ],
+     "answer": 0,
+     "explain": "Amber 說 You can borrow them."
+    },
+    {
+     "type": "guess",
+     "prompt": "Mom looked at him \"like I was a stranger.\" What does this show?",
+     "options": [
+      "Mom was surprised he was reading.",
+      "Mom didn't know him.",
+      "Mom was angry.",
+      "Mom wanted to read too."
+     ],
+     "answer": 0,
+     "explain": "媽媽很驚訝他居然在看書，好像不認識他一樣。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is surprising for Ryan in these two days?",
+     "options": [
+      "He enjoys reading and makes a new friend.",
+      "He finds his phone.",
+      "He wins the prize.",
+      "He stops going to school."
+     ],
+     "answer": 0,
+     "explain": "他愛上看漫畫，還第一次跟 Amber 說話。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "always": "總是；永遠",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "bag": "書包；袋子",
+    "ball": "球",
+    "beat": "打敗",
+    "because": "因為",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "book": "書",
+    "books": "書",
+    "bored": "無聊的",
+    "borrow": "借（入）",
+    "box": "盒子",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "brought": "帶來（bring 的過去式）",
+    "bus": "公車",
+    "called": "叫做；名為",
+    "captain": "隊長；社長",
+    "checking": "查看",
+    "closet": "衣櫃",
+    "comics": "漫畫（複數）",
+    "day": "天",
+    "didn't": "沒有（did not）",
+    "dinner": "晚餐",
+    "doing": "做",
+    "don't": "不（do not）",
+    "dusty": "滿是灰塵的",
+    "eight": "八",
+    "empty": "空的",
+    "ending": "結局",
+    "even": "甚至；連",
+    "every": "每一個",
+    "fights": "打鬥；對抗",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friend": "朋友",
+    "funny": "好笑的",
+    "giant": "巨大的",
+    "girl": "女孩",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "hand": "手",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "heard": "聽說（hear 的過去式）",
+    "hours": "小時（複數）",
+    "house": "房子",
+    "inside": "在裡面",
+    "keep": "一直（keep + V-ing）；保留",
+    "know": "認識；知道",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "looking": "看",
+    "made": "做（過去式）",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "morning": "早上",
+    "name": "名字",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "noticed": "注意到",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "phone": "手機",
+    "phones": "手機",
+    "problem": "問題",
+    "quietly": "小聲地",
+    "reached": "伸手（拿）",
+    "read": "讀",
+    "reading": "閱讀",
+    "rice": "米飯",
+    "right": "右邊；對的",
+    "robot": "機器人",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "school": "學校",
+    "second": "第二；一秒",
+    "sits": "坐",
+    "six": "六",
+    "started": "開始",
+    "story": "故事",
+    "stranger": "陌生人",
+    "surprised": "驚訝的",
+    "talked": "講話",
+    "ten": "十",
+    "thank": "謝謝",
+    "third": "第三",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "took": "拿；花（時間）；負責",
+    "two": "二",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "wasn't": "不是（was not）",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 3,
+   "title": "Dad's Old Game",
+   "zhTitle": "爸爸的老遊戲",
+   "words": [
+    {
+     "en": "board game",
+     "pos": "n.",
+     "ipa": "/ˈbɔːrd ɡeɪm/",
+     "zh": "桌遊",
+     "exEn": "We play board games on Sundays.",
+     "exZh": "我們星期天玩桌遊。"
+    },
+    {
+     "en": "dice",
+     "pos": "n.",
+     "ipa": "/daɪs/",
+     "zh": "骰子",
+     "exEn": "Roll the dice.",
+     "exZh": "擲骰子。"
+    },
+    {
+     "en": "roll",
+     "pos": "v.",
+     "ipa": "/roʊl/",
+     "zh": "擲；滾動",
+     "exEn": "It's your turn to roll.",
+     "exZh": "輪到你擲了。"
+    },
+    {
+     "en": "turn",
+     "pos": "n.",
+     "ipa": "/tɝːn/",
+     "zh": "輪到的機會",
+     "exEn": "Wait for your turn.",
+     "exZh": "等輪到你。"
+    },
+    {
+     "en": "win",
+     "pos": "v.",
+     "ipa": "/wɪn/",
+     "zh": "贏",
+     "exEn": "I want to win this game.",
+     "exZh": "我想贏這場比賽。",
+     "forms": "won"
+    },
+    {
+     "en": "lose",
+     "pos": "v.",
+     "ipa": "/luːz/",
+     "zh": "輸",
+     "exEn": "Don't be sad when you lose.",
+     "exZh": "輸了別難過。",
+     "forms": "lost"
+    },
+    {
+     "en": "laugh",
+     "pos": "v.",
+     "ipa": "/læf/",
+     "zh": "笑",
+     "exEn": "Everyone laughed at the joke.",
+     "exZh": "大家都被那個笑話逗笑了。"
+    },
+    {
+     "en": "again",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/",
+     "zh": "再一次",
+     "exEn": "Let's play again!",
+     "exZh": "我們再玩一次！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Then it was my turn.",
+     "zh": "然後輪到我了。"
+    },
+    {
+     "en": "Dad rolled the dice.",
+     "zh": "爸爸擲了骰子。"
+    },
+    {
+     "en": "One more game!",
+     "zh": "再一局！"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Day 4, it rained all day. I finished my homework and all of Amber's comics by four o'clock. I lay on the sofa. Dad came home early from work, and he saw my face. \"Bored?\" he asked. \"Very,\" I said. Dad smiled. \"Wait here.\" He went upstairs. I heard boxes moving.",
+     "zh": "第四天下了一整天的雨。四點前，我就寫完作業，也看完了 Amber 所有的漫畫。我躺在沙發上。爸爸提早下班回家，看到了我的表情。「無聊？」他問。「超無聊，」我說。爸爸笑了。「在這裡等一下。」他上樓去，我聽到箱子被搬來搬去的聲音。"
+    },
+    {
+     "en": "He came back with an old board game. The box was dusty, and one corner was broken. \"This was my favorite game when I was your age,\" he said. \"It's called 'Treasure Island.' You roll the dice, move your ship, and find gold. But watch out for the pirates.\" I didn't think it would be fun. A game with no screen? It sounded very old.",
+     "zh": "他拿著一盒舊桌遊回來。盒子上都是灰塵，有一個角還破了。「這是我像你這麼大的時候最愛的遊戲，」他說，「叫做『金銀島』。擲骰子、移動你的船、找黃金，但是要小心海盜。」我不覺得會好玩。一個沒有螢幕的遊戲？聽起來好古老。"
+    },
+    {
+     "en": "But I was wrong. Dad rolled the dice first. He got a six and found gold right away. \"Easy,\" he said. Then it was my turn. I rolled a two and met the pirates. I lost all my gold! Dad laughed so hard he almost fell off his chair. I wanted to win. \"One more game!\" I said.",
+     "zh": "但我錯了。爸爸先擲骰子，他擲出六點，馬上就找到黃金。「簡單，」他說。接著輪到我了。我擲出兩點，遇到海盜，所有黃金都被搶光了！爸爸笑到差點從椅子上摔下來。我想贏。「再一局！」我說。"
+    },
+    {
+     "en": "We played again. And again. Mom came downstairs and joined us. My little sister, Lily, joined us too. She didn't understand the rules, but she loved rolling the dice. She rolled them off the table three times. Every time, the dog ran after them. Everyone was laughing.",
+     "zh": "我們又玩了一局，又一局。媽媽下樓加入我們，我妹妹 Lily 也加入了。她看不懂規則，但她超愛擲骰子，骰子被她擲到桌子外面三次。每一次，狗都追著骰子跑。大家都笑成一團。"
+    },
+    {
+     "en": "We played until ten o'clock. I won only one game, but I didn't care. In my notebook, I wrote: \"Day 4. Board games are fun. Dad is really good at Treasure Island. I never knew that. Usually, after dinner, Dad looks at his phone, Mom looks at her phone, and I look at my phone. Tonight, we looked at each other.\"",
+     "zh": "我們一直玩到十點。我只贏了一局，但我不在乎。我在筆記本上寫：「第四天。桌遊好好玩。爸爸玩金銀島真的很厲害，我以前從來不知道。平常吃完晚餐，爸爸看他的手機，媽媽看她的手機，我看我的手機。今晚，我們看著彼此。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"dice\" mean?",
+     "options": [
+      "骰子",
+      "海盜",
+      "黃金",
+      "船"
+     ],
+     "answer": 0,
+     "explain": "dice = 骰子。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "turn",
+      "torn",
+      "tune",
+      "tour"
+     ],
+     "answer": 0,
+     "explain": "turn 是「輪到的機會」。",
+     "speak": "turn"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"One more ____!\" I said.",
+     "options": [
+      "game",
+      "dice",
+      "turn",
+      "phone"
+     ],
+     "answer": 0,
+     "explain": "One more game!（再一局！）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Dad's board game come from?",
+     "options": [
+      "Upstairs, in an old box",
+      "A new store",
+      "Amber's brother",
+      "Mr. Tsai"
+     ],
+     "answer": 0,
+     "explain": "He went upstairs... He came back with an old board game."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many games did Ryan win?",
+     "options": [
+      "Only one",
+      "None",
+      "Three",
+      "All of them"
+     ],
+     "answer": 0,
+     "explain": "I won only one game."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Watch out for the pirates.\" What does \"watch out for\" mean?",
+     "options": [
+      "Be careful of",
+      "Look for",
+      "Play with",
+      "Run to"
+     ],
+     "answer": 0,
+     "explain": "watch out for = 小心、注意。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does Ryan's last sentence mean?",
+     "options": [
+      "His family spent time together instead of on phones.",
+      "His family watched TV.",
+      "His family was angry.",
+      "His dad lost his phone."
+     ],
+     "answer": 0,
+     "explain": "Tonight, we looked at each other. 表示家人一起相處，而不是各看各的手機。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "age": "年紀",
+    "all": "全部",
+    "almost": "幾乎",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "back": "後面",
+    "board": "棋盤",
+    "bored": "無聊的",
+    "box": "盒子",
+    "boxes": "箱子",
+    "broken": "壞掉的",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "care": "在乎",
+    "chair": "椅子",
+    "comics": "漫畫（複數）",
+    "corner": "角落",
+    "dad": "爸爸",
+    "day": "天",
+    "didn't": "沒有（did not）",
+    "dinner": "晚餐",
+    "dog": "狗",
+    "downstairs": "樓下",
+    "dusty": "滿是灰塵的",
+    "each": "每一個",
+    "early": "初；早的",
+    "easy": "簡單的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "face": "臉",
+    "favorite": "最喜歡的",
+    "fell": "跌倒（過去式）",
+    "find": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "found": "找到（過去式）",
+    "four": "四",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gold": "金色的",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "hard": "困難的；用力地",
+    "heard": "聽說（hear 的過去式）",
+    "here": "這裡",
+    "home": "家",
+    "homework": "功課",
+    "island": "島",
+    "it's": "它是（it is）",
+    "joined": "加入",
+    "knew": "知道；會（know 的過去式）",
+    "laughed": "笑了",
+    "laughing": "在笑",
+    "lay": "躺（lie 的過去式）",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "lost": "輸了（lose 的過去式）",
+    "loved": "愛；很喜歡",
+    "met": "碰面（meet 的過去式）",
+    "mom": "媽媽",
+    "more": "更多",
+    "move": "移動",
+    "moving": "在動",
+    "never": "從來沒有",
+    "notebook": "筆記本",
+    "o'clock": "點鐘",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "other": "其他的",
+    "phone": "手機",
+    "pirates": "海盜",
+    "played": "播放；玩",
+    "rained": "下雨了",
+    "ran": "跑（run 的過去式）",
+    "really": "真的",
+    "right": "右邊；對的",
+    "roll": "滾動",
+    "rolled": "擲了",
+    "rolling": "擲",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "screen": "螢幕；銀幕",
+    "ship": "船",
+    "sister": "姊妹",
+    "six": "六",
+    "smiled": "微笑",
+    "sofa": "沙發",
+    "sounded": "聽起來",
+    "table": "桌子",
+    "ten": "十",
+    "think": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "tonight": "今晚",
+    "treasure": "寶藏",
+    "turn": "輪到的機會；轉動；變成",
+    "two": "二",
+    "understand": "懂",
+    "until": "直到",
+    "upstairs": "樓上",
+    "usually": "通常",
+    "wait": "等",
+    "wanted": "想要（過去式）",
+    "watch": "看",
+    "went": "去（go 的過去式）",
+    "win": "贏",
+    "won": "贏了（win 的過去式）",
+    "work": "工作；作品",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Outside",
+   "zhTitle": "到外面去",
+   "words": [
+    {
+     "en": "outside",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/",
+     "zh": "在外面",
+     "exEn": "Let's play outside.",
+     "exZh": "我們去外面玩。"
+    },
+    {
+     "en": "court",
+     "pos": "n.",
+     "ipa": "/kɔːrt/",
+     "zh": "球場",
+     "exEn": "The basketball court is near my house.",
+     "exZh": "籃球場在我家附近。"
+    },
+    {
+     "en": "shoot",
+     "pos": "v.",
+     "ipa": "/ʃuːt/",
+     "zh": "投籃；射",
+     "exEn": "He shoots the ball.",
+     "exZh": "他投籃。",
+     "forms": "shot"
+    },
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "ipa": "/ˈterəbəl/",
+     "zh": "糟糕的",
+     "exEn": "The food was terrible.",
+     "exZh": "食物很難吃。"
+    },
+    {
+     "en": "neighbor",
+     "pos": "n.",
+     "ipa": "/ˈneɪbɚ/",
+     "zh": "鄰居",
+     "exEn": "Our neighbor has a big dog.",
+     "exZh": "我們的鄰居養了一隻大狗。"
+    },
+    {
+     "en": "tired",
+     "pos": "adj.",
+     "ipa": "/taɪrd/",
+     "zh": "累的",
+     "exEn": "I'm so tired.",
+     "exZh": "我好累。"
+    },
+    {
+     "en": "asleep",
+     "pos": "adj.",
+     "ipa": "/əˈsliːp/",
+     "zh": "睡著的",
+     "exEn": "The baby is asleep.",
+     "exZh": "寶寶睡著了。"
+    },
+    {
+     "en": "feel",
+     "pos": "v.",
+     "ipa": "/fiːl/",
+     "zh": "覺得；感覺",
+     "exEn": "How do you feel today?",
+     "exZh": "你今天覺得怎麼樣？",
+     "forms": "felt"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I was terrible at basketball.",
+     "zh": "我籃球打得超爛。"
+    },
+    {
+     "en": "Mr. Chang bent his knees, shot the ball, and it went in.",
+     "zh": "張先生彎下膝蓋，把球投出去，進了。"
+    },
+    {
+     "en": "I fell asleep at nine thirty.",
+     "zh": "我九點半就睡著了。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Day 5 was Saturday, and the sun was out. In the morning, Jason knocked on my door. He was holding a basketball. \"I'm bored too,\" he said. \"Let's go outside.\" There is a small basketball court in the park near my building. I can see it from my window, but I never go there. I always stay inside with my iPad.",
+     "zh": "第五天是星期六，太陽出來了。早上，Jason 來敲我家的門，手上抱著一顆籃球。「我也好無聊，」他說，「我們去外面吧。」我住的大樓附近的公園有一個小籃球場。我從窗戶就看得到，但我從來沒去過。我總是待在家裡玩 iPad。"
+    },
+    {
+     "en": "At the court, I learned something quickly: I was terrible at basketball. I couldn't shoot. My first ten shots didn't even touch the basket. Jason was better, but not much. After thirty minutes, we were both very red and very tired. But we were laughing the whole time.",
+     "zh": "到了球場，我很快就發現一件事：我籃球打得超爛。我不會投籃，前十球連籃框都沒碰到。Jason 比較好，但也好不了多少。三十分鐘後，我們兩個都滿臉通紅、累得要命，但我們一直在笑。"
+    },
+    {
+     "en": "Then an old man walked over to the court. It was Mr. Chang, our neighbor from the seventh floor. I see him in the elevator every day, but we never talk. \"Can I try?\" he asked. Jason gave him the ball. Mr. Chang bent his knees, shot the ball, and it went in. Then he did it again. And again. Jason and I just stood there with our mouths open.",
+     "zh": "這時一位老先生走到球場來。是我們七樓的鄰居張先生。我每天都在電梯裡看到他，但我們從來沒說過話。「我可以試試嗎？」他問。Jason 把球給他。張先生彎下膝蓋，把球投出去，進了。接著他又投進一球，又一球。Jason 和我站在那裡，嘴巴張得大大的。"
+    },
+    {
+     "en": "\"I played on my high school team,\" Mr. Chang said. \"Long, long ago.\" He showed us how to hold the ball and how to use our legs. After an hour, I could make one shot out of five. It wasn't great, but it was much better. \"Come back next Saturday,\" Mr. Chang said. \"I'm here every week.\"",
+     "zh": "「我高中是校隊的，」張先生說，「很久很久以前了。」他教我們怎麼拿球、怎麼用腿的力量。一個小時後，我投五球可以進一球。不算很厲害，但已經好很多了。「下星期六再來，」張先生說，「我每個星期都在這裡。」"
+    },
+    {
+     "en": "That night, my legs hurt, and I felt very tired. I fell asleep at nine thirty. I never fall asleep that early. Usually, I watch videos in bed until midnight. In the morning, I woke up and felt great. In my notebook, I wrote: \"Day 5. I am bad at basketball. My neighbor is a basketball star. I slept ten hours. My body feels different.\"",
+     "zh": "那天晚上，我的腿好痠，覺得非常累。我九點半就睡著了，我從來沒有那麼早睡過。平常我都在床上看影片看到半夜。早上醒來，我覺得神清氣爽。我在筆記本上寫：「第五天。我籃球很爛。我的鄰居是籃球明星。我睡了十個小時。我的身體感覺不一樣了。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"neighbor\" mean?",
+     "options": [
+      "鄰居",
+      "老師",
+      "球員",
+      "朋友"
+     ],
+     "answer": 0,
+     "explain": "neighbor = 鄰居。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "terrible",
+      "table",
+      "travel",
+      "tremble"
+     ],
+     "answer": 0,
+     "explain": "terrible 是「糟糕的」。",
+     "speak": "terrible"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I fell ____ at nine thirty.",
+     "options": [
+      "asleep",
+      "outside",
+      "tired",
+      "terrible"
+     ],
+     "answer": 0,
+     "explain": "fell asleep = 睡著。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who is Mr. Chang?",
+     "options": [
+      "Ryan's neighbor from the seventh floor",
+      "Ryan's teacher",
+      "Jason's dad",
+      "A famous player"
+     ],
+     "answer": 0,
+     "explain": "Mr. Chang, our neighbor from the seventh floor."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many shots out of five could Ryan make after an hour?",
+     "options": [
+      "One",
+      "Five",
+      "None",
+      "Three"
+     ],
+     "answer": 0,
+     "explain": "I could make one shot out of five."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ryan feel great in the morning?",
+     "options": [
+      "He slept a lot and didn't watch videos late.",
+      "He won a game.",
+      "He got his phone back.",
+      "It was his birthday."
+     ],
+     "answer": 0,
+     "explain": "他沒看影片看到半夜，睡了十小時。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does Ryan discover on Day 5?",
+     "options": [
+      "Going outside is fun, and he sleeps better.",
+      "He is great at basketball.",
+      "Mr. Chang is his uncle.",
+      "Jason doesn't like him."
+     ],
+     "answer": 0,
+     "explain": "去戶外運動很好玩，睡眠也變好了。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "ago": "…以前",
+    "always": "總是；永遠",
+    "asked": "問；請求",
+    "asleep": "睡著的",
+    "back": "後面",
+    "bad": "壞的；不好的",
+    "ball": "球",
+    "basket": "籃框",
+    "basketball": "籃球",
+    "bed": "床",
+    "bent": "彎曲（bend 的過去式）",
+    "better": "更好的；比較",
+    "body": "身體",
+    "bored": "無聊的",
+    "both": "兩個都",
+    "building": "建造；蓋房子的",
+    "come": "來",
+    "couldn't": "不能（could not）",
+    "court": "（返校節）王室成員；球場",
+    "day": "天",
+    "didn't": "沒有（did not）",
+    "different": "不一樣的",
+    "door": "門",
+    "early": "初；早的",
+    "elevator": "電梯",
+    "even": "甚至；連",
+    "every": "每一個",
+    "fall": "跌倒；落下",
+    "feels": "覺得",
+    "fell": "跌倒（過去式）",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "gave": "給（過去式）",
+    "go": "去；圍棋（Go）",
+    "great": "很棒的",
+    "here": "這裡",
+    "high": "高的（high school 高中）",
+    "hold": "拿；握",
+    "holding": "拿著；舉著",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "hurt": "痛；受傷",
+    "i'm": "我是（I am）",
+    "inside": "在裡面",
+    "ipad": "iPad 平板",
+    "knees": "膝蓋",
+    "knocked": "敲（門）",
+    "laughing": "在笑",
+    "learned": "學會了",
+    "legs": "腿（複數）",
+    "let's": "我們一起…吧",
+    "long": "長的；很久",
+    "make": "做；製作",
+    "man": "男人",
+    "midnight": "半夜",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "mouths": "嘴巴（複數）",
+    "mr": "先生（稱呼）",
+    "much": "很多",
+    "near": "近的",
+    "neighbor": "鄰居；旁邊的人",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "notebook": "筆記本",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "open": "打開",
+    "outside": "在…外面",
+    "park": "公園",
+    "played": "播放；玩",
+    "quickly": "很快地",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "school": "學校",
+    "see": "看見",
+    "seventh": "第七",
+    "shot": "投籃（shoot 的過去式）",
+    "shots": "投籃；射門（複數）",
+    "showed": "給…看",
+    "slept": "睡了（sleep 的過去式）",
+    "small": "小的",
+    "something": "某個東西",
+    "star": "星星",
+    "stay": "住；待",
+    "stood": "站（stand 的過去式）",
+    "sun": "太陽",
+    "talk": "說話",
+    "team": "隊伍",
+    "ten": "十",
+    "terrible": "很糟的",
+    "thirty": "三十",
+    "time": "時間；次",
+    "tired": "累的",
+    "touch": "碰觸",
+    "try": "試",
+    "until": "直到",
+    "use": "使用",
+    "usually": "通常",
+    "videos": "影片（複數）",
+    "walked": "走",
+    "wasn't": "不是（was not）",
+    "watch": "看",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "window": "窗戶",
+    "woke": "醒來（wake 的過去式）",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 5,
+   "title": "Almost",
+   "zhTitle": "差一點點",
+   "words": [
+    {
+     "en": "almost",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlmoʊst/",
+     "zh": "幾乎；差一點",
+     "exEn": "I almost missed the bus.",
+     "exZh": "我差點沒趕上公車。"
+    },
+    {
+     "en": "secret",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrət/",
+     "zh": "祕密",
+     "exEn": "Can you keep a secret?",
+     "exZh": "你能保守祕密嗎？"
+    },
+    {
+     "en": "cheat",
+     "pos": "v.",
+     "ipa": "/tʃiːt/",
+     "zh": "作弊；欺騙",
+     "exEn": "Don't cheat on the test.",
+     "exZh": "考試不要作弊。"
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ipa": "/ˈɑːnɪst/",
+     "zh": "誠實的",
+     "exEn": "Please be honest with me.",
+     "exZh": "請對我誠實。"
+    },
+    {
+     "en": "decide",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/",
+     "zh": "決定",
+     "exEn": "I can't decide what to eat.",
+     "exZh": "我決定不了要吃什麼。"
+    },
+    {
+     "en": "new",
+     "pos": "adj.",
+     "ipa": "/nuː/",
+     "zh": "新的",
+     "exEn": "The game has a new level.",
+     "exZh": "這款遊戲有新關卡。"
+    },
+    {
+     "en": "miss",
+     "pos": "v.",
+     "ipa": "/mɪs/",
+     "zh": "錯過；想念",
+     "exEn": "I don't want to miss the show.",
+     "exZh": "我不想錯過那個節目。"
+    },
+    {
+     "en": "message",
+     "pos": "n.",
+     "ipa": "/ˈmesɪdʒ/",
+     "zh": "訊息",
+     "exEn": "I sent him a message.",
+     "exZh": "我傳了訊息給他。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Nobody will know.",
+     "zh": "不會有人知道的。"
+    },
+    {
+     "en": "I almost said yes.",
+     "zh": "我差一點就答應了。"
+    },
+    {
+     "en": "I want to be honest.",
+     "zh": "我想要誠實。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Day 6 was the hardest day. My favorite game, \"Sky Racers,\" had a big update on Sunday. There was a new level and a new car. Everyone was talking about it. My cousin Kevin came to visit with his family. He is fourteen, and he had his phone, of course. \"Do you want to see the new level?\" he asked.",
+     "zh": "第六天是最難熬的一天。我最愛的遊戲《天空賽車手》星期天有大更新，有新關卡和新車。大家都在討論。我表哥 Kevin 跟他家人來我們家玩。他十四歲，當然帶著手機。「你想看新關卡嗎？」他問。"
+    },
+    {
+     "en": "I really wanted to see it. \"I can't,\" I said. \"I have a challenge. Seven days without games.\" Kevin laughed. \"Just five minutes. Your mom is in the kitchen. Nobody will know. It can be our secret.\" He held out his phone. On the screen, a shiny gold car was flying through the clouds.",
+     "zh": "我真的好想看。「不行，」我說，「我在挑戰，七天不能玩遊戲。」Kevin 笑了。「五分鐘就好。你媽在廚房，不會有人知道的，這可以當我們的祕密。」他把手機遞過來。螢幕上，一台閃亮的金色車子在雲間飛馳。"
+    },
+    {
+     "en": "I almost said yes. My hand moved a little. Then I thought about my notebook. Every day, I wrote the truth in it. If I played now, I would have to write a lie, or I would have to write, \"Day 6. I cheated.\" Mr. Tsai would read it. And I would know. Even if nobody else knew, I would know.",
+     "zh": "我差一點就答應了，我的手稍微動了一下。接著我想到我的筆記本。每一天，我都在裡面寫真話。如果我現在玩了，我就得寫謊話，不然就得寫：「第六天。我作弊了。」蔡老師會讀到。而且我會知道。就算沒有別人知道，我自己也會知道。"
+    },
+    {
+     "en": "\"No, thanks,\" I said. \"I want to be honest. Tomorrow is the last day. I can wait.\" Kevin looked surprised. \"Wow, okay,\" he said, and he put his phone away. \"What do you do all day, then?\" I decided to show him. I took out Dad's old board game. Kevin said it looked boring. One hour later, he was shouting at the pirates.",
+     "zh": "「不用了，謝謝，」我說，「我想要誠實。明天是最後一天，我可以等。」Kevin 一臉驚訝。「哇，好吧，」他說，然後把手機收起來。「那你整天都在做什麼？」我決定讓他看看。我拿出爸爸那盒舊桌遊。Kevin 說看起來很無聊。一小時後，他正對著海盜大吼大叫。"
+    },
+    {
+     "en": "Before Kevin went home, he sent me a message through his mom's phone: \"Can I borrow Treasure Island next weekend?\" I laughed. In my notebook, I wrote: \"Day 6. I almost cheated. I didn't. I feel proud. Also, I miss Sky Racers a little. But only a little.\"",
+     "zh": "Kevin 回家前，用他媽媽的手機傳了一則訊息給我：「我下週末可以借金銀島嗎？」我笑了。我在筆記本上寫：「第六天。我差一點作弊。但我沒有。我覺得很驕傲。還有，我有一點點想念《天空賽車手》。只有一點點。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"honest\" mean?",
+     "options": [
+      "誠實的",
+      "秘密的",
+      "幾乎",
+      "新的"
+     ],
+     "answer": 0,
+     "explain": "honest = 誠實的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "cheat",
+      "cheap",
+      "chair",
+      "chat"
+     ],
+     "answer": 0,
+     "explain": "cheat 是「作弊」。",
+     "speak": "cheat"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Kevin says, \"Nobody will ____.\"",
+     "options": [
+      "know",
+      "play",
+      "win",
+      "cheat"
+     ],
+     "answer": 0,
+     "explain": "Nobody will know.（不會有人知道的。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Kevin want to show Ryan?",
+     "options": [
+      "The new level of Sky Racers",
+      "A funny video",
+      "A board game",
+      "His new phone case"
+     ],
+     "answer": 0,
+     "explain": "Do you want to see the new level?"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why didn't Ryan play the game?",
+     "options": [
+      "He wanted to be honest.",
+      "He didn't like the game.",
+      "Mom was watching.",
+      "Kevin's phone was broken."
+     ],
+     "answer": 0,
+     "explain": "I want to be honest."
+    },
+    {
+     "type": "infer",
+     "prompt": "What does \"Even if nobody else knew, I would know\" show?",
+     "options": [
+      "Ryan cares about being honest with himself.",
+      "Ryan is scared of Mr. Tsai.",
+      "Ryan wants a secret.",
+      "Ryan doesn't trust Kevin."
+     ],
+     "answer": 0,
+     "explain": "就算沒人知道，他自己也會知道，表示他重視對自己誠實。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the best title for this lesson?",
+     "options": [
+      "Saying No to a Secret",
+      "Kevin's New Car",
+      "A Rainy Day",
+      "The Basketball Star"
+     ],
+     "answer": 0,
+     "explain": "Ryan 拒絕了「當作我們的祕密」的誘惑。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "almost": "幾乎",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "before": "在…之前",
+    "big": "大的",
+    "board": "棋盤",
+    "boring": "無聊的",
+    "borrow": "借（入）",
+    "came": "來（過去式）",
+    "can't": "不能",
+    "car": "車",
+    "challenge": "挑戰",
+    "cheated": "作弊了",
+    "clouds": "雲",
+    "course": "（of course 當然）",
+    "cousin": "表（堂）兄弟姊妹",
+    "dad's": "爸爸的",
+    "day": "天",
+    "days": "天（複數）",
+    "decided": "決定",
+    "didn't": "沒有（did not）",
+    "else": "其他",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "family": "家庭（host family 寄宿家庭）",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "five": "五",
+    "flying": "飛",
+    "fourteen": "十四",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gold": "金色的",
+    "hand": "手",
+    "hardest": "最難的",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "home": "家",
+    "honest": "誠實的",
+    "hour": "小時",
+    "island": "島",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "later": "之後",
+    "laughed": "笑了",
+    "level": "關卡；等級",
+    "lie": "說謊",
+    "little": "一點；小的",
+    "looked": "看了",
+    "minutes": "分鐘",
+    "miss": "想念",
+    "mom": "媽媽",
+    "moved": "移動了",
+    "mr": "先生（稱呼）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "now": "現在",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "phone": "手機",
+    "pirates": "海盜",
+    "played": "播放；玩",
+    "proud": "以…為榮",
+    "put": "放",
+    "racers": "賽車手",
+    "read": "讀",
+    "really": "真的",
+    "said": "說（say 的過去式）",
+    "screen": "螢幕；銀幕",
+    "secret": "祕密",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "seven": "七",
+    "shiny": "閃亮的",
+    "shouting": "大喊",
+    "show": "表演給…看",
+    "sky": "天空",
+    "sunday": "星期天",
+    "surprised": "驚訝的",
+    "talking": "說話",
+    "thanks": "謝謝",
+    "thought": "想（think 的過去式）",
+    "through": "穿過",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "treasure": "寶藏",
+    "truth": "真相；事實",
+    "update": "更新",
+    "visit": "探望",
+    "wait": "等",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "weekend": "週末",
+    "went": "去（go 的過去式）",
+    "wow": "哇",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 6,
+   "title": "The Prize",
+   "zhTitle": "獎品",
+   "words": [
+    {
+     "en": "finally",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/",
+     "zh": "終於",
+     "exEn": "Finally, the bus came.",
+     "exZh": "公車終於來了。"
+    },
+    {
+     "en": "plan",
+     "pos": "n.",
+     "ipa": "/plæn/",
+     "zh": "計畫",
+     "exEn": "I have a new plan.",
+     "exZh": "我有一個新計畫。"
+    },
+    {
+     "en": "balance",
+     "pos": "n.",
+     "ipa": "/ˈbæləns/",
+     "zh": "平衡",
+     "exEn": "Life needs balance.",
+     "exZh": "生活需要平衡。"
+    },
+    {
+     "en": "limit",
+     "pos": "n.",
+     "ipa": "/ˈlɪmɪt/",
+     "zh": "限制；上限",
+     "exEn": "There is a time limit.",
+     "exZh": "有時間限制。"
+    },
+    {
+     "en": "instead",
+     "pos": "adv.",
+     "ipa": "/ɪnˈsted/",
+     "zh": "作為替代；反而",
+     "exEn": "Let's walk instead.",
+     "exZh": "我們改用走的吧。"
+    },
+    {
+     "en": "change",
+     "pos": "v./n.",
+     "ipa": "/tʃeɪndʒ/",
+     "zh": "改變",
+     "exEn": "You changed a lot!",
+     "exZh": "你改變好多！"
+    },
+    {
+     "en": "enough",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/",
+     "zh": "足夠的",
+     "exEn": "One hour is enough.",
+     "exZh": "一小時就夠了。"
+    },
+    {
+     "en": "strange",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/",
+     "zh": "奇怪的",
+     "exEn": "That's strange.",
+     "exZh": "真奇怪。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Then something strange happened.",
+     "zh": "然後發生了一件奇怪的事。"
+    },
+    {
+     "en": "One hour a day is enough.",
+     "zh": "一天一個小時就夠了。"
+    },
+    {
+     "en": "You already have the prize.",
+     "zh": "你們已經拿到獎品了。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Day 7, I didn't feel bored at all. In the morning, I played basketball with Jason and Mr. Chang. In the afternoon, I returned the comics to Amber. In the evening, I played Treasure Island with my family, and I won two games. At nine o'clock, Mom came into my room and gave me my phone. \"Finally!\" I said.",
+     "zh": "第七天，我一點都不覺得無聊。早上，我跟 Jason 和張先生打籃球。下午，我把漫畫還給 Amber。晚上，我跟家人玩金銀島，還贏了兩局。九點的時候，媽媽走進我房間，把手機還給我。「終於！」我說。"
+    },
+    {
+     "en": "I turned it on. There were one hundred and twenty messages and a lot of updates. I looked at them for a few minutes. Then something strange happened. I felt tired of the screen very quickly. I put the phone on my desk and opened my notebook instead.",
+     "zh": "我把手機打開，裡面有一百二十則訊息，還有一堆更新。我看了幾分鐘，然後發生了一件奇怪的事：我很快就對螢幕感到厭倦了。我把手機放在桌上，改打開了筆記本。"
+    },
+    {
+     "en": "On Monday, Mr. Tsai collected our notebooks. Twenty-six students started the challenge. Eighteen finished it. \"Okay,\" someone shouted. \"What's the prize?\" Mr. Tsai smiled his big smile. \"Look at your notebooks,\" he said. \"You read books. You played outside. You talked to your families. You already have the prize.\" The class made the loud noise one more time. But this time, everyone was laughing.",
+     "zh": "星期一，蔡老師收走我們的筆記本。二十六個學生參加挑戰，十八個完成了。「好啦，」有人大喊，「獎品是什麼？」蔡老師露出他招牌的大笑容。「看看你們的筆記本，」他說，「你們看了書、到戶外玩、跟家人聊天。你們已經拿到獎品了。」全班又哀嚎了一次。但這一次，大家都在笑。"
+    },
+    {
+     "en": "Then he gave each of us a small card. It said, \"One free hour of basketball, board games, or reading, any time you want.\" It was a silly prize, but I put it in my wallet. I still have it.",
+     "zh": "接著他發給我們每人一張小卡片，上面寫著：「一小時免費的籃球、桌遊或閱讀時間，隨時都能用。」這個獎品很好笑，但我把它放進錢包裡。我到現在都還留著。"
+    },
+    {
+     "en": "Now I have a new plan. My phone has a time limit: one hour a day for games and videos. One hour a day is enough. The rest of the time is for real things. I didn't change everything. I still love Sky Racers. But now I have balance. And every Saturday morning, you can find me at the court, missing most of my shots.",
+     "zh": "現在我有了新計畫。我的手機設了時間限制：每天打電動和看影片一個小時。一天一個小時就夠了，其他時間留給真實的事情。我沒有改變一切，我還是很愛《天空賽車手》。但現在我有了平衡。而且每個星期六早上，你都可以在球場找到我，大部分的球都還是投不進。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"balance\" mean?",
+     "options": [
+      "平衡",
+      "限制",
+      "計畫",
+      "驚喜"
+     ],
+     "answer": 0,
+     "explain": "balance = 平衡。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "limit",
+      "little",
+      "listen",
+      "lemon"
+     ],
+     "answer": 0,
+     "explain": "limit 是「限制」。",
+     "speak": "limit"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mr. Tsai says, \"You already have the ____.\"",
+     "options": [
+      "prize",
+      "phone",
+      "plan",
+      "limit"
+     ],
+     "answer": 0,
+     "explain": "You already have the prize."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many students finished the challenge?",
+     "options": [
+      "Eighteen",
+      "Twenty-six",
+      "Seven",
+      "One hundred and twenty"
+     ],
+     "answer": 0,
+     "explain": "Twenty-six students started the challenge. Eighteen finished it."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Ryan's new plan?",
+     "options": [
+      "One hour a day for games and videos",
+      "No phone forever",
+      "Five hours a day",
+      "Only basketball"
+     ],
+     "answer": 0,
+     "explain": "one hour a day for games and videos."
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Mr. Tsai mean by \"You already have the prize\"?",
+     "options": [
+      "The good experiences are the real prize.",
+      "The prize is in their bags.",
+      "They will get money.",
+      "There is no challenge."
+     ],
+     "answer": 0,
+     "explain": "這一週的美好經驗就是真正的獎品。"
+    },
+    {
+     "type": "main",
+     "prompt": "How did Ryan change?",
+     "options": [
+      "He learned to balance screen time and real life.",
+      "He stopped loving games.",
+      "He became a basketball star.",
+      "He threw away his phone."
+     ],
+     "answer": 0,
+     "explain": "他沒有放棄遊戲，而是學會平衡。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "all": "全部",
+    "already": "已經",
+    "any": "任何",
+    "basketball": "籃球",
+    "big": "大的",
+    "board": "棋盤",
+    "books": "書",
+    "bored": "無聊的",
+    "came": "來（過去式）",
+    "card": "卡片",
+    "challenge": "挑戰",
+    "change": "改變",
+    "class": "班級",
+    "collected": "收集；收走",
+    "comics": "漫畫（複數）",
+    "court": "（返校節）王室成員；球場",
+    "day": "天",
+    "desk": "書桌",
+    "didn't": "沒有（did not）",
+    "each": "每一個",
+    "eighteen": "十八",
+    "enough": "足夠的",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "feel": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "finally": "最後",
+    "find": "找到",
+    "finished": "完成了",
+    "free": "免費的；空閒的",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "happened": "發生",
+    "hour": "小時",
+    "hundred": "百",
+    "instead": "反而；代替",
+    "island": "島",
+    "laughing": "在笑",
+    "look": "看起來",
+    "looked": "看了",
+    "lot": "很多（a lot of）",
+    "loud": "大聲的",
+    "love": "愛；超喜歡",
+    "made": "做（過去式）",
+    "messages": "訊息",
+    "minutes": "分鐘",
+    "missing": "不見的",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "mr": "先生（稱呼）",
+    "new": "新的",
+    "nine": "九",
+    "noise": "吵鬧聲",
+    "notebook": "筆記本",
+    "notebooks": "筆記本（複數）",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "okay": "好的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "outside": "在…外面",
+    "phone": "手機",
+    "plan": "計畫",
+    "played": "播放；玩",
+    "prize": "獎",
+    "put": "放",
+    "quickly": "很快地",
+    "racers": "賽車手",
+    "read": "讀",
+    "reading": "閱讀",
+    "real": "真的",
+    "rest": "休息",
+    "returned": "歸還了",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "screen": "螢幕；銀幕",
+    "shots": "投籃；射門（複數）",
+    "shouted": "大喊",
+    "silly": "傻氣的",
+    "six": "六",
+    "sky": "天空",
+    "small": "小的",
+    "smile": "微笑",
+    "smiled": "微笑",
+    "someone": "某人",
+    "something": "某個東西",
+    "started": "開始",
+    "still": "還是；仍然",
+    "strange": "奇怪的",
+    "students": "學生們",
+    "talked": "講話",
+    "things": "事情",
+    "time": "時間；次",
+    "tired": "累的",
+    "treasure": "寶藏",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "two": "二",
+    "updates": "更新（複數）",
+    "videos": "影片（複數）",
+    "wallet": "錢包",
+    "want": "想要",
+    "what's": "什麼是（what is）",
+    "won": "贏了（win 的過去式）"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1878 @@
+{
+ "id": "mina-dances",
+ "level": 2,
+ "title": "Mina Dances",
+ "titleZh": "Mina 的舞台",
+ "author": "原創分級故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 250–300 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#b4469c",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "國一女生 Mina 超愛 K-pop，卻很怕在別人面前跳舞。學校舞蹈社要甄選了，她敢不敢報名？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Poster",
+   "zhTitle": "海報",
+   "words": [
+    {
+     "en": "poster",
+     "pos": "n.",
+     "ipa": "/ˈpoʊstɚ/",
+     "zh": "海報",
+     "exEn": "There is a big poster on the wall.",
+     "exZh": "牆上有一張大海報。"
+    },
+    {
+     "en": "shy",
+     "pos": "adj.",
+     "ipa": "/ʃaɪ/",
+     "zh": "害羞的",
+     "exEn": "My little brother is shy with new people.",
+     "exZh": "我弟弟見到陌生人會害羞。"
+    },
+    {
+     "en": "audition",
+     "pos": "n.",
+     "ipa": "/ɔːˈdɪʃən/",
+     "zh": "甄選；試鏡",
+     "exEn": "The audition is next Friday.",
+     "exZh": "甄選在下週五。"
+    },
+    {
+     "en": "dream",
+     "pos": "n.",
+     "ipa": "/driːm/",
+     "zh": "夢想",
+     "exEn": "Her dream is to sing on a big stage.",
+     "exZh": "她的夢想是在大舞台上唱歌。"
+    },
+    {
+     "en": "brave",
+     "pos": "adj.",
+     "ipa": "/breɪv/",
+     "zh": "勇敢的",
+     "exEn": "Be brave and try it.",
+     "exZh": "勇敢一點，試試看。"
+    },
+    {
+     "en": "copy",
+     "pos": "v.",
+     "ipa": "/ˈkɑːpi/",
+     "zh": "模仿；照著做",
+     "exEn": "Copy my moves, one by one.",
+     "exZh": "一個一個跟著我的動作做。"
+    },
+    {
+     "en": "perfect",
+     "pos": "adj.",
+     "ipa": "/ˈpɝːfɪkt/",
+     "zh": "完美的",
+     "exEn": "Nobody is perfect.",
+     "exZh": "沒有人是完美的。"
+    },
+    {
+     "en": "sign up",
+     "pos": "phr.",
+     "ipa": "/saɪn ʌp/",
+     "zh": "報名",
+     "exEn": "Did you sign up for the trip?",
+     "exZh": "你報名校外教學了嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She loves K-pop more than anything.",
+     "zh": "她愛 K-pop 勝過一切。"
+    },
+    {
+     "en": "I can't dance in front of people.",
+     "zh": "我沒辦法在別人面前跳舞。"
+    },
+    {
+     "en": "You don't have to be perfect.",
+     "zh": "你不必是完美的。",
+     "breakdown": [
+      [
+       "don't have to",
+       "不必"
+      ],
+      [
+       "be perfect",
+       "完美"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Mina is thirteen, and she loves K-pop more than anything. Her favorite group is STARLINE. She knows all of their songs. Every night, in her bedroom, she watches their dance videos and tries to copy the moves. Her room is small, so she often hits her bed or her desk. Her mom always shouts, \"Mina! What is that noise?\"",
+     "zh": "Mina 十三歲，她愛 K-pop 勝過一切。她最喜歡的團體是 STARLINE，他們的每一首歌她都會。每天晚上，她在自己房間看他們的舞蹈影片，試著模仿那些動作。她的房間很小，所以她常常撞到床或書桌。媽媽總是大喊：「Mina！那是什麼聲音？」"
+    },
+    {
+     "en": "On Monday morning, Mina sees a new poster at school. It says: \"Dance Club Audition! Friday, 4 p.m., in the gym. Sign up by Wednesday.\" Her heart beats fast. A dance club! This is her dream. But then she thinks about the gym, the teachers, and all the students. Her face turns red.",
+     "zh": "星期一早上，Mina 在學校看到一張新海報，上面寫著：「舞蹈社甄選！星期五下午四點，體育館。星期三前報名。」她的心跳得好快。舞蹈社！這是她的夢想。可是接著她想到體育館、老師，還有那麼多學生，她的臉就紅了起來。"
+    },
+    {
+     "en": "\"Are you going to sign up?\" asks her best friend, Yuna. \"No way,\" Mina says. \"I'm too shy. I can't dance in front of people.\" Yuna laughs. \"You dance in front of me every day!\" \"That's different,\" Mina says. \"You're my friend. You don't count.\"",
+     "zh": "「你要報名嗎？」她最好的朋友 Yuna 問。「才不要，」Mina 說，「我太害羞了。我沒辦法在別人面前跳舞。」Yuna 笑了。「你每天都在我面前跳舞啊！」「那不一樣，」Mina 說，「你是我朋友，你不算。」"
+    },
+    {
+     "en": "That night, Mina can't sleep. She opens a STARLINE video. In the video, the leader, Hana, talks about her first audition. \"I was so scared,\" Hana says. \"My legs were shaking. But you don't have to be perfect. You just have to be brave for one minute.\" Mina sits up in bed. One minute. She can be brave for one minute. Maybe.",
+     "zh": "那天晚上，Mina 睡不著。她打開一支 STARLINE 的影片。影片裡，隊長 Hana 在講她第一次試鏡的事。「我那時好害怕，」Hana 說，「我的腿一直發抖。但你不必是完美的，你只需要勇敢一分鐘。」Mina 從床上坐起來。一分鐘，她可以勇敢一分鐘。大概吧。"
+    },
+    {
+     "en": "On Wednesday, at 3:55 p.m., Mina stands in front of the poster with a pen in her hand. She writes her name very small at the bottom of the list. Then she runs all the way home.",
+     "zh": "星期三下午三點五十五分，Mina 拿著一支筆站在海報前面。她在名單最下面，用很小的字寫下自己的名字。然後她一路跑回家。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"shy\" mean?",
+     "options": [
+      "害羞的",
+      "生氣的",
+      "快樂的",
+      "忙碌的"
+     ],
+     "answer": 0,
+     "explain": "shy = 害羞的，例如 I'm too shy.（我太害羞了。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "audition",
+      "addition",
+      "attention",
+      "action"
+     ],
+     "answer": 0,
+     "explain": "audition 是「甄選、試鏡」。",
+     "speak": "audition"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Hana says, \"You don't have to be ____.\"",
+     "options": [
+      "perfect",
+      "brave",
+      "shy",
+      "scared"
+     ],
+     "answer": 0,
+     "explain": "原句是 You don't have to be perfect.（你不必是完美的。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "When is the dance club audition?",
+     "options": [
+      "Friday at 4 p.m.",
+      "Monday morning",
+      "Wednesday at 3:55 p.m.",
+      "Every night"
+     ],
+     "answer": 0,
+     "explain": "海報寫著 Friday, 4 p.m., in the gym。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Mina say she can't sign up at first?",
+     "options": [
+      "She is too shy.",
+      "She can't dance.",
+      "She is too busy.",
+      "Yuna says no."
+     ],
+     "answer": 0,
+     "explain": "她說 I'm too shy. I can't dance in front of people."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Mina write her name \"very small\"?",
+     "options": [
+      "She is still a little scared.",
+      "Her pen is very small.",
+      "The list is full.",
+      "Yuna tells her to."
+     ],
+     "answer": 0,
+     "explain": "她鼓起勇氣報名，但還是有點害怕，所以字寫得很小。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Mina decides to be brave and signs up.",
+      "Mina meets Hana from STARLINE.",
+      "Mina's mom stops her dancing.",
+      "Yuna signs up for the club."
+     ],
+     "answer": 0,
+     "explain": "整課講 Mina 從害怕到鼓起勇氣報名。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "always": "總是；永遠",
+    "anything": "任何事物",
+    "asks": "問",
+    "audition": "甄選",
+    "beats": "跳動（心跳）",
+    "bed": "床",
+    "bedroom": "臥室",
+    "best": "最好的",
+    "bottom": "底部",
+    "brave": "勇敢的",
+    "can't": "不能",
+    "club": "社團",
+    "copy": "抄；複製",
+    "count": "數；拍子",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "desk": "書桌",
+    "different": "不一樣的",
+    "don't": "不（do not）",
+    "dream": "夢想；夢",
+    "every": "每一個",
+    "face": "臉",
+    "fast": "快的；很快地",
+    "favorite": "最喜歡的",
+    "first": "第一",
+    "friday": "星期五",
+    "friend": "朋友",
+    "front": "前面",
+    "going": "去；進行",
+    "group": "團體；一群",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "heart": "心",
+    "hits": "撞到",
+    "home": "家",
+    "i'm": "我是（I am）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "knows": "知道",
+    "laughs": "笑",
+    "leader": "領導者",
+    "legs": "腿（複數）",
+    "list": "名單",
+    "loves": "很愛",
+    "m": "（p.m. 下午）",
+    "maybe": "也許",
+    "minute": "分鐘",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "moves": "移動",
+    "name": "名字",
+    "new": "新的",
+    "night": "晚上",
+    "noise": "吵鬧聲",
+    "often": "常常",
+    "one": "一；一個",
+    "opens": "打開",
+    "p": "（p.m. 下午）",
+    "pen": "筆",
+    "people": "人們",
+    "perfect": "完美的",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "poster": "海報",
+    "red": "紅色的",
+    "room": "房間",
+    "runs": "跑",
+    "says": "說",
+    "scared": "害怕的",
+    "school": "學校",
+    "sees": "看到",
+    "shaking": "發抖",
+    "shouts": "大喊",
+    "sign": "牌子；標誌；報名（sign up）",
+    "sits": "坐",
+    "sleep": "睡覺",
+    "small": "小的",
+    "songs": "歌（複數）",
+    "stands": "站；攤位；看台",
+    "students": "學生們",
+    "talks": "說話；談論",
+    "teachers": "老師們",
+    "that's": "那是（that is）",
+    "thinks": "想",
+    "thirteen": "十三",
+    "tries": "嘗試",
+    "turns": "輪流（take turns）；轉動",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "watches": "看；注意",
+    "way": "方式（by the way 對了）",
+    "wednesday": "星期三",
+    "writes": "寫",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 2,
+   "title": "The Living Room Stage",
+   "zhTitle": "客廳舞台",
+   "words": [
+    {
+     "en": "practice",
+     "pos": "v.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "I practice the piano every day.",
+     "exZh": "我每天練鋼琴。"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "She looks in the mirror.",
+     "exZh": "她看著鏡子。"
+    },
+    {
+     "en": "move",
+     "pos": "n.",
+     "ipa": "/muːv/",
+     "zh": "（舞蹈）動作",
+     "exEn": "This move is very hard.",
+     "exZh": "這個動作很難。"
+    },
+    {
+     "en": "slowly",
+     "pos": "adv.",
+     "ipa": "/ˈsloʊli/",
+     "zh": "慢慢地",
+     "exEn": "Please speak slowly.",
+     "exZh": "請說慢一點。"
+    },
+    {
+     "en": "tired",
+     "pos": "adj.",
+     "ipa": "/taɪrd/",
+     "zh": "累的",
+     "exEn": "I'm tired after the game.",
+     "exZh": "比賽完我好累。"
+    },
+    {
+     "en": "count",
+     "pos": "v.",
+     "ipa": "/kaʊnt/",
+     "zh": "數（數字）",
+     "exEn": "Count to ten.",
+     "exZh": "數到十。"
+    },
+    {
+     "en": "easy",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/",
+     "zh": "容易的",
+     "exEn": "This test is easy.",
+     "exZh": "這次考試很簡單。"
+    },
+    {
+     "en": "watch",
+     "pos": "v.",
+     "ipa": "/wɑːtʃ/",
+     "zh": "看；觀看",
+     "exEn": "Can I watch you dance?",
+     "exZh": "我可以看你跳舞嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Can I use the living room?",
+     "zh": "我可以用客廳嗎？"
+    },
+    {
+     "en": "Let's learn it slowly.",
+     "zh": "我們慢慢學。"
+    },
+    {
+     "en": "It isn't easy, but it is getting better.",
+     "zh": "不容易，但是越來越好了。",
+     "breakdown": [
+      [
+       "isn't easy",
+       "不容易"
+      ],
+      [
+       "getting better",
+       "越來越好"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Mina has only two days before the audition. She needs a song and a dance. She picks \"Shine On,\" a STARLINE song with a lot of fast moves. There is one big problem. Her bedroom is too small. \"Mom,\" she asks at dinner, \"can I use the living room after dinner? I need to practice.\"",
+     "zh": "離甄選只剩兩天了，Mina 需要一首歌和一支舞。她選了 STARLINE 的〈Shine On〉，那首歌有很多很快的動作。有個大問題：她的房間太小了。「媽，」她在晚餐時問，「晚餐後我可以用客廳嗎？我需要練習。」"
+    },
+    {
+     "en": "Her mom moves the coffee table. Her little brother, Leo, sits on the sofa with a bag of chips. \"I want to watch,\" he says. \"Fine,\" Mina says. \"But don't laugh.\" She turns on the music and looks at herself in the big mirror by the door.",
+     "zh": "媽媽把茶几移開。她的弟弟 Leo 拿著一包洋芋片坐在沙發上。「我要看，」他說。「好吧，」Mina 說，「但不准笑。」她打開音樂，看著門邊大鏡子裡的自己。"
+    },
+    {
+     "en": "The first part goes well. Then the chorus starts, and everything goes wrong. Her arms go left when her feet go right. She almost falls on the sofa. Leo laughs so hard that he drops his chips. Mina stops the music. \"It's too fast,\" she says. \"I can't do it.\"",
+     "zh": "第一段很順利。接著副歌開始，一切都亂了。她的手往左，腳卻往右，差點跌到沙發上。Leo 笑到洋芋片都掉了。Mina 把音樂關掉。「太快了，」她說，「我做不到。」"
+    },
+    {
+     "en": "Mom sits down next to Leo. \"When I learned to drive, I was very slow,\" she says. \"Let's learn it slowly. One move at a time.\" So Mina plays the video at half speed. She counts out loud: \"One, two, three, four.\" She does the first move ten times. Then the second move. Then the first and second together.",
+     "zh": "媽媽在 Leo 旁邊坐下。「我學開車的時候也很慢，」她說，「我們慢慢學，一次一個動作。」於是 Mina 把影片用半速播放，大聲數著：「一、二、三、四。」她把第一個動作做了十次，然後是第二個動作，然後把第一和第二個動作連起來。"
+    },
+    {
+     "en": "At ten o'clock, she is very tired and her shirt is wet. But she can do the whole chorus. Leo claps. \"That was cool,\" he says. Mina looks in the mirror again. \"It isn't easy, but it is getting better,\" she says. Then she sees the clock. Only one day left.",
+     "zh": "十點的時候，她累壞了，上衣都濕了。但她已經會跳整段副歌了。Leo 拍手。「好酷喔，」他說。Mina 又看了看鏡子。「不容易，但是越來越好了，」她說。接著她看到時鐘。只剩一天了。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"mirror\" mean?",
+     "options": [
+      "鏡子",
+      "窗戶",
+      "沙發",
+      "時鐘"
+     ],
+     "answer": 0,
+     "explain": "mirror = 鏡子。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "practice",
+      "picture",
+      "promise",
+      "police"
+     ],
+     "answer": 0,
+     "explain": "practice 是「練習」。",
+     "speak": "practice"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mom says, \"Let's learn it ____. One move at a time.\"",
+     "options": [
+      "slowly",
+      "quickly",
+      "loudly",
+      "badly"
+     ],
+     "answer": 0,
+     "explain": "原句 Let's learn it slowly.（我們慢慢學。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Mina want to use the living room?",
+     "options": [
+      "Her bedroom is too small.",
+      "Leo is in her room.",
+      "The TV is there.",
+      "Her mom tells her to."
+     ],
+     "answer": 0,
+     "explain": "課文說 Her bedroom is too small."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Mina do to learn the hard part?",
+     "options": [
+      "She plays the video at half speed.",
+      "She changes the song.",
+      "She asks Leo to dance.",
+      "She goes to sleep early."
+     ],
+     "answer": 0,
+     "explain": "她把影片用半速播放，一次學一個動作。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her shirt is wet.\" Why is her shirt wet?",
+     "options": [
+      "She danced a lot and was very hot.",
+      "It was raining.",
+      "Leo dropped water on her.",
+      "She washed it."
+     ],
+     "answer": 0,
+     "explain": "跳了一整晚的舞，流了很多汗，所以上衣濕了。"
+    },
+    {
+     "type": "order",
+     "prompt": "What happens first?",
+     "options": [
+      "Mom moves the coffee table.",
+      "Leo claps.",
+      "Mina plays the video at half speed.",
+      "Mina sees the clock."
+     ],
+     "answer": 0,
+     "explain": "順序是：媽媽移開茶几 → 半速練習 → Leo 拍手 → 看到時鐘。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "almost": "幾乎",
+    "arms": "手臂",
+    "asks": "問",
+    "audition": "甄選",
+    "bag": "書包；袋子",
+    "bedroom": "臥室",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "big": "大的",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "can't": "不能",
+    "chips": "洋芋片",
+    "chorus": "副歌",
+    "claps": "拍手",
+    "clock": "時鐘",
+    "coffee": "咖啡（coffee table 茶几）",
+    "cool": "酷的；很棒的",
+    "counts": "拍子",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "days": "天（複數）",
+    "dinner": "晚餐",
+    "don't": "不（do not）",
+    "door": "門",
+    "down": "向下",
+    "drive": "開車；車程",
+    "drops": "掉下",
+    "easy": "簡單的",
+    "everything": "每件事",
+    "falls": "落下；跌倒",
+    "fast": "快的；很快地",
+    "feet": "腳",
+    "fine": "沒問題的；好的",
+    "first": "第一",
+    "four": "四",
+    "getting": "變得",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "half": "一半",
+    "hard": "困難的；用力地",
+    "herself": "她自己",
+    "isn't": "不是（is not）",
+    "it's": "它是（it is）",
+    "laugh": "笑",
+    "laughs": "笑",
+    "learn": "學習",
+    "learned": "學會了",
+    "left": "剩下；左邊；離開",
+    "let's": "我們一起…吧",
+    "little": "一點；小的",
+    "living": "生活的（living room 客廳）",
+    "looks": "看；看起來",
+    "lot": "很多（a lot of）",
+    "loud": "大聲的",
+    "mirror": "鏡子",
+    "mom": "媽媽",
+    "move": "移動",
+    "moves": "移動",
+    "music": "音樂",
+    "need": "需要",
+    "needs": "需要",
+    "next": "旁邊；下一個",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "part": "部分；一段",
+    "picks": "挑選",
+    "plays": "玩；下（棋）",
+    "practice": "練習",
+    "problem": "問題",
+    "right": "右邊；對的",
+    "room": "房間",
+    "says": "說",
+    "second": "第二；一秒",
+    "sees": "看到",
+    "shine": "發光；閃耀",
+    "shirt": "襯衫；上衣",
+    "sits": "坐",
+    "slow": "慢的",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "sofa": "沙發",
+    "song": "歌",
+    "speed": "速度",
+    "starts": "開始",
+    "stops": "停止",
+    "table": "桌子",
+    "ten": "十",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "tired": "累的",
+    "together": "一起",
+    "turns": "輪流（take turns）；轉動",
+    "two": "二",
+    "use": "使用",
+    "video": "影片",
+    "want": "想要",
+    "watch": "看",
+    "well": "好地；嗯",
+    "wet": "濕的",
+    "whole": "整個",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 3,
+   "title": "One Minute of Brave",
+   "zhTitle": "勇敢的一分鐘",
+   "words": [
+    {
+     "en": "gym",
+     "pos": "n.",
+     "ipa": "/dʒɪm/",
+     "zh": "體育館",
+     "exEn": "We play basketball in the gym.",
+     "exZh": "我們在體育館打籃球。"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I'm nervous before tests.",
+     "exZh": "我考試前會緊張。"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審",
+     "exEn": "The judges are teachers.",
+     "exZh": "評審是老師們。"
+    },
+    {
+     "en": "forget",
+     "pos": "v.",
+     "ipa": "/fɚˈɡet/",
+     "zh": "忘記",
+     "exEn": "Don't forget your homework.",
+     "exZh": "別忘了你的作業。",
+     "forms": "forgot, forgotten"
+    },
+    {
+     "en": "keep going",
+     "pos": "phr.",
+     "ipa": "/kiːp ˈɡoʊɪŋ/",
+     "zh": "繼續下去",
+     "exEn": "Don't stop. Keep going!",
+     "exZh": "別停，繼續！"
+    },
+    {
+     "en": "smile",
+     "pos": "v./n.",
+     "ipa": "/smaɪl/",
+     "zh": "微笑",
+     "exEn": "She smiles at me.",
+     "exZh": "她對我微笑。"
+    },
+    {
+     "en": "result",
+     "pos": "n.",
+     "ipa": "/rɪˈzʌlt/",
+     "zh": "結果",
+     "exEn": "We will know the results on Monday.",
+     "exZh": "我們星期一會知道結果。"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "I'm proud of you.",
+     "exZh": "我以你為榮。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Her hands are cold and wet.",
+     "zh": "她的手又冰又濕。"
+    },
+    {
+     "en": "Just keep going.",
+     "zh": "繼續跳下去就對了。"
+    },
+    {
+     "en": "Mina forgets the next move.",
+     "zh": "Mina 忘記下一個動作。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Friday afternoon, Mina waits outside the gym with eleven other students. Some of them are in the eighth grade. They wear cool dance clothes and talk loudly. Mina wears her old P.E. clothes. Her hands are cold and wet. \"I'm so nervous,\" she whispers to Yuna. Yuna is not in the audition, but she came to help.",
+     "zh": "星期五下午，Mina 和另外十一個學生在體育館外面等。有些人是八年級的，穿著很酷的舞蹈服，大聲聊天。Mina 穿著她的舊體育服，手又冰又濕。「我好緊張，」她小聲對 Yuna 說。Yuna 沒有參加甄選，但她來幫忙。"
+    },
+    {
+     "en": "\"Number twelve, Mina Chen!\" a voice calls. Mina walks into the big, quiet gym. Three judges sit at a long table: two teachers and Rita, the captain of the dance club. Rita is in the ninth grade. She doesn't smile. \"Okay,\" she says. \"Start when you're ready.\"",
+     "zh": "「十二號，Mina Chen！」有人叫道。Mina 走進又大又安靜的體育館。三位評審坐在一張長桌前：兩位老師，還有舞蹈社社長 Rita。Rita 是九年級的，她沒有笑。「好，」她說，「準備好就開始。」"
+    },
+    {
+     "en": "The music starts. The first part is fine. Then, in the middle of the song, Mina forgets the next move. Her mind is empty. For two long seconds, she just stands there. She sees Yuna at the door. Yuna is moving her arms and saying something without sound: \"Just keep going!\"",
+     "zh": "音樂開始了。第一段沒問題。接著，在歌曲中間，Mina 忘記下一個動作。她腦袋一片空白，整整兩秒鐘，她就只是站在那裡。她看到門口的 Yuna，Yuna 揮著手臂，無聲地說：「繼續跳下去就對了！」"
+    },
+    {
+     "en": "So Mina keeps going. She jumps into the chorus, the part she practiced for hours. She doesn't think. She just dances. At the end, she is breathing hard. One of the teachers claps. Rita writes something on her paper. Then, for the first time, Rita smiles a little. \"Thanks,\" she says. \"Results on Monday.\"",
+     "zh": "於是 Mina 繼續跳。她跳進副歌，那是她練了好幾個小時的部分。她沒有想，就只是跳。結束時，她喘得很厲害。其中一位老師拍了手。Rita 在紙上寫了些東西，然後，第一次，Rita 微微笑了。「謝謝，」她說，「星期一公布結果。」"
+    },
+    {
+     "en": "Outside, Yuna hugs her. \"You were great!\" \"I forgot the middle,\" Mina says. \"So what? You didn't stop,\" Yuna says. \"I'm proud of you.\" On the way home, Mina feels light, like a balloon. She doesn't know the result yet. But she was brave for one whole minute, and that feels really good.",
+     "zh": "到了外面，Yuna 抱住她。「你好棒！」「我忘了中間那段，」Mina 說。「那又怎樣？你沒有停下來啊，」Yuna 說，「我以你為榮。」回家的路上，Mina 覺得輕飄飄的，像一顆氣球。她還不知道結果，但她勇敢了整整一分鐘，那感覺真的很好。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"nervous\" mean?",
+     "options": [
+      "緊張的",
+      "無聊的",
+      "生病的",
+      "有名的"
+     ],
+     "answer": 0,
+     "explain": "nervous = 緊張的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "judges",
+      "juices",
+      "jokes",
+      "jumps"
+     ],
+     "answer": 0,
+     "explain": "judges 是「評審（複數）」。",
+     "speak": "judges"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Yuna says without sound, \"Just keep ____!\"",
+     "options": [
+      "going",
+      "dancing",
+      "stopping",
+      "waiting"
+     ],
+     "answer": 0,
+     "explain": "keep going = 繼續下去。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who is Rita?",
+     "options": [
+      "The captain of the dance club",
+      "Mina's teacher",
+      "Mina's sister",
+      "A STARLINE member"
+     ],
+     "answer": 0,
+     "explain": "Rita, the captain of the dance club。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What problem does Mina have during the audition?",
+     "options": [
+      "She forgets the next move.",
+      "She falls down.",
+      "The music stops.",
+      "She is late."
+     ],
+     "answer": 0,
+     "explain": "In the middle of the song, Mina forgets the next move."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is it important that Rita \"smiles a little\"?",
+     "options": [
+      "It shows Rita liked the dance.",
+      "Rita is laughing at Mina.",
+      "Rita is happy to go home.",
+      "Rita forgot something."
+     ],
+     "answer": 0,
+     "explain": "一直不笑的 Rita 第一次微笑，表示她對 Mina 的表現有好感。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea?",
+     "options": [
+      "Mina makes a mistake but doesn't give up.",
+      "Mina wins a prize.",
+      "Yuna joins the audition.",
+      "The judges are angry."
+     ],
+     "answer": 0,
+     "explain": "Mina 忘了動作，但繼續跳完。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "arms": "手臂",
+    "audition": "甄選",
+    "balloon": "氣球",
+    "big": "大的",
+    "brave": "勇敢的",
+    "breathing": "呼吸",
+    "calls": "取名為；叫",
+    "came": "來（過去式）",
+    "captain": "隊長；社長",
+    "chorus": "副歌",
+    "claps": "拍手",
+    "clothes": "衣服",
+    "club": "社團",
+    "cold": "冰冷的",
+    "cool": "酷的；很棒的",
+    "dance": "舞蹈；跳舞",
+    "dances": "舞蹈",
+    "didn't": "沒有（did not）",
+    "doesn't": "不（does not）",
+    "door": "門",
+    "e": "（e.g. 的一部分）",
+    "eighth": "第八的",
+    "eleven": "十一",
+    "empty": "空的",
+    "end": "結尾",
+    "feels": "覺得",
+    "fine": "沒問題的；好的",
+    "first": "第一",
+    "forgets": "忘記",
+    "forgot": "忘記了（forget 的過去式）",
+    "friday": "星期五",
+    "going": "去；進行",
+    "good": "好的",
+    "grade": "年級",
+    "great": "很棒的",
+    "gym": "體育館；健身房",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "help": "幫忙",
+    "home": "家",
+    "hours": "小時（複數）",
+    "hugs": "擁抱",
+    "i'm": "我是（I am）",
+    "judges": "評審",
+    "jumps": "跳",
+    "keep": "一直（keep + V-ing）；保留",
+    "keeps": "持續",
+    "know": "認識；知道",
+    "light": "輕的",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "loudly": "大聲地",
+    "middle": "中間",
+    "mind": "腦袋；心思",
+    "minute": "分鐘",
+    "monday": "星期一",
+    "move": "移動",
+    "moving": "在動",
+    "music": "音樂",
+    "nervous": "緊張的",
+    "next": "旁邊；下一個",
+    "ninth": "第九的",
+    "number": "號碼",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "other": "其他的",
+    "outside": "在…外面",
+    "p": "（p.m. 下午）",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "practiced": "練習了",
+    "proud": "以…為榮",
+    "quiet": "安靜的",
+    "ready": "準備好的",
+    "really": "真的",
+    "results": "結果（複數）",
+    "saying": "說",
+    "says": "說",
+    "seconds": "秒",
+    "sees": "看到",
+    "sit": "坐",
+    "smile": "微笑",
+    "smiles": "微笑",
+    "some": "一些",
+    "something": "某個東西",
+    "song": "歌",
+    "sound": "聲音",
+    "stands": "站；攤位；看台",
+    "start": "開始",
+    "starts": "開始",
+    "stop": "停止；阻止",
+    "students": "學生們",
+    "table": "桌子",
+    "talk": "說話",
+    "teachers": "老師們",
+    "thanks": "謝謝",
+    "think": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "twelve": "十二",
+    "two": "二",
+    "voice": "聲音",
+    "waits": "等",
+    "walks": "走",
+    "way": "方式（by the way 對了）",
+    "wear": "穿著",
+    "wears": "穿著",
+    "wet": "濕的",
+    "whispers": "小聲說",
+    "whole": "整個",
+    "writes": "寫",
+    "yet": "然而；卻",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Too Much to Do",
+   "zhTitle": "事情太多了",
+   "words": [
+    {
+     "en": "member",
+     "pos": "n.",
+     "ipa": "/ˈmembɚ/",
+     "zh": "成員；社員",
+     "exEn": "She is a new member of the club.",
+     "exZh": "她是社團的新成員。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskedʒuːl/",
+     "zh": "時間表；行程",
+     "exEn": "My schedule is full this week.",
+     "exZh": "我這週的行程滿了。"
+    },
+    {
+     "en": "late",
+     "pos": "adj.",
+     "ipa": "/leɪt/",
+     "zh": "遲到的；晚的",
+     "exEn": "Don't be late for class.",
+     "exZh": "上課別遲到。"
+    },
+    {
+     "en": "homework",
+     "pos": "n.",
+     "ipa": "/ˈhoʊmwɝːk/",
+     "zh": "回家作業",
+     "exEn": "I have a lot of homework today.",
+     "exZh": "我今天有很多作業。"
+    },
+    {
+     "en": "strict",
+     "pos": "adj.",
+     "ipa": "/strɪkt/",
+     "zh": "嚴格的",
+     "exEn": "Our coach is very strict.",
+     "exZh": "我們的教練很嚴格。"
+    },
+    {
+     "en": "advice",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/",
+     "zh": "建議；忠告",
+     "exEn": "Can you give me some advice?",
+     "exZh": "你可以給我一些建議嗎？"
+    },
+    {
+     "en": "list",
+     "pos": "n.",
+     "ipa": "/lɪst/",
+     "zh": "清單",
+     "exEn": "I made a list of things to buy.",
+     "exZh": "我列了一張購物清單。"
+    },
+    {
+     "en": "finish",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃ/",
+     "zh": "完成",
+     "exEn": "Finish your dinner first.",
+     "exZh": "先把晚餐吃完。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mina is a member of the dance club!",
+     "zh": "Mina 成為舞蹈社的一員了！"
+    },
+    {
+     "en": "You're late again.",
+     "zh": "你又遲到了。"
+    },
+    {
+     "en": "Make a list and do one thing at a time.",
+     "zh": "列一張清單，一次做一件事。",
+     "breakdown": [
+      [
+       "make a list",
+       "列清單"
+      ],
+      [
+       "one thing at a time",
+       "一次一件事"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday, there is a new list on the poster wall. Mina reads it three times. Her name is there! Mina is a member of the dance club! She screams, and Yuna screams with her. A boy walking by covers his ears. The first practice is on Tuesday after school.",
+     "zh": "星期一，海報牆上貼了一張新名單。Mina 讀了三遍。她的名字在上面！Mina 成為舞蹈社的一員了！她尖叫起來，Yuna 也跟著尖叫。一個路過的男生摀住了耳朵。第一次練習在星期二放學後。"
+    },
+    {
+     "en": "But club life is not easy. Practice is on Tuesday and Thursday, from four to six. Mina also has math class on Wednesday night and English class on Saturday. And there is homework, a lot of homework. On Thursday, she stays at the library to finish her science report. She runs to the gym. She is twenty minutes late.",
+     "zh": "但社團生活並不輕鬆。練習在星期二和星期四，四點到六點。Mina 星期三晚上還有數學課，星期六有英文課。還有作業，很多很多作業。星期四，她留在圖書館把自然報告寫完，然後跑去體育館。她遲到了二十分鐘。"
+    },
+    {
+     "en": "Rita stops the music. \"You're late again,\" she says. Everyone looks at Mina. \"Sorry,\" Mina says quietly. \"I had homework.\" Rita is strict, but she is not mean. After practice, she sits down next to Mina. \"I know it's hard,\" Rita says. \"In seventh grade, I was late every week too.\"",
+     "zh": "Rita 把音樂停下來。「你又遲到了，」她說。大家都看著 Mina。「對不起，」Mina 小聲說，「我有作業。」Rita 很嚴格，但她不壞。練習結束後，她在 Mina 旁邊坐下。「我知道這很難，」Rita 說，「我七年級的時候，也是每週都遲到。」"
+    },
+    {
+     "en": "\"Really? What did you do?\" Mina asks. \"My advice is simple,\" Rita says. \"Make a list and do one thing at a time. Look at your schedule every Sunday night. Write your homework, your classes, and practice. Then do the most important thing first.\" It sounds boring. But Mina tries it.",
+     "zh": "「真的嗎？那你怎麼辦？」Mina 問。「我的建議很簡單，」Rita 說，「列一張清單，一次做一件事。每個星期天晚上看一下你的行程，把作業、補習課和練習都寫下來，然後先做最重要的事。」聽起來很無聊，但 Mina 試了。"
+    },
+    {
+     "en": "On Sunday night, she writes everything in a small notebook. On Monday, she does her science homework at lunch. On Tuesday, she walks into the gym at 3:58 p.m. Rita looks at the clock and raises one eyebrow. \"Early,\" she says. \"I like that.\" Mina smiles. The list is boring, but it works.",
+     "zh": "星期天晚上，她把所有事情寫在一本小筆記本裡。星期一，她在午休時寫完自然作業。星期二，她在下午三點五十八分走進體育館。Rita 看了看時鐘，挑起一邊眉毛。「提早到，」她說，「我喜歡。」Mina 笑了。清單雖然無聊，但是有用。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"strict\" mean?",
+     "options": [
+      "嚴格的",
+      "有趣的",
+      "害羞的",
+      "溫柔的"
+     ],
+     "answer": 0,
+     "explain": "strict = 嚴格的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "schedule",
+      "school",
+      "special",
+      "scale"
+     ],
+     "answer": 0,
+     "explain": "schedule 是「時間表、行程」。",
+     "speak": "schedule"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Rita says, \"Make a ____ and do one thing at a time.\"",
+     "options": [
+      "list",
+      "plan",
+      "cake",
+      "call"
+     ],
+     "answer": 0,
+     "explain": "原句 Make a list and do one thing at a time."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is Mina late on Thursday?",
+     "options": [
+      "She was finishing her science report.",
+      "She forgot about practice.",
+      "She was sleeping.",
+      "She was with Yuna."
+     ],
+     "answer": 0,
+     "explain": "她留在圖書館寫自然報告。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When does Mina look at her schedule now?",
+     "options": [
+      "Every Sunday night",
+      "Every morning",
+      "After practice",
+      "On Saturday"
+     ],
+     "answer": 0,
+     "explain": "Rita 建議 Look at your schedule every Sunday night."
+    },
+    {
+     "type": "guess",
+     "prompt": "Rita says Mina is \"early.\" What does \"early\" mean here?",
+     "options": [
+      "She came before the start time.",
+      "She came very late.",
+      "She left practice soon.",
+      "She was sleepy."
+     ],
+     "answer": 0,
+     "explain": "3:58 到，比四點早，所以 early = 提早。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does Mina learn in this lesson?",
+     "options": [
+      "How to plan her time",
+      "How to sing",
+      "How to make friends",
+      "How to be strict"
+     ],
+     "answer": 0,
+     "explain": "Mina 學會用清單安排時間。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "asks": "問",
+    "boring": "無聊的",
+    "boy": "男孩",
+    "class": "班級",
+    "classes": "課（複數）",
+    "clock": "時鐘",
+    "club": "社團",
+    "covers": "蓋住；摀住",
+    "dance": "舞蹈；跳舞",
+    "down": "向下",
+    "early": "初；早的",
+    "ears": "耳朵",
+    "easy": "簡單的",
+    "english": "英文",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "eyebrow": "眉毛",
+    "finish": "完成",
+    "first": "第一",
+    "four": "四",
+    "grade": "年級",
+    "gym": "體育館；健身房",
+    "hard": "困難的；用力地",
+    "homework": "功課",
+    "important": "重要的",
+    "it's": "它是（it is）",
+    "know": "認識；知道",
+    "late": "晚的",
+    "library": "圖書館",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "list": "名單",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lot": "很多（a lot of）",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "make": "做；製作",
+    "math": "數學",
+    "mean": "刻薄的；惡劣的",
+    "member": "成員；社員",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "most": "大部分",
+    "music": "音樂",
+    "name": "名字",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "one": "一；一個",
+    "p": "（p.m. 下午）",
+    "poster": "海報",
+    "practice": "練習",
+    "quietly": "小聲地",
+    "raises": "抬起；挑起",
+    "reads": "讀",
+    "really": "真的",
+    "report": "報告",
+    "runs": "跑",
+    "saturday": "星期六",
+    "says": "說",
+    "schedule": "課表",
+    "school": "學校",
+    "science": "自然科學",
+    "screams": "尖叫",
+    "seventh": "第七",
+    "simple": "簡單的",
+    "sits": "坐",
+    "six": "六",
+    "small": "小的",
+    "smiles": "微笑",
+    "sorry": "抱歉",
+    "sounds": "聽起來",
+    "stays": "留下；待著",
+    "stops": "停止",
+    "sunday": "星期天",
+    "thing": "事情；東西",
+    "three": "三",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "times": "次",
+    "tries": "嘗試",
+    "tuesday": "星期二",
+    "twenty": "二十",
+    "walking": "走路",
+    "walks": "走",
+    "wall": "牆",
+    "wednesday": "星期三",
+    "week": "星期",
+    "works": "工作",
+    "write": "寫",
+    "writes": "寫",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 5,
+   "title": "Yuna's Bad Day",
+   "zhTitle": "Yuna 心情不好的一天",
+   "words": [
+    {
+     "en": "upset",
+     "pos": "adj.",
+     "ipa": "/ʌpˈset/",
+     "zh": "難過的；不高興的",
+     "exEn": "He was upset about the game.",
+     "exZh": "他為了比賽的事很難過。"
+    },
+    {
+     "en": "quiet",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/",
+     "zh": "安靜的",
+     "exEn": "The library is very quiet.",
+     "exZh": "圖書館非常安靜。"
+    },
+    {
+     "en": "lonely",
+     "pos": "adj.",
+     "ipa": "/ˈloʊnli/",
+     "zh": "寂寞的；孤單的",
+     "exEn": "I feel lonely when you're not here.",
+     "exZh": "你不在的時候我覺得孤單。"
+    },
+    {
+     "en": "chance",
+     "pos": "n.",
+     "ipa": "/tʃæns/",
+     "zh": "機會",
+     "exEn": "Give me one more chance.",
+     "exZh": "再給我一次機會。"
+    },
+    {
+     "en": "teach",
+     "pos": "v.",
+     "ipa": "/tiːtʃ/",
+     "zh": "教",
+     "exEn": "Can you teach me to swim?",
+     "exZh": "你可以教我游泳嗎？",
+     "forms": "taught"
+    },
+    {
+     "en": "together",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðɚ/",
+     "zh": "一起",
+     "exEn": "Let's go together.",
+     "exZh": "我們一起去吧。"
+    },
+    {
+     "en": "lunch break",
+     "pos": "n.",
+     "ipa": "/lʌntʃ breɪk/",
+     "zh": "午休時間",
+     "exEn": "We play cards at lunch break.",
+     "exZh": "我們午休時間玩牌。"
+    },
+    {
+     "en": "sorry",
+     "pos": "adj.",
+     "ipa": "/ˈsɑːri/",
+     "zh": "抱歉的；難過的",
+     "exEn": "I'm sorry I was late.",
+     "exZh": "抱歉我遲到了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Yuna is quiet all day.",
+     "zh": "Yuna 一整天都很安靜。"
+    },
+    {
+     "en": "I feel a little lonely.",
+     "zh": "我覺得有點孤單。"
+    },
+    {
+     "en": "Can you teach me?",
+     "zh": "你可以教我嗎？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Now Mina has practice twice a week, and she eats lunch with the club members sometimes. They talk about dance, new songs, and the school festival in December. Mina is very happy. But one day, she notices something. Yuna is quiet all day. She doesn't laugh at Mina's jokes. At lunch break, she reads a book alone.",
+     "zh": "現在 Mina 一週練習兩次，有時候也跟社員一起吃午餐。他們聊舞蹈、新歌，還有十二月的校慶。Mina 非常開心。但有一天，她發現了一件事：Yuna 一整天都很安靜。她沒有被 Mina 的笑話逗笑。午休時間，她一個人看書。"
+    },
+    {
+     "en": "After school, Mina waits for her at the gate. \"Are you upset with me?\" Mina asks. Yuna looks at her shoes for a long time. \"Not really,\" she says. \"But you're always with the club now. I feel a little lonely. And...\" She stops. \"And I wanted to dance too. I was too scared to sign up.\"",
+     "zh": "放學後，Mina 在校門口等她。「你在生我的氣嗎？」Mina 問。Yuna 盯著自己的鞋子看了很久。「也不算是，」她說，「可是你現在都跟社團在一起，我覺得有點孤單。而且……」她停住了。「而且我也想跳舞。我太害怕了，沒敢報名。」"
+    },
+    {
+     "en": "Mina is very surprised. Yuna is the brave one. Yuna talks to everyone. \"I'm sorry,\" Mina says. \"I didn't know.\" They walk together without talking. Then Mina has an idea. \"Rita said there is a second audition in January. That's another chance!\" Yuna looks up. \"But I'm not good. Can you teach me?\"",
+     "zh": "Mina 非常驚訝。Yuna 才是勇敢的那一個，Yuna 跟誰都能聊。「對不起，」Mina 說，「我不知道。」她們一起走著，誰都沒說話。接著 Mina 想到一個主意。「Rita 說一月還有第二次甄選，那是另一個機會！」Yuna 抬起頭。「可是我跳得不好。你可以教我嗎？」"
+    },
+    {
+     "en": "So, every Monday and Friday at lunch break, the two girls go to the empty music room. Mina teaches Yuna the moves, slowly, one at a time, the same way her mom taught her. She counts, \"One, two, three, four.\" Yuna is bad at first. She goes left when she should go right. They both laugh until they cry.",
+     "zh": "於是，每個星期一和星期五的午休時間，兩個女孩就到空的音樂教室。Mina 教 Yuna 動作，慢慢地，一次一個，就像媽媽教她的那樣。她數著：「一、二、三、四。」Yuna 一開始跳得很爛，該往右的時候往左。她們兩個笑到眼淚都流出來了。"
+    },
+    {
+     "en": "But Yuna gets better, and she smiles more. One Friday, Mina says, \"You know what? Teaching is good practice for me too. Now I really know every move.\" Yuna bumps her shoulder. \"So I'm helping you,\" she says. \"You're welcome.\" Mina rolls her eyes, but she is smiling too.",
+     "zh": "不過 Yuna 越跳越好，笑容也變多了。有個星期五，Mina 說：「你知道嗎？教你對我來說也是很好的練習。現在每個動作我都真的記住了。」Yuna 用肩膀撞了她一下。「所以是我在幫你囉，」她說，「不客氣。」Mina 翻了個白眼，但她也在笑。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"lonely\" mean?",
+     "options": [
+      "孤單的",
+      "忙碌的",
+      "有趣的",
+      "生氣的"
+     ],
+     "answer": 0,
+     "explain": "lonely = 寂寞的、孤單的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "together",
+      "forever",
+      "weather",
+      "whatever"
+     ],
+     "answer": 0,
+     "explain": "together 是「一起」。",
+     "speak": "together"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Yuna asks, \"Can you ____ me?\"",
+     "options": [
+      "teach",
+      "tell",
+      "take",
+      "touch"
+     ],
+     "answer": 0,
+     "explain": "Can you teach me?（你可以教我嗎？）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is Yuna quiet?",
+     "options": [
+      "She feels lonely and wanted to dance too.",
+      "She is sick.",
+      "She failed a test.",
+      "She is angry at her mom."
+     ],
+     "answer": 0,
+     "explain": "她說 I feel a little lonely... I wanted to dance too."
+    },
+    {
+     "type": "reading",
+     "prompt": "When is the second audition?",
+     "options": [
+      "In January",
+      "In December",
+      "Next Friday",
+      "On Monday"
+     ],
+     "answer": 0,
+     "explain": "Rita said there is a second audition in January."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Mina \"very surprised\"?",
+     "options": [
+      "She always thought Yuna was the brave one.",
+      "Yuna can dance very well.",
+      "Yuna is moving away.",
+      "Yuna joined the club."
+     ],
+     "answer": 0,
+     "explain": "Mina 一直覺得 Yuna 很勇敢，沒想到她也會害怕。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the best title for this lesson?",
+     "options": [
+      "Helping a Friend",
+      "A New Song",
+      "The School Festival",
+      "Rita's Secret"
+     ],
+     "answer": 0,
+     "explain": "Mina 發現 Yuna 難過，並幫助她練舞。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "another": "另一個",
+    "asks": "問",
+    "audition": "甄選",
+    "bad": "壞的；不好的",
+    "better": "更好的；比較",
+    "book": "書",
+    "both": "兩個都",
+    "brave": "勇敢的",
+    "break": "休息（lunch break 午休）",
+    "bumps": "碰；撞",
+    "chance": "機會",
+    "club": "社團",
+    "counts": "拍子",
+    "cry": "哭",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "december": "十二月",
+    "didn't": "沒有（did not）",
+    "doesn't": "不（does not）",
+    "eats": "吃",
+    "empty": "空的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "feel": "覺得",
+    "festival": "慶典；校慶",
+    "first": "第一",
+    "four": "四",
+    "friday": "星期五",
+    "gate": "大門；校門",
+    "gets": "得到",
+    "girls": "女生",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "good": "好的",
+    "happy": "開心的",
+    "helping": "幫忙",
+    "i'm": "我是（I am）",
+    "idea": "點子",
+    "january": "一月",
+    "jokes": "笑話",
+    "know": "認識；知道",
+    "laugh": "笑",
+    "left": "剩下；左邊；離開",
+    "little": "一點；小的",
+    "lonely": "寂寞的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lunch": "午餐",
+    "members": "成員；社員",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "more": "更多",
+    "move": "移動",
+    "moves": "移動",
+    "music": "音樂",
+    "new": "新的",
+    "notices": "注意到",
+    "now": "現在",
+    "one": "一；一個",
+    "practice": "練習",
+    "quiet": "安靜的",
+    "reads": "讀",
+    "really": "真的",
+    "right": "右邊；對的",
+    "rolls": "滾動；滑行",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "says": "說",
+    "scared": "害怕的",
+    "school": "學校",
+    "second": "第二；一秒",
+    "shoes": "鞋子",
+    "shoulder": "肩膀",
+    "sign": "牌子；標誌；報名（sign up）",
+    "slowly": "慢慢地",
+    "smiles": "微笑",
+    "smiling": "微笑",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "songs": "歌（複數）",
+    "sorry": "抱歉",
+    "stops": "停止",
+    "surprised": "驚訝的",
+    "talk": "說話",
+    "talking": "說話",
+    "talks": "說話；談論",
+    "taught": "教了（teach 的過去式）",
+    "teach": "教",
+    "teaches": "教",
+    "teaching": "教",
+    "that's": "那是（that is）",
+    "three": "三",
+    "time": "時間；次",
+    "together": "一起",
+    "twice": "兩次",
+    "two": "二",
+    "until": "直到",
+    "upset": "難過的；心煩的",
+    "waits": "等",
+    "walk": "走路",
+    "wanted": "想要（過去式）",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 6,
+   "title": "The School Festival",
+   "zhTitle": "校慶舞台",
+   "words": [
+    {
+     "en": "festival",
+     "pos": "n.",
+     "ipa": "/ˈfestəvəl/",
+     "zh": "節慶；（學校）慶典",
+     "exEn": "The school festival is in December.",
+     "exZh": "校慶在十二月。"
+    },
+    {
+     "en": "stage",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/",
+     "zh": "舞台",
+     "exEn": "The band is on the stage.",
+     "exZh": "樂團在舞台上。"
+    },
+    {
+     "en": "crowd",
+     "pos": "n.",
+     "ipa": "/kraʊd/",
+     "zh": "人群",
+     "exEn": "There was a big crowd at the game.",
+     "exZh": "比賽現場人山人海。"
+    },
+    {
+     "en": "costume",
+     "pos": "n.",
+     "ipa": "/ˈkɑːstuːm/",
+     "zh": "表演服裝",
+     "exEn": "I love your costume!",
+     "exZh": "我好喜歡你的表演服！"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；加油",
+     "exEn": "We cheered for our team.",
+     "exZh": "我們為球隊歡呼。"
+    },
+    {
+     "en": "record",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːrd/",
+     "zh": "錄下；錄影",
+     "exEn": "Can you record the show?",
+     "exZh": "你可以把表演錄下來嗎？"
+    },
+    {
+     "en": "message",
+     "pos": "n.",
+     "ipa": "/ˈmesɪdʒ/",
+     "zh": "訊息",
+     "exEn": "I got a message from Dad.",
+     "exZh": "我收到爸爸傳來的訊息。"
+    },
+    {
+     "en": "future",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃɚ/",
+     "zh": "未來",
+     "exEn": "What do you want to do in the future?",
+     "exZh": "你未來想做什麼？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mina looks out at the crowd.",
+     "zh": "Mina 看向台下的人群。"
+    },
+    {
+     "en": "This time, she doesn't forget.",
+     "zh": "這一次，她沒有忘記。"
+    },
+    {
+     "en": "Your future fans need to see this.",
+     "zh": "你未來的粉絲需要看到這個。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The school festival is on a cold Saturday in December. There are food stands, games, and a big stage in the playground. The dance club is the last show. Behind the stage, Mina puts on her costume: a white shirt, a black jacket, and silver shoes. Her hands are cold again, but this time she knows what to do. She breathes slowly and counts to four.",
+     "zh": "校慶在十二月一個寒冷的星期六。操場上有小吃攤、遊戲，還有一座大舞台。舞蹈社是最後一個表演。在後台，Mina 換上表演服：白襯衫、黑外套，還有一雙銀色的鞋子。她的手又變冰了，但這一次她知道該怎麼辦。她慢慢呼吸，數到四。"
+    },
+    {
+     "en": "Mina looks out at the crowd. Her mom and Leo are in the third row. Leo is holding a sign that says \"MINA #1\" in big letters. Mina wants to hide, but she also wants to laugh. Yuna stands next to the stage with Mina's phone. \"I'll record everything,\" she says. \"Your future fans need to see this.\"",
+     "zh": "Mina 看向台下的人群。媽媽和 Leo 坐在第三排，Leo 舉著一張大大寫著「MINA #1」的牌子。Mina 很想躲起來，但同時也很想笑。Yuna 拿著 Mina 的手機站在舞台旁邊。「我會全部錄下來，」她說，「你未來的粉絲需要看到這個。」"
+    },
+    {
+     "en": "The music starts. It's \"Shine On.\" Twelve dancers move together like one big wave. Mina is in the second line, on the left. When the middle of the song comes, she remembers the audition. This time, she doesn't forget. Her body knows every move. She isn't thinking about the crowd anymore. She is just dancing, and she is having fun.",
+     "zh": "音樂開始了，是〈Shine On〉。十二個舞者一起動作，就像一道大浪。Mina 在第二排左邊。歌曲中段來的時候，她想起了甄選那天。這一次，她沒有忘記。她的身體記得每一個動作。她已經不再想著台下的人群了，她只是在跳舞，而且玩得很開心。"
+    },
+    {
+     "en": "At the end, the crowd cheers. Leo shouts the loudest. Rita gives everyone a high five. \"Good job, seventh grader,\" she says to Mina. That night, Yuna posts the video online. By Sunday morning, it has three hundred views. Most of the comments are from classmates. One comment is from Mina's grandma: \"So beautiful!!! I cried!!!\"",
+     "zh": "表演結束時，觀眾歡呼起來，Leo 喊得最大聲。Rita 跟每個人擊掌。「做得好，七年級的，」她對 Mina 說。那天晚上，Yuna 把影片上傳到網路。到了星期天早上，已經有三百次觀看。大部分留言來自同學，其中一則是 Mina 的奶奶留的：「好美!!! 我哭了!!!」"
+    },
+    {
+     "en": "Then Mina sees one more message, and her heart stops. It is from Rita: \"The club needs someone to help teach new members in January. Are you interested?\" Mina looks at Yuna. Yuna is already nodding. Mina types, \"Yes!\" Then she adds, \"Can I bring a friend to the audition?\" She remembers that poster in September. It feels like a long time ago.",
+     "zh": "接著 Mina 又看到一則訊息，她的心跳差點停了。是 Rita 傳來的：「社團一月需要有人幫忙教新社員，你有興趣嗎？」Mina 看向 Yuna，Yuna 早就在點頭了。Mina 打字：「有！」接著又補了一句：「我可以帶一個朋友來甄選嗎？」她想起九月的那張海報，感覺好像是很久以前的事了。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"crowd\" mean?",
+     "options": [
+      "人群",
+      "舞台",
+      "服裝",
+      "訊息"
+     ],
+     "answer": 0,
+     "explain": "crowd = 人群。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "costume",
+      "custom",
+      "cousin",
+      "costly"
+     ],
+     "answer": 0,
+     "explain": "costume 是「表演服裝」。",
+     "speak": "costume"
+    },
+    {
+     "type": "cloze",
+     "prompt": "This time, she doesn't ____.",
+     "options": [
+      "forget",
+      "dance",
+      "smile",
+      "breathe"
+     ],
+     "answer": 0,
+     "explain": "這次她沒有忘記動作：This time, she doesn't forget."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Leo hold?",
+     "options": [
+      "A sign that says \"MINA #1\"",
+      "Mina's phone",
+      "A bag of chips",
+      "Flowers"
+     ],
+     "answer": 0,
+     "explain": "Leo is holding a sign that says \"MINA #1\"."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Rita ask Mina in her message?",
+     "options": [
+      "To help teach new members",
+      "To be the new captain",
+      "To record a video",
+      "To join a K-pop group"
+     ],
+     "answer": 0,
+     "explain": "Rita 問她一月要不要幫忙教新社員。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Mina ask, \"Can I bring a friend to the audition?\"",
+     "options": [
+      "She wants Yuna to try the January audition.",
+      "She wants Leo to join.",
+      "She is scared to go alone.",
+      "Her grandma wants to dance."
+     ],
+     "answer": 0,
+     "explain": "她想帶 Yuna 去一月的第二次甄選。"
+    },
+    {
+     "type": "main",
+     "prompt": "How has Mina changed since the first lesson?",
+     "options": [
+      "She went from shy to confident.",
+      "She stopped loving K-pop.",
+      "She became the club captain.",
+      "She moved to a new school."
+     ],
+     "answer": 0,
+     "explain": "從不敢在人前跳舞，到上台表演、還要幫忙教新社員。"
+    }
+   ],
+   "gloss": {
+    "adds": "加上；補充",
+    "again": "再一次",
+    "ago": "…以前",
+    "already": "已經",
+    "anymore": "不再",
+    "audition": "甄選",
+    "beautiful": "美麗的",
+    "behind": "在…後面",
+    "big": "大的",
+    "black": "黑色的",
+    "body": "身體",
+    "breathes": "呼吸",
+    "bring": "帶來",
+    "cheers": "歡呼",
+    "classmates": "同學",
+    "club": "社團",
+    "cold": "冰冷的",
+    "comes": "來",
+    "comment": "評論；評語",
+    "comments": "留言（複數）",
+    "costume": "（節日）服裝；戲服",
+    "counts": "拍子",
+    "cried": "哭了",
+    "crowd": "人群",
+    "dance": "舞蹈；跳舞",
+    "dancers": "舞者",
+    "dancing": "跳舞",
+    "december": "十二月",
+    "doesn't": "不（does not）",
+    "end": "結尾",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "fans": "粉絲",
+    "feels": "覺得",
+    "festival": "慶典；校慶",
+    "five": "五",
+    "food": "食物",
+    "forget": "忘記",
+    "four": "四",
+    "friend": "朋友",
+    "fun": "樂趣（have fun 玩得開心）",
+    "future": "未來",
+    "games": "遊戲",
+    "gives": "給",
+    "good": "好的",
+    "grader": "年級生（seventh grader 七年級生）",
+    "grandma": "奶奶；外婆",
+    "hands": "手（複數）",
+    "heart": "心",
+    "help": "幫忙",
+    "hide": "躲藏；藏",
+    "high": "高的（high school 高中）",
+    "holding": "拿著；舉著",
+    "hundred": "百",
+    "i'll": "我會（I will）",
+    "interested": "有興趣的",
+    "isn't": "不是（is not）",
+    "it's": "它是（it is）",
+    "jacket": "外套",
+    "january": "一月",
+    "job": "工作",
+    "knows": "知道",
+    "last": "最後的",
+    "laugh": "笑",
+    "left": "剩下；左邊；離開",
+    "letters": "字母",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "loudest": "最大聲的",
+    "members": "成員；社員",
+    "middle": "中間",
+    "mom": "媽媽",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "move": "移動",
+    "music": "音樂",
+    "need": "需要",
+    "needs": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nodding": "點頭",
+    "one": "一；一個",
+    "online": "網路上",
+    "phone": "手機",
+    "playground": "操場",
+    "poster": "海報",
+    "posts": "張貼；上傳",
+    "puts": "放",
+    "record": "紀錄",
+    "remembers": "記得",
+    "row": "排",
+    "saturday": "星期六",
+    "says": "說",
+    "school": "學校",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sees": "看到",
+    "september": "九月",
+    "seventh": "第七",
+    "shine": "發光；閃耀",
+    "shirt": "襯衫；上衣",
+    "shoes": "鞋子",
+    "shouts": "大喊",
+    "show": "表演給…看",
+    "sign": "牌子；標誌；報名（sign up）",
+    "silver": "銀色的",
+    "slowly": "慢慢地",
+    "someone": "某人",
+    "song": "歌",
+    "stage": "舞台",
+    "stands": "站；攤位；看台",
+    "starts": "開始",
+    "stops": "停止",
+    "sunday": "星期天",
+    "teach": "教",
+    "thinking": "想；思考",
+    "third": "第三",
+    "three": "三",
+    "time": "時間；次",
+    "together": "一起",
+    "twelve": "十二",
+    "types": "打字",
+    "video": "影片",
+    "views": "觀看次數",
+    "wants": "想要",
+    "wave": "浪；波浪",
+    "white": "白色的"
+   }
+  }
+ ]
+}

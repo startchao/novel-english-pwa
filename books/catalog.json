@@ -11,6 +11,26 @@
       "file": "books/kai-next-move.json"
     },
     {
+      "id": "max-comes-home",
+      "level": 1,
+      "file": "books/max-comes-home.json"
+    },
+    {
+      "id": "mina-dances",
+      "level": 2,
+      "file": "books/mina-dances.json"
+    },
+    {
+      "id": "go-club-mystery",
+      "level": 2,
+      "file": "books/go-club-mystery.json"
+    },
+    {
+      "id": "phone-free-week",
+      "level": 2,
+      "file": "books/phone-free-week.json"
+    },
+    {
       "id": "hello-lincoln-high",
       "level": 3,
       "file": "books/hello-lincoln-high.json"

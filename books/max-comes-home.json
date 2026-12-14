@@ -1,0 +1,1570 @@
+{
+ "id": "max-comes-home",
+ "level": 1,
+ "title": "Max Comes Home",
+ "titleZh": "Max 回家了",
+ "author": "原創分級故事",
+ "levelNote": "L1・國一入門・每課約 200–240 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#8a6a3d",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "Amy 一家從收容所帶回一隻叫 Max 的大狗。牠會咬鞋子、會怕打雷，還差點走丟。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Shelter",
+   "zhTitle": "收容所",
+   "words": [
+    {
+     "en": "dog",
+     "pos": "n.",
+     "ipa": "/dɔːɡ/",
+     "zh": "狗",
+     "exEn": "My dog is very big.",
+     "exZh": "我的狗很大。"
+    },
+    {
+     "en": "shelter",
+     "pos": "n.",
+     "ipa": "/ˈʃeltɚ/",
+     "zh": "（動物）收容所",
+     "exEn": "We visit the animal shelter.",
+     "exZh": "我們去動物收容所。"
+    },
+    {
+     "en": "choose",
+     "pos": "v.",
+     "ipa": "/tʃuːz/",
+     "zh": "選擇",
+     "exEn": "You can choose one.",
+     "exZh": "你可以選一個。",
+     "forms": "chose"
+    },
+    {
+     "en": "ear",
+     "pos": "n.",
+     "ipa": "/ɪr/",
+     "zh": "耳朵",
+     "exEn": "The dog has long ears.",
+     "exZh": "這隻狗耳朵很長。"
+    },
+    {
+     "en": "quiet",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/",
+     "zh": "安靜的",
+     "exEn": "The baby is quiet now.",
+     "exZh": "寶寶現在安靜了。"
+    },
+    {
+     "en": "family",
+     "pos": "n.",
+     "ipa": "/ˈfæməli/",
+     "zh": "家人；家庭",
+     "exEn": "I love my family.",
+     "exZh": "我愛我的家人。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Amy wants a dog.",
+     "zh": "Amy 想要一隻狗。"
+    },
+    {
+     "en": "You can choose one dog.",
+     "zh": "你可以選一隻狗。"
+    },
+    {
+     "en": "He needs a family.",
+     "zh": "牠需要一個家。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Amy is twelve. She lives in an apartment with her mom, her dad, and her little brother, Ben. Amy wants a dog. She wants a dog more than anything. Every year, she asks for a dog for her birthday. Every year, her parents say, \"Not this year.\"",
+     "zh": "Amy 十二歲。她跟爸爸、媽媽和弟弟 Ben 住在一間公寓裡。Amy 想要一隻狗，她想要狗勝過一切。每年生日她都說想要一隻狗，每年爸媽都說：「今年不行。」"
+    },
+    {
+     "en": "But this year is different. On Saturday, Dad says, \"Get your jacket. We are going to the animal shelter. You can choose one dog.\" Amy screams. Ben screams too. Mom puts her hands on her ears and laughs.",
+     "zh": "但今年不一樣。星期六，爸爸說：「去拿外套，我們要去動物收容所。你可以選一隻狗。」Amy 尖叫起來，Ben 也跟著尖叫。媽媽摀住耳朵笑了。"
+    },
+    {
+     "en": "The shelter is very loud. There are many dogs. Small dogs jump and bark. A white dog runs in circles. Ben likes a tiny brown dog. But Amy looks at the last room. A big black dog sits in the corner. He is very quiet. He has one white ear and sad eyes.",
+     "zh": "收容所好吵，有好多狗。小狗跳來跳去、汪汪叫，一隻白狗一直繞圈圈跑。Ben 喜歡一隻很小的棕色狗。但 Amy 看著最後一間。一隻大黑狗坐在角落，牠非常安靜，有一隻白色的耳朵，還有一雙憂傷的眼睛。"
+    },
+    {
+     "en": "\"That is Max,\" says the woman at the shelter. \"He is five years old. He is here for one year. Nobody wants a big old dog.\" Amy kneels down. Max walks over slowly. He puts his nose on her hand.",
+     "zh": "「那是 Max，」收容所的阿姨說，「牠五歲了，在這裡待了一年。沒有人想要一隻又大又老的狗。」Amy 蹲下來。Max 慢慢走過來，把鼻子靠在她的手上。"
+    },
+    {
+     "en": "\"Him,\" Amy says. \"I choose Max. He needs a family.\" Dad looks at Mom. Mom looks at the big dog. \"He is very big,\" Mom says. Max looks at Mom with his sad eyes. Mom smiles. \"Okay,\" she says. \"Welcome to the family, Max.\"",
+     "zh": "「就是牠，」Amy 說，「我選 Max。牠需要一個家。」爸爸看著媽媽，媽媽看著那隻大狗。「牠好大喔，」媽媽說。Max 用牠那雙憂傷的眼睛看著媽媽。媽媽笑了。「好吧，」她說，「歡迎加入我們家，Max。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"shelter\" mean here?",
+     "options": [
+      "動物收容所",
+      "公寓",
+      "公園",
+      "學校"
+     ],
+     "answer": 0,
+     "explain": "animal shelter = 動物收容所。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "choose",
+      "cheese",
+      "chose",
+      "shoes"
+     ],
+     "answer": 0,
+     "explain": "choose 是「選擇」。",
+     "speak": "choose"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"I choose Max. He needs a ____.\"",
+     "options": [
+      "family",
+      "dog",
+      "ear",
+      "shelter"
+     ],
+     "answer": 0,
+     "explain": "He needs a family.（牠需要一個家。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Max look like?",
+     "options": [
+      "He is big and black with one white ear.",
+      "He is small and brown.",
+      "He is white and runs in circles.",
+      "He is tiny and loud."
+     ],
+     "answer": 0,
+     "explain": "A big black dog... one white ear."
+    },
+    {
+     "type": "reading",
+     "prompt": "How long is Max at the shelter?",
+     "options": [
+      "One year",
+      "Five years",
+      "One week",
+      "Two years"
+     ],
+     "answer": 0,
+     "explain": "He is here for one year."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does nobody want Max?",
+     "options": [
+      "He is big and old.",
+      "He is very loud.",
+      "He bites people.",
+      "He is sick."
+     ],
+     "answer": 0,
+     "explain": "Nobody wants a big old dog."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson about?",
+     "options": [
+      "Amy chooses a dog from the shelter.",
+      "Ben gets a cat.",
+      "Max runs away.",
+      "Amy has a party."
+     ],
+     "answer": 0,
+     "explain": "Amy 在收容所選了 Max。"
+    }
+   ],
+   "gloss": {
+    "animal": "動物",
+    "anything": "任何事物",
+    "apartment": "公寓",
+    "asks": "問",
+    "bark": "（狗）吠叫",
+    "big": "大的",
+    "birthday": "生日",
+    "black": "黑色的",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "brown": "棕色的",
+    "choose": "選擇",
+    "circles": "圓圈（複數）",
+    "corner": "角落",
+    "dad": "爸爸",
+    "different": "不一樣的",
+    "dog": "狗",
+    "dogs": "狗（複數）",
+    "down": "向下",
+    "ear": "耳朵",
+    "ears": "耳朵",
+    "every": "每一個",
+    "eyes": "眼睛",
+    "family": "家庭（host family 寄宿家庭）",
+    "five": "五",
+    "get": "得到",
+    "going": "去；進行",
+    "hand": "手",
+    "hands": "手（複數）",
+    "here": "這裡",
+    "jacket": "外套",
+    "jump": "跳",
+    "kneels": "跪下；蹲下",
+    "last": "最後的",
+    "laughs": "笑",
+    "likes": "喜歡",
+    "little": "一點；小的",
+    "lives": "住",
+    "looks": "看；看起來",
+    "loud": "大聲的",
+    "many": "很多",
+    "mom": "媽媽",
+    "more": "更多",
+    "needs": "需要",
+    "nobody": "沒有人",
+    "nose": "鼻子",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "parents": "父母",
+    "puts": "放",
+    "quiet": "安靜的",
+    "room": "房間",
+    "runs": "跑",
+    "sad": "難過的",
+    "saturday": "星期六",
+    "say": "說",
+    "says": "說",
+    "screams": "尖叫",
+    "shelter": "收容所",
+    "sits": "坐",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiles": "微笑",
+    "tiny": "很小的",
+    "twelve": "十二",
+    "walks": "走",
+    "wants": "想要",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "white": "白色的",
+    "woman": "女士",
+    "year": "年",
+    "years": "年；歲"
+   }
+  },
+  {
+   "n": 2,
+   "title": "The First Night",
+   "zhTitle": "第一個晚上",
+   "words": [
+    {
+     "en": "bed",
+     "pos": "n.",
+     "ipa": "/bed/",
+     "zh": "床",
+     "exEn": "This is your bed.",
+     "exZh": "這是你的床。"
+    },
+    {
+     "en": "scared",
+     "pos": "adj.",
+     "ipa": "/skerd/",
+     "zh": "害怕的",
+     "exEn": "I'm scared of the dark.",
+     "exZh": "我怕黑。"
+    },
+    {
+     "en": "cry",
+     "pos": "v.",
+     "ipa": "/kraɪ/",
+     "zh": "哭；（狗）嗚嗚叫",
+     "exEn": "The baby cries at night.",
+     "exZh": "寶寶晚上會哭。",
+     "forms": "cries, cried"
+    },
+    {
+     "en": "floor",
+     "pos": "n.",
+     "ipa": "/flɔːr/",
+     "zh": "地板",
+     "exEn": "The floor is cold.",
+     "exZh": "地板好冰。"
+    },
+    {
+     "en": "blanket",
+     "pos": "n.",
+     "ipa": "/ˈblæŋkɪt/",
+     "zh": "毯子",
+     "exEn": "I need a warm blanket.",
+     "exZh": "我需要一條暖和的毯子。"
+    },
+    {
+     "en": "sleep",
+     "pos": "v.",
+     "ipa": "/sliːp/",
+     "zh": "睡覺",
+     "exEn": "Go to sleep.",
+     "exZh": "去睡覺。",
+     "forms": "slept"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Max is scared.",
+     "zh": "Max 很害怕。"
+    },
+    {
+     "en": "He cries at the door.",
+     "zh": "牠在門邊嗚嗚叫。"
+    },
+    {
+     "en": "Max sleeps next to Amy.",
+     "zh": "Max 睡在 Amy 旁邊。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Max comes home on Saturday night. He walks into the apartment very slowly. He smells the sofa. He smells the table. He smells Ben's feet. Ben laughs. \"His nose is cold!\" Dad puts a big dog bed in the living room. \"This is your bed, Max,\" he says.",
+     "zh": "Max 星期六晚上來到家裡。牠走進公寓，走得很慢。牠聞了聞沙發，聞了聞桌子，又聞了聞 Ben 的腳。Ben 笑了。「牠的鼻子好冰！」爸爸在客廳放了一張大狗床。「這是你的床，Max，」他說。"
+    },
+    {
+     "en": "But Max does not want to sleep in his bed. At night, everyone goes to bed. The lights are off. Then Amy hears a sound. \"Ooo, ooo.\" It is Max. He cries at the door of the living room. He walks around and around.",
+     "zh": "可是 Max 不想睡牠的床。晚上，大家都去睡了，燈都關了。這時 Amy 聽到一個聲音：「嗚——嗚——」是 Max。牠在客廳門邊嗚嗚叫，一直繞來繞去。"
+    },
+    {
+     "en": "Amy gets out of bed. She goes to the living room. Max is standing in the dark. \"Max is scared,\" Amy thinks. \"This is a new home. Everything is new.\" She sits down on the floor next to him. \"It's okay,\" she says. \"You're home now.\"",
+     "zh": "Amy 下了床，走到客廳。Max 站在黑暗中。「Max 很害怕，」Amy 心想，「這是新家，一切都是新的。」她在牠旁邊的地板上坐下來。「沒事的，」她說，「你現在到家了。」"
+    },
+    {
+     "en": "Amy gets a blanket and a pillow from her room. She lies down on the floor. Max looks at her. Then he lies down too, very close to her. He puts his big head on her arm. His body is warm. In one minute, he is asleep.",
+     "zh": "Amy 從房間拿來一條毯子和一個枕頭，在地板上躺下。Max 看著她，然後也躺了下來，靠她很近。牠把大大的頭放在她的手臂上，身體暖暖的。不到一分鐘，牠就睡著了。"
+    },
+    {
+     "en": "In the morning, Mom finds them on the floor. Amy is asleep with her mouth open. Max sleeps next to Amy. Mom takes a photo. \"Okay,\" she says quietly. \"Maybe the dog bed goes in Amy's room.\"",
+     "zh": "早上，媽媽發現他們睡在地板上。Amy 張著嘴睡得正熟，Max 睡在她旁邊。媽媽拍了一張照片。「好吧，」她小聲說，「狗床大概要搬到 Amy 的房間了。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"blanket\" mean?",
+     "options": [
+      "毯子",
+      "枕頭",
+      "地板",
+      "床"
+     ],
+     "answer": 0,
+     "explain": "blanket = 毯子。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "scared",
+      "scarf",
+      "square",
+      "shared"
+     ],
+     "answer": 0,
+     "explain": "scared 是「害怕的」。",
+     "speak": "scared"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Max ____ at the door of the living room.",
+     "options": [
+      "cries",
+      "sleeps",
+      "eats",
+      "sits"
+     ],
+     "answer": 0,
+     "explain": "He cries at the door.（牠在門邊嗚嗚叫。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is Max scared?",
+     "options": [
+      "Everything in the new home is new.",
+      "Ben is loud.",
+      "He is hungry.",
+      "It is raining."
+     ],
+     "answer": 0,
+     "explain": "This is a new home. Everything is new."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where do Amy and Max sleep?",
+     "options": [
+      "On the living room floor",
+      "In Amy's bed",
+      "On the sofa",
+      "In the dog bed"
+     ],
+     "answer": 0,
+     "explain": "She lies down on the floor... Max lies down too."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Mom say the dog bed goes in Amy's room?",
+     "options": [
+      "Max feels safe with Amy.",
+      "Amy's room is big.",
+      "The living room is cold.",
+      "Ben doesn't like Max."
+     ],
+     "answer": 0,
+     "explain": "Max 跟 Amy 在一起才安心。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the best title for this lesson?",
+     "options": [
+      "Max Feels Safe",
+      "Max's Big Dinner",
+      "A Day at the Park",
+      "Ben's New Shoes"
+     ],
+     "answer": 0,
+     "explain": "Max 在 Amy 身邊感到安心。"
+    }
+   ],
+   "gloss": {
+    "apartment": "公寓",
+    "arm": "手臂",
+    "around": "在…周圍；到處",
+    "asleep": "睡著的",
+    "bed": "床",
+    "big": "大的",
+    "body": "身體",
+    "close": "近的；接近的",
+    "cold": "冰冷的",
+    "comes": "來",
+    "cries": "哭；嗚嗚叫",
+    "dad": "爸爸",
+    "dark": "暗的；深色的",
+    "dog": "狗",
+    "door": "門",
+    "down": "向下",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "feet": "腳",
+    "finds": "找到",
+    "floor": "地板",
+    "gets": "得到",
+    "goes": "去；通往",
+    "head": "頭",
+    "hears": "聽到",
+    "home": "家",
+    "it's": "它是（it is）",
+    "laughs": "笑",
+    "lies": "躺",
+    "lights": "燈光",
+    "living": "生活的（living room 客廳）",
+    "looks": "看；看起來",
+    "maybe": "也許",
+    "minute": "分鐘",
+    "mom": "媽媽",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nose": "鼻子",
+    "now": "現在",
+    "okay": "好的",
+    "one": "一；一個",
+    "ooo": "嗚（叫聲）",
+    "open": "打開",
+    "photo": "照片",
+    "pillow": "枕頭",
+    "puts": "放",
+    "quietly": "小聲地",
+    "room": "房間",
+    "saturday": "星期六",
+    "says": "說",
+    "scared": "害怕的",
+    "sits": "坐",
+    "sleep": "睡覺",
+    "sleeps": "睡覺",
+    "slowly": "慢慢地",
+    "smells": "聞；聞起來",
+    "sofa": "沙發",
+    "sound": "聲音",
+    "standing": "站著",
+    "table": "桌子",
+    "takes": "拿；花（時間）",
+    "thinks": "想",
+    "walks": "走",
+    "want": "想要",
+    "warm": "溫暖的",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 3,
+   "title": "The Shoe Problem",
+   "zhTitle": "鞋子問題",
+   "words": [
+    {
+     "en": "shoe",
+     "pos": "n.",
+     "ipa": "/ʃuː/",
+     "zh": "鞋子",
+     "exEn": "Where is my other shoe?",
+     "exZh": "我另一隻鞋在哪？"
+    },
+    {
+     "en": "bite",
+     "pos": "v.",
+     "ipa": "/baɪt/",
+     "zh": "咬",
+     "exEn": "Don't bite your nails.",
+     "exZh": "不要咬指甲。",
+     "forms": "bit, bitten"
+    },
+    {
+     "en": "angry",
+     "pos": "adj.",
+     "ipa": "/ˈæŋɡri/",
+     "zh": "生氣的",
+     "exEn": "Dad is angry.",
+     "exZh": "爸爸生氣了。"
+    },
+    {
+     "en": "toy",
+     "pos": "n.",
+     "ipa": "/tɔɪ/",
+     "zh": "玩具",
+     "exEn": "This is a dog toy.",
+     "exZh": "這是狗玩具。"
+    },
+    {
+     "en": "bored",
+     "pos": "adj.",
+     "ipa": "/bɔːrd/",
+     "zh": "無聊的（感到）",
+     "exEn": "The dog is bored.",
+     "exZh": "這隻狗很無聊。"
+    },
+    {
+     "en": "walk",
+     "pos": "n./v.",
+     "ipa": "/wɔːk/",
+     "zh": "散步",
+     "exEn": "Let's take a walk.",
+     "exZh": "我們去散步吧。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My shoe! Max!",
+     "zh": "我的鞋子！Max！"
+    },
+    {
+     "en": "He is bored at home.",
+     "zh": "牠在家很無聊。"
+    },
+    {
+     "en": "A big dog needs a long walk.",
+     "zh": "大狗需要散步散很久。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Max is a good dog. He does not bark. He does not jump on people. But he has one problem: shoes. On Monday, Dad comes home from work. He looks for his slippers. One slipper is under the table. It has big holes in it. \"My shoe! Max!\" Dad shouts.",
+     "zh": "Max 是隻好狗。牠不亂叫，也不會撲到人身上。但牠有一個問題：鞋子。星期一，爸爸下班回家，找他的拖鞋。一隻拖鞋在桌子底下，上面有好幾個大洞。「我的鞋子！Max！」爸爸大喊。"
+    },
+    {
+     "en": "On Tuesday, it is Ben's soccer shoe. On Wednesday, it is Mom's work shoe. Mom is very angry. \"This is my favorite shoe!\" she says. Max looks at the floor. He knows it is bad. But the next day, he bites a shoe again.",
+     "zh": "星期二，遭殃的是 Ben 的足球鞋。星期三，是媽媽上班穿的鞋。媽媽非常生氣。「這是我最愛的鞋子！」她說。Max 盯著地板，牠知道這樣不好。但隔天，牠又咬了一隻鞋。"
+    },
+    {
+     "en": "Amy asks her friend Lily for help. Lily has two dogs. \"Max is not a bad dog,\" Lily says. \"I think he is bored at home. Everyone goes to school and work. He is alone all day. Bored dogs bite things.\"",
+     "zh": "Amy 去找朋友 Lily 幫忙。Lily 養了兩隻狗。「Max 不是壞狗，」Lily 說，「我覺得牠在家很無聊。大家都去上學、上班，牠一整天都自己一個。無聊的狗就會咬東西。」"
+    },
+    {
+     "en": "\"What can I do?\" Amy asks. \"Give him toys,\" Lily says. \"And a big dog needs a long walk, every morning and every night.\" So the family makes a plan. Amy walks Max in the morning before school. Dad walks him at night. Ben buys a big rubber toy with his own money. It is a toy shoe.",
+     "zh": "「那我該怎麼辦？」Amy 問。「給牠玩具，」Lily 說，「還有，大狗需要散步散很久，每天早上和晚上都要。」於是全家人定了一個計畫：Amy 早上上學前帶 Max 去散步，爸爸晚上帶牠去。Ben 用自己的錢買了一個大橡膠玩具，是一隻玩具鞋。"
+    },
+    {
+     "en": "After one week, there are no new holes in the shoes. Max is tired and happy. He sleeps on his bed with his toy shoe. Dad buys new slippers. He puts them on a high shelf, just in case.",
+     "zh": "一個星期後，鞋子上再也沒有新的洞了。Max 又累又開心，牠抱著玩具鞋睡在自己的床上。爸爸買了新拖鞋，把它們放在高高的架子上，以防萬一。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"bite\" mean?",
+     "options": [
+      "咬",
+      "叫",
+      "跑",
+      "睡"
+     ],
+     "answer": 0,
+     "explain": "bite = 咬。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "bored",
+      "board",
+      "bird",
+      "bread"
+     ],
+     "answer": 0,
+     "explain": "bored 是「無聊的」。",
+     "speak": "bored"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Lily says, \"Bored dogs ____ things.\"",
+     "options": [
+      "bite",
+      "walk",
+      "eat",
+      "sleep"
+     ],
+     "answer": 0,
+     "explain": "Bored dogs bite things."
+    },
+    {
+     "type": "reading",
+     "prompt": "Whose shoe does Max bite on Wednesday?",
+     "options": [
+      "Mom's",
+      "Dad's",
+      "Ben's",
+      "Amy's"
+     ],
+     "answer": 0,
+     "explain": "On Wednesday, it is Mom's work shoe."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ben buy for Max?",
+     "options": [
+      "A rubber toy shoe",
+      "New slippers",
+      "A dog bed",
+      "A ball"
+     ],
+     "answer": 0,
+     "explain": "Ben buys a big rubber toy... It is a toy shoe."
+    },
+    {
+     "type": "guess",
+     "prompt": "Dad puts his slippers on a high shelf \"just in case.\" What does \"just in case\" mean?",
+     "options": [
+      "以防萬一",
+      "太棒了",
+      "很快地",
+      "不用了"
+     ],
+     "answer": 0,
+     "explain": "just in case = 以防萬一。"
+    },
+    {
+     "type": "main",
+     "prompt": "How does the family stop the shoe problem?",
+     "options": [
+      "They give Max walks and toys.",
+      "They send Max back.",
+      "They buy many shoes.",
+      "They keep Max in a box."
+     ],
+     "answer": 0,
+     "explain": "散步和玩具讓 Max 不再無聊。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "alone": "獨自",
+    "angry": "生氣的",
+    "asks": "問",
+    "bad": "壞的；不好的",
+    "bark": "（狗）吠叫",
+    "bed": "床",
+    "before": "在…之前",
+    "big": "大的",
+    "bite": "一口",
+    "bites": "咬",
+    "bored": "無聊的",
+    "buys": "買",
+    "case": "案件",
+    "comes": "來",
+    "dad": "爸爸",
+    "day": "天",
+    "dog": "狗",
+    "dogs": "狗（複數）",
+    "every": "每一個",
+    "everyone": "每個人",
+    "family": "家庭（host family 寄宿家庭）",
+    "favorite": "最喜歡的",
+    "floor": "地板",
+    "friend": "朋友",
+    "give": "給",
+    "goes": "去；通往",
+    "good": "好的",
+    "happy": "開心的",
+    "help": "幫忙",
+    "high": "高的（high school 高中）",
+    "holes": "洞（複數）",
+    "home": "家",
+    "jump": "跳",
+    "knows": "知道",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "makes": "做",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "money": "錢",
+    "morning": "早上",
+    "needs": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "one": "一；一個",
+    "own": "自己的",
+    "people": "人們",
+    "plan": "計畫",
+    "problem": "問題",
+    "puts": "放",
+    "rubber": "橡膠",
+    "says": "說",
+    "school": "學校",
+    "shelf": "架子",
+    "shoe": "鞋子",
+    "shoes": "鞋子",
+    "shouts": "大喊",
+    "sleeps": "睡覺",
+    "slipper": "拖鞋",
+    "slippers": "拖鞋（複數）",
+    "soccer": "足球",
+    "table": "桌子",
+    "things": "事情",
+    "think": "想；思考",
+    "tired": "累的",
+    "toy": "玩具",
+    "toys": "玩具（複數）",
+    "tuesday": "星期二",
+    "two": "二",
+    "walk": "走路",
+    "walks": "走",
+    "wednesday": "星期三",
+    "week": "星期",
+    "work": "工作；作品"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Lost in the Rain",
+   "zhTitle": "雨中走失",
+   "words": [
+    {
+     "en": "rain",
+     "pos": "n./v.",
+     "ipa": "/reɪn/",
+     "zh": "雨；下雨",
+     "exEn": "It's going to rain.",
+     "exZh": "快要下雨了。"
+    },
+    {
+     "en": "thunder",
+     "pos": "n.",
+     "ipa": "/ˈθʌndɚ/",
+     "zh": "雷聲",
+     "exEn": "The thunder is very loud.",
+     "exZh": "雷聲好大。"
+    },
+    {
+     "en": "run away",
+     "pos": "phr.",
+     "ipa": "/rʌn əˈweɪ/",
+     "zh": "跑掉；逃走",
+     "exEn": "My cat ran away.",
+     "exZh": "我的貓跑掉了。"
+    },
+    {
+     "en": "lost",
+     "pos": "adj.",
+     "ipa": "/lɔːst/",
+     "zh": "走失的；迷路的",
+     "exEn": "We are lost.",
+     "exZh": "我們迷路了。"
+    },
+    {
+     "en": "look for",
+     "pos": "phr.",
+     "ipa": "/lʊk fɔːr/",
+     "zh": "尋找",
+     "exEn": "I'm looking for my key.",
+     "exZh": "我在找我的鑰匙。"
+    },
+    {
+     "en": "everywhere",
+     "pos": "adv.",
+     "ipa": "/ˈevriwer/",
+     "zh": "到處",
+     "exEn": "I looked everywhere.",
+     "exZh": "我到處都找過了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Max runs away.",
+     "zh": "Max 跑掉了。"
+    },
+    {
+     "en": "We look for him everywhere.",
+     "zh": "我們到處找牠。"
+    },
+    {
+     "en": "Is Max lost?",
+     "zh": "Max 走丟了嗎？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Sunday afternoon, Amy and Ben take Max to the big park. The sky is gray. \"It's going to rain,\" Ben says. They walk around the lake. Then, suddenly, there is a loud sound. BOOM! It is thunder. Max jumps. He pulls very hard, and the leash comes out of Amy's hand.",
+     "zh": "星期天下午，Amy 和 Ben 帶 Max 去大公園。天空灰灰的。「快要下雨了，」Ben 說。他們繞著湖走。接著，突然一聲巨響。轟！是雷聲。Max 嚇得跳起來，用力一扯，牽繩就從 Amy 手中滑掉了。"
+    },
+    {
+     "en": "Max runs away. He runs very fast into the trees. \"Max! Max, come back!\" Amy shouts. But he is gone. Now it starts to rain. The rain is cold and heavy. Ben starts to cry. \"Is Max lost?\" he asks.",
+     "zh": "Max 跑掉了，牠跑得好快，衝進了樹林裡。「Max！Max，回來！」Amy 大喊。但牠已經不見了。這時開始下雨了，雨又冰又大。Ben 哭了起來。「Max 走丟了嗎？」他問。"
+    },
+    {
+     "en": "Amy calls Dad. Ten minutes later, Mom and Dad come to the park with umbrellas. \"We look for him everywhere,\" Dad says. \"Amy, you go to the lake. Ben, stay with Mom. I go to the trees.\" They walk and call his name. \"Max! Max!\" They look for one hour. No Max.",
+     "zh": "Amy 打電話給爸爸。十分鐘後，爸爸媽媽帶著雨傘來到公園。「我們到處找牠，」爸爸說，「Amy，你去湖邊。Ben，你跟媽媽一起。我去樹林。」他們一邊走一邊喊牠的名字：「Max！Max！」他們找了一個小時，還是沒看到 Max。"
+    },
+    {
+     "en": "It is dark now. Amy is wet and very sad. \"It is my fault,\" she says. \"I didn't hold the leash.\" Mom gives her a hug. \"It's not your fault,\" she says. \"Max is scared of thunder. We didn't know that.\" They walk home slowly. Nobody talks.",
+     "zh": "天已經黑了。Amy 全身濕透，非常難過。「都是我的錯，」她說，「我沒有抓好牽繩。」媽媽抱了抱她。「不是你的錯，」她說，「Max 怕打雷，我們之前不知道。」他們慢慢走回家，沒有人說話。"
+    },
+    {
+     "en": "At home, Amy sits by the window. She looks at the empty dog bed and the toy shoe. Outside, the rain is still falling. \"Please come home, Max,\" she says quietly. Then the phone rings.",
+     "zh": "回到家，Amy 坐在窗邊。她看著空空的狗床和那隻玩具鞋。外面的雨還在下。「Max，拜託你回家，」她小聲說。這時，電話響了。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"thunder\" mean?",
+     "options": [
+      "雷聲",
+      "雨",
+      "樹",
+      "湖"
+     ],
+     "answer": 0,
+     "explain": "thunder = 雷聲。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "everywhere",
+      "every year",
+      "everyone",
+      "everything"
+     ],
+     "answer": 0,
+     "explain": "everywhere 是「到處」。",
+     "speak": "everywhere"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Max ____ away into the trees.",
+     "options": [
+      "runs",
+      "walks",
+      "sits",
+      "sleeps"
+     ],
+     "answer": 0,
+     "explain": "Max runs away.（Max 跑掉了。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Max run away?",
+     "options": [
+      "He is scared of the thunder.",
+      "He sees a cat.",
+      "He is hungry.",
+      "Ben pulls him."
+     ],
+     "answer": 0,
+     "explain": "BOOM! It is thunder. Max jumps."
+    },
+    {
+     "type": "reading",
+     "prompt": "How long does the family look for Max?",
+     "options": [
+      "One hour",
+      "Ten minutes",
+      "All night",
+      "Two days"
+     ],
+     "answer": 0,
+     "explain": "They look for one hour."
+    },
+    {
+     "type": "infer",
+     "prompt": "What happens at the end of the lesson?",
+     "options": [
+      "Someone calls. Maybe it is about Max.",
+      "Max comes in the window.",
+      "Amy goes to sleep.",
+      "Dad buys a new dog."
+     ],
+     "answer": 0,
+     "explain": "電話響了，可能有 Max 的消息。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Max runs away in a storm.",
+      "Max eats shoes.",
+      "Amy gets a new dog.",
+      "Ben plays soccer."
+     ],
+     "answer": 0,
+     "explain": "雷雨中 Max 跑掉走失了。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "around": "在…周圍；到處",
+    "asks": "問",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bed": "床",
+    "big": "大的",
+    "boom": "轟（巨響）",
+    "call": "叫；打電話",
+    "calls": "取名為；叫",
+    "cold": "冰冷的",
+    "come": "來",
+    "comes": "來",
+    "cry": "哭",
+    "dad": "爸爸",
+    "dark": "暗的；深色的",
+    "didn't": "沒有（did not）",
+    "dog": "狗",
+    "empty": "空的",
+    "falling": "落下",
+    "fast": "快的；很快地",
+    "fault": "錯；過失",
+    "gives": "給",
+    "go": "去；圍棋（Go）",
+    "going": "去；進行",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "gray": "灰色的",
+    "hand": "手",
+    "hard": "困難的；用力地",
+    "heavy": "重的",
+    "hold": "拿；握",
+    "home": "家",
+    "hour": "小時",
+    "hug": "擁抱",
+    "it's": "它是（it is）",
+    "jumps": "跳",
+    "know": "認識；知道",
+    "lake": "湖",
+    "later": "之後",
+    "leash": "（狗的）牽繩",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lost": "輸了（lose 的過去式）",
+    "loud": "大聲的",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "name": "名字",
+    "nobody": "沒有人",
+    "now": "現在",
+    "one": "一；一個",
+    "outside": "在…外面",
+    "park": "公園",
+    "phone": "手機",
+    "please": "請；拜託",
+    "pulls": "拉；扯",
+    "quietly": "小聲地",
+    "rain": "雨",
+    "rings": "（鐘）響",
+    "runs": "跑",
+    "sad": "難過的",
+    "says": "說",
+    "scared": "害怕的",
+    "shoe": "鞋子",
+    "shouts": "大喊",
+    "sits": "坐",
+    "sky": "天空",
+    "slowly": "慢慢地",
+    "sound": "聲音",
+    "starts": "開始",
+    "stay": "住；待",
+    "still": "還是；仍然",
+    "suddenly": "突然",
+    "sunday": "星期天",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talks": "說話；談論",
+    "ten": "十",
+    "thunder": "雷聲",
+    "toy": "玩具",
+    "trees": "樹",
+    "umbrellas": "雨傘（複數）",
+    "walk": "走路",
+    "wet": "濕的",
+    "window": "窗戶"
+   }
+  },
+  {
+   "n": 5,
+   "title": "The Phone Call",
+   "zhTitle": "那通電話",
+   "words": [
+    {
+     "en": "noodle",
+     "pos": "n.",
+     "ipa": "/ˈnuːdəl/",
+     "zh": "麵",
+     "exEn": "I love beef noodles.",
+     "exZh": "我愛吃牛肉麵。"
+    },
+    {
+     "en": "tag",
+     "pos": "n.",
+     "ipa": "/tæɡ/",
+     "zh": "名牌；標籤",
+     "exEn": "The dog has a name tag.",
+     "exZh": "這隻狗有名牌。"
+    },
+    {
+     "en": "store",
+     "pos": "n.",
+     "ipa": "/stɔːr/",
+     "zh": "商店",
+     "exEn": "The store opens at nine.",
+     "exZh": "那家店九點開門。"
+    },
+    {
+     "en": "wet",
+     "pos": "adj.",
+     "ipa": "/wet/",
+     "zh": "濕的",
+     "exEn": "My shoes are wet.",
+     "exZh": "我的鞋子濕了。"
+    },
+    {
+     "en": "hug",
+     "pos": "n./v.",
+     "ipa": "/hʌɡ/",
+     "zh": "擁抱",
+     "exEn": "Give me a hug.",
+     "exZh": "抱我一下。"
+    },
+    {
+     "en": "kind",
+     "pos": "adj.",
+     "ipa": "/kaɪnd/",
+     "zh": "親切的；善良的",
+     "exEn": "She is very kind.",
+     "exZh": "她很親切。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Your number is on his tag.",
+     "zh": "你的號碼在牠的名牌上。"
+    },
+    {
+     "en": "He is wet, but he is okay.",
+     "zh": "牠濕透了，但沒事。"
+    },
+    {
+     "en": "Thank you for being so kind.",
+     "zh": "謝謝你這麼好心。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Amy runs to the phone. \"Hello?\" A man says, \"Hi. I think I have your dog. A big black dog with one white ear? Your number is on his tag.\" Amy can't speak. She gives the phone to Dad. Her hands are shaking.",
+     "zh": "Amy 衝去接電話。「喂？」一個男人說：「嗨，我想你們的狗在我這裡。一隻大黑狗，有一隻白耳朵？你的號碼在牠的名牌上。」Amy 說不出話來，她把電話交給爸爸，雙手在發抖。"
+    },
+    {
+     "en": "The man's name is Mr. Ho. He has a small noodle store across from the park. \"He came in the door when the thunder started,\" Mr. Ho says. \"He is under my table now. He is wet, but he is okay. He is eating some chicken.\" Dad laughs. \"We are coming!\"",
+     "zh": "那個人是何先生。他在公園對面開了一家小麵店。「打雷的時候牠就從門口跑進來了，」何先生說，「牠現在在我的桌子底下，濕透了，但沒事。牠正在吃雞肉。」爸爸笑了。「我們馬上過去！」"
+    },
+    {
+     "en": "The whole family runs out into the rain. They don't take umbrellas. The noodle store is warm and bright. And there, under a table, is Max. He sees Amy and runs to her. He jumps up and puts his wet feet on her jacket. Amy gives him the biggest hug in the world.",
+     "zh": "全家人衝進雨裡，連傘都沒拿。麵店裡溫暖又明亮。就在那裡，一張桌子底下，是 Max。牠看到 Amy，就朝她跑過去，跳起來把濕濕的腳搭在她的外套上。Amy 給了牠全世界最大的擁抱。"
+    },
+    {
+     "en": "\"Thank you for being so kind,\" Mom says to Mr. Ho. \"Can we pay for the chicken?\" Mr. Ho shakes his head. \"No, no. I had a dog when I was a boy. He was scared of thunder too.\" He gives Ben a bowl of hot soup. \"For the cold walk home,\" he says.",
+     "zh": "「謝謝你這麼好心，」媽媽對何先生說，「雞肉的錢讓我們付吧？」何先生搖搖頭。「不用不用。我小時候也養過一隻狗，牠也很怕打雷。」他給了 Ben 一碗熱湯。「回家的路很冷，喝點湯吧，」他說。"
+    },
+    {
+     "en": "That night, Max sleeps on Amy's bed, not on the floor. Nobody says no. Before she sleeps, Amy writes on a piece of paper: \"Thunder: Max is scared. Stay inside. Hold the leash. Hug him.\" She puts it on the fridge.",
+     "zh": "那天晚上，Max 睡在 Amy 的床上，不是地板上。沒有人反對。睡前，Amy 在一張紙上寫：「打雷：Max 會怕。待在家。抓好牽繩。抱抱牠。」她把紙貼在冰箱上。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"kind\" mean?",
+     "options": [
+      "親切的；善良的",
+      "濕的",
+      "害怕的",
+      "生氣的"
+     ],
+     "answer": 0,
+     "explain": "kind = 親切的、善良的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "tag",
+      "tap",
+      "bag",
+      "tack"
+     ],
+     "answer": 0,
+     "explain": "tag 是「名牌、標籤」。",
+     "speak": "tag"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"He is ____, but he is okay.\"",
+     "options": [
+      "wet",
+      "kind",
+      "lost",
+      "angry"
+     ],
+     "answer": 0,
+     "explain": "He is wet, but he is okay."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where is Max?",
+     "options": [
+      "In Mr. Ho's noodle store",
+      "At the lake",
+      "In the trees",
+      "At the shelter"
+     ],
+     "answer": 0,
+     "explain": "He has a small noodle store across from the park."
+    },
+    {
+     "type": "reading",
+     "prompt": "How does Mr. Ho know the phone number?",
+     "options": [
+      "It is on Max's tag.",
+      "Amy told him.",
+      "It is on the door.",
+      "He saw Dad."
+     ],
+     "answer": 0,
+     "explain": "Your number is on his tag."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why doesn't Mr. Ho want money for the chicken?",
+     "options": [
+      "He had a dog that was scared of thunder too.",
+      "He doesn't like money.",
+      "The chicken was old.",
+      "He is Amy's uncle."
+     ],
+     "answer": 0,
+     "explain": "他小時候的狗也怕打雷，所以他能理解。"
+    },
+    {
+     "type": "main",
+     "prompt": "What happens in this lesson?",
+     "options": [
+      "A kind man finds Max, and the family takes him home.",
+      "Max runs away again.",
+      "Amy loses her phone.",
+      "Mr. Ho buys a dog."
+     ],
+     "answer": 0,
+     "explain": "好心的何先生收留了 Max，全家接牠回家。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "bed": "床",
+    "before": "在…之前",
+    "big": "大的",
+    "biggest": "最大的",
+    "black": "黑色的",
+    "bowl": "碗；棋罐",
+    "boy": "男孩",
+    "bright": "明亮的",
+    "came": "來（過去式）",
+    "can't": "不能",
+    "chicken": "雞肉",
+    "cold": "冰冷的",
+    "coming": "來；快到了",
+    "dad": "爸爸",
+    "dog": "狗",
+    "don't": "不（do not）",
+    "door": "門",
+    "ear": "耳朵",
+    "eating": "吃",
+    "family": "家庭（host family 寄宿家庭）",
+    "feet": "腳",
+    "floor": "地板",
+    "fridge": "冰箱",
+    "gives": "給",
+    "hands": "手（複數）",
+    "head": "頭",
+    "hello": "喂；哈囉",
+    "hi": "嗨",
+    "hold": "拿；握",
+    "home": "家",
+    "hot": "熱的",
+    "hug": "擁抱",
+    "inside": "在裡面",
+    "jacket": "外套",
+    "jumps": "跳",
+    "kind": "善良的；親切的",
+    "laughs": "笑",
+    "leash": "（狗的）牽繩",
+    "man": "男人",
+    "man's": "男人的",
+    "mom": "媽媽",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "noodle": "麵",
+    "now": "現在",
+    "number": "號碼",
+    "okay": "好的",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "park": "公園",
+    "pay": "付錢",
+    "phone": "手機",
+    "piece": "一塊",
+    "puts": "放",
+    "rain": "雨",
+    "runs": "跑",
+    "says": "說",
+    "scared": "害怕的",
+    "sees": "看到",
+    "shakes": "搖",
+    "shaking": "發抖",
+    "sleeps": "睡覺",
+    "small": "小的",
+    "some": "一些",
+    "soup": "湯",
+    "speak": "說話",
+    "started": "開始",
+    "stay": "住；待",
+    "store": "商店",
+    "table": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "thank": "謝謝",
+    "think": "想；思考",
+    "thunder": "雷聲",
+    "umbrellas": "雨傘（複數）",
+    "walk": "走路",
+    "warm": "溫暖的",
+    "wet": "濕的",
+    "white": "白色的",
+    "whole": "整個",
+    "world": "世界",
+    "writes": "寫"
+   }
+  },
+  {
+   "n": 6,
+   "title": "One Year Later",
+   "zhTitle": "一年以後",
+   "words": [
+    {
+     "en": "year",
+     "pos": "n.",
+     "ipa": "/jɪr/",
+     "zh": "年",
+     "exEn": "One year has twelve months.",
+     "exZh": "一年有十二個月。"
+    },
+    {
+     "en": "party",
+     "pos": "n.",
+     "ipa": "/ˈpɑːrti/",
+     "zh": "派對",
+     "exEn": "We have a birthday party.",
+     "exZh": "我們辦了一個生日派對。"
+    },
+    {
+     "en": "cake",
+     "pos": "n.",
+     "ipa": "/keɪk/",
+     "zh": "蛋糕",
+     "exEn": "The cake is for Max.",
+     "exZh": "這個蛋糕是給 Max 的。"
+    },
+    {
+     "en": "carrot",
+     "pos": "n.",
+     "ipa": "/ˈkerət/",
+     "zh": "紅蘿蔔",
+     "exEn": "Rabbits like carrots.",
+     "exZh": "兔子喜歡紅蘿蔔。"
+    },
+    {
+     "en": "happy",
+     "pos": "adj.",
+     "ipa": "/ˈhæpi/",
+     "zh": "快樂的",
+     "exEn": "I'm so happy today.",
+     "exZh": "我今天好快樂。"
+    },
+    {
+     "en": "remember",
+     "pos": "v.",
+     "ipa": "/rɪˈmembɚ/",
+     "zh": "記得",
+     "exEn": "Do you remember me?",
+     "exZh": "你記得我嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Max is part of the family now.",
+     "zh": "Max 現在是家裡的一份子了。"
+    },
+    {
+     "en": "Do you remember the first night?",
+     "zh": "你記得第一個晚上嗎？"
+    },
+    {
+     "en": "Happy home day, Max!",
+     "zh": "Max，回家紀念日快樂！"
+    }
+   ],
+   "reading": [
+    {
+     "en": "One year later, it is Max's \"home day.\" That is the day he came home from the shelter. Amy makes a party for him. She makes a special dog cake with meat and carrots. Ben makes a paper hat. Max doesn't like the hat, but he loves the cake.",
+     "zh": "一年後，是 Max 的「回家日」，也就是牠從收容所回家的那一天。Amy 為牠辦了一個派對。她做了一個特別的狗狗蛋糕，裡面有肉和紅蘿蔔。Ben 做了一頂紙帽子。Max 不喜歡帽子，但牠超愛那個蛋糕。"
+    },
+    {
+     "en": "Lily comes with her two dogs. Mr. Ho comes too, with a box of chicken. Max runs to him and pushes his head into Mr. Ho's hand. \"He remembers me!\" Mr. Ho says. Now the family eats noodles at Mr. Ho's store every Friday. Max always waits outside, and Mr. Ho always gives him a little chicken.",
+     "zh": "Lily 帶著她的兩隻狗來了。何先生也來了，還帶了一盒雞肉。Max 跑向他，把頭往何先生手裡鑽。「牠記得我！」何先生說。現在全家每個星期五都去何先生的店吃麵，Max 總是在外面等，何先生也總會給牠一點雞肉。"
+    },
+    {
+     "en": "Max is different now. He is not sad or quiet. He runs to the door when Amy comes home. He plays with his toy shoe. He doesn't bite real shoes anymore. Well, only one time, and it was Dad's old slipper.",
+     "zh": "Max 現在不一樣了。牠不再憂傷，也不再那麼安靜。Amy 回家時，牠會衝到門口；牠會玩牠的玩具鞋，再也不咬真的鞋子了。嗯，只有一次，咬的是爸爸的舊拖鞋。"
+    },
+    {
+     "en": "After the party, Amy and Max sit on the sofa. Amy looks at the photo on the wall. It is the photo from the first night: Amy and Max asleep on the floor. \"Do you remember the first night?\" she asks Max. Max puts his head on her arm, the same way he did that night.",
+     "zh": "派對結束後，Amy 和 Max 坐在沙發上。Amy 看著牆上的照片，那是第一個晚上拍的：Amy 和 Max 睡在地板上。「你記得第一個晚上嗎？」她問 Max。Max 把頭靠在她的手臂上，就跟那天晚上一樣。"
+    },
+    {
+     "en": "Mom sits down next to them. \"I said he was too big,\" she says. \"But I was wrong. Max is part of the family now.\" Ben runs in with the paper hat. He puts it on Max's head. This time, Max lets him. \"Happy home day, Max!\" everyone shouts.",
+     "zh": "媽媽在他們旁邊坐下。「我說過牠太大了，」她說，「但是我錯了。Max 現在是家裡的一份子了。」Ben 拿著紙帽子跑進來，把它戴在 Max 頭上。這一次，Max 乖乖讓他戴。「Max，回家紀念日快樂！」大家一起大喊。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"remember\" mean?",
+     "options": [
+      "記得",
+      "忘記",
+      "喜歡",
+      "等待"
+     ],
+     "answer": 0,
+     "explain": "remember = 記得。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "party",
+      "pretty",
+      "parking",
+      "partner"
+     ],
+     "answer": 0,
+     "explain": "party 是「派對」。",
+     "speak": "party"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Max is part of the ____ now.\"",
+     "options": [
+      "family",
+      "party",
+      "cake",
+      "store"
+     ],
+     "answer": 0,
+     "explain": "Max is part of the family now."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Max's \"home day\"?",
+     "options": [
+      "The day he came home from the shelter",
+      "His birthday",
+      "The day he ran away",
+      "The day he met Lily"
+     ],
+     "answer": 0,
+     "explain": "That is the day he came home from the shelter."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Max still bite sometimes?",
+     "options": [
+      "Dad's old slipper",
+      "Mom's work shoe",
+      "Ben's hat",
+      "Amy's book"
+     ],
+     "answer": 0,
+     "explain": "only one time, and it was Dad's old slipper."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Max let Ben put the hat on him this time?",
+     "options": [
+      "He is happy and feels at home.",
+      "The hat is new.",
+      "He is asleep.",
+      "Mom tells him to."
+     ],
+     "answer": 0,
+     "explain": "Max 現在很快樂、很有安全感。"
+    },
+    {
+     "type": "main",
+     "prompt": "How has Max changed in one year?",
+     "options": [
+      "He went from sad and quiet to happy.",
+      "He got very small.",
+      "He learned to talk.",
+      "He moved to Mr. Ho's store."
+     ],
+     "answer": 0,
+     "explain": "從憂傷安靜的狗，變成快樂的家人。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "always": "總是；永遠",
+    "anymore": "不再",
+    "arm": "手臂",
+    "asks": "問",
+    "asleep": "睡著的",
+    "big": "大的",
+    "bite": "一口",
+    "box": "盒子",
+    "came": "來（過去式）",
+    "carrots": "紅蘿蔔（複數）",
+    "chicken": "雞肉",
+    "comes": "來",
+    "day": "天",
+    "different": "不一樣的",
+    "doesn't": "不（does not）",
+    "dog": "狗",
+    "dogs": "狗（複數）",
+    "door": "門",
+    "down": "向下",
+    "eats": "吃",
+    "every": "每一個",
+    "everyone": "每個人",
+    "family": "家庭（host family 寄宿家庭）",
+    "first": "第一",
+    "floor": "地板",
+    "friday": "星期五",
+    "gives": "給",
+    "hand": "手",
+    "happy": "開心的",
+    "hat": "帽子",
+    "head": "頭",
+    "home": "家",
+    "later": "之後",
+    "lets": "讓",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looks": "看；看起來",
+    "loves": "很愛",
+    "makes": "做",
+    "meat": "肉",
+    "mom": "媽媽",
+    "mr": "先生（稱呼）",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noodles": "麵（複數）",
+    "now": "現在",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "outside": "在…外面",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "photo": "照片",
+    "plays": "玩；下（棋）",
+    "pushes": "推；鑽",
+    "puts": "放",
+    "quiet": "安靜的",
+    "real": "真的",
+    "remember": "記得",
+    "remembers": "記得",
+    "runs": "跑",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "says": "說",
+    "shelter": "收容所",
+    "shoe": "鞋子",
+    "shoes": "鞋子",
+    "shouts": "大喊",
+    "sit": "坐",
+    "sits": "坐",
+    "slipper": "拖鞋",
+    "sofa": "沙發",
+    "special": "特別的",
+    "store": "商店",
+    "time": "時間；次",
+    "toy": "玩具",
+    "two": "二",
+    "waits": "等",
+    "wall": "牆",
+    "way": "方式（by the way 對了）",
+    "well": "好地；嗯",
+    "wrong": "錯的；不對勁",
+    "year": "年"
+   }
+  }
+ ]
+}

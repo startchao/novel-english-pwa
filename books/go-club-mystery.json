@@ -1,0 +1,1832 @@
+{
+ "id": "go-club-mystery",
+ "level": 2,
+ "title": "The Go Club Mystery",
+ "titleZh": "圍棋社的謎團",
+ "author": "原創分級故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 250–300 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#3b6e4f",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "學校圍棋社最寶貝的那組棋子，少了十顆黑子。國一生 Owen 決定當一次偵探。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Missing Stones",
+   "zhTitle": "不見的棋子",
+   "words": [
+    {
+     "en": "missing",
+     "pos": "adj.",
+     "ipa": "/ˈmɪsɪŋ/",
+     "zh": "不見的；失蹤的",
+     "exEn": "My key is missing.",
+     "exZh": "我的鑰匙不見了。"
+    },
+    {
+     "en": "special",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃəl/",
+     "zh": "特別的",
+     "exEn": "Today is a special day.",
+     "exZh": "今天是特別的日子。"
+    },
+    {
+     "en": "gift",
+     "pos": "n.",
+     "ipa": "/ɡɪft/",
+     "zh": "禮物",
+     "exEn": "This watch was a gift from my dad.",
+     "exZh": "這支錶是我爸送的禮物。"
+    },
+    {
+     "en": "count",
+     "pos": "v.",
+     "ipa": "/kaʊnt/",
+     "zh": "數；計算",
+     "exEn": "Let's count the books.",
+     "exZh": "我們來數一數書。"
+    },
+    {
+     "en": "empty",
+     "pos": "adj.",
+     "ipa": "/ˈempti/",
+     "zh": "空的",
+     "exEn": "The box is empty.",
+     "exZh": "箱子是空的。"
+    },
+    {
+     "en": "worried",
+     "pos": "adj.",
+     "ipa": "/ˈwɝːid/",
+     "zh": "擔心的",
+     "exEn": "Mom is worried about me.",
+     "exZh": "媽媽很擔心我。"
+    },
+    {
+     "en": "detective",
+     "pos": "n.",
+     "ipa": "/dɪˈtektɪv/",
+     "zh": "偵探",
+     "exEn": "I love detective stories.",
+     "exZh": "我愛看偵探故事。"
+    },
+    {
+     "en": "find out",
+     "pos": "phr.",
+     "ipa": "/faɪnd aʊt/",
+     "zh": "查出；發現",
+     "exEn": "I will find out the answer.",
+     "exZh": "我會查出答案。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Ten black stones are missing.",
+     "zh": "有十顆黑子不見了。"
+    },
+    {
+     "en": "This board is very special.",
+     "zh": "這個棋盤非常特別。"
+    },
+    {
+     "en": "I'm going to find out.",
+     "zh": "我要查個清楚。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Owen Lin is in the seventh grade, and he is the youngest member of the school Go club. The club meets every Wednesday in Room 204. There are eight members, five old boards, and one special board. The special board is made of dark wood, and its stones sit in two round bowls. It was a gift from Mr. Huang, the teacher who started the club thirty years ago.",
+     "zh": "林 Owen 讀七年級，是學校圍棋社年紀最小的社員。圍棋社每個星期三在 204 教室集合，有八個社員、五個舊棋盤，還有一個特別的棋盤。那個特別的棋盤是深色木頭做的，棋子放在兩個圓圓的棋罐裡。那是黃老師送的禮物，三十年前就是他創立了這個社團。"
+    },
+    {
+     "en": "Every week, the club president, Grace, opens the cupboard and takes out the special board first. But this Wednesday, she stops. \"Something is wrong,\" she says. \"The black bowl feels light.\" She pours the stones on the table, and everyone helps to count them. One hundred and seventy. There should be one hundred and eighty.",
+     "zh": "每個星期，社長 Grace 打開櫃子都會先拿出那個特別的棋盤。但這個星期三，她停了下來。「不對勁，」她說，「黑子的棋罐感覺好輕。」她把棋子倒在桌上，大家一起幫忙數。一百七十顆。應該要有一百八十顆才對。"
+    },
+    {
+     "en": "\"Ten black stones are missing,\" Grace says. The room goes quiet. \"Maybe they fell on the floor,\" says Ben, a ninth grader. They look under the tables and chairs. They look behind the cupboard. Nothing. The floor is clean and empty.",
+     "zh": "「有十顆黑子不見了，」Grace 說。教室安靜了下來。「也許掉到地上了，」九年級的 Ben 說。他們找了桌子底下、椅子底下，也找了櫃子後面。什麼都沒有。地板乾乾淨淨，空空的。"
+    },
+    {
+     "en": "Grace looks worried. \"Mr. Huang is coming to visit next month,\" she says. \"This board is very special to him. What do we tell him?\" Nobody answers. You cannot play a real game with ten stones missing. The board sits on the table, sad and quiet.",
+     "zh": "Grace 看起來很擔心。「黃老師下個月要來看我們，」她說，「這個棋盤對他來說非常特別。我們要怎麼跟他說？」沒有人回答。少了十顆棋子，根本沒辦法下一盤真正的棋。棋盤放在桌上，又難過又安靜。"
+    },
+    {
+     "en": "Owen thinks about his favorite books. In detective stories, the detective always looks for small clues. Nobody else wants to do it, so Owen raises his hand. \"I'm going to find out,\" he says. Ben laughs. \"Okay, Detective Lin.\" But Owen doesn't laugh. That night, he buys a small notebook at the corner store. On the first page, he writes: \"The Case of the Missing Stones.\"",
+     "zh": "Owen 想到他最喜歡的書。在偵探故事裡，偵探總是會去找小小的線索。沒有別人想做這件事，所以 Owen 舉起了手。「我要查個清楚，」他說。Ben 笑了。「好喔，林偵探。」但 Owen 沒有笑。那天晚上，他在街角的小店買了一本小筆記本。他在第一頁寫下：「失蹤棋子案」。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"missing\" mean?",
+     "options": [
+      "不見的",
+      "特別的",
+      "擔心的",
+      "空的"
+     ],
+     "answer": 0,
+     "explain": "missing = 不見的、失蹤的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "detective",
+      "direction",
+      "decision",
+      "delicious"
+     ],
+     "answer": 0,
+     "explain": "detective 是「偵探」。",
+     "speak": "detective"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Grace says, \"Ten black stones are ____.\"",
+     "options": [
+      "missing",
+      "special",
+      "worried",
+      "empty"
+     ],
+     "answer": 0,
+     "explain": "Ten black stones are missing.（有十顆黑子不見了。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who gave the special board to the club?",
+     "options": [
+      "Mr. Huang",
+      "Grace",
+      "Ben",
+      "Owen's dad"
+     ],
+     "answer": 0,
+     "explain": "It was a gift from Mr. Huang."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many black stones are in the bowl now?",
+     "options": [
+      "170",
+      "180",
+      "10",
+      "190"
+     ],
+     "answer": 0,
+     "explain": "他們數到 one hundred and seventy（170）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Grace worried?",
+     "options": [
+      "Mr. Huang is visiting, and the board is special to him.",
+      "She lost her notebook.",
+      "Owen is late.",
+      "The club has no members."
+     ],
+     "answer": 0,
+     "explain": "黃老師下個月要來，而棋盤對他很特別。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Owen decides to look for the missing stones.",
+      "Owen wins a Go game.",
+      "Mr. Huang visits the club.",
+      "Ben becomes the president."
+     ],
+     "answer": 0,
+     "explain": "棋子不見了，Owen 決定當偵探去查。"
+    }
+   ],
+   "gloss": {
+    "ago": "…以前",
+    "always": "總是；永遠",
+    "answers": "回答",
+    "behind": "在…後面",
+    "black": "黑色的",
+    "board": "棋盤",
+    "boards": "棋盤（複數）",
+    "books": "書",
+    "bowl": "碗；棋罐",
+    "bowls": "碗",
+    "buys": "買",
+    "cannot": "不能",
+    "case": "案件",
+    "chairs": "椅子",
+    "clean": "乾淨的",
+    "club": "社團",
+    "clues": "線索（複數）",
+    "coming": "來；快到了",
+    "corner": "角落",
+    "count": "數；拍子",
+    "cupboard": "櫃子",
+    "dark": "暗的；深色的",
+    "detective": "偵探",
+    "doesn't": "不（does not）",
+    "eight": "八",
+    "eighty": "八十",
+    "else": "其他",
+    "empty": "空的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "favorite": "最喜歡的",
+    "feels": "覺得",
+    "fell": "跌倒（過去式）",
+    "find": "找到",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "game": "比賽；一盤棋；遊戲",
+    "gift": "禮物",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "going": "去；進行",
+    "grade": "年級",
+    "grader": "年級生（seventh grader 七年級生）",
+    "hand": "手",
+    "helps": "幫忙",
+    "hundred": "百",
+    "i'm": "我是（I am）",
+    "laugh": "笑",
+    "laughs": "笑",
+    "light": "輕的",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "made": "做（過去式）",
+    "maybe": "也許",
+    "meets": "聚會；碰面",
+    "member": "成員；社員",
+    "members": "成員；社員",
+    "missing": "不見的",
+    "month": "月",
+    "mr": "先生（稱呼）",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "ninth": "第九的",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "nothing": "沒有東西",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opens": "打開",
+    "page": "頁",
+    "play": "玩；下（棋）",
+    "pours": "倒",
+    "president": "社長；總統",
+    "quiet": "安靜的",
+    "raises": "抬起；挑起",
+    "real": "真的",
+    "room": "房間",
+    "round": "圓的",
+    "sad": "難過的",
+    "says": "說",
+    "school": "學校",
+    "seventh": "第七",
+    "seventy": "七十",
+    "sit": "坐",
+    "sits": "坐",
+    "small": "小的",
+    "something": "某個東西",
+    "special": "特別的",
+    "started": "開始",
+    "stones": "棋子（複數）",
+    "stops": "停止",
+    "store": "商店",
+    "stories": "故事",
+    "table": "桌子",
+    "tables": "桌子",
+    "takes": "拿；花（時間）",
+    "teacher": "老師",
+    "tell": "說；告訴",
+    "ten": "十",
+    "thinks": "想",
+    "thirty": "三十",
+    "two": "二",
+    "visit": "探望",
+    "wants": "想要",
+    "wednesday": "星期三",
+    "week": "星期",
+    "wood": "木頭",
+    "worried": "擔心的",
+    "writes": "寫",
+    "wrong": "錯的；不對勁",
+    "years": "年；歲",
+    "youngest": "最年輕的"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Clues",
+   "zhTitle": "線索",
+   "words": [
+    {
+     "en": "clue",
+     "pos": "n.",
+     "ipa": "/kluː/",
+     "zh": "線索",
+     "exEn": "The police found a clue.",
+     "exZh": "警察找到一條線索。"
+    },
+    {
+     "en": "key",
+     "pos": "n.",
+     "ipa": "/kiː/",
+     "zh": "鑰匙",
+     "exEn": "I can't find my house key.",
+     "exZh": "我找不到家裡的鑰匙。"
+    },
+    {
+     "en": "lock",
+     "pos": "v.",
+     "ipa": "/lɑːk/",
+     "zh": "鎖上",
+     "exEn": "Please lock the door.",
+     "exZh": "請把門鎖上。"
+    },
+    {
+     "en": "window",
+     "pos": "n.",
+     "ipa": "/ˈwɪndoʊ/",
+     "zh": "窗戶",
+     "exEn": "Open the window, please.",
+     "exZh": "請打開窗戶。"
+    },
+    {
+     "en": "wrapper",
+     "pos": "n.",
+     "ipa": "/ˈræpɚ/",
+     "zh": "包裝紙",
+     "exEn": "Throw the candy wrapper away.",
+     "exZh": "把糖果紙丟掉。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice his new shoes?",
+     "exZh": "你有注意到他的新鞋嗎？"
+    },
+    {
+     "en": "ask",
+     "pos": "v.",
+     "ipa": "/æsk/",
+     "zh": "問",
+     "exEn": "Can I ask you a question?",
+     "exZh": "我可以問你一個問題嗎？"
+    },
+    {
+     "en": "question",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/",
+     "zh": "問題",
+     "exEn": "I have a question.",
+     "exZh": "我有一個問題。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Who has the key?",
+     "zh": "誰有鑰匙？"
+    },
+    {
+     "en": "He notices something small and green.",
+     "zh": "他注意到一個綠色的小東西。"
+    },
+    {
+     "en": "A good detective asks questions.",
+     "zh": "好偵探會問問題。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next day, Owen starts his work. A good detective asks questions, so his first question is simple: \"Who has the key?\" Room 204 is the art room on most days. Owen goes to see Ms. Wu, the art teacher. \"Only two people have a key,\" Ms. Wu says. \"Me, and Grace from the Go club. I always lock the door at five.\"",
+     "zh": "隔天，Owen 開始工作。好偵探會問問題，所以他的第一個問題很簡單：「誰有鑰匙？」204 教室平常大多是美術教室。Owen 去找美術老師吳老師。「只有兩個人有鑰匙，」吳老師說，「我，還有圍棋社的 Grace。我每天五點都會鎖門。」"
+    },
+    {
+     "en": "Owen writes this in his notebook. Then he walks around the room. The cupboard does not have a lock. Anyone in the art class can open it. He looks at the window. It is open a little, but Room 204 is on the second floor. \"Nobody climbs in from there,\" he thinks.",
+     "zh": "Owen 把這些寫進筆記本。接著他在教室裡繞了一圈。櫃子沒有鎖，美術課的任何人都打得開。他看了看窗戶，窗戶開了一點點，但 204 教室在二樓。「沒有人會從那裡爬進來，」他心想。"
+    },
+    {
+     "en": "Then, under the cupboard, he notices something small and green. It is a candy wrapper. Owen picks it up. It is a wrapper from a lime candy called \"Super Sour.\" He knows this candy. It is very sour, and it is very popular with one group of students: the chess club.",
+     "zh": "接著，在櫃子底下，他注意到一個綠色的小東西。是一張糖果包裝紙。Owen 把它撿起來，那是一種叫「超級酸」的萊姆糖的包裝紙。他知道這種糖，非常酸，而且在某一群學生中非常受歡迎：西洋棋社。"
+    },
+    {
+     "en": "The chess club meets in Room 204 too, every Monday. Owen remembers last month. Jay, the chess club president, said, \"Go is an old man's game. Chess is better.\" Owen's face gets hot. Maybe the chess club took the stones as a joke. Maybe they want the Go club to look bad.",
+     "zh": "西洋棋社也在 204 教室集合，每個星期一。Owen 想起上個月的事。西洋棋社社長 Jay 說過：「圍棋是老人家的遊戲，西洋棋比較好。」Owen 的臉發燙。也許西洋棋社把棋子拿走是在開玩笑，也許他們想讓圍棋社出糗。"
+    },
+    {
+     "en": "In his notebook, Owen writes: \"Clue 1: green wrapper. Suspect: the chess club.\" He draws a big circle around the words. He feels like a real detective now. Tomorrow is Monday. He is going to ask the chess club some questions. Hard questions.",
+     "zh": "Owen 在筆記本上寫：「線索一：綠色包裝紙。嫌疑人：西洋棋社。」他在這幾個字外面畫了一個大圈。他現在覺得自己像個真正的偵探了。明天是星期一，他要去問西洋棋社幾個問題。很難回答的問題。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"clue\" mean?",
+     "options": [
+      "線索",
+      "鑰匙",
+      "問題",
+      "窗戶"
+     ],
+     "answer": 0,
+     "explain": "clue = 線索。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "wrapper",
+      "rapper",
+      "rubber",
+      "river"
+     ],
+     "answer": 0,
+     "explain": "wrapper 是「包裝紙」。",
+     "speak": "wrapper"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Only two people have a ____,\" Ms. Wu says.",
+     "options": [
+      "key",
+      "clue",
+      "lock",
+      "window"
+     ],
+     "answer": 0,
+     "explain": "Only two people have a key."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Owen think nobody came in from the window?",
+     "options": [
+      "The room is on the second floor.",
+      "The window is locked.",
+      "The window is broken.",
+      "Ms. Wu sits there."
+     ],
+     "answer": 0,
+     "explain": "Room 204 is on the second floor."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Owen find the wrapper?",
+     "options": [
+      "Under the cupboard",
+      "On the window",
+      "In his bag",
+      "In the bowl"
+     ],
+     "answer": 0,
+     "explain": "under the cupboard, he notices something small and green."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Suspect: the chess club.\" What is a suspect?",
+     "options": [
+      "Someone who maybe did something wrong",
+      "A good friend",
+      "A kind of candy",
+      "A teacher"
+     ],
+     "answer": 0,
+     "explain": "suspect = 嫌疑人，可能做了壞事的人。"
+    },
+    {
+     "type": "main",
+     "prompt": "Why does Owen think about the chess club?",
+     "options": [
+      "The candy wrapper is popular with them.",
+      "They have the key.",
+      "Jay told him the answer.",
+      "Ms. Wu said so."
+     ],
+     "answer": 0,
+     "explain": "「超級酸」糖果很受西洋棋社歡迎，加上 Jay 說過圍棋的壞話。"
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "anyone": "任何人",
+    "around": "在…周圍；到處",
+    "art": "美術",
+    "ask": "問；要求",
+    "asks": "問",
+    "bad": "壞的；不好的",
+    "better": "更好的；比較",
+    "big": "大的",
+    "called": "叫做；名為",
+    "candy": "糖果",
+    "chess": "西洋棋",
+    "circle": "圓圈",
+    "class": "班級",
+    "climbs": "爬",
+    "club": "社團",
+    "clue": "線索",
+    "cupboard": "櫃子",
+    "day": "天",
+    "days": "天（複數）",
+    "detective": "偵探",
+    "door": "門",
+    "draws": "畫",
+    "every": "每一個",
+    "face": "臉",
+    "feels": "覺得",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "game": "比賽；一盤棋；遊戲",
+    "gets": "得到",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "going": "去；進行",
+    "good": "好的",
+    "green": "綠色的",
+    "group": "團體；一群",
+    "hard": "困難的；用力地",
+    "hot": "熱的",
+    "joke": "玩笑",
+    "knows": "知道",
+    "last": "最後的",
+    "like": "喜歡；像",
+    "lime": "萊姆",
+    "little": "一點；小的",
+    "lock": "鎖",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "man's": "男人的",
+    "maybe": "也許",
+    "meets": "聚會；碰面",
+    "monday": "星期一",
+    "month": "月",
+    "most": "大部分",
+    "ms": "女士（稱呼）",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "notices": "注意到",
+    "now": "現在",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "open": "打開",
+    "people": "人們",
+    "picks": "挑選",
+    "popular": "受歡迎的",
+    "president": "社長；總統",
+    "question": "題目；問題",
+    "questions": "問題（複數）",
+    "real": "真的",
+    "remembers": "記得",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "second": "第二；一秒",
+    "see": "看見",
+    "simple": "簡單的",
+    "small": "小的",
+    "some": "一些",
+    "something": "某個東西",
+    "sour": "酸的",
+    "starts": "開始",
+    "stones": "棋子（複數）",
+    "students": "學生們",
+    "super": "超級",
+    "suspect": "嫌疑人",
+    "teacher": "老師",
+    "thinks": "想",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "two": "二",
+    "walks": "走",
+    "want": "想要",
+    "window": "窗戶",
+    "words": "話；字",
+    "work": "工作；作品",
+    "wrapper": "包裝紙",
+    "writes": "寫"
+   }
+  },
+  {
+   "n": 3,
+   "title": "The Wrong Answer",
+   "zhTitle": "錯誤的答案",
+   "words": [
+    {
+     "en": "angry",
+     "pos": "adj.",
+     "ipa": "/ˈæŋɡri/",
+     "zh": "生氣的",
+     "exEn": "Don't be angry with me.",
+     "exZh": "不要生我的氣。"
+    },
+    {
+     "en": "joke",
+     "pos": "n.",
+     "ipa": "/dʒoʊk/",
+     "zh": "玩笑；笑話",
+     "exEn": "It was only a joke.",
+     "exZh": "那只是個玩笑。"
+    },
+    {
+     "en": "true",
+     "pos": "adj.",
+     "ipa": "/truː/",
+     "zh": "真的；正確的",
+     "exEn": "Is it true?",
+     "exZh": "那是真的嗎？"
+    },
+    {
+     "en": "prove",
+     "pos": "v.",
+     "ipa": "/pruːv/",
+     "zh": "證明",
+     "exEn": "Can you prove it?",
+     "exZh": "你能證明嗎？"
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "ipa": "/ʃer/",
+     "zh": "分享",
+     "exEn": "Let's share this pizza.",
+     "exZh": "我們分著吃這個披薩吧。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈberəst/",
+     "zh": "尷尬的",
+     "exEn": "I was so embarrassed.",
+     "exZh": "我好尷尬。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "You should apologize to her.",
+     "exZh": "你應該向她道歉。"
+    },
+    {
+     "en": "mean",
+     "pos": "v.",
+     "ipa": "/miːn/",
+     "zh": "意思是；打算",
+     "exEn": "What do you mean?",
+     "exZh": "你是什麼意思？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Did you take our stones?",
+     "zh": "你們拿走了我們的棋子嗎？"
+    },
+    {
+     "en": "That candy isn't only ours.",
+     "zh": "那種糖又不是只有我們在吃。"
+    },
+    {
+     "en": "A good detective doesn't guess.",
+     "zh": "好偵探不會亂猜。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday after school, Owen walks into Room 204. Six chess club members are playing at three tables. Jay is eating a green Super Sour candy. Owen walks to his table and puts the wrapper down. \"Did you take our stones?\" he asks loudly. Everyone stops playing.",
+     "zh": "星期一放學後，Owen 走進 204 教室。六個西洋棋社社員在三張桌子上下棋。Jay 正在吃一顆綠色的「超級酸」。Owen 走到他桌前，把包裝紙放下。「你們拿走了我們的棋子嗎？」他大聲問。所有人都停了下來。"
+    },
+    {
+     "en": "Jay looks at the wrapper, then at Owen. \"What do you mean? What stones?\" Owen tells him about the ten black stones. \"You said Go is an old man's game,\" Owen says. \"So maybe it was a joke.\" Jay's face turns red. Now he is angry. \"That was a joke, yes. But I didn't take anything!\"",
+     "zh": "Jay 看看包裝紙，再看看 Owen。「你是什麼意思？什麼棋子？」Owen 跟他說了十顆黑子的事。「你說過圍棋是老人家的遊戲，」Owen 說，「所以也許這是個玩笑。」Jay 的臉紅了，這下他生氣了。「那句話是開玩笑沒錯，但我什麼都沒拿！」"
+    },
+    {
+     "en": "A girl at the next table holds up a big bag. \"This is the Super Sour bag,\" she says. \"I bring it every week and share it with everyone. The art class eats them too. Ms. Wu loves them. That candy isn't only ours.\" Some of the chess players laugh. Owen's face feels very hot.",
+     "zh": "隔壁桌一個女生舉起一個大袋子。「這是那袋『超級酸』，」她說，「我每週都帶來分給大家吃。美術課的人也吃，吳老師超愛的。那種糖又不是只有我們在吃。」幾個下西洋棋的人笑了。Owen 覺得臉好燙。"
+    },
+    {
+     "en": "\"Can you prove it was us?\" Jay asks. Owen looks at his notebook. He has one wrapper and one old joke. That is all. It is not true that he has a real clue. He made a guess, and it was the wrong answer. He feels very embarrassed. \"No,\" he says quietly. \"I can't. I'm sorry. I want to apologize.\"",
+     "zh": "「你能證明是我們做的嗎？」Jay 問。Owen 看著筆記本。他只有一張包裝紙和一個老玩笑，就這樣。說他有真正的線索，根本不是真的。他是用猜的，而且猜錯了。他覺得非常尷尬。「不能，」他小聲說，「我不能。對不起，我想向你道歉。」"
+    },
+    {
+     "en": "Jay is quiet for a moment. Then he gives Owen a candy. \"Okay,\" he says. \"And I'm sorry about the old man joke. Good luck with your case.\" Owen walks home slowly. In his notebook, he crosses out \"Suspect: the chess club.\" Under it, he writes a new rule: \"A good detective doesn't guess. Find real clues.\"",
+     "zh": "Jay 安靜了一會兒，然後給了 Owen 一顆糖。「好吧，」他說，「我也為那個老人家的玩笑道歉。祝你辦案順利。」Owen 慢慢走回家。他在筆記本裡把「嫌疑人：西洋棋社」劃掉，在下面寫了一條新規則：「好偵探不會亂猜。要找真正的線索。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"apologize\" mean?",
+     "options": [
+      "道歉",
+      "證明",
+      "分享",
+      "生氣"
+     ],
+     "answer": 0,
+     "explain": "apologize = 道歉。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "embarrassed",
+      "embrace",
+      "embassy",
+      "entrance"
+     ],
+     "answer": 0,
+     "explain": "embarrassed 是「尷尬的」。",
+     "speak": "embarrassed"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"That candy isn't only ____,\" the girl says.",
+     "options": [
+      "ours",
+      "yours",
+      "mine",
+      "his"
+     ],
+     "answer": 0,
+     "explain": "That candy isn't only ours.（那種糖又不是只有我們在吃。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who else eats Super Sour candy?",
+     "options": [
+      "The art class and Ms. Wu",
+      "Only Jay",
+      "Only the Go club",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explain": "The art class eats them too. Ms. Wu loves them."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Jay give Owen at the end?",
+     "options": [
+      "A candy",
+      "A stone",
+      "A book",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "he gives Owen a candy."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Owen feel embarrassed?",
+     "options": [
+      "He blamed Jay without real proof.",
+      "He lost a chess game.",
+      "He forgot his notebook.",
+      "He ate too much candy."
+     ],
+     "answer": 0,
+     "explain": "他沒有證據就指控 Jay，結果猜錯了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What lesson does Owen learn?",
+     "options": [
+      "Don't guess. Look for real clues.",
+      "Chess is better than Go.",
+      "Candy is bad for you.",
+      "Never talk to the chess club."
+     ],
+     "answer": 0,
+     "explain": "他寫下新規則：好偵探不會亂猜，要找真正的線索。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "angry": "生氣的",
+    "answer": "答案；回答",
+    "anything": "任何事物",
+    "apologize": "道歉",
+    "art": "美術",
+    "asks": "問",
+    "bag": "書包；袋子",
+    "big": "大的",
+    "black": "黑色的",
+    "bring": "帶來",
+    "can't": "不能",
+    "candy": "糖果",
+    "case": "案件",
+    "chess": "西洋棋",
+    "class": "班級",
+    "club": "社團",
+    "clue": "線索",
+    "clues": "線索（複數）",
+    "crosses": "劃掉（cross out）",
+    "detective": "偵探",
+    "didn't": "沒有（did not）",
+    "doesn't": "不（does not）",
+    "down": "向下",
+    "eating": "吃",
+    "eats": "吃",
+    "embarrassed": "尷尬的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "face": "臉",
+    "feels": "覺得",
+    "find": "找到",
+    "game": "比賽；一盤棋；遊戲",
+    "girl": "女孩",
+    "gives": "給",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "green": "綠色的",
+    "guess": "猜測；猜",
+    "holds": "拿著",
+    "home": "家",
+    "hot": "熱的",
+    "i'm": "我是（I am）",
+    "isn't": "不是（is not）",
+    "joke": "玩笑",
+    "laugh": "笑",
+    "looks": "看；看起來",
+    "loudly": "大聲地",
+    "loves": "很愛",
+    "luck": "運氣",
+    "made": "做（過去式）",
+    "man": "男人",
+    "man's": "男人的",
+    "maybe": "也許",
+    "mean": "刻薄的；惡劣的",
+    "members": "成員；社員",
+    "moment": "一下子",
+    "monday": "星期一",
+    "ms": "女士（稱呼）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "notebook": "筆記本",
+    "now": "現在",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "ours": "我們的",
+    "players": "選手（複數）",
+    "playing": "玩；下（棋）",
+    "puts": "放",
+    "quiet": "安靜的",
+    "quietly": "小聲地",
+    "real": "真的",
+    "red": "紅色的",
+    "room": "房間",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "school": "學校",
+    "share": "分享",
+    "six": "六",
+    "slowly": "慢慢地",
+    "some": "一些",
+    "sorry": "抱歉",
+    "sour": "酸的",
+    "stones": "棋子（複數）",
+    "stops": "停止",
+    "super": "超級",
+    "suspect": "嫌疑人",
+    "table": "桌子",
+    "tables": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "tells": "說",
+    "ten": "十",
+    "three": "三",
+    "true": "真實的",
+    "turns": "輪流（take turns）；轉動",
+    "walks": "走",
+    "want": "想要",
+    "week": "星期",
+    "wrapper": "包裝紙",
+    "writes": "寫",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 4,
+   "title": "A Stone in the Library",
+   "zhTitle": "圖書館裡的棋子",
+   "words": [
+    {
+     "en": "library",
+     "pos": "n.",
+     "ipa": "/ˈlaɪbreri/",
+     "zh": "圖書館",
+     "exEn": "I borrow books from the library.",
+     "exZh": "我從圖書館借書。"
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "ipa": "/ˈbɑːroʊ/",
+     "zh": "借（入）",
+     "exEn": "Can I borrow your pen?",
+     "exZh": "我可以借你的筆嗎？"
+    },
+    {
+     "en": "shelf",
+     "pos": "n.",
+     "ipa": "/ʃelf/",
+     "zh": "架子；書架",
+     "exEn": "The book is on the top shelf.",
+     "exZh": "那本書在最上層的書架。"
+    },
+    {
+     "en": "corner",
+     "pos": "n.",
+     "ipa": "/ˈkɔːrnɚ/",
+     "zh": "角落",
+     "exEn": "He sits in the corner.",
+     "exZh": "他坐在角落。"
+    },
+    {
+     "en": "alone",
+     "pos": "adv.",
+     "ipa": "/əˈloʊn/",
+     "zh": "獨自",
+     "exEn": "She eats lunch alone.",
+     "exZh": "她一個人吃午餐。"
+    },
+    {
+     "en": "lucky",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/",
+     "zh": "幸運的",
+     "exEn": "You're so lucky!",
+     "exZh": "你好幸運！"
+    },
+    {
+     "en": "hard",
+     "pos": "adj.",
+     "ipa": "/hɑːrd/",
+     "zh": "困難的",
+     "exEn": "This question is hard.",
+     "exZh": "這題好難。"
+    },
+    {
+     "en": "pocket",
+     "pos": "n.",
+     "ipa": "/ˈpɑːkɪt/",
+     "zh": "口袋",
+     "exEn": "My phone is in my pocket.",
+     "exZh": "我的手機在口袋裡。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It's a black Go stone!",
+     "zh": "是一顆黑色的圍棋子！"
+    },
+    {
+     "en": "He always sits in that corner.",
+     "zh": "他總是坐在那個角落。"
+    },
+    {
+     "en": "He borrows the same Go books every week.",
+     "zh": "他每個星期都借同樣幾本圍棋書。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "For a week, Owen finds no new clues. Then, on Thursday, he goes to the library at lunch to return a book. As he walks past the last table, his shoe kicks something small. It makes a soft click on the floor. Owen looks down. It's a black Go stone! It looks exactly like the stones from the special board.",
+     "zh": "整整一個星期，Owen 都沒找到新線索。接著，星期四午休時，他去圖書館還書。他走過最後一張桌子時，鞋子踢到了一個小東西，在地上發出輕輕的「喀」一聲。Owen 低頭一看。是一顆黑色的圍棋子！看起來跟那個特別棋盤的棋子一模一樣。"
+    },
+    {
+     "en": "He picks it up and puts it in his pocket. His heart is beating fast. \"Lucky!\" he thinks. But then he remembers his new rule: don't guess. A stone in the library is a clue, but it is not an answer. Who sits at this table? He needs to ask questions, but this time he needs to ask nicely.",
+     "zh": "他把棋子撿起來放進口袋，心跳得好快。「好運！」他想。但接著他想起自己的新規則：不要亂猜。圖書館裡的一顆棋子是線索，但不是答案。誰坐在這張桌子？他需要問問題，但這次他要客氣地問。"
+    },
+    {
+     "en": "Owen goes to the front desk. The librarian, Mrs. Lee, smiles at him. \"Excuse me,\" Owen says. \"Who usually sits at the last table, in the corner?\" Mrs. Lee thinks for a moment. \"A quiet boy from the seventh grade. Daniel, I think. He comes here every day at lunch and sits alone. He always sits in that corner.\"",
+     "zh": "Owen 走到服務台。圖書館員李老師對他微笑。「不好意思，」Owen 說，「平常是誰坐在角落最後一張桌子？」李老師想了一下。「一個七年級的安靜男生，好像叫 Daniel。他每天午休都來，一個人坐。他總是坐在那個角落。」"
+    },
+    {
+     "en": "\"What does he read?\" Owen asks. Mrs. Lee looks at her computer. \"Go books, mostly. He borrows the same Go books every week. They are on that shelf, the books with Go problems. Some of those problems are very hard. I can't understand them at all!\" She laughs.",
+     "zh": "「他都看什麼書？」Owen 問。李老師看了看電腦。「大部分是圍棋書。他每個星期都借同樣幾本圍棋書，就在那個書架上，就是那些有圍棋題目的書。有些題目非常難，我完全看不懂！」她笑了。"
+    },
+    {
+     "en": "Owen walks to the shelf. He takes down one of the Go books. Inside, there is a small piece of paper with drawings of a Go board. Black and white circles. Someone is studying very hard. Owen holds the stone in his pocket. A seventh grader who loves Go, but who is not in the Go club. Why not? Owen wants to know. He decides to come back tomorrow.",
+     "zh": "Owen 走到書架前，拿下一本圍棋書。書裡夾著一張小紙條，上面畫著圍棋棋盤，黑色和白色的圓圈。有人非常用功地在研究。Owen 握著口袋裡的棋子。一個熱愛圍棋、卻沒有加入圍棋社的七年級生。為什麼呢？Owen 想知道。他決定明天再來。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"borrow\" mean?",
+     "options": [
+      "借（入）",
+      "還",
+      "買",
+      "賣"
+     ],
+     "answer": 0,
+     "explain": "borrow = 借（入），例如 borrow books（借書）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "library",
+      "literary",
+      "liberty",
+      "lovely"
+     ],
+     "answer": 0,
+     "explain": "library 是「圖書館」。",
+     "speak": "library"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mrs. Lee says, \"He always sits in that ____.\"",
+     "options": [
+      "corner",
+      "pocket",
+      "shelf",
+      "library"
+     ],
+     "answer": 0,
+     "explain": "He always sits in that corner."
+    },
+    {
+     "type": "reading",
+     "prompt": "How does Owen find the stone?",
+     "options": [
+      "His shoe kicks it in the library.",
+      "Mrs. Lee gives it to him.",
+      "He sees it in a book.",
+      "Daniel shows it to him."
+     ],
+     "answer": 0,
+     "explain": "his shoe kicks something small ... It's a black Go stone!"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Daniel borrow every week?",
+     "options": [
+      "Go books",
+      "Chess books",
+      "Comic books",
+      "Art books"
+     ],
+     "answer": 0,
+     "explain": "He borrows the same Go books every week."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why doesn't Owen think \"Daniel took them\" right away?",
+     "options": [
+      "He remembers his rule: don't guess.",
+      "He likes Daniel.",
+      "Mrs. Lee says Daniel is good.",
+      "He forgets about the stones."
+     ],
+     "answer": 0,
+     "explain": "他記得新規則：不要亂猜。"
+    },
+    {
+     "type": "order",
+     "prompt": "What happens last?",
+     "options": [
+      "Owen finds a paper with drawings in a book.",
+      "Owen kicks the stone.",
+      "Owen asks Mrs. Lee a question.",
+      "Owen puts the stone in his pocket."
+     ],
+     "answer": 0,
+     "explain": "順序：踢到棋子 → 放進口袋 → 問李老師 → 在書裡發現紙條。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "answer": "答案；回答",
+    "ask": "問；要求",
+    "asks": "問",
+    "back": "後面",
+    "beating": "跳動",
+    "black": "黑色的",
+    "board": "棋盤",
+    "book": "書",
+    "books": "書",
+    "borrows": "借（入）",
+    "boy": "男孩",
+    "can't": "不能",
+    "circles": "圓圈（複數）",
+    "click": "喀嚓聲",
+    "club": "社團",
+    "clue": "線索",
+    "clues": "線索（複數）",
+    "come": "來",
+    "comes": "來",
+    "computer": "電腦",
+    "corner": "角落",
+    "day": "天",
+    "decides": "決定",
+    "desk": "書桌",
+    "don't": "不（do not）",
+    "down": "向下",
+    "drawings": "圖畫",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "excuse": "原諒（Excuse me 不好意思）",
+    "fast": "快的；很快地",
+    "finds": "找到",
+    "floor": "地板",
+    "front": "前面",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "grade": "年級",
+    "grader": "年級生（seventh grader 七年級生）",
+    "guess": "猜測；猜",
+    "hard": "困難的；用力地",
+    "heart": "心",
+    "here": "這裡",
+    "holds": "拿著",
+    "inside": "在裡面",
+    "it's": "它是（it is）",
+    "kicks": "踢",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughs": "笑",
+    "librarian": "圖書館員",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "looks": "看；看起來",
+    "loves": "很愛",
+    "lunch": "午餐",
+    "makes": "做",
+    "moment": "一下子",
+    "mostly": "大部分",
+    "mrs": "太太；女士（Mrs.）",
+    "needs": "需要",
+    "new": "新的",
+    "nicely": "客氣地；好好地",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "past": "經過",
+    "picks": "挑選",
+    "piece": "一塊",
+    "problems": "題目；問題（複數）",
+    "puts": "放",
+    "questions": "問題（複數）",
+    "quiet": "安靜的",
+    "read": "讀",
+    "remembers": "記得",
+    "return": "歸還",
+    "rule": "規則",
+    "same": "一樣的",
+    "says": "說",
+    "seventh": "第七",
+    "shoe": "鞋子",
+    "sits": "坐",
+    "small": "小的",
+    "smiles": "微笑",
+    "soft": "輕柔的",
+    "some": "一些",
+    "someone": "某人",
+    "something": "某個東西",
+    "special": "特別的",
+    "stone": "石頭；（圍棋的）棋子",
+    "stones": "棋子（複數）",
+    "studying": "研究；讀書",
+    "table": "桌子",
+    "takes": "拿；花（時間）",
+    "think": "想；思考",
+    "thinks": "想",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "tomorrow": "明天",
+    "understand": "懂",
+    "usually": "通常",
+    "walks": "走",
+    "wants": "想要",
+    "week": "星期",
+    "white": "白色的"
+   }
+  },
+  {
+   "n": 5,
+   "title": "The Quiet Boy",
+   "zhTitle": "安靜的男孩",
+   "words": [
+    {
+     "en": "study",
+     "pos": "v.",
+     "ipa": "/ˈstʌdi/",
+     "zh": "研究；讀書",
+     "exEn": "I study English every night.",
+     "exZh": "我每天晚上念英文。"
+    },
+    {
+     "en": "afford",
+     "pos": "v.",
+     "ipa": "/əˈfɔːrd/",
+     "zh": "買得起；負擔得起",
+     "exEn": "We can't afford a new car.",
+     "exZh": "我們買不起新車。"
+    },
+    {
+     "en": "expensive",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/",
+     "zh": "昂貴的",
+     "exEn": "This phone is too expensive.",
+     "exZh": "這支手機太貴了。"
+    },
+    {
+     "en": "return",
+     "pos": "v.",
+     "ipa": "/rɪˈtɝːn/",
+     "zh": "歸還；回來",
+     "exEn": "Please return the book by Friday.",
+     "exZh": "請在星期五前還書。"
+    },
+    {
+     "en": "wrong",
+     "pos": "adj.",
+     "ipa": "/rɔːŋ/",
+     "zh": "錯的",
+     "exEn": "Taking things is wrong.",
+     "exZh": "拿別人的東西是不對的。"
+    },
+    {
+     "en": "promise",
+     "pos": "v./n.",
+     "ipa": "/ˈprɑːmɪs/",
+     "zh": "答應；承諾",
+     "exEn": "I promise I'll help you.",
+     "exZh": "我答應會幫你。"
+    },
+    {
+     "en": "join",
+     "pos": "v.",
+     "ipa": "/dʒɔɪn/",
+     "zh": "加入",
+     "exEn": "Do you want to join our team?",
+     "exZh": "你想加入我們的隊嗎？"
+    },
+    {
+     "en": "thief",
+     "pos": "n.",
+     "ipa": "/θiːf/",
+     "zh": "小偷",
+     "exEn": "The police caught the thief.",
+     "exZh": "警察抓到了小偷。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I only wanted to study at home.",
+     "zh": "我只是想在家研究。"
+    },
+    {
+     "en": "A Go set is expensive.",
+     "zh": "一套圍棋很貴。"
+    },
+    {
+     "en": "Why don't you join the club?",
+     "zh": "你為什麼不加入社團？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next day, Owen goes to the library at lunch. Daniel is there, in the corner, with a Go book and a small paper board on the table. On the paper board, there are some real black stones. Owen counts them. Nine. He sits down across from Daniel and puts the tenth stone on the table. Daniel looks up. His face turns white.",
+     "zh": "隔天午休，Owen 去了圖書館。Daniel 就在那裡，坐在角落，桌上放著一本圍棋書和一個紙做的小棋盤。紙棋盤上有幾顆真的黑子。Owen 數了數，九顆。他在 Daniel 對面坐下，把第十顆棋子放到桌上。Daniel 抬起頭，臉色變得慘白。"
+    },
+    {
+     "en": "\"I'm not angry,\" Owen says quickly. \"I just want to understand.\" For a long time, Daniel doesn't say anything. Then he speaks very softly. \"I didn't steal them. I mean, I did take them, but I was going to return them. I only wanted to study at home. Some of these problems need ten black stones.\"",
+     "zh": "「我沒有生氣，」Owen 趕緊說，「我只是想弄清楚。」Daniel 很久都沒說話。然後他很小聲地開口。「我不是要偷。我是說，我確實拿了，但我本來打算還回去的。我只是想在家研究。這些題目有些需要十顆黑子。」"
+    },
+    {
+     "en": "\"Why don't you use your own stones?\" Owen asks. Daniel looks at the table. \"I don't have any. My family just moved here. My dad lost his job last year. A Go set is expensive, and I can't ask my parents for one right now. I know it was wrong. I'm really sorry.\"",
+     "zh": "「你為什麼不用自己的棋子？」Owen 問。Daniel 盯著桌子。「我沒有。我們家剛搬來這裡，我爸去年失業了。一套圍棋很貴，我現在沒辦法跟爸媽開口要。我知道那樣不對，真的很對不起。」"
+    },
+    {
+     "en": "Owen thinks about this. Daniel is not a bad guy. He just loves Go and can't afford a set. \"Why don't you join the club?\" Owen asks. \"We have boards and stones there. You can play every Wednesday.\" Daniel shakes his head. \"I don't know anyone. And now everyone thinks there is a thief. They will hate me.\"",
+     "zh": "Owen 想了想。Daniel 不是壞人，他只是熱愛圍棋，又買不起一套棋。「你為什麼不加入社團？」Owen 問，「我們那裡有棋盤和棋子，你每個星期三都可以下棋。」Daniel 搖搖頭。「我誰都不認識。而且現在大家都以為有小偷，他們會討厭我的。」"
+    },
+    {
+     "en": "\"Not if you tell them the truth,\" Owen says. \"I'll go with you. I promise.\" Daniel puts the nine stones in Owen's hand. Then he looks at the tenth stone. \"Can I ask you something?\" he says. \"That problem in the book, number 52. I can't solve it. Do you know the answer?\" Owen looks at the problem. He doesn't know it either. They both start to laugh, quietly, because they are in a library.",
+     "zh": "「如果你跟他們說實話就不會，」Owen 說，「我陪你去，我答應你。」Daniel 把九顆棋子放進 Owen 手裡，然後看著第十顆。「我可以問你一件事嗎？」他說，「書裡那題，第 52 題，我解不出來。你知道答案嗎？」Owen 看了看那題，他也不會。兩人都笑了出來，笑得很小聲，因為他們在圖書館裡。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"expensive\" mean?",
+     "options": [
+      "昂貴的",
+      "便宜的",
+      "困難的",
+      "特別的"
+     ],
+     "answer": 0,
+     "explain": "expensive = 昂貴的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "afford",
+      "effort",
+      "affair",
+      "award"
+     ],
+     "answer": 0,
+     "explain": "afford 是「買得起」。",
+     "speak": "afford"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Daniel says, \"I only wanted to ____ at home.\"",
+     "options": [
+      "study",
+      "sleep",
+      "eat",
+      "play"
+     ],
+     "answer": 0,
+     "explain": "I only wanted to study at home."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Daniel take the stones?",
+     "options": [
+      "To study Go problems at home",
+      "To play a joke",
+      "To sell them",
+      "To give them to Jay"
+     ],
+     "answer": 0,
+     "explain": "他說 I only wanted to study at home."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why doesn't Daniel have his own Go set?",
+     "options": [
+      "It is expensive, and his dad lost his job.",
+      "He doesn't like Go.",
+      "His set is broken.",
+      "His brother took it."
+     ],
+     "answer": 0,
+     "explain": "A Go set is expensive... My dad lost his job last year."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Daniel's face turn white when he sees the tenth stone?",
+     "options": [
+      "He knows Owen found out what he did.",
+      "He is sick.",
+      "He is cold.",
+      "He doesn't like Owen."
+     ],
+     "answer": 0,
+     "explain": "他知道 Owen 發現棋子是他拿的，所以很害怕。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does Owen want Daniel to do?",
+     "options": [
+      "Tell the club the truth and join it",
+      "Buy a new Go set",
+      "Stop playing Go",
+      "Leave the school"
+     ],
+     "answer": 0,
+     "explain": "Owen 說會陪他去說實話，並邀他加入社團。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "angry": "生氣的",
+    "answer": "答案；回答",
+    "any": "任何",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "ask": "問；要求",
+    "asks": "問",
+    "bad": "壞的；不好的",
+    "because": "因為",
+    "black": "黑色的",
+    "board": "棋盤",
+    "boards": "棋盤（複數）",
+    "book": "書",
+    "both": "兩個都",
+    "can't": "不能",
+    "club": "社團",
+    "corner": "角落",
+    "counts": "拍子",
+    "dad": "爸爸",
+    "day": "天",
+    "didn't": "沒有（did not）",
+    "doesn't": "不（does not）",
+    "don't": "不（do not）",
+    "down": "向下",
+    "either": "也（不）",
+    "every": "每一個",
+    "everyone": "每個人",
+    "expensive": "昂貴的",
+    "face": "臉",
+    "family": "家庭（host family 寄宿家庭）",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "going": "去；進行",
+    "guy": "傢伙；人",
+    "hand": "手",
+    "hate": "討厭",
+    "head": "頭",
+    "here": "這裡",
+    "home": "家",
+    "i'll": "我會（I will）",
+    "i'm": "我是（I am）",
+    "job": "工作",
+    "join": "參加",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laugh": "笑",
+    "library": "圖書館",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lost": "輸了（lose 的過去式）",
+    "loves": "很愛",
+    "lunch": "午餐",
+    "mean": "刻薄的；惡劣的",
+    "moved": "移動了",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "nine": "九",
+    "now": "現在",
+    "number": "號碼",
+    "one": "一；一個",
+    "own": "自己的",
+    "paper": "紙；考卷",
+    "parents": "父母",
+    "play": "玩；下（棋）",
+    "problem": "問題",
+    "problems": "題目；問題（複數）",
+    "promise": "答應",
+    "puts": "放",
+    "quickly": "很快地",
+    "quietly": "小聲地",
+    "real": "真的",
+    "really": "真的",
+    "return": "歸還",
+    "right": "右邊；對的",
+    "say": "說",
+    "says": "說",
+    "set": "擺好（set up 擺好）",
+    "shakes": "搖",
+    "sits": "坐",
+    "small": "小的",
+    "softly": "輕聲地",
+    "solve": "解決；解開",
+    "some": "一些",
+    "something": "某個東西",
+    "sorry": "抱歉",
+    "speaks": "說話",
+    "start": "開始",
+    "steal": "偷",
+    "stone": "石頭；（圍棋的）棋子",
+    "stones": "棋子（複數）",
+    "study": "讀書；學習",
+    "table": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "tell": "說；告訴",
+    "ten": "十",
+    "tenth": "第十的",
+    "thief": "小偷",
+    "thinks": "想",
+    "time": "時間；次",
+    "truth": "真相；事實",
+    "turns": "輪流（take turns）；轉動",
+    "understand": "懂",
+    "use": "使用",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "wednesday": "星期三",
+    "white": "白色的",
+    "wrong": "錯的；不對勁",
+    "year": "年"
+   }
+  },
+  {
+   "n": 6,
+   "title": "Mr. Huang's Visit",
+   "zhTitle": "黃老師來訪",
+   "words": [
+    {
+     "en": "truth",
+     "pos": "n.",
+     "ipa": "/truːθ/",
+     "zh": "實話；真相",
+     "exEn": "Please tell me the truth.",
+     "exZh": "請跟我說實話。"
+    },
+    {
+     "en": "brave",
+     "pos": "adj.",
+     "ipa": "/breɪv/",
+     "zh": "勇敢的",
+     "exEn": "That was very brave of you.",
+     "exZh": "你那樣做很勇敢。"
+    },
+    {
+     "en": "forgive",
+     "pos": "v.",
+     "ipa": "/fɚˈɡɪv/",
+     "zh": "原諒",
+     "exEn": "Please forgive me.",
+     "exZh": "請原諒我。",
+     "forms": "forgave, forgiven"
+    },
+    {
+     "en": "visit",
+     "pos": "n./v.",
+     "ipa": "/ˈvɪzɪt/",
+     "zh": "拜訪",
+     "exEn": "Grandma will visit us on Sunday.",
+     "exZh": "奶奶星期天會來看我們。"
+    },
+    {
+     "en": "old",
+     "pos": "adj.",
+     "ipa": "/oʊld/",
+     "zh": "舊的；老的",
+     "exEn": "This is my old bike.",
+     "exZh": "這是我的舊腳踏車。"
+    },
+    {
+     "en": "lesson",
+     "pos": "n.",
+     "ipa": "/ˈlesən/",
+     "zh": "教訓；課",
+     "exEn": "I learned an important lesson.",
+     "exZh": "我學到一個重要的教訓。"
+    },
+    {
+     "en": "solve",
+     "pos": "v.",
+     "ipa": "/sɑːlv/",
+     "zh": "解決；解開",
+     "exEn": "Can you solve this problem?",
+     "exZh": "你解得開這題嗎？"
+    },
+    {
+     "en": "welcome",
+     "pos": "v.",
+     "ipa": "/ˈwelkəm/",
+     "zh": "歡迎",
+     "exEn": "Welcome to our club!",
+     "exZh": "歡迎加入我們社團！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Daniel tells the club the truth.",
+     "zh": "Daniel 跟社團說了實話。"
+    },
+    {
+     "en": "That was a brave thing to do.",
+     "zh": "那是一件很勇敢的事。"
+    },
+    {
+     "en": "Welcome to the Go club.",
+     "zh": "歡迎加入圍棋社。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Wednesday, Owen and Daniel walk into Room 204 together. Daniel's hands are shaking. Owen gives Grace the ten black stones. Then Daniel tells the club the truth: the stones, the Go problems, and his family. When he finishes, the room is very quiet. Ben looks at Grace. Grace looks at the stones in her hand.",
+     "zh": "星期三，Owen 和 Daniel 一起走進 204 教室。Daniel 的手在發抖。Owen 把十顆黑子交給 Grace。接著 Daniel 跟社團說了實話：棋子的事、圍棋題目的事，還有他家裡的事。他說完時，教室裡非常安靜。Ben 看著 Grace，Grace 看著手裡的棋子。"
+    },
+    {
+     "en": "\"That was a brave thing to do,\" Grace finally says. \"Telling the truth is hard. We forgive you.\" Ben nods. \"But next time, just ask,\" he says. \"We would lend you a board.\" Then Ben opens the cupboard. He takes out one of the old boards and a box of old stones. \"These are extra,\" he says. \"Take them home. Study all you want.\"",
+     "zh": "「那是一件很勇敢的事，」Grace 終於開口，「說實話很難，我們原諒你。」Ben 點點頭。「不過下次直接問就好，」他說，「我們會借你棋盤的。」接著 Ben 打開櫃子，拿出一個舊棋盤和一盒舊棋子。「這些是多出來的，」他說，「帶回家吧，愛研究多久就研究多久。」"
+    },
+    {
+     "en": "Two weeks later, Mr. Huang comes to visit. He is eighty years old, with white hair and a kind smile. He sits at the special board and looks at the new members. \"Who wants to play an old man?\" he asks. Daniel raises his hand first. Everyone is surprised.",
+     "zh": "兩個星期後，黃老師來訪。他八十歲了，滿頭白髮，笑容很和藹。他坐到那個特別的棋盤前，看著新社員們。「誰想跟老人家下一盤？」他問。第一個舉手的是 Daniel，大家都很驚訝。"
+    },
+    {
+     "en": "The game is long. Mr. Huang wins, of course, but he looks at the board for a long time. \"You study hard,\" he says to Daniel. \"I can see it in your moves.\" Then Owen tells him the story of the missing stones. Mr. Huang laughs and laughs. \"Thirty years ago, I lost twenty stones from this board,\" he says. \"My cat ate them. Well, she played with them. We found them under the sofa.\"",
+     "zh": "這盤棋下了很久。黃老師當然贏了，但他盯著棋盤看了很久。「你很用功，」他對 Daniel 說，「從你的棋步就看得出來。」接著 Owen 跟他說了棋子失蹤的故事。黃老師笑個不停。「三十年前，我在這個棋盤上弄丟了二十顆棋子，」他說，「被我的貓吃掉了。呃，是被牠拿去玩了。我們後來在沙發底下找到。」"
+    },
+    {
+     "en": "Before he leaves, Mr. Huang gives Daniel a book of old Go problems. \"Problem 52 is in there too,\" he says with a smile. \"Try to solve it.\" That night, Owen opens his detective notebook and writes the last line: \"Case closed. Lesson: People are more important than stones.\" Then, under it, he adds, \"Welcome to the Go club, Daniel.\"",
+     "zh": "離開前，黃老師送給 Daniel 一本古老的圍棋題目書。「第 52 題也在裡面喔，」他笑著說，「試著解解看。」那天晚上，Owen 打開他的偵探筆記本，寫下最後一行：「結案。教訓：人比棋子重要。」接著在下面加了一句：「歡迎加入圍棋社，Daniel。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"forgive\" mean?",
+     "options": [
+      "原諒",
+      "忘記",
+      "歡迎",
+      "拜訪"
+     ],
+     "answer": 0,
+     "explain": "forgive = 原諒。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "truth",
+      "tooth",
+      "true",
+      "trust"
+     ],
+     "answer": 0,
+     "explain": "truth 是「實話、真相」。",
+     "speak": "truth"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Grace says, \"That was a ____ thing to do.\"",
+     "options": [
+      "brave",
+      "bad",
+      "quiet",
+      "wrong"
+     ],
+     "answer": 0,
+     "explain": "That was a brave thing to do."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ben give Daniel?",
+     "options": [
+      "An old board and old stones",
+      "The special board",
+      "Ten candies",
+      "A new phone"
+     ],
+     "answer": 0,
+     "explain": "He takes out one of the old boards and a box of old stones."
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened to Mr. Huang's stones thirty years ago?",
+     "options": [
+      "His cat played with them.",
+      "Someone stole them.",
+      "He sold them.",
+      "They fell out of a window."
+     ],
+     "answer": 0,
+     "explain": "My cat ate them. Well, she played with them."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Mr. Huang tell the cat story?",
+     "options": [
+      "To show that losing stones is not a big deal",
+      "To make Daniel feel bad",
+      "To talk about his cat food",
+      "To ask for money"
+     ],
+     "answer": 0,
+     "explain": "他用自己的經驗讓大家知道，弄丟棋子沒什麼大不了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is Owen's lesson from the case?",
+     "options": [
+      "People are more important than stones.",
+      "Never trust anyone.",
+      "Go is better than chess.",
+      "Detectives always win."
+     ],
+     "answer": 0,
+     "explain": "他寫下：People are more important than stones."
+    }
+   ],
+   "gloss": {
+    "adds": "加上；補充",
+    "ago": "…以前",
+    "all": "全部",
+    "ask": "問；要求",
+    "asks": "問",
+    "ate": "吃（eat 的過去式）",
+    "before": "在…之前",
+    "black": "黑色的",
+    "board": "棋盤",
+    "boards": "棋盤（複數）",
+    "book": "書",
+    "box": "盒子",
+    "brave": "勇敢的",
+    "case": "案件",
+    "cat": "貓",
+    "closed": "閉上；關上",
+    "club": "社團",
+    "comes": "來",
+    "course": "（of course 當然）",
+    "cupboard": "櫃子",
+    "detective": "偵探",
+    "eighty": "八十",
+    "everyone": "每個人",
+    "extra": "額外的",
+    "family": "家庭（host family 寄宿家庭）",
+    "finally": "最後",
+    "finishes": "完成",
+    "first": "第一",
+    "forgive": "原諒",
+    "found": "找到（過去式）",
+    "game": "比賽；一盤棋；遊戲",
+    "gives": "給",
+    "go": "去；圍棋（Go）",
+    "hair": "頭髮",
+    "hand": "手",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "home": "家",
+    "important": "重要的",
+    "kind": "善良的；親切的",
+    "last": "最後的",
+    "later": "之後",
+    "laughs": "笑",
+    "leaves": "離開",
+    "lend": "借（出）",
+    "line": "一排；一條線",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lost": "輸了（lose 的過去式）",
+    "man": "男人",
+    "members": "成員；社員",
+    "missing": "不見的",
+    "more": "更多",
+    "moves": "移動",
+    "mr": "先生（稱呼）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nods": "點頭",
+    "notebook": "筆記本",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opens": "打開",
+    "people": "人們",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "problem": "問題",
+    "problems": "題目；問題（複數）",
+    "quiet": "安靜的",
+    "raises": "抬起；挑起",
+    "room": "房間",
+    "says": "說",
+    "see": "看見",
+    "shaking": "發抖",
+    "sits": "坐",
+    "smile": "微笑",
+    "sofa": "沙發",
+    "solve": "解決；解開",
+    "special": "特別的",
+    "stones": "棋子（複數）",
+    "story": "故事",
+    "study": "讀書；學習",
+    "surprised": "驚訝的",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "takes": "拿；花（時間）",
+    "telling": "說",
+    "tells": "說",
+    "ten": "十",
+    "thing": "事情；東西",
+    "thirty": "三十",
+    "time": "時間；次",
+    "together": "一起",
+    "truth": "真相；事實",
+    "try": "試",
+    "twenty": "二十",
+    "two": "二",
+    "visit": "探望",
+    "walk": "走路",
+    "want": "想要",
+    "wants": "想要",
+    "wednesday": "星期三",
+    "weeks": "星期（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "well": "好地；嗯",
+    "white": "白色的",
+    "wins": "贏",
+    "writes": "寫",
+    "years": "年；歲"
+   }
+  }
+ ]
+}
