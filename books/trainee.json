@@ -1,0 +1,2634 @@
+{
+ "id": "trainee",
+ "level": 4,
+ "title": "Trainee",
+ "titleZh": "練習生",
+ "author": "原創分級故事",
+ "levelNote": "L4・高一・英檢中級・每課約 450–520 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#d6336c",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "住在加州的台裔高一生 Ellie 偷偷把跳舞影片投給首爾的經紀公司，結果收到了夏季練習生計畫的邀請。夢想比她想像的更累、也更真實。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Email",
+   "zhTitle": "那封信",
+   "words": [
+    {
+     "en": "audition",
+     "pos": "n./v.",
+     "ipa": "/ɔːˈdɪʃən/",
+     "zh": "試鏡；甄選",
+     "exEn": "She went to an audition in Seoul.",
+     "exZh": "她去首爾參加試鏡。"
+    },
+    {
+     "en": "agency",
+     "pos": "n.",
+     "ipa": "/ˈeɪdʒənsi/",
+     "zh": "經紀公司；代理機構",
+     "exEn": "The agency has many famous singers.",
+     "exZh": "這家經紀公司旗下有很多知名歌手。"
+    },
+    {
+     "en": "trainee",
+     "pos": "n.",
+     "ipa": "/treɪˈniː/",
+     "zh": "練習生；受訓者",
+     "exEn": "Trainees practice twelve hours a day.",
+     "exZh": "練習生一天練十二個小時。"
+    },
+    {
+     "en": "secretly",
+     "pos": "adv.",
+     "ipa": "/ˈsiːkrətli/",
+     "zh": "偷偷地",
+     "exEn": "He secretly bought her a gift.",
+     "exZh": "他偷偷買了禮物給她。"
+    },
+    {
+     "en": "submit",
+     "pos": "v.",
+     "ipa": "/səbˈmɪt/",
+     "zh": "提交；投件",
+     "exEn": "Submit your homework by Friday.",
+     "exZh": "星期五前交作業。",
+     "forms": "submitted"
+    },
+    {
+     "en": "respond",
+     "pos": "v.",
+     "ipa": "/rɪˈspɑːnd/",
+     "zh": "回覆；回應",
+     "exEn": "Please respond within a week.",
+     "exZh": "請在一週內回覆。"
+    },
+    {
+     "en": "permission",
+     "pos": "n.",
+     "ipa": "/pɚˈmɪʃən/",
+     "zh": "許可",
+     "exEn": "You need your parents' permission.",
+     "exZh": "你需要家長同意。"
+    },
+    {
+     "en": "realistic",
+     "pos": "adj.",
+     "ipa": "/ˌriːəˈlɪstɪk/",
+     "zh": "實際的；務實的",
+     "exEn": "Let's be realistic.",
+     "exZh": "我們務實一點。"
+    },
+    {
+     "en": "opportunity",
+     "pos": "n.",
+     "ipa": "/ˌɑːpɚˈtuːnəti/",
+     "zh": "機會",
+     "exEn": "This is a great opportunity.",
+     "exZh": "這是一個很棒的機會。"
+    },
+    {
+     "en": "compromise",
+     "pos": "n.",
+     "ipa": "/ˈkɑːmprəmaɪz/",
+     "zh": "妥協；折衷",
+     "exEn": "We reached a compromise.",
+     "exZh": "我們達成了折衷方案。"
+    },
+    {
+     "en": "passion",
+     "pos": "n.",
+     "ipa": "/ˈpæʃən/",
+     "zh": "熱情；熱愛",
+     "exEn": "Dance is her passion.",
+     "exZh": "跳舞是她的熱愛。"
+    },
+    {
+     "en": "regret",
+     "pos": "v.",
+     "ipa": "/rɪˈɡret/",
+     "zh": "後悔",
+     "exEn": "You won't regret it.",
+     "exZh": "你不會後悔的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Nobody knew that she had applied.",
+     "zh": "沒有人知道她報名了。"
+    },
+    {
+     "en": "If I don't try, I'll regret it for the rest of my life.",
+     "zh": "如果我不試，我會後悔一輩子。"
+    },
+    {
+     "en": "They finally reached a compromise.",
+     "zh": "他們終於達成了折衷方案。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ellie Lin had read the email eleven times, and she still wasn't sure it was real. It had arrived at 2:14 a.m., while she was supposed to be asleep, from an address she had been checking every day for two months: Starlight Entertainment, Seoul. \"Dear Ms. Lin,\" it began. \"Thank you for your online audition. We are pleased to invite you to our eight-week Summer Trainee Program.\" She covered her mouth so that she wouldn't wake up her little brother.",
+     "zh": "林 Ellie 已經把那封信讀了十一遍，還是不太確定它是真的。信是凌晨兩點十四分寄到的，那時她本來應該在睡覺。寄件地址是她兩個月來每天都在查的：首爾的星光娛樂。「親愛的林小姐，」信的開頭寫著，「感謝您參加線上試鏡。我們很高興邀請您參加為期八週的夏季練習生計畫。」她摀住嘴巴，免得吵醒弟弟。"
+    },
+    {
+     "en": "Nobody knew that she had applied. In March, after watching her favorite group's world tour video for the hundredth time, she had secretly recorded herself dancing in the garage. She had practiced the routine for three weeks, until her knees hurt and her phone was full of failed videos. Then, one night, without telling anyone, she had submitted the best one to the agency's website. When nobody responded for weeks, she had almost forgotten about it.",
+     "zh": "沒有人知道她報名了。三月時，她第一百次看完最喜歡的團體的世界巡演影片後，偷偷在車庫錄了自己跳舞的影片。她把那支舞練了三個星期，練到膝蓋發疼、手機裡塞滿失敗的影片。然後某天晚上，她沒告訴任何人，就把最好的那支投到經紀公司的網站上。好幾個星期都沒人回覆，她幾乎都忘了這件事。"
+    },
+    {
+     "en": "Ellie was sixteen and lived in Irvine, California, where her parents had moved from Taipei before she was born. Her life was mostly school, homework, and the dance club, which met twice a week in the gym. Dance was her passion, but she had never thought of it as a real future. Her parents certainly hadn't. Her mom was an accountant, and her dad was an engineer, and in their house the word \"realistic\" was used a lot.",
+     "zh": "Ellie 十六歲，住在加州爾灣。她出生前，父母就從台北搬到了那裡。她的生活大多是上學、寫功課，還有每週在體育館練兩次的熱舞社。跳舞是她的熱愛，但她從沒把它當成真正的未來，她爸媽當然更沒有。她媽媽是會計師，爸爸是工程師，在她家，「務實」這個詞很常被用到。"
+    },
+    {
+     "en": "At breakfast, she put her phone on the table and waited. Her dad read the email slowly, then passed it to her mom without a word. \"Eight weeks in Seoul?\" her mom said. \"Alone? You're sixteen.\" \"They have dorms and teachers,\" Ellie said quickly. \"And it's only for the summer. I would be back before school starts.\" Her dad put down his coffee. \"Why didn't you ask for our permission first?\" It was a fair question, and Ellie didn't have a good answer.",
+     "zh": "早餐時，她把手機放在桌上等著。爸爸慢慢讀完那封信，一句話也沒說就遞給媽媽。「在首爾待八個星期？」媽媽說，「一個人？你才十六歲。」「他們有宿舍，也有老師，」Ellie 趕緊說，「而且只有暑假，開學前我就回來了。」爸爸放下咖啡。「為什麼你沒有先問過我們？」這是個合理的問題，Ellie 答不出好的理由。"
+    },
+    {
+     "en": "\"Because I knew you would say no,\" she said finally. \"And I needed to know if I was good enough. Now I know they think I might be.\" She took a breath. \"If I don't try, I'll regret it for the rest of my life. It's an opportunity that most people never get.\" Her parents looked at each other in the way that meant they would talk about it later, in Mandarin, after she went to bed.",
+     "zh": "「因為我知道你們會說不行，」她終於說，「而且我需要知道自己夠不夠好。現在我知道，他們覺得我可能夠。」她深吸一口氣。「如果我不試，我會後悔一輩子。這是大部分人一輩子都碰不到的機會。」爸媽對看了一眼，那個眼神代表他們晚上等她睡了，會用中文再討論。"
+    },
+    {
+     "en": "It took three days, two long family meetings, and one video call with her aunt in Seoul, but they finally reached a compromise. Ellie could go, but her aunt would visit her every weekend, she would call home every night, and she would keep up with her summer reading for school. \"And if you are unhappy,\" her mom said, \"you come home. No discussion.\" Ellie hugged her so hard that her mom laughed. She had no idea yet how often she would think about that promise.",
+     "zh": "花了三天、兩場漫長的家庭會議，再加上一通和住在首爾的阿姨的視訊電話，他們終於達成了折衷方案。Ellie 可以去，但阿姨每個週末都要去看她，她每天晚上都要打電話回家，還要跟上學校的暑期閱讀進度。「而且如果你不開心，」媽媽說，「就回家，不准討論。」Ellie 用力抱住媽媽，媽媽都笑了。她當時還不知道，自己之後會多常想起這個約定。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"compromise\" mean?",
+     "options": [
+      "妥協；折衷",
+      "許可",
+      "機會",
+      "熱情"
+     ],
+     "answer": 0,
+     "explain": "compromise = 妥協、折衷。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "opportunity",
+      "opportunist",
+      "operation",
+      "popularity"
+     ],
+     "answer": 0,
+     "explain": "opportunity 是「機會」。",
+     "speak": "opportunity"
+    },
+    {
+     "type": "cloze",
+     "prompt": "If I don't try, I'll ____ it for the rest of my life.",
+     "options": [
+      "regret",
+      "respond",
+      "submit",
+      "permit"
+     ],
+     "answer": 0,
+     "explain": "regret = 後悔。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Ellie apply to the agency?",
+     "options": [
+      "She secretly submitted a dance video online.",
+      "Her parents sent an email.",
+      "She went to Seoul for an audition.",
+      "Her dance club teacher applied for her."
+     ],
+     "answer": 0,
+     "explain": "she had submitted the best one to the agency's website."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why didn't Ellie ask her parents first?",
+     "options": [
+      "She thought they would say no.",
+      "She forgot.",
+      "They were in Taipei.",
+      "Her aunt told her not to."
+     ],
+     "answer": 0,
+     "explain": "Because I knew you would say no."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which is NOT part of the compromise?",
+     "options": [
+      "Ellie must quit the dance club.",
+      "Her aunt visits every weekend.",
+      "She calls home every night.",
+      "She keeps up with summer reading."
+     ],
+     "answer": 0,
+     "explain": "妥協條件裡沒有退出熱舞社。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does the word \"realistic\" tell us about Ellie's parents?",
+     "options": [
+      "They care about safe, practical choices.",
+      "They love K-pop.",
+      "They want Ellie to move to Seoul.",
+      "They are dancers."
+     ],
+     "answer": 0,
+     "explain": "會計師和工程師的家庭常說「務實」，重視實際的選擇。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"It was a fair question.\" Here, \"fair\" means...",
+     "options": [
+      "reasonable",
+      "beautiful",
+      "light-colored",
+      "easy"
+     ],
+     "answer": 0,
+     "explain": "fair question = 合理的問題。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Ellie gets an invitation and convinces her parents to let her go.",
+      "Ellie fails her audition.",
+      "Ellie moves to Taipei.",
+      "Ellie's brother wants to dance."
+     ],
+     "answer": 0,
+     "explain": "收到邀請並和父母達成妥協。"
+    }
+   ],
+   "gloss": {
+    "accountant": "會計師",
+    "address": "地址",
+    "after": "在…之後",
+    "agency's": "經紀公司的",
+    "almost": "幾乎",
+    "alone": "獨自",
+    "answer": "答案；回答",
+    "anyone": "任何人",
+    "applied": "申請；報名（過去式）",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "asleep": "睡著的",
+    "audition": "甄選",
+    "aunt": "阿姨；姑姑",
+    "back": "後面",
+    "because": "因為",
+    "bed": "床",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "born": "出生",
+    "breakfast": "早餐",
+    "breath": "呼吸",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "call": "叫；打電話",
+    "certainly": "當然",
+    "checking": "查看",
+    "club": "社團",
+    "coffee": "咖啡（coffee table 茶几）",
+    "come": "來",
+    "covered": "覆蓋；擺滿",
+    "dad": "爸爸",
+    "dance": "舞蹈；跳舞",
+    "dancing": "跳舞",
+    "day": "天",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "didn't": "沒有（did not）",
+    "discussion": "討論",
+    "don't": "不（do not）",
+    "dorms": "宿舍（複數）",
+    "down": "向下",
+    "each": "每一個",
+    "eight": "八",
+    "eleven": "十一",
+    "email": "電子郵件",
+    "engineer": "工程師",
+    "enough": "足夠的",
+    "entertainment": "娛樂",
+    "every": "每一個",
+    "failed": "失敗的",
+    "fair": "公平的",
+    "family": "家庭（host family 寄宿家庭）",
+    "favorite": "最喜歡的",
+    "finally": "最後",
+    "first": "第一",
+    "forgotten": "忘記（過去分詞）",
+    "full": "滿的",
+    "future": "未來",
+    "garage": "車庫",
+    "get": "得到",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "group's": "團體的",
+    "gym": "體育館；健身房",
+    "hadn't": "還沒有（had not）",
+    "hard": "困難的；用力地",
+    "herself": "她自己",
+    "home": "家",
+    "homework": "功課",
+    "house": "房子",
+    "hugged": "擁抱（過去式）",
+    "hundredth": "第一百",
+    "hurt": "痛；受傷",
+    "i'll": "我會（I will）",
+    "idea": "點子",
+    "invite": "邀請",
+    "it's": "它是（it is）",
+    "keep": "一直（keep + V-ing）；保留",
+    "knees": "膝蓋",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "later": "之後",
+    "laughed": "笑了",
+    "life": "生活；人生",
+    "little": "一點；小的",
+    "lived": "住",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lot": "很多（a lot of）",
+    "m": "（p.m. 下午）",
+    "march": "三月",
+    "meant": "意思是（過去式）",
+    "meetings": "會議（複數）",
+    "met": "碰面（meet 的過去式）",
+    "mom": "媽媽",
+    "months": "月（複數）",
+    "most": "大部分",
+    "mostly": "大部分",
+    "mouth": "嘴巴",
+    "moved": "移動了",
+    "needed": "需要",
+    "never": "從來沒有",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "now": "現在",
+    "often": "常常",
+    "one": "一；一個",
+    "online": "網路上",
+    "opportunity": "機會",
+    "other": "其他的",
+    "parents": "父母",
+    "passed": "通過（考試）；傳遞；（時間）過去",
+    "people": "人們",
+    "phone": "手機",
+    "pleased": "高興的",
+    "practiced": "練習了",
+    "program": "計畫；課程",
+    "promise": "答應",
+    "put": "放",
+    "question": "題目；問題",
+    "quickly": "很快地",
+    "reached": "伸手（拿）",
+    "read": "讀",
+    "reading": "閱讀",
+    "real": "真的",
+    "realistic": "務實的",
+    "recorded": "錄製（過去式）",
+    "responded": "回覆（過去式）",
+    "rest": "休息",
+    "routine": "一套舞步；例行公事",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "secretly": "偷偷地；私底下",
+    "sixteen": "十六",
+    "slowly": "慢慢地",
+    "starts": "開始",
+    "still": "還是；仍然",
+    "submitted": "投件；提交（過去式）",
+    "summer": "夏天；暑假",
+    "supposed": "應該（be supposed to）",
+    "sure": "當然好",
+    "table": "桌子",
+    "talk": "說話",
+    "teachers": "老師們",
+    "telling": "說",
+    "thank": "謝謝",
+    "think": "想；思考",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "took": "拿；花（時間）；負責",
+    "tour": "參觀；導覽",
+    "trainee": "練習生",
+    "try": "試",
+    "twice": "兩次",
+    "two": "二",
+    "unhappy": "不開心的",
+    "until": "直到",
+    "used": "使用",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "visit": "探望",
+    "waited": "等待",
+    "wake": "叫醒；吵醒",
+    "wasn't": "不是（was not）",
+    "watching": "看",
+    "way": "方式（by the way 對了）",
+    "website": "網站",
+    "week": "星期",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "word": "字",
+    "world": "世界",
+    "wouldn't": "不會（would not）",
+    "yet": "然而；卻",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Day One",
+   "zhTitle": "第一天",
+   "words": [
+    {
+     "en": "dormitory",
+     "pos": "n.",
+     "ipa": "/ˈdɔːrmətɔːri/",
+     "zh": "宿舍（常縮寫為 dorm）",
+     "exEn": "She lives in a university dormitory.",
+     "exZh": "她住在大學宿舍。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskedʒuːl/",
+     "zh": "行程表；時間表",
+     "exEn": "My schedule is full this week.",
+     "exZh": "我這週行程滿檔。"
+    },
+    {
+     "en": "intense",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtens/",
+     "zh": "強烈的；緊湊的",
+     "exEn": "The training was intense.",
+     "exZh": "訓練非常緊湊。"
+    },
+    {
+     "en": "evaluation",
+     "pos": "n.",
+     "ipa": "/ɪˌvæljuˈeɪʃən/",
+     "zh": "評鑑；評估",
+     "exEn": "We have a monthly evaluation.",
+     "exZh": "我們每個月都有評鑑。"
+    },
+    {
+     "en": "strict",
+     "pos": "adj.",
+     "ipa": "/strɪkt/",
+     "zh": "嚴格的",
+     "exEn": "Our coach is very strict.",
+     "exZh": "我們的教練很嚴格。"
+    },
+    {
+     "en": "exhausted",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪd/",
+     "zh": "筋疲力盡的",
+     "exEn": "I was exhausted after the game.",
+     "exZh": "比賽後我累壞了。"
+    },
+    {
+     "en": "roommate",
+     "pos": "n.",
+     "ipa": "/ˈruːmmeɪt/",
+     "zh": "室友",
+     "exEn": "My roommate is from Japan.",
+     "exZh": "我的室友來自日本。"
+    },
+    {
+     "en": "translate",
+     "pos": "v.",
+     "ipa": "/trænsˈleɪt/",
+     "zh": "翻譯",
+     "exEn": "Can you translate this for me?",
+     "exZh": "你可以幫我翻譯這個嗎？"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "忽視",
+     "exEn": "Don't ignore the pain.",
+     "exZh": "不要忽視疼痛。"
+    },
+    {
+     "en": "struggle",
+     "pos": "v.",
+     "ipa": "/ˈstrʌɡəl/",
+     "zh": "掙扎；吃力",
+     "exEn": "He struggled with math.",
+     "exZh": "他數學學得很吃力。"
+    },
+    {
+     "en": "repeat",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːt/",
+     "zh": "重複",
+     "exEn": "Please repeat that.",
+     "exZh": "請再說一次。"
+    },
+    {
+     "en": "instructor",
+     "pos": "n.",
+     "ipa": "/ɪnˈstrʌktɚ/",
+     "zh": "教練；指導員",
+     "exEn": "The dance instructor is tough.",
+     "exZh": "舞蹈老師很嚴格。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The schedule was more intense than she had expected.",
+     "zh": "行程比她預期的還要緊湊。"
+    },
+    {
+     "en": "Mina translated everything the instructor said.",
+     "zh": "Mina 把老師說的每句話都翻譯給她聽。"
+    },
+    {
+     "en": "She was struggling to keep up.",
+     "zh": "她跟得很吃力。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The dormitory was a tall, gray building twenty minutes from the agency, and Ellie's room was on the ninth floor. It had two narrow beds, two desks, and a window with a view of another tall, gray building. Her roommate had arrived the day before. She was a seventeen-year-old girl from Busan named Mina, who smiled shyly, said \"Hello, nice to meet you\" in careful English, and then offered Ellie half of her snacks.",
+     "zh": "宿舍是一棟灰色的高樓，離公司二十分鐘，Ellie 的房間在九樓。房間裡有兩張窄床、兩張書桌，窗外看出去是另一棟灰色高樓。她的室友前一天就到了，是一個來自釜山、叫 Mina 的十七歲女生。她害羞地笑著，用小心翼翼的英文說「哈囉，很高興認識你」，接著就分了一半零食給 Ellie。"
+    },
+    {
+     "en": "The schedule was taped to the door, and when Ellie read it, she laughed because she thought it was a joke. Wake up at 6:30. Vocal training from 8:00 to 10:00. Dance from 10:00 to 1:00. Lunch for thirty minutes. Korean class, then more dance, then \"personal practice\" until 10:00 p.m. Every Friday there was an evaluation, when the trainees performed in front of the instructors and received a score. Mina didn't laugh. \"It's real,\" she said. The schedule was more intense than she had expected.",
+     "zh": "行程表貼在門上。Ellie 一讀就笑了，因為她以為是在開玩笑。六點半起床。八點到十點聲樂訓練。十點到一點舞蹈。午餐三十分鐘。然後韓文課、更多舞蹈，再來是「個人練習」到晚上十點。每個星期五都有評鑑，練習生要在老師面前表演並拿到分數。Mina 沒有笑。「是真的，」她說。行程比她預期的還要緊湊。"
+    },
+    {
+     "en": "The first dance class began exactly at ten. The instructor was a thin woman in her thirties who never smiled and never raised her voice, which somehow made her more frightening. She played the music once, showed them sixteen counts of choreography, and then said something in fast Korean. Everyone except Ellie started dancing. Ellie had studied Korean on an app for a year, but in real life, it was much faster than she had expected.",
+     "zh": "第一堂舞蹈課準時十點開始。老師是一位三十幾歲的瘦削女士，從不笑，也從不提高音量，不知為何反而更嚇人。她把音樂放一次，示範了十六個八拍的編舞，接著用很快的韓文說了些什麼。除了 Ellie 以外，所有人都開始跳了。Ellie 用 App 學了一年韓文，但真實世界裡的韓文比她預期的快太多了。"
+    },
+    {
+     "en": "From then on, Mina translated everything the instructor said, whispering in a mix of English and Korean between counts. \"Again. Bigger arms. Your face is too tired.\" Ellie tried, but she was struggling to keep up. The other trainees had been doing this for years; some had started at the age of eleven. They could learn sixteen counts in ten minutes. Ellie needed thirty. When the instructor asked her to repeat the routine alone, her legs felt like they belonged to someone else.",
+     "zh": "從那之後，Mina 把老師說的每句話都翻譯給她聽，在節拍之間用英文夾韓文小聲說：「再一次。手臂大一點。你的表情太累了。」Ellie 努力了，但她跟得很吃力。其他練習生已經練了好幾年，有些人十一歲就開始了。她們十分鐘就能學會十六個八拍，Ellie 需要三十分鐘。老師要她單獨把那段舞重跳一次時，她覺得自己的腿好像是別人的。"
+    },
+    {
+     "en": "The instructor watched without any expression, then said only one word in English: \"Strict.\" Ellie didn't understand. Later, Mina explained. \"She means she will be strict with you. It's not bad. If she ignores you, that is bad. It means she has decided you are not worth her time.\" Ellie wasn't sure whether to feel better or worse.",
+     "zh": "老師面無表情地看完，只用英文說了一個字：「嚴格。」Ellie 聽不懂。後來 Mina 解釋：「她的意思是她會對你很嚴格。這不是壞事。如果她不理你，那才糟。那代表她已經決定你不值得她花時間。」Ellie 不知道該覺得好一點，還是更糟。"
+    },
+    {
+     "en": "That night, after personal practice, she was so exhausted that she fell asleep with her shoes on. At 11:30 p.m., her phone rang. It was her mom, calling from California, where it was early morning. \"So? How was your first day?\" Ellie looked at the ceiling. Her whole body hurt. She thought about the promise: if you are unhappy, you come home. \"It was amazing,\" she said. It was not exactly a lie. It was not exactly the truth, either.",
+     "zh": "那天晚上個人練習結束後，她累到連鞋子都沒脫就睡著了。晚上十一點半，手機響了，是媽媽從加州打來的，那邊是清晨。「怎麼樣？第一天還好嗎？」Ellie 盯著天花板，全身都在痛。她想起那個約定：如果你不開心，就回家。「超棒的，」她說。這不完全是謊話，但也不完全是實話。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"exhausted\" mean?",
+     "options": [
+      "筋疲力盡的",
+      "嚴格的",
+      "緊湊的",
+      "吃力的"
+     ],
+     "answer": 0,
+     "explain": "exhausted = 筋疲力盡的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "evaluation",
+      "evolution",
+      "education",
+      "elevation"
+     ],
+     "answer": 0,
+     "explain": "evaluation 是「評鑑」。",
+     "speak": "evaluation"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mina ____ everything the instructor said.",
+     "options": [
+      "translated",
+      "ignored",
+      "repeated",
+      "struggled"
+     ],
+     "answer": 0,
+     "explain": "translate = 翻譯。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens every Friday?",
+     "options": [
+      "An evaluation with scores",
+      "A day off",
+      "A trip home",
+      "A Korean test"
+     ],
+     "answer": 0,
+     "explain": "Every Friday there was an evaluation."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Ellie need more time to learn the dance?",
+     "options": [
+      "Other trainees have years of experience.",
+      "She is sick.",
+      "The music is broken.",
+      "Mina doesn't help her."
+     ],
+     "answer": 0,
+     "explain": "The other trainees had been doing this for years."
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Mina, when is an instructor's attitude really bad?",
+     "options": [
+      "When she ignores you",
+      "When she is strict",
+      "When she speaks English",
+      "When she smiles"
+     ],
+     "answer": 0,
+     "explain": "If she ignores you, that is bad."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why doesn't Ellie tell her mom the whole truth?",
+     "options": [
+      "She is afraid her mom will make her come home.",
+      "Her mom doesn't care.",
+      "She forgot the day.",
+      "Her phone was broken."
+     ],
+     "answer": 0,
+     "explain": "她想起「不開心就回家」的約定。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her legs felt like they belonged to someone else.\" This means...",
+     "options": [
+      "She couldn't control her legs well.",
+      "She borrowed someone's shoes.",
+      "Her legs were very strong.",
+      "Someone helped her dance."
+     ],
+     "answer": 0,
+     "explain": "形容緊張到腿不聽使喚。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Ellie's first day is much harder than she expected.",
+      "Ellie becomes the best dancer.",
+      "Mina and Ellie argue.",
+      "Ellie goes home."
+     ],
+     "answer": 0,
+     "explain": "第一天比預期艱難很多。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "age": "年紀",
+    "agency": "經紀公司",
+    "alone": "獨自",
+    "amazing": "超棒的",
+    "another": "另一個",
+    "any": "任何",
+    "app": "應用程式；App",
+    "arms": "手臂",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "asleep": "睡著的",
+    "bad": "壞的；不好的",
+    "because": "因為",
+    "beds": "床（複數）",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "belonged": "屬於（過去式）",
+    "better": "更好的；比較",
+    "between": "在…之間",
+    "bigger": "更大的",
+    "body": "身體",
+    "building": "建造；蓋房子的",
+    "calling": "打電話",
+    "careful": "小心的",
+    "ceiling": "天花板",
+    "choreography": "編舞",
+    "class": "班級",
+    "come": "來",
+    "counts": "拍子",
+    "dance": "舞蹈；跳舞",
+    "dancing": "跳舞",
+    "day": "天",
+    "decided": "決定",
+    "desks": "書桌",
+    "didn't": "沒有（did not）",
+    "doing": "做",
+    "door": "門",
+    "early": "初；早的",
+    "either": "也（不）",
+    "eleven": "十一",
+    "else": "其他",
+    "evaluation": "評鑑",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "except": "除了",
+    "expected": "期望；應該",
+    "explained": "解釋",
+    "expression": "表情",
+    "face": "臉",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "feel": "覺得",
+    "fell": "跌倒（過去式）",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "floor": "地板",
+    "friday": "星期五",
+    "frightening": "嚇人的",
+    "front": "前面",
+    "girl": "女孩",
+    "gray": "灰色的",
+    "half": "一半",
+    "hello": "喂；哈囉",
+    "home": "家",
+    "hurt": "痛；受傷",
+    "ignores": "忽視",
+    "instructor": "老師；教練",
+    "instructors": "老師（複數）",
+    "it's": "它是（it is）",
+    "joke": "玩笑",
+    "keep": "一直（keep + V-ing）；保留",
+    "later": "之後",
+    "laugh": "笑",
+    "laughed": "笑了",
+    "learn": "學習",
+    "legs": "腿（複數）",
+    "lie": "說謊",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "means": "意思是",
+    "meet": "認識；碰面",
+    "minutes": "分鐘",
+    "mix": "混合；串燒",
+    "mom": "媽媽",
+    "more": "更多",
+    "morning": "早上",
+    "much": "很多",
+    "music": "音樂",
+    "named": "名叫",
+    "narrow": "窄的",
+    "needed": "需要",
+    "never": "從來沒有",
+    "nice": "好的；友善的",
+    "night": "晚上",
+    "ninth": "第九的",
+    "offered": "提議；主動要",
+    "old": "舊的；老的",
+    "once": "一次",
+    "one": "一；一個",
+    "other": "其他的",
+    "p": "（p.m. 下午）",
+    "performed": "表演",
+    "personal": "個人的",
+    "phone": "手機",
+    "played": "播放；玩",
+    "practice": "練習",
+    "promise": "答應",
+    "raised": "舉起",
+    "rang": "響（過去式）",
+    "read": "讀",
+    "real": "真的",
+    "received": "收到",
+    "room": "房間",
+    "routine": "一套舞步；例行公事",
+    "said": "說（say 的過去式）",
+    "schedule": "課表",
+    "score": "比分；得分",
+    "seventeen": "十七",
+    "shoes": "鞋子",
+    "showed": "給…看",
+    "shyly": "害羞地",
+    "sixteen": "十六",
+    "smiled": "微笑",
+    "snacks": "零食",
+    "some": "一些",
+    "somehow": "不知為何",
+    "someone": "某人",
+    "something": "某個東西",
+    "started": "開始",
+    "struggling": "吃力地",
+    "studied": "學習（過去式）",
+    "sure": "當然好",
+    "tall": "高的",
+    "taped": "貼上（過去式）",
+    "ten": "十",
+    "thin": "瘦的",
+    "thirties": "三十幾歲",
+    "thirty": "三十",
+    "thought": "想（think 的過去式）",
+    "time": "時間；次",
+    "tired": "累的",
+    "trainees": "練習生（複數）",
+    "training": "訓練",
+    "translated": "翻譯（過去式）",
+    "tried": "試過",
+    "truth": "真相；事實",
+    "twenty": "二十",
+    "two": "二",
+    "understand": "懂",
+    "unhappy": "不開心的",
+    "until": "直到",
+    "view": "景色",
+    "vocal": "聲樂的",
+    "voice": "聲音",
+    "wake": "叫醒；吵醒",
+    "wasn't": "不是（was not）",
+    "watched": "看著",
+    "whether": "是否",
+    "whispering": "小聲說",
+    "whole": "整個",
+    "window": "窗戶",
+    "woman": "女士",
+    "word": "字",
+    "worse": "更糟",
+    "worth": "值得",
+    "year": "年",
+    "years": "年；歲"
+   }
+  },
+  {
+   "n": 3,
+   "title": "The Score",
+   "zhTitle": "分數",
+   "words": [
+    {
+     "en": "perform",
+     "pos": "v.",
+     "ipa": "/pɚˈfɔːrm/",
+     "zh": "表演；表現",
+     "exEn": "She performed on stage.",
+     "exZh": "她在舞台上表演。"
+    },
+    {
+     "en": "judge",
+     "pos": "v.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評判；論斷",
+     "exEn": "Don't judge people by their looks.",
+     "exZh": "不要以貌取人。"
+    },
+    {
+     "en": "criticism",
+     "pos": "n.",
+     "ipa": "/ˈkrɪtəsɪzəm/",
+     "zh": "批評",
+     "exEn": "She took the criticism well.",
+     "exZh": "她坦然接受了批評。"
+    },
+    {
+     "en": "confidence",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnfədəns/",
+     "zh": "自信",
+     "exEn": "He lacks confidence.",
+     "exZh": "他缺乏自信。"
+    },
+    {
+     "en": "compare",
+     "pos": "v.",
+     "ipa": "/kəmˈper/",
+     "zh": "比較",
+     "exEn": "Don't compare yourself to others.",
+     "exZh": "不要拿自己跟別人比。"
+    },
+    {
+     "en": "talent",
+     "pos": "n.",
+     "ipa": "/ˈtælənt/",
+     "zh": "天分；才華",
+     "exEn": "She has a talent for music.",
+     "exZh": "她很有音樂天分。"
+    },
+    {
+     "en": "rank",
+     "pos": "v./n.",
+     "ipa": "/ræŋk/",
+     "zh": "排名",
+     "exEn": "She was ranked third.",
+     "exZh": "她排名第三。",
+     "forms": "ranked"
+    },
+    {
+     "en": "eliminate",
+     "pos": "v.",
+     "ipa": "/ɪˈlɪmɪneɪt/",
+     "zh": "淘汰；去除",
+     "exEn": "Two teams were eliminated.",
+     "exZh": "有兩隊被淘汰了。"
+    },
+    {
+     "en": "overcome",
+     "pos": "v.",
+     "ipa": "/ˌoʊvɚˈkʌm/",
+     "zh": "克服",
+     "exEn": "She overcame her fear.",
+     "exZh": "她克服了恐懼。"
+    },
+    {
+     "en": "effort",
+     "pos": "n.",
+     "ipa": "/ˈefɚt/",
+     "zh": "努力",
+     "exEn": "Thank you for your effort.",
+     "exZh": "謝謝你的努力。"
+    },
+    {
+     "en": "authentic",
+     "pos": "adj.",
+     "ipa": "/ɔːˈθentɪk/",
+     "zh": "真實的；道地的",
+     "exEn": "Her smile looks authentic.",
+     "exZh": "她的笑容看起來很真誠。"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "She practiced in front of a mirror.",
+     "exZh": "她對著鏡子練習。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The trainees were ranked from first to twenty-fourth.",
+     "zh": "練習生從第一名排到第二十四名。"
+    },
+    {
+     "en": "Stop comparing yourself to everyone else.",
+     "zh": "別再拿自己跟所有人比了。"
+    },
+    {
+     "en": "Your effort is real, but your face is not.",
+     "zh": "你的努力是真的，但你的表情不是。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On the first Friday, twenty-four trainees performed one by one in the large practice room. Three instructors sat behind a long table with laptops, and a camera recorded everything. There was no audience, only the mirror that covered one whole wall, so that every trainee could watch herself while she was being judged. Ellie was number nineteen. By the time her name was called, her hands were cold and wet.",
+     "zh": "第一個星期五，二十四位練習生在大練習室裡一個接一個表演。三位老師坐在長桌後面，桌上放著筆電，一台攝影機錄下一切。沒有觀眾，只有一面占滿整片牆的鏡子，讓每個練習生在被評分時都能看到自己。Ellie 是十九號。等到叫到她的名字時，她的手又冰又濕。"
+    },
+    {
+     "en": "She danced the routine without a single mistake. She knew it, and for a moment she felt proud. But the instructors' faces didn't change. The vocal coach wrote something, and the dance instructor said a few words in Korean to the third judge, who nodded. Then they said, \"Thank you. Next.\" That was all. Ellie walked back to her place against the wall and wondered what she had done wrong.",
+     "zh": "她把整支舞跳完，一個錯都沒有。她自己知道，有那麼一刻她覺得很驕傲。但老師們的表情沒有任何變化。聲樂老師寫了些東西，舞蹈老師用韓文對第三位評審說了幾句話，對方點點頭。接著他們說：「謝謝，下一位。」就這樣。Ellie 走回牆邊自己的位置，想不通自己哪裡做錯了。"
+    },
+    {
+     "en": "The results were posted on Saturday morning on a sheet of paper outside the practice room. The trainees were ranked from first to twenty-fourth. Mina was fourth. Ellie found her name near the bottom: twenty-first. Under each name there was a short comment, which Mina translated quietly: \"Clean movements. No mistakes. But no feeling. Looks like she is copying a video.\" Two girls below her had already been told that they would be eliminated at the end of the month if they didn't improve.",
+     "zh": "結果星期六早上貼在練習室外的一張紙上。練習生從第一名排到第二十四名。Mina 排第四。Ellie 在接近底部的地方找到自己的名字：第二十一名。每個名字下面都有一句短評，Mina 小聲翻譯：「動作乾淨，沒有失誤。但沒有感情。看起來像在模仿影片。」排在她下面的兩個女生已經被告知，如果月底前沒有進步，就會被淘汰。"
+    },
+    {
+     "en": "Ellie spent the weekend in the practice room. She watched videos of the girls ranked first and second, and she tried to copy their faces, their energy, the way they smiled at the camera. She practiced until her toes bled, but with every video she watched, she lost a little more confidence. On Sunday night, Mina found her sitting on the floor, staring at the mirror. \"Stop comparing yourself to everyone else,\" Mina said. \"You have talent. But when you dance, you look like you are taking a test.\"",
+     "zh": "Ellie 整個週末都待在練習室。她看排名第一和第二的女生的影片，努力模仿她們的表情、她們的能量、她們對著鏡頭笑的樣子。她練到腳趾流血，但每多看一支影片，她就少了一點自信。星期天晚上，Mina 發現她坐在地上，盯著鏡子。「別再拿自己跟所有人比了，」Mina 說，「你有天分，但你跳舞的時候，看起來像在考試。」"
+    },
+    {
+     "en": "At first, Ellie felt angry; she had received enough criticism for one week. But Mina sat down next to her. \"When I came here two years ago, I was ranked twentieth,\" Mina said. \"My teacher told me something I hated: 'Your effort is real, but your face is not.' It took me a year to understand. They don't want a perfect copy. They want someone authentic. Someone they can't find anywhere else.\"",
+     "zh": "一開始 Ellie 很生氣，這一週她已經受夠批評了。但 Mina 在她身邊坐下。「我兩年前剛來的時候，排第二十名，」Mina 說，「老師跟我說了一句我很討厭的話：『你的努力是真的，但你的表情不是。』我花了一年才懂。他們不要完美的複製品，他們要的是真實的人，一個在別的地方找不到的人。」"
+    },
+    {
+     "en": "\"How did you overcome it?\" Ellie asked. Mina thought for a moment. \"I stopped trying to be the girl in the video. I started dancing like a girl from Busan who misses the ocean.\" She laughed, a little embarrassed. Ellie looked at herself in the mirror for a long time. She didn't know yet what made her different. But for the first time since she had arrived, she understood the question that she needed to answer.",
+     "zh": "「那你怎麼克服的？」Ellie 問。Mina 想了一下。「我不再試著當影片裡的那個女生，我開始用一個想念大海的釜山女生的樣子跳舞。」她笑了，有點不好意思。Ellie 看著鏡子裡的自己很久。她還不知道自己哪裡與眾不同，但這是她來到這裡之後，第一次明白自己需要回答的是什麼問題。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"authentic\" mean?",
+     "options": [
+      "真實的；真誠的",
+      "完美的",
+      "有名的",
+      "害羞的"
+     ],
+     "answer": 0,
+     "explain": "authentic = 真實的、不做作的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "criticism",
+      "critical",
+      "citizen",
+      "creation"
+     ],
+     "answer": 0,
+     "explain": "criticism 是「批評」。",
+     "speak": "criticism"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Stop ____ yourself to everyone else.",
+     "options": [
+      "comparing",
+      "ranking",
+      "judging",
+      "copying"
+     ],
+     "answer": 0,
+     "explain": "compare yourself to others = 拿自己跟別人比。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What rank did Ellie get?",
+     "options": [
+      "Twenty-first",
+      "Fourth",
+      "Nineteenth",
+      "First"
+     ],
+     "answer": 0,
+     "explain": "Ellie found her name near the bottom: twenty-first."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the main problem in Ellie's performance?",
+     "options": [
+      "She had no feeling and looked like she was copying.",
+      "She made many mistakes.",
+      "She forgot the routine.",
+      "She sang badly."
+     ],
+     "answer": 0,
+     "explain": "Clean movements. No mistakes. But no feeling."
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened to Mina when she first arrived?",
+     "options": [
+      "She was ranked twentieth.",
+      "She was ranked first.",
+      "She was eliminated.",
+      "She went home."
+     ],
+     "answer": 0,
+     "explain": "When I came here two years ago, I was ranked twentieth."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did copying the top girls not help Ellie?",
+     "options": [
+      "The judges want something authentic, not a copy.",
+      "The top girls were bad dancers.",
+      "She didn't practice enough.",
+      "The videos were too short."
+     ],
+     "answer": 0,
+     "explain": "They don't want a perfect copy. They want someone authentic."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"You look like you are taking a test.\" Mina means Ellie looks...",
+     "options": [
+      "nervous and careful, not free",
+      "smart",
+      "bored",
+      "happy"
+     ],
+     "answer": 0,
+     "explain": "像在考試一樣緊繃、小心，不自在。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does Ellie learn in this lesson?",
+     "options": [
+      "She needs to find what makes her different.",
+      "She should quit.",
+      "Mistakes don't matter.",
+      "Ranking is unfair."
+     ],
+     "answer": 0,
+     "explain": "她明白自己要找到與眾不同之處。"
+    }
+   ],
+   "gloss": {
+    "against": "對抗；跟…對戰",
+    "ago": "…以前",
+    "all": "全部",
+    "already": "已經",
+    "angry": "生氣的",
+    "answer": "答案；回答",
+    "anywhere": "任何地方",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "audience": "觀眾",
+    "back": "後面",
+    "behind": "在…後面",
+    "below": "在…下面",
+    "bled": "流血（過去式）",
+    "bottom": "底部",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "camera": "鏡頭；相機",
+    "can't": "不能",
+    "change": "改變",
+    "clean": "乾淨的",
+    "coach": "教練",
+    "cold": "冰冷的",
+    "comment": "評論；評語",
+    "comparing": "比較",
+    "confidence": "自信",
+    "copy": "抄；複製",
+    "copying": "抄襲；模仿",
+    "covered": "覆蓋；擺滿",
+    "dance": "舞蹈；跳舞",
+    "danced": "跳舞（過去式）",
+    "dancing": "跳舞",
+    "didn't": "沒有（did not）",
+    "different": "不一樣的",
+    "don't": "不（do not）",
+    "down": "向下",
+    "each": "每一個",
+    "eliminated": "淘汰（過去式）",
+    "else": "其他",
+    "embarrassed": "尷尬的",
+    "end": "結尾",
+    "energy": "能量；活力",
+    "enough": "足夠的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "face": "臉",
+    "faces": "臉；表情（複數）",
+    "feeling": "感覺",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "find": "找到",
+    "first": "第一",
+    "floor": "地板",
+    "found": "找到（過去式）",
+    "four": "四",
+    "fourth": "第四",
+    "friday": "星期五",
+    "girl": "女孩",
+    "girls": "女生",
+    "hands": "手（複數）",
+    "hated": "討厭（過去式）",
+    "here": "這裡",
+    "herself": "她自己",
+    "improve": "進步",
+    "instructor": "老師；教練",
+    "instructors": "老師（複數）",
+    "instructors'": "老師們的",
+    "judge": "評審；評判",
+    "judged": "被評分（過去分詞）",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "laptops": "筆電（複數）",
+    "large": "大的",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "lost": "輸了（lose 的過去式）",
+    "made": "做（過去式）",
+    "mirror": "鏡子",
+    "misses": "想念",
+    "mistake": "錯誤",
+    "mistakes": "錯誤",
+    "moment": "一下子",
+    "month": "月",
+    "more": "更多",
+    "morning": "早上",
+    "movements": "動作",
+    "name": "名字",
+    "near": "近的",
+    "needed": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nineteen": "十九",
+    "nodded": "點頭",
+    "number": "號碼",
+    "ocean": "海洋",
+    "one": "一；一個",
+    "outside": "在…外面",
+    "paper": "紙；考卷",
+    "perfect": "完美的",
+    "performed": "表演",
+    "place": "名次；地方",
+    "posted": "發布（過去式）",
+    "practice": "練習",
+    "practiced": "練習了",
+    "proud": "以…為榮",
+    "question": "題目；問題",
+    "quietly": "小聲地",
+    "ranked": "排名（過去式）",
+    "real": "真的",
+    "received": "收到",
+    "recorded": "錄製（過去式）",
+    "results": "結果（複數）",
+    "room": "房間",
+    "routine": "一套舞步；例行公事",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saturday": "星期六",
+    "second": "第二；一秒",
+    "sheet": "一張（紙）",
+    "short": "短的",
+    "since": "自從",
+    "single": "單一的；not a single 一個也沒有",
+    "sitting": "坐",
+    "smiled": "微笑",
+    "someone": "某人",
+    "something": "某個東西",
+    "spent": "花（時間）",
+    "staring": "盯著看",
+    "started": "開始",
+    "stop": "停止；阻止",
+    "stopped": "停止了",
+    "sunday": "星期天",
+    "table": "桌子",
+    "taking": "上（課）；接受",
+    "talent": "才藝；天賦",
+    "teacher": "老師",
+    "test": "考試；測試",
+    "thank": "謝謝",
+    "third": "第三",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "toes": "腳趾（複數）",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "trainee": "練習生",
+    "trainees": "練習生（複數）",
+    "translated": "翻譯（過去式）",
+    "tried": "試過",
+    "trying": "嘗試",
+    "twentieth": "第二十",
+    "twenty": "二十",
+    "two": "二",
+    "understand": "懂",
+    "understood": "聽懂（understand 的過去式）",
+    "until": "直到",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "vocal": "聲樂的",
+    "walked": "走",
+    "wall": "牆",
+    "want": "想要",
+    "watch": "看",
+    "watched": "看著",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "weekend": "週末",
+    "wet": "濕的",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "wondered": "想知道（過去式）",
+    "words": "話；字",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "years": "年；歲",
+    "yet": "然而；卻",
+    "yourself": "你自己"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Two Homes",
+   "zhTitle": "兩個家",
+   "words": [
+    {
+     "en": "homesick",
+     "pos": "adj.",
+     "ipa": "/ˈhoʊmsɪk/",
+     "zh": "想家的",
+     "exEn": "I was homesick at camp.",
+     "exZh": "我在營隊時很想家。"
+    },
+    {
+     "en": "identity",
+     "pos": "n.",
+     "ipa": "/aɪˈdentəti/",
+     "zh": "身分；認同",
+     "exEn": "She is proud of her identity.",
+     "exZh": "她以自己的身分為榮。"
+    },
+    {
+     "en": "belong",
+     "pos": "v.",
+     "ipa": "/bɪˈlɔːŋ/",
+     "zh": "屬於；歸屬",
+     "exEn": "I feel like I belong here.",
+     "exZh": "我覺得自己屬於這裡。"
+    },
+    {
+     "en": "foreigner",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrənɚ/",
+     "zh": "外國人",
+     "exEn": "He was the only foreigner in class.",
+     "exZh": "他是班上唯一的外國人。"
+    },
+    {
+     "en": "culture",
+     "pos": "n.",
+     "ipa": "/ˈkʌltʃɚ/",
+     "zh": "文化",
+     "exEn": "She grew up between two cultures.",
+     "exZh": "她在兩種文化之間長大。"
+    },
+    {
+     "en": "lyrics",
+     "pos": "n.",
+     "ipa": "/ˈlɪrɪks/",
+     "zh": "歌詞",
+     "exEn": "I don't know the lyrics.",
+     "exZh": "我不知道歌詞。"
+    },
+    {
+     "en": "melody",
+     "pos": "n.",
+     "ipa": "/ˈmelədi/",
+     "zh": "旋律",
+     "exEn": "The melody is beautiful.",
+     "exZh": "這段旋律很美。"
+    },
+    {
+     "en": "background",
+     "pos": "n.",
+     "ipa": "/ˈbækɡraʊnd/",
+     "zh": "背景",
+     "exEn": "People come from different backgrounds.",
+     "exZh": "大家來自不同的背景。"
+    },
+    {
+     "en": "unique",
+     "pos": "adj.",
+     "ipa": "/juˈniːk/",
+     "zh": "獨特的",
+     "exEn": "Everyone is unique.",
+     "exZh": "每個人都是獨一無二的。"
+    },
+    {
+     "en": "combine",
+     "pos": "v.",
+     "ipa": "/kəmˈbaɪn/",
+     "zh": "結合",
+     "exEn": "Combine the two ideas.",
+     "exZh": "把兩個點子結合起來。",
+     "forms": "combined"
+    },
+    {
+     "en": "advice",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/",
+     "zh": "建議；忠告",
+     "exEn": "Thanks for the advice.",
+     "exZh": "謝謝你的建議。"
+    },
+    {
+     "en": "grandmother",
+     "pos": "n.",
+     "ipa": "/ˈɡrænmʌðɚ/",
+     "zh": "祖母；外婆",
+     "exEn": "My grandmother lives in Taichung.",
+     "exZh": "我外婆住在台中。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "In Seoul, she was a foreigner; in California, she was \"the Asian girl.\"",
+     "zh": "在首爾，她是外國人；在加州，她是「那個亞洲女生」。"
+    },
+    {
+     "en": "Where do I really belong?",
+     "zh": "我到底屬於哪裡？"
+    },
+    {
+     "en": "Your background is what makes you unique.",
+     "zh": "你的背景正是你獨特的地方。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "By the third week, Ellie was homesick in a way she hadn't expected. She didn't miss California exactly; she missed small, stupid things: her dad's terrible jokes, her brother stealing her fries, the smell of her mom's beef noodle soup on Sunday nights. In Seoul, people often asked where she was from. When she said \"America,\" they looked at her face and asked again: \"No, where are you really from?\"",
+     "zh": "到了第三週，Ellie 想家的方式出乎她意料。她想念的不完全是加州，而是一些很小、很傻的東西：爸爸超冷的笑話、弟弟偷吃她的薯條、星期天晚上媽媽煮的牛肉麵的香味。在首爾，常常有人問她從哪裡來。她說「美國」，他們就看看她的臉，再問一次：「不是，你真的是從哪裡來的？」"
+    },
+    {
+     "en": "It was the same question she sometimes heard in California, only reversed. In Seoul, she was a foreigner; in California, she was \"the Asian girl.\" Her Korean was not good enough for her to feel at home here, and her Mandarin was not good enough for her to feel at home in Taipei, where her grandmother lived. Sometimes she felt as if her identity were made of pieces that didn't fit together. Lying in bed one night, she whispered the question to the ceiling: \"Where do I really belong?\" Mina was already asleep and didn't answer.",
+     "zh": "這跟她在加州有時聽到的問題一樣，只是反過來。在首爾，她是外國人；在加州，她是「那個亞洲女生」。她的韓文不夠好，讓她在這裡沒辦法有家的感覺；她的中文也不夠好，讓她在外婆住的台北沒辦法有家的感覺。有時候她覺得自己的身分像是由一塊塊拼不起來的碎片組成的。某天晚上躺在床上，她對著天花板小聲問：「我到底屬於哪裡？」Mina 已經睡著了，沒有回答。"
+    },
+    {
+     "en": "That weekend, her aunt took her out for dinner, as she had promised. Ellie told her everything: the rankings, the comment about \"no feeling,\" the question about where she was from. Her aunt listened while she grilled the meat. \"You think your background is a problem,\" she said finally. \"But your background is what makes you unique. How many trainees here grew up between three cultures? How many can sing in three languages?\"",
+     "zh": "那個週末，阿姨照約定帶她出去吃晚餐。Ellie 把所有事情都告訴她：排名、那句「沒有感情」的評語，還有「你從哪裡來」的問題。阿姨一邊烤肉一邊聽。「你覺得你的背景是個問題，」她終於說，「但你的背景正是你獨特的地方。這裡有幾個練習生是在三種文化之間長大的？有幾個能用三種語言唱歌？」"
+    },
+    {
+     "en": "Ellie had never thought about it that way. On the bus back to the dorm, she put on her headphones and opened an old voice memo. It was a recording of her grandmother singing a Taiwanese folk song on Ellie's ninth birthday. Ellie had never understood all the lyrics, but she remembered the melody perfectly. She listened to it three times. Then she opened her notebook and started to write.",
+     "zh": "Ellie 從沒這樣想過。在回宿舍的公車上，她戴上耳機，打開一個舊的語音備忘錄。那是外婆在 Ellie 九歲生日時唱的一首台灣民謠。Ellie 從來沒完全聽懂歌詞，但旋律她記得一清二楚。她聽了三遍，然後打開筆記本，開始寫東西。"
+    },
+    {
+     "en": "The trainees had a \"free performance\" evaluation at the end of the month, where each of them could choose any song and any style. Most girls were planning to cover songs by famous groups. Ellie had a different idea. She would combine her grandmother's melody with an English verse she had written herself, and a short Korean rap that Mina had promised to help her with. The dance would mix the hip-hop she had learned in her garage with the movements she had learned in Seoul.",
+     "zh": "月底練習生有一場「自由表演」評鑑，每個人可以選任何歌、任何風格。大部分女生都打算翻唱知名團體的歌。Ellie 有不一樣的想法。她要把外婆的旋律，跟她自己寫的一段英文主歌，還有 Mina 答應幫她寫的一小段韓文 rap 結合在一起。舞蹈則混合她在車庫學的嘻哈，以及她在首爾學到的動作。"
+    },
+    {
+     "en": "When she told Mina about it, Mina was quiet for a moment. \"It's risky,\" she said. \"If it doesn't work, they will say you are strange.\" Ellie nodded. She had thought about that too. \"I'd rather be strange than a copy,\" she said. Mina grinned. \"Okay. Then let's make it so good that they can't call it strange. They'll have to call it you.\" It was the best advice Ellie had heard since she arrived.",
+     "zh": "她跟 Mina 說了之後，Mina 沉默了一下。「這很冒險，」她說，「如果不成功，他們會說你很怪。」Ellie 點點頭，她也想過這點。「我寧願怪，也不要當複製品，」她說。Mina 咧嘴一笑。「好，那我們就把它做得好到他們沒辦法說它怪，只能說：這就是你。」這是 Ellie 來這裡之後聽到最好的建議。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"belong\" mean?",
+     "options": [
+      "屬於；歸屬",
+      "結合",
+      "想家",
+      "使難堪"
+     ],
+     "answer": 0,
+     "explain": "belong = 屬於。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "identity",
+      "identify",
+      "entity",
+      "density"
+     ],
+     "answer": 0,
+     "explain": "identity 是「身分；認同」。",
+     "speak": "identity"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Your background is what makes you ____.",
+     "options": [
+      "unique",
+      "homesick",
+      "foreign",
+      "strange"
+     ],
+     "answer": 0,
+     "explain": "unique = 獨特的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ellie miss most?",
+     "options": [
+      "Small everyday things with her family",
+      "Her school",
+      "California weather",
+      "Her dance club"
+     ],
+     "answer": 0,
+     "explain": "she missed small, stupid things: her dad's terrible jokes..."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ellie's aunt think about her background?",
+     "options": [
+      "It makes her unique.",
+      "It is a big problem.",
+      "She should hide it.",
+      "It doesn't matter."
+     ],
+     "answer": 0,
+     "explain": "your background is what makes you unique."
+    },
+    {
+     "type": "reading",
+     "prompt": "What will Ellie combine in her free performance?",
+     "options": [
+      "Her grandmother's melody, English and Korean lyrics, and two dance styles",
+      "Only famous K-pop songs",
+      "A Taiwanese dance only",
+      "A chess game and music"
+     ],
+     "answer": 0,
+     "explain": "combine her grandmother's melody with an English verse... and a short Korean rap."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ellie say \"I'd rather be strange than a copy\"?",
+     "options": [
+      "She wants to show who she really is.",
+      "She likes being laughed at.",
+      "She doesn't care about the score.",
+      "Mina told her to be strange."
+     ],
+     "answer": 0,
+     "explain": "她寧願冒險做真正的自己。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"It was the same question, only reversed.\" \"Reversed\" means...",
+     "options": [
+      "the other way around",
+      "forgotten",
+      "very loud",
+      "the same"
+     ],
+     "answer": 0,
+     "explain": "reversed = 反過來的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Ellie turns her mixed background into her strength.",
+      "Ellie decides to quit.",
+      "Ellie's aunt takes her home.",
+      "Mina leaves the program."
+     ],
+     "answer": 0,
+     "explain": "她把多元背景變成自己的特色。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "already": "已經",
+    "answer": "答案；回答",
+    "any": "任何",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "asleep": "睡著的",
+    "aunt": "阿姨；姑姑",
+    "back": "後面",
+    "bed": "床",
+    "beef": "牛肉",
+    "belong": "屬於（belong to）",
+    "best": "最好的",
+    "between": "在…之間",
+    "birthday": "生日",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "bus": "公車",
+    "call": "叫；打電話",
+    "can't": "不能",
+    "ceiling": "天花板",
+    "choose": "選擇",
+    "comment": "評論；評語",
+    "copy": "抄；複製",
+    "cover": "翻唱；摀住",
+    "cultures": "文化（複數）",
+    "dad's": "爸爸的",
+    "dance": "舞蹈；跳舞",
+    "didn't": "沒有（did not）",
+    "different": "不一樣的",
+    "dinner": "晚餐",
+    "doesn't": "不（does not）",
+    "dorm": "宿舍",
+    "each": "每一個",
+    "end": "結尾",
+    "enough": "足夠的",
+    "evaluation": "評鑑",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "expected": "期望；應該",
+    "face": "臉",
+    "famous": "有名的",
+    "feel": "覺得",
+    "feeling": "感覺",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "fit": "合適；拼得起來",
+    "folk": "民間的；folk song 民謠",
+    "free": "免費的；空閒的",
+    "fries": "薯條",
+    "garage": "車庫",
+    "girl": "女孩",
+    "girls": "女生",
+    "good": "好的",
+    "grandmother": "奶奶；外婆",
+    "grandmother's": "外婆的",
+    "grew": "長大（過去式）",
+    "grilled": "烤（過去式）",
+    "grinned": "咧嘴笑",
+    "groups": "團體；組",
+    "hadn't": "還沒有（had not）",
+    "headphones": "耳機",
+    "heard": "聽說（hear 的過去式）",
+    "help": "幫忙",
+    "here": "這裡",
+    "herself": "她自己",
+    "hip": "hip-hop 嘻哈",
+    "home": "家",
+    "homesick": "想家的",
+    "hop": "hip-hop 嘻哈",
+    "i'd": "我寧願；我會（I would）",
+    "idea": "點子",
+    "it's": "它是（it is）",
+    "jokes": "笑話",
+    "languages": "語言（複數）",
+    "learned": "學會了",
+    "let's": "我們一起…吧",
+    "listened": "聽（過去式）",
+    "lived": "住",
+    "looked": "看了",
+    "lying": "躺著",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "makes": "做",
+    "many": "很多",
+    "meat": "肉",
+    "memo": "備忘錄",
+    "miss": "想念",
+    "missed": "想念（過去式）",
+    "mix": "混合；串燒",
+    "mom's": "媽媽的",
+    "moment": "一下子",
+    "month": "月",
+    "most": "大部分",
+    "movements": "動作",
+    "never": "從來沒有",
+    "night": "晚上",
+    "nights": "晚上",
+    "ninth": "第九的",
+    "nodded": "點頭",
+    "noodle": "麵",
+    "notebook": "筆記本",
+    "often": "常常",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "people": "人們",
+    "perfectly": "完美地",
+    "performance": "表演",
+    "pieces": "一塊塊",
+    "planning": "計畫",
+    "problem": "問題",
+    "promised": "答應（過去式）",
+    "put": "放",
+    "question": "題目；問題",
+    "quiet": "安靜的",
+    "rankings": "排名",
+    "rap": "饒舌",
+    "rather": "寧願（would rather）",
+    "really": "真的",
+    "recording": "錄音",
+    "remembered": "想起；記得",
+    "reversed": "反過來的",
+    "risky": "冒險的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "say": "說",
+    "short": "短的",
+    "since": "自從",
+    "sing": "唱歌",
+    "singing": "唱歌",
+    "small": "小的",
+    "smell": "聞；味道",
+    "sometimes": "有時候",
+    "song": "歌",
+    "songs": "歌（複數）",
+    "soup": "湯",
+    "started": "開始",
+    "stealing": "偷",
+    "strange": "奇怪的",
+    "stupid": "愚蠢的",
+    "style": "風格",
+    "sunday": "星期天",
+    "terrible": "很糟的",
+    "they'll": "他們會（they will）",
+    "things": "事情",
+    "think": "想；思考",
+    "third": "第三",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "times": "次",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "trainees": "練習生（複數）",
+    "understood": "聽懂（understand 的過去式）",
+    "verse": "主歌；段落",
+    "voice": "聲音",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "weekend": "週末",
+    "while": "而；當…的時候",
+    "whispered": "小聲說",
+    "work": "工作；作品",
+    "write": "寫",
+    "written": "寫（過去分詞）"
+   }
+  },
+  {
+   "n": 5,
+   "title": "Free Performance",
+   "zhTitle": "自由表演",
+   "words": [
+    {
+     "en": "risky",
+     "pos": "adj.",
+     "ipa": "/ˈrɪski/",
+     "zh": "冒險的",
+     "exEn": "It's a risky plan.",
+     "exZh": "這是一個冒險的計畫。"
+    },
+    {
+     "en": "rehearse",
+     "pos": "v.",
+     "ipa": "/rɪˈhɝːs/",
+     "zh": "排練",
+     "exEn": "We rehearsed all night.",
+     "exZh": "我們排練了一整晚。",
+     "forms": "rehearsed"
+    },
+    {
+     "en": "silence",
+     "pos": "n.",
+     "ipa": "/ˈsaɪləns/",
+     "zh": "寂靜；沉默",
+     "exEn": "There was a long silence.",
+     "exZh": "一陣長長的沉默。"
+    },
+    {
+     "en": "emotional",
+     "pos": "adj.",
+     "ipa": "/ɪˈmoʊʃənəl/",
+     "zh": "情緒激動的；感人的",
+     "exEn": "It was an emotional moment.",
+     "exZh": "那是一個感人的時刻。"
+    },
+    {
+     "en": "breathe",
+     "pos": "v.",
+     "ipa": "/briːð/",
+     "zh": "呼吸",
+     "exEn": "Breathe slowly.",
+     "exZh": "慢慢呼吸。"
+    },
+    {
+     "en": "forget",
+     "pos": "v.",
+     "ipa": "/fɚˈɡet/",
+     "zh": "忘記",
+     "exEn": "Don't forget your keys.",
+     "exZh": "別忘了鑰匙。",
+     "forms": "forgot, forgotten"
+    },
+    {
+     "en": "improvise",
+     "pos": "v.",
+     "ipa": "/ˈɪmprəvaɪz/",
+     "zh": "即興表演",
+     "exEn": "She forgot the words and had to improvise.",
+     "exZh": "她忘詞了，只好即興發揮。",
+     "forms": "improvised"
+    },
+    {
+     "en": "react",
+     "pos": "v.",
+     "ipa": "/riˈækt/",
+     "zh": "反應",
+     "exEn": "How did he react?",
+     "exZh": "他有什麼反應？"
+    },
+    {
+     "en": "express",
+     "pos": "v.",
+     "ipa": "/ɪkˈspres/",
+     "zh": "表達",
+     "exEn": "Music helps me express my feelings.",
+     "exZh": "音樂幫我表達情感。"
+    },
+    {
+     "en": "impressive",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpresɪv/",
+     "zh": "令人印象深刻的",
+     "exEn": "Her speech was impressive.",
+     "exZh": "她的演講令人印象深刻。"
+    },
+    {
+     "en": "individual",
+     "pos": "n./adj.",
+     "ipa": "/ˌɪndəˈvɪdʒuəl/",
+     "zh": "個人；個別的",
+     "exEn": "Each individual is different.",
+     "exZh": "每個人都不一樣。"
+    },
+    {
+     "en": "gradually",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/",
+     "zh": "逐漸地",
+     "exEn": "Her English gradually improved.",
+     "exZh": "她的英文逐漸進步。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "For a second, her mind went completely blank.",
+     "zh": "有一瞬間，她的腦袋一片空白。"
+    },
+    {
+     "en": "She had to improvise.",
+     "zh": "她只好即興發揮。"
+    },
+    {
+     "en": "Nobody reacted at first.",
+     "zh": "一開始沒有人有反應。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "For ten days, Ellie and Mina rehearsed every night after personal practice, sometimes until one in the morning. They borrowed a small room on the fourth floor that nobody else used because the air conditioner was broken. Ellie rewrote the English verse six times. Mina's rap gradually became funnier and sharper. They named the song \"Three Kitchens,\" because, as Ellie explained, every culture she belonged to was a kitchen she had grown up in. They both knew the plan was risky, but neither of them wanted to change it.",
+     "zh": "十天來，Ellie 和 Mina 每天晚上個人練習結束後都在排練，有時排到凌晨一點。她們借了四樓一間沒人用的小房間，因為那裡冷氣壞了。Ellie 把英文主歌改寫了六次，Mina 的 rap 也逐漸變得更好笑、更犀利。她們把歌取名為〈三個廚房〉，因為就像 Ellie 解釋的，她所屬的每一種文化，都是一個她從小長大的廚房。她們都知道這個計畫很冒險，但誰也不想改。"
+    },
+    {
+     "en": "On the day of the evaluation, the practice room felt different. Some of the trainees had brought costumes. One girl had prepared a ballet piece. Another sang a famous ballad so beautifully that one of the instructors closed her eyes. When Ellie's number was called, she walked to the center of the room in a plain white T-shirt and her old basketball shorts from Irvine, which she had chosen on purpose.",
+     "zh": "評鑑那天，練習室的氣氛不一樣了。有些練習生帶了表演服。有個女生準備了一段芭蕾，另一個唱了一首有名的抒情歌，唱得美到一位老師閉上了眼睛。叫到 Ellie 的號碼時，她穿著一件素白 T 恤和她從爾灣帶來的舊籃球褲走到房間中央，這身打扮是她刻意挑的。"
+    },
+    {
+     "en": "The music started with her grandmother's voice, the old recording from the voice memo, singing the first line of the folk song. Then the beat came in. Ellie began to dance, and for the first time, she wasn't thinking about the camera or the mirror or the judges. She was thinking about Sunday noodle soup, about the garage, about the ocean in Busan that Mina missed. She was dancing like herself.",
+     "zh": "音樂以外婆的聲音開場，就是語音備忘錄裡那段舊錄音，唱著民謠的第一句。接著節拍進來。Ellie 開始跳舞，而這是第一次，她沒有在想鏡頭、鏡子或評審。她想著星期天的牛肉麵、車庫，還有 Mina 想念的釜山大海。她在用自己的樣子跳舞。"
+    },
+    {
+     "en": "Then, in the middle of the English verse, something went wrong. For a second, her mind went completely blank. She couldn't remember the next line. The beat kept going, and she could feel the silence where her voice should have been. She had to improvise. Without thinking, she sang the line in Mandarin instead, the way her grandmother might have, and kept dancing. Later, she wouldn't be able to remember exactly what she had sung.",
+     "zh": "然後，在英文主歌唱到一半時出了差錯。有一瞬間，她的腦袋一片空白，想不起下一句。節拍繼續，她能感覺到本該是她聲音的地方一片沉默。她只好即興發揮。她想都沒想，就改用中文唱那一句，就像外婆可能會唱的那樣，然後繼續跳。之後她自己都想不起來到底唱了什麼。"
+    },
+    {
+     "en": "When the music ended, nobody reacted at first. Ellie stood there, breathing hard, sure that she had ruined everything. Then the dance instructor, the one who never smiled, put down her pen. She said something in Korean, and Mina, standing against the wall, covered her mouth. The vocal coach asked a question in English: \"The line in Chinese. Was that planned?\" Ellie could have lied. \"No,\" she said. \"I forgot the words.\"",
+     "zh": "音樂結束時，一開始沒有人有反應。Ellie 站在那裡，喘著氣，確定自己毀了一切。接著，那位從不笑的舞蹈老師放下了筆。她用韓文說了些什麼，靠牆站著的 Mina 摀住了嘴。聲樂老師用英文問：「那句中文，是事先安排的嗎？」Ellie 可以說謊。「不是，」她說，「我忘詞了。」"
+    },
+    {
+     "en": "The vocal coach almost smiled. \"Then you should forget the words more often,\" he said. \"That was the most emotional moment we have seen today.\" Later, Mina translated what the dance instructor had said: \"Now I can see an individual.\" Ellie went outside, sat on the stairs, and cried for ten minutes, not because she was sad but because she had finally expressed something true. It was more impressive, she thought, than any score.",
+     "zh": "聲樂老師幾乎笑了。「那你應該多忘幾次詞，」他說，「那是我們今天看到最動人的一刻。」後來 Mina 翻譯了舞蹈老師說的話：「現在我看得到一個獨特的人了。」Ellie 走到外面，坐在樓梯上哭了十分鐘，不是因為難過，而是因為她終於表達出了真實的東西。她想，這比任何分數都更了不起。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"improvise\" mean?",
+     "options": [
+      "即興表演",
+      "排練",
+      "表達",
+      "呼吸"
+     ],
+     "answer": 0,
+     "explain": "improvise = 即興發揮。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "gradually",
+      "graduate",
+      "greatly",
+      "grammatical"
+     ],
+     "answer": 0,
+     "explain": "gradually 是「逐漸地」。",
+     "speak": "gradually"
+    },
+    {
+     "type": "cloze",
+     "prompt": "For a second, her mind went completely ____.",
+     "options": [
+      "blank",
+      "black",
+      "silent",
+      "empty-handed"
+     ],
+     "answer": 0,
+     "explain": "go blank = 腦袋一片空白。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did they name the song \"Three Kitchens\"?",
+     "options": [
+      "Each culture she belongs to is like a kitchen she grew up in.",
+      "They practiced in a kitchen.",
+      "Her mom is a cook.",
+      "It has three dancers."
+     ],
+     "answer": 0,
+     "explain": "every culture she belonged to was a kitchen she had grown up in."
+    },
+    {
+     "type": "reading",
+     "prompt": "What went wrong during the performance?",
+     "options": [
+      "She forgot a line of lyrics.",
+      "The music stopped.",
+      "She fell down.",
+      "Mina forgot the rap."
+     ],
+     "answer": 0,
+     "explain": "She couldn't remember the next line."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the dance instructor say?",
+     "options": [
+      "Now I can see an individual.",
+      "You are eliminated.",
+      "Try again next year.",
+      "That was a copy."
+     ],
+     "answer": 0,
+     "explain": "Now I can see an individual."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ellie tell the truth about forgetting the words?",
+     "options": [
+      "She wanted to be authentic, even when it was risky.",
+      "She didn't know the Korean word for 'planned.'",
+      "Mina told her to.",
+      "She wanted a lower score."
+     ],
+     "answer": 0,
+     "explain": "她選擇誠實，這正是她學到的「真實」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Then you should forget the words more often.\" The coach is...",
+     "options": [
+      "praising her in a joking way",
+      "angry",
+      "confused",
+      "telling her to stop singing"
+     ],
+     "answer": 0,
+     "explain": "用幽默的方式稱讚她。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the turning point in this lesson?",
+     "options": [
+      "Ellie performs as herself and the instructors finally see her.",
+      "Ellie wins first place.",
+      "Ellie decides to go home.",
+      "Mina is eliminated."
+     ],
+     "answer": 0,
+     "explain": "她做自己，老師終於看見她。"
+    }
+   ],
+   "gloss": {
+    "able": "能夠的",
+    "after": "在…之後",
+    "against": "對抗；跟…對戰",
+    "air": "空中",
+    "almost": "幾乎",
+    "another": "另一個",
+    "any": "任何",
+    "asked": "問；請求",
+    "ballad": "抒情歌",
+    "ballet": "芭蕾",
+    "basketball": "籃球",
+    "beat": "打敗",
+    "beautifully": "美妙地",
+    "became": "變成（過去式）",
+    "because": "因為",
+    "began": "開始（begin 的過去式）",
+    "belonged": "屬於（過去式）",
+    "blank": "空白的",
+    "borrowed": "借來的",
+    "both": "兩個都",
+    "breathing": "呼吸",
+    "broken": "壞掉的",
+    "brought": "帶來（bring 的過去式）",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "camera": "鏡頭；相機",
+    "center": "中央",
+    "change": "改變",
+    "chosen": "選擇（過去分詞）",
+    "closed": "閉上；關上",
+    "coach": "教練",
+    "completely": "完全地",
+    "conditioner": "冷氣（air conditioner）",
+    "costumes": "表演服（複數）",
+    "couldn't": "不能（could not）",
+    "covered": "覆蓋；擺滿",
+    "cried": "哭了",
+    "culture": "文化",
+    "dance": "舞蹈；跳舞",
+    "dancing": "跳舞",
+    "day": "天",
+    "days": "天（複數）",
+    "different": "不一樣的",
+    "down": "向下",
+    "else": "其他",
+    "ended": "結束",
+    "evaluation": "評鑑",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "explained": "解釋",
+    "expressed": "表達（過去式）",
+    "eyes": "眼睛",
+    "famous": "有名的",
+    "feel": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "floor": "地板",
+    "folk": "民間的；folk song 民謠",
+    "forget": "忘記",
+    "forgot": "忘記了（forget 的過去式）",
+    "fourth": "第四",
+    "funnier": "更好笑的",
+    "garage": "車庫",
+    "girl": "女孩",
+    "going": "去；進行",
+    "grandmother": "奶奶；外婆",
+    "grandmother's": "外婆的",
+    "grown": "長大（過去分詞）",
+    "hard": "困難的；用力地",
+    "herself": "她自己",
+    "instead": "反而；代替",
+    "instructor": "老師；教練",
+    "instructors": "老師（複數）",
+    "judges": "評審",
+    "kept": "保存；持續（keep 的過去式）",
+    "kitchen": "廚房",
+    "kitchens": "廚房（複數）",
+    "knew": "知道；會（know 的過去式）",
+    "later": "之後",
+    "lied": "說謊（過去式）",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "memo": "備忘錄",
+    "middle": "中間",
+    "mind": "腦袋；心思",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "missed": "想念（過去式）",
+    "moment": "一下子",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "mouth": "嘴巴",
+    "music": "音樂",
+    "named": "名叫",
+    "neither": "兩者都不",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "noodle": "麵",
+    "now": "現在",
+    "number": "號碼",
+    "ocean": "海洋",
+    "often": "常常",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "outside": "在…外面",
+    "pen": "筆",
+    "personal": "個人的",
+    "piece": "一塊",
+    "plain": "樸素的",
+    "plan": "計畫",
+    "planned": "計畫（過去式）",
+    "practice": "練習",
+    "prepared": "使準備好",
+    "purpose": "目的；on purpose 故意地",
+    "put": "放",
+    "question": "題目；問題",
+    "rap": "饒舌",
+    "reacted": "反應（過去式）",
+    "recording": "錄音",
+    "rehearsed": "排練",
+    "remember": "記得",
+    "rewrote": "改寫（過去式）",
+    "risky": "冒險的",
+    "room": "房間",
+    "ruined": "毀掉（過去式）",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "sang": "唱（過去式）",
+    "sat": "坐（sit 的過去式）",
+    "score": "比分；得分",
+    "second": "第二；一秒",
+    "see": "看見",
+    "seen": "看過（see 的過去分詞）",
+    "sharper": "更犀利的",
+    "shirt": "襯衫；上衣",
+    "shorts": "短褲",
+    "singing": "唱歌",
+    "six": "六",
+    "small": "小的",
+    "smiled": "微笑",
+    "some": "一些",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "song": "歌",
+    "soup": "湯",
+    "stairs": "樓梯",
+    "standing": "站著",
+    "started": "開始",
+    "stood": "站（stand 的過去式）",
+    "sunday": "星期天",
+    "sung": "唱（過去分詞）",
+    "sure": "當然好",
+    "ten": "十",
+    "thinking": "想；思考",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "today": "今天",
+    "trainees": "練習生（複數）",
+    "translated": "翻譯（過去式）",
+    "true": "真實的",
+    "until": "直到",
+    "used": "使用",
+    "verse": "主歌；段落",
+    "vocal": "聲樂的",
+    "voice": "聲音",
+    "walked": "走",
+    "wall": "牆",
+    "wanted": "想要（過去式）",
+    "wasn't": "不是（was not）",
+    "way": "方式（by the way 對了）",
+    "went": "去（go 的過去式）",
+    "white": "白色的",
+    "words": "話；字",
+    "wouldn't": "不會（would not）",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 6,
+   "title": "The Choice",
+   "zhTitle": "選擇",
+   "words": [
+    {
+     "en": "offer",
+     "pos": "n./v.",
+     "ipa": "/ˈɔːfɚ/",
+     "zh": "提議；提供",
+     "exEn": "They offered her a job.",
+     "exZh": "他們提供她一份工作。",
+     "forms": "offered"
+    },
+    {
+     "en": "contract",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntrækt/",
+     "zh": "合約",
+     "exEn": "He signed a two-year contract.",
+     "exZh": "他簽了兩年合約。"
+    },
+    {
+     "en": "debut",
+     "pos": "n./v.",
+     "ipa": "/deɪˈbjuː/",
+     "zh": "出道；首次登台",
+     "exEn": "The group will debut next year.",
+     "exZh": "這個團體明年出道。"
+    },
+    {
+     "en": "sacrifice",
+     "pos": "n./v.",
+     "ipa": "/ˈsækrəfaɪs/",
+     "zh": "犧牲",
+     "exEn": "Her parents made many sacrifices.",
+     "exZh": "她父母做了很多犧牲。"
+    },
+    {
+     "en": "decision",
+     "pos": "n.",
+     "ipa": "/dɪˈsɪʒən/",
+     "zh": "決定",
+     "exEn": "It was a hard decision.",
+     "exZh": "那是一個艱難的決定。"
+    },
+    {
+     "en": "mature",
+     "pos": "adj.",
+     "ipa": "/məˈtʃʊr/",
+     "zh": "成熟的",
+     "exEn": "She is very mature for her age.",
+     "exZh": "以她的年紀來說她很成熟。"
+    },
+    {
+     "en": "guarantee",
+     "pos": "v./n.",
+     "ipa": "/ˌɡerənˈtiː/",
+     "zh": "保證",
+     "exEn": "There's no guarantee.",
+     "exZh": "沒有任何保證。"
+    },
+    {
+     "en": "graduate",
+     "pos": "v.",
+     "ipa": "/ˈɡrædʒueɪt/",
+     "zh": "畢業",
+     "exEn": "She will graduate next year.",
+     "exZh": "她明年畢業。"
+    },
+    {
+     "en": "support",
+     "pos": "v./n.",
+     "ipa": "/səˈpɔːrt/",
+     "zh": "支持",
+     "exEn": "My family supports me.",
+     "exZh": "我的家人支持我。"
+    },
+    {
+     "en": "goodbye",
+     "pos": "n.",
+     "ipa": "/ɡʊdˈbaɪ/",
+     "zh": "道別",
+     "exEn": "Saying goodbye is hard.",
+     "exZh": "道別很難。"
+    },
+    {
+     "en": "independent",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈpendənt/",
+     "zh": "獨立的",
+     "exEn": "She became more independent.",
+     "exZh": "她變得更獨立了。"
+    },
+    {
+     "en": "promise",
+     "pos": "n./v.",
+     "ipa": "/ˈprɑːmɪs/",
+     "zh": "承諾；保證",
+     "exEn": "Keep your promise.",
+     "exZh": "要遵守承諾。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The agency was offering her a contract as a full-time trainee.",
+     "zh": "公司要提供她一份正式練習生的合約。"
+    },
+    {
+     "en": "There is no guarantee that you will ever debut.",
+     "zh": "不保證你一定能出道。"
+    },
+    {
+     "en": "The decision was harder than the audition.",
+     "zh": "這個決定比試鏡還難。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On the last Monday of the program, Ellie was called into an office on the top floor. A man in a gray suit, whom she had never seen before, sat behind a desk with her evaluation videos on his screen. He was the head of training. Through an interpreter, he explained that the agency was offering her a contract as a full-time trainee. She could stay in Seoul, live in the dorm, and study at an international school nearby.",
+     "zh": "計畫的最後一個星期一，Ellie 被叫到頂樓的一間辦公室。一位穿灰色西裝、她從沒見過的男士坐在辦公桌後，螢幕上是她的評鑑影片。他是訓練部的主管。他透過翻譯說明，公司要提供她一份正式練習生的合約。她可以留在首爾、住宿舍，並在附近的國際學校上學。"
+    },
+    {
+     "en": "\"But you must understand,\" the interpreter continued, \"that there is no guarantee that you will ever debut. Most trainees train for three to five years. Many never debut at all.\" The man added something, and the interpreter translated: \"We think you have something special. But this life requires sacrifice. You should discuss it with your family.\" He gave her a thick envelope with the contract inside and told her she had one week to decide.",
+     "zh": "「但你必須明白，」翻譯接著說，「不保證你一定能出道。大部分練習生要訓練三到五年，很多人根本沒有出道。」那位男士又補充了一些話，翻譯說：「我們認為你有特別之處。但這種生活需要犧牲。你應該跟家人討論。」他給了她一個裝著合約的厚信封，告訴她有一週可以決定。"
+    },
+    {
+     "en": "That night, Ellie called home and, for the first time, told her parents everything: the rankings, the bleeding toes, the homesickness, the free performance, and the offer. She expected her mom to say \"Come home,\" but her mom was quiet for a long time. Then her dad spoke. \"We were wrong about one thing,\" he said. \"We thought dance was not a realistic future. But you have shown us that it might be. Whatever you choose, we will support you.\"",
+     "zh": "那天晚上，Ellie 打電話回家，第一次把所有事情都告訴爸媽：排名、流血的腳趾、想家、自由表演，還有那份合約。她以為媽媽會說「回家」，但媽媽沉默了很久。接著爸爸開口了。「有一件事我們錯了，」他說，「我們以為跳舞不是一個實際的未來，但你讓我們看到它可能是。不管你選什麼，我們都會支持你。」"
+    },
+    {
+     "en": "The decision was harder than the audition, harder than any evaluation. Ellie made lists, talked to her aunt, and walked around Seoul until her feet hurt. She thought about Mina, who had already given up two years of normal life and would give up more. She thought about her friends at home, who were taking driving lessons and complaining about chemistry. She realized that she wanted both lives, and she could not have both, at least not yet.",
+     "zh": "這個決定比試鏡還難，比任何一次評鑑都難。Ellie 列清單、跟阿姨談、在首爾到處走到腳痛。她想到 Mina，Mina 已經放棄了兩年的正常生活，之後還會放棄更多。她想到家鄉的朋友，他們正在上駕訓課、抱怨化學好難。她發現自己兩種生活都想要，但她不能兩個都要，至少現在還不行。"
+    },
+    {
+     "en": "On Friday, she went back to the office on the top floor. \"Thank you for this opportunity,\" she said, and she was surprised by how calm her voice was. \"I want to finish high school in California first. I want to graduate with my friends. After that, if you still want me, I will audition again.\" The man looked at her for a moment, and then he said something in Korean that made the interpreter smile. \"He says that was a very mature answer. The door is open.\"",
+     "zh": "星期五，她回到頂樓的辦公室。「謝謝你們給我這個機會，」她說，她很驚訝自己的聲音這麼平靜，「我想先在加州念完高中，想跟朋友一起畢業。畢業之後，如果你們還要我，我會再來試鏡。」那位男士看了她一會兒，用韓文說了一句話，翻譯笑了。「他說這是一個非常成熟的回答。門會一直開著。」"
+    },
+    {
+     "en": "Saying goodbye to Mina was the hardest part. They cried in the airport, promised to call every week, and made plans to perform \"Three Kitchens\" together someday, on a real stage. On the plane, Ellie opened her notebook. She felt older than she had eight weeks ago, more independent, and strangely calm. She didn't know whether she would ever debut. But she knew who she was when she danced, and nobody could take that away. She turned to a clean page and began to write a new song.",
+     "zh": "跟 Mina 道別是最難的部分。她們在機場哭了，約好每週通電話，還計畫有一天要一起在真正的舞台上表演〈三個廚房〉。在飛機上，Ellie 打開筆記本。她覺得自己比八週前長大了，更獨立，也出奇地平靜。她不知道自己會不會出道，但她知道跳舞時的自己是誰，而那是誰都拿不走的。她翻到新的一頁，開始寫一首新歌。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"guarantee\" mean?",
+     "options": [
+      "保證",
+      "合約",
+      "犧牲",
+      "出道"
+     ],
+     "answer": 0,
+     "explain": "guarantee = 保證。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "sacrifice",
+      "satisfy",
+      "sacred",
+      "surface"
+     ],
+     "answer": 0,
+     "explain": "sacrifice 是「犧牲」。",
+     "speak": "sacrifice"
+    },
+    {
+     "type": "cloze",
+     "prompt": "There is no ____ that you will ever debut.",
+     "options": [
+      "guarantee",
+      "contract",
+      "decision",
+      "promise"
+     ],
+     "answer": 0,
+     "explain": "There is no guarantee... = 不保證……"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the agency offer Ellie?",
+     "options": [
+      "A contract as a full-time trainee",
+      "A debut next month",
+      "Money for college",
+      "A job as a translator"
+     ],
+     "answer": 0,
+     "explain": "offering her a contract as a full-time trainee."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Ellie's parents react to the offer?",
+     "options": [
+      "They said they would support her choice.",
+      "They told her to come home immediately.",
+      "They were angry.",
+      "They signed the contract."
+     ],
+     "answer": 0,
+     "explain": "Whatever you choose, we will support you."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Ellie decide?",
+     "options": [
+      "To finish high school first and audition again later",
+      "To stay in Seoul",
+      "To quit dancing",
+      "To move to Taipei"
+     ],
+     "answer": 0,
+     "explain": "I want to finish high school in California first."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the man call her answer \"mature\"?",
+     "options": [
+      "She made a careful choice and kept the door open.",
+      "She signed quickly.",
+      "She cried.",
+      "She spoke Korean."
+     ],
+     "answer": 0,
+     "explain": "她深思熟慮、不衝動，也保留了未來的機會。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The door is open\" means...",
+     "options": [
+      "You can come back in the future.",
+      "Please leave now.",
+      "The office is not locked.",
+      "You have failed."
+     ],
+     "answer": 0,
+     "explain": "比喻將來還有機會。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of the whole story?",
+     "options": [
+      "Knowing who you are matters more than any score or contract.",
+      "Only debuting counts as success.",
+      "Parents are always right.",
+      "You should never take risks."
+     ],
+     "answer": 0,
+     "explain": "她最大的收穫是知道跳舞時的自己是誰。"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "after": "在…之後",
+    "again": "再一次",
+    "agency": "經紀公司",
+    "ago": "…以前",
+    "airport": "機場",
+    "all": "全部",
+    "already": "已經",
+    "answer": "答案；回答",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "audition": "甄選",
+    "aunt": "阿姨；姑姑",
+    "away": "離開；遠離",
+    "back": "後面",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "behind": "在…後面",
+    "bleeding": "流血的",
+    "both": "兩個都",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "calm": "冷靜的",
+    "chemistry": "化學",
+    "choose": "選擇",
+    "clean": "乾淨的",
+    "come": "來",
+    "complaining": "抱怨",
+    "continued": "繼續（過去式）",
+    "cried": "哭了",
+    "dad": "爸爸",
+    "dance": "舞蹈；跳舞",
+    "danced": "跳舞（過去式）",
+    "decide": "決定",
+    "decision": "決定",
+    "desk": "書桌",
+    "didn't": "沒有（did not）",
+    "discuss": "討論",
+    "door": "門",
+    "dorm": "宿舍",
+    "driving": "開車",
+    "eight": "八",
+    "envelope": "信封",
+    "evaluation": "評鑑",
+    "ever": "曾經",
+    "every": "每一個",
+    "everything": "每件事",
+    "expected": "期望；應該",
+    "explained": "解釋",
+    "family": "家庭（host family 寄宿家庭）",
+    "feet": "腳",
+    "felt": "覺得（feel 的過去式）",
+    "finish": "完成",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "friends": "朋友們",
+    "full": "滿的",
+    "future": "未來",
+    "gave": "給（過去式）",
+    "give": "給",
+    "given": "被給予",
+    "goodbye": "再見",
+    "graduate": "畢業生；畢業",
+    "gray": "灰色的",
+    "harder": "更難的",
+    "hardest": "最難的",
+    "head": "頭",
+    "high": "高的（high school 高中）",
+    "home": "家",
+    "homesickness": "思鄉之情",
+    "hurt": "痛；受傷",
+    "independent": "獨立的",
+    "inside": "在裡面",
+    "international": "國際的",
+    "interpreter": "口譯員",
+    "kitchens": "廚房（複數）",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "least": "至少（at least）",
+    "lessons": "課程（複數）",
+    "life": "生活；人生",
+    "lists": "名單（複數）",
+    "live": "居住",
+    "lives": "住",
+    "long": "長的；很久",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "man": "男人",
+    "many": "很多",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "monday": "星期一",
+    "more": "更多",
+    "most": "大部分",
+    "nearby": "附近的",
+    "never": "從來沒有",
+    "new": "新的",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "normal": "正常的",
+    "notebook": "筆記本",
+    "offering": "提供",
+    "office": "辦公室",
+    "older": "更年長的",
+    "one": "一；一個",
+    "open": "打開",
+    "opened": "打開了",
+    "opportunity": "機會",
+    "page": "頁",
+    "parents": "父母",
+    "part": "部分；一段",
+    "perform": "表演",
+    "performance": "表演",
+    "plane": "飛機",
+    "plans": "計畫（複數）",
+    "program": "計畫；課程",
+    "promised": "答應（過去式）",
+    "quiet": "安靜的",
+    "rankings": "排名",
+    "real": "真的",
+    "realistic": "務實的",
+    "realized": "發現；意識到",
+    "requires": "要求；規定",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "say": "說",
+    "saying": "說",
+    "says": "說",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "seen": "看過（see 的過去分詞）",
+    "shown": "顯示；讓…看到（過去分詞）",
+    "smile": "微笑",
+    "someday": "有一天",
+    "something": "某個東西",
+    "song": "歌",
+    "special": "特別的",
+    "spoke": "說話（speak 的過去式）",
+    "stage": "舞台",
+    "stay": "住；待",
+    "still": "還是；仍然",
+    "strangely": "莫名地",
+    "study": "讀書；學習",
+    "suit": "西裝",
+    "surprised": "驚訝的",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "taking": "上（課）；接受",
+    "talked": "講話",
+    "thank": "謝謝",
+    "thick": "厚的",
+    "thing": "事情；東西",
+    "think": "想；思考",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "toes": "腳趾（複數）",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "top": "上面；頂端",
+    "train": "訓練",
+    "trainee": "練習生",
+    "trainees": "練習生（複數）",
+    "training": "訓練",
+    "translated": "翻譯（過去式）",
+    "turned": "轉；變成",
+    "two": "二",
+    "understand": "懂",
+    "until": "直到",
+    "videos": "影片（複數）",
+    "voice": "聲音",
+    "walked": "走",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "whatever": "不管什麼",
+    "whether": "是否",
+    "write": "寫",
+    "wrong": "錯的；不對勁",
+    "years": "年；歲",
+    "yet": "然而；卻"
+   }
+  }
+ ]
+}

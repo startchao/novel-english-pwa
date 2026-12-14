@@ -1,0 +1,2388 @@
+{
+ "id": "game-jam",
+ "level": 3,
+ "title": "The 48-Hour Game Jam",
+ "titleZh": "四十八小時遊戲馬拉松",
+ "author": "原創分級故事",
+ "levelNote": "L3・國二到國三・每課約 380–420 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#6c3fc5",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十三歲的 Leo 下棋很強，玩遊戲更強。這個週末，他要和三個陌生人在四十八小時內，從零做出一款遊戲。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Poster",
+   "zhTitle": "那張海報",
+   "words": [
+    {
+     "en": "poster",
+     "pos": "n.",
+     "ipa": "/ˈpoʊstɚ/",
+     "zh": "海報",
+     "exEn": "There's a poster on the wall.",
+     "exZh": "牆上有一張海報。"
+    },
+    {
+     "en": "event",
+     "pos": "n.",
+     "ipa": "/ɪˈvent/",
+     "zh": "活動",
+     "exEn": "The event starts at nine.",
+     "exZh": "活動九點開始。"
+    },
+    {
+     "en": "theme",
+     "pos": "n.",
+     "ipa": "/θiːm/",
+     "zh": "主題",
+     "exEn": "The theme of the party is space.",
+     "exZh": "派對的主題是太空。"
+    },
+    {
+     "en": "team",
+     "pos": "n.",
+     "ipa": "/tiːm/",
+     "zh": "隊伍；團隊",
+     "exEn": "Our team won!",
+     "exZh": "我們隊贏了！"
+    },
+    {
+     "en": "experience",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪriəns/",
+     "zh": "經驗",
+     "exEn": "I have no experience.",
+     "exZh": "我沒有經驗。"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I'm nervous about the test.",
+     "exZh": "我對考試很緊張。"
+    },
+    {
+     "en": "allow",
+     "pos": "v.",
+     "ipa": "/əˈlaʊ/",
+     "zh": "允許",
+     "exEn": "Phones are not allowed in class.",
+     "exZh": "上課不准用手機。",
+     "forms": "allowed"
+    },
+    {
+     "en": "sign up",
+     "pos": "v.",
+     "ipa": "/saɪn ʌp/",
+     "zh": "報名",
+     "exEn": "Did you sign up for the trip?",
+     "exZh": "你報名那趟旅行了嗎？"
+    },
+    {
+     "en": "prize",
+     "pos": "n.",
+     "ipa": "/praɪz/",
+     "zh": "獎品；獎",
+     "exEn": "She won first prize.",
+     "exZh": "她得了第一名。"
+    },
+    {
+     "en": "convince",
+     "pos": "v.",
+     "ipa": "/kənˈvɪns/",
+     "zh": "說服",
+     "exEn": "I convinced my dad.",
+     "exZh": "我說服了我爸。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You have forty-eight hours to make a game.",
+     "zh": "你們有四十八小時可以做出一款遊戲。"
+    },
+    {
+     "en": "You don't need any experience.",
+     "zh": "你不需要任何經驗。"
+    },
+    {
+     "en": "Leo had to convince his mom.",
+     "zh": "Leo 得說服他媽媽。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Leo Chen was thirteen, and he was good at two things: chess and video games. He could beat his dad at chess in fifteen moves, and he could finish most phone games in a weekend. But he had never made a game himself. He didn't even know where to start.",
+     "zh": "陳 Leo 十三歲，他擅長兩件事：西洋棋和電玩。他十五步內就能在西洋棋上贏過爸爸，大部分手機遊戲一個週末就能破關。但他從來沒有自己做過遊戲，甚至不知道該從哪裡開始。"
+    },
+    {
+     "en": "Then, on Monday, he saw a poster in the school library. It was bright green, with a pixel dinosaur in the corner. \"City Youth Game Jam! You have forty-eight hours to make a game. Teams of four. Ages 12 to 18. You don't need any experience. Food and drinks provided. First prize: a trip to the Taipei Game Show.\"",
+     "zh": "星期一，他在學校圖書館看到一張海報。海報是亮綠色的，角落有一隻像素恐龍。「城市青少年遊戲馬拉松！你們有四十八小時可以做出一款遊戲。四人一隊，十二到十八歲。不需要任何經驗。提供餐點飲料。首獎：台北國際電玩展之旅。」"
+    },
+    {
+     "en": "Leo read it three times. A game jam, he learned later, is an event where people make a game in a very short time. At the start, the organizers announce a theme, and every team must make a game about that theme. Nobody knows the theme before the event, so nobody can prepare. Everyone starts from zero.",
+     "zh": "Leo 讀了三遍。他後來才知道，「遊戲馬拉松」（Game Jam）是一種在很短時間內做出遊戲的活動。一開始，主辦單位會宣布一個主題，每一隊都必須做出跟主題有關的遊戲。活動前沒有人知道主題，所以沒有人能事先準備，大家都從零開始。"
+    },
+    {
+     "en": "\"That's crazy,\" his best friend Owen said at lunch. \"Forty-eight hours? You'll get two hours of sleep.\" Owen didn't want to go. \"Also, you don't know anyone. They put you on a team with strangers.\" Leo felt nervous about that part too. At school, he was the quiet kid who played Go in the library at lunch. Talking to strangers was harder than any game.",
+     "zh": "「太瘋狂了，」他最好的朋友 Owen 在午餐時說，「四十八小時？你只能睡兩個小時。」Owen 不想去。「而且你誰都不認識，他們會把你跟陌生人分在同一隊。」Leo 對這部分也很緊張。在學校，他是那個午休時在圖書館下圍棋的安靜小孩。跟陌生人說話比任何遊戲都難。"
+    },
+    {
+     "en": "The hardest part, however, was his mom. \"Two nights away from home? Making games?\" she said. \"You already play games too much.\" Leo had to convince his mom. He made a plan, like a chess player. First, he showed her the website. The event was at the public library, with adult helpers all night. Second, he promised to finish all his homework before Friday. Third, he said the magic words: \"It's not playing games. It's learning to code.\"",
+     "zh": "不過最難搞定的是他媽媽。「兩個晚上不在家？做遊戲？」她說，「你已經玩太多遊戲了。」Leo 得說服他媽媽。他像下棋一樣擬了一個計畫。第一，他給她看活動網站：活動在市立圖書館，整晚都有大人在場協助。第二，他保證星期五前把所有功課寫完。第三，他說出了神奇咒語：「這不是在玩遊戲，是在學寫程式。」"
+    },
+    {
+     "en": "His mom looked at him for a long time. Then she smiled. \"Okay. You're allowed to go. But you call me every night.\" That evening, Leo went online to sign up. There was one question on the form: \"What can you do? Code, art, music, or ideas?\" Leo thought about it for a while. Then he checked the last box: \"Ideas.\" He hoped it would be enough.",
+     "zh": "媽媽看了他很久，然後笑了。「好，你可以去。但每天晚上都要打電話給我。」那天晚上，Leo 上網報名。表單上有一個問題：「你會做什麼？程式、美術、音樂，還是點子？」Leo 想了一會兒，然後勾了最後一格：「點子」。他希望這樣就夠了。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"convince\" mean?",
+     "options": [
+      "說服",
+      "允許",
+      "報名",
+      "準備"
+     ],
+     "answer": 0,
+     "explain": "convince = 說服。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "experience",
+      "experiment",
+      "expensive",
+      "expression"
+     ],
+     "answer": 0,
+     "explain": "experience 是「經驗」。",
+     "speak": "experience"
+    },
+    {
+     "type": "cloze",
+     "prompt": "You have forty-eight hours to make a game. Teams of ____.",
+     "options": [
+      "four",
+      "two",
+      "ten",
+      "forty"
+     ],
+     "answer": 0,
+     "explain": "Teams of four. 四人一隊。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why can't anyone prepare before a game jam?",
+     "options": [
+      "Nobody knows the theme before the event.",
+      "The computers are new.",
+      "There is no internet.",
+      "The teams are secret."
+     ],
+     "answer": 0,
+     "explain": "Nobody knows the theme before the event, so nobody can prepare."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Leo nervous about?",
+     "options": [
+      "Working with strangers",
+      "Losing to his dad",
+      "Missing lunch",
+      "Reading the poster"
+     ],
+     "answer": 0,
+     "explain": "They put you on a team with strangers... Leo felt nervous about that part too."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which was NOT part of Leo's plan to convince his mom?",
+     "options": [
+      "Paying for the trip himself",
+      "Showing her the website",
+      "Finishing his homework",
+      "Saying it's learning to code"
+     ],
+     "answer": 0,
+     "explain": "他的三步計畫沒有提到自己付錢。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He said the magic words.\" What are \"magic words\" here?",
+     "options": [
+      "Words that make someone say yes",
+      "A spell from a game",
+      "Words in English class",
+      "A secret password"
+     ],
+     "answer": 0,
+     "explain": "magic words 指能讓對方點頭的關鍵說法。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Leo check \"Ideas\" on the form?",
+     "options": [
+      "He can't code, draw, or make music yet.",
+      "He is the best coder.",
+      "Owen told him to.",
+      "It was the only box."
+     ],
+     "answer": 0,
+     "explain": "他沒做過遊戲，只有點子。"
+    },
+    {
+     "type": "main",
+     "prompt": "What happens in this lesson?",
+     "options": [
+      "Leo decides to join a game jam and gets his mom's OK.",
+      "Leo wins a game jam.",
+      "Leo meets his team.",
+      "Leo learns to code."
+     ],
+     "answer": 0,
+     "explain": "Leo 看到海報、說服媽媽並報名。"
+    }
+   ],
+   "gloss": {
+    "adult": "成人；大人",
+    "ages": "年齡（複數）",
+    "all": "全部",
+    "allowed": "允許",
+    "already": "已經",
+    "announce": "宣布",
+    "any": "任何",
+    "anyone": "任何人",
+    "art": "美術",
+    "away": "離開；遠離",
+    "beat": "打敗",
+    "before": "在…之前",
+    "best": "最好的",
+    "box": "盒子",
+    "bright": "明亮的",
+    "call": "叫；打電話",
+    "checked": "檢查",
+    "chess": "西洋棋",
+    "city": "城市",
+    "code": "程式碼；寫程式",
+    "corner": "角落",
+    "crazy": "瘋狂的",
+    "dad": "爸爸",
+    "didn't": "沒有（did not）",
+    "dinosaur": "恐龍",
+    "don't": "不（do not）",
+    "drinks": "飲料",
+    "eight": "八",
+    "enough": "足夠的",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everyone": "每個人",
+    "experience": "經驗；經歷",
+    "felt": "覺得（feel 的過去式）",
+    "fifteen": "十五",
+    "finish": "完成",
+    "first": "第一",
+    "food": "食物",
+    "form": "表單",
+    "forty": "四十",
+    "four": "四",
+    "friday": "星期五",
+    "friend": "朋友",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "get": "得到",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "green": "綠色的",
+    "harder": "更難的",
+    "hardest": "最難的",
+    "helpers": "協助人員（複數）",
+    "himself": "他自己",
+    "home": "家",
+    "homework": "功課",
+    "hoped": "希望（過去式）",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "ideas": "點子；想法",
+    "it's": "它是（it is）",
+    "jam": "（遊戲）馬拉松活動",
+    "kid": "小孩",
+    "know": "認識；知道",
+    "knows": "知道",
+    "last": "最後的",
+    "later": "之後",
+    "learned": "學會了",
+    "learning": "正在學",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "magic": "魔術；魔法",
+    "make": "做；製作",
+    "making": "製作",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "most": "大部分",
+    "moves": "移動",
+    "much": "很多",
+    "music": "音樂",
+    "need": "需要",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "night": "晚上",
+    "nights": "晚上",
+    "nobody": "沒有人",
+    "okay": "好的",
+    "one": "一；一個",
+    "online": "網路上",
+    "organizers": "主辦單位（複數）",
+    "part": "部分；一段",
+    "people": "人們",
+    "phone": "手機",
+    "pixel": "像素",
+    "plan": "計畫",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "player": "選手；下棋的人",
+    "playing": "玩；下（棋）",
+    "poster": "海報",
+    "prepare": "準備",
+    "prize": "獎",
+    "promised": "答應（過去式）",
+    "provided": "提供（過去分詞）",
+    "public": "公共的",
+    "put": "放",
+    "question": "題目；問題",
+    "quiet": "安靜的",
+    "read": "讀",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "school": "學校",
+    "second": "第二；一秒",
+    "short": "短的",
+    "show": "表演給…看",
+    "showed": "給…看",
+    "sign": "牌子；標誌；報名（sign up）",
+    "sleep": "睡覺",
+    "smiled": "微笑",
+    "start": "開始",
+    "starts": "開始",
+    "strangers": "陌生人",
+    "talking": "說話",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "that's": "那是（that is）",
+    "theme": "主題",
+    "things": "事情",
+    "third": "第三",
+    "thirteen": "十三",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "trip": "出門；旅程",
+    "two": "二",
+    "video": "影片",
+    "want": "想要",
+    "website": "網站",
+    "weekend": "週末",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "words": "話；字",
+    "you'll": "你將會（you will）",
+    "you're": "你是（you are）",
+    "youth": "青少年",
+    "zero": "零"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Strangers and a Theme",
+   "zhTitle": "陌生人與主題",
+   "words": [
+    {
+     "en": "introduce",
+     "pos": "v.",
+     "ipa": "/ˌɪntrəˈduːs/",
+     "zh": "介紹",
+     "exEn": "Let me introduce myself.",
+     "exZh": "讓我自我介紹一下。"
+    },
+    {
+     "en": "artist",
+     "pos": "n.",
+     "ipa": "/ˈɑːrtɪst/",
+     "zh": "畫家；藝術家",
+     "exEn": "She is an artist.",
+     "exZh": "她是一位畫家。"
+    },
+    {
+     "en": "announce",
+     "pos": "v.",
+     "ipa": "/əˈnaʊns/",
+     "zh": "宣布",
+     "exEn": "They announced the winner.",
+     "exZh": "他們宣布了贏家。"
+    },
+    {
+     "en": "brainstorm",
+     "pos": "v.",
+     "ipa": "/ˈbreɪnstɔːrm/",
+     "zh": "腦力激盪",
+     "exEn": "Let's brainstorm some ideas.",
+     "exZh": "我們來腦力激盪一些點子。"
+    },
+    {
+     "en": "silly",
+     "pos": "adj.",
+     "ipa": "/ˈsɪli/",
+     "zh": "傻的；好笑的",
+     "exEn": "That's a silly idea.",
+     "exZh": "那是個好笑的點子。"
+    },
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑːrɡjuː/",
+     "zh": "爭論",
+     "exEn": "They argued about money.",
+     "exZh": "他們為錢吵架。"
+    },
+    {
+     "en": "decide",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/",
+     "zh": "決定",
+     "exEn": "I can't decide.",
+     "exZh": "我決定不了。"
+    },
+    {
+     "en": "simple",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpəl/",
+     "zh": "簡單的",
+     "exEn": "Keep it simple.",
+     "exZh": "保持簡單。"
+    },
+    {
+     "en": "player",
+     "pos": "n.",
+     "ipa": "/ˈpleɪɚ/",
+     "zh": "玩家；選手",
+     "exEn": "The player moves left.",
+     "exZh": "玩家往左移動。"
+    },
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/ruːl/",
+     "zh": "規則",
+     "exEn": "What are the rules?",
+     "exZh": "規則是什麼？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It's up to you.",
+     "zh": "由你們決定。"
+    },
+    {
+     "en": "Every idea was either too big or too silly.",
+     "zh": "每個點子不是太大就是太傻。"
+    },
+    {
+     "en": "Let's keep it simple.",
+     "zh": "我們保持簡單吧。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Friday at six p.m., the library's basement was full of teenagers, laptops, and pizza boxes. A woman with purple hair stood on a chair. \"Welcome to the Game Jam! Find your team by the color on your name tag.\" Leo looked down. His tag was orange. He walked to the orange table and sat down. Three people were already there.",
+     "zh": "星期五晚上六點，圖書館地下室擠滿了青少年、筆電和披薩盒。一位紫頭髮的女士站在椅子上。「歡迎來到遊戲馬拉松！請照名牌的顏色找到你的隊伍。」Leo 低頭一看，他的名牌是橘色的。他走到橘色的桌子坐下，那裡已經有三個人了。"
+    },
+    {
+     "en": "\"Hi, I'm Priya,\" said a tall girl with headphones around her neck. \"I'm sixteen. I code. Mostly Python, a little game stuff.\" Next to her was a boy with a sketchbook. \"Sam. Fourteen. I'm an artist. I draw pixel characters.\" The last one was a small girl who looked about twelve. She held a tiny keyboard. \"I'm Mei. I make music.\" Then they all looked at Leo. He had to introduce himself. \"Leo. Thirteen. I... have ideas,\" he said. Sam laughed, but in a friendly way.",
+     "zh": "「嗨，我是 Priya，」一個脖子上掛著耳機的高個子女生說，「我十六歲，負責寫程式，大多用 Python，也會一點做遊戲的東西。」她旁邊是一個拿著素描本的男生。「Sam，十四歲。我是畫畫的，畫像素角色。」最後一個是看起來大約十二歲的小女生，抱著一台迷你鍵盤。「我是 Mei，我做音樂。」接著大家都看向 Leo。他得自我介紹。「Leo，十三歲。我……有點子，」他說。Sam 笑了，但是很友善的那種笑。"
+    },
+    {
+     "en": "At seven o'clock, the purple-haired woman announced the theme. A big screen showed two words: ONLY ONE. \"Your game must be about the idea of 'only one,'\" she said. \"Only one life, only one button, only one move. It's up to you. Go!\" The room exploded with noise.",
+     "zh": "七點，紫頭髮女士宣布主題。大螢幕上出現兩個字：ONLY ONE（只有一個）。「你們的遊戲必須跟『只有一個』這個概念有關，」她說，「只有一條命、只有一個按鈕、只能走一步，由你們決定。開始！」整個房間瞬間炸開了鍋。"
+    },
+    {
+     "en": "The orange team began to brainstorm. Sam wanted a game about the only dragon left in the world, with a huge map and ten levels. Priya said it was too big. \"We have forty-eight hours, not forty-eight days.\" Mei wanted a game where you only have one music note. Sam said that was silly. They started to argue. After an hour, they had a long list on the whiteboard, but every idea was either too big or too silly.",
+     "zh": "橘隊開始腦力激盪。Sam 想做一款關於世界上最後一隻龍的遊戲，有超大地圖和十個關卡。Priya 說太大了。「我們只有四十八小時，不是四十八天。」Mei 想做一款只有一個音符的遊戲，Sam 說那太傻了。他們開始爭論。一個小時後，白板上列了長長一串，但每個點子不是太大就是太傻。"
+    },
+    {
+     "en": "Leo was quiet the whole time. He was thinking about chess. In chess, every move matters, because you can't take it back. Finally, he spoke. \"What if the player can only make one move per level? Like a chess puzzle. You see the whole board, you think, and then you get one move. If it's right, you win. If it's wrong, you start again.\"",
+     "zh": "Leo 整段時間都很安靜，他在想西洋棋。下棋時，每一步都很重要，因為走了就不能反悔。最後，他開口了。「如果玩家每一關只能走一步呢？像西洋棋殘局題。你看得到整個棋盤，你思考，然後你只有一步。對了就過關，錯了就重來。」"
+    },
+    {
+     "en": "The table was silent. Then Priya nodded. \"I can code that. The rules are simple.\" Sam was already drawing. \"The pieces could be little animals.\" Mei smiled. \"And every time you win, a new note plays. At the end, all the notes make a song.\" They decided in five minutes. \"Let's keep it simple,\" Priya said, \"and make it really good.\" Leo felt something warm in his chest. His idea was enough.",
+     "zh": "桌邊一片安靜。接著 Priya 點點頭。「我寫得出來，規則很簡單。」Sam 已經開始畫了。「棋子可以是小動物。」Mei 笑了。「而且每次過關就會響起一個新音符，到最後，所有音符會組成一首歌。」他們五分鐘就做好了決定。「我們保持簡單吧，」Priya 說，「然後把它做得很好。」Leo 胸口一陣溫暖。他的點子夠用了。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"brainstorm\" mean?",
+     "options": [
+      "腦力激盪",
+      "宣布",
+      "爭論",
+      "介紹"
+     ],
+     "answer": 0,
+     "explain": "brainstorm = 腦力激盪。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "announce",
+      "announced",
+      "account",
+      "amount"
+     ],
+     "answer": 0,
+     "explain": "announce 是「宣布」。",
+     "speak": "announce"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Every idea was either too big or too ____.",
+     "options": [
+      "silly",
+      "simple",
+      "small",
+      "slow"
+     ],
+     "answer": 0,
+     "explain": "too big or too silly 不是太大就是太傻。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Sam do on the team?",
+     "options": [
+      "He draws pixel characters.",
+      "He writes code.",
+      "He makes music.",
+      "He has ideas."
+     ],
+     "answer": 0,
+     "explain": "I'm an artist. I draw pixel characters."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Priya say no to the dragon game?",
+     "options": [
+      "It was too big for 48 hours.",
+      "She doesn't like dragons.",
+      "It was too silly.",
+      "Sam can't draw dragons."
+     ],
+     "answer": 0,
+     "explain": "We have forty-eight hours, not forty-eight days."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Leo's idea come from?",
+     "options": [
+      "Chess, where every move matters",
+      "A movie",
+      "Mei's music",
+      "The poster"
+     ],
+     "answer": 0,
+     "explain": "He was thinking about chess. In chess, every move matters."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The room exploded with noise.\" What does this mean?",
+     "options": [
+      "Suddenly everyone started talking loudly.",
+      "Something blew up.",
+      "The lights went out.",
+      "Everyone left."
+     ],
+     "answer": 0,
+     "explain": "exploded with noise 指突然一片吵雜。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How does Leo feel at the end?",
+     "options": [
+      "Happy and accepted",
+      "Angry at Sam",
+      "Bored",
+      "Worried about his mom"
+     ],
+     "answer": 0,
+     "explain": "Leo felt something warm in his chest. His idea was enough."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main event of this lesson?",
+     "options": [
+      "The team meets and chooses Leo's idea.",
+      "The team wins the prize.",
+      "Leo goes home early.",
+      "Priya finishes the code."
+     ],
+     "answer": 0,
+     "explain": "隊伍組成並採用了 Leo 的點子。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "already": "已經",
+    "animals": "動物（複數）",
+    "announced": "宣布（過去式）",
+    "around": "在…周圍；到處",
+    "back": "後面",
+    "basement": "地下室",
+    "because": "因為",
+    "began": "開始（begin 的過去式）",
+    "big": "大的",
+    "board": "棋盤",
+    "boxes": "箱子",
+    "boy": "男孩",
+    "brainstorm": "腦力激盪；發想點子",
+    "button": "按鈕",
+    "can't": "不能",
+    "chair": "椅子",
+    "characters": "角色（複數）",
+    "chess": "西洋棋",
+    "chest": "胸口",
+    "code": "程式碼；寫程式",
+    "color": "顏色",
+    "days": "天（複數）",
+    "decided": "決定",
+    "down": "向下",
+    "dragon": "龍",
+    "draw": "畫",
+    "drawing": "圖畫",
+    "eight": "八",
+    "either": "也（不）",
+    "end": "結尾",
+    "enough": "足夠的",
+    "every": "每一個",
+    "exploded": "爆發",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "find": "找到",
+    "five": "五",
+    "forty": "四十",
+    "fourteen": "十四",
+    "friday": "星期五",
+    "friendly": "友善的",
+    "full": "滿的",
+    "game": "比賽；一盤棋；遊戲",
+    "get": "得到",
+    "girl": "女孩",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "hair": "頭髮",
+    "haired": "…頭髮的",
+    "headphones": "耳機",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "hi": "嗨",
+    "himself": "他自己",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "huge": "巨大的",
+    "i'm": "我是（I am）",
+    "idea": "點子",
+    "ideas": "點子；想法",
+    "introduce": "介紹",
+    "it's": "它是（it is）",
+    "jam": "（遊戲）馬拉松活動",
+    "keep": "一直（keep + V-ing）；保留",
+    "keyboard": "鍵盤",
+    "laptops": "筆電（複數）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "left": "剩下；左邊；離開",
+    "let's": "我們一起…吧",
+    "level": "關卡；等級",
+    "levels": "關卡（複數）",
+    "library's": "圖書館的",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "list": "名單",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looked": "看了",
+    "m": "（p.m. 下午）",
+    "make": "做；製作",
+    "map": "地圖",
+    "matters": "重要",
+    "minutes": "分鐘",
+    "mostly": "大部分",
+    "move": "移動",
+    "music": "音樂",
+    "name": "名字",
+    "neck": "脖子",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nodded": "點頭",
+    "noise": "吵鬧聲",
+    "note": "紙條；筆記",
+    "notes": "音符",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "orange": "橘色的",
+    "p": "（p.m. 下午）",
+    "people": "人們",
+    "per": "每",
+    "pieces": "一塊塊",
+    "pixel": "像素",
+    "pizza": "披薩",
+    "player": "選手；下棋的人",
+    "plays": "玩；下（棋）",
+    "purple": "紫色的",
+    "puzzle": "謎題",
+    "quiet": "安靜的",
+    "really": "真的",
+    "right": "右邊；對的",
+    "room": "房間",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "screen": "螢幕；銀幕",
+    "see": "看見",
+    "seven": "七",
+    "showed": "給…看",
+    "silent": "安靜的；沉默的",
+    "silly": "傻氣的",
+    "simple": "簡單的",
+    "six": "六",
+    "sixteen": "十六",
+    "sketchbook": "素描本",
+    "small": "小的",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "song": "歌",
+    "spoke": "說話（speak 的過去式）",
+    "start": "開始",
+    "started": "開始",
+    "stood": "站（stand 的過去式）",
+    "stuff": "東西",
+    "table": "桌子",
+    "tag": "標籤；name tag 名牌",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "tall": "高的",
+    "team": "隊伍",
+    "teenagers": "青少年（複數）",
+    "ten": "十",
+    "theme": "主題",
+    "think": "想；思考",
+    "thinking": "想；思考",
+    "thirteen": "十三",
+    "three": "三",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "twelve": "十二",
+    "two": "二",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "warm": "溫暖的",
+    "way": "方式（by the way 對了）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "whiteboard": "白板",
+    "whole": "整個",
+    "win": "贏",
+    "woman": "女士",
+    "words": "話；字",
+    "world": "世界",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 3,
+   "title": "Bugs at Midnight",
+   "zhTitle": "半夜的 bug",
+   "words": [
+    {
+     "en": "bug",
+     "pos": "n.",
+     "ipa": "/bʌɡ/",
+     "zh": "（程式的）錯誤；蟲",
+     "exEn": "There's a bug in the code.",
+     "exZh": "程式裡有一個 bug。"
+    },
+    {
+     "en": "screen",
+     "pos": "n.",
+     "ipa": "/skriːn/",
+     "zh": "螢幕",
+     "exEn": "The screen went black.",
+     "exZh": "螢幕變黑了。"
+    },
+    {
+     "en": "crash",
+     "pos": "v.",
+     "ipa": "/kræʃ/",
+     "zh": "當機；撞",
+     "exEn": "My computer crashed.",
+     "exZh": "我的電腦當機了。",
+     "forms": "crashed, crashes"
+    },
+    {
+     "en": "frustrated",
+     "pos": "adj.",
+     "ipa": "/ˈfrʌstreɪtɪd/",
+     "zh": "挫折的；沮喪的",
+     "exEn": "I feel frustrated.",
+     "exZh": "我覺得很挫折。"
+    },
+    {
+     "en": "test",
+     "pos": "v.",
+     "ipa": "/test/",
+     "zh": "測試",
+     "exEn": "Let's test it again.",
+     "exZh": "我們再測試一次。"
+    },
+    {
+     "en": "solve",
+     "pos": "v.",
+     "ipa": "/sɑːlv/",
+     "zh": "解決",
+     "exEn": "We solved the problem.",
+     "exZh": "我們解決了問題。",
+     "forms": "solved"
+    },
+    {
+     "en": "step",
+     "pos": "n.",
+     "ipa": "/step/",
+     "zh": "步驟；一步",
+     "exEn": "Do it step by step.",
+     "exZh": "一步一步來。"
+    },
+    {
+     "en": "tired",
+     "pos": "adj.",
+     "ipa": "/taɪrd/",
+     "zh": "累的",
+     "exEn": "I'm too tired.",
+     "exZh": "我太累了。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "Everyone makes mistakes.",
+     "exZh": "每個人都會犯錯。"
+    },
+    {
+     "en": "helpful",
+     "pos": "adj.",
+     "ipa": "/ˈhelpfəl/",
+     "zh": "有幫助的",
+     "exEn": "Thanks, that's helpful.",
+     "exZh": "謝謝，這很有幫助。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Every time a piece moved, the game crashed.",
+     "zh": "每次棋子一動，遊戲就當機。"
+    },
+    {
+     "en": "When something breaks, you check what changed.",
+     "zh": "東西壞掉的時候，就檢查哪裡變了。"
+    },
+    {
+     "en": "Can you explain it to me, step by step?",
+     "zh": "你可以一步一步解釋給我聽嗎？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "By Saturday night, the orange team had a lot. Sam had drawn a rabbit, a fox, a turtle, and a tiny owl. Mei had recorded twenty short notes on her keyboard. Priya had built the board and the pieces. On the screen, it already looked like a real game. There was only one problem. Every time a piece moved, the game crashed.",
+     "zh": "到了星期六晚上，橘隊已經做出很多東西。Sam 畫好了兔子、狐狸、烏龜和一隻小貓頭鷹。Mei 用她的鍵盤錄了二十個短音符。Priya 做好了棋盤和棋子。螢幕上看起來已經像一款真正的遊戲了。只有一個問題：每次棋子一動，遊戲就當機。"
+    },
+    {
+     "en": "\"I don't understand,\" Priya said. She had been fixing the same bug for three hours. Her eyes were red. \"It worked this afternoon. Now it crashes every time.\" She hit the table with her hand. Sam and Mei looked at each other. They couldn't help, because they couldn't read code. It was almost midnight, and the whole team felt frustrated and tired.",
+     "zh": "「我搞不懂，」Priya 說。她已經修同一個 bug 修了三個小時，眼睛都紅了。「下午還好好的，現在每次都當機。」她用手拍了一下桌子。Sam 和 Mei 互看一眼。他們幫不上忙，因為他們看不懂程式。快要半夜了，全隊都又挫折又累。"
+    },
+    {
+     "en": "Leo couldn't read code either. But he had an idea. \"Can you explain it to me, step by step?\" he asked. \"Like when you explain a chess game. What happens first? What happens next?\" Priya sighed. \"You won't understand.\" \"Maybe not,\" said Leo. \"But try.\" So she started. \"First, the player clicks a piece. Then the game checks the move. Then the piece moves. Then the game checks if you won.\"",
+     "zh": "Leo 也看不懂程式，但他有個點子。「你可以一步一步解釋給我聽嗎？」他問，「就像在講解一盤棋。先發生什麼？接著發生什麼？」Priya 嘆了口氣。「你不會懂的。」「也許吧，」Leo 說，「但試試看。」於是她開始說。「首先，玩家點一個棋子。然後遊戲檢查這一步。然後棋子移動。然後遊戲檢查你有沒有贏。」"
+    },
+    {
+     "en": "\"Wait,\" Leo said. \"When does the music play?\" Priya stopped. She looked at the screen. \"The music... plays when the piece moves. Mei's new notes.\" She scrolled down quickly. Then she laughed, a little crazy. \"Here! The game looks for a note called 'win_note_1,' but the file is called 'Win_Note_1.' One big letter. That's the whole bug.\" She fixed it, and they tested it again. The rabbit jumped across the board. A sweet note played. Nothing crashed.",
+     "zh": "「等等，」Leo 說，「音樂是什麼時候播的？」Priya 停住了，看著螢幕。「音樂……是在棋子移動的時候播，Mei 的新音符。」她快速往下滑，接著笑了出來，笑得有點瘋。「這裡！遊戲在找一個叫 'win_note_1' 的音符，但檔名是 'Win_Note_1'。就差一個大寫字母，這就是整個 bug。」她改好之後，他們再測試一次。兔子跳過棋盤，響起一個好聽的音符。沒有當機。"
+    },
+    {
+     "en": "The team cheered so loudly that the next table told them to be quiet. \"How did you know?\" Priya asked Leo. \"I didn't,\" he said. \"But you changed two things today: the code and the music. When something breaks, you check what changed.\" Priya shook her head and smiled. \"That's actually really helpful. Programmers call it debugging. You're a natural.\"",
+     "zh": "全隊歡呼得太大聲，隔壁桌叫他們小聲一點。「你怎麼知道的？」Priya 問 Leo。「我不知道啊，」他說，「但你今天改了兩樣東西：程式和音樂。東西壞掉的時候，就檢查哪裡變了。」Priya 搖搖頭笑了。「這真的很有幫助。寫程式的人把這叫做除錯（debugging）。你很有天分。」"
+    },
+    {
+     "en": "At one a.m., Leo called his mom, as he had promised. \"Are you sleeping?\" she asked. \"Not yet,\" he said. \"We had a bug, and we solved it.\" He tried to explain the whole story, but he was too excited, and it came out all mixed up. His mom just laughed. \"It sounds like a good mistake,\" she said. \"Now go to sleep.\"",
+     "zh": "凌晨一點，Leo 照約定打電話給媽媽。「你在睡了嗎？」她問。「還沒，」他說，「我們遇到一個 bug，然後我們解決了。」他想把整件事說清楚，但他太興奮了，講得亂七八糟。媽媽只是笑了。「聽起來是個很好的錯誤，」她說，「現在去睡覺吧。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"frustrated\" mean?",
+     "options": [
+      "挫折的",
+      "累的",
+      "有幫助的",
+      "興奮的"
+     ],
+     "answer": 0,
+     "explain": "frustrated = 挫折的、沮喪的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "crashed",
+      "crushed",
+      "cashed",
+      "crossed"
+     ],
+     "answer": 0,
+     "explain": "crashed 是「當機（過去式）」。",
+     "speak": "crashed"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Can you explain it to me, step by ____?",
+     "options": [
+      "step",
+      "time",
+      "piece",
+      "move"
+     ],
+     "answer": 0,
+     "explain": "step by step = 一步一步。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the bug?",
+     "options": [
+      "A file name had a capital letter.",
+      "The rabbit picture was missing.",
+      "The music was too loud.",
+      "The board was too big."
+     ],
+     "answer": 0,
+     "explain": "The game looks for 'win_note_1,' but the file is called 'Win_Note_1.'"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why couldn't Sam and Mei help Priya?",
+     "options": [
+      "They couldn't read code.",
+      "They were asleep.",
+      "They went home.",
+      "They were arguing."
+     ],
+     "answer": 0,
+     "explain": "They couldn't help, because they couldn't read code."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Leo's rule for finding problems?",
+     "options": [
+      "Check what changed.",
+      "Start again from zero.",
+      "Ask an adult.",
+      "Turn the computer off."
+     ],
+     "answer": 0,
+     "explain": "When something breaks, you check what changed."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"You're a natural.\" What does Priya mean?",
+     "options": [
+      "You have a natural talent for this.",
+      "You like nature.",
+      "You are not tired.",
+      "You are a beginner."
+     ],
+     "answer": 0,
+     "explain": "a natural = 天生很有天分的人。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Leo's mom call it \"a good mistake\"?",
+     "options": [
+      "Leo learned from it and felt proud.",
+      "Leo broke the computer.",
+      "The team lost.",
+      "Leo didn't call her."
+     ],
+     "answer": 0,
+     "explain": "錯誤讓他們學到東西，也讓 Leo 很興奮。"
+    },
+    {
+     "type": "main",
+     "prompt": "What does this lesson show?",
+     "options": [
+      "Explaining a problem step by step can help solve it.",
+      "Coding is impossible.",
+      "Music causes bugs.",
+      "Teams should not stay up late."
+     ],
+     "answer": 0,
+     "explain": "一步步講解讓他們找到 bug。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "actually": "其實；真的",
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "asked": "問；請求",
+    "because": "因為",
+    "big": "大的",
+    "board": "棋盤",
+    "breaks": "壞掉",
+    "built": "建造（過去式）",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "changed": "改變（過去式）",
+    "check": "檢查",
+    "checks": "檢查",
+    "cheered": "歡呼",
+    "chess": "西洋棋",
+    "clicks": "點擊",
+    "code": "程式碼；寫程式",
+    "couldn't": "不能（could not）",
+    "crashed": "撞上",
+    "crashes": "當機",
+    "crazy": "瘋狂的",
+    "debugging": "除錯",
+    "didn't": "沒有（did not）",
+    "don't": "不（do not）",
+    "down": "向下",
+    "drawn": "畫（過去分詞）",
+    "each": "每一個",
+    "either": "也（不）",
+    "every": "每一個",
+    "excited": "興奮的",
+    "explain": "解釋",
+    "eyes": "眼睛",
+    "felt": "覺得（feel 的過去式）",
+    "file": "檔案",
+    "first": "第一",
+    "fixed": "修好（過去式）",
+    "fixing": "修理",
+    "fox": "狐狸",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "hand": "手",
+    "happens": "發生",
+    "head": "頭",
+    "help": "幫忙",
+    "here": "這裡",
+    "hit": "拍；打",
+    "hours": "小時（複數）",
+    "idea": "點子",
+    "jumped": "跳了一下",
+    "keyboard": "鍵盤",
+    "know": "認識；知道",
+    "laughed": "笑了",
+    "letter": "字母",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "lot": "很多（a lot of）",
+    "loudly": "大聲地",
+    "m": "（p.m. 下午）",
+    "maybe": "也許",
+    "midnight": "半夜",
+    "mistake": "錯誤",
+    "mixed": "混在一起的",
+    "mom": "媽媽",
+    "move": "移動",
+    "moved": "移動了",
+    "moves": "移動",
+    "music": "音樂",
+    "natural": "天生很有天分的人",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "note": "紙條；筆記",
+    "notes": "音符",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "one": "一；一個",
+    "orange": "橘色的",
+    "other": "其他的",
+    "owl": "貓頭鷹",
+    "piece": "一塊",
+    "pieces": "一塊塊",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "player": "選手；下棋的人",
+    "plays": "玩；下（棋）",
+    "problem": "問題",
+    "programmers": "程式設計師（複數）",
+    "promised": "答應（過去式）",
+    "quickly": "很快地",
+    "quiet": "安靜的",
+    "rabbit": "兔子",
+    "read": "讀",
+    "real": "真的",
+    "really": "真的",
+    "recorded": "錄製（過去式）",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "screen": "螢幕；銀幕",
+    "scrolled": "滑動（過去式）",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "sighed": "嘆氣（過去式）",
+    "sleep": "睡覺",
+    "sleeping": "睡覺",
+    "smiled": "微笑",
+    "solved": "解決（過去式）",
+    "something": "某個東西",
+    "sounds": "聽起來",
+    "started": "開始",
+    "step": "一步；舞步",
+    "stopped": "停止了",
+    "story": "故事",
+    "sweet": "甜的（sweet potatoes 地瓜）",
+    "table": "桌子",
+    "team": "隊伍",
+    "tested": "測試（過去式）",
+    "that's": "那是（that is）",
+    "things": "事情",
+    "three": "三",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "tired": "累的",
+    "today": "今天",
+    "told": "告訴（tell 的過去式）",
+    "tried": "試過",
+    "try": "試",
+    "turtle": "烏龜",
+    "twenty": "二十",
+    "two": "二",
+    "understand": "懂",
+    "wait": "等",
+    "whole": "整個",
+    "win": "贏",
+    "won": "贏了（win 的過去式）",
+    "won't": "不會（will not）",
+    "worked": "工作",
+    "yet": "然而；卻",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Too Hard",
+   "zhTitle": "太難了",
+   "words": [
+    {
+     "en": "playtest",
+     "pos": "v.",
+     "ipa": "/ˈpleɪtest/",
+     "zh": "試玩",
+     "exEn": "Can you playtest our game?",
+     "exZh": "你可以試玩我們的遊戲嗎？"
+    },
+    {
+     "en": "level",
+     "pos": "n.",
+     "ipa": "/ˈlevəl/",
+     "zh": "關卡；等級",
+     "exEn": "I'm stuck on level five.",
+     "exZh": "我卡在第五關。"
+    },
+    {
+     "en": "confused",
+     "pos": "adj.",
+     "ipa": "/kənˈfjuːzd/",
+     "zh": "困惑的",
+     "exEn": "I'm confused.",
+     "exZh": "我搞糊塗了。"
+    },
+    {
+     "en": "give up",
+     "pos": "v.",
+     "ipa": "/ɡɪv ʌp/",
+     "zh": "放棄",
+     "exEn": "Don't give up!",
+     "exZh": "不要放棄！",
+     "forms": "gave up"
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ipa": "/ˈɑːnɪst/",
+     "zh": "誠實的；坦白的",
+     "exEn": "Be honest. Is it good?",
+     "exZh": "老實說，好不好？"
+    },
+    {
+     "en": "feedback",
+     "pos": "n.",
+     "ipa": "/ˈfiːdbæk/",
+     "zh": "回饋意見",
+     "exEn": "Thanks for your feedback.",
+     "exZh": "謝謝你的意見。"
+    },
+    {
+     "en": "easy",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/",
+     "zh": "簡單的",
+     "exEn": "The first level is easy.",
+     "exZh": "第一關很簡單。"
+    },
+    {
+     "en": "hint",
+     "pos": "n.",
+     "ipa": "/hɪnt/",
+     "zh": "提示",
+     "exEn": "Can you give me a hint?",
+     "exZh": "可以給我一個提示嗎？"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "I'm proud of you.",
+     "exZh": "我以你為榮。"
+    },
+    {
+     "en": "difficult",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/",
+     "zh": "困難的",
+     "exEn": "This puzzle is difficult.",
+     "exZh": "這道謎題很難。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A good game teaches you how to play.",
+     "zh": "好遊戲會教你怎麼玩。"
+    },
+    {
+     "en": "Most players gave up after one minute.",
+     "zh": "大部分玩家一分鐘後就放棄了。"
+    },
+    {
+     "en": "Thanks for being honest.",
+     "zh": "謝謝你這麼坦白。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Sunday morning, the organizers said it was time to playtest. Each team would let other teams try their game and give feedback. Leo was excited. He had designed twelve levels, and he was proud of them. Some were very difficult. Level twelve took even him twenty minutes to solve.",
+     "zh": "星期天早上，主辦單位說試玩時間到了。每一隊都要讓其他隊試玩自己的遊戲並給意見。Leo 很興奮。他設計了十二個關卡，而且很自豪。有些關卡非常難，連他自己解第十二關都花了二十分鐘。"
+    },
+    {
+     "en": "The first player was a boy from the blue team. He looked at the board for ten seconds, clicked the fox, and moved it. Wrong. He tried again. Wrong. After one minute, he stood up. \"Sorry,\" he said. \"I don't get it.\" The next player did the same. And the next. Leo watched them carefully. Most players gave up after one minute. Nobody got past level one.",
+     "zh": "第一位玩家是藍隊的男生。他看了棋盤十秒，點了狐狸，移動它。錯了。他再試一次，又錯了。一分鐘後，他站起來。「抱歉，」他說，「我看不懂。」下一位玩家也一樣，再下一位也是。Leo 仔細看著他們。大部分玩家一分鐘後就放棄了，沒有人過得了第一關。"
+    },
+    {
+     "en": "Leo felt terrible. He went outside and sat on the library steps. A few minutes later, a girl from the green team came out and sat next to him. She was about seventeen. \"Is that your game? The animal chess one?\" Leo nodded. \"Can I be honest?\" she asked. \"The idea is really cool. But I was confused. I didn't know what the animals could do. Can the rabbit jump? Can the turtle move two squares? Nobody told me.\"",
+     "zh": "Leo 覺得糟透了。他走到外面，坐在圖書館的台階上。幾分鐘後，綠隊一個大約十七歲的女生走出來，坐在他旁邊。「那是你們的遊戲嗎？動物棋那個？」Leo 點點頭。「我可以坦白說嗎？」她問，「點子真的很酷，但我很困惑。我不知道那些動物能做什麼。兔子能跳嗎？烏龜能走兩格嗎？沒有人告訴我。」"
+    },
+    {
+     "en": "\"But that's part of the puzzle,\" Leo said. She shook her head. \"A good game teaches you how to play. Think about your favorite game. Does level one feel difficult?\" Leo thought about it. In his favorite phone game, level one was so easy that it felt like a joke. Level two taught you one new thing. Level three taught you another. By level ten, you were doing hard things, but you never felt lost.",
+     "zh": "「但那是謎題的一部分啊，」Leo 說。她搖搖頭。「好遊戲會教你怎麼玩。想想你最喜歡的遊戲，第一關會讓你覺得難嗎？」Leo 想了想。他最喜歡的手機遊戲，第一關簡單到像在開玩笑。第二關教你一件新事情，第三關再教你另一件。到了第十關，你在做很難的事，但你從來不會覺得迷路。"
+    },
+    {
+     "en": "\"Oh,\" Leo said. It was the same with chess. His dad didn't teach him the whole game on the first day. First, he learned how the pawns moved. Then the knights. Then everything else. \"Thanks for being honest,\" he told the girl. \"That's the best feedback we got.\" She smiled. \"Good luck. You have five hours.\"",
+     "zh": "「喔，」Leo 說。下棋也是一樣。爸爸第一天沒有把整套棋教給他，他先學兵怎麼走，然後是騎士，然後才是其他的。「謝謝你這麼坦白，」他對那個女生說，「這是我們拿到最好的意見。」她笑了。「祝你好運，你們還有五個小時。」"
+    },
+    {
+     "en": "Leo ran back inside. \"We need to change the levels,\" he told the team. \"Level one should be super easy, with only the rabbit. Level two adds the fox. We add one new animal every two levels, with a hint the first time.\" Priya looked at the clock. \"That's a lot of work.\" \"I know,\" Leo said. \"But nobody will play twelve levels if they can't finish one.\" Sam nodded. Mei nodded. Priya cracked her fingers. \"Okay. Let's not give up now.\"",
+     "zh": "Leo 跑回室內。「我們要改關卡，」他跟隊友說，「第一關要超簡單，只有兔子。第二關加入狐狸。每兩關加入一種新動物，而且第一次出現時給提示。」Priya 看了看時鐘。「那工作量很大。」「我知道，」Leo 說，「但如果連一關都過不了，沒有人會玩十二關。」Sam 點頭，Mei 也點頭。Priya 把手指扳得喀喀響。「好吧，現在不要放棄。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"feedback\" mean?",
+     "options": [
+      "回饋意見",
+      "提示",
+      "關卡",
+      "試玩"
+     ],
+     "answer": 0,
+     "explain": "feedback = 回饋意見。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "confused",
+      "confessed",
+      "computed",
+      "composed"
+     ],
+     "answer": 0,
+     "explain": "confused 是「困惑的」。",
+     "speak": "confused"
+    },
+    {
+     "type": "cloze",
+     "prompt": "A good game ____ you how to play.",
+     "options": [
+      "teaches",
+      "tells",
+      "gives",
+      "shows up"
+     ],
+     "answer": 0,
+     "explain": "A good game teaches you how to play."
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened during the playtest?",
+     "options": [
+      "Nobody got past level one.",
+      "Everyone finished level twelve.",
+      "The game crashed again.",
+      "The blue team won."
+     ],
+     "answer": 0,
+     "explain": "Nobody got past level one."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the green-team girl confused?",
+     "options": [
+      "Nobody told her what the animals could do.",
+      "The screen was too small.",
+      "The music was too loud.",
+      "She doesn't like chess."
+     ],
+     "answer": 0,
+     "explain": "I didn't know what the animals could do."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Leo's new plan for the levels?",
+     "options": [
+      "Start easy and add one new animal every two levels",
+      "Make level one harder",
+      "Remove all the animals",
+      "Add more music"
+     ],
+     "answer": 0,
+     "explain": "We add one new animal every two levels, with a hint the first time."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Priya cracked her fingers.\" What does this show?",
+     "options": [
+      "She is getting ready to work hard.",
+      "She hurt her hand.",
+      "She is angry.",
+      "She wants to sleep."
+     ],
+     "answer": 0,
+     "explain": "扳手指表示準備大幹一場。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Leo learn chess, according to the story?",
+     "options": [
+      "One piece at a time",
+      "All in one day",
+      "From a video",
+      "By playing online"
+     ],
+     "answer": 0,
+     "explain": "First, he learned how the pawns moved. Then the knights."
+    },
+    {
+     "type": "main",
+     "prompt": "What does Leo learn in this lesson?",
+     "options": [
+      "A game should start easy and teach players step by step.",
+      "Hard games are always better.",
+      "Feedback is not useful.",
+      "Chess is easier than games."
+     ],
+     "answer": 0,
+     "explain": "好遊戲要循序漸進教玩家。"
+    }
+   ],
+   "gloss": {
+    "add": "加入",
+    "adds": "加上；補充",
+    "after": "在…之後",
+    "again": "再一次",
+    "animal": "動物",
+    "animals": "動物（複數）",
+    "another": "另一個",
+    "asked": "問；請求",
+    "back": "後面",
+    "best": "最好的",
+    "blue": "藍色的",
+    "board": "棋盤",
+    "boy": "男孩",
+    "came": "來（過去式）",
+    "can't": "不能",
+    "carefully": "小心地",
+    "change": "改變",
+    "chess": "西洋棋",
+    "clicked": "喀一聲",
+    "clock": "時鐘",
+    "cool": "酷的；很棒的",
+    "cracked": "扳得喀喀響（過去式）",
+    "dad": "爸爸",
+    "day": "天",
+    "designed": "設計（過去式）",
+    "didn't": "沒有（did not）",
+    "difficult": "困難的",
+    "doing": "做",
+    "don't": "不（do not）",
+    "each": "每一個",
+    "easy": "簡單的",
+    "else": "其他",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everything": "每件事",
+    "excited": "興奮的",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "fingers": "手指（複數）",
+    "finish": "完成",
+    "first": "第一",
+    "five": "五",
+    "fox": "狐狸",
+    "game": "比賽；一盤棋；遊戲",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "girl": "女孩",
+    "give": "給",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "green": "綠色的",
+    "hard": "困難的；用力地",
+    "head": "頭",
+    "honest": "誠實的",
+    "hours": "小時（複數）",
+    "idea": "點子",
+    "inside": "在裡面",
+    "joke": "玩笑",
+    "jump": "跳",
+    "knights": "騎士（複數）",
+    "know": "認識；知道",
+    "later": "之後",
+    "learned": "學會了",
+    "let": "讓（let's 我們一起…吧）",
+    "let's": "我們一起…吧",
+    "level": "關卡；等級",
+    "levels": "關卡（複數）",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "lot": "很多（a lot of）",
+    "luck": "運氣",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "most": "大部分",
+    "move": "移動",
+    "moved": "移動了",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "now": "現在",
+    "oh": "噢",
+    "okay": "好的",
+    "one": "一；一個",
+    "organizers": "主辦單位（複數）",
+    "other": "其他的",
+    "outside": "在…外面",
+    "part": "部分；一段",
+    "past": "經過",
+    "pawns": "小兵（複數）",
+    "phone": "手機",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "proud": "以…為榮",
+    "puzzle": "謎題",
+    "rabbit": "兔子",
+    "ran": "跑（run 的過去式）",
+    "really": "真的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "seconds": "秒",
+    "seventeen": "十七",
+    "shook": "搖（shake 的過去式）",
+    "smiled": "微笑",
+    "solve": "解決；解開",
+    "some": "一些",
+    "sorry": "抱歉",
+    "squares": "格子（複數）",
+    "steps": "步驟；舞步",
+    "stood": "站（stand 的過去式）",
+    "sunday": "星期天",
+    "super": "超級",
+    "taught": "教了（teach 的過去式）",
+    "teach": "教",
+    "teaches": "教",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "ten": "十",
+    "terrible": "很糟的",
+    "thanks": "謝謝",
+    "that's": "那是（that is）",
+    "thing": "事情；東西",
+    "things": "事情",
+    "think": "想；思考",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "tried": "試過",
+    "try": "試",
+    "turtle": "烏龜",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "watched": "看著",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "work": "工作；作品",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 5,
+   "title": "The Last Five Hours",
+   "zhTitle": "最後五小時",
+   "words": [
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止時間",
+     "exEn": "The deadline is Friday.",
+     "exZh": "截止時間是星期五。"
+    },
+    {
+     "en": "hurry",
+     "pos": "v.",
+     "ipa": "/ˈhɝːi/",
+     "zh": "趕快",
+     "exEn": "Hurry up!",
+     "exZh": "快一點！"
+    },
+    {
+     "en": "count",
+     "pos": "v.",
+     "ipa": "/kaʊnt/",
+     "zh": "數；倒數",
+     "exEn": "She counted to ten.",
+     "exZh": "她數到十。",
+     "forms": "counted"
+    },
+    {
+     "en": "calm",
+     "pos": "adj.",
+     "ipa": "/kɑːm/",
+     "zh": "冷靜的",
+     "exEn": "Stay calm.",
+     "exZh": "保持冷靜。"
+    },
+    {
+     "en": "upload",
+     "pos": "v.",
+     "ipa": "/ʌpˈloʊd/",
+     "zh": "上傳",
+     "exEn": "Upload the file now.",
+     "exZh": "現在上傳檔案。"
+    },
+    {
+     "en": "second",
+     "pos": "n.",
+     "ipa": "/ˈsekənd/",
+     "zh": "秒",
+     "exEn": "Wait a second.",
+     "exZh": "等一下。"
+    },
+    {
+     "en": "relief",
+     "pos": "n.",
+     "ipa": "/rɪˈliːf/",
+     "zh": "鬆一口氣",
+     "exEn": "What a relief!",
+     "exZh": "真是鬆了一口氣！"
+    },
+    {
+     "en": "finish",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃ/",
+     "zh": "完成",
+     "exEn": "I finished my homework.",
+     "exZh": "我寫完功課了。",
+     "forms": "finished"
+    },
+    {
+     "en": "teamwork",
+     "pos": "n.",
+     "ipa": "/ˈtiːmwɝːk/",
+     "zh": "團隊合作",
+     "exEn": "Good teamwork!",
+     "exZh": "合作得真好！"
+    },
+    {
+     "en": "title",
+     "pos": "n.",
+     "ipa": "/ˈtaɪtəl/",
+     "zh": "標題；名稱",
+     "exEn": "What's the title of the game?",
+     "exZh": "這款遊戲叫什麼名字？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The deadline was five o'clock.",
+     "zh": "截止時間是五點。"
+    },
+    {
+     "en": "They uploaded the game with three seconds left.",
+     "zh": "他們在剩三秒時上傳了遊戲。"
+    },
+    {
+     "en": "We still don't have a title.",
+     "zh": "我們還沒有遊戲名稱。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The deadline was five o'clock. At noon, the orange team started to rebuild the levels. Leo drew each new level on paper, like a chess diagram, and gave it to Priya. Priya typed it into the game. Sam drew small arrows for the hints. Mei wrote a short, happy song for level one and a slower, more serious one for level twelve.",
+     "zh": "截止時間是五點。中午，橘隊開始重做關卡。Leo 把每個新關卡像西洋棋棋譜一樣畫在紙上，再交給 Priya。Priya 把它打進遊戲裡。Sam 畫了提示用的小箭頭。Mei 為第一關寫了一首輕快的短曲，又為第十二關寫了一首比較慢、比較嚴肅的。"
+    },
+    {
+     "en": "At two o'clock, they tested the new level one on a seven-year-old boy whose sister was on the red team. He finished it in ten seconds and asked for more. The team looked at each other and grinned. Then they went back to work, faster than before. Nobody talked much. When someone needed help, they just asked, and someone answered. It was the best teamwork Leo had ever seen.",
+     "zh": "兩點，他們找一個七歲小男生測試新的第一關，他姊姊是紅隊的。他十秒就過了，還吵著要玩更多。全隊互看一眼，咧嘴笑了，然後回去工作，速度比之前更快。沒有人多說話。有人需要幫忙就直接問，馬上就有人回答。這是 Leo 看過最棒的團隊合作。"
+    },
+    {
+     "en": "At four-thirty, there was a problem. \"We still don't have a title,\" Sam said. Everyone stopped. They had called it \"the animal chess game\" all weekend. They needed a real name for the website. \"Only One Hop?\" said Mei. \"One Move Zoo?\" said Sam. Priya was busy fixing the last level. \"Just decide. I don't care.\" Leo looked at the little rabbit on the screen. \"How about 'One Move Forest'?\" Everyone agreed in two seconds.",
+     "zh": "四點半，出了一個問題。「我們還沒有遊戲名稱，」Sam 說。大家都停了下來。整個週末他們都叫它「動物棋遊戲」，但網站需要一個正式的名字。「《只跳一下》？」Mei 說。「《一步動物園》？」Sam 說。Priya 正忙著修最後一關。「快決定，我不管。」Leo 看著螢幕上的小兔子。「《一步森林》怎麼樣？」大家兩秒內就同意了。"
+    },
+    {
+     "en": "At four fifty-five, Priya pressed the upload button. A small bar appeared on the screen and started to fill. Ten percent. Thirty percent. It was very slow because a hundred other teams were uploading at the same time. \"Hurry,\" Sam whispered. \"Hurry, hurry.\" On the big screen, the organizers began to count down. \"Ten, nine, eight...\"",
+     "zh": "四點五十五分，Priya 按下上傳鍵。螢幕上出現一條小進度條，開始慢慢填滿。百分之十、百分之三十……速度很慢，因為有一百個隊伍同時在上傳。「快點，」Sam 小聲說，「快點，快點。」大螢幕上，主辦單位開始倒數。「十、九、八……」"
+    },
+    {
+     "en": "Leo tried to stay calm, like in a chess game when the clock is almost at zero. The bar was at ninety percent. \"Four, three...\" It reached one hundred percent. A green message appeared: \"Upload complete!\" They uploaded the game with three seconds left. Mei screamed. Sam fell off his chair. Priya put her head on the table and laughed until she cried. It was such a relief.",
+     "zh": "Leo 試著保持冷靜，就像下棋時時鐘快歸零一樣。進度條到了百分之九十。「四、三……」它到了百分之百，跳出一個綠色訊息：「上傳完成！」他們在剩三秒時上傳了遊戲。Mei 尖叫，Sam 從椅子上摔下來，Priya 把頭靠在桌上笑到哭。真是鬆了一大口氣。"
+    },
+    {
+     "en": "For a long time, the four of them just sat there, too tired to move. Then Priya looked at Leo. \"On Friday, you said you only had ideas,\" she said. \"But ideas were the hardest part.\" Leo didn't know what to say, so he just smiled. They had finished. Whatever happened at the awards, they had made a real game together, in forty-eight hours, from zero.",
+     "zh": "四個人就這樣坐了很久，累到動不了。接著 Priya 看著 Leo。「星期五你說你只有點子，」她說，「但點子才是最難的部分。」Leo 不知道該說什麼，只是笑了笑。他們完成了。不管頒獎結果如何，他們在四十八小時內，從零開始，一起做出了一款真正的遊戲。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"deadline\" mean?",
+     "options": [
+      "截止時間",
+      "上傳",
+      "倒數",
+      "標題"
+     ],
+     "answer": 0,
+     "explain": "deadline = 截止時間。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "relief",
+      "believe",
+      "release",
+      "really"
+     ],
+     "answer": 0,
+     "explain": "relief 是「鬆一口氣」。",
+     "speak": "relief"
+    },
+    {
+     "type": "cloze",
+     "prompt": "They uploaded the game with three ____ left.",
+     "options": [
+      "seconds",
+      "minutes",
+      "hours",
+      "levels"
+     ],
+     "answer": 0,
+     "explain": "with three seconds left = 剩三秒。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who tested the new level one?",
+     "options": [
+      "A seven-year-old boy",
+      "Leo's mom",
+      "The purple-haired woman",
+      "Priya"
+     ],
+     "answer": 0,
+     "explain": "they tested the new level one on a seven-year-old boy."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the upload so slow?",
+     "options": [
+      "A hundred teams were uploading at the same time.",
+      "The game was too big.",
+      "The internet was broken.",
+      "Priya pressed the wrong button."
+     ],
+     "answer": 0,
+     "explain": "a hundred other teams were uploading at the same time."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the name of their game?",
+     "options": [
+      "One Move Forest",
+      "Only One Hop",
+      "One Move Zoo",
+      "Animal Chess"
+     ],
+     "answer": 0,
+     "explain": "How about 'One Move Forest'? Everyone agreed."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Sam fell off his chair.\" Why?",
+     "options": [
+      "He was so excited.",
+      "He was hurt.",
+      "The chair broke.",
+      "He was sleeping."
+     ],
+     "answer": 0,
+     "explain": "上傳成功太興奮了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Priya mean by \"ideas were the hardest part\"?",
+     "options": [
+      "Leo's ideas were important to the team.",
+      "Leo should learn to code.",
+      "Ideas are easy.",
+      "She had no ideas."
+     ],
+     "answer": 0,
+     "explain": "她肯定 Leo 的貢獻。"
+    },
+    {
+     "type": "main",
+     "prompt": "What happens in this lesson?",
+     "options": [
+      "The team finishes the game just before the deadline.",
+      "The team wins first prize.",
+      "The team gives up.",
+      "Leo goes home early."
+     ],
+     "answer": 0,
+     "explain": "他們在最後三秒完成上傳。"
+    }
+   ],
+   "gloss": {
+    "agreed": "同意",
+    "all": "全部",
+    "almost": "幾乎",
+    "animal": "動物",
+    "answered": "回答；回覆",
+    "appeared": "出現（過去式）",
+    "arrows": "箭頭（複數）",
+    "asked": "問；請求",
+    "awards": "頒獎；獎項（複數）",
+    "back": "後面",
+    "bar": "條；進度條",
+    "because": "因為",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "big": "大的",
+    "boy": "男孩",
+    "busy": "忙碌的",
+    "button": "按鈕",
+    "called": "叫做；名為",
+    "calm": "冷靜的",
+    "care": "在乎",
+    "chair": "椅子",
+    "chess": "西洋棋",
+    "clock": "時鐘",
+    "complete": "完成的",
+    "count": "數；拍子",
+    "cried": "哭了",
+    "deadline": "截止期限",
+    "decide": "決定",
+    "diagram": "圖；棋譜",
+    "didn't": "沒有（did not）",
+    "don't": "不（do not）",
+    "down": "向下",
+    "drew": "畫（過去式）",
+    "each": "每一個",
+    "eight": "八",
+    "ever": "曾經",
+    "everyone": "每個人",
+    "faster": "更快",
+    "fell": "跌倒（過去式）",
+    "fifty": "五十",
+    "fill": "填滿",
+    "finished": "完成了",
+    "five": "五",
+    "fixing": "修理",
+    "forty": "四十",
+    "four": "四",
+    "friday": "星期五",
+    "game": "比賽；一盤棋；遊戲",
+    "gave": "給（過去式）",
+    "green": "綠色的",
+    "grinned": "咧嘴笑",
+    "happened": "發生",
+    "happy": "開心的",
+    "hardest": "最難的",
+    "head": "頭",
+    "help": "幫忙",
+    "hints": "提示（複數）",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "hurry": "趕快；匆忙",
+    "ideas": "點子；想法",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughed": "笑了",
+    "left": "剩下；左邊；離開",
+    "level": "關卡；等級",
+    "levels": "關卡（複數）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "message": "訊息",
+    "more": "更多",
+    "move": "移動",
+    "much": "很多",
+    "name": "名字",
+    "needed": "需要",
+    "new": "新的",
+    "nine": "九",
+    "ninety": "九十",
+    "nobody": "沒有人",
+    "noon": "中午",
+    "o'clock": "點鐘",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "orange": "橘色的",
+    "organizers": "主辦單位（複數）",
+    "other": "其他的",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "percent": "百分之…",
+    "pressed": "按下（過去式）",
+    "problem": "問題",
+    "put": "放",
+    "rabbit": "兔子",
+    "reached": "伸手（拿）",
+    "real": "真的",
+    "rebuild": "重做",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "say": "說",
+    "screamed": "尖叫（過去式）",
+    "screen": "螢幕；銀幕",
+    "seconds": "秒",
+    "seen": "看過（see 的過去分詞）",
+    "serious": "嚴肅的",
+    "seven": "七",
+    "short": "短的",
+    "sister": "姊妹",
+    "slow": "慢的",
+    "slower": "更慢",
+    "small": "小的",
+    "smiled": "微笑",
+    "someone": "某人",
+    "song": "歌",
+    "started": "開始",
+    "stay": "住；待",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "such": "像是（such as）",
+    "table": "桌子",
+    "talked": "講話",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "ten": "十",
+    "tested": "測試（過去式）",
+    "thirty": "三十",
+    "three": "三",
+    "time": "時間；次",
+    "tired": "累的",
+    "together": "一起",
+    "tried": "試過",
+    "twelve": "十二",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "until": "直到",
+    "uploaded": "上傳（過去式）",
+    "uploading": "上傳",
+    "website": "網站",
+    "weekend": "週末",
+    "went": "去（go 的過去式）",
+    "whatever": "不管什麼",
+    "whispered": "小聲說",
+    "work": "工作；作品",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "zero": "零"
+   }
+  },
+  {
+   "n": 6,
+   "title": "One Move Forest",
+   "zhTitle": "一步森林",
+   "words": [
+    {
+     "en": "award",
+     "pos": "n.",
+     "ipa": "/əˈwɔːrd/",
+     "zh": "獎項",
+     "exEn": "She won an award.",
+     "exZh": "她得了一個獎。"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審",
+     "exEn": "The judges liked our game.",
+     "exZh": "評審喜歡我們的遊戲。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɔːdiəns/",
+     "zh": "觀眾",
+     "exEn": "The audience clapped.",
+     "exZh": "觀眾鼓掌了。"
+    },
+    {
+     "en": "pretend",
+     "pos": "v.",
+     "ipa": "/prɪˈtend/",
+     "zh": "假裝",
+     "exEn": "Don't pretend you didn't see it.",
+     "exZh": "別假裝你沒看到。",
+     "forms": "pretended"
+    },
+    {
+     "en": "disappointed",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+     "zh": "失望的",
+     "exEn": "I was disappointed.",
+     "exZh": "我很失望。"
+    },
+    {
+     "en": "download",
+     "pos": "v.",
+     "ipa": "/ˈdaʊnloʊd/",
+     "zh": "下載",
+     "exEn": "Download the app for free.",
+     "exZh": "免費下載這個 App。",
+     "forms": "downloaded"
+    },
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑːment/",
+     "zh": "留言；評論",
+     "exEn": "I read every comment.",
+     "exZh": "我讀了每一則留言。"
+    },
+    {
+     "en": "keep in touch",
+     "pos": "v.",
+     "ipa": "/kiːp ɪn tʌtʃ/",
+     "zh": "保持聯絡",
+     "exEn": "Let's keep in touch.",
+     "exZh": "我們保持聯絡吧。"
+    },
+    {
+     "en": "future",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃɚ/",
+     "zh": "未來",
+     "exEn": "What do you want to do in the future?",
+     "exZh": "你將來想做什麼？"
+    },
+    {
+     "en": "confident",
+     "pos": "adj.",
+     "ipa": "/ˈkɑːnfədənt/",
+     "zh": "有自信的",
+     "exEn": "She looks confident.",
+     "exZh": "她看起來很有自信。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Anyone could download it for free.",
+     "zh": "任何人都能免費下載。"
+    },
+    {
+     "en": "They didn't win first prize.",
+     "zh": "他們沒有拿到首獎。"
+    },
+    {
+     "en": "Let's keep in touch.",
+     "zh": "我們保持聯絡吧。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "At six o'clock, everyone sat in the library hall for the awards. The judges were three game designers from real companies. The audience was full of teams, parents, and little brothers and sisters. Leo's mom was there too, in the third row. She waved at him, and he pretended not to see, but he was secretly happy.",
+     "zh": "六點，大家坐在圖書館大廳等著頒獎。評審是三位來自真正遊戲公司的設計師。觀眾席坐滿了各隊隊員、家長和弟弟妹妹。Leo 的媽媽也來了，坐在第三排。她向他揮手，他假裝沒看到，但心裡偷偷開心。"
+    },
+    {
+     "en": "First prize went to the blue team. Their game was about the only light in a dark city, and it looked amazing. Second prize went to a team of high school seniors. The orange team clapped for them, but Leo felt a little disappointed. They didn't win first prize. Then the purple-haired woman said, \"We have one more award this year. Best Design, for the game that is the easiest to learn and the hardest to stop playing.\"",
+     "zh": "首獎頒給了藍隊。他們的遊戲講的是黑暗城市裡唯一的一盞燈，畫面超美。二獎頒給一隊高三生。橘隊為他們鼓掌，但 Leo 有點失望，他們沒有拿到首獎。接著紫頭髮的女士說：「今年我們還有一個獎。最佳設計獎，頒給最容易上手、也最讓人停不下來的遊戲。」"
+    },
+    {
+     "en": "\"The winner of Best Design is... One Move Forest!\" For a moment, Leo didn't move. Then Sam grabbed his arm, and they all ran to the front. One of the judges, a woman with gray hair, shook Leo's hand. \"Your level one is perfect,\" she said. \"My daughter played it twice. Then she played all twelve levels. That never happens.\" Leo looked at his mom. She was standing and clapping louder than anyone.",
+     "zh": "「最佳設計獎得主是……《一步森林》！」有那麼一瞬間，Leo 動也沒動。接著 Sam 抓住他的手臂，四個人一起跑到前面。其中一位灰頭髮的女評審跟 Leo 握手。「你們的第一關很完美，」她說，「我女兒玩了兩次，然後把十二關全部玩完了。這從來沒發生過。」Leo 看向媽媽，她站著鼓掌，拍得比誰都大聲。"
+    },
+    {
+     "en": "The prize was not a trip, but the organizers put One Move Forest on their website, and anyone could download it for free. By Monday, almost two thousand people had downloaded it. Leo read every comment. \"Level 9 made me think for ten minutes. Love it.\" \"My grandpa and I play this together.\" \"Please make more levels!\" One comment said, \"Too easy at the start.\" Leo smiled. He knew why.",
+     "zh": "獎品不是旅行，但主辦單位把《一步森林》放上他們的網站，任何人都能免費下載。到了星期一，已經有將近兩千人下載了。Leo 讀了每一則留言。「第九關讓我想了十分鐘，好愛。」「我跟我阿公一起玩。」「拜託出更多關卡！」有一則留言說：「一開始太簡單了。」Leo 笑了，他知道為什麼。"
+    },
+    {
+     "en": "Before they left the library, the four of them made a group chat called \"Orange Team Forever.\" \"Let's keep in touch,\" Priya said. \"Next year, same team?\" Everyone said yes immediately. Mei already had an idea for a music game. Sam wanted to finally make his dragon game, \"but smaller.\" Priya said she would teach Leo some Python over the summer.",
+     "zh": "離開圖書館前，四個人建了一個叫「橘隊永遠在一起」的群組。「我們保持聯絡吧，」Priya 說，「明年，同一隊？」大家立刻說好。Mei 已經有一個音樂遊戲的點子了。Sam 想終於做出他的龍遊戲，「但是做小一點」。Priya 說暑假會教 Leo 一些 Python。"
+    },
+    {
+     "en": "On Monday at school, Leo sat in the library at lunch, as usual, with his Go board. But this time, Owen sat down across from him. \"I played your game,\" Owen said. \"Level twelve is impossible. Show me.\" So Leo showed him, one move at a time. He felt more confident than before. He still didn't know exactly what he wanted to do in the future. But now he knew one thing: he wanted to keep making things, with other people, from zero.",
+     "zh": "星期一在學校，Leo 像平常一樣午休時帶著圍棋盤坐在圖書館。但這一次，Owen 在他對面坐了下來。「我玩了你的遊戲，」Owen 說，「第十二關根本不可能過。教我。」於是 Leo 一步一步教他。他覺得比以前更有自信了。他還不完全確定將來想做什麼，但現在他知道一件事：他想繼續和別人一起，從零開始做出東西。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"disappointed\" mean?",
+     "options": [
+      "失望的",
+      "有自信的",
+      "假裝的",
+      "困惑的"
+     ],
+     "answer": 0,
+     "explain": "disappointed = 失望的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "audience",
+      "audio",
+      "audition",
+      "advance"
+     ],
+     "answer": 0,
+     "explain": "audience 是「觀眾」。",
+     "speak": "audience"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Let's keep in ____,\" Priya said.",
+     "options": [
+      "touch",
+      "time",
+      "mind",
+      "line"
+     ],
+     "answer": 0,
+     "explain": "keep in touch = 保持聯絡。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What award did the orange team win?",
+     "options": [
+      "Best Design",
+      "First prize",
+      "Second prize",
+      "Best Music"
+     ],
+     "answer": 0,
+     "explain": "The winner of Best Design is... One Move Forest!"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the prize?",
+     "options": [
+      "Their game was put online for free download.",
+      "A trip to the game show",
+      "Money",
+      "New laptops"
+     ],
+     "answer": 0,
+     "explain": "the organizers put One Move Forest on their website, and anyone could download it for free."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many people downloaded the game by Monday?",
+     "options": [
+      "Almost two thousand",
+      "Almost two hundred",
+      "Twelve",
+      "Twenty thousand"
+     ],
+     "answer": 0,
+     "explain": "By Monday, almost two thousand people had downloaded it."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Leo smile at the comment \"Too easy at the start\"?",
+     "options": [
+      "They made it easy on purpose so everyone could learn.",
+      "He didn't understand it.",
+      "He thought it was rude.",
+      "He wanted to delete it."
+     ],
+     "answer": 0,
+     "explain": "第一關刻意做得簡單，是他從意見中學到的。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Level twelve is impossible. Show me.\" What does Owen want?",
+     "options": [
+      "He wants Leo to teach him.",
+      "He wants to delete the game.",
+      "He wants to play Go.",
+      "He wants Leo to leave."
+     ],
+     "answer": 0,
+     "explain": "Show me = 教我、示範給我看。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of the story?",
+     "options": [
+      "Ideas, teamwork, and listening to feedback help you make something real.",
+      "Winning first prize is the only thing that matters.",
+      "Games are a waste of time.",
+      "You must code to make games."
+     ],
+     "answer": 0,
+     "explain": "點子、團隊合作和傾聽意見，讓他們從零做出遊戲。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "amazing": "超棒的",
+    "anyone": "任何人",
+    "arm": "手臂",
+    "audience": "觀眾",
+    "award": "獎項；頒獎",
+    "awards": "頒獎；獎項（複數）",
+    "before": "在…之前",
+    "best": "最好的",
+    "blue": "藍色的",
+    "board": "棋盤",
+    "brothers": "兄弟（複數）",
+    "called": "叫做；名為",
+    "chat": "聊天",
+    "city": "城市",
+    "clapped": "鼓掌（過去式）",
+    "clapping": "鼓掌",
+    "comment": "評論；評語",
+    "companies": "公司（複數）",
+    "confident": "有自信的",
+    "dark": "暗的；深色的",
+    "daughter": "女兒",
+    "design": "設計",
+    "designers": "設計師（複數）",
+    "didn't": "沒有（did not）",
+    "disappointed": "失望的",
+    "down": "向下",
+    "downloaded": "下載（過去式）",
+    "dragon": "龍",
+    "easiest": "最簡單的",
+    "easy": "簡單的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exactly": "完全地；正好",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "forever": "永遠",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "front": "前面",
+    "full": "滿的",
+    "future": "未來",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "去；圍棋（Go）",
+    "grabbed": "抓住（過去式）",
+    "grandpa": "爺爺",
+    "gray": "灰色的",
+    "group": "團體；一群",
+    "hair": "頭髮",
+    "haired": "…頭髮的",
+    "hall": "大廳",
+    "hand": "手",
+    "happens": "發生",
+    "happy": "開心的",
+    "hardest": "最難的",
+    "high": "高的（high school 高中）",
+    "idea": "點子",
+    "immediately": "立刻",
+    "impossible": "不可能的",
+    "judges": "評審",
+    "keep": "一直（keep + V-ing）；保留",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "learn": "學習",
+    "left": "剩下；左邊；離開",
+    "let's": "我們一起…吧",
+    "level": "關卡；等級",
+    "levels": "關卡（複數）",
+    "library": "圖書館",
+    "light": "輕的",
+    "little": "一點；小的",
+    "looked": "看了",
+    "louder": "更大聲",
+    "love": "愛；超喜歡",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "making": "製作",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "monday": "星期一",
+    "more": "更多",
+    "move": "移動",
+    "music": "音樂",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "orange": "橘色的",
+    "organizers": "主辦單位（複數）",
+    "other": "其他的",
+    "parents": "父母",
+    "people": "人們",
+    "perfect": "完美的",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "playing": "玩；下（棋）",
+    "please": "請；拜託",
+    "pretended": "假裝",
+    "prize": "獎",
+    "purple": "紫色的",
+    "put": "放",
+    "ran": "跑（run 的過去式）",
+    "read": "讀",
+    "real": "真的",
+    "row": "排",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "school": "學校",
+    "second": "第二；一秒",
+    "secretly": "偷偷地；私底下",
+    "see": "看見",
+    "seniors": "高三生；畢業班學生",
+    "shook": "搖（shake 的過去式）",
+    "show": "表演給…看",
+    "showed": "給…看",
+    "sisters": "姊妹（複數）",
+    "six": "六",
+    "smaller": "更小",
+    "smiled": "微笑",
+    "some": "一些",
+    "standing": "站著",
+    "start": "開始",
+    "still": "還是；仍然",
+    "stop": "停止；阻止",
+    "summer": "夏天；暑假",
+    "teach": "教",
+    "team": "隊伍",
+    "teams": "隊；組",
+    "ten": "十",
+    "thing": "事情；東西",
+    "things": "事情",
+    "think": "想；思考",
+    "third": "第三",
+    "thousand": "一千",
+    "three": "三",
+    "time": "時間；次",
+    "together": "一起",
+    "touch": "碰觸",
+    "trip": "出門；旅程",
+    "twelve": "十二",
+    "twice": "兩次",
+    "two": "二",
+    "usual": "平常的",
+    "wanted": "想要（過去式）",
+    "waved": "揮動",
+    "website": "網站",
+    "went": "去（go 的過去式）",
+    "win": "贏",
+    "winner": "贏家；冠軍",
+    "woman": "女士",
+    "year": "年",
+    "zero": "零"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2294 @@
+{
+ "id": "night-market-detectives",
+ "level": 3,
+ "title": "Night Market Detectives",
+ "titleZh": "夜市偵探社",
+ "author": "原創分級故事",
+ "levelNote": "L3・國二到國三・每課約 330–370 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#c0392b",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "阿嬤的蔥油餅攤一夜之間多了二十則一星負評。國三的 Jenny 和表弟 Ethan 決定把真相查出來。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Twenty Bad Reviews",
+   "zhTitle": "二十則負評",
+   "words": [
+    {
+     "en": "night market",
+     "pos": "n.",
+     "ipa": "/naɪt ˈmɑːrkɪt/",
+     "zh": "夜市",
+     "exEn": "Let's eat at the night market.",
+     "exZh": "我們去夜市吃東西吧。"
+    },
+    {
+     "en": "stand",
+     "pos": "n.",
+     "ipa": "/stænd/",
+     "zh": "攤位",
+     "exEn": "My uncle has a fruit stand.",
+     "exZh": "我舅舅有一個水果攤。"
+    },
+    {
+     "en": "review",
+     "pos": "n.",
+     "ipa": "/rɪˈvjuː/",
+     "zh": "評論；評價",
+     "exEn": "I read the reviews before I buy.",
+     "exZh": "我買東西前會先看評價。"
+    },
+    {
+     "en": "customer",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmɚ/",
+     "zh": "顧客",
+     "exEn": "The store has many customers.",
+     "exZh": "這家店有很多顧客。"
+    },
+    {
+     "en": "rude",
+     "pos": "adj.",
+     "ipa": "/ruːd/",
+     "zh": "沒禮貌的",
+     "exEn": "Don't be rude to your teacher.",
+     "exZh": "不要對老師沒禮貌。"
+    },
+    {
+     "en": "recipe",
+     "pos": "n.",
+     "ipa": "/ˈresəpi/",
+     "zh": "食譜",
+     "exEn": "This is my mom's recipe.",
+     "exZh": "這是我媽媽的食譜。"
+    },
+    {
+     "en": "line",
+     "pos": "n.",
+     "ipa": "/laɪn/",
+     "zh": "隊伍；一排",
+     "exEn": "There is a long line outside.",
+     "exZh": "外面排了很長的隊。"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "忽視；不理會",
+     "exEn": "Just ignore him.",
+     "exZh": "別理他就好。"
+    },
+    {
+     "en": "suddenly",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/",
+     "zh": "突然",
+     "exEn": "Suddenly, the lights went out.",
+     "exZh": "燈突然熄了。"
+    },
+    {
+     "en": "business",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/",
+     "zh": "生意",
+     "exEn": "Business is good this year.",
+     "exZh": "今年生意很好。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Grandma's pancakes are famous in the neighborhood.",
+     "zh": "阿嬤的蔥油餅在這一帶很有名。"
+    },
+    {
+     "en": "Someone wrote twenty bad reviews in one night.",
+     "zh": "有人一個晚上寫了二十則負評。"
+    },
+    {
+     "en": "Just ignore them.",
+     "zh": "不要理他們就好。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every Friday night, fifteen-year-old Jenny Wu helps at her grandma's stand in the Riverside Night Market. The stand is small, just a hot pan, a table, and a red sign that says \"Grandma Wu's Scallion Pancakes.\" But Grandma's pancakes are famous in the neighborhood. Her recipe is forty years old, and she has never written it down. On a good night, the line of customers goes all the way to the bubble tea shop.",
+     "zh": "每個星期五晚上，十五歲的吳 Jenny 都會在河濱夜市幫阿嬤顧攤。攤子很小，只有一個熱鍋、一張桌子，還有一塊寫著「吳阿嬤蔥油餅」的紅招牌。但阿嬤的蔥油餅在這一帶很有名。她的食譜已經有四十年歷史，而且從來沒寫下來過。生意好的晚上，排隊的客人一路排到珍奶店。"
+    },
+    {
+     "en": "This Friday was different. At seven o'clock, the busiest time, there were only three people in line. Jenny looked around. The night market was full of people, but they walked past the stand without stopping. Some of them looked at their phones, then looked at Grandma, then walked away quickly.",
+     "zh": "這個星期五不一樣。七點是最忙的時候，隊伍卻只有三個人。Jenny 環顧四周。夜市人擠人，但大家都從攤位前走過，沒有停下來。有些人看看手機，又看看阿嬤，然後很快就走開了。"
+    },
+    {
+     "en": "Jenny took out her own phone and opened the map app. She searched for her grandma's stand. Yesterday, it had four point eight stars and more than five hundred reviews. Now it had three point nine stars. Suddenly, there were twenty new one-star reviews. \"Too oily. The old lady is rude.\" \"Dirty table. Never again.\" \"Too oily. Rude old lady. Don't waste your money.\"",
+     "zh": "Jenny 拿出自己的手機，打開地圖 App，搜尋阿嬤的攤位。昨天它還有 4.8 顆星，五百多則評論，現在卻只剩 3.9 顆星。突然多了二十則一星評論：「太油。老太太很沒禮貌。」「桌子很髒，不會再來。」「太油。沒禮貌的老太太。別浪費錢。」"
+    },
+    {
+     "en": "Jenny's face became hot. Grandma was never rude. She remembered every regular customer's name, and she always gave kids extra green onions. \"Someone wrote twenty bad reviews in one night,\" Jenny said. She showed Grandma the phone. Grandma put on her glasses, read for a moment, and then went back to her pan.",
+     "zh": "Jenny 的臉發燙。阿嬤從來不會沒禮貌。她記得每一個常客的名字，而且總是多給小孩一些蔥。「有人一個晚上寫了二十則負評，」Jenny 說。她把手機拿給阿嬤看。阿嬤戴上老花眼鏡，看了一下，然後又回去顧她的鍋子。"
+    },
+    {
+     "en": "\"Just ignore them,\" Grandma said. \"People who like my pancakes will come back.\" But at the end of the night, Grandma counted the money in her small metal box. Business was down by half. Jenny saw her grandma's hands. They moved slowly, and they looked tired.",
+     "zh": "「不要理他們就好，」阿嬤說，「喜歡我蔥油餅的人會回來的。」但到了收攤時，阿嬤數著小鐵盒裡的錢，生意少了一半。Jenny 看著阿嬤的手，動作很慢，看起來好累。"
+    },
+    {
+     "en": "On the bus home, Jenny sent a message to her cousin Ethan. He was only in the eighth grade, but he spent hours on the internet, and he was good at finding things. \"I need your help,\" she wrote. \"Someone is attacking Grandma's stand online. We're going to find out who.\" Ethan answered in ten seconds: \"Night Market Detectives. I'm in.\"",
+     "zh": "在回家的公車上，Jenny 傳訊息給表弟 Ethan。他才八年級，但整天泡在網路上，很會找東西。「我需要你幫忙，」她寫道，「有人在網路上攻擊阿嬤的攤子，我們要查出是誰。」Ethan 十秒就回了：「夜市偵探社。我加入。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"rude\" mean?",
+     "options": [
+      "沒禮貌的",
+      "很油的",
+      "很髒的",
+      "很有名的"
+     ],
+     "answer": 0,
+     "explain": "rude = 沒禮貌的。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Business was down by half.\" What does this mean?",
+     "options": [
+      "They made only half the usual money.",
+      "The stand moved down the street.",
+      "Half the customers were rude.",
+      "Grandma worked half the night."
+     ],
+     "answer": 0,
+     "explain": "down by half = 少了一半，指收入只剩平常的一半。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "recipe",
+      "receipt",
+      "recent",
+      "reason"
+     ],
+     "answer": 0,
+     "explain": "recipe 是「食譜」。",
+     "speak": "recipe"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Just ____ them,\" Grandma said.",
+     "options": [
+      "ignore",
+      "review",
+      "answer",
+      "follow"
+     ],
+     "answer": 0,
+     "explain": "Just ignore them.（不要理他們就好。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened to the stand's star rating?",
+     "options": [
+      "It went from 4.8 to 3.9.",
+      "It went from 3.9 to 4.8.",
+      "It stayed the same.",
+      "It went to one star."
+     ],
+     "answer": 0,
+     "explain": "Yesterday, it had four point eight stars... Now it had three point nine stars."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Jenny think the reviews are not true?",
+     "options": [
+      "Grandma is never rude and knows her customers.",
+      "The pancakes are not oily.",
+      "Nobody uses the map app.",
+      "Grandma wrote the reviews."
+     ],
+     "answer": 0,
+     "explain": "Grandma was never rude. She remembered every regular customer's name."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Jenny ask Ethan for help?",
+     "options": [
+      "He is good at finding things online.",
+      "He works at the night market.",
+      "He is older than Jenny.",
+      "He knows the person."
+     ],
+     "answer": 0,
+     "explain": "he spent hours on the internet, and he was good at finding things."
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main problem in this lesson?",
+     "options": [
+      "Fake bad reviews are hurting Grandma's business.",
+      "Grandma lost her recipe.",
+      "Jenny is too busy to help.",
+      "The night market is closing."
+     ],
+     "answer": 0,
+     "explain": "一夜之間出現大量負評，生意掉了一半。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How does Grandma really feel, even though she says \"ignore them\"?",
+     "options": [
+      "She is tired and worried.",
+      "She doesn't care at all.",
+      "She is very angry at Jenny.",
+      "She is excited."
+     ],
+     "answer": 0,
+     "explain": "她嘴上說不理，但數錢時手動得很慢、看起來很累。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "always": "總是；永遠",
+    "answered": "回答；回覆",
+    "app": "應用程式；App",
+    "around": "在…周圍；到處",
+    "attacking": "攻擊",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bad": "壞的；不好的",
+    "became": "變成（過去式）",
+    "box": "盒子",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "bus": "公車",
+    "busiest": "最忙的",
+    "business": "生意",
+    "come": "來",
+    "counted": "數（過去式）",
+    "cousin": "表（堂）兄弟姊妹",
+    "customer's": "顧客的",
+    "customers": "顧客（複數）",
+    "detectives": "偵探（複數）",
+    "different": "不一樣的",
+    "dirty": "髒的",
+    "don't": "不（do not）",
+    "down": "向下",
+    "eight": "八",
+    "eighth": "第八的",
+    "end": "結尾",
+    "every": "每一個",
+    "extra": "額外的",
+    "face": "臉",
+    "famous": "有名的",
+    "fifteen": "十五",
+    "find": "找到",
+    "finding": "找到",
+    "five": "五",
+    "forty": "四十",
+    "four": "四",
+    "friday": "星期五",
+    "full": "滿的",
+    "gave": "給（過去式）",
+    "glasses": "眼鏡",
+    "goes": "去；通往",
+    "going": "去；進行",
+    "good": "好的",
+    "grade": "年級",
+    "grandma": "奶奶；外婆",
+    "green": "綠色的",
+    "half": "一半",
+    "hands": "手（複數）",
+    "help": "幫忙",
+    "helps": "幫忙",
+    "home": "家",
+    "hot": "熱的",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "i'm": "我是（I am）",
+    "internet": "網路",
+    "kids": "小孩（複數）",
+    "lady": "女士",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "looked": "看了",
+    "map": "地圖",
+    "market": "市場",
+    "message": "訊息",
+    "metal": "金屬",
+    "moment": "一下子",
+    "money": "錢",
+    "more": "更多",
+    "moved": "移動了",
+    "name": "名字",
+    "need": "需要",
+    "neighborhood": "街坊；附近一帶",
+    "never": "從來沒有",
+    "new": "新的",
+    "night": "晚上",
+    "nine": "九",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "oily": "油膩的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "onions": "洋蔥；green onions 蔥",
+    "online": "網路上",
+    "opened": "打開了",
+    "own": "自己的",
+    "pan": "平底鍋",
+    "pancakes": "煎餅（複數）",
+    "past": "經過",
+    "people": "人們",
+    "phone": "手機",
+    "phones": "手機",
+    "point": "指出（point out）",
+    "put": "放",
+    "quickly": "很快地",
+    "read": "讀",
+    "recipe": "食譜",
+    "red": "紅色的",
+    "regular": "正式的；一般的",
+    "remembered": "想起；記得",
+    "reviews": "評論（複數）",
+    "rude": "無禮的；粗魯的",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "says": "說",
+    "scallion": "蔥",
+    "searched": "搜尋（過去式）",
+    "seconds": "秒",
+    "sent": "傳送（send 的過去式）",
+    "seven": "七",
+    "shop": "店",
+    "showed": "給…看",
+    "sign": "牌子；標誌；報名（sign up）",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "some": "一些",
+    "someone": "某人",
+    "spent": "花（時間）",
+    "stand": "站",
+    "star": "星星",
+    "stars": "星星；星等",
+    "stopping": "停下",
+    "suddenly": "突然",
+    "table": "桌子",
+    "tea": "茶",
+    "ten": "十",
+    "things": "事情",
+    "three": "三",
+    "time": "時間；次",
+    "tired": "累的",
+    "took": "拿；花（時間）；負責",
+    "twenty": "二十",
+    "walked": "走",
+    "waste": "浪費",
+    "way": "方式（by the way 對了）",
+    "we're": "我們是（we are）",
+    "went": "去（go 的過去式）",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "wu's": "吳家的",
+    "year": "年",
+    "years": "年；歲",
+    "yesterday": "昨天"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Clues on a Screen",
+   "zhTitle": "螢幕上的線索",
+   "words": [
+    {
+     "en": "account",
+     "pos": "n.",
+     "ipa": "/əˈkaʊnt/",
+     "zh": "帳號",
+     "exEn": "I made a new account.",
+     "exZh": "我開了一個新帳號。"
+    },
+    {
+     "en": "profile",
+     "pos": "n.",
+     "ipa": "/ˈproʊfaɪl/",
+     "zh": "個人檔案",
+     "exEn": "Your profile picture is cute.",
+     "exZh": "你的大頭貼很可愛。"
+    },
+    {
+     "en": "pattern",
+     "pos": "n.",
+     "ipa": "/ˈpætɚn/",
+     "zh": "模式；規律",
+     "exEn": "Can you see the pattern?",
+     "exZh": "你看得出規律嗎？"
+    },
+    {
+     "en": "copy",
+     "pos": "v.",
+     "ipa": "/ˈkɑːpi/",
+     "zh": "複製；抄",
+     "exEn": "Don't copy my homework.",
+     "exZh": "不要抄我的作業。"
+    },
+    {
+     "en": "closed",
+     "pos": "adj.",
+     "ipa": "/kloʊzd/",
+     "zh": "關閉的；沒營業的",
+     "exEn": "The store is closed on Monday.",
+     "exZh": "這家店星期一公休。"
+    },
+    {
+     "en": "fake",
+     "pos": "adj.",
+     "ipa": "/feɪk/",
+     "zh": "假的",
+     "exEn": "That's a fake bag.",
+     "exZh": "那是一個假包包。"
+    },
+    {
+     "en": "exactly",
+     "pos": "adv.",
+     "ipa": "/ɪɡˈzæktli/",
+     "zh": "正好；完全地",
+     "exEn": "It's exactly five o'clock.",
+     "exZh": "現在正好五點。"
+    },
+    {
+     "en": "prove",
+     "pos": "v.",
+     "ipa": "/pruːv/",
+     "zh": "證明",
+     "exEn": "I can prove it.",
+     "exZh": "我能證明。"
+    },
+    {
+     "en": "within",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/",
+     "zh": "在…之內",
+     "exEn": "Please answer within a week.",
+     "exZh": "請在一週內回覆。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice anything strange?",
+     "exZh": "你有注意到什麼奇怪的地方嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "All twenty reviews were posted within ten minutes.",
+     "zh": "二十則評論全都是在十分鐘內發出的。"
+    },
+    {
+     "en": "These accounts are brand new.",
+     "zh": "這些帳號都是全新的。"
+    },
+    {
+     "en": "The stand is closed on Tuesdays.",
+     "zh": "這個攤子星期二公休。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday morning, Ethan came over with his laptop and a bag of chips. They sat on Jenny's bedroom floor and opened all twenty reviews. \"Okay,\" Ethan said, pushing up his glasses. \"A real detective looks for patterns. Let's read them slowly.\" At first, Jenny saw nothing special. Just angry words. But after ten minutes, Ethan made a strange sound. \"Look at the time,\" he said.",
+     "zh": "星期六早上，Ethan 帶著筆電和一包洋芋片來了。他們坐在 Jenny 房間的地板上，把二十則評論全部打開。「好，」Ethan 推了推眼鏡說，「真正的偵探會找規律。我們慢慢讀。」一開始，Jenny 沒看出什麼特別的，就只是一些生氣的話。但十分鐘後，Ethan 發出一個怪聲。「你看時間，」他說。"
+    },
+    {
+     "en": "Jenny looked closely. Every review was posted on Thursday night, between 11:02 and 11:11 p.m. \"All twenty reviews were posted within ten minutes,\" Ethan said. \"Real customers don't do that. Real customers write reviews at different times, on different days.\" He clicked on one of the names. \"And look at the profiles.\"",
+     "zh": "Jenny 仔細看。每一則評論都是星期四晚上 11 點 02 分到 11 點 11 分之間發的。「二十則評論全都是在十分鐘內發出的，」Ethan 說，「真正的客人不會這樣。真正的客人會在不同時間、不同天寫評論。」他點開其中一個名字。「再看看這些個人檔案。」"
+    },
+    {
+     "en": "The profile had no picture and no other reviews. Ethan clicked on another one. The same. And another. \"These accounts are brand new,\" he said. \"Someone made them on Thursday, used them once, and then stopped.\" Jenny felt a little sick. Somebody really planned this.",
+     "zh": "那個檔案沒有大頭貼，也沒有其他評論。Ethan 又點開另一個，一樣。再一個，還是一樣。「這些帳號都是全新的，」他說，「有人星期四開了這些帳號，用了一次就沒再用。」Jenny 覺得有點想吐。真的有人計畫了這件事。"
+    },
+    {
+     "en": "Then Jenny noticed something too. She read one review out loud: \"I came on Tuesday night and waited forty minutes. The old lady shouted at me.\" She laughed. \"This is fake. The stand is closed on Tuesdays. Grandma plays mahjong with her friends every Tuesday.\" Ethan smiled. \"Nice. That's clue number three.\"",
+     "zh": "接著 Jenny 也注意到一件事。她把一則評論唸出來：「我星期二晚上去，等了四十分鐘，那個老太太還對我大吼。」她笑了。「這是假的。這個攤子星期二公休，阿嬤每個星期二都跟朋友打麻將。」Ethan 笑了。「讚，這是第三條線索。」"
+    },
+    {
+     "en": "They also found a fourth clue. Seven reviews used exactly the same words: \"Too oily. Rude old lady.\" It looked like someone wrote one sentence and then copied it again and again. Ethan wrote everything down in a document: the times, the empty profiles, the Tuesday review, the copied words.",
+     "zh": "他們還找到了第四條線索。有七則評論用了一模一樣的字：「太油。沒禮貌的老太太。」看起來像有人寫了一句話，然後一直複製貼上。Ethan 把所有東西寫進一個文件裡：時間、空白的檔案、星期二那則評論，還有複製的句子。"
+    },
+    {
+     "en": "\"So now we know the reviews are fake,\" Jenny said. \"Can we prove it to the app? Can they delete them?\" \"We can report them,\" Ethan said. \"But that doesn't tell us who did it, or why.\" He looked at Jenny. \"Who would want to hurt a seventy-year-old woman who sells pancakes?\" Jenny thought about it. Then she remembered something. Two weeks ago, a new stand opened next to Grandma's.",
+     "zh": "「所以現在我們知道這些評論是假的了，」Jenny 說，「我們可以向 App 證明嗎？他們可以刪掉嗎？」「我們可以檢舉，」Ethan 說，「但那不會告訴我們是誰做的，還有為什麼。」他看著 Jenny。「誰會想傷害一個賣蔥油餅的七十歲老太太？」Jenny 想了想，接著她想起一件事：兩個星期前，阿嬤攤位旁邊開了一家新攤子。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"fake\" mean?",
+     "options": [
+      "假的",
+      "全新的",
+      "關閉的",
+      "正好的"
+     ],
+     "answer": 0,
+     "explain": "fake = 假的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pattern",
+      "patient",
+      "partner",
+      "pattern's"
+     ],
+     "answer": 0,
+     "explain": "pattern 是「模式、規律」。",
+     "speak": "pattern"
+    },
+    {
+     "type": "cloze",
+     "prompt": "All twenty reviews were posted ____ ten minutes.",
+     "options": [
+      "within",
+      "without",
+      "between",
+      "before"
+     ],
+     "answer": 0,
+     "explain": "within ten minutes = 在十分鐘之內。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What time were the reviews posted?",
+     "options": [
+      "Thursday night, from 11:02 to 11:11",
+      "Tuesday night",
+      "Friday at seven",
+      "Saturday morning"
+     ],
+     "answer": 0,
+     "explain": "posted on Thursday night, between 11:02 and 11:11 p.m."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is the Tuesday review clearly fake?",
+     "options": [
+      "The stand is closed on Tuesdays.",
+      "Grandma works alone on Tuesdays.",
+      "There is no line on Tuesdays.",
+      "Jenny was there on Tuesday."
+     ],
+     "answer": 0,
+     "explain": "The stand is closed on Tuesdays."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which of these is NOT one of their clues?",
+     "options": [
+      "The reviewer's real name",
+      "The posting times",
+      "Empty new profiles",
+      "Copied sentences"
+     ],
+     "answer": 0,
+     "explain": "他們找到時間、空白帳號、星期二評論、複製句子，但還不知道真名。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"These accounts are brand new.\" What does \"brand new\" mean?",
+     "options": [
+      "全新的",
+      "有名的",
+      "很舊的",
+      "很貴的"
+     ],
+     "answer": 0,
+     "explain": "brand new = 全新的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Jenny think about the new stand at the end?",
+     "options": [
+      "It might have a reason to hurt Grandma's business.",
+      "She wants to eat there.",
+      "It is closed on Tuesdays.",
+      "Ethan works there."
+     ],
+     "answer": 0,
+     "explain": "新攤位是競爭對手，可能有動機。"
+    },
+    {
+     "type": "main",
+     "prompt": "What do Jenny and Ethan learn in this lesson?",
+     "options": [
+      "The reviews are fake, but they still don't know who wrote them.",
+      "Grandma wrote the reviews.",
+      "The app deleted the reviews.",
+      "The new stand is closed."
+     ],
+     "answer": 0,
+     "explain": "他們證明評論是假的，但還不知道是誰寫的。"
+    }
+   ],
+   "gloss": {
+    "accounts": "帳號（複數）",
+    "after": "在…之後",
+    "again": "再一次",
+    "ago": "…以前",
+    "all": "全部",
+    "angry": "生氣的",
+    "another": "另一個",
+    "app": "應用程式；App",
+    "bag": "書包；袋子",
+    "bedroom": "臥室",
+    "between": "在…之間",
+    "brand": "品牌；brand new 全新的",
+    "came": "來（過去式）",
+    "chips": "洋芋片",
+    "clicked": "喀一聲",
+    "closed": "閉上；關上",
+    "closely": "仔細地",
+    "clue": "線索",
+    "copied": "複製（過去式）",
+    "customers": "顧客（複數）",
+    "days": "天（複數）",
+    "delete": "刪除",
+    "detective": "偵探",
+    "different": "不一樣的",
+    "document": "文件",
+    "doesn't": "不（does not）",
+    "don't": "不（do not）",
+    "down": "向下",
+    "empty": "空的",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "fake": "假的",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "floor": "地板",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "fourth": "第四",
+    "friends": "朋友們",
+    "glasses": "眼鏡",
+    "grandma": "奶奶；外婆",
+    "hurt": "痛；受傷",
+    "know": "認識；知道",
+    "lady": "女士",
+    "laptop": "筆電",
+    "laughed": "笑了",
+    "let's": "我們一起…吧",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "loud": "大聲的",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "mahjong": "麻將",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "names": "名字（複數）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nice": "好的；友善的",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "noticed": "注意到",
+    "now": "現在",
+    "number": "號碼",
+    "oily": "油膩的",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "once": "一次",
+    "one": "一；一個",
+    "opened": "打開了",
+    "other": "其他的",
+    "p": "（p.m. 下午）",
+    "pancakes": "煎餅（複數）",
+    "patterns": "規律（複數）",
+    "picture": "照片；圖片",
+    "planned": "計畫（過去式）",
+    "plays": "玩；下（棋）",
+    "posted": "發布（過去式）",
+    "profiles": "個人檔案（複數）",
+    "pushing": "推",
+    "read": "讀",
+    "real": "真的",
+    "really": "真的",
+    "remembered": "想起；記得",
+    "report": "報告",
+    "review": "評論",
+    "reviews": "評論（複數）",
+    "rude": "無禮的；粗魯的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "saturday": "星期六",
+    "saw": "看到了（see 的過去式）",
+    "sells": "賣",
+    "sentence": "句子",
+    "seven": "七",
+    "seventy": "七十",
+    "shouted": "大喊",
+    "sick": "想吐的；生病的",
+    "slowly": "慢慢地",
+    "smiled": "微笑",
+    "somebody": "某人",
+    "someone": "某人",
+    "something": "某個東西",
+    "sound": "聲音",
+    "special": "特別的",
+    "stand": "站",
+    "stopped": "停止了",
+    "strange": "奇怪的",
+    "tell": "說；告訴",
+    "ten": "十",
+    "that's": "那是（that is）",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "times": "次",
+    "tuesday": "星期二",
+    "tuesdays": "每個星期二",
+    "twenty": "二十",
+    "two": "二",
+    "used": "使用",
+    "waited": "等待",
+    "want": "想要",
+    "weeks": "星期（複數）",
+    "woman": "女士",
+    "words": "話；字",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）",
+    "year": "年"
+   }
+  },
+  {
+   "n": 3,
+   "title": "The Golden Pancake",
+   "zhTitle": "黃金煎餅",
+   "words": [
+    {
+     "en": "compete",
+     "pos": "v.",
+     "ipa": "/kəmˈpiːt/",
+     "zh": "競爭",
+     "exEn": "Two stores compete for customers.",
+     "exZh": "兩家店在搶客人。"
+    },
+    {
+     "en": "suspicious",
+     "pos": "adj.",
+     "ipa": "/səˈspɪʃəs/",
+     "zh": "可疑的；起疑的",
+     "exEn": "That man looks suspicious.",
+     "exZh": "那個男人看起來很可疑。"
+    },
+    {
+     "en": "hide",
+     "pos": "v.",
+     "ipa": "/haɪd/",
+     "zh": "躲藏",
+     "exEn": "The cat hid under the bed.",
+     "exZh": "貓躲到床底下。",
+     "forms": "hid, hidden"
+    },
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ipa": "/ˈevɪdəns/",
+     "zh": "證據",
+     "exEn": "The police need more evidence.",
+     "exZh": "警方需要更多證據。"
+    },
+    {
+     "en": "accuse",
+     "pos": "v.",
+     "ipa": "/əˈkjuːz/",
+     "zh": "指控",
+     "exEn": "Don't accuse people without proof.",
+     "exZh": "沒有證據不要指控別人。"
+    },
+    {
+     "en": "victim",
+     "pos": "n.",
+     "ipa": "/ˈvɪktɪm/",
+     "zh": "受害者",
+     "exEn": "He was a victim of the scam.",
+     "exZh": "他是那場詐騙的受害者。"
+    },
+    {
+     "en": "polite",
+     "pos": "adj.",
+     "ipa": "/pəˈlaɪt/",
+     "zh": "有禮貌的",
+     "exEn": "She is always polite.",
+     "exZh": "她總是很有禮貌。"
+    },
+    {
+     "en": "lose",
+     "pos": "v.",
+     "ipa": "/luːz/",
+     "zh": "失去；輸",
+     "exEn": "I don't want to lose my job.",
+     "exZh": "我不想失業。",
+     "forms": "lost"
+    },
+    {
+     "en": "loan",
+     "pos": "n.",
+     "ipa": "/loʊn/",
+     "zh": "貸款；借款",
+     "exEn": "He took a loan from the bank.",
+     "exZh": "他向銀行貸了款。"
+    },
+    {
+     "en": "instead",
+     "pos": "adv.",
+     "ipa": "/ɪnˈsted/",
+     "zh": "反而；作為替代",
+     "exEn": "He didn't call. He wrote instead.",
+     "exZh": "他沒打電話，而是寫信。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Maybe he wants Grandma's customers.",
+     "zh": "也許他想搶阿嬤的客人。"
+    },
+    {
+     "en": "We can't accuse him without evidence.",
+     "zh": "沒有證據我們不能指控他。"
+    },
+    {
+     "en": "He is a victim too.",
+     "zh": "他也是受害者。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The new stand was called \"Golden Pancake.\" It sold sweet pancakes with chocolate, cheese, and strawberries. The owner was a young man in his twenties with a black cap and a big smile. His name was Mr. Kao. On Friday night, his line was long, and Grandma's line was short.",
+     "zh": "新攤子叫「黃金煎餅」，賣加了巧克力、起司和草莓的甜煎餅。老闆是個二十幾歲的年輕人，戴著黑帽子，笑容很燦爛，他叫高先生。星期五晚上，他的隊伍很長，阿嬤的隊伍卻很短。"
+    },
+    {
+     "en": "\"Maybe he wants Grandma's customers,\" Jenny said quietly. \"Pancakes and pancakes. We compete for the same people.\" Ethan nodded slowly. \"It's possible. But we can't accuse him without evidence. Remember the rule: no guessing.\" So they made a plan. Jenny would help Grandma as usual. Ethan would hide behind the bubble tea shop and watch Mr. Kao.",
+     "zh": "「也許他想搶阿嬤的客人，」Jenny 小聲說，「都是賣餅的，我們在搶同一群客人。」Ethan 慢慢點頭。「有可能。但沒有證據我們不能指控他。記得規則：不准亂猜。」所以他們擬了一個計畫：Jenny 照常幫阿嬤，Ethan 躲在珍奶店後面觀察高先生。"
+    },
+    {
+     "en": "For two hours, Ethan watched. He saw nothing suspicious. Mr. Kao was polite to every customer. He said \"thank you\" in Chinese, English, and Japanese. When an old man dropped his money, Mr. Kao picked it up for him. At nine o'clock, he walked over to Grandma's stand. Jenny's heart started to beat fast.",
+     "zh": "Ethan 觀察了兩個小時，什麼可疑的都沒看到。高先生對每個客人都很有禮貌，會用中文、英文和日文說「謝謝」。一位老先生的錢掉了，高先生還幫他撿起來。九點的時候，他走向阿嬤的攤位。Jenny 的心開始狂跳。"
+    },
+    {
+     "en": "\"Excuse me, Grandma Wu,\" he said, and he looked worried. \"Did you see the reviews? Something strange is happening to my stand too.\" He showed them his phone. Golden Pancake had fifteen new one-star reviews. Same night. Same ten minutes. One said, \"Too sweet. The young guy is rude.\"",
+     "zh": "「不好意思，吳阿嬤，」他說，看起來很擔心，「你有看到那些評論嗎？我的攤子也發生了奇怪的事。」他把手機拿給她們看。黃金煎餅多了十五則一星評論，同一個晚上，同樣那十分鐘。其中一則寫著：「太甜。那個年輕人很沒禮貌。」"
+    },
+    {
+     "en": "Jenny felt terrible. She almost accused an innocent man. \"He is a victim too,\" she whispered to Ethan, who had come out from his hiding place. Mr. Kao explained that he took a big loan from the bank to open his stand. \"If business stays bad, I could lose everything,\" he said. Grandma listened. Then she did something surprising. She gave him a scallion pancake, hot from the pan. \"Eat,\" she said. \"Worry later.\"",
+     "zh": "Jenny 覺得糟透了。她差點就指控了一個無辜的人。「他也是受害者，」她小聲對剛從躲藏處走出來的 Ethan 說。高先生說明，他向銀行借了一大筆貸款才開了這個攤位。「如果生意一直這麼差，我可能會失去一切，」他說。阿嬤聽著，接著做了一件讓人意外的事：她給了他一張剛起鍋的熱蔥油餅。「吃，」她說，「煩惱等一下再說。」"
+    },
+    {
+     "en": "Instead of two suspects, they now had zero. But Ethan was looking at Mr. Kao's phone with great interest. \"Wait,\" he said. \"Can I see all of your bad reviews? I think we just found a much bigger pattern.\" On the screen, under one of the fake reviews, there was a small line of text: \"Liked by Panda_Eats_TW.\"",
+     "zh": "他們本來有兩個嫌疑人，現在一個也沒有了。但 Ethan 興致勃勃地盯著高先生的手機。「等等，」他說，「我可以看你全部的負評嗎？我覺得我們剛剛發現了一個更大的規律。」螢幕上，其中一則假評論下面有一行小字：「Panda_Eats_TW 說讚」。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"evidence\" mean?",
+     "options": [
+      "證據",
+      "受害者",
+      "貸款",
+      "嫌疑人"
+     ],
+     "answer": 0,
+     "explain": "evidence = 證據。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "suspicious",
+      "delicious",
+      "superstitious",
+      "suspension"
+     ],
+     "answer": 0,
+     "explain": "suspicious 是「可疑的」。",
+     "speak": "suspicious"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"We can't ____ him without evidence.\"",
+     "options": [
+      "accuse",
+      "compete",
+      "hide",
+      "lose"
+     ],
+     "answer": 0,
+     "explain": "accuse = 指控。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Golden Pancake sell?",
+     "options": [
+      "Sweet pancakes with chocolate, cheese, and strawberries",
+      "Scallion pancakes",
+      "Bubble tea",
+      "Noodles"
+     ],
+     "answer": 0,
+     "explain": "It sold sweet pancakes with chocolate, cheese, and strawberries."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is Mr. Kao worried about his business?",
+     "options": [
+      "He took a big loan to open the stand.",
+      "Grandma is rude to him.",
+      "He lost his recipe.",
+      "His line is too long."
+     ],
+     "answer": 0,
+     "explain": "he took a big loan from the bank to open his stand."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Mr. Kao show Grandma?",
+     "options": [
+      "His own fake one-star reviews",
+      "A new recipe",
+      "A letter from the bank",
+      "A photo of Ethan"
+     ],
+     "answer": 0,
+     "explain": "Golden Pancake had fifteen new one-star reviews."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Jenny feel terrible?",
+     "options": [
+      "She almost blamed an innocent man.",
+      "Her pancake was burned.",
+      "Ethan was rude.",
+      "She lost her phone."
+     ],
+     "answer": 0,
+     "explain": "She almost accused an innocent man."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Eat. Worry later.\" What is Grandma trying to do?",
+     "options": [
+      "Comfort Mr. Kao",
+      "Sell him a pancake",
+      "Make him leave",
+      "Test her recipe"
+     ],
+     "answer": 0,
+     "explain": "她用一張熱餅安慰擔心的高先生。"
+    },
+    {
+     "type": "main",
+     "prompt": "What changes in this lesson?",
+     "options": [
+      "Mr. Kao is not a suspect but a victim, and they find a new clue.",
+      "Mr. Kao confesses.",
+      "Grandma closes her stand.",
+      "Ethan finds the reviewer's name."
+     ],
+     "answer": 0,
+     "explain": "高先生從嫌疑人變成受害者，而且出現新線索 Panda_Eats_TW。"
+    }
+   ],
+   "gloss": {
+    "accused": "指控（過去式）",
+    "all": "全部",
+    "almost": "幾乎",
+    "bad": "壞的；不好的",
+    "bank": "銀行（food bank 食物銀行）",
+    "beat": "打敗",
+    "behind": "在…後面",
+    "big": "大的",
+    "bigger": "更大的",
+    "black": "黑色的",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "business": "生意",
+    "called": "叫做；名為",
+    "can't": "不能",
+    "cap": "鴨舌帽",
+    "cheese": "起司；乳酪",
+    "chocolate": "巧克力",
+    "come": "來",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "dropped": "掉落（過去式）",
+    "eat": "吃",
+    "every": "每一個",
+    "everything": "每件事",
+    "excuse": "原諒（Excuse me 不好意思）",
+    "explained": "解釋",
+    "fake": "假的",
+    "fast": "快的；很快地",
+    "felt": "覺得（feel 的過去式）",
+    "fifteen": "十五",
+    "found": "找到（過去式）",
+    "friday": "星期五",
+    "gave": "給（過去式）",
+    "grandma": "奶奶；外婆",
+    "great": "很棒的",
+    "guessing": "猜測",
+    "guy": "傢伙；人",
+    "happening": "發生",
+    "heart": "心",
+    "help": "幫忙",
+    "hide": "躲藏；藏",
+    "hiding": "躲藏",
+    "hot": "熱的",
+    "hours": "小時（複數）",
+    "innocent": "無辜的",
+    "instead": "反而；代替",
+    "interest": "興趣",
+    "it's": "它是（it is）",
+    "later": "之後",
+    "liked": "按讚；喜歡（過去式）",
+    "line": "一排；一條線",
+    "listened": "聽（過去式）",
+    "loan": "貸款",
+    "long": "長的；很久",
+    "looked": "看了",
+    "looking": "看",
+    "lose": "輸",
+    "made": "做（過去式）",
+    "man": "男人",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "money": "錢",
+    "mr": "先生（稱呼）",
+    "much": "很多",
+    "name": "名字",
+    "new": "新的",
+    "night": "晚上",
+    "nine": "九",
+    "nodded": "點頭",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "open": "打開",
+    "owner": "老闆；擁有者",
+    "pan": "平底鍋",
+    "pancake": "煎餅；蔥油餅",
+    "pancakes": "煎餅（複數）",
+    "pattern": "模式；規律",
+    "people": "人們",
+    "phone": "手機",
+    "picked": "學會（pick up）；挑選",
+    "place": "名次；地方",
+    "plan": "計畫",
+    "polite": "有禮貌的",
+    "possible": "可能的",
+    "quietly": "小聲地",
+    "remember": "記得",
+    "reviews": "評論（複數）",
+    "rude": "無禮的；粗魯的",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saw": "看到了（see 的過去式）",
+    "scallion": "蔥",
+    "screen": "螢幕；銀幕",
+    "see": "看見",
+    "shop": "店",
+    "short": "短的",
+    "showed": "給…看",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smile": "微笑",
+    "sold": "賣（過去式）",
+    "something": "某個東西",
+    "stand": "站",
+    "star": "星星",
+    "started": "開始",
+    "stays": "留下；待著",
+    "strange": "奇怪的",
+    "strawberries": "草莓（複數）",
+    "surprising": "令人驚訝的",
+    "suspects": "嫌疑人（複數）",
+    "sweet": "甜的（sweet potatoes 地瓜）",
+    "tea": "茶",
+    "ten": "十",
+    "terrible": "很糟的",
+    "text": "文字",
+    "thank": "謝謝",
+    "think": "想；思考",
+    "took": "拿；花（時間）；負責",
+    "twenties": "二十幾歲",
+    "two": "二",
+    "usual": "平常的",
+    "wait": "等",
+    "walked": "走",
+    "wants": "想要",
+    "watch": "看",
+    "watched": "看著",
+    "whispered": "小聲說",
+    "worried": "擔心的",
+    "worry": "擔心",
+    "young": "年輕的",
+    "zero": "零"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Panda_Eats_TW",
+   "zhTitle": "吃貨熊貓",
+   "words": [
+    {
+     "en": "influencer",
+     "pos": "n.",
+     "ipa": "/ˈɪnfluənsɚ/",
+     "zh": "網紅",
+     "exEn": "She is a famous food influencer.",
+     "exZh": "她是有名的美食網紅。"
+    },
+    {
+     "en": "follower",
+     "pos": "n.",
+     "ipa": "/ˈfɑːloʊɚ/",
+     "zh": "追蹤者；粉絲",
+     "exEn": "He has ten thousand followers.",
+     "exZh": "他有一萬個追蹤者。"
+    },
+    {
+     "en": "post",
+     "pos": "n./v.",
+     "ipa": "/poʊst/",
+     "zh": "貼文；發文",
+     "exEn": "I liked your post.",
+     "exZh": "我按讚了你的貼文。"
+    },
+    {
+     "en": "free",
+     "pos": "adj.",
+     "ipa": "/friː/",
+     "zh": "免費的",
+     "exEn": "The drinks are free.",
+     "exZh": "飲料是免費的。"
+    },
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/",
+     "zh": "拒絕",
+     "exEn": "She refused to answer.",
+     "exZh": "她拒絕回答。"
+    },
+    {
+     "en": "revenge",
+     "pos": "n.",
+     "ipa": "/rɪˈvendʒ/",
+     "zh": "報復",
+     "exEn": "He wanted revenge.",
+     "exZh": "他想報復。"
+    },
+    {
+     "en": "connection",
+     "pos": "n.",
+     "ipa": "/kəˈnekʃən/",
+     "zh": "關聯；連結",
+     "exEn": "Is there a connection?",
+     "exZh": "兩者之間有關聯嗎？"
+    },
+    {
+     "en": "uniform",
+     "pos": "n.",
+     "ipa": "/ˈjuːnɪfɔːrm/",
+     "zh": "制服",
+     "exEn": "We wear uniforms at school.",
+     "exZh": "我們在學校穿制服。"
+    },
+    {
+     "en": "recognize",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/",
+     "zh": "認出",
+     "exEn": "I didn't recognize you!",
+     "exZh": "我沒認出你！"
+    },
+    {
+     "en": "deny",
+     "pos": "v.",
+     "ipa": "/dɪˈnaɪ/",
+     "zh": "否認",
+     "exEn": "He denied everything.",
+     "exZh": "他全部否認。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Every fake account follows the same person.",
+     "zh": "每個假帳號都追蹤同一個人。"
+    },
+    {
+     "en": "A teenage boy asked for free food.",
+     "zh": "一個十幾歲的男生要免費的食物。"
+    },
+    {
+     "en": "She recognized the uniform.",
+     "zh": "她認出了那套制服。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Back at Jenny's apartment, Ethan opened every fake account again, from both stands. This time, he didn't look at the reviews. He looked at the \"following\" list of each account. It was short, usually just one name. He turned the laptop toward Jenny. \"Every fake account follows the same person,\" he said. The name was Panda_Eats_TW.",
+     "zh": "回到 Jenny 家，Ethan 把兩個攤子所有的假帳號重新打開一遍。這一次，他不看評論，而是看每個帳號的「追蹤中」名單。名單都很短，通常只有一個名字。他把筆電轉向 Jenny。「每個假帳號都追蹤同一個人，」他說。那個名字是 Panda_Eats_TW。"
+    },
+    {
+     "en": "Panda_Eats_TW was a food influencer with about twelve thousand followers. His posts were short videos of night market food. In each video, a hand held the food up to the camera, and a voice said, \"Panda says: five stars!\" or \"Panda says: don't go!\" You never saw his face, only his hand and the sleeve of his shirt.",
+     "zh": "Panda_Eats_TW 是一個美食網紅，大約有一萬兩千個追蹤者。他的貼文是夜市美食的短影片。每支影片裡，都有一隻手把食物舉到鏡頭前，一個聲音說：「熊貓說：五顆星！」或「熊貓說：別去！」你從來看不到他的臉，只看得到他的手和襯衫的袖子。"
+    },
+    {
+     "en": "\"So what is the connection?\" Jenny asked. Ethan scrolled down. Three weeks ago, Panda posted a video called \"The Rudest Pancake Lady in Taipei.\" It was dark and shaky. A voice off camera said, \"I'm Panda_Eats_TW. I have twelve thousand followers. Can I have a free pancake for a review?\" Then Grandma's voice, calm and clear: \"Pay like everyone else, young man.\"",
+     "zh": "「那兩者有什麼關聯？」Jenny 問。Ethan 往下滑。三個星期前，熊貓發了一支影片，叫做〈台北最沒禮貌的蔥油餅阿嬤〉。畫面很暗又一直晃。鏡頭外的聲音說：「我是 Panda_Eats_TW，我有一萬兩千個追蹤者。我可以拿一張免費的餅換一篇評論嗎？」接著是阿嬤的聲音，平靜又清楚：「年輕人，跟大家一樣付錢。」"
+    },
+    {
+     "en": "Jenny remembered that night. A teenage boy asked for free food, and Grandma refused. He was angry, and he left without buying anything. \"He wanted revenge,\" Jenny said. \"And Mr. Kao? Did he refuse too?\" Ethan found another old video, \"Golden Pancake: Too Proud to Share.\" The story was the same. Free food? No. One-star reviews a week later.",
+     "zh": "Jenny 想起那個晚上。一個十幾歲的男生要免費的食物，阿嬤拒絕了。他很生氣，什麼都沒買就走了。「他想報復，」Jenny 說，「那高先生呢？他也拒絕了嗎？」Ethan 找到另一支舊影片〈黃金煎餅：太驕傲不肯分享〉。故事一模一樣：要免費的食物？不給。一週後，一星評論就來了。"
+    },
+    {
+     "en": "Ethan paused one video and made it bigger. On the boy's sleeve, there was a small logo, a blue circle with a white bird. Jenny's mouth fell open. She recognized the uniform. It was the uniform of her own school, Riverside Senior High. The blue bird was on every shirt.",
+     "zh": "Ethan 把其中一支影片暫停，放大畫面。男生的袖子上有一個小標誌，藍色圓圈裡有一隻白鳥。Jenny 嘴巴張得大大的。她認出了那套制服。那是她自己學校──河濱高中──的制服，每件襯衫上都有那隻藍色的鳥。"
+    },
+    {
+     "en": "\"He goes to my school,\" she said slowly. \"Panda is someone at my school.\" Ethan closed the laptop. \"So what do we do? Tell a teacher? Post everything online?\" Jenny shook her head. \"If we post it, he will just deny it. And then it becomes a fight between his followers and us. I think we need to talk to him first. Face to face.\"",
+     "zh": "「他是我們學校的，」她慢慢地說，「熊貓是我們學校的人。」Ethan 把筆電闔上。「那我們要怎麼做？告訴老師？把所有東西貼到網路上？」Jenny 搖搖頭。「如果我們貼出去，他只會否認。然後就會變成他的粉絲跟我們吵架。我覺得我們要先跟他談，面對面談。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"refuse\" mean?",
+     "options": [
+      "拒絕",
+      "報復",
+      "認出",
+      "否認"
+     ],
+     "answer": 0,
+     "explain": "refuse = 拒絕。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "influencer",
+      "influence",
+      "information",
+      "inventor"
+     ],
+     "answer": 0,
+     "explain": "influencer 是「網紅」。",
+     "speak": "influencer"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Every fake account ____ the same person.",
+     "options": [
+      "follows",
+      "refuses",
+      "posts",
+      "denies"
+     ],
+     "answer": 0,
+     "explain": "follow = 追蹤。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Panda_Eats_TW ask Grandma for?",
+     "options": [
+      "A free pancake for a review",
+      "A job at her stand",
+      "Her recipe",
+      "A photo"
+     ],
+     "answer": 0,
+     "explain": "Can I have a free pancake for a review?"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Grandma say to him?",
+     "options": [
+      "Pay like everyone else.",
+      "Come back tomorrow.",
+      "Here is a free one.",
+      "Go to the next stand."
+     ],
+     "answer": 0,
+     "explain": "Pay like everyone else, young man."
+    },
+    {
+     "type": "reading",
+     "prompt": "How does Jenny know Panda goes to her school?",
+     "options": [
+      "She recognizes the logo on his uniform.",
+      "He says his school name.",
+      "Ethan finds his address.",
+      "Grandma knows him."
+     ],
+     "answer": 0,
+     "explain": "She recognized the uniform... the blue bird was on every shirt."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Panda attack Golden Pancake too?",
+     "options": [
+      "Mr. Kao also refused to give him free food.",
+      "Mr. Kao is Grandma's son.",
+      "The pancakes were bad.",
+      "Mr. Kao is his friend."
+     ],
+     "answer": 0,
+     "explain": "兩支影片故事一樣：要免費食物被拒，一週後就出現負評。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Face to face\" means...",
+     "options": [
+      "meeting and talking in person",
+      "sending a message",
+      "posting online",
+      "writing a letter"
+     ],
+     "answer": 0,
+     "explain": "face to face = 面對面。"
+    },
+    {
+     "type": "main",
+     "prompt": "What do Jenny and Ethan discover in this lesson?",
+     "options": [
+      "The reviews were revenge from an influencer at Jenny's school.",
+      "Mr. Kao wrote the reviews.",
+      "The app made a mistake.",
+      "Grandma's pancakes are too oily."
+     ],
+     "answer": 0,
+     "explain": "假評論是學校裡一個網紅為了報復寫的。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號",
+    "again": "再一次",
+    "ago": "…以前",
+    "angry": "生氣的",
+    "another": "另一個",
+    "anything": "任何事物",
+    "apartment": "公寓",
+    "asked": "問；請求",
+    "back": "後面",
+    "becomes": "變得",
+    "between": "在…之間",
+    "bigger": "更大的",
+    "bird": "鳥",
+    "blue": "藍色的",
+    "both": "兩個都",
+    "boy": "男孩",
+    "boy's": "男生的",
+    "buying": "買",
+    "called": "叫做；名為",
+    "calm": "冷靜的",
+    "camera": "鏡頭；相機",
+    "circle": "圓圈",
+    "clear": "清楚的",
+    "closed": "閉上；關上",
+    "dark": "暗的；深色的",
+    "didn't": "沒有（did not）",
+    "don't": "不（do not）",
+    "down": "向下",
+    "each": "每一個",
+    "else": "其他",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "face": "臉",
+    "fake": "假的",
+    "fell": "跌倒（過去式）",
+    "fight": "爭吵；打架",
+    "first": "第一",
+    "five": "五",
+    "followers": "追蹤者",
+    "following": "追蹤中",
+    "follows": "追蹤",
+    "food": "食物",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "grandma": "奶奶；外婆",
+    "hand": "手",
+    "head": "頭",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "high": "高的（high school 高中）",
+    "i'm": "我是（I am）",
+    "lady": "女士",
+    "laptop": "筆電",
+    "later": "之後",
+    "left": "剩下；左邊；離開",
+    "like": "喜歡；像",
+    "list": "名單",
+    "logo": "標誌",
+    "look": "看起來",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "man": "男人",
+    "market": "市場",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "need": "需要",
+    "never": "從來沒有",
+    "night": "晚上",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "online": "網路上",
+    "open": "打開",
+    "opened": "打開了",
+    "own": "自己的",
+    "pancake": "煎餅；蔥油餅",
+    "paused": "暫停（過去式）",
+    "pay": "付錢",
+    "person": "人",
+    "post": "貼文；發文",
+    "posted": "發布（過去式）",
+    "posts": "張貼；上傳",
+    "proud": "以…為榮",
+    "recognized": "認出（過去式）",
+    "refuse": "拒絕",
+    "refused": "拒絕（過去式）",
+    "remembered": "想起；記得",
+    "review": "評論",
+    "reviews": "評論（複數）",
+    "rudest": "最沒禮貌的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saw": "看到了（see 的過去式）",
+    "says": "說",
+    "school": "學校",
+    "scrolled": "滑動（過去式）",
+    "senior": "（高中）四年級生",
+    "shaky": "搖晃的",
+    "share": "分享",
+    "shirt": "襯衫；上衣",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "sleeve": "袖子",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "someone": "某人",
+    "stands": "站；攤位；看台",
+    "star": "星星",
+    "stars": "星星；星等",
+    "story": "故事",
+    "talk": "說話",
+    "teacher": "老師",
+    "teenage": "十幾歲的",
+    "tell": "說；告訴",
+    "think": "想；思考",
+    "thousand": "一千",
+    "three": "三",
+    "time": "時間；次",
+    "toward": "朝向",
+    "turned": "轉；變成",
+    "twelve": "十二",
+    "usually": "通常",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "voice": "聲音",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "white": "白色的",
+    "young": "年輕的"
+   }
+  },
+  {
+   "n": 5,
+   "title": "Face to Face",
+   "zhTitle": "面對面",
+   "words": [
+    {
+     "en": "hallway",
+     "pos": "n.",
+     "ipa": "/ˈhɔːlweɪ/",
+     "zh": "走廊",
+     "exEn": "Don't run in the hallway.",
+     "exZh": "不要在走廊奔跑。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈberəst/",
+     "zh": "尷尬的；難為情的",
+     "exEn": "He looked embarrassed.",
+     "exZh": "他看起來很難為情。"
+    },
+    {
+     "en": "pressure",
+     "pos": "n.",
+     "ipa": "/ˈpreʃɚ/",
+     "zh": "壓力",
+     "exEn": "I feel a lot of pressure.",
+     "exZh": "我覺得壓力很大。"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "She admitted her mistake.",
+     "exZh": "她承認了自己的錯。",
+     "forms": "admitted"
+    },
+    {
+     "en": "serious",
+     "pos": "adj.",
+     "ipa": "/ˈsɪriəs/",
+     "zh": "嚴重的；認真的",
+     "exEn": "This is a serious problem.",
+     "exZh": "這是一個嚴重的問題。"
+    },
+    {
+     "en": "delete",
+     "pos": "v.",
+     "ipa": "/dɪˈliːt/",
+     "zh": "刪除",
+     "exEn": "Please delete that photo.",
+     "exZh": "請刪掉那張照片。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "You need to apologize.",
+     "exZh": "你需要道歉。"
+    },
+    {
+     "en": "consequence",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnsəkwens/",
+     "zh": "後果",
+     "exEn": "Every choice has consequences.",
+     "exZh": "每個選擇都有後果。"
+    },
+    {
+     "en": "destroy",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪ/",
+     "zh": "毀掉；摧毀",
+     "exEn": "The storm destroyed the house.",
+     "exZh": "暴風雨摧毀了房子。"
+    },
+    {
+     "en": "chance",
+     "pos": "n.",
+     "ipa": "/tʃæns/",
+     "zh": "機會",
+     "exEn": "Give him a second chance.",
+     "exZh": "再給他一次機會。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You wrote those reviews, didn't you?",
+     "zh": "那些評論是你寫的，對不對？"
+    },
+    {
+     "en": "I didn't think it was serious.",
+     "zh": "我沒想到事情這麼嚴重。"
+    },
+    {
+     "en": "Words online have consequences.",
+     "zh": "網路上的話是有後果的。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "It took Jenny three days to find him. She looked at every boy's sleeve, listened to every voice in the hallway, and finally heard it in the cafeteria: \"Panda says: five stars!\" A tall boy in the tenth grade was filming his lunch. His name tag said Mark Liao. Jenny took a deep breath and walked to his table with Ethan, who had come to her school after his own classes.",
+     "zh": "Jenny 花了三天才找到他。她看每個男生的袖子、聽走廊上每一個聲音，最後在學生餐廳聽到了那句：「熊貓說：五顆星！」一個高高的高一男生正在拍他的午餐。他的名牌寫著廖 Mark。Jenny 深吸一口氣，跟下課後特地跑來她學校的 Ethan 一起走到他桌前。"
+    },
+    {
+     "en": "\"Hi,\" Jenny said. \"My grandma sells scallion pancakes at Riverside Night Market.\" Mark looked up, and his face changed. \"You wrote those reviews, didn't you?\" Jenny said. \"Twenty of them, in ten minutes, on Thursday night.\" Mark laughed, but it wasn't a real laugh. \"I don't know what you're talking about.\"",
+     "zh": "「嗨，」Jenny 說，「我阿嬤在河濱夜市賣蔥油餅。」Mark 抬起頭，臉色變了。「那些評論是你寫的，對不對？」Jenny 說，「二十則，十分鐘內，星期四晚上。」Mark 笑了，但不是真的在笑。「我不知道你在說什麼。」"
+    },
+    {
+     "en": "Ethan put his laptop on the table and showed him the document: the times, the empty accounts, the \"following\" lists, the video with the blue bird on the sleeve. He didn't say anything. He just let Mark read. Slowly, Mark's face turned red. He looked around to see if anyone was listening. He looked very embarrassed.",
+     "zh": "Ethan 把筆電放到桌上，給他看那份文件：時間、空白帳號、「追蹤中」名單，還有袖子上有藍色鳥的影片。他一句話也沒說，就讓 Mark 讀。Mark 的臉慢慢紅了起來。他四處張望，看有沒有人在聽，看起來非常難為情。"
+    },
+    {
+     "en": "Finally, he had to admit it. \"My friends made the accounts. I wrote the words,\" he said quietly. \"Twelve thousand followers sounds like a lot, but it's nothing. Everyone wants more views. There's so much pressure. Other influencers get free food all the time. When your grandma said no in front of everyone, I felt stupid. So I got angry. I didn't think it was serious. They were just reviews.\"",
+     "zh": "最後，他只好承認了。「帳號是我朋友開的，字是我寫的，」他小聲說，「一萬兩千個追蹤者聽起來很多，但其實什麼也不是。每個人都想要更多觀看數，壓力好大。其他網紅一天到晚拿到免費的食物。你阿嬤在大家面前拒絕我的時候，我覺得自己很蠢，所以我就生氣了。我沒想到事情這麼嚴重，那些只是評論而已。」"
+    },
+    {
+     "en": "\"They're not just reviews,\" Jenny said. Her voice was shaking, but she kept going. \"My grandma is seventy. Her business went down by half. Mr. Kao took a loan from the bank, and he could lose everything. Words online have consequences. Real people read them.\" Mark was quiet for a long time. \"What do you want me to do?\" he asked.",
+     "zh": "「那不只是評論，」Jenny 說。她的聲音在發抖，但她繼續說下去。「我阿嬤七十歲了，她的生意少了一半。高先生向銀行貸了款，他可能會失去一切。網路上的話是有後果的，看的人都是真實的人。」Mark 沉默了很久。「那你們要我怎麼做？」他問。"
+    },
+    {
+     "en": "\"Delete the reviews,\" Ethan said. \"All of them, on both stands. Today.\" \"And apologize,\" Jenny added. \"To my grandma and to Mr. Kao. In person.\" Mark nodded slowly. \"Okay,\" he said. Then he looked at Jenny. \"Thanks for talking to me first. You could post this and destroy my account.\" \"I know,\" Jenny said. \"I'm giving you a chance. Don't waste it.\"",
+     "zh": "「把評論刪掉，」Ethan 說，「兩個攤子的全部，今天就刪。」「還要道歉，」Jenny 補充，「向我阿嬤和高先生，當面道歉。」Mark 慢慢點頭。「好，」他說。接著他看著 Jenny。「謝謝你們先來找我談。你們大可以把這些貼出去，毀掉我的帳號。」「我知道，」Jenny 說，「我是在給你一個機會。別浪費它。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"admit\" mean?",
+     "options": [
+      "承認",
+      "刪除",
+      "否認",
+      "拒絕"
+     ],
+     "answer": 0,
+     "explain": "admit = 承認。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "consequence",
+      "conference",
+      "confidence",
+      "conversation"
+     ],
+     "answer": 0,
+     "explain": "consequence 是「後果」。",
+     "speak": "consequence"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Words online have ____.\"",
+     "options": [
+      "consequences",
+      "followers",
+      "reviews",
+      "chances"
+     ],
+     "answer": 0,
+     "explain": "Words online have consequences."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Jenny find Mark?",
+     "options": [
+      "In the school cafeteria",
+      "At the night market",
+      "In the library",
+      "At Ethan's school"
+     ],
+     "answer": 0,
+     "explain": "finally heard it in the cafeteria."
+    },
+    {
+     "type": "reading",
+     "prompt": "Who made the fake accounts?",
+     "options": [
+      "Mark's friends",
+      "Mark's teacher",
+      "Mr. Kao",
+      "Ethan"
+     ],
+     "answer": 0,
+     "explain": "My friends made the accounts. I wrote the words."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Mark get angry at Grandma?",
+     "options": [
+      "She said no in front of everyone, and he felt stupid.",
+      "Her pancake was cold.",
+      "She took his phone.",
+      "She wrote a bad review about him."
+     ],
+     "answer": 0,
+     "explain": "When your grandma said no in front of everyone, I felt stupid."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Jenny talk to Mark before posting anything online?",
+     "options": [
+      "She wants to give him a chance to fix it.",
+      "She is scared of him.",
+      "She wants free pancakes.",
+      "Ethan told her to stay quiet."
+     ],
+     "answer": 0,
+     "explain": "I'm giving you a chance. Don't waste it."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"I'm giving you a chance. Don't waste it.\" What does Jenny mean?",
+     "options": [
+      "Use this chance well.",
+      "Throw the chance away.",
+      "Pay her money.",
+      "Make a new account."
+     ],
+     "answer": 0,
+     "explain": "don't waste it = 別浪費它，好好把握。"
+    },
+    {
+     "type": "main",
+     "prompt": "What happens in this lesson?",
+     "options": [
+      "Mark admits what he did and agrees to fix it.",
+      "Mark denies everything and leaves.",
+      "Jenny posts the evidence online.",
+      "Grandma calls the police."
+     ],
+     "answer": 0,
+     "explain": "Mark 承認並答應刪評論、道歉。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號",
+    "accounts": "帳號（複數）",
+    "added": "補充；加上",
+    "after": "在…之後",
+    "all": "全部",
+    "angry": "生氣的",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "apologize": "道歉",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "bank": "銀行（food bank 食物銀行）",
+    "bird": "鳥",
+    "blue": "藍色的",
+    "both": "兩個都",
+    "boy": "男孩",
+    "boy's": "男生的",
+    "breath": "呼吸",
+    "business": "生意",
+    "cafeteria": "學生餐廳",
+    "chance": "機會",
+    "changed": "改變（過去式）",
+    "classes": "課（複數）",
+    "come": "來",
+    "consequences": "後果（複數）",
+    "days": "天（複數）",
+    "deep": "深的",
+    "delete": "刪除",
+    "didn't": "沒有（did not）",
+    "document": "文件",
+    "don't": "不（do not）",
+    "down": "向下",
+    "embarrassed": "尷尬的",
+    "empty": "空的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "face": "臉",
+    "felt": "覺得（feel 的過去式）",
+    "filming": "錄影；拍攝",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "five": "五",
+    "followers": "追蹤者",
+    "following": "追蹤中",
+    "food": "食物",
+    "free": "免費的；空閒的",
+    "friends": "朋友們",
+    "front": "前面",
+    "get": "得到",
+    "giving": "給",
+    "going": "去；進行",
+    "got": "得到；起來（過去式）",
+    "grade": "年級",
+    "grandma": "奶奶；外婆",
+    "half": "一半",
+    "hallway": "走廊",
+    "heard": "聽說（hear 的過去式）",
+    "hi": "嗨",
+    "i'm": "我是（I am）",
+    "influencers": "網紅（複數）",
+    "it's": "它是（it is）",
+    "kept": "保存；持續（keep 的過去式）",
+    "know": "認識；知道",
+    "laptop": "筆電",
+    "laugh": "笑",
+    "laughed": "笑了",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "listened": "聽（過去式）",
+    "listening": "聽",
+    "lists": "名單（複數）",
+    "loan": "貸款",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lose": "輸",
+    "lot": "很多（a lot of）",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "market": "市場",
+    "minutes": "分鐘",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "much": "很多",
+    "name": "名字",
+    "night": "晚上",
+    "nodded": "點頭",
+    "nothing": "沒有東西",
+    "okay": "好的",
+    "online": "網路上",
+    "other": "其他的",
+    "own": "自己的",
+    "pancakes": "煎餅（複數）",
+    "people": "人們",
+    "person": "人",
+    "post": "貼文；發文",
+    "put": "放",
+    "quiet": "安靜的",
+    "quietly": "小聲地",
+    "read": "讀",
+    "real": "真的",
+    "red": "紅色的",
+    "reviews": "評論（複數）",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "says": "說",
+    "scallion": "蔥",
+    "school": "學校",
+    "see": "看見",
+    "sells": "賣",
+    "seventy": "七十",
+    "shaking": "發抖",
+    "showed": "給…看",
+    "sleeve": "袖子",
+    "slowly": "慢慢地",
+    "sounds": "聽起來",
+    "stands": "站；攤位；看台",
+    "stars": "星星；星等",
+    "stupid": "愚蠢的",
+    "table": "桌子",
+    "tag": "標籤；name tag 名牌",
+    "talking": "說話",
+    "tall": "高的",
+    "ten": "十",
+    "tenth": "第十的",
+    "thanks": "謝謝",
+    "there's": "有（there is）",
+    "they're": "他們是（they are）",
+    "think": "想；思考",
+    "thousand": "一千",
+    "three": "三",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "times": "次",
+    "today": "今天",
+    "took": "拿；花（時間）；負責",
+    "turned": "轉；變成",
+    "twelve": "十二",
+    "twenty": "二十",
+    "video": "影片",
+    "views": "觀看次數",
+    "voice": "聲音",
+    "walked": "走",
+    "want": "想要",
+    "wants": "想要",
+    "wasn't": "不是（was not）",
+    "waste": "浪費",
+    "went": "去（go 的過去式）",
+    "words": "話；字",
+    "wrote": "寫（write 的過去式）",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 6,
+   "title": "Five Stars",
+   "zhTitle": "五顆星",
+   "words": [
+    {
+     "en": "sincere",
+     "pos": "adj.",
+     "ipa": "/sɪnˈsɪr/",
+     "zh": "真誠的",
+     "exEn": "His apology was sincere.",
+     "exZh": "他的道歉很真誠。"
+    },
+    {
+     "en": "forgive",
+     "pos": "v.",
+     "ipa": "/fɚˈɡɪv/",
+     "zh": "原諒",
+     "exEn": "Can you forgive me?",
+     "exZh": "你能原諒我嗎？",
+     "forms": "forgave, forgiven"
+    },
+    {
+     "en": "crowd",
+     "pos": "n.",
+     "ipa": "/kraʊd/",
+     "zh": "人群",
+     "exEn": "A crowd came to the stand.",
+     "exZh": "一群人湧向攤位。"
+    },
+    {
+     "en": "responsibility",
+     "pos": "n.",
+     "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+     "zh": "責任",
+     "exEn": "It's your responsibility.",
+     "exZh": "這是你的責任。"
+    },
+    {
+     "en": "respect",
+     "pos": "n.",
+     "ipa": "/rɪˈspekt/",
+     "zh": "尊敬",
+     "exEn": "Show respect to others.",
+     "exZh": "要尊重別人。"
+    },
+    {
+     "en": "viral",
+     "pos": "adj.",
+     "ipa": "/ˈvaɪrəl/",
+     "zh": "（在網路上）爆紅的",
+     "exEn": "The video went viral.",
+     "exZh": "那支影片爆紅了。"
+    },
+    {
+     "en": "grateful",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtfəl/",
+     "zh": "感激的",
+     "exEn": "I'm grateful for your help.",
+     "exZh": "我很感激你的幫忙。"
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "ipa": "/ʃer/",
+     "zh": "分享",
+     "exEn": "Thanks for sharing.",
+     "exZh": "謝謝分享。"
+    },
+    {
+     "en": "extra",
+     "pos": "adj.",
+     "ipa": "/ˈekstrə/",
+     "zh": "額外的",
+     "exEn": "Can I have extra sauce?",
+     "exZh": "可以多給一點醬嗎？"
+    },
+    {
+     "en": "reputation",
+     "pos": "n.",
+     "ipa": "/ˌrepjəˈteɪʃən/",
+     "zh": "名聲；聲譽",
+     "exEn": "The store has a good reputation.",
+     "exZh": "這家店的名聲很好。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "His apology sounded sincere.",
+     "zh": "他的道歉聽起來很真誠。"
+    },
+    {
+     "en": "The video went viral.",
+     "zh": "那支影片爆紅了。"
+    },
+    {
+     "en": "Every review is a responsibility.",
+     "zh": "每一則評論都是一份責任。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next Friday, Mark came to the night market at six o'clock. He looked nervous. He stood in front of Grandma's stand, took off his cap, and bowed. \"I'm sorry,\" he said. \"I wrote those reviews because I was angry. They weren't true. I deleted all of them.\" Then he walked to Golden Pancake and said the same thing to Mr. Kao. His apology sounded sincere.",
+     "zh": "下個星期五，Mark 六點來到夜市。他看起來很緊張。他站在阿嬤的攤子前，脫下帽子，鞠了一個躬。「對不起，」他說，「我是因為生氣才寫了那些評論，那些都不是真的，我已經全部刪掉了。」接著他走到黃金煎餅，對高先生說了一樣的話。他的道歉聽起來很真誠。"
+    },
+    {
+     "en": "Grandma looked at him for a long time. Jenny wasn't sure what she would do. Then Grandma picked up a scallion pancake, put it in a paper bag, and held it out. \"Forty dollars,\" she said. Mark laughed, surprised, and paid. When he opened the bag, he saw that Grandma had put extra green onions inside. \"I forgive you,\" she said. \"But next time, pay like everyone else.\"",
+     "zh": "阿嬤看了他很久，Jenny 不確定她會怎麼做。接著阿嬤拿起一張蔥油餅，裝進紙袋，遞了過去。「四十塊，」她說。Mark 愣了一下笑出來，付了錢。他打開紙袋，看到阿嬤在裡面多放了好多蔥。「我原諒你，」她說，「但下次要跟大家一樣付錢。」"
+    },
+    {
+     "en": "That night, Mark posted a new video. This time, he showed his face. He told the whole story: the free food, the fake reviews, and the two stands. \"I was wrong,\" he said into the camera. \"Grandma Wu makes the best scallion pancakes in Taipei, and Mr. Kao's chocolate pancake is amazing. Go try them. And please, pay for your food.\"",
+     "zh": "那天晚上，Mark 發了一支新影片。這一次，他露臉了。他把整件事說了出來：免費食物、假評論，還有兩個攤子。「我錯了，」他對著鏡頭說，「吳阿嬤做的是台北最好吃的蔥油餅，高先生的巧克力煎餅也超讚。去吃吃看吧。還有，拜託，吃東西要付錢。」"
+    },
+    {
+     "en": "The video went viral. In three days, it had more than two hundred thousand views. People shared it with comments like \"Respect\" and \"This is how you apologize.\" The next Friday, the crowd at Riverside Night Market was the biggest Jenny had ever seen. Both lines went past the bubble tea shop. Mr. Kao had to call his sister to help. He was so grateful that he gave Jenny and Ethan free strawberry pancakes. They ate them happily. Free food, they agreed, was fine when it was a thank-you.",
+     "zh": "那支影片爆紅了。三天內，觀看次數超過二十萬。大家紛紛分享，留言寫著「尊敬」、「這才是道歉的方式」。下個星期五，河濱夜市的人潮是 Jenny 看過最多的一次，兩條隊伍都排過了珍奶店。高先生還得打電話叫他姊姊來幫忙。他非常感激，送給 Jenny 和 Ethan 免費的草莓煎餅。他們開心地吃了。他們一致同意：如果是謝禮，免費的食物就沒問題。"
+    },
+    {
+     "en": "Grandma's stand went back to four point eight stars. Her reputation was safe. Late that night, when the market was quiet, Jenny opened the map app one more time. She wrote her first review ever, slowly and carefully. Every review is a responsibility, she thought. Then she wrote: \"Five stars. Forty years, the same recipe, the same kind hands. Pay like everyone else. You'll get extra green onions anyway.\"",
+     "zh": "阿嬤的攤子回到了 4.8 顆星，她的名聲保住了。那天深夜，夜市安靜下來時，Jenny 又打開地圖 App。她慢慢地、仔細地寫下她人生的第一篇評論。每一則評論都是一份責任，她想。然後她寫下：「五顆星。四十年，同一份食譜，同一雙溫暖的手。跟大家一樣付錢就好，反正你還是會拿到額外的蔥。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"grateful\" mean?",
+     "options": [
+      "感激的",
+      "真誠的",
+      "爆紅的",
+      "額外的"
+     ],
+     "answer": 0,
+     "explain": "grateful = 感激的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "reputation",
+      "repetition",
+      "population",
+      "preparation"
+     ],
+     "answer": 0,
+     "explain": "reputation 是「名聲」。",
+     "speak": "reputation"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The video went ____. In three days, it had more than 200,000 views.",
+     "options": [
+      "viral",
+      "sincere",
+      "honest",
+      "extra"
+     ],
+     "answer": 0,
+     "explain": "go viral = 在網路上爆紅。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much does Mark pay for the pancake?",
+     "options": [
+      "Forty dollars",
+      "Nothing",
+      "Two hundred dollars",
+      "Four dollars"
+     ],
+     "answer": 0,
+     "explain": "\"Forty dollars,\" she said."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is different about Mark's new video?",
+     "options": [
+      "He shows his face and tells the truth.",
+      "He gives five stars to himself.",
+      "He asks for free food again.",
+      "He talks about chess."
+     ],
+     "answer": 0,
+     "explain": "This time, he showed his face. He told the whole story."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Mr. Kao give Jenny and Ethan free pancakes?",
+     "options": [
+      "He is grateful for their help.",
+      "They asked for free food.",
+      "The pancakes were old.",
+      "It was Jenny's birthday."
+     ],
+     "answer": 0,
+     "explain": "He was so grateful that he gave Jenny and Ethan free strawberry pancakes."
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Grandma's extra green onion show?",
+     "options": [
+      "She really forgives Mark.",
+      "She made a mistake.",
+      "She wants more money.",
+      "She doesn't like Mark."
+     ],
+     "answer": 0,
+     "explain": "嘴上要他付錢，卻多放了蔥，表示她真心原諒他。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Free food was fine when it was a thank-you.\" What does this mean?",
+     "options": [
+      "Free food is okay as a gift, not as a demand.",
+      "Free food is always wrong.",
+      "They should pay Mr. Kao.",
+      "Thank-you notes are free."
+     ],
+     "answer": 0,
+     "explain": "作為謝禮的免費食物沒問題，跟 Mark 用要求的不一樣。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of the whole story?",
+     "options": [
+      "Words online affect real people, so use them responsibly.",
+      "Night markets are dangerous.",
+      "Never trust influencers.",
+      "Pancakes should be free."
+     ],
+     "answer": 0,
+     "explain": "Every review is a responsibility.（每則評論都是一份責任。）"
+    }
+   ],
+   "gloss": {
+    "agreed": "同意",
+    "all": "全部",
+    "amazing": "超棒的",
+    "angry": "生氣的",
+    "anyway": "反正；無論如何",
+    "apologize": "道歉",
+    "apology": "道歉",
+    "app": "應用程式；App",
+    "ate": "吃（eat 的過去式）",
+    "back": "後面",
+    "bag": "書包；袋子",
+    "because": "因為",
+    "best": "最好的",
+    "biggest": "最大的",
+    "both": "兩個都",
+    "bowed": "鞠躬（過去式）",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "call": "叫；打電話",
+    "came": "來（過去式）",
+    "camera": "鏡頭；相機",
+    "cap": "鴨舌帽",
+    "carefully": "小心地",
+    "chocolate": "巧克力",
+    "comments": "留言（複數）",
+    "crowd": "人群",
+    "days": "天（複數）",
+    "deleted": "刪除（過去式）",
+    "dollars": "美元",
+    "eight": "八",
+    "else": "其他",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "extra": "額外的",
+    "face": "臉",
+    "fake": "假的",
+    "fine": "沒問題的；好的",
+    "first": "第一",
+    "five": "五",
+    "food": "食物",
+    "forgive": "原諒",
+    "forty": "四十",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "front": "前面",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "go": "去；圍棋（Go）",
+    "grandma": "奶奶；外婆",
+    "grateful": "感激的",
+    "green": "綠色的",
+    "hands": "手（複數）",
+    "happily": "開心地",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "help": "幫忙",
+    "hundred": "百",
+    "i'm": "我是（I am）",
+    "inside": "在裡面",
+    "kind": "善良的；親切的",
+    "late": "晚的",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "lines": "隊伍；行（複數）",
+    "long": "長的；很久",
+    "looked": "看了",
+    "makes": "做",
+    "map": "地圖",
+    "market": "市場",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "nervous": "緊張的",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "onions": "洋蔥；green onions 蔥",
+    "opened": "打開了",
+    "paid": "付錢（過去式）",
+    "pancake": "煎餅；蔥油餅",
+    "pancakes": "煎餅（複數）",
+    "paper": "紙；考卷",
+    "past": "經過",
+    "pay": "付錢",
+    "people": "人們",
+    "picked": "學會（pick up）；挑選",
+    "please": "請；拜託",
+    "point": "指出（point out）",
+    "posted": "發布（過去式）",
+    "put": "放",
+    "quiet": "安靜的",
+    "recipe": "食譜",
+    "responsibility": "責任",
+    "review": "評論",
+    "reviews": "評論（複數）",
+    "safe": "安全的；保住的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saw": "看到了（see 的過去式）",
+    "scallion": "蔥",
+    "seen": "看過（see 的過去分詞）",
+    "shared": "分享（過去式）",
+    "shop": "店",
+    "showed": "給…看",
+    "sister": "姊妹",
+    "six": "六",
+    "slowly": "慢慢地",
+    "sorry": "抱歉",
+    "sounded": "聽起來",
+    "stand": "站",
+    "stands": "站；攤位；看台",
+    "stars": "星星；星等",
+    "stood": "站（stand 的過去式）",
+    "story": "故事",
+    "strawberry": "草莓",
+    "sure": "當然好",
+    "surprised": "驚訝的",
+    "tea": "茶",
+    "thank": "謝謝",
+    "thing": "事情；東西",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "true": "真實的",
+    "try": "試",
+    "two": "二",
+    "video": "影片",
+    "views": "觀看次數",
+    "walked": "走",
+    "wasn't": "不是（was not）",
+    "went": "去（go 的過去式）",
+    "weren't": "不是（were not）",
+    "whole": "整個",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "years": "年；歲",
+    "you'll": "你將會（you will）"
+   }
+  }
+ ]
+}

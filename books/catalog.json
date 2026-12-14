@@ -34,6 +34,21 @@
       "id": "hello-lincoln-high",
       "level": 3,
       "file": "books/hello-lincoln-high.json"
+    },
+    {
+      "id": "night-market-detectives",
+      "level": 3,
+      "file": "books/night-market-detectives.json"
+    },
+    {
+      "id": "game-jam",
+      "level": 3,
+      "file": "books/game-jam.json"
+    },
+    {
+      "id": "trainee",
+      "level": 4,
+      "file": "books/trainee.json"
     }
   ]
 }
