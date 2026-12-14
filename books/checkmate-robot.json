@@ -1,0 +1,2544 @@
+{
+ "id": "checkmate-robot",
+ "level": 3,
+ "title": "Checkmate, Robot!",
+ "titleZh": "將軍，機器人！",
+ "author": "原創故事",
+ "levelNote": "L3・國二到國三・每課約 350–400 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#4a5a8c",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十四歲的 Ethan 是全校最強的棋手，直到科學社的下棋程式 Pawnbot 讓他連輸五盤。想放棄的他，和科學社的 Grace 一起拆解 AI 怎麼學習，才發現真正的對手是自己——輸棋，原來是最好的老師。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Challenge",
+   "zhTitle": "挑戰書",
+   "words": [
+    {
+     "en": "champion",
+     "pos": "n.",
+     "ipa": "/ˈtʃæmpiən/",
+     "zh": "冠軍",
+     "exEn": "Who is the champion this year?",
+     "exZh": "今年的冠軍是誰？"
+    },
+    {
+     "en": "challenge",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/",
+     "zh": "向…挑戰",
+     "exEn": "I challenge you to a race.",
+     "exZh": "我要跟你比賽跑步。"
+    },
+    {
+     "en": "program",
+     "pos": "n.",
+     "ipa": "/ˈproʊɡræm/",
+     "zh": "（電腦）程式",
+     "exEn": "This program can check your spelling.",
+     "exZh": "這個程式可以檢查你的拼字。"
+    },
+    {
+     "en": "accept",
+     "pos": "v.",
+     "ipa": "/əkˈsɛpt/",
+     "zh": "接受",
+     "exEn": "Please accept this small gift.",
+     "exZh": "請收下這份小禮物。"
+    },
+    {
+     "en": "confident",
+     "pos": "adj.",
+     "ipa": "/ˈkɑːnfədənt/",
+     "zh": "有自信的",
+     "exEn": "She feels confident about the test.",
+     "exZh": "她對這次考試很有信心。"
+    },
+    {
+     "en": "surround",
+     "pos": "v.",
+     "ipa": "/səˈraʊnd/",
+     "zh": "包圍；圍住",
+     "exEn": "Tall trees surround the lake.",
+     "exZh": "高大的樹圍繞著湖。"
+    },
+    {
+     "en": "opening",
+     "pos": "n.",
+     "ipa": "/ˈoʊpənɪŋ/",
+     "zh": "（棋局的）開局",
+     "exEn": "Every chess player should learn a few openings.",
+     "exZh": "每個棋手都應該學幾種開局。"
+    },
+    {
+     "en": "crowd",
+     "pos": "n.",
+     "ipa": "/kraʊd/",
+     "zh": "人群",
+     "exEn": "A big crowd waited outside the gym.",
+     "exZh": "一大群人在體育館外面等。"
+    },
+    {
+     "en": "trap",
+     "pos": "n.",
+     "ipa": "/træp/",
+     "zh": "陷阱",
+     "exEn": "The mouse walked right into the trap.",
+     "exZh": "老鼠直接走進了陷阱。"
+    },
+    {
+     "en": "disappear",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪr/",
+     "zh": "消失",
+     "exEn": "The sun disappeared behind the clouds.",
+     "exZh": "太陽消失在雲後面。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Players take turns putting stones on the board, and each player tries to surround more space than the other.",
+     "zh": "兩個人輪流把棋子下在棋盤上，每個人都想比對方圍住更多的地盤。",
+     "breakdown": [
+      [
+       "take turns",
+       "輪流"
+      ],
+      [
+       "putting stones on the board",
+       "把棋子放到棋盤上"
+      ],
+      [
+       "surround more space than the other",
+       "比對方圍住更多地盤"
+      ]
+     ]
+    },
+    {
+     "en": "How strong could a club project be?",
+     "zh": "一個社團做的專題能有多強？",
+     "breakdown": [
+      [
+       "How strong could ... be?",
+       "能有多強？（反問，表示不太相信）"
+      ],
+      [
+       "a club project",
+       "社團的專題"
+      ]
+     ]
+    },
+    {
+     "en": "The knight had not been a mistake. It had been a trap.",
+     "zh": "那隻騎士不是失誤，而是一個陷阱。",
+     "breakdown": [
+      [
+       "had not been",
+       "（之前）並不是（過去完成式）"
+      ],
+      [
+       "a trap",
+       "一個陷阱"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ethan Lin was fourteen, and he was the best chess player at Hillcrest Junior High. He had been the chess club champion for two years, and younger students called him \"the King.\" Ethan pretended not to care about the name, but secretly he liked it. He also played go, an old board game that his grandpa had taught him when he was six. In go, there are no kings or queens, only black and white stones. Players take turns putting stones on the board, and each player tries to surround more space than the other.",
+     "zh": "Ethan Lin 十四歲，是山丘國中（Hillcrest Junior High）最厲害的西洋棋手。他已經當了兩年的棋社冠軍，學弟妹都叫他「國王」。Ethan 假裝不在乎這個稱號，其實心裡偷偷喜歡。他也下圍棋，那是他六歲時爺爺教他的古老棋類遊戲。圍棋裡沒有國王，也沒有皇后，只有黑子和白子。兩個人輪流把棋子下在棋盤上，每個人都想比對方圍住更多的地盤。"
+    },
+    {
+     "en": "One Monday afternoon, a girl walked into the chess club room with a laptop under her arm. Her name was Grace Chang, and she was the leader of the science club. \"We have built a chess program,\" she said. \"We call it Pawnbot, and we would like to challenge your best player.\" Everyone in the room turned to look at Ethan.",
+     "zh": "某個星期一下午，一個女生夾著筆電走進棋社教室。她叫 Grace Chang，是科學社的社長。「我們做了一個下西洋棋的程式，」她說，「我們叫它 Pawnbot（小兵機器人），想挑戰你們最強的棋手。」教室裡每個人都轉頭看向 Ethan。"
+    },
+    {
+     "en": "Ethan smiled. \"A program made by students? Sure, I accept.\" He felt very confident. He had beaten every player in the school, and some of them had played chess much longer than he had. How strong could a club project be?",
+     "zh": "Ethan 笑了。「學生做的程式？好啊，我接受。」他非常有自信。他打敗過全校每一個棋手，其中有些人下棋的時間比他久得多。一個社團做的專題能有多強？"
+    },
+    {
+     "en": "On Friday, half the school seemed to crowd into the small room. Grace put the laptop on the table next to a real chess board. Ethan would move the real pieces, and Grace would type his moves into the computer. Then she would move Pawnbot's pieces for it. \"Ready?\" she asked. Ethan nodded.",
+     "zh": "星期五，好像半個學校的人都擠進了那間小教室。Grace 把筆電放在桌上，旁邊是一副真的西洋棋盤。Ethan 移動真的棋子，Grace 再把他的走法輸入電腦，然後幫 Pawnbot 移動它的棋子。「準備好了嗎？」她問。Ethan 點點頭。"
+    },
+    {
+     "en": "Ethan began with his favorite opening, the one that had won him many games. Pawnbot answered every move in less than a second. At first, nothing seemed strange. Then, on move eighteen, Pawnbot gave away a knight for nothing. The crowd gasped. Ethan almost laughed. \"Your robot is broken,\" he said, and he took the knight. Grace did not say a word. She just watched the screen. Five moves later, Ethan looked down at the board, and his smile disappeared. His king was trapped in the corner with nowhere to go. The knight had not been a mistake. It had been a trap.",
+     "zh": "Ethan 用他最喜歡的開局，這個開局曾經幫他贏過很多盤棋。Pawnbot 每一步都在一秒內就回應。一開始，看起來沒什麼奇怪的。接著，在第十八步，Pawnbot 白白送掉一隻騎士。圍觀的人倒抽一口氣，Ethan 差點笑出來。「你的機器人壞掉了，」他說，然後吃掉那隻騎士。Grace 一句話也沒說，只是盯著螢幕。五步之後，Ethan 低頭看棋盤，臉上的笑容消失了。他的國王被困在角落，無路可逃。那隻騎士不是失誤，而是一個陷阱。"
+    }
+   ],
+   "gloss": {
+    "accept": "接受；錄取",
+    "afternoon": "下午",
+    "almost": "幾乎",
+    "answered": "回答；回覆",
+    "arm": "手臂",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "beaten": "打敗（beat 的過去分詞）",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "broken": "壞掉的",
+    "built": "建造（過去式）",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "care": "在乎",
+    "challenge": "向…挑戰",
+    "champion": "冠軍",
+    "chess": "西洋棋",
+    "club": "社團",
+    "computer": "電腦",
+    "confident": "有自信的",
+    "corner": "角落",
+    "crowd": "人群；擠（進）",
+    "disappeared": "消失（過去式）",
+    "down": "向下",
+    "each": "每一個",
+    "eighteen": "十八",
+    "every": "每一個",
+    "everyone": "每個人",
+    "favorite": "最喜歡的",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "five": "五",
+    "fourteen": "十四",
+    "friday": "星期五",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "（幾）盤棋；比賽",
+    "gasped": "倒抽一口氣",
+    "gave": "給（gave away 送掉）",
+    "girl": "女孩",
+    "go": "去；圍棋（Go）",
+    "grandpa": "爺爺",
+    "half": "一半",
+    "have": "有",
+    "high": "Junior High 國中；高的",
+    "junior": "Junior High 國中",
+    "king": "國王（西洋棋的棋子）",
+    "kings": "國王（複數）",
+    "knight": "騎士（西洋棋的棋子）",
+    "laptop": "筆電",
+    "later": "之後",
+    "laughed": "笑了",
+    "leader": "領導者",
+    "less": "更少的",
+    "like": "喜歡；像",
+    "liked": "按讚；喜歡（過去式）",
+    "longer": "更久的",
+    "look": "看起來",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "many": "很多",
+    "mistake": "錯誤",
+    "monday": "星期一",
+    "more": "更多",
+    "move": "移動；走（棋）",
+    "moves": "棋步；移動",
+    "much": "很多",
+    "name": "名字",
+    "next": "旁邊；下一個",
+    "nodded": "點頭",
+    "nothing": "沒有東西",
+    "nowhere": "沒有地方；無處",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "opening": "（棋局的）開局",
+    "other": "其他的",
+    "pieces": "棋子（複數）",
+    "played": "下（棋）；玩",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "pretended": "假裝",
+    "program": "（電腦）程式",
+    "project": "專題",
+    "put": "放",
+    "putting": "放",
+    "queens": "皇后（複數）",
+    "ready": "準備好的",
+    "real": "真的",
+    "robot": "機器人",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "science": "自然科學",
+    "screen": "螢幕；銀幕",
+    "second": "一秒；第二",
+    "secretly": "偷偷地；私底下",
+    "seemed": "似乎",
+    "six": "六",
+    "small": "小的",
+    "smile": "微笑",
+    "smiled": "微笑",
+    "some": "一些",
+    "space": "空間；地盤",
+    "stones": "棋子（複數）",
+    "strange": "奇怪的",
+    "strong": "強的；厲害的",
+    "students": "學生們",
+    "sure": "當然好",
+    "surround": "包圍；圍住",
+    "table": "桌子",
+    "take": "拿；take turns 輪流",
+    "taught": "教了（teach 的過去式）",
+    "took": "拿走；吃掉（棋子）",
+    "trap": "陷阱",
+    "trapped": "被困住",
+    "tries": "嘗試",
+    "turned": "轉；變成",
+    "turns": "輪流（take turns）；轉動",
+    "two": "二",
+    "type": "打字；輸入",
+    "under": "在…下面",
+    "walked": "走",
+    "watched": "看著",
+    "white": "白色的",
+    "won": "贏了（win 的過去式）",
+    "word": "字；（一句）話",
+    "years": "年；歲",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"confident\" mean?",
+     "options": [
+      "很緊張的",
+      "很生氣的",
+      "很無聊的",
+      "有自信的"
+     ],
+     "answer": 3,
+     "explain": "confident = 有自信的。Ethan 覺得自己一定會贏。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"surround\" mean?",
+     "options": [
+      "移動",
+      "包圍；圍住",
+      "拿走",
+      "打開"
+     ],
+     "answer": 1,
+     "explain": "surround = 包圍。下圍棋時，每個人都想圍住比對方更多的地盤。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "challenge",
+      "change",
+      "channel",
+      "chance"
+     ],
+     "answer": 0,
+     "explain": "challenge 是「挑戰」。",
+     "speak": "challenge"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Pawnbot gave away a knight on purpose. It was not a mistake. It was a ____.",
+     "options": [
+      "gift",
+      "rule",
+      "trap",
+      "record"
+     ],
+     "answer": 2,
+     "explain": "Pawnbot 故意送掉騎士，引 Ethan 上鉤，所以是陷阱 trap。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What kind of stones are used in go?",
+     "options": [
+      "Red and blue stones",
+      "Black and white stones",
+      "Kings and queens",
+      "Only black stones"
+     ],
+     "answer": 1,
+     "explain": "文中說：there are no kings or queens, only black and white stones."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Pawnbot play on a real chess board?",
+     "options": [
+      "Pawnbot moved the pieces by itself.",
+      "Ethan typed all the moves for both sides.",
+      "A teacher moved the pieces for both players.",
+      "Grace typed Ethan's moves into the computer and moved Pawnbot's pieces."
+     ],
+     "answer": 3,
+     "explain": "文中說：Grace would type his moves into the computer. Then she would move Pawnbot's pieces for it."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ethan say, \"Your robot is broken\"?",
+     "options": [
+      "He saw smoke coming out of the laptop.",
+      "The screen stopped working.",
+      "He thought Pawnbot had made a big mistake.",
+      "Grace told him that it was broken."
+     ],
+     "answer": 2,
+     "explain": "Pawnbot 白白送掉騎士，Ethan 以為它犯了大錯，才說它壞了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"His smile disappeared.\" What does this mean?",
+     "options": [
+      "He stopped smiling.",
+      "He smiled even more.",
+      "He began to laugh.",
+      "He covered his face."
+     ],
+     "answer": 0,
+     "explain": "disappear = 消失。笑容消失，就是不笑了，因為他發現國王被困住了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Ethan teaches his grandpa how to play go.",
+      "Grace joins the chess club and becomes its leader.",
+      "The science club builds a new laptop.",
+      "A confident chess champion plays a student-made program and falls into a trap."
+     ],
+     "answer": 3,
+     "explain": "這一課講棋王 Ethan 接受科學社的挑戰，和 Pawnbot 對下，卻掉進了陷阱。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Five Losses in a Row",
+   "zhTitle": "連輸五盤",
+   "words": [
+    {
+     "en": "in a row",
+     "pos": "phr.",
+     "ipa": "/ɪn ə roʊ/",
+     "zh": "連續",
+     "exEn": "It rained three days in a row.",
+     "exZh": "連續下了三天雨。"
+    },
+    {
+     "en": "spread",
+     "pos": "v.",
+     "ipa": "/sprɛd/",
+     "zh": "傳開；散播",
+     "exEn": "The good news spread fast.",
+     "exZh": "好消息很快就傳開了。"
+    },
+    {
+     "en": "post",
+     "pos": "v.",
+     "ipa": "/poʊst/",
+     "zh": "（在網路上）張貼；發文",
+     "exEn": "She posted a photo of her cat.",
+     "exZh": "她貼了一張她家貓咪的照片。"
+    },
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑːmɛnt/",
+     "zh": "留言；評論",
+     "exEn": "Thanks for all your nice comments!",
+     "exZh": "謝謝大家的暖心留言！"
+    },
+    {
+     "en": "quit",
+     "pos": "v.",
+     "ipa": "/kwɪt/",
+     "zh": "退出；放棄",
+     "exEn": "Don't quit the team now.",
+     "exZh": "現在別退出球隊。"
+    },
+    {
+     "en": "hardly",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːrdli/",
+     "zh": "幾乎不",
+     "exEn": "I can hardly hear you.",
+     "exZh": "我幾乎聽不到你說話。"
+    },
+    {
+     "en": "pretend",
+     "pos": "v.",
+     "ipa": "/prɪˈtɛnd/",
+     "zh": "假裝",
+     "exEn": "He pretended to be asleep.",
+     "exZh": "他假裝睡著了。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbærəst/",
+     "zh": "尷尬的；難為情的",
+     "exEn": "I was embarrassed when I fell down.",
+     "exZh": "我跌倒的時候覺得好丟臉。"
+    },
+    {
+     "en": "upset",
+     "pos": "adj.",
+     "ipa": "/ʌpˈsɛt/",
+     "zh": "難過的；心煩的",
+     "exEn": "She was upset about her grade.",
+     "exZh": "她為成績感到難過。"
+    },
+    {
+     "en": "impossible",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɑːsəbəl/",
+     "zh": "不可能的",
+     "exEn": "Nothing is impossible if you keep trying.",
+     "exZh": "只要一直努力，沒有什麼是不可能的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each loss felt worse than the one before.",
+     "zh": "每輸一盤都比上一盤更難受。",
+     "breakdown": [
+      [
+       "each loss",
+       "每一次輸"
+      ],
+      [
+       "felt worse than",
+       "感覺比…更糟"
+      ],
+      [
+       "the one before",
+       "前一次"
+      ]
+     ]
+    },
+    {
+     "en": "You loved chess before you ever won a single game",
+     "zh": "你在還沒贏過任何一盤棋之前，就已經很愛西洋棋了。",
+     "breakdown": [
+      [
+       "before you ever won",
+       "在你還沒贏過…之前"
+      ],
+      [
+       "a single game",
+       "任何一盤（棋）"
+      ]
+     ]
+    },
+    {
+     "en": "Pawnbot has lost more games than you have ever played.",
+     "zh": "Pawnbot 輸過的棋，比你這輩子下過的還多。",
+     "breakdown": [
+      [
+       "has lost",
+       "已經輸了（現在完成式）"
+      ],
+      [
+       "more games than",
+       "比…更多盤"
+      ],
+      [
+       "you have ever played",
+       "你曾經下過的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ethan asked for a second game, and then a third. By the next Friday, he had played Pawnbot five times, and he had lost all five games. Each loss felt worse than the one before. In the fourth game, he played slowly and carefully, but Pawnbot still found a way through. In the fifth game, he attacked early, and he lost even faster. His friend Henry tried to cheer him up, but Ethan only shook his head.",
+     "zh": "Ethan 要求再下第二盤，然後是第三盤。到了下個星期五，他已經和 Pawnbot 下了五盤，五盤全輸。每輸一盤都比上一盤更難受。第四盤，他下得又慢又小心，但 Pawnbot 還是找到了突破的路。第五盤，他一開始就進攻，結果輸得更快。他的朋友 Henry 想讓他打起精神，但 Ethan 只是搖搖頭。"
+    },
+    {
+     "en": "The news spread quickly around the school. Someone had filmed the last game with a phone and posted it online with the title \"The King Is Dead.\" By Monday, the video had more than two thousand views. Ethan read the comments in his bedroom with the door closed. \"He isn't that good after all,\" one person wrote. \"A robot made by kids beat him five times in a row,\" wrote another.",
+     "zh": "消息很快就在學校傳開了。有人用手機拍下最後那盤棋，貼到網路上，標題是「國王已死」。到了星期一，影片已經有兩千多次觀看。Ethan 關上房門，在臥室裡看留言。有人寫：「他也沒那麼厲害嘛。」另一個人寫：「小孩做的機器人連贏他五盤。」"
+    },
+    {
+     "en": "At dinner, he hardly touched his noodles. \"I'm going to quit the chess club,\" he told his parents. \"What's the point? A computer will always be better than me.\" His dad put down his chopsticks. \"You loved chess before you ever won a single game,\" he said gently. Ethan did not answer. He went to his room early and turned off the light.",
+     "zh": "晚餐時，他幾乎沒碰他的麵。「我要退出棋社，」他跟爸媽說，「有什麼意義？電腦永遠都會比我強。」爸爸放下筷子。「你在還沒贏過任何一盤棋之前，就已經很愛西洋棋了，」他溫和地說。Ethan 沒有回答。他早早回到房間，把燈關掉。"
+    },
+    {
+     "en": "The next day, Ethan did not go to the chess club. Instead, he sat alone in the library and pretended to read. He felt embarrassed every time someone walked past. Then the chair across from him moved. It was Grace, with her laptop again. \"Mr. Ortiz from the chess club says you're quitting,\" she said. \"Is that true?\" \"Your robot won,\" Ethan said. \"Congratulations.\" He knew he sounded rude, but he was too upset to care.",
+     "zh": "隔天，Ethan 沒去棋社，而是一個人坐在圖書館裡假裝看書。每次有人經過，他都覺得很丟臉。接著，他對面的椅子被拉開了。是 Grace，又帶著她的筆電。「棋社的 Ortiz 老師說你要退社，」她說，「是真的嗎？」「你的機器人贏了，」Ethan 說，「恭喜。」他知道自己聽起來很沒禮貌，但他心情太差，根本不在乎。"
+    },
+    {
+     "en": "Grace did not leave. She opened the laptop and turned it toward him. \"Can I show you something first?\" she asked. \"Pawnbot has lost more games than you have ever played. Thousands and thousands of games.\" Ethan looked up for the first time. \"That's impossible,\" he said. \"It just beat me five times.\" \"I know,\" Grace said. \"Do you want to know how?\"",
+     "zh": "Grace 沒有離開。她打開筆電，把螢幕轉向他。「我可以先給你看個東西嗎？」她問，「Pawnbot 輸過的棋，比你這輩子下過的還多。好幾千、好幾千盤。」Ethan 第一次抬起頭。「不可能，」他說，「它剛剛才贏了我五盤。」「我知道，」Grace 說，「你想知道它是怎麼做到的嗎？」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "another": "另一個",
+    "answer": "答案；回答",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "attacked": "進攻；攻擊",
+    "beat": "打敗",
+    "bedroom": "臥室",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "care": "在乎",
+    "carefully": "小心地",
+    "chair": "椅子",
+    "cheer": "cheer up 讓人打起精神",
+    "chess": "西洋棋",
+    "chopsticks": "筷子",
+    "closed": "閉上；關上",
+    "club": "社團",
+    "comments": "留言（複數）",
+    "computer": "電腦",
+    "congratulations": "恭喜",
+    "dad": "爸爸",
+    "day": "天",
+    "dead": "死了的",
+    "dinner": "晚餐",
+    "door": "門",
+    "down": "向下",
+    "each": "每一個",
+    "early": "早；一開始就",
+    "embarrassed": "尷尬的",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "faster": "更快",
+    "felt": "覺得（feel 的過去式）",
+    "fifth": "第五",
+    "filmed": "拍攝；錄影",
+    "first": "第一",
+    "five": "五",
+    "found": "找到（過去式）",
+    "fourth": "第四",
+    "friday": "星期五",
+    "friend": "朋友",
+    "game": "一盤棋；比賽",
+    "games": "（幾）盤棋；比賽",
+    "gently": "溫和地",
+    "go": "去；圍棋（Go）",
+    "going": "去；進行",
+    "good": "好的",
+    "hardly": "幾乎不",
+    "has": "有",
+    "have": "有",
+    "head": "頭",
+    "impossible": "不可能的",
+    "instead": "反而；代替",
+    "kids": "小孩（複數）",
+    "king": "國王（西洋棋的棋子）",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "laptop": "筆電",
+    "last": "最後的",
+    "leave": "離開",
+    "library": "圖書館",
+    "light": "燈",
+    "looked": "看了",
+    "loss": "輸；敗",
+    "lost": "輸了（lose 的過去式）",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "monday": "星期一",
+    "more": "更多",
+    "moved": "移動了",
+    "mr": "先生（稱呼）",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "noodles": "麵（複數）",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opened": "打開了",
+    "parents": "父母",
+    "past": "經過",
+    "person": "人",
+    "phone": "手機",
+    "played": "下（棋）；玩",
+    "point": "重點；意義（What's the point? 有什麼意義？）",
+    "posted": "貼文；發布（post 的過去式）",
+    "pretended": "假裝",
+    "put": "放",
+    "quickly": "很快地",
+    "quit": "退出；放棄",
+    "quitting": "退出（quit 的 -ing 形）",
+    "read": "讀",
+    "robot": "機器人",
+    "room": "房間",
+    "row": "排；in a row 連續",
+    "rude": "無禮的；粗魯的",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "says": "說",
+    "school": "學校",
+    "second": "第二；一秒",
+    "shook": "搖（shake 的過去式；shook his head 搖頭）",
+    "show": "表演給…看",
+    "single": "單一的；not a single 一個也沒有",
+    "slowly": "慢慢地",
+    "someone": "某人",
+    "something": "某個東西",
+    "sounded": "聽起來",
+    "spread": "傳開；散播",
+    "still": "還是；仍然",
+    "third": "第三",
+    "thousand": "一千",
+    "thousands": "數千",
+    "through": "穿過；突破",
+    "time": "時間；次",
+    "times": "次",
+    "title": "標題",
+    "told": "告訴（tell 的過去式）",
+    "touched": "碰；摸",
+    "toward": "朝向",
+    "tried": "試過",
+    "true": "真實的",
+    "turned": "轉；變成",
+    "two": "二",
+    "upset": "難過的；心煩的",
+    "video": "影片",
+    "views": "觀看次數",
+    "walked": "走",
+    "want": "想要",
+    "way": "方法；路",
+    "went": "去（go 的過去式）",
+    "will": "將會",
+    "won": "贏了（win 的過去式）",
+    "worse": "更糟",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"hardly\" mean?",
+     "options": [
+      "非常努力地",
+      "很快地",
+      "幾乎不",
+      "總是"
+     ],
+     "answer": 2,
+     "explain": "hardly = 幾乎不。He hardly touched his noodles. 他幾乎沒碰他的麵。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"in a row\" mean?",
+     "options": [
+      "連續",
+      "排隊",
+      "吵架",
+      "輪流"
+     ],
+     "answer": 0,
+     "explain": "in a row = 連續。five times in a row 連續五次。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "quiet",
+      "quite",
+      "quick",
+      "quit"
+     ],
+     "answer": 3,
+     "explain": "quit 是「退出；放棄」。",
+     "speak": "quit"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Ethan sat alone in the library. He felt ____ every time someone walked past.",
+     "options": [
+      "excited",
+      "embarrassed",
+      "hungry",
+      "proud"
+     ],
+     "answer": 1,
+     "explain": "他輸了五盤又被拍成影片，覺得丟臉，所以是 embarrassed。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many games in a row did Ethan lose to Pawnbot before he wanted to quit?",
+     "options": [
+      "Five",
+      "Three",
+      "Two",
+      "Ten"
+     ],
+     "answer": 0,
+     "explain": "文中說：he had played Pawnbot five times, and he had lost all five games."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the title of the video about Ethan?",
+     "options": [
+      "\"The King Is Back\"",
+      "\"Robot Wins Again\"",
+      "\"The King Is Dead\"",
+      "\"Five Easy Games\""
+     ],
+     "answer": 2,
+     "explain": "文中說：posted it online with the title \"The King Is Dead.\""
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ethan's dad say, \"You loved chess before you ever won a single game\"?",
+     "options": [
+      "He wanted Ethan to stop playing chess.",
+      "He wanted Ethan to remember that chess is fun even without winning.",
+      "He thought Ethan had never won a game.",
+      "He wanted Ethan to finish his noodles."
+     ],
+     "answer": 1,
+     "explain": "爸爸提醒 Ethan：他喜歡西洋棋，本來就不只是因為會贏。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He was too upset to care.\" What does this mean?",
+     "options": [
+      "He cared a lot about being polite.",
+      "He was happy and relaxed.",
+      "He was too busy to answer.",
+      "He felt so bad that he didn't care about anything."
+     ],
+     "answer": 3,
+     "explain": "too ... to ... = 太…而不能…。他心情太差，根本不在乎自己聽起來沒禮貌。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Ethan makes a funny video and gets many views.",
+      "Ethan's dad teaches him how to beat Pawnbot.",
+      "After losing five games, Ethan wants to quit, but Grace has something to show him.",
+      "Grace decides to quit the science club."
+     ],
+     "answer": 2,
+     "explain": "這一課講 Ethan 連輸五盤、想退出棋社，最後 Grace 來找他，要給他看一樣東西。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "How a Robot Learns",
+   "zhTitle": "機器人怎麼學會下棋",
+   "words": [
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "ipa": "/ˈtɛrəbəl/",
+     "zh": "很糟的",
+     "exEn": "The food at that place was terrible.",
+     "exZh": "那家店的東西超難吃。"
+    },
+    {
+     "en": "at random",
+     "pos": "phr.",
+     "ipa": "/æt ˈrændəm/",
+     "zh": "隨便地；隨機地",
+     "exEn": "The teacher picked a student at random.",
+     "exZh": "老師隨機點了一個學生。"
+    },
+    {
+     "en": "beginner",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɚ/",
+     "zh": "初學者",
+     "exEn": "This class is for beginners.",
+     "exZh": "這堂課是給初學者上的。"
+    },
+    {
+     "en": "chart",
+     "pos": "n.",
+     "ipa": "/tʃɑːrt/",
+     "zh": "圖表",
+     "exEn": "This chart shows our test scores.",
+     "exZh": "這張圖表顯示我們的考試成績。"
+    },
+    {
+     "en": "lead to",
+     "pos": "phr.",
+     "ipa": "/liːd tuː/",
+     "zh": "導致；帶來",
+     "exEn": "Hard work can lead to success.",
+     "exZh": "努力可以帶來成功。",
+     "forms": "led to"
+    },
+    {
+     "en": "joke",
+     "pos": "v.",
+     "ipa": "/dʒoʊk/",
+     "zh": "開玩笑",
+     "exEn": "Don't worry, I'm only joking.",
+     "exZh": "別擔心，我只是開玩笑的。"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審；裁判",
+     "exEn": "The judges liked her song.",
+     "exZh": "評審們很喜歡她的歌。"
+    },
+    {
+     "en": "weakness",
+     "pos": "n.",
+     "ipa": "/ˈwiːknəs/",
+     "zh": "弱點",
+     "exEn": "Everyone has strengths and weaknesses.",
+     "exZh": "每個人都有優點和弱點。"
+    },
+    {
+     "en": "curious",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊriəs/",
+     "zh": "好奇的",
+     "exEn": "Cats are curious animals.",
+     "exZh": "貓是很好奇的動物。"
+    },
+    {
+     "en": "record",
+     "pos": "n.",
+     "ipa": "/ˈrɛkɚd/",
+     "zh": "紀錄",
+     "exEn": "Keep a record of the books you read.",
+     "exZh": "把你讀過的書記錄下來。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "After every game, it checked which moves led to wins and which moves led to losses.",
+     "zh": "每下完一盤，它就檢查哪些步帶來勝利、哪些步帶來失敗。",
+     "breakdown": [
+      [
+       "checked which moves ...",
+       "檢查哪些步…"
+      ],
+      [
+       "led to",
+       "導致；帶來"
+      ],
+      [
+       "wins / losses",
+       "勝 / 敗"
+      ]
+     ]
+    },
+    {
+     "en": "Sometimes you give up a small area so that you can take a bigger one.",
+     "zh": "有時候你要放掉一小塊地，才能拿到更大的一塊。",
+     "breakdown": [
+      [
+       "give up",
+       "放棄；讓出"
+      ],
+      [
+       "so that you can",
+       "好讓你能夠"
+      ],
+      [
+       "a bigger one",
+       "更大的一塊"
+      ]
+     ]
+    },
+    {
+     "en": "Helping the robot that had embarrassed him sounded crazy.",
+     "zh": "去幫那個讓他丟臉的機器人，聽起來很瘋狂。",
+     "breakdown": [
+      [
+       "Helping the robot",
+       "幫助機器人（動名詞當主詞）"
+      ],
+      [
+       "that had embarrassed him",
+       "那個曾讓他丟臉的"
+      ],
+      [
+       "sounded crazy",
+       "聽起來很瘋狂"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"When we started, Pawnbot was terrible,\" Grace said. \"It knew the rules, but nothing else. It moved its pieces almost at random, and a beginner could beat it in ten moves.\" She showed him a chart on the screen. \"So we let it play against itself, again and again, day and night. After every game, it checked which moves led to wins and which moves led to losses. Then it changed itself a little.\"",
+     "zh": "「我們剛開始做的時候，Pawnbot 爛透了，」Grace 說，「它只知道規則，其他什麼都不懂。它幾乎是隨便亂走，初學者十步就能贏它。」她給他看螢幕上的一張圖表。「所以我們讓它自己跟自己下，一盤又一盤，日夜不停。每下完一盤，它就檢查哪些步帶來勝利、哪些步帶來失敗，然後稍微調整自己一點點。」"
+    },
+    {
+     "en": "\"So it learned by losing,\" Ethan said slowly. \"Exactly. In the first month, it lost about fifty thousand games to itself.\" Grace laughed. \"And it never got angry. It never said it would quit. It just played the next game.\" Ethan's face turned red. He knew she was joking, but he also knew she was right.",
+     "zh": "「所以它是靠輸棋學會的，」Ethan 慢慢地說。「沒錯。第一個月，它自己跟自己下，輸了大約五萬盤。」Grace 笑了，「而且它從來不生氣，從來不說要放棄，就只是接著下一盤。」Ethan 的臉紅了。他知道她在開玩笑，但他也知道她說得對。"
+    },
+    {
+     "en": "He remembered something his grandpa had said years ago, when Ethan cried after a game of go. \"Go is a game about space,\" Grandpa had told him. \"You can't win every corner of the board. Sometimes you give up a small area so that you can take a bigger one. The player who wants everything usually loses.\" At that time, Ethan had been too young to understand.",
+     "zh": "他想起爺爺好幾年前說過的話。那時 Ethan 下輸一盤圍棋就哭了。「圍棋是關於空間的遊戲，」爺爺告訴他，「你不可能贏下棋盤的每一個角落。有時候你要放掉一小塊地，才能拿到更大的一塊。什麼都想要的人，通常會輸。」那時候，Ethan 年紀太小，聽不懂。"
+    },
+    {
+     "en": "\"Why did you come here?\" Ethan asked. \"Your team won. You don't need me.\" Grace was quiet for a moment. \"Actually, we do,\" she said. \"We want to enter Pawnbot in the science fair. The judges will ask us about its weaknesses, and we don't know what they are. You've played against it more than anyone else. You're the only person who can help us find them.\"",
+     "zh": "「你為什麼來這裡？」Ethan 問，「你們隊贏了，又不需要我。」Grace 安靜了一下。「其實我們需要，」她說，「我們想讓 Pawnbot 參加科展。評審會問我們它有什麼弱點，可是我們不知道。你跟它下過的棋比誰都多，只有你能幫我們找出來。」"
+    },
+    {
+     "en": "Ethan thought about it. Helping the robot that had embarrassed him sounded crazy. But he was curious, too. \"Okay,\" he said finally. \"Show me all five games.\" Grace opened the records, and they went through the games move by move. During the third game, Ethan suddenly sat up straight. \"Wait,\" he said. \"Go back. Look at what Pawnbot did here. That move doesn't make any sense.\" Grace looked at the screen, then at him. \"You're right,\" she said slowly. \"And it did the same thing in game five.\"",
+     "zh": "Ethan 想了想。去幫那個讓他丟臉的機器人，聽起來很瘋狂。但他也很好奇。「好吧，」他終於說，「把那五盤棋全部給我看。」Grace 打開棋局紀錄，兩人一步一步地看。看到第三盤時，Ethan 突然坐直了身子。「等一下，」他說，「倒回去。你看 Pawnbot 這一步，完全說不通。」Grace 看看螢幕，再看看他。「你說得對，」她慢慢地說，「而且它在第五盤也做了一樣的事。」"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "after": "在…之後",
+    "again": "再一次",
+    "against": "跟…對戰",
+    "ago": "…以前",
+    "all": "全部",
+    "almost": "幾乎",
+    "angry": "生氣的",
+    "any": "任何",
+    "anyone": "任何人",
+    "area": "區域；一塊地",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "back": "往回；回去",
+    "beat": "打敗",
+    "beginner": "初學者",
+    "bigger": "更大的",
+    "board": "棋盤",
+    "changed": "改變（過去式）",
+    "chart": "圖表",
+    "checked": "檢查",
+    "come": "來",
+    "corner": "角落",
+    "crazy": "瘋狂的",
+    "cried": "哭了",
+    "curious": "好奇的",
+    "day": "天",
+    "during": "在…期間",
+    "else": "其他",
+    "embarrassed": "尷尬的",
+    "enter": "報名參加",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "face": "臉",
+    "fair": "展覽會（science fair 科展）",
+    "fifty": "五十",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "five": "五",
+    "game": "一盤棋；比賽",
+    "games": "（幾）盤棋；比賽",
+    "give": "給（give up 放棄；讓出）",
+    "go": "去；圍棋（Go）",
+    "got": "得到；起來（過去式）",
+    "grandpa": "爺爺",
+    "help": "幫忙",
+    "helping": "幫忙",
+    "here": "這裡",
+    "itself": "本身",
+    "joking": "開玩笑",
+    "judges": "評審",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "laughed": "笑了",
+    "learned": "學會了",
+    "led": "導致；帶來（lead 的過去式，led to）",
+    "let": "讓（let's 我們一起…吧）",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looked": "看了",
+    "loses": "輸",
+    "losing": "輸；落後",
+    "losses": "輸；失敗（loss 的複數）",
+    "lost": "輸了（lose 的過去式）",
+    "make": "做；製作",
+    "moment": "一下子",
+    "month": "月",
+    "more": "更多",
+    "move": "移動",
+    "moved": "移動了",
+    "moves": "棋步",
+    "need": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "okay": "好的",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "person": "人",
+    "pieces": "棋子（複數）",
+    "play": "下（棋）；玩",
+    "played": "下（棋）；玩",
+    "player": "選手；下棋的人",
+    "quiet": "安靜的",
+    "quit": "退出；放棄",
+    "random": "隨機的（at random 隨便地）",
+    "records": "紀錄（複數）",
+    "red": "紅色的",
+    "remembered": "想起；記得",
+    "right": "對的；正確的",
+    "robot": "機器人",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "science": "自然科學",
+    "screen": "螢幕；銀幕",
+    "sense": "道理（make sense 說得通）",
+    "show": "表演給…看",
+    "showed": "給…看",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "sounded": "聽起來",
+    "space": "空間；地盤",
+    "started": "開始",
+    "straight": "挺直地（sat up straight 坐直）",
+    "suddenly": "突然",
+    "take": "拿下；取得",
+    "team": "隊伍",
+    "ten": "十",
+    "terrible": "很糟的",
+    "thing": "事情；東西",
+    "third": "第三",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "through": "穿過",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "turned": "轉；變成",
+    "understand": "懂",
+    "usually": "通常",
+    "wait": "等",
+    "want": "想要",
+    "wants": "想要",
+    "weaknesses": "弱點（複數）",
+    "went": "去（go 的過去式）",
+    "will": "將會",
+    "win": "贏",
+    "wins": "勝利；贏（複數）",
+    "won": "贏了（win 的過去式）",
+    "years": "年；歲",
+    "you've": "你們已經（you have）",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"at random\" mean?",
+     "options": [
+      "很小心地",
+      "隨便地；隨機地",
+      "很快地",
+      "按照順序地"
+     ],
+     "answer": 1,
+     "explain": "at random = 隨便地、隨機地。Pawnbot 一開始幾乎是亂走棋。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"curious\" mean?",
+     "options": [
+      "生氣的",
+      "害怕的",
+      "驕傲的",
+      "好奇的"
+     ],
+     "answer": 3,
+     "explain": "curious = 好奇的。Ethan 雖然覺得幫機器人很瘋狂，但也很好奇。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "beginning",
+      "banner",
+      "beginner",
+      "bigger"
+     ],
+     "answer": 2,
+     "explain": "beginner 是「初學者」。",
+     "speak": "beginner"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The judges will ask us about Pawnbot's ____, and we don't know what they are.",
+     "options": [
+      "weaknesses",
+      "parents",
+      "windows",
+      "chairs"
+     ],
+     "answer": 0,
+     "explain": "評審會問弱點，而科學社不知道弱點在哪，所以才需要 Ethan 幫忙。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Pawnbot get better at chess?",
+     "options": [
+      "Grace typed in the moves of famous players.",
+      "Ethan taught it every night.",
+      "It read chess books online.",
+      "It played against itself many times and learned from the results."
+     ],
+     "answer": 3,
+     "explain": "文中說：we let it play against itself, again and again... Then it changed itself a little."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Grandpa say about go?",
+     "options": [
+      "Black always wins.",
+      "You can't win every corner of the board.",
+      "The player with more stones always wins.",
+      "Go is easier than chess."
+     ],
+     "answer": 1,
+     "explain": "爺爺說：You can't win every corner of the board."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ethan's face turn red when Grace said Pawnbot \"never said it would quit\"?",
+     "options": [
+      "Her joke reminded him that he had wanted to quit.",
+      "The library was too hot.",
+      "He was angry at Pawnbot.",
+      "He had a cold."
+     ],
+     "answer": 0,
+     "explain": "Ethan 才剛說要退出棋社，Grace 這句玩笑話說中了他，所以他臉紅。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Grace really need Ethan's help?",
+     "options": [
+      "She wants him to join the science club.",
+      "She needs him to fix her laptop.",
+      "She needs to find Pawnbot's weaknesses for the science fair.",
+      "She wants him to teach her go."
+     ],
+     "answer": 2,
+     "explain": "Grace 說評審會問弱點，而 Ethan 是跟 Pawnbot 下最多的人。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Grandpa teaches Grace how to play go.",
+      "Grace explains how Pawnbot learned, and Ethan agrees to help find its weaknesses.",
+      "Ethan decides to build his own chess robot.",
+      "The science club wins the science fair."
+     ],
+     "answer": 1,
+     "explain": "這一課講 Pawnbot 靠輸棋學習，以及 Ethan 答應幫 Grace 找它的弱點。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Weak Spot",
+   "zhTitle": "找到弱點",
+   "words": [
+    {
+     "en": "purpose",
+     "pos": "n.",
+     "ipa": "/ˈpɝːpəs/",
+     "zh": "目的",
+     "exEn": "What is the purpose of this meeting?",
+     "exZh": "這次開會的目的是什麼？"
+    },
+    {
+     "en": "limit",
+     "pos": "n.",
+     "ipa": "/ˈlɪmɪt/",
+     "zh": "限制；上限",
+     "exEn": "There is a time limit for the test.",
+     "exZh": "這次考試有時間限制。"
+    },
+    {
+     "en": "ahead",
+     "pos": "adv.",
+     "ipa": "/əˈhɛd/",
+     "zh": "向前；在前面",
+     "exEn": "Look ahead when you ride a bike.",
+     "exZh": "騎腳踏車時要看前面。"
+    },
+    {
+     "en": "avoid",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/",
+     "zh": "避開；避免",
+     "exEn": "I try to avoid sugary drinks.",
+     "exZh": "我盡量避免喝含糖飲料。"
+    },
+    {
+     "en": "confused",
+     "pos": "adj.",
+     "ipa": "/kənˈfjuːzd/",
+     "zh": "困惑的；搞不清楚的",
+     "exEn": "The question made me confused.",
+     "exZh": "這個問題讓我很困惑。"
+    },
+    {
+     "en": "imagine",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/",
+     "zh": "想像",
+     "exEn": "Imagine a world without phones.",
+     "exZh": "想像一個沒有手機的世界。"
+    },
+    {
+     "en": "immediately",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/",
+     "zh": "立刻",
+     "exEn": "Please call me immediately.",
+     "exZh": "請立刻打電話給我。"
+    },
+    {
+     "en": "stare",
+     "pos": "v.",
+     "ipa": "/stɛr/",
+     "zh": "盯著看",
+     "exEn": "Don't stare at people on the bus.",
+     "exZh": "在公車上不要盯著別人看。"
+    },
+    {
+     "en": "worry",
+     "pos": "n.",
+     "ipa": "/ˈwɝːi/",
+     "zh": "擔心；焦慮",
+     "exEn": "Her biggest worry is the math test.",
+     "exZh": "她最擔心的是數學考試。"
+    },
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtʊrnəmənt/",
+     "zh": "錦標賽；比賽",
+     "exEn": "Our team won the tennis tournament.",
+     "exZh": "我們隊贏了網球錦標賽。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Pawnbot only looks six moves ahead.",
+     "zh": "Pawnbot 只會往前算六步。",
+     "breakdown": [
+      [
+       "looks ... ahead",
+       "往前看；往前算"
+      ],
+      [
+       "six moves",
+       "六步棋"
+      ]
+     ]
+    },
+    {
+     "en": "He wanted to win so badly that he began to move faster and faster.",
+     "zh": "他太想贏了，於是開始越下越快。",
+     "breakdown": [
+      [
+       "so badly that ...",
+       "非常想…，以至於…"
+      ],
+      [
+       "faster and faster",
+       "越來越快"
+      ]
+     ]
+    },
+    {
+     "en": "He cared so much about winning that he had stopped thinking.",
+     "zh": "他太在乎要贏，以至於停止了思考。",
+     "breakdown": [
+      [
+       "cared so much about",
+       "太在乎"
+      ],
+      [
+       "had stopped thinking",
+       "（那時）已經停止思考"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "It took them two afternoons to understand the problem. Pawnbot was excellent at short battles. If there was a trick within the next few moves, it always found it. But when a game became slow and quiet, Pawnbot made strange moves without any clear purpose. \"I think I know why,\" Grace said. \"Our school laptop is old, so I set a limit. Pawnbot only looks six moves ahead. Anything farther away, it simply can't see.\"",
+     "zh": "他們花了兩個下午才弄懂問題在哪裡。Pawnbot 在短兵相接的戰鬥中非常厲害。只要接下來幾步之內有什麼妙招，它一定找得到。但當一盤棋變得緩慢又平靜時，Pawnbot 就會走出一些沒有明確目的的怪棋。「我想我知道為什麼了，」Grace 說，「學校的筆電很舊，所以我設了一個限制。Pawnbot 只會往前算六步，再遠的地方，它根本看不見。」"
+    },
+    {
+     "en": "Ethan's eyes lit up. \"So if I make a plan that takes ten moves, it won't notice until it's too late.\" \"In theory,\" Grace said. \"Do you want to test it?\" That afternoon, Ethan played the sixth game. This time, he avoided every fight. He kept his pieces close together and slowly pushed a pawn forward, one square at a time. In chess, a pawn that reaches the last row can become a queen. Pawnbot moved its pieces back and forth, as if it were confused.",
+     "zh": "Ethan 眼睛一亮。「所以如果我擬一個要花十步的計畫，它要等到太遲了才會發現。」「理論上是這樣，」Grace 說，「想試試看嗎？」那天下午，Ethan 下了第六盤。這一次，他避開每一場戰鬥。他讓自己的棋子緊靠在一起，慢慢地把一個兵往前推，一次一格。在西洋棋裡，兵走到最後一排就可以變成皇后。Pawnbot 把棋子移來移去，好像很困惑。"
+    },
+    {
+     "en": "After forty moves, Ethan's pawn was only two squares away from the last row. Henry and the other chess club members, who had come to watch, stopped talking. Ethan's heart was beating fast. He could already imagine the new video: \"The King Is Back.\" He wanted to win so badly that he began to move faster and faster.",
+     "zh": "走了四十步之後，Ethan 的兵離最後一排只剩兩格。Henry 和其他來觀戰的棋社社員都不說話了。Ethan 的心跳得好快。他已經可以想像新影片的標題：「國王回來了」。他太想贏了，於是開始越下越快。"
+    },
+    {
+     "en": "Then he made a terrible mistake. He moved his rook without checking, and Pawnbot attacked it immediately. Three moves later, the game was over. Ethan had lost again. He stared at the board for a long time. \"I had it,\" he said quietly. \"I had the game, and I threw it away.\" \"Why did you move so fast?\" Grace asked. Ethan opened his mouth, then closed it. He didn't have a good answer.",
+     "zh": "接著他犯了一個很嚴重的錯誤。他沒檢查就移動了城堡，Pawnbot 立刻攻擊它。三步之後，棋局就結束了。Ethan 又輸了。他盯著棋盤看了好久。「我本來贏了，」他小聲地說，「這盤我本來贏定了，卻自己把它丟掉了。」「你為什麼下那麼快？」Grace 問。Ethan 張開嘴，又閉上。他給不出一個好答案。"
+    },
+    {
+     "en": "On the way home, he finally understood. Pawnbot had not really beaten him this time. His own worry had beaten him. He cared so much about winning that he had stopped thinking. That night, he took out a blank notebook and wrote a title on the first page: \"My Mistakes.\" Under it, he wrote, \"Game 6: I played too fast because I wanted to win.\" The next morning, Mr. Ortiz made an announcement. The inter-school chess tournament was only four weeks away, and this year there would be a special guest: Pawnbot.",
+     "zh": "回家的路上，他終於懂了。這一次，打敗他的其實不是 Pawnbot，而是他自己的焦慮。他太在乎要贏，以至於停止了思考。那天晚上，他拿出一本空白筆記本，在第一頁寫上標題：「我的錯誤」。下面他寫著：「第 6 盤：我因為想贏，所以下得太快。」隔天早上，Ortiz 老師宣布了一件事：校際西洋棋比賽只剩四個星期，而今年會有一位特別來賓——Pawnbot。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "afternoons": "下午（複數）",
+    "again": "再一次",
+    "ahead": "向前；在前面",
+    "already": "已經",
+    "always": "總是；永遠",
+    "announcement": "公告",
+    "answer": "答案；回答",
+    "any": "任何",
+    "anything": "任何事物",
+    "asked": "問；請求",
+    "attacked": "進攻；攻擊",
+    "avoided": "避開（avoid 的過去式）",
+    "away": "離開；遠離",
+    "back": "回來；往回（back and forth 來來回回）",
+    "badly": "非常地（want ... badly 非常想要）",
+    "battles": "戰鬥（複數）",
+    "beaten": "打敗（beat 的過去分詞）",
+    "beating": "跳動",
+    "became": "變成（過去式）",
+    "because": "因為",
+    "become": "變成",
+    "began": "開始（begin 的過去式）",
+    "blank": "空白的",
+    "board": "棋盤",
+    "cared": "在乎",
+    "checking": "檢查",
+    "chess": "西洋棋",
+    "clear": "清楚的",
+    "close": "靠近的",
+    "closed": "閉上；關上",
+    "club": "社團",
+    "come": "來",
+    "confused": "搞混（過去式）",
+    "every": "每一個",
+    "excellent": "優秀的",
+    "eyes": "眼睛",
+    "farther": "更遠的",
+    "fast": "快；很快地",
+    "faster": "更快",
+    "few": "一些；少數",
+    "fight": "戰鬥；交戰",
+    "finally": "最後",
+    "first": "第一",
+    "forth": "向前（back and forth 來來回回）",
+    "forty": "四十",
+    "forward": "向前",
+    "found": "找到（過去式）",
+    "four": "四",
+    "game": "一盤棋；比賽",
+    "good": "好的",
+    "guest": "來賓；客人",
+    "have": "有",
+    "heart": "心",
+    "home": "家",
+    "if": "如果（what if 萬一）",
+    "imagine": "想像",
+    "immediately": "立刻",
+    "inter": "inter-school 校際的",
+    "kept": "讓…保持",
+    "king": "國王（西洋棋的棋子）",
+    "know": "認識；知道",
+    "laptop": "筆電",
+    "last": "最後的",
+    "late": "晚的",
+    "later": "之後",
+    "limit": "限制；上限",
+    "lit": "亮起來（lit up 是 light up 的過去式）",
+    "long": "長的；很久",
+    "looks": "看；往前算",
+    "lost": "輸了（lose 的過去式）",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "members": "成員；社員",
+    "mistake": "錯誤",
+    "mistakes": "錯誤",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "move": "移動；走（棋）",
+    "moved": "移動了",
+    "moves": "棋步",
+    "mr": "先生（稱呼）",
+    "much": "很多",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "notice": "注意到",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "other": "其他的",
+    "own": "自己的",
+    "page": "頁",
+    "pawn": "小兵（西洋棋的棋子）",
+    "pieces": "棋子（複數）",
+    "plan": "計畫",
+    "played": "下（棋）；玩",
+    "problem": "問題",
+    "purpose": "目的；on purpose 故意地",
+    "pushed": "推",
+    "queen": "女王；（西洋棋的）皇后",
+    "quiet": "安靜的",
+    "quietly": "小聲地",
+    "reaches": "到達",
+    "really": "真的",
+    "rook": "城堡（西洋棋的棋子）",
+    "row": "排；一列",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "see": "看見",
+    "set": "設定",
+    "short": "短的",
+    "simply": "只是",
+    "six": "六",
+    "sixth": "第六",
+    "slow": "慢的",
+    "slowly": "慢慢地",
+    "special": "特別的",
+    "square": "（棋盤上的）格子",
+    "squares": "（棋盤上的）格子（複數）",
+    "stared": "盯著看（stare 的過去式）",
+    "stopped": "停止了",
+    "strange": "奇怪的",
+    "takes": "拿；花（時間）",
+    "talking": "說話",
+    "ten": "十",
+    "terrible": "很糟的",
+    "test": "考試；測試",
+    "theory": "理論（in theory 理論上）",
+    "think": "想；思考",
+    "thinking": "想；思考",
+    "three": "三",
+    "threw": "丟（threw away 丟掉；白白浪費）",
+    "time": "時間；次",
+    "title": "標題",
+    "together": "一起",
+    "took": "拿；花（時間）；負責",
+    "tournament": "比賽；錦標賽",
+    "trick": "妙招；招數",
+    "two": "二",
+    "under": "在…下面",
+    "understand": "懂",
+    "understood": "聽懂（understand 的過去式）",
+    "until": "直到",
+    "video": "影片",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "watch": "看",
+    "way": "方式（by the way 對了）",
+    "weeks": "星期（複數）",
+    "win": "贏",
+    "winning": "贏",
+    "within": "在…之內",
+    "without": "沒有；不帶",
+    "worry": "擔心；焦慮",
+    "wrote": "寫（write 的過去式）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"immediately\" mean?",
+     "options": [
+      "立刻",
+      "慢慢地",
+      "偶爾",
+      "安靜地"
+     ],
+     "answer": 0,
+     "explain": "immediately = 立刻。Ethan 一犯錯，Pawnbot 立刻攻擊。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"avoid\" mean?",
+     "options": [
+      "尋找",
+      "開始",
+      "避開",
+      "贏得"
+     ],
+     "answer": 2,
+     "explain": "avoid = 避開。he avoided every fight 他避開每一場戰鬥。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "star",
+      "stare",
+      "store",
+      "start"
+     ],
+     "answer": 1,
+     "explain": "stare 是「盯著看」。",
+     "speak": "stare"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Our school laptop is old, so I set a ____. Pawnbot only looks six moves ahead.\"",
+     "options": [
+      "trap",
+      "chart",
+      "mirror",
+      "limit"
+     ],
+     "answer": 3,
+     "explain": "因為筆電舊，所以設了「限制」limit，讓它只算六步。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why could Pawnbot only look six moves ahead?",
+     "options": [
+      "Ethan asked Grace to make it weaker.",
+      "The tournament rules said so.",
+      "The school laptop was old.",
+      "Pawnbot was tired."
+     ],
+     "answer": 2,
+     "explain": "文中說：Our school laptop is old, so I set a limit."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Ethan's plan in the sixth game?",
+     "options": [
+      "To avoid fights and slowly push a pawn to the last row.",
+      "To attack Pawnbot's king early.",
+      "To give away his knight as a trap.",
+      "To play as fast as possible."
+     ],
+     "answer": 0,
+     "explain": "他避開戰鬥，慢慢把兵往前推，因為兵走到最後一排可以變成皇后。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ethan really lose the sixth game?",
+     "options": [
+      "Pawnbot suddenly learned to look farther ahead.",
+      "Henry talked to him during the game.",
+      "Grace changed Pawnbot's limit during the game.",
+      "He hurried because he wanted to win too much."
+     ],
+     "answer": 3,
+     "explain": "文中說：His own worry had beaten him. 他太想贏，下太快才犯錯。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Ethan's eyes lit up.\" This means Ethan ____.",
+     "options": [
+      "turned on a light",
+      "suddenly felt excited and hopeful",
+      "felt sleepy",
+      "started to cry"
+     ],
+     "answer": 1,
+     "explain": "eyes lit up = 眼睛一亮，表示突然興奮、看到希望。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Ethan finds Pawnbot's weak spot, but he loses because he cares too much about winning.",
+      "Ethan finally beats Pawnbot with a pawn.",
+      "Grace buys a new laptop for Pawnbot.",
+      "Henry teaches Ethan how to use a rook."
+     ],
+     "answer": 0,
+     "explain": "這一課講他們找到 Pawnbot 的弱點，但 Ethan 因為太想贏而輸掉，並開始寫錯誤筆記。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Mistake Notebook",
+   "zhTitle": "錯誤筆記本",
+   "words": [
+    {
+     "en": "pattern",
+     "pos": "n.",
+     "ipa": "/ˈpætɚn/",
+     "zh": "規律；模式",
+     "exEn": "Can you see the pattern in these numbers?",
+     "exZh": "你看得出這些數字的規律嗎？"
+    },
+    {
+     "en": "opponent",
+     "pos": "n.",
+     "ipa": "/əˈpoʊnənt/",
+     "zh": "對手",
+     "exEn": "Always shake hands with your opponent.",
+     "exZh": "一定要和你的對手握手。"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I get nervous before a speech.",
+     "exZh": "我演講前會緊張。"
+    },
+    {
+     "en": "tend to",
+     "pos": "phr.",
+     "ipa": "/tɛnd tuː/",
+     "zh": "往往會；傾向於",
+     "exEn": "Kids tend to sleep late on weekends.",
+     "exZh": "小孩週末往往會睡比較晚。"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "She looked at herself in the mirror.",
+     "exZh": "她看著鏡子裡的自己。"
+    },
+    {
+     "en": "improve",
+     "pos": "v.",
+     "ipa": "/ɪmˈpruːv/",
+     "zh": "改進；改善",
+     "exEn": "Reading every day can improve your English.",
+     "exZh": "每天閱讀可以讓你的英文進步。"
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "ipa": "/ˈbɑːroʊ/",
+     "zh": "借（入）",
+     "exEn": "Can I borrow your pen?",
+     "exZh": "我可以借你的筆嗎？"
+    },
+    {
+     "en": "mind",
+     "pos": "v.",
+     "ipa": "/maɪnd/",
+     "zh": "介意",
+     "exEn": "Do you mind if I open the window?",
+     "exZh": "你介意我開窗嗎？"
+    },
+    {
+     "en": "equal",
+     "pos": "adj.",
+     "ipa": "/ˈiːkwəl/",
+     "zh": "相等的；勢均力敵的",
+     "exEn": "The two teams are almost equal.",
+     "exZh": "這兩隊幾乎勢均力敵。"
+    },
+    {
+     "en": "position",
+     "pos": "n.",
+     "ipa": "/pəˈzɪʃən/",
+     "zh": "（棋局的）局面；位置",
+     "exEn": "After ten moves, White had a good position.",
+     "exZh": "走了十步之後，白方的局面不錯。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "None of these things were new, but he had never seen them written down before.",
+     "zh": "這些事情都不是新的，但他以前從來沒看過它們被寫下來。",
+     "breakdown": [
+      [
+       "None of these things",
+       "這些事情沒有一件"
+      ],
+      [
+       "had never seen",
+       "以前從沒看過"
+      ],
+      [
+       "written down",
+       "被寫下來"
+      ]
+     ]
+    },
+    {
+     "en": "A stronger opponent is a better teacher.",
+     "zh": "越強的對手，就是越好的老師。",
+     "breakdown": [
+      [
+       "a stronger opponent",
+       "更強的對手"
+      ],
+      [
+       "a better teacher",
+       "更好的老師"
+      ]
+     ]
+    },
+    {
+     "en": "It means you've just found something to fix.",
+     "zh": "它代表你剛剛找到一個可以改進的地方。",
+     "breakdown": [
+      [
+       "It means",
+       "這代表"
+      ],
+      [
+       "you've just found",
+       "你剛剛找到（現在完成式）"
+      ],
+      [
+       "something to fix",
+       "需要修正的東西"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For the next four weeks, Ethan played Pawnbot every day after school. He did not try to win. Instead, he tried to learn. After each game, he and Grace looked at the moves together, and Pawnbot showed them which moves would have been better. Ethan wrote down every mistake in his notebook, and every Sunday he read the whole notebook from the beginning.",
+     "zh": "接下來四個星期，Ethan 每天放學都跟 Pawnbot 下棋。他不是想贏，而是想學。每盤下完，他和 Grace 一起檢討棋步，Pawnbot 會告訴他們哪些步本來可以下得更好。Ethan 把每個錯誤都寫進筆記本，每個星期天再從頭把整本筆記讀一遍。"
+    },
+    {
+     "en": "Soon, patterns began to appear. He often forgot about his opponent's knights. He usually got nervous when he was behind, and nervous players tend to play too fast. He also noticed that he played worse on days when he was tired. None of these things were new, but he had never seen them written down before. It was like looking in a mirror for the first time.",
+     "zh": "很快地，一些規律開始浮現。他常常忘了注意對手的騎士。落後的時候，他通常會緊張，而緊張的棋手往往下得太快。他也發現，在很累的日子裡，他下得比較差。這些事情都不是新的，但他以前從來沒看過它們被寫下來。那感覺就像第一次照鏡子。"
+    },
+    {
+     "en": "Meanwhile, Grace was improving Pawnbot. The science club borrowed a faster computer, and now Pawnbot could look twelve moves ahead instead of six. Ethan's old trick stopped working. Surprisingly, he didn't mind. \"Good,\" he said. \"A stronger opponent is a better teacher.\" Grace smiled. \"You've changed,\" she said. \"A month ago, you wanted to throw my laptop out the window.\" \"I still do, sometimes,\" Ethan said, and they both laughed.",
+     "zh": "同時，Grace 也在改良 Pawnbot。科學社借來一台比較快的電腦，現在 Pawnbot 可以往前算十二步，而不是六步。Ethan 的老招數不管用了。出乎意料的是，他並不介意。「很好，」他說，「越強的對手，就是越好的老師。」Grace 笑了。「你變了，」她說，「一個月前，你還想把我的筆電丟出窗外。」「現在有時候還是想，」Ethan 說，兩個人都笑了。"
+    },
+    {
+     "en": "Ethan also returned to the chess club. He showed the younger players his notebook and helped them start their own. Even Henry started one. \"Losing doesn't mean you're bad,\" he told a sixth grader who was close to tears. \"It means you've just found something to fix.\" He was surprised to hear those words come out of his own mouth. A month ago, he would never have said them.",
+     "zh": "Ethan 也回到了棋社。他給學弟妹看自己的筆記本，幫他們開始寫自己的筆記。連 Henry 也開始寫了一本。「輸棋不代表你很爛，」他對一個快要哭出來的六年級生說，「它代表你剛剛找到一個可以改進的地方。」聽到這些話從自己嘴裡說出來，他自己也很驚訝。一個月前，他絕對不會這樣說。"
+    },
+    {
+     "en": "By the end of the month, Ethan had lost forty-one games to Pawnbot. However, the games had become longer and much closer. Twice, he had reached an equal position. Once, he had been only one move away from winning. Then, on the night before the tournament, Grace sent him a message. \"Lakeview Junior High is bringing Marcus Reed,\" she wrote. \"He won the city championship last year. If you beat him in the final, you get to play Pawnbot in front of everyone.\"",
+     "zh": "到了月底，Ethan 已經輸給 Pawnbot 四十一盤。不過，棋局變得更長，也接近得多。有兩次，他下到了勢均力敵的局面；有一次，他只差一步就能贏。然後，在比賽前一晚，Grace 傳了一則訊息給他。「湖景國中會派 Marcus Reed 來，」她寫道，「他去年拿下全市冠軍。如果你在決賽打敗他，就能在大家面前跟 Pawnbot 下一盤。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "ago": "…以前",
+    "ahead": "向前",
+    "appear": "出現",
+    "away": "離開；遠離",
+    "bad": "壞的；不好的",
+    "beat": "打敗",
+    "become": "變成",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "beginning": "開頭",
+    "behind": "落後；在…後面",
+    "better": "更好的；比較",
+    "borrowed": "借（borrow 的過去式）",
+    "both": "兩個都",
+    "bringing": "帶來",
+    "championship": "冠軍（頭銜）；錦標賽",
+    "changed": "改變（過去式）",
+    "chess": "西洋棋",
+    "city": "城市",
+    "close": "近的；接近的",
+    "closer": "更接近的",
+    "club": "社團",
+    "come": "來",
+    "computer": "電腦",
+    "day": "天",
+    "days": "天（複數）",
+    "down": "向下",
+    "each": "每一個",
+    "end": "結尾",
+    "equal": "相等的；勢均力敵的",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "final": "決賽",
+    "first": "第一",
+    "fix": "修正；改進",
+    "forgot": "忘記了（forget 的過去式）",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "four": "四",
+    "front": "前面（in front of 在…前面）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "（幾）盤棋；比賽",
+    "get": "得到（get to 有機會…）",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "grader": "年級生（sixth grader 六年級生）",
+    "have": "有",
+    "hear": "聽到",
+    "helped": "幫忙",
+    "high": "Junior High 國中；高的",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "improving": "改進；改良",
+    "instead": "反而；代替",
+    "junior": "Junior High 國中",
+    "knights": "騎士（西洋棋的棋子，複數）",
+    "laptop": "筆電",
+    "last": "最後的",
+    "laughed": "笑了",
+    "learn": "學習",
+    "like": "喜歡；像",
+    "longer": "更久的",
+    "look": "看起來",
+    "looked": "看了",
+    "looking": "看",
+    "losing": "輸；落後",
+    "lost": "輸了（lose 的過去式）",
+    "mean": "代表；意思是",
+    "means": "代表；意思是",
+    "meanwhile": "同時；在這段期間",
+    "message": "訊息",
+    "mind": "介意",
+    "mirror": "鏡子",
+    "mistake": "錯誤",
+    "month": "月",
+    "mouth": "嘴巴",
+    "move": "移動",
+    "moves": "棋步",
+    "much": "很多",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "none": "沒有一個",
+    "notebook": "筆記本",
+    "noticed": "注意到",
+    "now": "現在",
+    "often": "常常",
+    "old": "舊的；老的",
+    "once": "一次",
+    "one": "一；一個",
+    "only": "只有",
+    "opponent": "對手",
+    "own": "自己的",
+    "patterns": "規律（複數）",
+    "play": "玩；下（棋）",
+    "played": "下（棋）；玩",
+    "players": "選手（複數）",
+    "position": "（棋局的）局面；位置",
+    "reached": "達到",
+    "read": "讀",
+    "returned": "回到",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "science": "自然科學",
+    "seen": "看過（see 的過去分詞）",
+    "sent": "傳送（send 的過去式）",
+    "showed": "給…看",
+    "six": "六",
+    "sixth": "第六",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "soon": "很快",
+    "start": "開始",
+    "started": "開始",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "stronger": "更強的；更牢固的",
+    "sunday": "星期天",
+    "surprised": "驚訝的",
+    "surprisingly": "出人意料地",
+    "teacher": "老師",
+    "tears": "眼淚",
+    "tend": "往往（tend to 往往會）",
+    "things": "事情",
+    "throw": "丟",
+    "time": "時間；次",
+    "tired": "累的",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "tournament": "比賽；錦標賽",
+    "trick": "招數；妙招",
+    "tried": "試過",
+    "try": "試",
+    "twelve": "十二",
+    "twice": "兩次",
+    "usually": "通常",
+    "wanted": "想要（過去式）",
+    "weeks": "星期（複數）",
+    "whole": "整個",
+    "win": "贏",
+    "window": "窗戶",
+    "winning": "贏",
+    "won": "贏了（win 的過去式）",
+    "words": "話；字",
+    "working": "有用；運作",
+    "worse": "更糟",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "you've": "你們已經（you have）",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"borrow\" mean?",
+     "options": [
+      "買",
+      "修理",
+      "丟掉",
+      "借（入）"
+     ],
+     "answer": 3,
+     "explain": "borrow = 借入。科學社借來一台比較快的電腦。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"mind\" mean in \"Surprisingly, he didn't mind\"?",
+     "options": [
+      "記得",
+      "介意",
+      "注意",
+      "想念"
+     ],
+     "answer": 1,
+     "explain": "mind 當動詞是「介意」。didn't mind = 不介意。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "mirror",
+      "minor",
+      "error",
+      "mayor"
+     ],
+     "answer": 0,
+     "explain": "mirror 是「鏡子」。",
+     "speak": "mirror"
+    },
+    {
+     "type": "cloze",
+     "prompt": "He usually got nervous when he was behind, and nervous players ____ play too fast.",
+     "options": [
+      "forget to",
+      "refuse to",
+      "tend to",
+      "hate to"
+     ],
+     "answer": 2,
+     "explain": "tend to = 往往會。緊張的棋手往往下得太快。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Ethan do every Sunday?",
+     "options": [
+      "He played go with his grandpa.",
+      "He read his whole notebook from the beginning.",
+      "He visited Lakeview Junior High.",
+      "He borrowed a faster computer."
+     ],
+     "answer": 1,
+     "explain": "文中說：every Sunday he read the whole notebook from the beginning."
+    },
+    {
+     "type": "reading",
+     "prompt": "After the science club got a faster computer, how many moves ahead could Pawnbot look?",
+     "options": [
+      "Six",
+      "Ten",
+      "Forty-one",
+      "Twelve"
+     ],
+     "answer": 3,
+     "explain": "文中說：now Pawnbot could look twelve moves ahead instead of six."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ethan say, \"A stronger opponent is a better teacher\"?",
+     "options": [
+      "He wanted Pawnbot to lose more games.",
+      "He thought Grace was a teacher.",
+      "He now cared more about learning than about winning.",
+      "He was making fun of Mr. Ortiz."
+     ],
+     "answer": 2,
+     "explain": "他現在下棋是為了學習，對手越強，越能讓他學到東西。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Ethan talked to \"a sixth grader who was close to tears.\" This student was ____.",
+     "options": [
+      "almost crying",
+      "very happy",
+      "sitting near the door",
+      "laughing loudly"
+     ],
+     "answer": 0,
+     "explain": "close to tears = 快要哭出來了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Ethan finally beats Pawnbot in a close game.",
+      "Grace quits the science club to join the chess club.",
+      "Marcus Reed visits Hillcrest Junior High.",
+      "Ethan uses Pawnbot and a mistake notebook to learn from his losses."
+     ],
+     "answer": 3,
+     "explain": "這一課講 Ethan 每天和 Pawnbot 下棋、寫錯誤筆記，把輸棋當成學習。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Best Teacher",
+   "zhTitle": "最好的老師",
+   "words": [
+    {
+     "en": "final",
+     "pos": "n.",
+     "ipa": "/ˈfaɪnəl/",
+     "zh": "決賽",
+     "exEn": "Our class made it to the final.",
+     "exZh": "我們班打進了決賽。"
+    },
+    {
+     "en": "panic",
+     "pos": "v.",
+     "ipa": "/ˈpænɪk/",
+     "zh": "驚慌",
+     "exEn": "Don't panic. Just read the question again.",
+     "exZh": "別慌，再把題目讀一次就好。",
+     "forms": "panicked"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/brɛθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath and relax.",
+     "exZh": "深吸一口氣，放輕鬆。"
+    },
+    {
+     "en": "lean",
+     "pos": "v.",
+     "ipa": "/liːn/",
+     "zh": "傾身；靠",
+     "exEn": "Please don't lean on the door.",
+     "exZh": "請不要靠在門上。"
+    },
+    {
+     "en": "defend",
+     "pos": "v.",
+     "ipa": "/dɪˈfɛnd/",
+     "zh": "防守；保衛",
+     "exEn": "Our team defended well in the second half.",
+     "exZh": "我們隊下半場防守得很好。"
+    },
+    {
+     "en": "patiently",
+     "pos": "adv.",
+     "ipa": "/ˈpeɪʃəntli/",
+     "zh": "耐心地",
+     "exEn": "She waited patiently for the bus.",
+     "exZh": "她耐心地等公車。"
+    },
+    {
+     "en": "escape",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/",
+     "zh": "逃脫；躲開",
+     "exEn": "The bird escaped from its cage.",
+     "exZh": "小鳥從籠子裡逃了出去。"
+    },
+    {
+     "en": "draw",
+     "pos": "n.",
+     "ipa": "/drɔː/",
+     "zh": "和局；平手",
+     "exEn": "The soccer game ended in a draw.",
+     "exZh": "那場足球賽以平手收場。"
+    },
+    {
+     "en": "silent",
+     "pos": "adj.",
+     "ipa": "/ˈsaɪlənt/",
+     "zh": "安靜的；無聲的",
+     "exEn": "The classroom was silent during the test.",
+     "exZh": "考試時教室裡鴉雀無聲。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼",
+     "exEn": "The fans cheered for their team.",
+     "exZh": "球迷為他們的隊伍歡呼。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A month earlier, Ethan would have panicked.",
+     "zh": "如果是一個月前，Ethan 一定會慌了手腳。",
+     "breakdown": [
+      [
+       "A month earlier",
+       "一個月前"
+      ],
+      [
+       "would have panicked",
+       "（那時）一定會驚慌失措"
+      ]
+     ]
+    },
+    {
+     "en": "He gave up a little space on one side of the board so that he could win more on the other side, just like in go.",
+     "zh": "他在棋盤的一邊讓出一點空間，好在另一邊贏得更多，就像下圍棋一樣。",
+     "breakdown": [
+      [
+       "gave up a little space",
+       "讓出一點空間"
+      ],
+      [
+       "so that he could",
+       "好讓他能夠"
+      ],
+      [
+       "just like in go",
+       "就像下圍棋一樣"
+      ]
+     ]
+    },
+    {
+     "en": "Then everyone began to clap, and the noise was louder than any cheering Ethan had ever heard.",
+     "zh": "接著，大家開始鼓掌，那聲音比 Ethan 聽過的任何歡呼都還要響亮。",
+     "breakdown": [
+      [
+       "began to clap",
+       "開始鼓掌"
+      ],
+      [
+       "louder than any ...",
+       "比任何…都大聲"
+      ],
+      [
+       "had ever heard",
+       "曾經聽過的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The tournament was held in the gym at Lakeview Junior High. Ethan won his first three games easily, and in the afternoon, he sat down across from Marcus Reed in the final. Marcus was tall and calm, and he shook Ethan's hand without smiling. Within fifteen moves, Ethan made a mistake. He forgot about Marcus's knight, the same mistake he had written in his notebook again and again, and he lost a bishop.",
+     "zh": "比賽在湖景國中的體育館舉行。Ethan 輕鬆贏下前三盤，到了下午，他在決賽中坐到 Marcus Reed 的對面。Marcus 個子高、神情冷靜，跟 Ethan 握手時一點笑容也沒有。不到十五步，Ethan 就犯了錯。他忘了注意 Marcus 的騎士——正是他在筆記本裡寫了一次又一次的那個錯誤——結果丟了一隻主教。"
+    },
+    {
+     "en": "A month earlier, Ethan would have panicked. Now he took a deep breath and leaned back in his chair. \"This is just another page in the notebook,\" he told himself. \"Forget about winning. Just find the best move.\" Slowly, he built a strong position. He gave up a little space on one side of the board so that he could win more on the other side, just like in go. After sixty moves, Marcus tipped over his own king to show that he had lost. Ethan was the champion.",
+     "zh": "如果是一個月前，Ethan 一定會慌了手腳。現在，他深吸一口氣，往椅背一靠。「這只是筆記本裡的另一頁，」他告訴自己，「別管輸贏了，找出最好的那一步就好。」他慢慢建立起穩固的局面。他在棋盤的一邊讓出一點空間，好在另一邊贏得更多，就像下圍棋一樣。六十步之後，Marcus 把自己的國王推倒，表示認輸。Ethan 成了冠軍。"
+    },
+    {
+     "en": "Then came the special game. Grace's laptop sat on a table in the middle of the gym, connected to a big screen so that everyone could watch. Ethan sat down in front of it. \"Ready?\" Grace asked, exactly as she had asked a month earlier. This time, Ethan was not confident. He was something better. He was calm.",
+     "zh": "接著是那場特別的對局。Grace 的筆電放在體育館正中央的桌子上，接到一個大螢幕，讓每個人都看得到。Ethan 在它前面坐下。「準備好了嗎？」Grace 問，跟一個月前問的一模一樣。這一次，Ethan 並沒有很有自信。他有比自信更好的東西——他很冷靜。"
+    },
+    {
+     "en": "The game lasted almost two hours. Pawnbot attacked, and Ethan defended patiently. Ethan set small traps, and Pawnbot escaped from every one of them. Piece by piece, the board became emptier. Finally, only the two kings were left, standing alone on the board. Neither side could win. It was a draw. For a moment, the gym was completely silent. Then everyone began to clap, and the noise was louder than any cheering Ethan had ever heard.",
+     "zh": "這盤棋下了將近兩個小時。Pawnbot 進攻，Ethan 耐心地防守。Ethan 設下小陷阱，Pawnbot 每一個都躲開了。棋子一個接一個被吃掉，棋盤越來越空。最後，棋盤上只剩下兩個國王，孤零零地站著。雙方都不可能贏了，這是一盤和棋。有那麼一瞬間，體育館裡一片寂靜。接著，大家開始鼓掌，那聲音比 Ethan 聽過的任何歡呼都還要響亮。"
+    },
+    {
+     "en": "On the big screen, Pawnbot showed a short message: \"Good game.\" Grace walked over and shook Ethan's hand. \"The science fair judges are going to love this,\" she said. \"Thanks to you, our report on Pawnbot's weaknesses is twenty pages long.\" Ethan laughed. That night, he opened his notebook to a new page and wrote one sentence: \"Losing is the best teacher.\" Under it, he added a smaller line: \"Next time: checkmate, robot!\"",
+     "zh": "大螢幕上，Pawnbot 顯示了一則短短的訊息：「下得好。」Grace 走過來和 Ethan 握手。「科展評審一定會愛死這個，」她說，「多虧了你，我們的 Pawnbot 弱點報告有二十頁長。」Ethan 笑了。那天晚上，他把筆記本翻到新的一頁，寫下一句話：「輸棋是最好的老師。」在下面，他又加了一行小字：「下次：將軍，機器人！」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "added": "補充；加上",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "almost": "幾乎",
+    "alone": "獨自",
+    "another": "另一個",
+    "any": "任何",
+    "asked": "問；請求",
+    "attacked": "進攻；攻擊",
+    "back": "後面",
+    "became": "變成（過去式）",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "big": "大的",
+    "bishop": "主教（西洋棋的棋子）",
+    "board": "棋盤",
+    "breath": "呼吸",
+    "built": "建造（過去式）",
+    "calm": "冷靜的",
+    "came": "來（過去式）",
+    "chair": "椅子",
+    "champion": "冠軍",
+    "checkmate": "將死（西洋棋獲勝）",
+    "cheering": "歡呼聲",
+    "clap": "拍手；鼓掌",
+    "completely": "完全地",
+    "confident": "有自信的",
+    "connected": "連接",
+    "deep": "深的",
+    "defended": "防守（defend 的過去式）",
+    "down": "向下",
+    "draw": "和局；平手",
+    "earlier": "更早；之前",
+    "easily": "容易地",
+    "emptier": "更空的（empty 的比較級）",
+    "escaped": "逃脫；躲開（escape 的過去式）",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exactly": "完全地；正好",
+    "fair": "公平的",
+    "fifteen": "十五",
+    "final": "決賽",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "forget": "忘記",
+    "forgot": "忘記了（forget 的過去式）",
+    "front": "前面",
+    "game": "一盤棋；比賽",
+    "games": "（幾）盤棋；比賽",
+    "gave": "給（gave up 讓出）",
+    "go": "去；圍棋（Go）",
+    "going": "去；進行",
+    "good": "好的",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "have": "有",
+    "heard": "聽過；聽到",
+    "held": "舉辦（hold 的過去式）",
+    "high": "Junior High 國中；高的",
+    "himself": "他自己",
+    "hours": "小時（複數）",
+    "judges": "評審",
+    "junior": "Junior High 國中",
+    "king": "國王（西洋棋的棋子）",
+    "kings": "國王（複數）",
+    "knight": "騎士（西洋棋的棋子）",
+    "laptop": "筆電",
+    "lasted": "持續",
+    "laughed": "笑了",
+    "leaned": "往後靠（lean 的過去式）",
+    "left": "剩下",
+    "like": "喜歡；像",
+    "line": "一行（字）；一條線",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "losing": "輸；落後",
+    "lost": "輸了（lose 的過去式）",
+    "louder": "更大聲",
+    "love": "超喜歡",
+    "made": "做（過去式）",
+    "message": "訊息",
+    "middle": "中間",
+    "mistake": "錯誤",
+    "moment": "一下子",
+    "month": "月",
+    "more": "更多",
+    "move": "一步棋",
+    "moves": "棋步",
+    "neither": "兩者都不",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noise": "吵鬧聲",
+    "notebook": "筆記本",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "other": "其他的",
+    "own": "自己的",
+    "page": "頁",
+    "pages": "頁（複數）",
+    "panicked": "驚慌（panic 的過去式）",
+    "patiently": "耐心地",
+    "piece": "一個棋子（piece by piece 一個接一個）",
+    "position": "（棋局的）局面",
+    "ready": "準備好的",
+    "report": "報告",
+    "robot": "機器人",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "science": "自然科學",
+    "screen": "螢幕；銀幕",
+    "sentence": "句子",
+    "set": "設下",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "show": "表演給…看",
+    "showed": "給…看",
+    "side": "一邊；一方",
+    "silent": "安靜的；沉默的",
+    "sixty": "六十",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smaller": "更小",
+    "smiling": "微笑",
+    "something": "某個東西",
+    "space": "空間；地盤",
+    "special": "特別的",
+    "standing": "站著",
+    "strong": "強烈的",
+    "table": "桌子",
+    "tall": "高的",
+    "teacher": "老師",
+    "thanks": "多虧（thanks to）",
+    "three": "三",
+    "time": "時間；次",
+    "tipped": "弄倒（tipped over 推倒）",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "tournament": "比賽；錦標賽",
+    "traps": "陷阱（複數）",
+    "twenty": "二十",
+    "two": "二",
+    "under": "在…下面",
+    "walked": "走",
+    "watch": "看",
+    "weaknesses": "弱點（複數）",
+    "win": "贏",
+    "winning": "贏",
+    "within": "在…之內",
+    "without": "沒有；不帶",
+    "won": "贏了（win 的過去式）",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "In this story, what does \"draw\" mean?",
+     "options": [
+      "畫畫",
+      "抽籤",
+      "和局；平手",
+      "拉開"
+     ],
+     "answer": 2,
+     "explain": "下棋時 draw 是「和局」。最後只剩兩個國王，雙方都贏不了。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"patiently\" mean?",
+     "options": [
+      "耐心地",
+      "生氣地",
+      "很快地",
+      "大聲地"
+     ],
+     "answer": 0,
+     "explain": "patiently = 耐心地。Ethan defended patiently.（Ethan 耐心地防守。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "breathe",
+      "bread",
+      "brush",
+      "breath"
+     ],
+     "answer": 3,
+     "explain": "breath 是名詞「呼吸；一口氣」，take a deep breath 深吸一口氣。",
+     "speak": "breath"
+    },
+    {
+     "type": "cloze",
+     "prompt": "After his mistake against Marcus, Ethan took a deep breath. A month earlier, he would have ____.",
+     "options": [
+      "danced",
+      "panicked",
+      "slept",
+      "eaten"
+     ],
+     "answer": 1,
+     "explain": "一個月前的 Ethan 犯錯後會驚慌（panic），現在他很冷靜。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What mistake did Ethan make against Marcus?",
+     "options": [
+      "He forgot about Marcus's knight and lost a bishop.",
+      "He played too slowly and ran out of time.",
+      "He lost his queen on the first move.",
+      "He forgot the rules of chess."
+     ],
+     "answer": 0,
+     "explain": "文中說：He forgot about Marcus's knight... and he lost a bishop."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the game against Pawnbot end?",
+     "options": [
+      "Ethan checkmated Pawnbot.",
+      "Pawnbot checkmated Ethan.",
+      "Only the two kings were left, so it was a draw.",
+      "The laptop stopped working."
+     ],
+     "answer": 2,
+     "explain": "文中說：only the two kings were left... It was a draw."
+    },
+    {
+     "type": "infer",
+     "prompt": "\"This time, Ethan was not confident. He was something better. He was calm.\" What does the writer mean?",
+     "options": [
+      "Ethan was afraid of Pawnbot.",
+      "Staying calm helped Ethan more than feeling sure he would win.",
+      "Ethan did not care about the game at all.",
+      "Ethan thought he would lose easily."
+     ],
+     "answer": 1,
+     "explain": "作者的意思是：冷靜比「覺得自己一定會贏」更重要。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ethan write \"Next time: checkmate, robot!\"?",
+     "options": [
+      "He was angry that the game was a draw.",
+      "Grace asked him to write it in her report.",
+      "He wanted to quit chess.",
+      "He still hoped to beat Pawnbot someday, but now in a fun, friendly way."
+     ],
+     "answer": 3,
+     "explain": "他已經學會享受下棋，這句話帶著期待和玩笑，不是生氣。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Ethan loses every game at the tournament.",
+      "Grace's robot wins the city championship.",
+      "Ethan stays calm, wins the final, and gets a draw against Pawnbot.",
+      "Marcus Reed becomes Ethan's new coach."
+     ],
+     "answer": 2,
+     "explain": "這一課講 Ethan 保持冷靜、贏得決賽，再和 Pawnbot 下成和局，學到輸棋是最好的老師。"
+    }
+   ]
+  }
+ ]
+}

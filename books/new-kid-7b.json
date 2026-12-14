@@ -1,0 +1,1852 @@
+{
+ "id": "new-kid-7b",
+ "level": 1,
+ "title": "The New Kid in 7B",
+ "titleZh": "7B 班的新同學",
+ "author": "原創故事",
+ "levelNote": "L1・國一入門・每課約 210–240 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#7a5cc2",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "12 歲的 Ivy 轉學到新學校，第一天就迷路，午餐不知道要坐哪裡，也聽不懂同學的笑話。害羞愛畫畫的 Rosa 和愛講冷笑話的 Tom，會讓新學校變成家嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Where Is Room 7B?",
+   "zhTitle": "7B 教室在哪裡？",
+   "words": [
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝvəs/",
+     "zh": "緊張的",
+     "exEn": "I feel nervous before a test.",
+     "exZh": "考試前我會覺得緊張。"
+    },
+    {
+     "en": "hallway",
+     "pos": "n.",
+     "ipa": "/ˈhɔlˌweɪ/",
+     "zh": "走廊",
+     "exEn": "Please don't run in the hallway.",
+     "exZh": "請不要在走廊上奔跑。"
+    },
+    {
+     "en": "lost",
+     "pos": "adj.",
+     "ipa": "/lɔst/",
+     "zh": "迷路的",
+     "exEn": "The little boy is lost in the park.",
+     "exZh": "那個小男孩在公園裡迷路了。"
+    },
+    {
+     "en": "classroom",
+     "pos": "n.",
+     "ipa": "/ˈklæsˌrum/",
+     "zh": "教室",
+     "exEn": "Our classroom is on the third floor.",
+     "exZh": "我們的教室在三樓。"
+    },
+    {
+     "en": "seat",
+     "pos": "n.",
+     "ipa": "/sit/",
+     "zh": "座位",
+     "exEn": "Is this seat free?",
+     "exZh": "這個座位是空的嗎？"
+    },
+    {
+     "en": "draw",
+     "pos": "v.",
+     "ipa": "/drɔ/",
+     "zh": "畫（圖）",
+     "exEn": "My brother likes to draw dogs.",
+     "exZh": "我弟弟喜歡畫狗。",
+     "forms": "drawing, draws"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The long hallways all look the same.",
+     "zh": "長長的走廊每一條看起來都一樣。",
+     "breakdown": [
+      [
+       "the long hallways",
+       "長長的走廊"
+      ],
+      [
+       "all look the same",
+       "看起來全都一樣"
+      ]
+     ]
+    },
+    {
+     "en": "The hallway is empty now.",
+     "zh": "走廊現在空蕩蕩的。",
+     "breakdown": [
+      [
+       "the hallway",
+       "走廊"
+      ],
+      [
+       "is empty",
+       "是空的"
+      ],
+      [
+       "now",
+       "現在"
+      ]
+     ]
+    },
+    {
+     "en": "Mr. Hill points to an empty seat by the window.",
+     "zh": "Hill 老師指著窗邊一個空位子。",
+     "breakdown": [
+      [
+       "points to",
+       "指著"
+      ],
+      [
+       "an empty seat",
+       "一個空位子"
+      ],
+      [
+       "by the window",
+       "在窗邊"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ivy is twelve. Last month, her family moved to a new city. Today is her first day at Green Hill Middle School. She stands at the school gate with her mom. \"I am so nervous,\" she says. Mom gives her a big hug. \"You can do it,\" Mom says.",
+     "zh": "Ivy 十二歲。上個月，她們家搬到一個新的城市。今天是她到綠丘國中上學的第一天。她和媽媽站在校門口。「我好緊張喔，」她說。媽媽給她一個大大的擁抱。「你可以的，」媽媽說。"
+    },
+    {
+     "en": "The school is very big. The long hallways all look the same. Ivy looks at her paper. It says \"Room 7B.\" She walks up the stairs. She sees Room 6A, Room 8C, and a music room. But where is 7B? Then the bell rings. The hallway is empty now. Ivy is lost.",
+     "zh": "學校好大。長長的走廊每一條看起來都一樣。Ivy 看著手上的紙，上面寫著「7B 教室」。她走上樓梯，看到 6A 教室、8C 教室，還有一間音樂教室。可是 7B 在哪裡？接著鐘聲響了，走廊現在空蕩蕩的。Ivy 迷路了。"
+    },
+    {
+     "en": "A man walks by with a box of books. \"Are you okay?\" he asks. \"I am looking for Room 7B,\" Ivy says. The man smiles. \"Then you are looking for me. I am Mr. Hill, the 7B teacher.\" Room 7B is next to the library.",
+     "zh": "一個男人抱著一箱書走過來。「你還好嗎？」他問。「我在找 7B 教室，」Ivy 說。那個人笑了。「那你要找的就是我。我是 Hill 老師，7B 的導師。」7B 教室就在圖書館旁邊。"
+    },
+    {
+     "en": "The classroom is full. Twenty-five faces look at Ivy. Her face turns red. \"Class, this is Ivy,\" says Mr. Hill. \"Please say hello.\" \"Hello, Ivy!\" everyone says. Mr. Hill points to an empty seat by the window.",
+     "zh": "教室裡坐滿了人。二十五張臉一起看著 Ivy，她的臉一下子紅了。「各位同學，這是 Ivy，」Hill 老師說，「跟她打聲招呼吧。」「哈囉，Ivy！」大家一起說。Hill 老師指著窗邊一個空位子。"
+    },
+    {
+     "en": "A girl with short hair sits next to the seat. She is drawing a small cat in her notebook. The cat wears a tiny hat. Ivy wants to say, \"I like your cat.\" But the girl does not look up. Soon it is time for lunch. Oh no, Ivy thinks. Where will I sit?",
+     "zh": "那個位子旁邊坐著一個短頭髮的女生。她正在筆記本上畫一隻小貓，小貓戴著一頂很小的帽子。Ivy 想說：「我喜歡你畫的貓。」可是那個女生沒有抬頭。很快就到了午餐時間。糟了，Ivy 心想。我要坐哪裡啊？"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "asks": "問",
+    "b": "B（代號）",
+    "bell": "鐘；鈴",
+    "big": "大的",
+    "books": "書",
+    "box": "盒子",
+    "c": "（教室編號裡的字母 C）",
+    "cat": "貓",
+    "city": "城市",
+    "class": "（老師稱呼）全班同學；班級",
+    "classroom": "教室",
+    "day": "天",
+    "drawing": "正在畫",
+    "empty": "空的",
+    "everyone": "每個人",
+    "face": "臉",
+    "faces": "臉；表情（複數）",
+    "family": "家庭（host family 寄宿家庭）",
+    "first": "第一",
+    "five": "五",
+    "full": "滿的",
+    "gate": "大門；校門",
+    "girl": "女孩",
+    "gives": "給",
+    "green": "綠色的",
+    "hair": "頭髮",
+    "hallway": "走廊",
+    "hallways": "走廊",
+    "hat": "帽子",
+    "hello": "喂；哈囉",
+    "hug": "擁抱",
+    "last": "上一個（last month 上個月）",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looking": "看",
+    "looks": "看；看起來",
+    "lost": "迷路的",
+    "lunch": "午餐",
+    "man": "男人",
+    "middle": "中間的（middle school 國中）",
+    "mom": "媽媽",
+    "month": "月",
+    "moved": "搬家（move 的過去式）",
+    "mr": "先生（稱呼）",
+    "music": "音樂",
+    "nervous": "緊張的",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "notebook": "筆記本",
+    "now": "現在",
+    "oh": "噢",
+    "okay": "好的",
+    "paper": "紙",
+    "please": "請；拜託",
+    "points": "指著",
+    "red": "紅色的",
+    "rings": "（鈴）響",
+    "room": "房間",
+    "same": "一樣的",
+    "say": "說",
+    "says": "說",
+    "school": "學校",
+    "seat": "座位",
+    "sees": "看到",
+    "short": "短的",
+    "sit": "坐",
+    "sits": "坐",
+    "small": "小的",
+    "smiles": "微笑",
+    "soon": "很快",
+    "stairs": "樓梯",
+    "stands": "站",
+    "teacher": "老師",
+    "thinks": "想",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "today": "今天",
+    "turns": "變成",
+    "twelve": "十二",
+    "twenty": "二十",
+    "walks": "走",
+    "wants": "想要",
+    "wears": "戴著；穿著",
+    "will": "將會",
+    "window": "窗戶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"nervous\" mean?",
+     "options": [
+      "生氣的",
+      "開心的",
+      "疲倦的",
+      "緊張的"
+     ],
+     "answer": 3,
+     "explain": "nervous = 緊張的。Ivy 第一天上學，所以很緊張。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "highway",
+      "hallmark",
+      "hallway",
+      "holiday"
+     ],
+     "answer": 2,
+     "explain": "hallway 是「走廊」。",
+     "speak": "hallway"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The hallway is empty now. Ivy is ____.",
+     "options": [
+      "loud",
+      "lost",
+      "tall",
+      "funny"
+     ],
+     "answer": 1,
+     "explain": "她找不到 7B 教室，所以是 lost（迷路了）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who helps Ivy find Room 7B?",
+     "options": [
+      "Mr. Hill, the 7B teacher",
+      "Her mom",
+      "A girl with short hair",
+      "A music teacher"
+     ],
+     "answer": 0,
+     "explain": "拿著一箱書的人說：I am Mr. Hill, the 7B teacher."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where is Room 7B?",
+     "options": [
+      "Next to the music room",
+      "Next to the gate",
+      "Next to Room 6A",
+      "Next to the library"
+     ],
+     "answer": 3,
+     "explain": "Room 7B is next to the library."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ivy's face turn red?",
+     "options": [
+      "She is angry with Mr. Hill.",
+      "She runs up the stairs.",
+      "Everyone in the class looks at her.",
+      "She is very hot."
+     ],
+     "answer": 2,
+     "explain": "二十五張臉一起看著她，她覺得不好意思，所以臉紅了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson about?",
+     "options": [
+      "Ivy's new job as a teacher",
+      "Ivy's nervous first day at a new school",
+      "Ivy's first day of summer vacation",
+      "A girl who loses her cat"
+     ],
+     "answer": 1,
+     "explain": "這課講 Ivy 轉學第一天：緊張、迷路，最後找到 7B 教室。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Where Do I Sit?",
+   "zhTitle": "午餐要坐哪裡？",
+   "words": [
+    {
+     "en": "tray",
+     "pos": "n.",
+     "ipa": "/treɪ/",
+     "zh": "餐盤；托盤",
+     "exEn": "Put your cup on the tray.",
+     "exZh": "把你的杯子放在托盤上。"
+    },
+    {
+     "en": "alone",
+     "pos": "adv.",
+     "ipa": "/əˈloʊn/",
+     "zh": "獨自；一個人",
+     "exEn": "My cat sleeps alone on the sofa.",
+     "exZh": "我的貓獨自睡在沙發上。"
+    },
+    {
+     "en": "joke",
+     "pos": "n.",
+     "ipa": "/dʒoʊk/",
+     "zh": "笑話",
+     "exEn": "Dad tells a funny joke at dinner.",
+     "exZh": "爸爸在晚餐時講了一個好笑的笑話。"
+    },
+    {
+     "en": "shy",
+     "pos": "adj.",
+     "ipa": "/ʃaɪ/",
+     "zh": "害羞的",
+     "exEn": "The shy boy does not talk much.",
+     "exZh": "那個害羞的男生不太說話。"
+    },
+    {
+     "en": "quietly",
+     "pos": "adv.",
+     "ipa": "/ˈkwaɪətli/",
+     "zh": "小聲地；安靜地",
+     "exEn": "Please read quietly in the library.",
+     "exZh": "在圖書館請安靜地閱讀。"
+    },
+    {
+     "en": "corner",
+     "pos": "n.",
+     "ipa": "/ˈkɔrnɚ/",
+     "zh": "角落",
+     "exEn": "There is a plant in the corner.",
+     "exZh": "角落有一盆植物。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Ivy does not understand the joke.",
+     "zh": "Ivy 聽不懂這個笑話。",
+     "breakdown": [
+      [
+       "does not understand",
+       "不懂"
+      ],
+      [
+       "the joke",
+       "這個笑話"
+      ]
+     ]
+    },
+    {
+     "en": "She feels very far from home.",
+     "zh": "她覺得離家好遠好遠。",
+     "breakdown": [
+      [
+       "feels",
+       "覺得"
+      ],
+      [
+       "very far from home",
+       "離家非常遠"
+      ]
+     ]
+    },
+    {
+     "en": "Rosa smiles for the first time.",
+     "zh": "Rosa 第一次露出了笑容。",
+     "breakdown": [
+      [
+       "smiles",
+       "微笑"
+      ],
+      [
+       "for the first time",
+       "第一次"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The lunchroom is very loud. Kids talk and laugh at long tables. Ivy holds her tray. It has rice and chicken. She looks at every table. Every table is full of friends. Nobody waves at her.",
+     "zh": "學生餐廳好吵。同學們坐在長桌旁聊天、大笑。Ivy 端著她的餐盤，上面有白飯和雞肉。她看了每一張桌子，每張桌子都坐滿了好朋友，沒有人對她揮手。"
+    },
+    {
+     "en": "Ivy finds a small table in the corner. She sits alone. She eats her rice slowly. At the next table, a boy with curly hair stands up. \"Hey, everyone!\" he says. \"Don't eat the Tuesday noodles!\" The whole table laughs. Ivy does not understand the joke. What is wrong with Tuesday noodles? Today is Tuesday. She feels very far from home.",
+     "zh": "Ivy 在角落找到一張小桌子，一個人坐著，慢慢吃她的飯。隔壁桌有個捲髮男生站了起來。「嘿，各位！」他說，「千萬別吃星期二的麵！」整桌的人都笑了。Ivy 聽不懂這個笑話。星期二的麵有什麼問題？今天就是星期二啊。她覺得離家好遠好遠。"
+    },
+    {
+     "en": "Then someone puts a tray next to hers. It is the girl with the cat drawing. \"Can I sit here?\" she asks quietly. \"Sure!\" Ivy says. \"I'm Rosa,\" the girl says. \"Sorry. I'm a little shy.\" \"That's okay,\" Ivy says. \"I'm a little nervous.\" Rosa smiles for the first time.",
+     "zh": "這時有人把餐盤放在她的旁邊。是那個畫貓的女生。「我可以坐這裡嗎？」她小聲地問。「當然可以！」Ivy 說。「我叫 Rosa，」那個女生說，「不好意思，我有點害羞。」「沒關係，」Ivy 說，「我也有點緊張。」Rosa 第一次露出了笑容。"
+    },
+    {
+     "en": "Rosa opens her notebook. There are cats on every page. \"You draw so well!\" Ivy says. Rosa's face turns pink. \"Thanks,\" she says. \"That boy with the jokes is Tom. He tells jokes all day. Most of them are bad.\"",
+     "zh": "Rosa 打開她的筆記本，每一頁都畫滿了貓。「你畫得好好喔！」Ivy 說。Rosa 的臉變得粉紅粉紅的。「謝謝，」她說，「那個講笑話的男生叫 Tom。他整天都在講笑話，大部分都很冷。」"
+    },
+    {
+     "en": "After lunch, Mr. Hill stands at the front of the room. \"Today we start a group project,\" he says. He reads the names. \"Group Four: Rosa, Ivy, and... Tom.\" Tom turns around and gives them a big thumbs-up. Rosa looks at Ivy. \"Oh no,\" she whispers. Ivy laughs.",
+     "zh": "午餐過後，Hill 老師站在教室前面。「今天我們要開始一個小組作業，」他說。接著他唸出名單。「第四組：Rosa、Ivy，還有……Tom。」Tom 轉過身來，對她們比了一個大大的讚。Rosa 看著 Ivy，小聲說：「完蛋了。」Ivy 笑了出來。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "alone": "獨自；一個人",
+    "around": "在…周圍；到處",
+    "asks": "問",
+    "bad": "很爛的；很冷的（笑話）",
+    "big": "大的",
+    "boy": "男孩",
+    "cat": "貓",
+    "cats": "貓",
+    "chicken": "雞肉",
+    "corner": "角落",
+    "curly": "捲的（curly hair 捲髮）",
+    "day": "天",
+    "draw": "畫（圖）",
+    "drawing": "圖畫",
+    "eat": "吃",
+    "eats": "吃",
+    "every": "每一個",
+    "everyone": "每個人",
+    "face": "臉",
+    "far": "遠的",
+    "feels": "覺得",
+    "finds": "找到",
+    "first": "第一",
+    "four": "四",
+    "friends": "朋友們",
+    "front": "前面",
+    "full": "滿的",
+    "girl": "女孩",
+    "gives": "給",
+    "group": "小組",
+    "hair": "頭髮",
+    "has": "有",
+    "here": "這裡",
+    "hey": "嘿",
+    "hit": "拍；打",
+    "holds": "拿著",
+    "home": "家",
+    "joke": "笑話",
+    "jokes": "笑話",
+    "kids": "小孩（複數）",
+    "laugh": "笑",
+    "laughs": "笑",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "loud": "大聲的",
+    "lunch": "午餐",
+    "lunchroom": "學生餐廳",
+    "most": "大部分",
+    "mr": "先生（稱呼）",
+    "names": "名字（複數）",
+    "nervous": "緊張的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "noodles": "麵",
+    "notebook": "筆記本",
+    "oh": "噢",
+    "okay": "好的",
+    "opens": "打開",
+    "page": "頁",
+    "pink": "粉紅色的",
+    "project": "專題作業",
+    "puts": "放",
+    "quietly": "小聲地；安靜地",
+    "reads": "讀",
+    "rice": "米飯",
+    "room": "房間",
+    "says": "說",
+    "shy": "害羞的",
+    "sit": "坐",
+    "sits": "坐",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiles": "微笑",
+    "someone": "某人",
+    "sorry": "抱歉",
+    "stands": "站",
+    "start": "開始",
+    "sure": "當然好",
+    "table": "桌子",
+    "tables": "桌子",
+    "talk": "說話",
+    "tells": "說",
+    "thanks": "謝謝",
+    "thumbs": "大拇指（thumbs-up 比讚）",
+    "time": "時間；次",
+    "today": "今天",
+    "tray": "餐盤；托盤",
+    "tuesday": "星期二",
+    "turns": "轉身；變成",
+    "understand": "懂",
+    "up": "向上",
+    "waves": "揮手",
+    "well": "好地；嗯",
+    "whispers": "小聲說",
+    "whole": "整個",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"shy\" mean?",
+     "options": [
+      "生氣的",
+      "聰明的",
+      "害羞的",
+      "吵鬧的"
+     ],
+     "answer": 2,
+     "explain": "shy = 害羞的。Rosa 說 I'm a little shy.（我有點害羞。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "try",
+      "tray",
+      "train",
+      "tree"
+     ],
+     "answer": 1,
+     "explain": "tray 是「餐盤、托盤」。",
+     "speak": "tray"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Ivy finds a small table in the corner. She sits ____.",
+     "options": [
+      "alone",
+      "along",
+      "aloud",
+      "afraid"
+     ],
+     "answer": 0,
+     "explain": "她一個人坐在角落，所以是 sits alone（獨自坐著）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the boy with curly hair say?",
+     "options": [
+      "\"Can I sit here?\"",
+      "\"You draw so well!\"",
+      "\"Please say hello.\"",
+      "\"Don't eat the Tuesday noodles!\""
+     ],
+     "answer": 3,
+     "explain": "捲髮男生站起來說：Don't eat the Tuesday noodles!"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Rosa draw in her notebook?",
+     "options": [
+      "Maps",
+      "Trays",
+      "Cats",
+      "Noodles"
+     ],
+     "answer": 2,
+     "explain": "There are cats on every page.（每一頁都有貓。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Rosa say \"Oh no\" at the end?",
+     "options": [
+      "She does not want to eat lunch.",
+      "Tom is in their group, and he tells a lot of jokes.",
+      "She does not like Ivy.",
+      "She loses her notebook."
+     ],
+     "answer": 1,
+     "explain": "Rosa 說 Tom 整天講冷笑話，現在 Tom 跟她們同一組，所以她開玩笑地說「完蛋了」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Ivy finds a new friend at lunch.",
+      "Ivy eats Tuesday noodles.",
+      "Tom draws cats with Rosa.",
+      "Mr. Hill gives a test."
+     ],
+     "answer": 0,
+     "explain": "Ivy 一個人吃午餐，後來 Rosa 來坐她旁邊，兩人成了朋友。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Tuesday Noodles",
+   "zhTitle": "星期二的麵",
+   "words": [
+    {
+     "en": "project",
+     "pos": "n.",
+     "ipa": "/ˈprɑdʒɛkt/",
+     "zh": "（學校的）專題作業",
+     "exEn": "Our science project is about the moon.",
+     "exZh": "我們的自然專題是關於月亮。"
+    },
+    {
+     "en": "poster",
+     "pos": "n.",
+     "ipa": "/ˈpoʊstɚ/",
+     "zh": "海報",
+     "exEn": "There is a big poster on the wall.",
+     "exZh": "牆上有一張大海報。"
+    },
+    {
+     "en": "library",
+     "pos": "n.",
+     "ipa": "/ˈlaɪˌbrɛri/",
+     "zh": "圖書館",
+     "exEn": "I borrow books from the library.",
+     "exZh": "我從圖書館借書。"
+    },
+    {
+     "en": "idea",
+     "pos": "n.",
+     "ipa": "/aɪˈdiə/",
+     "zh": "點子；主意",
+     "exEn": "That is a great idea!",
+     "exZh": "那真是個好點子！"
+    },
+    {
+     "en": "map",
+     "pos": "n.",
+     "ipa": "/mæp/",
+     "zh": "地圖",
+     "exEn": "Can you find Taiwan on the map?",
+     "exZh": "你能在地圖上找到台灣嗎？"
+    },
+    {
+     "en": "helpful",
+     "pos": "adj.",
+     "ipa": "/ˈhɛlpfəl/",
+     "zh": "有幫助的",
+     "exEn": "Your notes are very helpful.",
+     "exZh": "你的筆記很有幫助。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Then Ivy has an idea.",
+     "zh": "接著 Ivy 想到一個點子。",
+     "breakdown": [
+      [
+       "then",
+       "接著"
+      ],
+      [
+       "has an idea",
+       "有一個點子"
+      ]
+     ]
+    },
+    {
+     "en": "New students need a map!",
+     "zh": "新同學需要一張地圖！",
+     "breakdown": [
+      [
+       "new students",
+       "新同學"
+      ],
+      [
+       "need a map",
+       "需要一張地圖"
+      ]
+     ]
+    },
+    {
+     "en": "They work hard all week.",
+     "zh": "他們整個星期都很認真。",
+     "breakdown": [
+      [
+       "work hard",
+       "努力做"
+      ],
+      [
+       "all week",
+       "整個星期"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Wednesday, Group Four meets in the library. For the project, Mr. Hill wants a poster about the school. \"What can we make?\" Rosa asks. \"A poster about the lunchroom?\" Tom says. \"With the Tuesday noodles?\" He laughs at his own joke.",
+     "zh": "星期三，第四組在圖書館集合。Hill 老師要每組做一張跟學校有關的海報當作業。「我們可以做什麼？」Rosa 問。「做一張學生餐廳的海報？」Tom 說，「加上星期二的麵？」他被自己的笑話逗笑了。"
+    },
+    {
+     "en": "Ivy asks, \"What is the story about the Tuesday noodles?\" Tom's eyes get big. \"You don't know? Last year, on a Tuesday, the lunch noodles were green. Bright green! Nobody knows why. Now we call all strange food 'Tuesday noodles.'\" Ivy laughs. Now she understands the joke.",
+     "zh": "Ivy 問：「星期二的麵到底是什麼故事？」Tom 眼睛睜得好大。「你不知道喔？去年有一個星期二，午餐的麵是綠色的，亮綠色！到現在都沒人知道為什麼。所以現在我們把所有奇怪的食物都叫做『星期二的麵』。」Ivy 笑了。她終於懂這個笑話了。"
+    },
+    {
+     "en": "Then Ivy has an idea. \"On my first day, I got lost,\" she says. \"All the hallways look the same. New students need a map!\" \"I can draw the map,\" Rosa says. \"I can write the words,\" Ivy says. Tom smiles. \"And I can make it fun. Every map needs a joke!\"",
+     "zh": "接著 Ivy 想到一個點子。「我第一天就迷路了，」她說，「每條走廊看起來都一樣。新同學需要一張地圖！」「我可以畫地圖，」Rosa 說。「我可以寫上面的字，」Ivy 說。Tom 笑著說：「那我負責讓它變有趣。每張地圖都需要一個笑話！」"
+    },
+    {
+     "en": "They work hard all week. Ivy walks around the school and writes down every room. Rosa draws the stairs and the gym. She draws little cats in the corners. Tom writes funny notes on the map. Next to the lunchroom, he writes, \"Be careful on Tuesdays!\"",
+     "zh": "他們整個星期都很認真。Ivy 走遍整個學校，把每一間教室都寫下來。Rosa 畫出樓梯和體育館，還在角落畫了幾隻小貓。Tom 在地圖上寫了一些好笑的小提醒。在學生餐廳旁邊，他寫著：「星期二請小心！」"
+    },
+    {
+     "en": "On Friday, they show the poster to the class. Mr. Hill looks at the map for a long time. \"This is very helpful,\" he says. \"Can I keep it?\" After class, Tom stops Ivy at the door. \"Hey, do you like cooking?\" he asks. \"Come to Cooking Club on Monday. We need more hands!\"",
+     "zh": "星期五，他們把海報拿給全班看。Hill 老師盯著地圖看了好久。「這很有幫助，」他說，「我可以留下來嗎？」下課後，Tom 在門口叫住 Ivy。「嘿，你喜歡做菜嗎？」他問，「星期一來料理社吧，我們需要更多人手！」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "around": "在…周圍；到處",
+    "asks": "問",
+    "big": "大的",
+    "bright": "鮮豔的；亮的",
+    "call": "叫；打電話",
+    "careful": "小心的",
+    "cats": "貓",
+    "class": "全班同學；班級",
+    "club": "社團",
+    "come": "來",
+    "cooking": "做菜；烹飪",
+    "corners": "角（複數）",
+    "day": "天",
+    "door": "門",
+    "down": "向下",
+    "draw": "畫（圖）",
+    "draws": "畫",
+    "every": "每一個",
+    "eyes": "眼睛",
+    "first": "第一",
+    "food": "食物",
+    "four": "四",
+    "friday": "星期五",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funny": "好笑的",
+    "get": "變得（eyes get big 眼睛睜大）",
+    "got": "變得（got lost 迷路了）",
+    "green": "綠色的",
+    "group": "小組",
+    "gym": "體育館",
+    "hallways": "走廊",
+    "hands": "人手；手",
+    "hard": "努力地",
+    "has": "有",
+    "helpful": "有幫助的",
+    "hey": "嘿",
+    "idea": "點子；主意",
+    "joke": "玩笑",
+    "keep": "一直（keep + V-ing）；保留",
+    "know": "認識；知道",
+    "knows": "知道",
+    "last": "上一個（last year 去年）",
+    "laughs": "笑",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lost": "迷路的（get lost 迷路）",
+    "lunch": "午餐",
+    "lunchroom": "學生餐廳",
+    "make": "做；製作",
+    "map": "地圖",
+    "meets": "聚會；碰面",
+    "monday": "星期一",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "need": "需要",
+    "needs": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "noodles": "麵",
+    "notes": "小提醒；便條",
+    "now": "現在",
+    "own": "自己的",
+    "poster": "海報",
+    "project": "（學校的）專題作業",
+    "room": "房間",
+    "same": "一樣的",
+    "says": "說",
+    "school": "學校",
+    "show": "給…看；展示",
+    "smiles": "微笑",
+    "stairs": "樓梯",
+    "stops": "停止",
+    "story": "故事",
+    "strange": "奇怪的",
+    "students": "學生們",
+    "time": "時間；次",
+    "tuesday": "星期二",
+    "tuesdays": "每個星期二",
+    "understands": "懂；了解",
+    "walks": "走",
+    "wants": "想要",
+    "wednesday": "星期三",
+    "week": "星期",
+    "words": "話；字",
+    "work": "做事；努力",
+    "write": "寫",
+    "writes": "寫",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"idea\" mean?",
+     "options": [
+      "海報",
+      "點子；主意",
+      "地圖",
+      "笑話"
+     ],
+     "answer": 1,
+     "explain": "idea = 點子、主意。Ivy has an idea.（Ivy 想到一個點子。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "poster",
+      "post",
+      "toaster",
+      "pastor"
+     ],
+     "answer": 0,
+     "explain": "poster 是「海報」。",
+     "speak": "poster"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On Wednesday, Group Four meets in the ____.",
+     "options": [
+      "lunchroom",
+      "gym",
+      "kitchen",
+      "library"
+     ],
+     "answer": 3,
+     "explain": "On Wednesday, Group Four meets in the library."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the story of the Tuesday noodles?",
+     "options": [
+      "Tom cooks noodles every Tuesday.",
+      "There are no noodles on Tuesday.",
+      "One Tuesday last year, the noodles were green.",
+      "The noodles are always cold on Tuesday."
+     ],
+     "answer": 2,
+     "explain": "Last year, on a Tuesday, the lunch noodles were green."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Rosa do for the poster?",
+     "options": [
+      "She tells jokes.",
+      "She draws the map.",
+      "She writes the words.",
+      "She writes funny notes."
+     ],
+     "answer": 1,
+     "explain": "Rosa 說 I can draw the map. 寫字的是 Ivy，寫好笑小提醒的是 Tom。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"This is very helpful,\" Mr. Hill says. What does \"helpful\" mean here?",
+     "options": [
+      "有幫助的",
+      "很好笑的",
+      "很難的",
+      "很吵的"
+     ],
+     "answer": 0,
+     "explain": "地圖能幫新同學找教室，所以老師覺得它很 helpful（有幫助）。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Tom eats green noodles.",
+      "Ivy gets lost again.",
+      "Rosa quits the group.",
+      "The group makes a school map for new students."
+     ],
+     "answer": 3,
+     "explain": "第四組把 Ivy 迷路的經驗變成點子，一起做了一張給新同學的學校地圖。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Grandma's Pancakes",
+   "zhTitle": "奶奶的鬆餅",
+   "words": [
+    {
+     "en": "club",
+     "pos": "n.",
+     "ipa": "/klʌb/",
+     "zh": "社團",
+     "exEn": "I am in the chess club.",
+     "exZh": "我參加西洋棋社。"
+    },
+    {
+     "en": "recipe",
+     "pos": "n.",
+     "ipa": "/ˈrɛsəpi/",
+     "zh": "食譜",
+     "exEn": "This cake recipe is easy.",
+     "exZh": "這個蛋糕食譜很簡單。"
+    },
+    {
+     "en": "flour",
+     "pos": "n.",
+     "ipa": "/ˈflaʊɚ/",
+     "zh": "麵粉",
+     "exEn": "We need two cups of flour.",
+     "exZh": "我們需要兩杯麵粉。"
+    },
+    {
+     "en": "pancake",
+     "pos": "n.",
+     "ipa": "/ˈpænˌkeɪk/",
+     "zh": "鬆餅；薄煎餅",
+     "exEn": "I eat pancakes for breakfast.",
+     "exZh": "我早餐吃鬆餅。"
+    },
+    {
+     "en": "booth",
+     "pos": "n.",
+     "ipa": "/buθ/",
+     "zh": "攤位",
+     "exEn": "Our class has a game booth.",
+     "exZh": "我們班有一個遊戲攤位。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；說悄悄話",
+     "exEn": "Don't whisper in class.",
+     "exZh": "上課時不要講悄悄話。",
+     "forms": "whispering, whispers"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Tom puts too much flour in his bowl.",
+     "zh": "Tom 在碗裡倒了太多麵粉。",
+     "breakdown": [
+      [
+       "puts",
+       "放；倒"
+      ],
+      [
+       "too much flour",
+       "太多麵粉"
+      ],
+      [
+       "in his bowl",
+       "在他的碗裡"
+      ]
+     ]
+    },
+    {
+     "en": "Every club gets a booth.",
+     "zh": "每個社團都有一個攤位。",
+     "breakdown": [
+      [
+       "every club",
+       "每個社團"
+      ],
+      [
+       "gets a booth",
+       "得到一個攤位"
+      ]
+     ]
+    },
+    {
+     "en": "Ivy feels a little cold inside.",
+     "zh": "Ivy 心裡涼了一下。",
+     "breakdown": [
+      [
+       "feels",
+       "覺得"
+      ],
+      [
+       "a little cold",
+       "有一點冷"
+      ],
+      [
+       "inside",
+       "在心裡"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Cooking Club meets in a big kitchen behind the gym. There are ten students and one teacher, Ms. Reed. She wears a yellow apron. \"Welcome, Ivy!\" she says. \"Today we make pancakes.\" Ivy smiles. She knows pancakes very well.",
+     "zh": "料理社在體育館後面一間大廚房裡集合。社裡有十個學生和一位老師，Reed 老師。她穿著一件黃色圍裙。「歡迎你，Ivy！」她說，「今天我們要做鬆餅。」Ivy 笑了。鬆餅她可是很熟。"
+    },
+    {
+     "en": "Ivy's grandma lives in her old city. Before the move, they made pancakes together every Sunday. Grandma has a special recipe. She puts a little banana in the batter. Ivy misses her grandma a lot.",
+     "zh": "Ivy 的奶奶住在她以前住的城市。搬家以前，她們每個星期天都會一起做鬆餅。奶奶有一個特別的食譜：她會在麵糊裡加一點香蕉。Ivy 好想念奶奶。"
+    },
+    {
+     "en": "Everyone starts to cook. Tom puts too much flour in his bowl. A white cloud goes up. Now his hair is white too. \"Look,\" he says. \"I'm an old man now!\" Everyone laughs, even Ms. Reed. Rosa's pancakes are very thin and very round. Ivy uses her grandma's recipe. Her pancakes are soft, sweet, and a little brown.",
+     "zh": "大家開始動手做。Tom 在碗裡倒了太多麵粉，一朵白色的雲飄了起來，現在連他的頭髮也變白了。「你們看，」他說，「我變成老爺爺了！」大家都笑了，連 Reed 老師也笑了。Rosa 的鬆餅又薄又圓。Ivy 用的是奶奶的食譜，她的鬆餅軟軟的、甜甜的，還帶一點金黃色。"
+    },
+    {
+     "en": "Ms. Reed tries one of Ivy's pancakes. She closes her eyes. \"Wow,\" she says. \"This is the best pancake in the room.\" Then she tells the club some big news. \"Fun Day is in three weeks. Every club gets a booth. We can sell pancakes!\" The club cheers.",
+     "zh": "Reed 老師吃了一片 Ivy 做的鬆餅。她閉上眼睛。「哇，」她說，「這是今天全場最好吃的鬆餅。」接著她跟社員宣布一個大消息。「三個星期後就是園遊會，每個社團都有一個攤位。我們可以賣鬆餅！」全社都歡呼了起來。"
+    },
+    {
+     "en": "After club, Ivy washes the bowls. She looks up. Rosa and Tom are by the door. They are whispering. Tom has a piece of paper in his hand. Ivy walks over. \"What are you talking about?\" she asks. Tom quickly puts the paper behind his back. \"Nothing!\" he says. Rosa looks at the floor. Ivy feels a little cold inside.",
+     "zh": "社團結束後，Ivy 在洗碗。她抬起頭，看到 Rosa 和 Tom 站在門邊，正在講悄悄話。Tom 手上拿著一張紙。Ivy 走了過去。「你們在聊什麼？」她問。Tom 很快地把紙藏到背後。「沒什麼！」他說。Rosa 低頭看著地板。Ivy 心裡涼了一下。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "apron": "圍裙",
+    "asks": "問",
+    "back": "背後",
+    "banana": "香蕉",
+    "batter": "麵糊",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "best": "最好的",
+    "big": "大的",
+    "booth": "攤位",
+    "bowl": "碗",
+    "bowls": "碗",
+    "brown": "（烤成）金黃色的；棕色的",
+    "cheers": "歡呼",
+    "city": "城市",
+    "closes": "閉上；關上",
+    "cloud": "雲",
+    "club": "社團",
+    "cold": "冷的；（心裡）發涼",
+    "cook": "做菜",
+    "cooking": "烹飪",
+    "day": "天",
+    "door": "門",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "feels": "覺得",
+    "floor": "地板",
+    "flour": "麵粉",
+    "fun": "樂趣（have fun 玩得開心）",
+    "gets": "得到",
+    "goes": "去；（往上）飄",
+    "grandma": "奶奶；外婆",
+    "gym": "體育館；健身房",
+    "hair": "頭髮",
+    "hand": "手",
+    "has": "有",
+    "inside": "在心裡；在裡面",
+    "kitchen": "廚房",
+    "knows": "知道",
+    "laughs": "笑",
+    "little": "一點；小的",
+    "lives": "住",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lot": "很多（a lot of）",
+    "made": "做（make 的過去式）",
+    "make": "做；製作",
+    "man": "男人",
+    "meets": "聚會；碰面",
+    "misses": "想念",
+    "move": "搬家",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "news": "消息",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "pancake": "鬆餅；薄煎餅",
+    "pancakes": "鬆餅（複數）",
+    "paper": "紙",
+    "piece": "一張；一片",
+    "puts": "放",
+    "quickly": "很快地",
+    "recipe": "食譜",
+    "room": "房間",
+    "round": "圓的",
+    "says": "說",
+    "sell": "賣",
+    "smiles": "微笑",
+    "soft": "軟的",
+    "some": "一些",
+    "special": "特別的",
+    "starts": "開始",
+    "students": "學生們",
+    "sunday": "星期天",
+    "sweet": "甜的",
+    "talking": "說話",
+    "teacher": "老師",
+    "tells": "說",
+    "ten": "十",
+    "thin": "薄的",
+    "three": "三",
+    "today": "今天",
+    "together": "一起",
+    "tries": "試吃；嘗試",
+    "uses": "使用",
+    "walks": "走",
+    "washes": "洗",
+    "wears": "穿著",
+    "weeks": "星期（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "well": "好地；嗯",
+    "whispering": "說悄悄話",
+    "white": "白色的",
+    "wow": "哇",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"recipe\" mean?",
+     "options": [
+      "食譜",
+      "餐廳",
+      "社團",
+      "麵粉"
+     ],
+     "answer": 0,
+     "explain": "recipe = 食譜。Grandma has a special recipe.（奶奶有一個特別的食譜。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "floor",
+      "four",
+      "float",
+      "flour"
+     ],
+     "answer": 3,
+     "explain": "flour 是「麵粉」，要注意跟 floor（地板）分清楚。",
+     "speak": "flour"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Fun Day is in three weeks. Every club gets a ____.",
+     "options": [
+      "board",
+      "boat",
+      "booth",
+      "bowl"
+     ],
+     "answer": 2,
+     "explain": "Every club gets a booth.（每個社團都有一個攤位。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is special about Grandma's recipe?",
+     "options": [
+      "She puts chocolate on top.",
+      "She puts a little banana in the batter.",
+      "She uses no flour.",
+      "She makes the pancakes very thin."
+     ],
+     "answer": 1,
+     "explain": "She puts a little banana in the batter."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is Tom's hair white?",
+     "options": [
+      "Flour goes up like a cloud.",
+      "He is an old man.",
+      "He paints it white.",
+      "He wears a white hat."
+     ],
+     "answer": 0,
+     "explain": "Tom 倒了太多麵粉，白色的粉像雲一樣飄起來，落在他頭髮上。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ivy feel \"a little cold inside\" at the end?",
+     "options": [
+      "The kitchen is very cold.",
+      "She washes the bowls in cold water.",
+      "Ms. Reed does not like her pancakes.",
+      "Her friends hide something from her."
+     ],
+     "answer": 3,
+     "explain": "Rosa 和 Tom 講悄悄話，又把紙藏起來，Ivy 覺得被排擠，心裡涼了一下。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Ivy visits her grandma.",
+      "Ms. Reed sells pancakes.",
+      "Ivy makes great pancakes at Cooking Club.",
+      "Tom becomes an old man."
+     ],
+     "answer": 2,
+     "explain": "Ivy 用奶奶的食譜在料理社做出最好吃的鬆餅，社團也決定在園遊會賣鬆餅。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Don't Tell Ivy!",
+   "zhTitle": "不要告訴 Ivy！",
+   "words": [
+    {
+     "en": "note",
+     "pos": "n.",
+     "ipa": "/noʊt/",
+     "zh": "紙條；便條",
+     "exEn": "Mom leaves a note on the table.",
+     "exZh": "媽媽在桌上留了一張紙條。"
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "ipa": "/ˈbɑroʊ/",
+     "zh": "借（入）",
+     "exEn": "Can I borrow your eraser?",
+     "exZh": "我可以借你的橡皮擦嗎？"
+    },
+    {
+     "en": "upset",
+     "pos": "adj.",
+     "ipa": "/ʌpˈsɛt/",
+     "zh": "難過的；心煩的",
+     "exEn": "He is upset about the game.",
+     "exZh": "他因為比賽的事很難過。"
+    },
+    {
+     "en": "explain",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋",
+     "exEn": "Can you explain this word?",
+     "exZh": "你可以解釋這個字嗎？"
+    },
+    {
+     "en": "surprise",
+     "pos": "n.",
+     "ipa": "/sɚˈpraɪz/",
+     "zh": "驚喜",
+     "exEn": "The party is a surprise for Dad.",
+     "exZh": "這個派對是給爸爸的驚喜。"
+    },
+    {
+     "en": "secret",
+     "pos": "n.",
+     "ipa": "/ˈsikrɪt/",
+     "zh": "祕密",
+     "exEn": "Can you keep a secret?",
+     "exZh": "你能保守祕密嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Ivy's eyes fill with tears.",
+     "zh": "Ivy 的眼眶充滿了淚水。",
+     "breakdown": [
+      [
+       "Ivy's eyes",
+       "Ivy 的眼睛"
+      ],
+      [
+       "fill with tears",
+       "充滿淚水"
+      ]
+     ]
+    },
+    {
+     "en": "They talk at lunch, but they stop when Ivy comes.",
+     "zh": "他們午餐時會聊天，可是 Ivy 一走過來，他們就不講了。",
+     "breakdown": [
+      [
+       "they talk at lunch",
+       "他們午餐時聊天"
+      ],
+      [
+       "but they stop",
+       "但他們停下來"
+      ],
+      [
+       "when Ivy comes",
+       "當 Ivy 過來時"
+      ]
+     ]
+    },
+    {
+     "en": "The note is about a surprise.",
+     "zh": "那張紙條是在講一個驚喜。",
+     "breakdown": [
+      [
+       "the note",
+       "那張紙條"
+      ],
+      [
+       "is about",
+       "是關於"
+      ],
+      [
+       "a surprise",
+       "一個驚喜"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For the next two weeks, Rosa and Tom act strange. They talk at lunch, but they stop when Ivy comes. Tom does not tell any jokes. Are they angry with her?",
+     "zh": "接下來兩個星期，Rosa 和 Tom 都怪怪的。他們午餐時會聊天，可是 Ivy 一走過來，他們就不講了。Tom 一個笑話也不講。他們在生她的氣嗎？"
+    },
+    {
+     "en": "One afternoon, Ivy goes to Rosa's desk to borrow a pencil. Rosa is not there, but a note is on the desk. It says, \"Fun Day plan. Don't tell Ivy!\" Ivy's eyes fill with tears. They have a plan, and she is not in it. Maybe they don't want her in the group.",
+     "zh": "有一天下午，Ivy 走到 Rosa 的桌子旁，想跟她借一枝鉛筆。Rosa 不在，可是桌上有一張紙條，上面寫著：「園遊會計畫。不要告訴 Ivy！」Ivy 的眼眶一下子充滿了淚水。他們有一個計畫，裡面卻沒有她。也許他們根本不想要她待在這一組。"
+    },
+    {
+     "en": "The next day, Ivy eats lunch alone again. She is very upset. Then Rosa comes with her tray. \"Ivy, why are you here?\" she asks. Ivy does not look up. \"I saw your note,\" she says. \"You don't want me at Fun Day.\"",
+     "zh": "隔天，Ivy 又一個人吃午餐。她非常難過。這時 Rosa 端著餐盤走過來。「Ivy，你怎麼坐在這裡？」她問。Ivy 沒有抬頭。「我看到你的紙條了，」她說，「你們不想要我參加園遊會。」"
+    },
+    {
+     "en": "Rosa's mouth opens. \"No, no!\" she says. \"That's wrong!\" Tom runs over. Rosa tells him about the note. \"Oh no. This is my fault,\" Tom says. \"Let me explain. The note is about a surprise. It's a surprise for you! But it's a secret. We can't tell you more.\" \"Really?\" Ivy asks. \"Really,\" Rosa says. \"We are so sorry.\" Ivy smiles. Her heart feels light again.",
+     "zh": "Rosa 嘴巴張得大大的。「不是、不是！」她說，「你誤會了！」Tom 跑了過來，Rosa 把紙條的事告訴他。「糟了，這是我的錯，」Tom 說，「讓我解釋一下。那張紙條是在講一個驚喜，一個要給你的驚喜！可是這是祕密，我們不能再多說了。」「真的嗎？」Ivy 問。「真的，」Rosa 說，「我們真的很抱歉。」Ivy 笑了，心裡又輕鬆了起來。"
+    },
+    {
+     "en": "Then Ms. Reed runs into the lunchroom. \"Cooking Club, I have bad news,\" she says. \"Fun Day is this Saturday, but my family needs me this weekend. I can't be there! Who can lead the pancake booth?\" Everyone is quiet. Then, one by one, they all look at Ivy.",
+     "zh": "就在這時，Reed 老師跑進學生餐廳。「料理社的各位，我有個壞消息，」她說，「園遊會就在這個星期六，可是這個週末我家裡需要我，我沒辦法去了！誰可以負責鬆餅攤位？」大家都安靜下來。接著，一個接一個，所有人都轉頭看著 Ivy。"
+    }
+   ],
+   "gloss": {
+    "act": "表現；舉止",
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "alone": "獨自",
+    "angry": "生氣的",
+    "any": "任何",
+    "asks": "問",
+    "bad": "壞的；不好的",
+    "booth": "攤位",
+    "borrow": "借（入）",
+    "club": "社團",
+    "comes": "來",
+    "cooking": "烹飪",
+    "day": "天",
+    "desk": "書桌",
+    "eats": "吃",
+    "everyone": "每個人",
+    "explain": "解釋",
+    "eyes": "眼睛",
+    "family": "家庭（host family 寄宿家庭）",
+    "fault": "錯；過錯",
+    "feels": "覺得",
+    "fill": "充滿",
+    "fun": "樂趣（have fun 玩得開心）",
+    "goes": "去；通往",
+    "group": "小組",
+    "have": "有",
+    "heart": "心",
+    "here": "這裡",
+    "jokes": "笑話",
+    "lead": "帶領；負責",
+    "let": "讓（let's 我們一起…吧）",
+    "light": "輕鬆的；輕的",
+    "look": "看起來",
+    "lunch": "午餐",
+    "lunchroom": "學生餐廳",
+    "maybe": "也許",
+    "more": "更多",
+    "mouth": "嘴巴",
+    "ms": "女士（稱呼）",
+    "needs": "需要",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "note": "紙條",
+    "oh": "噢",
+    "one": "一（one by one 一個接一個）",
+    "opens": "打開",
+    "pancake": "鬆餅",
+    "pencil": "鉛筆",
+    "plan": "計畫",
+    "quiet": "安靜的",
+    "really": "真的",
+    "runs": "跑",
+    "saturday": "星期六",
+    "saw": "看到（see 的過去式）",
+    "says": "說",
+    "secret": "祕密",
+    "smiles": "微笑",
+    "sorry": "抱歉",
+    "stop": "停止；阻止",
+    "strange": "奇怪的",
+    "surprise": "驚喜",
+    "talk": "說話",
+    "tears": "眼淚",
+    "tell": "說；告訴",
+    "tells": "說",
+    "tray": "餐盤",
+    "two": "二",
+    "upset": "難過的；心煩的",
+    "want": "想要",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"secret\" mean?",
+     "options": [
+      "紙條",
+      "驚喜",
+      "計畫",
+      "祕密"
+     ],
+     "answer": 3,
+     "explain": "secret = 祕密。But it's a secret.（可是這是祕密。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "burrow",
+      "tomorrow",
+      "borrow",
+      "arrow"
+     ],
+     "answer": 2,
+     "explain": "borrow 是「借（入）」。Ivy wants to borrow a pencil.",
+     "speak": "borrow"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Tom says, \"Let me ____. The note is about a surprise.\"",
+     "options": [
+      "forget",
+      "explain",
+      "borrow",
+      "follow"
+     ],
+     "answer": 1,
+     "explain": "Let me explain.（讓我解釋一下。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the note on Rosa's desk say?",
+     "options": [
+      "\"Fun Day plan. Don't tell Ivy!\"",
+      "\"Ivy is not our friend.\"",
+      "\"Cooking Club is on Monday.\"",
+      "\"Don't eat the Tuesday noodles!\""
+     ],
+     "answer": 0,
+     "explain": "It says, \"Fun Day plan. Don't tell Ivy!\""
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Ms. Reed's bad news?",
+     "options": [
+      "Fun Day is canceled.",
+      "There is no flour.",
+      "The booth is too small.",
+      "She can't be at Fun Day."
+     ],
+     "answer": 3,
+     "explain": "她說 my family needs me this weekend. I can't be there!（她不能去園遊會。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Ivy upset?",
+     "options": [
+      "She doesn't like pancakes.",
+      "She is lost again.",
+      "She thinks her friends don't want her.",
+      "She can't find a pencil."
+     ],
+     "answer": 2,
+     "explain": "她看到「不要告訴 Ivy」的紙條，以為朋友們不要她。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Rosa and Tom are angry with Ivy.",
+      "A note makes Ivy sad, but it is really about a surprise.",
+      "Ivy borrows a pencil from Tom.",
+      "Ms. Reed tells a secret."
+     ],
+     "answer": 1,
+     "explain": "Ivy 誤會了紙條，後來 Tom 解釋那其實是要給她的驚喜，大家和好。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Fun Day",
+   "zhTitle": "園遊會",
+   "words": [
+    {
+     "en": "sign",
+     "pos": "n.",
+     "ipa": "/saɪn/",
+     "zh": "招牌；告示牌",
+     "exEn": "The sign says \"No Dogs.\"",
+     "exZh": "告示牌上寫著「禁止帶狗」。"
+    },
+    {
+     "en": "line",
+     "pos": "n.",
+     "ipa": "/laɪn/",
+     "zh": "（排隊的）隊伍",
+     "exEn": "There is a long line at the store.",
+     "exZh": "店門口排了一條長長的隊伍。"
+    },
+    {
+     "en": "sell",
+     "pos": "v.",
+     "ipa": "/sɛl/",
+     "zh": "賣",
+     "exEn": "They sell fruit at the market.",
+     "exZh": "他們在市場賣水果。",
+     "forms": "sold, sells"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；感到光榮的",
+     "exEn": "Mom is proud of my good grades.",
+     "exZh": "媽媽以我的好成績為榮。"
+    },
+    {
+     "en": "follow",
+     "pos": "v.",
+     "ipa": "/ˈfɑloʊ/",
+     "zh": "跟隨；跟著",
+     "exEn": "Follow me to the gym.",
+     "exZh": "跟我去體育館。"
+    },
+    {
+     "en": "confused",
+     "pos": "adj.",
+     "ipa": "/kənˈfjuzd/",
+     "zh": "困惑的",
+     "exEn": "I am confused by this math problem.",
+     "exZh": "這題數學讓我很困惑。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Soon there is a long line.",
+     "zh": "很快地，就排了一條長長的隊伍。",
+     "breakdown": [
+      [
+       "soon",
+       "很快地"
+      ],
+      [
+       "there is",
+       "有"
+      ],
+      [
+       "a long line",
+       "一條長長的隊伍"
+      ]
+     ]
+    },
+    {
+     "en": "By two o'clock, they sell every pancake.",
+     "zh": "到了兩點，他們把鬆餅全部賣光了。",
+     "breakdown": [
+      [
+       "by two o'clock",
+       "到兩點以前"
+      ],
+      [
+       "sell every pancake",
+       "賣掉每一片鬆餅"
+      ]
+     ]
+    },
+    {
+     "en": "Now this school feels like home.",
+     "zh": "現在，這所學校感覺就像家一樣了。",
+     "breakdown": [
+      [
+       "now",
+       "現在"
+      ],
+      [
+       "feels like home",
+       "感覺像家一樣"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Saturday is bright and sunny. There are booths for games, music, and food. The Cooking Club booth is near the gate. Ivy puts on Ms. Reed's yellow apron. \"I can do this,\" she says.",
+     "zh": "星期六陽光燦爛。學校裡有玩遊戲的、表演音樂的，還有賣吃的攤位。料理社的攤位在校門附近。Ivy 穿上 Reed 老師的黃色圍裙。「我做得到，」她說。"
+    },
+    {
+     "en": "Then Rosa and Tom come with a big roll of paper. \"Here is the surprise!\" Tom says. Rosa opens it. It is a sign. It says, \"Grandma's Banana Pancakes.\" Rosa's drawing shows Ivy and her grandma with a big pan. In the corner, there is a little cat in a chef hat. Ivy covers her mouth. \"You made this for me?\" \"You are our friend,\" Rosa says. \"And your grandma's recipe is the best.\"",
+     "zh": "接著 Rosa 和 Tom 帶著一大捲紙過來。「這就是驚喜！」Tom 說。Rosa 把它攤開，是一張招牌，上面寫著「奶奶的香蕉鬆餅」。Rosa 畫了 Ivy 和她奶奶拿著一個大平底鍋。角落還有一隻戴著廚師帽的小貓。Ivy 摀住嘴巴。「這是你們為我做的？」「你是我們的朋友啊，」Rosa 說，「而且你奶奶的食譜是最棒的。」"
+    },
+    {
+     "en": "They hang up the sign. Soon there is a long line. Ivy makes the pancakes. Rosa takes the money. Tom talks to the people in line. \"Why are pancakes good at baseball?\" he asks a little boy. \"They have the best batter!\" The boy laughs. By two o'clock, they sell every pancake. That night, Ivy calls her grandma. \"I am so proud of you,\" Grandma says.",
+     "zh": "他們把招牌掛起來。很快地，攤位前就排了一條長長的隊伍。Ivy 負責煎鬆餅，Rosa 負責收錢，Tom 負責跟排隊的人聊天。「為什麼鬆餅很會打棒球？」他問一個小男孩，「因為它們有最棒的 batter！」（batter 是「麵糊」，也是「打擊手」。）小男孩笑了。到了兩點，他們把鬆餅全部賣光了。那天晚上，Ivy 打電話給奶奶。「我真為你感到驕傲，」奶奶說。"
+    },
+    {
+     "en": "On Monday, Ivy sees a boy at the gate. He holds a paper. He looks very nervous. Ivy walks over. \"Are you looking for a room?\" she asks. \"Room 7B,\" he says quietly. Ivy smiles. \"Follow me. I'm in 7B too.\" They walk past Group Four's map on the wall. \"Oh, and don't eat the Tuesday noodles,\" Ivy says. The boy looks confused. Ivy laughs. Now this school feels like home.",
+     "zh": "星期一，Ivy 在校門口看到一個男生。他拿著一張紙，看起來非常緊張。Ivy 走了過去。「你在找教室嗎？」她問。「7B 教室，」他小聲地說。Ivy 笑了。「跟我來，我也是 7B 的。」他們走過牆上第四組做的那張地圖。「喔對了，千萬別吃星期二的麵，」Ivy 說。那個男生一臉困惑。Ivy 笑了。現在，這所學校感覺就像家一樣了。"
+    }
+   ],
+   "gloss": {
+    "apron": "圍裙",
+    "asks": "問",
+    "b": "B（代號）",
+    "banana": "香蕉",
+    "baseball": "棒球",
+    "batter": "麵糊；（棒球的）打擊手",
+    "best": "最好的",
+    "big": "大的",
+    "booth": "攤位",
+    "booths": "攤位（複數）",
+    "boy": "男孩",
+    "bright": "晴朗的；明亮的",
+    "calls": "打電話給",
+    "cat": "貓",
+    "chef": "廚師",
+    "club": "社團",
+    "come": "來",
+    "confused": "困惑的",
+    "cooking": "烹飪",
+    "corner": "角落",
+    "covers": "摀住；蓋住",
+    "drawing": "圖畫",
+    "eat": "吃",
+    "every": "每一個",
+    "feels": "覺得",
+    "follow": "跟隨；跟著",
+    "food": "食物",
+    "four": "四",
+    "friend": "朋友",
+    "games": "遊戲",
+    "gate": "大門；校門",
+    "good": "擅長的（good at）；好的",
+    "grandma": "奶奶；外婆",
+    "group": "小組",
+    "hang": "掛",
+    "hat": "帽子",
+    "have": "有",
+    "here": "這裡",
+    "holds": "拿著",
+    "home": "家",
+    "laughs": "笑",
+    "like": "喜歡；像",
+    "line": "（排隊的）隊伍",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looking": "看",
+    "looks": "看；看起來",
+    "made": "做（make 的過去式）",
+    "makes": "做",
+    "map": "地圖",
+    "monday": "星期一",
+    "money": "錢",
+    "mouth": "嘴巴",
+    "ms": "女士（稱呼）",
+    "music": "音樂",
+    "near": "近的",
+    "nervous": "緊張的",
+    "night": "晚上",
+    "noodles": "麵（複數）",
+    "now": "現在",
+    "o'clock": "…點鐘",
+    "oh": "噢",
+    "opens": "打開",
+    "pan": "平底鍋",
+    "pancake": "鬆餅",
+    "pancakes": "鬆餅（複數）",
+    "paper": "紙",
+    "past": "經過",
+    "people": "人們",
+    "proud": "驕傲的；感到光榮的",
+    "puts": "穿上（put on）；放",
+    "quietly": "小聲地",
+    "recipe": "食譜",
+    "roll": "一捲",
+    "room": "房間",
+    "saturday": "星期六",
+    "says": "說",
+    "school": "學校",
+    "sees": "看到",
+    "sell": "賣",
+    "shows": "畫著；顯示",
+    "sign": "招牌",
+    "smiles": "微笑",
+    "soon": "很快",
+    "sunny": "晴朗的",
+    "surprise": "驚喜；意外",
+    "takes": "收（錢）；拿",
+    "talks": "說話；談論",
+    "tuesday": "星期二",
+    "two": "二",
+    "walk": "走路",
+    "walks": "走",
+    "wall": "牆",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"proud\" mean?",
+     "options": [
+      "害羞的",
+      "緊張的",
+      "驕傲的；感到光榮的",
+      "困惑的"
+     ],
+     "answer": 2,
+     "explain": "proud = 驕傲的、感到光榮的。I am so proud of you.（我真為你感到驕傲。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pillow",
+      "follow",
+      "fellow",
+      "hollow"
+     ],
+     "answer": 1,
+     "explain": "follow 是「跟隨」。Follow me.（跟我來。）",
+     "speak": "follow"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Ivy makes the pancakes. Rosa takes the ____.",
+     "options": [
+      "money",
+      "map",
+      "sign",
+      "tray"
+     ],
+     "answer": 0,
+     "explain": "Rosa takes the money.（Rosa 負責收錢。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the surprise?",
+     "options": [
+      "A new yellow apron",
+      "A cake from Ms. Reed",
+      "A phone call from Grandma",
+      "A sign with Rosa's drawing of Ivy and her grandma"
+     ],
+     "answer": 3,
+     "explain": "驚喜是一張招牌，上面寫著 Grandma's Banana Pancakes，還有 Rosa 畫的 Ivy 和奶奶。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Tom do at the booth?",
+     "options": [
+      "He takes the money.",
+      "He draws the sign.",
+      "He talks to the people in line.",
+      "He makes the pancakes."
+     ],
+     "answer": 2,
+     "explain": "Tom talks to the people in line. 還跟小男孩講了一個鬆餅笑話。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ivy help the new boy on Monday?",
+     "options": [
+      "She wants to sell him pancakes.",
+      "She remembers her own nervous first day.",
+      "Mr. Hill tells her to help.",
+      "The boy is her brother."
+     ],
+     "answer": 1,
+     "explain": "那個男生跟 Ivy 第一天一樣拿著紙、很緊張，她懂那種感覺，所以主動幫他。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Fun Day goes well, and Ivy feels at home at her new school.",
+      "Ivy gets lost on Fun Day.",
+      "Tom sells his jokes.",
+      "Ivy moves to another new city."
+     ],
+     "answer": 0,
+     "explain": "園遊會很成功，Ivy 也開始幫助新同學，新學校終於像家了。"
+    }
+   ]
+  }
+ ]
+}

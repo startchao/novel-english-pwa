@@ -1,0 +1,2133 @@
+{
+ "id": "tablet-deal",
+ "level": 2,
+ "title": "The Tablet Deal",
+ "titleZh": "平板協議",
+ "author": "原創故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 260–290 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#2a9d8f",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "十三歲的 Sam 超愛平板策略遊戲《天空塔》，數學卻考了 58 分，爸媽要沒收平板。他提出一份「平板協議」——可是要遵守，比打倒暴風龍還難。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Red Number",
+   "zhTitle": "紅色的數字",
+   "words": [
+    {
+     "en": "tower",
+     "pos": "n.",
+     "ipa": "/ˈtaʊɚ/",
+     "zh": "塔",
+     "exEn": "The old tower is very tall.",
+     "exZh": "那座古老的塔非常高。"
+    },
+    {
+     "en": "defend",
+     "pos": "v.",
+     "ipa": "/dɪˈfɛnd/",
+     "zh": "保衛；防守",
+     "exEn": "Our players defended the goal well.",
+     "exZh": "我們的球員把球門守得很好。"
+    },
+    {
+     "en": "score",
+     "pos": "n.",
+     "ipa": "/skɔr/",
+     "zh": "分數",
+     "exEn": "What was your score on the English test?",
+     "exZh": "你英文考試考幾分？"
+    },
+    {
+     "en": "grade",
+     "pos": "n.",
+     "ipa": "/ɡreɪd/",
+     "zh": "成績；分數",
+     "exEn": "She got good grades this year.",
+     "exZh": "她今年的成績很好。"
+    },
+    {
+     "en": "take away",
+     "pos": "phr.",
+     "ipa": "/teɪk əˈweɪ/",
+     "zh": "拿走；沒收",
+     "exEn": "The teacher took away my phone in class.",
+     "exZh": "老師在課堂上沒收了我的手機。"
+    },
+    {
+     "en": "destroy",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪ/",
+     "zh": "摧毀；毀掉",
+     "exEn": "The storm destroyed many trees.",
+     "exZh": "暴風雨毀掉了很多樹。"
+    },
+    {
+     "en": "strategy",
+     "pos": "n.",
+     "ipa": "/ˈstrætədʒi/",
+     "zh": "策略",
+     "exEn": "We need a new strategy to win.",
+     "exZh": "我們需要新的策略才能贏。"
+    },
+    {
+     "en": "deal",
+     "pos": "n.",
+     "ipa": "/dil/",
+     "zh": "協議；約定",
+     "exEn": "Let's make a deal: you cook, and I wash the dishes.",
+     "exZh": "我們來約定：你煮飯，我洗碗。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "His grades were falling, and he knew why.",
+     "zh": "他的成績一直往下掉，而他知道為什麼。",
+     "breakdown": [
+      [
+       "His grades were falling",
+       "他的成績一直在下滑"
+      ],
+      [
+       "and he knew why",
+       "而他知道原因"
+      ]
+     ]
+    },
+    {
+     "en": "He needed a strategy, and he needed it fast.",
+     "zh": "他需要一個策略，而且要快。",
+     "breakdown": [
+      [
+       "He needed a strategy",
+       "他需要一個策略"
+      ],
+      [
+       "and he needed it fast",
+       "而且要很快想出來"
+      ]
+     ]
+    },
+    {
+     "en": "If it's a good deal, we'll listen.",
+     "zh": "如果是個好協議，我們就聽聽看。",
+     "breakdown": [
+      [
+       "If it's a good deal",
+       "如果是個好協議"
+      ],
+      [
+       "we'll listen",
+       "我們就會聽"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Sam Chen was thirteen, and he had one favorite thing in the world: a tablet game called Sky Towers. In the game, every player had a small island in the sky. You built towers on your island, and you used them to defend it from storm dragons. Sam was good at it. He was in the top five hundred players in Taiwan, and he checked that number every morning.",
+     "zh": "陳 Sam 十三歲，全世界他最喜歡的東西只有一個：一款叫做《天空塔》（Sky Towers）的平板遊戲。在遊戲裡，每個玩家在天上都有一座小島。你要在島上蓋塔，再用這些塔保衛小島，擋住暴風龍。Sam 很會玩。他是台灣前五百名的玩家，每天早上都會去看一下那個排名。"
+    },
+    {
+     "en": "But there was another number in Sam's life. On Monday, Ms. Wu gave back the math tests. Sam turned his paper over. At the top, in red, was a 58. His last score was 72, and the one before that was 85. His grades were falling, and he knew why. He played Sky Towers every night, sometimes until eleven.",
+     "zh": "可是 Sam 的生活裡還有另一個數字。星期一，吳老師發回數學考卷。Sam 把考卷翻過來，最上面用紅筆寫著：58。他上一次考 72 分，再上一次是 85 分。他的成績一直往下掉，而他知道為什麼。他每天晚上都在玩《天空塔》，有時候玩到十一點。"
+    },
+    {
+     "en": "That evening, Mom found the test in his bag. She did not shout. She just put it on the dinner table next to his tablet. Dad looked at the test, and then at the tablet. \"I think we should take away the tablet,\" he said. \"Just until your grades come back up.\"",
+     "zh": "那天傍晚，媽媽在他的書包裡發現了那張考卷。她沒有大吼大叫，只是把考卷放在餐桌上，就擺在他的平板旁邊。爸爸看看考卷，又看看平板。「我想我們應該把平板收走，」他說，「等你的成績回升再說。」"
+    },
+    {
+     "en": "Sam's stomach dropped. Without the tablet, he could not play. Nobody would defend his island, and the storm dragons would destroy it in two days. All his hard work would be gone. He needed a strategy, and he needed it fast.",
+     "zh": "Sam 的心一沉。沒有平板，他就不能玩了。沒有人保衛他的島，暴風龍兩天之內就會把它毀掉。他所有的努力都會化為烏有。他需要一個策略，而且要快。"
+    },
+    {
+     "en": "\"Wait,\" Sam said. \"What if we make a deal? I do my homework first. I play only at a set time. And I study more for math.\" Mom and Dad looked at each other. Dad crossed his arms. \"Okay,\" he said. \"Write it down. If it's a good deal, we'll listen. You have until tomorrow night.\"",
+     "zh": "「等一下，」Sam 說，「我們來訂個協議怎麼樣？我先寫功課。我只在固定的時間玩。還有，我會多讀一點數學。」爸媽互看了一眼。爸爸雙手抱在胸前。「好，」他說，「寫下來。如果是個好協議，我們就聽聽看。你可以想到明天晚上。」"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "another": "另一個",
+    "arms": "手臂（複數）",
+    "away": "離開；（take away 拿走）",
+    "back": "回來；回去",
+    "bag": "書包；袋子",
+    "before": "在…之前",
+    "built": "蓋；建造（build 的過去式）",
+    "called": "叫做；名為",
+    "checked": "查看（過去式）",
+    "come": "來",
+    "crossed": "交叉（過去式）；arms crossed 雙手抱胸",
+    "dad": "爸爸",
+    "days": "天（複數）",
+    "deal": "協議；約定",
+    "defend": "保衛；防守",
+    "destroy": "毀掉；摧毀",
+    "dinner": "晚餐",
+    "down": "向下",
+    "dragons": "龍（複數）",
+    "dropped": "掉下；（心）一沉（過去式）",
+    "each": "每一個",
+    "eleven": "十一",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "falling": "下降；往下掉",
+    "fast": "快的；很快地",
+    "favorite": "最喜歡的",
+    "first": "第一",
+    "five": "五",
+    "found": "找到（過去式）",
+    "game": "遊戲；一盤棋",
+    "gave": "給（過去式）",
+    "gone": "不見了；沒了",
+    "good": "好的",
+    "grades": "成績（複數）",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "homework": "功課",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "island": "島",
+    "knew": "知道；會（know 的過去式）",
+    "last": "最後的",
+    "life": "生活",
+    "listen": "聽",
+    "looked": "看了",
+    "make": "做；製作",
+    "math": "數學",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "ms": "女士（稱呼）",
+    "needed": "需要",
+    "next": "下一個；（next to 在…旁邊）",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "number": "數字；名次",
+    "okay": "好的",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "paper": "紙；考卷",
+    "play": "玩；下（棋）",
+    "played": "玩；下（棋）（過去式）",
+    "player": "玩家；棋手",
+    "players": "玩家（複數）",
+    "put": "放",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "score": "分數",
+    "set": "固定的；設定好的",
+    "should": "應該",
+    "shout": "大吼；大叫",
+    "sky": "天空",
+    "small": "小的",
+    "sometimes": "有時候",
+    "stomach": "胃",
+    "storm": "暴風；暴風雨",
+    "strategy": "策略",
+    "study": "讀書；學習",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "taiwan": "台灣",
+    "take": "拿；（take away 拿走）",
+    "test": "考試；測試",
+    "tests": "考試；考卷（複數）",
+    "thing": "事情；東西",
+    "think": "想；思考",
+    "thirteen": "十三",
+    "time": "時間；次",
+    "tomorrow": "明天",
+    "top": "上面；最前面（top five hundred 前五百名）",
+    "towers": "塔（複數）",
+    "turned": "轉；變成",
+    "two": "二",
+    "until": "直到",
+    "used": "使用",
+    "wait": "等",
+    "we'll": "我們會（we will）",
+    "without": "沒有；不帶",
+    "work": "努力；工作",
+    "world": "世界",
+    "write": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"defend\" mean?",
+     "options": [
+      "攻擊",
+      "保衛；防守",
+      "建造",
+      "摧毀"
+     ],
+     "answer": 1,
+     "explain": "defend = 保衛、防守。Sam 用塔來保衛小島。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "stranger",
+      "straight",
+      "strategy",
+      "storage"
+     ],
+     "answer": 2,
+     "explain": "strategy 是「策略」。",
+     "speak": "strategy"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Dad said, \"I think we should ____ the tablet.\"",
+     "options": [
+      "give back",
+      "turn over",
+      "write down",
+      "take away"
+     ],
+     "answer": 3,
+     "explain": "take away the tablet = 把平板收走、沒收。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Sam's score on the math test?",
+     "options": [
+      "58",
+      "72",
+      "85",
+      "500"
+     ],
+     "answer": 0,
+     "explain": "考卷最上面用紅筆寫著 58。72 和 85 是他前兩次的分數。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who found the test in Sam's bag?",
+     "options": [
+      "Dad",
+      "Mom",
+      "Ms. Wu",
+      "Sam's friend"
+     ],
+     "answer": 1,
+     "explain": "That evening, Mom found the test in his bag."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why were Sam's grades falling?",
+     "options": [
+      "Ms. Wu gave very hard tests.",
+      "He was sick for a week.",
+      "He played Sky Towers late almost every night.",
+      "He lost his math book."
+     ],
+     "answer": 2,
+     "explain": "他每天晚上都玩《天空塔》，有時玩到十一點，所以成績下滑。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sam becomes the best player in Taiwan.",
+      "Mom buys Sam a new tablet.",
+      "Sam teaches Dad to play Sky Towers.",
+      "Sam's grades fall, and he wants to make a deal to keep his tablet."
+     ],
+     "answer": 3,
+     "explain": "成績退步、爸媽要收平板，Sam 提議訂一份協議。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Deal on Paper",
+   "zhTitle": "白紙黑字的協議",
+   "words": [
+    {
+     "en": "fair",
+     "pos": "adj.",
+     "ipa": "/fɛr/",
+     "zh": "公平的",
+     "exEn": "It's not fair! He got two cookies.",
+     "exZh": "不公平！他拿了兩塊餅乾。"
+    },
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/rul/",
+     "zh": "規則",
+     "exEn": "Our class has three simple rules.",
+     "exZh": "我們班有三條簡單的規則。"
+    },
+    {
+     "en": "break",
+     "pos": "v.",
+     "ipa": "/breɪk/",
+     "zh": "違反（規則）；打破",
+     "exEn": "Don't break the rules in the library.",
+     "exZh": "在圖書館不要違反規定。"
+    },
+    {
+     "en": "battle",
+     "pos": "n.",
+     "ipa": "/ˈbætl/",
+     "zh": "戰鬥；（遊戲的）一場對戰",
+     "exEn": "The battle lasted for ten minutes.",
+     "exZh": "那場戰鬥打了十分鐘。"
+    },
+    {
+     "en": "enough",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/",
+     "zh": "足夠的",
+     "exEn": "Do we have enough chairs for everyone?",
+     "exZh": "我們的椅子夠大家坐嗎？"
+    },
+    {
+     "en": "agree",
+     "pos": "v.",
+     "ipa": "/əˈɡri/",
+     "zh": "同意",
+     "exEn": "I agree with you.",
+     "exZh": "我同意你的看法。"
+    },
+    {
+     "en": "sign",
+     "pos": "v.",
+     "ipa": "/saɪn/",
+     "zh": "簽名；簽署",
+     "exEn": "Please sign your name here.",
+     "exZh": "請在這裡簽名。"
+    },
+    {
+     "en": "reward",
+     "pos": "n.",
+     "ipa": "/rɪˈwɔrd/",
+     "zh": "獎勵",
+     "exEn": "The reward for winning is a gold coin.",
+     "exZh": "贏的獎勵是一枚金幣。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Every rule had to be fair to him and fair to his parents.",
+     "zh": "每一條規則都要對他公平，也要對爸媽公平。",
+     "breakdown": [
+      [
+       "Every rule had to be fair",
+       "每條規則都必須公平"
+      ],
+      [
+       "to him and fair to his parents",
+       "對他公平，也對他爸媽公平"
+      ]
+     ]
+    },
+    {
+     "en": "If Sam breaks a rule, there is no tablet for three days.",
+     "zh": "如果 Sam 違反規則，就三天不能用平板。",
+     "breakdown": [
+      [
+       "If Sam breaks a rule",
+       "如果 Sam 違反規則"
+      ],
+      [
+       "there is no tablet for three days",
+       "就三天沒有平板"
+      ]
+     ]
+    },
+    {
+     "en": "At 8:15 the timer rang, and he stopped, even in the middle of a battle.",
+     "zh": "8:15 計時器一響，他就停下來，就算正打到一半也一樣。",
+     "breakdown": [
+      [
+       "the timer rang",
+       "計時器響了"
+      ],
+      [
+       "and he stopped",
+       "他就停下來"
+      ],
+      [
+       "even in the middle of a battle",
+       "就算對戰打到一半"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Sam worked on the deal for two hours. It was harder than building a tower. Every rule had to be fair to him and fair to his parents. At last, he wrote it neatly on a clean sheet of paper and gave it to them after dinner. At the top, in big letters, it said: THE TABLET DEAL.",
+     "zh": "Sam 花了兩個小時寫這份協議。這比蓋一座塔還難。每一條規則都要對他公平，也要對爸媽公平。最後，他把協議工工整整地寫在一張乾淨的紙上，吃完晚餐後交給爸媽。紙的最上面用大字寫著：平板協議。"
+    },
+    {
+     "en": "Rule 1: Homework comes first. No homework, no game. Rule 2: On school days, Sam plays from 7:30 to 8:15 in the evening. Rule 3: On weekends, Sam can play two hours a day. Rule 4: At 9:00, the tablet sleeps in the living room. Rule 5: If Sam breaks a rule, there is no tablet for three days.",
+     "zh": "規則 1：功課第一。沒寫功課，就沒有遊戲。規則 2：上學的日子，Sam 晚上 7:30 到 8:15 玩。規則 3：週末，Sam 每天可以玩兩個小時。規則 4：9:00 一到，平板就到客廳「睡覺」。規則 5：如果 Sam 違反規則，就三天不能用平板。"
+    },
+    {
+     "en": "Dad read it twice. \"Why forty-five minutes?\" he asked. \"Because one battle in Sky Towers takes about fifteen minutes,\" Sam said. \"Three battles. That's enough.\" Mom smiled a little. \"And you agree to Rule 5?\" \"I agree,\" Sam said. Then all three of them signed the paper, and Mom put it on the fridge with a magnet.",
+     "zh": "爸爸讀了兩遍。「為什麼是四十五分鐘？」他問。「因為《天空塔》打一場大概要十五分鐘，」Sam 說，「三場，這樣就夠了。」媽媽微微一笑。「那你同意第 5 條嗎？」「我同意，」Sam 說。接著他們三個人都在紙上簽了名，媽媽用磁鐵把它貼在冰箱上。"
+    },
+    {
+     "en": "The first week went well. Sam did his homework at his desk, and at 7:30 he played. At 8:15 the timer rang, and he stopped, even in the middle of a battle. It hurt, but he did it. Grandpa, who lived with them, sometimes sat next to him and watched. \"So many little houses in the sky,\" Grandpa said. \"They're towers, Grandpa,\" Sam said with a laugh.",
+     "zh": "第一個星期很順利。Sam 在書桌前寫功課，7:30 一到就開始玩。8:15 計時器一響，他就停下來，就算正打到一半也一樣。很痛苦，但他做到了。跟他們住在一起的爺爺，有時候會坐在他旁邊看。「天上好多小房子喔，」爺爺說。「那是塔啦，爺爺，」Sam 笑著說。"
+    },
+    {
+     "en": "Then, on Thursday night, a message from his friend Jake popped up on the tablet. \"Did you hear? Dragon Night is tomorrow! Double rewards! But it starts at ten.\" Sam looked at the clock. Then he looked at the paper on the fridge.",
+     "zh": "接著，星期四晚上，他的朋友 Jake 傳來一則訊息，跳出在平板上。「你聽說了嗎？龍之夜就是明天！獎勵雙倍！可是十點才開始。」Sam 看了看時鐘，又看了看冰箱上的那張紙。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "agree": "同意",
+    "all": "全部",
+    "asked": "問；請求",
+    "battle": "對戰；戰鬥",
+    "battles": "對戰（複數）",
+    "because": "因為",
+    "big": "大的",
+    "breaks": "違反；打破",
+    "building": "蓋；建造",
+    "clean": "乾淨的",
+    "clock": "時鐘",
+    "comes": "來；排在（comes first 排第一）",
+    "dad": "爸爸",
+    "day": "天",
+    "days": "天（複數）",
+    "deal": "協議；約定",
+    "desk": "書桌",
+    "dinner": "晚餐",
+    "double": "雙倍的",
+    "dragon": "龍",
+    "enough": "足夠的",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "fair": "公平的",
+    "fifteen": "十五",
+    "first": "第一",
+    "five": "五",
+    "forty": "四十",
+    "fridge": "冰箱",
+    "friend": "朋友",
+    "game": "遊戲；一盤棋",
+    "gave": "給（過去式）",
+    "grandpa": "爺爺",
+    "harder": "更難的",
+    "hear": "聽說；聽到",
+    "homework": "功課",
+    "hours": "小時（複數）",
+    "houses": "房子（複數）",
+    "hurt": "痛；讓人難受",
+    "if": "如果（what if 萬一）",
+    "last": "最後的",
+    "laugh": "笑",
+    "letters": "字母；字",
+    "little": "一點；小的",
+    "lived": "住",
+    "living": "生活的（living room 客廳）",
+    "looked": "看了",
+    "magnet": "磁鐵",
+    "many": "很多",
+    "message": "訊息",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "neatly": "工整地；整齊地",
+    "next": "下一個；（next to 在…旁邊）",
+    "night": "晚上",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "parents": "父母",
+    "play": "玩；下（棋）",
+    "played": "玩；下（棋）（過去式）",
+    "plays": "玩",
+    "popped": "跳出（pop up 突然出現）",
+    "put": "放",
+    "rang": "響（過去式）",
+    "read": "讀",
+    "rewards": "獎勵",
+    "room": "房間",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "school": "學校",
+    "sheet": "一張（紙）",
+    "signed": "簽名（過去式）",
+    "sky": "天空",
+    "sleeps": "睡覺",
+    "smiled": "微笑",
+    "sometimes": "有時候",
+    "starts": "開始",
+    "stopped": "停止了",
+    "tablet": "平板電腦",
+    "takes": "花（時間）",
+    "ten": "十",
+    "three": "三",
+    "thursday": "星期四",
+    "timer": "計時器",
+    "tomorrow": "明天",
+    "top": "上面；最前面（top five hundred 前五百名）",
+    "tower": "塔",
+    "towers": "塔（複數）",
+    "twice": "兩次",
+    "two": "二",
+    "watched": "看著",
+    "week": "星期",
+    "weekends": "週末（複數）",
+    "well": "好地；順利",
+    "went": "去；進行（go 的過去式）",
+    "worked": "做；奏效（過去式）",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"fair\" mean?",
+     "options": [
+      "困難的",
+      "乾淨的",
+      "公平的",
+      "有趣的"
+     ],
+     "answer": 2,
+     "explain": "fair = 公平的。每條規則要對 Sam 和爸媽都公平。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "regard",
+      "record",
+      "return",
+      "reward"
+     ],
+     "answer": 3,
+     "explain": "reward 是「獎勵」。",
+     "speak": "reward"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mom asked, \"And you ____ to Rule 5?\"",
+     "options": [
+      "agree",
+      "break",
+      "sign",
+      "play"
+     ],
+     "answer": 0,
+     "explain": "agree to = 同意（某件事）。Sam 回答 I agree。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long can Sam play on a school day?",
+     "options": [
+      "2 hours",
+      "45 minutes",
+      "15 minutes",
+      "3 hours"
+     ],
+     "answer": 1,
+     "explain": "7:30 到 8:15 是四十五分鐘；兩小時是週末。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does the tablet go at 9:00?",
+     "options": [
+      "Sam's bed",
+      "Grandpa's room",
+      "The living room",
+      "Sam's school bag"
+     ],
+     "answer": 2,
+     "explain": "Rule 4: At 9:00, the tablet sleeps in the living room."
+    },
+    {
+     "type": "guess",
+     "prompt": "Grandpa said, \"So many little houses in the sky.\" What were the \"little houses\" really?",
+     "options": [
+      "Real houses near Sam's home",
+      "Pictures in a book",
+      "Clouds outside the window",
+      "The towers in Sam's game"
+     ],
+     "answer": 3,
+     "explain": "爺爺不懂遊戲，把 Sam 的塔看成小房子，所以 Sam 說 They're towers。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Sam look at the paper on the fridge at the end?",
+     "options": [
+      "Dragon Night starts after his tablet time ends.",
+      "He wanted to sign it again.",
+      "Mom asked him to read it out loud.",
+      "Jake wanted a copy of it."
+     ],
+     "answer": 0,
+     "explain": "龍之夜十點才開始，但規則 4 說九點平板就要放客廳。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sam breaks Rule 5 on the first day.",
+      "Sam's family signs the deal, and soon he faces a hard choice.",
+      "Grandpa learns to play Sky Towers.",
+      "Jake and Sam make their own deal."
+     ],
+     "answer": 1,
+     "explain": "大家簽了協議，第一週很順利，但龍之夜讓 Sam 很掙扎。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Dragon Night",
+   "zhTitle": "龍之夜",
+   "words": [
+    {
+     "en": "quietly",
+     "pos": "adv.",
+     "ipa": "/ˈkwaɪətli/",
+     "zh": "安靜地；悄悄地",
+     "exEn": "The cat walked quietly into the room.",
+     "exZh": "貓悄悄地走進房間。"
+    },
+    {
+     "en": "hallway",
+     "pos": "n.",
+     "ipa": "/ˈhɔlweɪ/",
+     "zh": "走廊",
+     "exEn": "My room is at the end of the hallway.",
+     "exZh": "我的房間在走廊盡頭。"
+    },
+    {
+     "en": "blanket",
+     "pos": "n.",
+     "ipa": "/ˈblæŋkɪt/",
+     "zh": "毯子；被子",
+     "exEn": "It's cold. Do you want a blanket?",
+     "exZh": "好冷，你要不要一條毯子？"
+    },
+    {
+     "en": "bright",
+     "pos": "adj.",
+     "ipa": "/braɪt/",
+     "zh": "明亮的；亮的",
+     "exEn": "The sun is very bright today.",
+     "exZh": "今天的太陽很亮。"
+    },
+    {
+     "en": "disappointed",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+     "zh": "失望的",
+     "exEn": "I was disappointed when the trip was canceled.",
+     "exZh": "旅行取消的時候我很失望。"
+    },
+    {
+     "en": "trust",
+     "pos": "v.",
+     "ipa": "/trʌst/",
+     "zh": "信任；相信",
+     "exEn": "You can trust me.",
+     "exZh": "你可以相信我。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "Everyone makes mistakes.",
+     "exZh": "每個人都會犯錯。"
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ipa": "/ˈɑnɪst/",
+     "zh": "誠實的",
+     "exEn": "Thank you for being honest with me.",
+     "exZh": "謝謝你對我說實話。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "At ten, when the house was dark, he walked quietly down the hallway.",
+     "zh": "十點，屋子裡一片漆黑的時候，他悄悄地沿著走廊走過去。",
+     "breakdown": [
+      [
+       "At ten",
+       "十點的時候"
+      ],
+      [
+       "when the house was dark",
+       "當屋子裡一片漆黑"
+      ],
+      [
+       "he walked quietly down the hallway",
+       "他悄悄地沿著走廊走"
+      ]
+     ]
+    },
+    {
+     "en": "I'm disappointed about the deal.",
+     "zh": "我是對這份協議感到失望。",
+     "breakdown": [
+      [
+       "I'm disappointed",
+       "我很失望"
+      ],
+      [
+       "about the deal",
+       "對這份協議"
+      ]
+     ]
+    },
+    {
+     "en": "But the worst part was not losing the tablet.",
+     "zh": "但最難受的不是失去平板。",
+     "breakdown": [
+      [
+       "the worst part",
+       "最糟的部分"
+      ],
+      [
+       "was not losing the tablet",
+       "不是失去平板"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Friday, Sam could not stop thinking about Dragon Night. Double rewards meant he could build a new tower in one night, not in two weeks. \"It's just one night,\" he told himself. \"Nobody will know.\"",
+     "zh": "星期五，Sam 滿腦子都是龍之夜。獎勵雙倍，代表他一個晚上就能蓋好一座新塔，不用等兩個星期。「就一個晚上而已，」他對自己說，「不會有人知道的。」"
+    },
+    {
+     "en": "At nine, he put the tablet in the living room like always. He said good night to everyone and went to bed. But he did not sleep. At ten, when the house was dark, he walked quietly down the hallway. The floor made a small sound, and he stopped. Nothing happened. He took the tablet and hurried back to his room.",
+     "zh": "九點，他像平常一樣把平板放到客廳。他跟大家道晚安，然後上床。可是他沒有睡。十點，屋子裡一片漆黑，他悄悄地沿著走廊走過去。地板發出一點聲音，他停了下來。什麼事都沒發生。他拿起平板，急急忙忙回到房間。"
+    },
+    {
+     "en": "Under his blanket, the screen was very bright. The storm dragons came, and Sam fought them one by one. He got his rewards, and then more rewards. It was the best night of the game. He forgot about the time. He forgot about the deal.",
+     "zh": "在被子底下，螢幕亮得不得了。暴風龍來了，Sam 一隻一隻打倒牠們。他拿到獎勵，接著又拿到更多獎勵。那是這個遊戲最棒的一夜。他忘了時間，也忘了那份協議。"
+    },
+    {
+     "en": "At eleven thirty, his door opened. Dad stood there in the light from the hallway. He did not shout. He just held out his hand, and Sam gave him the tablet. \"I'm not angry about the game,\" Dad said in a low voice. \"I'm disappointed about the deal. We trusted you.\" Then he closed the door.",
+     "zh": "十一點半，他的房門開了。爸爸站在走廊透進來的燈光裡。他沒有大吼，只是伸出手，Sam 就把平板交給他。「我不是因為遊戲生氣，」爸爸低聲說，「我是對這份協議感到失望。我們本來是信任你的。」然後他把門關上。"
+    },
+    {
+     "en": "The next morning was very quiet. Mom took the paper off the fridge and read Rule 5 out loud. No tablet for three days. Sam did not argue. He knew it was his mistake. But the worst part was not losing the tablet. It was Mom's face. She did not look angry. She looked sad. Sam wanted to say something honest, but the words did not come. That afternoon, someone knocked on his door. It was Grandpa, and he had an old wooden box under his arm.",
+     "zh": "隔天早上非常安靜。媽媽把那張紙從冰箱上拿下來，大聲唸出規則 5。三天不能用平板。Sam 沒有爭辯，他知道這是自己的錯。但最難受的不是失去平板，而是媽媽的表情。她看起來不生氣，她看起來很難過。Sam 想說些真心話，可是話就是說不出口。那天下午，有人敲他的房門。是爺爺，他手臂下夾著一個舊舊的木盒子。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "always": "總是；永遠",
+    "angry": "生氣的",
+    "argue": "爭論",
+    "arm": "手臂",
+    "back": "回來；回去",
+    "bed": "床",
+    "best": "最好的",
+    "blanket": "毯子",
+    "box": "盒子",
+    "bright": "明亮的",
+    "build": "建立",
+    "came": "來（過去式）",
+    "closed": "閉上；關上",
+    "come": "來",
+    "dad": "爸爸",
+    "dark": "暗的",
+    "days": "天（複數）",
+    "deal": "協議；約定",
+    "disappointed": "失望的",
+    "door": "門",
+    "double": "雙倍的",
+    "down": "向下",
+    "dragon": "龍",
+    "dragons": "龍（複數）",
+    "eleven": "十一",
+    "everyone": "每個人",
+    "face": "臉；表情；（face down 正面朝下）",
+    "floor": "地板",
+    "forgot": "忘記了（forget 的過去式）",
+    "fought": "打；對抗（fight 的過去式）",
+    "friday": "星期五",
+    "fridge": "冰箱",
+    "game": "遊戲；一盤棋",
+    "gave": "給（過去式）",
+    "good": "好的",
+    "got": "得到；拿到（get 的過去式）",
+    "grandpa": "爺爺",
+    "hallway": "走廊",
+    "hand": "手",
+    "happened": "發生",
+    "held": "握著；（held out 伸出）（hold 的過去式）",
+    "himself": "他自己",
+    "honest": "誠實的",
+    "house": "房子",
+    "hurried": "急忙地走（hurry 的過去式）",
+    "knew": "知道；會（know 的過去式）",
+    "knocked": "敲（門）",
+    "know": "認識；知道",
+    "light": "光；燈光",
+    "like": "喜歡；像",
+    "living": "生活的（living room 客廳）",
+    "look": "看起來",
+    "looked": "看了",
+    "losing": "失去",
+    "loud": "大聲的",
+    "low": "低的；（run low 快用完）",
+    "made": "做（過去式）",
+    "meant": "代表；意思是（mean 的過去式）",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "mom's": "媽媽的",
+    "more": "更多",
+    "morning": "早上",
+    "new": "新的",
+    "next": "下一個；（next to 在…旁邊）",
+    "night": "晚上",
+    "nine": "九",
+    "nobody": "沒有人",
+    "nothing": "沒有東西",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "put": "放",
+    "quiet": "安靜的",
+    "quietly": "悄悄地；安靜地",
+    "read": "讀",
+    "rewards": "獎勵",
+    "room": "房間",
+    "rule": "規則",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "screen": "螢幕；銀幕",
+    "shout": "大吼；大叫",
+    "sleep": "睡覺",
+    "small": "小的",
+    "someone": "某人",
+    "something": "某個東西",
+    "sound": "聲音",
+    "stood": "站（stand 的過去式）",
+    "stop": "停止；阻止",
+    "stopped": "停止了",
+    "storm": "暴風；暴風雨",
+    "tablet": "平板電腦",
+    "ten": "十",
+    "thinking": "想；思考",
+    "thirty": "三十",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿（take 的過去式）；（took out 拿出）",
+    "tower": "塔",
+    "trusted": "信任（trust 的過去式）",
+    "two": "二",
+    "under": "在…下面",
+    "voice": "聲音",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "weeks": "星期（複數）",
+    "went": "去；進行（go 的過去式）",
+    "will": "將會",
+    "wooden": "木頭做的",
+    "words": "話；字",
+    "worst": "最糟的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"honest\" mean?",
+     "options": [
+      "明亮的",
+      "失望的",
+      "安靜的",
+      "誠實的"
+     ],
+     "answer": 3,
+     "explain": "honest = 誠實的。Sam 想說些誠實的真心話。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "blanket",
+      "basket",
+      "planet",
+      "bracket"
+     ],
+     "answer": 0,
+     "explain": "blanket 是「毯子、被子」。",
+     "speak": "blanket"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At ten, he walked ____ down the hallway.",
+     "options": [
+      "brightly",
+      "quietly",
+      "angrily",
+      "loudly"
+     ],
+     "answer": 1,
+     "explain": "他偷偷去拿平板，所以是 quietly（悄悄地）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What time did Dad open Sam's door?",
+     "options": [
+      "At ten",
+      "At nine",
+      "At eleven thirty",
+      "At eight fifteen"
+     ],
+     "answer": 2,
+     "explain": "At eleven thirty, his door opened."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He just held out his hand, and Sam gave him the tablet.\" What does \"held out his hand\" mean here?",
+     "options": [
+      "Waved goodbye",
+      "Hid his hand behind him",
+      "Shook Sam's hand",
+      "Put his hand forward to take something"
+     ],
+     "answer": 3,
+     "explain": "爸爸伸出手要拿平板，Sam 就交給他。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why didn't Sam argue with Mom about Rule 5?",
+     "options": [
+      "He knew he broke the deal.",
+      "He was too sleepy to talk.",
+      "He didn't understand the rule.",
+      "He wanted to go to Jake's house."
+     ],
+     "answer": 0,
+     "explain": "He knew it was his mistake. 他知道是自己違反協議。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sam wins Dragon Night with Jake.",
+      "Sam plays secretly at night, gets caught, and loses his parents' trust.",
+      "Dad gets angry and breaks the tablet.",
+      "Grandpa buys Sam a new game."
+     ],
+     "answer": 1,
+     "explain": "Sam 半夜偷玩被抓到，最難受的是爸媽對他失望。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Grandpa's Board",
+   "zhTitle": "爺爺的棋盤",
+   "words": [
+    {
+     "en": "attack",
+     "pos": "v.",
+     "ipa": "/əˈtæk/",
+     "zh": "攻擊；進攻",
+     "exEn": "Our team attacked hard in the second half.",
+     "exZh": "我們隊在下半場猛烈進攻。"
+    },
+    {
+     "en": "at once",
+     "pos": "phr.",
+     "ipa": "/æt wʌns/",
+     "zh": "同時；一次",
+     "exEn": "Don't try to eat everything at once.",
+     "exZh": "別想一次把東西全吃完。"
+    },
+    {
+     "en": "surround",
+     "pos": "v.",
+     "ipa": "/səˈraʊnd/",
+     "zh": "包圍；圍繞",
+     "exEn": "Tall trees surround the lake.",
+     "exZh": "高高的樹圍繞著湖。"
+    },
+    {
+     "en": "important",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔrtnt/",
+     "zh": "重要的",
+     "exEn": "Sleep is important for your brain.",
+     "exZh": "睡眠對大腦很重要。"
+    },
+    {
+     "en": "priority",
+     "pos": "n.",
+     "ipa": "/praɪˈɔrəti/",
+     "zh": "優先的事；優先順序",
+     "exEn": "Homework is my first priority after school.",
+     "exZh": "放學後，功課是我最優先的事。"
+    },
+    {
+     "en": "announcement",
+     "pos": "n.",
+     "ipa": "/əˈnaʊnsmənt/",
+     "zh": "宣布；公告",
+     "exEn": "The principal made an announcement this morning.",
+     "exZh": "校長今天早上宣布了一件事。"
+    },
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtɝnəmənt/",
+     "zh": "比賽；錦標賽",
+     "exEn": "Our school has a chess tournament every spring.",
+     "exZh": "我們學校每年春天都有西洋棋比賽。"
+    },
+    {
+     "en": "signature",
+     "pos": "n.",
+     "ipa": "/ˈsɪɡnətʃɚ/",
+     "zh": "簽名",
+     "exEn": "I need your signature on this form.",
+     "exZh": "這張表需要你簽名。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But you have only one move each turn.",
+     "zh": "可是你每一輪只能下一步。",
+     "breakdown": [
+      [
+       "you have only one move",
+       "你只有一步棋"
+      ],
+      [
+       "each turn",
+       "每一輪"
+      ]
+     ]
+    },
+    {
+     "en": "You never had enough gold for every tower, so you built the most important ones first.",
+     "zh": "你的金幣永遠不夠蓋每一座塔，所以你要先蓋最重要的那幾座。",
+     "breakdown": [
+      [
+       "You never had enough gold",
+       "你的金幣永遠不夠"
+      ],
+      [
+       "for every tower",
+       "蓋每一座塔"
+      ],
+      [
+       "so you built the most important ones first",
+       "所以你先蓋最重要的幾座"
+      ]
+     ]
+    },
+    {
+     "en": "For the first time, his week looked like something he could win.",
+     "zh": "這是第一次，他覺得自己的一週看起來是打得贏的。",
+     "breakdown": [
+      [
+       "For the first time",
+       "第一次"
+      ],
+      [
+       "his week looked like",
+       "他的一週看起來像"
+      ],
+      [
+       "something he could win",
+       "他可以贏的東西"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Inside the box were a Go board and two bowls of stones, one black and one white. \"Three days with no tablet,\" Grandpa said. \"So let's play a different game.\" Sam had played Go a few times at school, but he was not very good. He sat down anyway. He had nothing better to do.",
+     "zh": "盒子裡是一個圍棋棋盤和兩罐棋子，一罐黑的、一罐白的。「三天沒有平板，」爺爺說，「那我們來玩別的遊戲吧。」Sam 在學校下過幾次圍棋，可是下得不太好。他還是坐了下來，反正他也沒有更好的事可以做。"
+    },
+    {
+     "en": "Grandpa was a strong player. In the first game, Sam tried to attack everywhere at once. He put stones on the left, then on the right, then in the middle. Soon Grandpa surrounded most of his groups, and Sam lost badly. \"You want everything,\" Grandpa said. \"But you have only one move each turn. A good player asks: what is the most important move right now?\"",
+     "zh": "爺爺是個高手。第一盤，Sam 想要同時到處進攻。他在左邊下一顆，又在右邊下一顆，接著又下到中間。沒多久，爺爺就把他大部分的棋子都包圍起來，Sam 輸得很慘。「你什麼都想要，」爺爺說，「可是你每一輪只能下一步。好棋手會問自己：現在最重要的一步是哪一步？」"
+    },
+    {
+     "en": "Sam thought about that. It was the same in Sky Towers. You never had enough gold for every tower, so you built the most important ones first. Players had a word for it: priority. \"Grandpa,\" he said slowly, \"maybe my homework is like that too.\" Grandpa only smiled and put down another white stone.",
+     "zh": "Sam 想了想這句話。《天空塔》也是一樣。你的金幣永遠不夠蓋每一座塔，所以你要先蓋最重要的那幾座。玩家們有個詞專門形容這件事：優先順序。「爺爺，」他慢慢地說，「說不定我的功課也是這樣。」爺爺只是笑了笑，又放下一顆白子。"
+    },
+    {
+     "en": "That night, Sam took out a big piece of paper and drew a map of his week, like a map in his game. Math was the biggest dragon, so it went at the top. English and science came next. Small jobs, like washing his gym clothes, went at the bottom. For the first time, his week looked like something he could win.",
+     "zh": "那天晚上，Sam 拿出一大張紙，畫了一張他這個星期的地圖，就像他遊戲裡的地圖一樣。數學是最大隻的龍，所以放在最上面。英文和自然排在後面。小事情，像是洗體育服，就放在最下面。這是第一次，他覺得自己的一週看起來是打得贏的。"
+    },
+    {
+     "en": "On Monday, Ms. Wu made an announcement. \"The computer club is holding a Sky Towers tournament,\" she said. \"It's called the Sky Cup, and it's in three weeks. To sign up, you need a parent's signature.\" Sam's heart jumped. Then it fell. After Dragon Night, would Dad ever sign anything for him again?",
+     "zh": "星期一，吳老師宣布了一件事。「電腦社要舉辦一場《天空塔》比賽，」她說，「叫做天空盃，三個星期後舉行。要報名的話，需要家長簽名。」Sam 的心猛跳了一下，接著又沉了下去。發生了龍之夜的事之後，爸爸還會再幫他簽任何東西嗎？"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "announcement": "宣布；公告",
+    "another": "另一個",
+    "anything": "任何事物",
+    "anyway": "反正；無論如何",
+    "asks": "問",
+    "attack": "攻擊；進攻",
+    "badly": "很慘地；很糟地",
+    "better": "更好的；比較",
+    "big": "大的",
+    "biggest": "最大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "bottom": "底部",
+    "bowls": "罐子；碗（複數）",
+    "box": "盒子",
+    "built": "蓋；建造（build 的過去式）",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "clothes": "衣服",
+    "club": "社團",
+    "computer": "電腦",
+    "cup": "杯；盃（Sky Cup 天空盃）",
+    "dad": "爸爸",
+    "days": "天（複數）",
+    "different": "不一樣的",
+    "down": "向下",
+    "dragon": "龍",
+    "drew": "畫（過去式）",
+    "each": "每一個",
+    "english": "英文",
+    "enough": "足夠的",
+    "ever": "曾經；（以後）還會",
+    "every": "每一個",
+    "everything": "每件事",
+    "everywhere": "到處",
+    "fell": "掉下；倒下（fall 的過去式）",
+    "few": "一些；少數",
+    "first": "第一",
+    "game": "遊戲；一盤棋",
+    "go": "去；圍棋（Go）",
+    "gold": "金幣；金色的",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "groups": "群；（圍棋的）一塊棋",
+    "gym": "體育（gym clothes 體育服）",
+    "have": "有",
+    "heart": "心",
+    "holding": "舉辦；拿著",
+    "homework": "功課",
+    "important": "重要的",
+    "inside": "在裡面",
+    "jobs": "工作；小事情",
+    "jumped": "跳了一下",
+    "left": "左邊；左邊的",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "made": "做（過去式）",
+    "map": "地圖",
+    "math": "數學",
+    "maybe": "也許",
+    "middle": "中間",
+    "monday": "星期一",
+    "most": "大部分",
+    "move": "一步（棋）",
+    "ms": "女士（稱呼）",
+    "need": "需要",
+    "never": "從來沒有",
+    "next": "下一個；（next to 在…旁邊）",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "once": "一次（at once 同時）",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "only": "只有",
+    "paper": "紙；考卷",
+    "parent's": "家長的",
+    "piece": "一張；一塊",
+    "play": "玩；下（棋）",
+    "played": "玩；下（棋）（過去式）",
+    "player": "玩家；棋手",
+    "players": "玩家（複數）",
+    "priority": "優先的事；優先順序",
+    "put": "放",
+    "right": "右邊；對的；（right now 現在）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "school": "學校",
+    "science": "自然科學",
+    "sign": "簽名；（sign up 報名）",
+    "signature": "簽名",
+    "sky": "天空",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "soon": "很快",
+    "stone": "（圍棋的）棋子",
+    "stones": "棋子（複數）",
+    "strong": "強的；堅固的",
+    "surrounded": "包圍（surround 的過去式）",
+    "tablet": "平板電腦",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "took": "拿（take 的過去式）；（took out 拿出）",
+    "top": "上面；最前面（top five hundred 前五百名）",
+    "tournament": "比賽；錦標賽",
+    "tower": "塔",
+    "towers": "塔（複數）",
+    "tried": "試過",
+    "turn": "輪到的機會；一輪",
+    "two": "二",
+    "want": "想要",
+    "washing": "洗",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去；進行（go 的過去式）",
+    "white": "白色的",
+    "win": "贏",
+    "word": "字；詞"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"priority\" mean?",
+     "options": [
+      "優先的事；優先順序",
+      "比賽",
+      "簽名",
+      "公告"
+     ],
+     "answer": 0,
+     "explain": "priority = 優先的事。先做最重要的事，就是排優先順序。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "ornament",
+      "tournament",
+      "torment",
+      "turnaround"
+     ],
+     "answer": 1,
+     "explain": "tournament 是「比賽、錦標賽」。",
+     "speak": "tournament"
+    },
+    {
+     "type": "cloze",
+     "prompt": "In the first game, Sam tried to attack everywhere at ____.",
+     "options": [
+      "last",
+      "first",
+      "once",
+      "all"
+     ],
+     "answer": 2,
+     "explain": "at once = 同時。Sam 想同時到處進攻。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who won the first Go game?",
+     "options": [
+      "Sam",
+      "Nobody",
+      "Jake",
+      "Grandpa"
+     ],
+     "answer": 3,
+     "explain": "Grandpa surrounded most of his groups, and Sam lost badly."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Sam put at the top of his week map?",
+     "options": [
+      "Math",
+      "English",
+      "Science",
+      "Washing his gym clothes"
+     ],
+     "answer": 0,
+     "explain": "Math was the biggest dragon, so it went at the top."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Soon Grandpa surrounded most of his groups.\" What did Grandpa most likely do?",
+     "options": [
+      "Gave Sam's stones back",
+      "Put his stones all around Sam's stones",
+      "Counted Sam's stones",
+      "Took his own stones off the board"
+     ],
+     "answer": 1,
+     "explain": "surround = 包圍。圍棋就是用自己的棋子把對方圍起來。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Sam's heart fall at the end?",
+     "options": [
+      "He didn't like Ms. Wu.",
+      "The tournament was too far away.",
+      "He needed Dad's signature, but he broke Dad's trust.",
+      "He was bad at Sky Towers."
+     ],
+     "answer": 2,
+     "explain": "報名要家長簽名，但龍之夜之後爸爸可能不再信任他。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sam beats Grandpa at Go.",
+      "Sam gets his tablet back early.",
+      "Ms. Wu teaches the class to play Go.",
+      "Playing Go with Grandpa helps Sam see how to plan his time."
+     ],
+     "answer": 3,
+     "explain": "從圍棋學到「一次只下一步、先做最重要的」，Sam 拿來安排自己的一週。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Battle Plan",
+   "zhTitle": "作戰計畫",
+   "words": [
+    {
+     "en": "mood",
+     "pos": "n.",
+     "ipa": "/mud/",
+     "zh": "心情",
+     "exEn": "Dad is in a good mood today.",
+     "exZh": "爸爸今天心情很好。"
+    },
+    {
+     "en": "explain",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋；說明",
+     "exEn": "Can you explain this question to me?",
+     "exZh": "你可以跟我解釋這一題嗎？"
+    },
+    {
+     "en": "review",
+     "pos": "v.",
+     "ipa": "/rɪˈvju/",
+     "zh": "複習",
+     "exEn": "I review my notes before every test.",
+     "exZh": "每次考試前我都會複習筆記。"
+    },
+    {
+     "en": "fresh",
+     "pos": "adj.",
+     "ipa": "/frɛʃ/",
+     "zh": "有精神的；新鮮的",
+     "exEn": "I feel fresh after a good sleep.",
+     "exZh": "睡飽之後我覺得很有精神。"
+    },
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "ipa": "/ˈtɛrəbl/",
+     "zh": "很糟的",
+     "exEn": "My first cake looked terrible.",
+     "exZh": "我做的第一個蛋糕看起來超糟。"
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "ipa": "/prəˈtɛkt/",
+     "zh": "保護",
+     "exEn": "A helmet protects your head.",
+     "exZh": "安全帽保護你的頭。"
+    },
+    {
+     "en": "improve",
+     "pos": "v.",
+     "ipa": "/ɪmˈpruv/",
+     "zh": "進步；改善",
+     "exEn": "Your English will improve if you read every day.",
+     "exZh": "如果你每天閱讀，英文就會進步。"
+    },
+    {
+     "en": "pile",
+     "pos": "n.",
+     "ipa": "/paɪl/",
+     "zh": "一疊；一堆",
+     "exEn": "There is a pile of books on my desk.",
+     "exZh": "我桌上有一疊書。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It was not a yes, but it was not a no.",
+     "zh": "這不是答應，但也不是拒絕。",
+     "breakdown": [
+      [
+       "It was not a yes",
+       "這不是「好」"
+      ],
+      [
+       "but it was not a no",
+       "但也不是「不行」"
+      ]
+     ]
+    },
+    {
+     "en": "He reviewed one chapter of math every day, and he did the hard problems first, when his brain was fresh.",
+     "zh": "他每天複習一章數學，而且趁頭腦還清醒的時候先做難題。",
+     "breakdown": [
+      [
+       "He reviewed one chapter of math every day",
+       "他每天複習一章數學"
+      ],
+      [
+       "he did the hard problems first",
+       "他先做難題"
+      ],
+      [
+       "when his brain was fresh",
+       "趁頭腦還有精神的時候"
+      ]
+     ]
+    },
+    {
+     "en": "His hands were cold, but his mind was clear.",
+     "zh": "他的手冰冰的，可是腦袋很清楚。",
+     "breakdown": [
+      [
+       "His hands were cold",
+       "他的手很冰"
+      ],
+      [
+       "but his mind was clear",
+       "但他的頭腦很清楚"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Sam waited until Dad was in a good mood. After dinner on Wednesday, he put the Sky Cup form and his week map on the table. \"I know you don't trust me right now,\" he said. \"I broke the deal. But this is my plan.\" He explained every part of it: math first, short breaks, and an early bedtime before tests.",
+     "zh": "Sam 等到爸爸心情好的時候。星期三晚餐後，他把天空盃報名表和他的一週地圖放到桌上。「我知道你現在不相信我，」他說，「我違反了協議。可是這是我的計畫。」他把每個部分都解釋了一遍：數學優先、中間短暫休息，還有考試前早點睡。"
+    },
+    {
+     "en": "Dad studied the map for a long time. \"Your midterm math test is next Friday,\" he said. \"Follow this plan for ten days. If you keep every rule, I'll sign the form after the test.\" It was not a yes, but it was not a no. Sam nodded. \"Deal.\"",
+     "zh": "爸爸把地圖研究了很久。「你的數學期中考是下星期五，」他說，「照這個計畫做十天。如果你每條規則都遵守，考完試我就幫你簽報名表。」這不是答應，但也不是拒絕。Sam 點點頭。「一言為定。」"
+    },
+    {
+     "en": "The next ten days were not easy. Some nights he wanted to play for \"just five more minutes,\" but he looked at his map and stopped. He reviewed one chapter of math every day, and he did the hard problems first, when his brain was fresh. He also put the tablet in the living room at nine, every night.",
+     "zh": "接下來的十天並不輕鬆。有些晚上，他很想「再玩五分鐘就好」，但他看看自己的地圖，就停了下來。他每天複習一章數學，而且趁頭腦還清醒的時候先做難題。他也每天晚上九點都把平板放到客廳。"
+    },
+    {
+     "en": "Grandpa had a surprise, too. He asked to learn Sky Towers. \"You learned my game,\" he said. \"Now teach me yours.\" Grandpa was terrible at first. He put his towers in silly places and laughed when the dragons knocked them down. But one evening he pointed at the screen. \"Why don't you build in the corners first? In Go, corners are easy to protect.\" Sam tried it, and it worked better than his old strategy.",
+     "zh": "爺爺也帶來一個驚喜：他說想學《天空塔》。「你學了我的遊戲，」他說，「現在換你教我你的。」爺爺一開始玩得超爛。他把塔蓋在很好笑的地方，龍把塔撞倒的時候，他還哈哈大笑。但有一天晚上，他指著螢幕說：「你怎麼不先在角落蓋？下圍棋的時候，角落最好守。」Sam 試了一下，結果比他原本的策略還好用。"
+    },
+    {
+     "en": "On Friday, Sam took the math test. His hands were cold, but his mind was clear. A week later, Ms. Wu stood at the front of the room with a pile of papers. \"Some of you really improved,\" she said. Then she put a paper face down on Sam's desk.",
+     "zh": "星期五，Sam 考了數學。他的手冰冰的，可是腦袋很清楚。一個星期後，吳老師拿著一疊考卷站在教室前面。「你們有些人真的進步了，」她說。接著，她把一張考卷正面朝下，放在 Sam 的桌上。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "asked": "問；請求",
+    "bedtime": "就寢時間",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "brain": "大腦",
+    "breaks": "違反；打破",
+    "broke": "違反；打破（break 的過去式）",
+    "build": "建立",
+    "chapter": "（書的）章",
+    "clear": "清楚的",
+    "cold": "冰的；冷的",
+    "corners": "角（複數）",
+    "cup": "杯；盃（Sky Cup 天空盃）",
+    "dad": "爸爸",
+    "day": "天",
+    "days": "天（複數）",
+    "deal": "協議；約定",
+    "desk": "書桌",
+    "dinner": "晚餐",
+    "down": "向下",
+    "dragons": "龍（複數）",
+    "early": "早的",
+    "easy": "簡單的",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "explained": "解釋",
+    "face": "臉；表情；（face down 正面朝下）",
+    "first": "第一",
+    "five": "五",
+    "follow": "遵照；照著做",
+    "form": "表格；報名表",
+    "fresh": "有精神的；新鮮的",
+    "friday": "星期五",
+    "front": "前面",
+    "game": "遊戲；一盤棋",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "if": "如果（what if 萬一）",
+    "improved": "進步",
+    "keep": "遵守；保持",
+    "knocked": "敲（門）",
+    "know": "認識；知道",
+    "later": "之後",
+    "laughed": "笑了",
+    "learn": "學習",
+    "learned": "學會了",
+    "living": "生活的（living room 客廳）",
+    "long": "長的；很久",
+    "looked": "看了",
+    "map": "地圖",
+    "math": "數學",
+    "midterm": "期中的（midterm test 期中考）",
+    "mind": "頭腦",
+    "minutes": "分鐘",
+    "mood": "心情",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "next": "下一個；（next to 在…旁邊）",
+    "night": "晚上",
+    "nights": "晚上",
+    "nine": "九",
+    "nodded": "點頭",
+    "now": "現在",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "papers": "考卷（複數）",
+    "part": "部分；一段",
+    "pile": "一疊；一堆",
+    "places": "地方（複數）",
+    "plan": "計畫",
+    "play": "玩；下（棋）",
+    "pointed": "指（過去式）",
+    "problems": "題目；問題（複數）",
+    "protect": "保護",
+    "put": "放",
+    "really": "真的",
+    "reviewed": "複習",
+    "right": "右邊；對的；（right now 現在）",
+    "room": "房間",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "screen": "螢幕；銀幕",
+    "short": "短的",
+    "sign": "簽名；（sign up 報名）",
+    "silly": "傻氣的",
+    "sky": "天空",
+    "some": "一些",
+    "stood": "站（stand 的過去式）",
+    "stopped": "停止了",
+    "strategy": "策略",
+    "studied": "仔細看；研究（study 的過去式）",
+    "surprise": "驚喜；意外",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "teach": "教",
+    "ten": "十",
+    "terrible": "很糟的",
+    "test": "考試；測試",
+    "tests": "考試；考卷（複數）",
+    "time": "時間；次",
+    "took": "拿（take 的過去式）；（took out 拿出）",
+    "towers": "塔（複數）",
+    "tried": "試過",
+    "trust": "信任",
+    "until": "直到",
+    "waited": "等待",
+    "wanted": "想要（過去式）",
+    "wednesday": "星期三",
+    "week": "星期",
+    "worked": "做；奏效（過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"improve\" mean?",
+     "options": [
+      "保護",
+      "進步；改善",
+      "解釋",
+      "複習"
+     ],
+     "answer": 1,
+     "explain": "improve = 進步。吳老師說有些人真的進步了。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "project",
+      "product",
+      "protect",
+      "perfect"
+     ],
+     "answer": 2,
+     "explain": "protect 是「保護」。",
+     "speak": "protect"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Grandpa said, \"In Go, corners are easy to ____.\"",
+     "options": [
+      "explain",
+      "review",
+      "improve",
+      "protect"
+     ],
+     "answer": 3,
+     "explain": "corners are easy to protect = 角落很容易守住。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When will Dad sign the Sky Cup form?",
+     "options": [
+      "After the math test, if Sam keeps every rule",
+      "Right away, on Wednesday night",
+      "Before the math test",
+      "Only if Grandpa asks him"
+     ],
+     "answer": 0,
+     "explain": "Dad said: If you keep every rule, I'll sign the form after the test."
+    },
+    {
+     "type": "reading",
+     "prompt": "What idea did Grandpa give Sam?",
+     "options": [
+      "Play late at night.",
+      "Build in the corners first.",
+      "Attack everywhere at once.",
+      "Buy more gold."
+     ],
+     "answer": 1,
+     "explain": "Why don't you build in the corners first? In Go, corners are easy to protect."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He did the hard problems first, when his brain was fresh.\" What does \"fresh\" mean here?",
+     "options": [
+      "Cold and wet",
+      "Very tired",
+      "Awake and full of energy",
+      "New and just cooked"
+     ],
+     "answer": 2,
+     "explain": "fresh 在這裡指頭腦清醒、有精神，不是食物新鮮。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Sam wait until Dad was in a good mood?",
+     "options": [
+      "He wanted Dad to cook dinner.",
+      "Dad was going to bed early.",
+      "Ms. Wu told him to wait.",
+      "He knew it would be hard to get Dad's signature."
+     ],
+     "answer": 3,
+     "explain": "Sam 違反過協議，要爸爸簽名並不容易，所以挑爸爸心情好的時候。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sam follows his plan, learns from Grandpa, and takes the math test.",
+      "Sam gets the test back and fails it.",
+      "Grandpa wins the Sky Cup.",
+      "Dad signs the form on Wednesday."
+     ],
+     "answer": 0,
+     "explain": "Sam 照計畫讀書、教爺爺玩遊戲也學到新招，然後去考試。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Sky Cup",
+   "zhTitle": "天空盃",
+   "words": [
+    {
+     "en": "earn",
+     "pos": "v.",
+     "ipa": "/ɝn/",
+     "zh": "（靠努力）贏得；賺得",
+     "exEn": "She earned the prize with hard work.",
+     "exZh": "她靠努力贏得了那個獎。"
+    },
+    {
+     "en": "round",
+     "pos": "n.",
+     "ipa": "/raʊnd/",
+     "zh": "（比賽的）一輪",
+     "exEn": "Our team lost in the second round.",
+     "exZh": "我們隊在第二輪輸了。"
+    },
+    {
+     "en": "final",
+     "pos": "n.",
+     "ipa": "/ˈfaɪnl/",
+     "zh": "決賽",
+     "exEn": "Two hundred people watched the final.",
+     "exZh": "有兩百個人看了決賽。"
+    },
+    {
+     "en": "trouble",
+     "pos": "n.",
+     "ipa": "/ˈtrʌbl/",
+     "zh": "麻煩；困境",
+     "exEn": "The boat was in trouble in the storm.",
+     "exZh": "那艘船在暴風雨中陷入困境。"
+    },
+    {
+     "en": "panic",
+     "pos": "v.",
+     "ipa": "/ˈpænɪk/",
+     "zh": "驚慌；慌張",
+     "exEn": "Don't panic. We still have time.",
+     "exZh": "別慌，我們還有時間。",
+     "forms": "panicked"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；加油",
+     "exEn": "We cheered for our team.",
+     "exZh": "我們為自己的隊伍加油。"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；以…為榮",
+     "exEn": "My parents are proud of me.",
+     "exZh": "我爸媽以我為榮。"
+    },
+    {
+     "en": "trophy",
+     "pos": "n.",
+     "ipa": "/ˈtroʊfi/",
+     "zh": "獎盃",
+     "exEn": "The trophy is on the shelf.",
+     "exZh": "獎盃放在架子上。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He did not try to save everything.",
+     "zh": "他沒有想把什麼都救回來。",
+     "breakdown": [
+      [
+       "He did not try",
+       "他沒有試著"
+      ],
+      [
+       "to save everything",
+       "把每樣東西都救回來"
+      ]
+     ]
+    },
+    {
+     "en": "When her gold ran low, he attacked.",
+     "zh": "等她的金幣快用完時，他開始進攻。",
+     "breakdown": [
+      [
+       "When her gold ran low",
+       "當她的金幣快用完時"
+      ],
+      [
+       "he attacked",
+       "他就進攻"
+      ]
+     ]
+    },
+    {
+     "en": "Then he remembered Grandpa's words: you have only one move each turn.",
+     "zh": "這時他想起爺爺說的話：你每一輪只能下一步。",
+     "breakdown": [
+      [
+       "Then he remembered Grandpa's words",
+       "這時他想起爺爺說的話"
+      ],
+      [
+       "you have only one move each turn",
+       "你每一輪只能下一步"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Sam turned the paper over slowly. 86. He looked again to make sure. It was his best math score of the year. At dinner, he put the test next to the Sky Cup form. Dad looked at both for a moment. Then he took out a pen and signed his name. \"You earned this,\" he said.",
+     "zh": "Sam 慢慢把考卷翻過來。86。他又看了一次，確定沒看錯。這是他今年數學考得最好的一次。晚餐時，他把考卷放在天空盃報名表旁邊。爸爸看著這兩張紙好一會兒。然後他拿出一支筆，簽下自己的名字。「這是你自己爭取來的，」他說。"
+    },
+    {
+     "en": "The Sky Cup was on Saturday afternoon in the computer room. Thirty-two students joined. Sam won his first round easily and his second round after a long battle. In the final, he played against Hana, an eighth grader with very fast hands. She attacked hard from the start, and soon Sam's left side was in trouble.",
+     "zh": "天空盃在星期六下午、在電腦教室舉行，有三十二個學生參加。Sam 輕鬆贏了第一輪，第二輪打了很久也贏了。決賽時，他的對手是 Hana，一個手速超快的八年級生。她一開始就猛烈進攻，沒多久 Sam 的左邊就陷入了危機。"
+    },
+    {
+     "en": "Sam almost panicked. Then he remembered Grandpa's words: you have only one move each turn. He did not try to save everything. He let Hana take the left side, and he built strong towers in the corners. When her gold ran low, he attacked. Everyone in the room shouted as her last tower fell. Sam won by one tower.",
+     "zh": "Sam 差點慌了。這時他想起爺爺說的話：你每一輪只能下一步。他沒有想把什麼都救回來。他讓 Hana 拿走左邊，自己在角落蓋起堅固的塔。等她的金幣快用完時，他開始進攻。她最後一座塔倒下的時候，教室裡每個人都叫了起來。Sam 以一座塔的差距贏了。"
+    },
+    {
+     "en": "Hana shook his hand. \"Nice corners,\" she said. \"Where did you learn that?\" Sam laughed. \"From my grandpa.\" He looked toward the door, and there were Mom, Dad, and Grandpa. Grandpa was cheering the loudest. When Ms. Wu gave Sam a small gold trophy, Grandpa wanted to hold it first.",
+     "zh": "Hana 跟他握手。「角落蓋得漂亮，」她說，「你在哪裡學的？」Sam 笑了。「跟我爺爺學的。」他往門口一看，媽媽、爸爸和爺爺都在那裡。爺爺加油加得最大聲。吳老師把一座小小的金色獎盃頒給 Sam 的時候，爺爺還搶著要先拿。"
+    },
+    {
+     "en": "That night, Dad took the old paper off the fridge and added a new line at the bottom: \"Rule 6: On Fridays, Sam can play thirty more minutes.\" \"Really?\" Sam asked. \"You kept the deal, and you found your own way to study,\" Mom said. \"We're proud of you.\" \"Then I want a Rule 7,\" Grandpa said. \"Sam teaches me one battle every Sunday.\" Everyone laughed, and all four of them signed the paper.",
+     "zh": "那天晚上，爸爸把那張舊紙從冰箱上拿下來，在最下面加了一行：「規則 6：每個星期五，Sam 可以多玩三十分鐘。」「真的嗎？」Sam 問。「你遵守了協議，還找到了自己的讀書方法，」媽媽說，「我們以你為榮。」「那我也要一條規則 7，」爺爺說，「Sam 每個星期天要教我打一場。」大家都笑了，四個人一起在紙上簽了名。"
+    }
+   ],
+   "gloss": {
+    "added": "加上",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "almost": "幾乎",
+    "asked": "問；請求",
+    "attacked": "進攻（attack 的過去式）",
+    "battle": "對戰；戰鬥",
+    "best": "最好的",
+    "both": "兩個都",
+    "bottom": "底部",
+    "built": "蓋；建造（build 的過去式）",
+    "cheering": "歡呼；加油",
+    "computer": "電腦",
+    "corners": "角（複數）",
+    "cup": "杯；盃（Sky Cup 天空盃）",
+    "dad": "爸爸",
+    "deal": "協議；約定",
+    "dinner": "晚餐",
+    "door": "門",
+    "each": "每一個",
+    "earned": "靠努力贏得（earn 的過去式）",
+    "easily": "容易地",
+    "eighth": "第八的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "fast": "快的；很快地",
+    "fell": "掉下；倒下（fall 的過去式）",
+    "final": "決賽",
+    "first": "第一",
+    "form": "表格；報名表",
+    "found": "找到（過去式）",
+    "four": "四",
+    "fridays": "每個星期五",
+    "fridge": "冰箱",
+    "gave": "給（過去式）",
+    "gold": "金幣；金色的",
+    "grader": "年級生（eighth grader 八年級生）",
+    "grandpa": "爺爺",
+    "grandpa's": "爺爺的",
+    "hand": "手",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "hold": "拿著；握著",
+    "joined": "加入",
+    "kept": "遵守了（keep 的過去式）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "learn": "學習",
+    "left": "左邊；左邊的",
+    "let": "讓（let's 我們一起…吧）",
+    "line": "一行（字）",
+    "long": "長的；很久",
+    "looked": "看了",
+    "loudest": "最大聲的",
+    "low": "低的；（run low 快用完）",
+    "make": "做；製作",
+    "math": "數學",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "moment": "一會兒",
+    "more": "更多",
+    "move": "一步（棋）",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "new": "新的",
+    "next": "下一個；（next to 在…旁邊）",
+    "nice": "好的；漂亮的",
+    "night": "晚上",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "own": "自己的",
+    "panicked": "驚慌（panic 的過去式）",
+    "paper": "紙；考卷",
+    "pen": "筆",
+    "play": "玩；下（棋）",
+    "played": "玩；下（棋）（過去式）",
+    "proud": "以…為榮",
+    "put": "放",
+    "ran": "跑（run 的過去式）；（ran low 快用完）",
+    "really": "真的",
+    "remembered": "想起；記得",
+    "room": "房間",
+    "round": "（比賽的）一輪",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "save": "救；保住",
+    "score": "分數",
+    "second": "第二；一秒",
+    "shook": "握（手）；搖（shake 的過去式）",
+    "shouted": "大喊",
+    "side": "邊；一邊",
+    "signed": "簽名（過去式）",
+    "sky": "天空",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "soon": "很快",
+    "start": "開始",
+    "strong": "強的；堅固的",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "sunday": "星期天",
+    "sure": "確定的",
+    "take": "拿；（take away 拿走）",
+    "teaches": "教",
+    "test": "考試；測試",
+    "thirty": "三十",
+    "took": "拿（take 的過去式）；（took out 拿出）",
+    "toward": "朝向",
+    "tower": "塔",
+    "towers": "塔（複數）",
+    "trophy": "獎盃",
+    "trouble": "麻煩；困境",
+    "try": "試",
+    "turn": "輪到的機會；一輪",
+    "turned": "轉；變成",
+    "two": "二",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "way": "方法；方式",
+    "won": "贏了（win 的過去式）",
+    "words": "話；字",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"trophy\" mean?",
+     "options": [
+      "決賽",
+      "麻煩",
+      "獎盃",
+      "一輪比賽"
+     ],
+     "answer": 2,
+     "explain": "trophy = 獎盃。吳老師把小小的金色獎盃頒給 Sam。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "finally",
+      "fiddle",
+      "funnel",
+      "final"
+     ],
+     "answer": 3,
+     "explain": "final 是「決賽」。",
+     "speak": "final"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Grandpa was ____ the loudest.",
+     "options": [
+      "cheering",
+      "panicking",
+      "earning",
+      "signing"
+     ],
+     "answer": 0,
+     "explain": "Grandpa was cheering the loudest. 爺爺加油加得最大聲。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What score did Sam get on the math test?",
+     "options": [
+      "58",
+      "86",
+      "72",
+      "32"
+     ],
+     "answer": 1,
+     "explain": "Sam 翻過考卷看到 86，是他今年數學最好的一次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who did Sam play against in the final?",
+     "options": [
+      "Jake",
+      "Grandpa",
+      "Hana",
+      "Ms. Wu"
+     ],
+     "answer": 2,
+     "explain": "In the final, he played against Hana, an eighth grader."
+    },
+    {
+     "type": "infer",
+     "prompt": "Hana asked, \"Where did you learn that?\" Why did Sam answer, \"From my grandpa\"?",
+     "options": [
+      "Grandpa played in the Sky Cup too.",
+      "Grandpa bought him the game.",
+      "Grandpa was his teacher at school.",
+      "Grandpa gave him the idea to build in the corners."
+     ],
+     "answer": 3,
+     "explain": "上一課爺爺建議先在角落蓋塔，Sam 就是靠這招贏的。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Sam won his first round easily.\" What does \"easily\" mean?",
+     "options": [
+      "Without much trouble",
+      "After a very long time",
+      "By one tower only",
+      "With help from Hana"
+     ],
+     "answer": 0,
+     "explain": "easily = 輕鬆地，跟第二輪的 after a long battle 對比。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sam loses the final and stops playing.",
+      "Sam does well on his test, wins the Sky Cup, and his family adds new rules to the deal.",
+      "Hana and Sam become a team.",
+      "Dad takes the tablet away again."
+     ],
+     "answer": 1,
+     "explain": "考試進步、贏得天空盃，爸媽主動多給遊戲時間，爺爺也加了一條規則。"
+    }
+   ]
+  }
+ ]
+}

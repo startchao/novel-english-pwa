@@ -775,13 +775,18 @@
   function renderBadgePop() {
     var root = document.getElementById("sheet-root");
     var many = newBadges.length > 1;
-    var html = '<div class="sheet-backdrop" data-action="close-badges"></div><div class="badge-pop" role="dialog" aria-label="得到新徽章">' +
+    var html = '<div class="pop-wrap"><div class="sheet-backdrop" data-action="close-badges"></div><div class="badge-pop" role="dialog" aria-label="得到新徽章">' +
       '<div class="confetti" aria-hidden="true">' + "<i></i>".repeat(14) + "</div>" +
       '<p class="bp-title font-display">' + (many ? "你得到 " + newBadges.length + " 個徽章！" : "新徽章！") + "</p><div class=\"bp-list\">";
     newBadges.slice(0, 8).forEach(function (bd) {
       html += '<div class="bp-item"><span class="bi">' + bd.icon + '</span><span><b>' + esc(bd.name) + "</b><br><small>" + esc(bd.desc) + "</small></span></div>";
     });
-    root.innerHTML = html + '</div><button type="button" class="cta-btn wide" data-action="close-badges">太好了！</button></div>';
+    root.innerHTML = html + '</div><button type="button" class="cta-btn wide" data-action="close-badges">太好了！</button></div></div>';
+    bringIntoView(root.querySelector(".badge-pop"));
+  }
+  /* 預覽頁等被嵌在很高的框裡時，固定定位的彈窗可能在畫面外，讓它捲進來 */
+  function bringIntoView(el) {
+    try { if (el && el.scrollIntoView) el.scrollIntoView({ block: "nearest" }); } catch (e) {}
   }
 
   /* ---------- 書本頁 ---------- */
@@ -1139,6 +1144,7 @@
       html += statusButtons(wd);
     }
     root.innerHTML = html + "</div></div>";
+    bringIntoView(root.querySelector(".sheet"));
   }
 
   /* ---------- 主渲染 ---------- */

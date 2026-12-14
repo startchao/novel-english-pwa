@@ -1,0 +1,2602 @@
+{
+ "id": "day-by-day",
+ "kind": "shorts",
+ "level": 1,
+ "title": "Day by Day",
+ "titleZh": "生活一天一篇",
+ "author": "原創短文",
+ "levelNote": "L1・國一入門・每篇約 110–135 字、4 個生字",
+ "passLine": 0.8,
+ "accent": "#e9a23b",
+ "quizCount": 4,
+ "hideZhDefault": true,
+ "blurb": "十二個每天都可能發生的生活小場景：早餐店點餐、找不到公車卡、搶遙控器、第一次煮泡麵……有日記、簡訊、e-mail，每篇結尾都有一個讓人會心一笑的小意外。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Usual",
+   "zhTitle": "老樣子",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "busy",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/",
+     "zh": "忙碌的；熱鬧的",
+     "exEn": "My mom is very busy today.",
+     "exZh": "我媽媽今天很忙。"
+    },
+    {
+     "en": "usual",
+     "pos": "adj.",
+     "ipa": "/ˈjuːʒuəl/",
+     "zh": "平常的（the usual 老樣子）",
+     "exEn": "I go to bed at the usual time.",
+     "exZh": "我在平常的時間上床睡覺。"
+    },
+    {
+     "en": "order",
+     "pos": "v.",
+     "ipa": "/ˈɔːrdɚ/",
+     "zh": "點（餐）",
+     "exEn": "I want to order a hot dog.",
+     "exZh": "我想點一份熱狗。"
+    },
+    {
+     "en": "menu",
+     "pos": "n.",
+     "ipa": "/ˈmenjuː/",
+     "zh": "菜單",
+     "exEn": "Can I see the menu, please?",
+     "exZh": "可以給我看菜單嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The shop is small, but it is always busy.",
+     "zh": "店很小，可是總是很忙。",
+     "breakdown": [
+      [
+       "small",
+       "小的"
+      ],
+      [
+       "always busy",
+       "總是很忙"
+      ]
+     ]
+    },
+    {
+     "en": "The line behind him gets longer and longer.",
+     "zh": "他後面排隊的人越來越多。",
+     "breakdown": [
+      [
+       "the line",
+       "排隊的人龍"
+      ],
+      [
+       "behind him",
+       "在他後面"
+      ],
+      [
+       "longer and longer",
+       "越來越長"
+      ]
+     ]
+    },
+    {
+     "en": "His breakfast is already in it.",
+     "zh": "他的早餐早就裝在裡面了。",
+     "breakdown": [
+      [
+       "already",
+       "已經"
+      ],
+      [
+       "in it",
+       "在裡面"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every morning, Leo goes to the breakfast shop near his school. The shop is small, but it is always busy. Auntie Lin works there. She knows every student's name. \"Good morning, Leo!\" she says. \"The usual?\"",
+     "zh": "每天早上，Leo 都會去學校附近的早餐店。店很小，可是總是很忙。林阿姨在那裡工作，她記得每個學生的名字。「Leo 早安！」她說，「老樣子嗎？」"
+    },
+    {
+     "en": "Leo always orders the same thing: radish cake with an egg and a cup of milk tea. But today he says, \"No. Today I want something new!\" He looks at the big menu on the wall. There are sandwiches, noodles, rice balls, and hamburgers.",
+     "zh": "Leo 每次都點一樣的東西：蘿蔔糕加蛋，再配一杯奶茶。可是今天他說：「不要，今天我要吃點新的！」他看著牆上的大菜單。上面有三明治、麵、飯糰，還有漢堡。"
+    },
+    {
+     "en": "He reads the menu for a long time. The line behind him gets longer and longer. \"Hmm... I want...\" At last he says, \"Radish cake with an egg and milk tea, please.\" Auntie Lin smiles and gives him a bag. His breakfast is already in it.",
+     "zh": "他看菜單看了好久，後面排隊的人越來越多。「嗯……我要……」最後他說：「蘿蔔糕加蛋，還有奶茶，謝謝。」林阿姨笑了笑，遞給他一個袋子。他的早餐早就裝在裡面了。"
+    }
+   ],
+   "gloss": {
+    "already": "已經",
+    "always": "總是；永遠",
+    "auntie": "阿姨",
+    "bag": "書包；袋子",
+    "balls": "球（rice balls 飯糰）",
+    "behind": "在…後面",
+    "big": "大的",
+    "breakfast": "早餐",
+    "busy": "忙碌的；生意很好的",
+    "cake": "蛋糕",
+    "cup": "杯",
+    "egg": "蛋",
+    "every": "每一個",
+    "gets": "變得",
+    "gives": "給",
+    "goes": "去；通往",
+    "good": "好的",
+    "hamburgers": "漢堡（複數）",
+    "hmm": "嗯（想事情時發出的聲音）",
+    "knows": "知道",
+    "last": "最後（at last 終於）",
+    "line": "隊伍；排隊的人",
+    "long": "長的；很久",
+    "longer": "更長的",
+    "looks": "看；看起來",
+    "menu": "菜單",
+    "milk": "牛奶",
+    "morning": "早上",
+    "name": "名字",
+    "near": "近的",
+    "new": "新的",
+    "noodles": "麵（複數）",
+    "orders": "點（餐）",
+    "please": "請；拜託",
+    "radish": "蘿蔔（radish cake 蘿蔔糕）",
+    "reads": "讀",
+    "rice": "米飯",
+    "same": "一樣的",
+    "sandwiches": "三明治（複數）",
+    "says": "說",
+    "school": "學校",
+    "shop": "店",
+    "small": "小的",
+    "smiles": "微笑",
+    "something": "某個東西",
+    "student's": "學生的",
+    "tea": "茶",
+    "thing": "事情；東西",
+    "time": "時間；次",
+    "today": "今天",
+    "usual": "平常的（the usual 老樣子）",
+    "wall": "牆",
+    "want": "想要",
+    "works": "工作"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"menu\" mean?",
+     "options": [
+      "早餐",
+      "袋子",
+      "牆壁",
+      "菜單"
+     ],
+     "answer": 3,
+     "explain": "menu 是「菜單」。Leo 看著牆上的大菜單想點新的東西。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "older",
+      "odor",
+      "order",
+      "other"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 order（點餐）。Leo 每次都點一樣的東西。",
+     "speak": "order"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Leo usually order?",
+     "options": [
+      "A hamburger and an egg",
+      "Radish cake with an egg and milk tea",
+      "A sandwich and milk tea",
+      "Rice balls and soup"
+     ],
+     "answer": 1,
+     "explain": "文中說 Leo always orders the same thing: radish cake with an egg and a cup of milk tea."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Leo's breakfast already in the bag?",
+     "options": [
+      "Auntie Lin knows he always orders the same thing.",
+      "Leo orders it on the phone.",
+      "Another student buys it for him.",
+      "Auntie Lin gives everyone radish cake."
+     ],
+     "answer": 0,
+     "explain": "林阿姨知道 Leo 每次都點一樣的，所以早就幫他準備好了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Leo opens a breakfast shop.",
+      "Auntie Lin forgets Leo's name.",
+      "Leo is late for school because of the long line.",
+      "Leo wants to try something new, but he orders the usual."
+     ],
+     "answer": 3,
+     "explain": "Leo 說要吃新的，看了半天菜單，最後還是點了老樣子。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Where Is My Bus Card?",
+   "zhTitle": "我的公車卡呢？",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "late",
+     "pos": "adj.",
+     "ipa": "/leɪt/",
+     "zh": "遲到的；晚的",
+     "exEn": "Don't be late for class.",
+     "exZh": "上課不要遲到。"
+    },
+    {
+     "en": "pocket",
+     "pos": "n.",
+     "ipa": "/ˈpɑːkɪt/",
+     "zh": "口袋",
+     "exEn": "My keys are in my pocket.",
+     "exZh": "我的鑰匙在口袋裡。"
+    },
+    {
+     "en": "driver",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvɚ/",
+     "zh": "司機",
+     "exEn": "The bus driver says hello to me.",
+     "exZh": "公車司機跟我打招呼。"
+    },
+    {
+     "en": "hang",
+     "pos": "v.",
+     "ipa": "/hæŋ/",
+     "zh": "掛；吊",
+     "exEn": "A picture hangs on the wall.",
+     "exZh": "牆上掛著一幅畫。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Amy is late for school.",
+     "zh": "Amy 上學快遲到了。",
+     "breakdown": [
+      [
+       "be late for...",
+       "…遲到"
+      ]
+     ]
+    },
+    {
+     "en": "She puts her hand in her pocket.",
+     "zh": "她把手伸進口袋。",
+     "breakdown": [
+      [
+       "put...in...",
+       "把…放進…"
+      ],
+      [
+       "pocket",
+       "口袋"
+      ]
+     ]
+    },
+    {
+     "en": "It hangs on a long string.",
+     "zh": "它掛在一條長長的繩子上。",
+     "breakdown": [
+      [
+       "hang on...",
+       "掛在…上"
+      ],
+      [
+       "string",
+       "細繩"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Amy is late for school. She runs to the bus stop. The bus comes, and she gets on. She puts her hand in her pocket. No bus card! She looks in her other pocket. Nothing.",
+     "zh": "Amy 上學快遲到了。她跑到公車站，公車來了，她上了車。她把手伸進口袋，沒有公車卡！她再找另一個口袋，什麼都沒有。"
+    },
+    {
+     "en": "The driver waits. The people on the bus wait too. Amy opens her backpack. She takes out her books, her pencil box, and her lunch. Her face gets hot. \"Sorry, sorry,\" she says. \"One minute, please.\"",
+     "zh": "司機在等，車上的人也在等。Amy 打開書包，把書、鉛筆盒和午餐都拿出來。她的臉發燙。「對不起、對不起，」她說，「請等我一下。」"
+    },
+    {
+     "en": "Then a boy behind her taps her arm. \"Is that your card?\" he asks. He points at her backpack. The card is there. It hangs on a long string. Every morning, Mom ties it there, so Amy can never lose it.",
+     "zh": "這時，她後面的一個男生拍了拍她的手臂。「那是你的卡嗎？」他問，指著她的書包。卡就在那裡，掛在一條長長的繩子上。媽媽每天早上都把它綁在那裡，這樣 Amy 就永遠不會弄丟了。"
+    }
+   ],
+   "gloss": {
+    "arm": "手臂",
+    "asks": "問",
+    "backpack": "背包；書包",
+    "behind": "在…後面",
+    "books": "書",
+    "box": "盒子",
+    "boy": "男孩",
+    "bus": "公車",
+    "card": "卡；（公車）票卡",
+    "comes": "來",
+    "driver": "司機",
+    "every": "每一個",
+    "face": "臉",
+    "gets": "上（車）；變得",
+    "hand": "手",
+    "hangs": "掛著",
+    "hot": "熱的",
+    "late": "遲到的；晚的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lose": "弄丟",
+    "lunch": "午餐",
+    "minute": "分鐘",
+    "mom": "媽媽",
+    "morning": "早上",
+    "never": "從來沒有",
+    "nothing": "什麼都沒有",
+    "one": "一；一個",
+    "opens": "打開",
+    "other": "其他的",
+    "pencil": "鉛筆",
+    "people": "人們",
+    "please": "請；拜託",
+    "pocket": "口袋",
+    "points": "指著",
+    "puts": "放",
+    "runs": "跑",
+    "says": "說",
+    "school": "學校",
+    "sorry": "抱歉",
+    "stop": "站（bus stop 公車站）",
+    "string": "細繩",
+    "takes": "拿；花（時間）",
+    "taps": "輕拍",
+    "ties": "綁；繫",
+    "wait": "等",
+    "waits": "等"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"pocket\" mean?",
+     "options": [
+      "鉛筆盒",
+      "繩子",
+      "口袋",
+      "書包"
+     ],
+     "answer": 2,
+     "explain": "pocket 是「口袋」。Amy 把手伸進口袋找公車卡。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "river",
+      "driver",
+      "diver",
+      "drive"
+     ],
+     "answer": 1,
+     "explain": "聽到的是 driver（司機）。公車司機在等 Amy。",
+     "speak": "driver"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where is Amy's bus card?",
+     "options": [
+      "On a string on her backpack",
+      "In her pocket",
+      "In her pencil box",
+      "At home"
+     ],
+     "answer": 0,
+     "explain": "The card is there. It hangs on a long string. 卡用繩子掛在書包上。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her face gets hot.\" How does Amy feel?",
+     "options": [
+      "Hungry",
+      "Sleepy",
+      "Happy",
+      "Embarrassed"
+     ],
+     "answer": 3,
+     "explain": "大家都在等她，她卻找不到卡，臉發燙表示她很尷尬。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "A boy gives Amy his bus card.",
+      "Amy's mom drives her to school.",
+      "Amy looks for her bus card, but it is on her backpack.",
+      "Amy loses her backpack on the bus."
+     ],
+     "answer": 2,
+     "explain": "Amy 在公車上找不到卡，原來媽媽把卡綁在她的書包上。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Saturday Cleaning Day",
+   "zhTitle": "週末大掃除",
+   "topic": "家庭",
+   "words": [
+    {
+     "en": "list",
+     "pos": "n.",
+     "ipa": "/lɪst/",
+     "zh": "清單",
+     "exEn": "I have a shopping list.",
+     "exZh": "我有一張購物清單。"
+    },
+    {
+     "en": "wash",
+     "pos": "v.",
+     "ipa": "/wɑːʃ/",
+     "zh": "洗",
+     "exEn": "Wash your hands before dinner.",
+     "exZh": "晚餐前要洗手。"
+    },
+    {
+     "en": "dusty",
+     "pos": "adj.",
+     "ipa": "/ˈdʌsti/",
+     "zh": "滿是灰塵的",
+     "exEn": "The old box is very dusty.",
+     "exZh": "那個舊箱子滿是灰塵。"
+    },
+    {
+     "en": "sock",
+     "pos": "n.",
+     "ipa": "/sɑːk/",
+     "zh": "襪子",
+     "exEn": "I can't find my other sock.",
+     "exZh": "我找不到另一隻襪子。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But Mom has a list for him.",
+     "zh": "可是媽媽給了他一張清單。",
+     "breakdown": [
+      [
+       "list",
+       "清單"
+      ]
+     ]
+    },
+    {
+     "en": "It is dark and dusty.",
+     "zh": "裡面又暗又全是灰塵。",
+     "breakdown": [
+      [
+       "dark",
+       "暗的"
+      ],
+      [
+       "dusty",
+       "滿是灰塵的"
+      ]
+     ]
+    },
+    {
+     "en": "One minute later, he is asleep.",
+     "zh": "一分鐘後，他就睡著了。",
+     "breakdown": [
+      [
+       "...later",
+       "…之後"
+      ],
+      [
+       "asleep",
+       "睡著的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "It is Saturday morning. Ben wants to play games on his tablet. But Mom has a list for him. It is on the door of his room. It says: 1. Make your bed. 2. Pick up your clothes. 3. Wash your bowl. 4. Clean under your bed. 5. Take a rest!",
+     "zh": "星期六早上，Ben 想玩平板上的遊戲。可是媽媽給了他一張清單，貼在他房間門上，上面寫著：一、整理床鋪。二、把衣服撿起來。三、洗你的碗。四、清理床底下。五、休息一下！"
+    },
+    {
+     "en": "Ben makes his bed fast. He picks up his clothes and puts them in the basket. He washes his bowl. Then he looks under his bed. It is dark and dusty. He finds three socks, an old cookie, and a toy car. He also finds the TV remote. Dad looks for it every night!",
+     "zh": "Ben 很快就把床整理好。他把衣服撿起來放進籃子裡，再把碗洗好。接著他往床底下看，裡面又暗又全是灰塵。他找到三隻襪子、一塊舊餅乾和一台玩具車，還找到電視遙控器。爸爸每天晚上都在找它！"
+    },
+    {
+     "en": "Dad is very happy. \"You are my hero!\" he says. Ben smiles and goes to number five. He lies down on his clean bed. One minute later, he is asleep.",
+     "zh": "爸爸好開心。「你是我的英雄！」他說。Ben 笑了笑，開始做第五項。他躺到乾淨的床上，一分鐘後就睡著了。"
+    }
+   ],
+   "gloss": {
+    "asleep": "睡著的",
+    "basket": "籃子",
+    "bed": "床",
+    "bowl": "碗",
+    "car": "車",
+    "clean": "清理；乾淨的",
+    "clothes": "衣服",
+    "cookie": "餅乾",
+    "dad": "爸爸",
+    "dark": "暗的；深色的",
+    "door": "門",
+    "down": "向下",
+    "dusty": "滿是灰塵的",
+    "every": "每一個",
+    "fast": "快的；很快地",
+    "finds": "找到",
+    "five": "五",
+    "games": "遊戲",
+    "goes": "去；通往",
+    "happy": "開心的",
+    "has": "有",
+    "hero": "英雄",
+    "later": "之後",
+    "lies": "躺",
+    "list": "清單",
+    "looks": "看；看起來",
+    "make": "整理（make your bed 整理床鋪）",
+    "makes": "整理（make his bed 整理床鋪）",
+    "minute": "分鐘",
+    "mom": "媽媽",
+    "morning": "早上",
+    "night": "晚上",
+    "number": "第…項；號碼",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "pick": "撿（pick up 撿起來）",
+    "picks": "撿（pick up 撿起來）",
+    "play": "玩；下（棋）",
+    "puts": "放",
+    "remote": "遙控器",
+    "rest": "休息",
+    "room": "房間",
+    "saturday": "星期六",
+    "says": "說",
+    "smiles": "微笑",
+    "socks": "襪子",
+    "tablet": "平板電腦",
+    "take": "（take a rest 休息一下）",
+    "three": "三",
+    "toy": "玩具",
+    "under": "在…下面",
+    "wants": "想要",
+    "wash": "洗",
+    "washes": "洗"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"dusty\" mean?",
+     "options": [
+      "很溼的",
+      "滿是灰塵的",
+      "很乾淨的",
+      "很亮的"
+     ],
+     "answer": 1,
+     "explain": "dusty 是「滿是灰塵的」。床底下很久沒掃，又暗又髒。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Ben makes his bed fast. He picks up his clothes. He ____ his bowl.\"",
+     "options": [
+      "washes",
+      "lies",
+      "finds",
+      "sleeps"
+     ],
+     "answer": 0,
+     "explain": "清單第三項是 Wash your bowl，所以他洗（washes）碗。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ben NOT find under his bed?",
+     "options": [
+      "Three socks",
+      "An old cookie",
+      "The TV remote",
+      "A book"
+     ],
+     "answer": 3,
+     "explain": "他找到三隻襪子、一塊舊餅乾、一台玩具車和遙控器，沒有提到書。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Dad so happy?",
+     "options": [
+      "Ben gives him a toy car.",
+      "He likes old cookies.",
+      "He cannot find the remote, and Ben finds it.",
+      "Ben makes dinner for him."
+     ],
+     "answer": 2,
+     "explain": "爸爸每天晚上都在找遙控器，Ben 幫他找到了，所以說 Ben 是英雄。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Dad loses his car.",
+      "Ben cleans his room, finds Dad's remote, and then takes a rest.",
+      "Ben plays games all day.",
+      "Mom cleans Ben's room."
+     ],
+     "answer": 1,
+     "explain": "Ben 照清單打掃，在床底下找到遙控器，最後做第五項：休息（睡著了）。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Messages from Mom",
+   "zhTitle": "媽媽的訊息",
+   "topic": "家庭",
+   "words": [
+    {
+     "en": "kind",
+     "pos": "n.",
+     "ipa": "/kaɪnd/",
+     "zh": "種類",
+     "exEn": "What kind of music do you like?",
+     "exZh": "你喜歡哪一種音樂？"
+    },
+    {
+     "en": "full",
+     "pos": "adj.",
+     "ipa": "/fʊl/",
+     "zh": "滿的",
+     "exEn": "The bus is full. Let's wait for the next one.",
+     "exZh": "公車滿了，我們等下一班吧。"
+    },
+    {
+     "en": "carry",
+     "pos": "v.",
+     "ipa": "/ˈkæri/",
+     "zh": "提；拿；搬",
+     "exEn": "Can you carry this box for me?",
+     "exZh": "你可以幫我搬這個箱子嗎？"
+    },
+    {
+     "en": "cart",
+     "pos": "n.",
+     "ipa": "/kɑːrt/",
+     "zh": "推車（shopping cart 購物車）",
+     "exEn": "Put the water in the cart.",
+     "exZh": "把水放進推車裡。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Can you buy bread on your way home?",
+     "zh": "你回家的路上可以買個麵包嗎？",
+     "breakdown": [
+      [
+       "Can you...?",
+       "你可以…嗎？"
+      ],
+      [
+       "on your way home",
+       "在你回家的路上"
+      ]
+     ]
+    },
+    {
+     "en": "Mom, my bag is full!",
+     "zh": "媽，我的袋子滿了啦！",
+     "breakdown": [
+      [
+       "full",
+       "滿的"
+      ]
+     ]
+    },
+    {
+     "en": "Mom is right there, with a shopping cart and a big smile.",
+     "zh": "媽媽就站在那裡，推著購物車，笑得很開心。",
+     "breakdown": [
+      [
+       "right there",
+       "就在那裡"
+      ],
+      [
+       "shopping cart",
+       "購物車"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "After school, Kai gets a message from Mom. Mom: \"Can you buy bread on your way home?\" Kai: \"Sure. What kind?\" Mom: \"The soft white one. Not too big.\" Kai sends a photo. Mom: \"Yes, that one! Oh, and get some milk too.\"",
+     "zh": "放學後，Kai 收到媽媽傳來的訊息。媽媽：「你回家的路上可以買個麵包嗎？」Kai：「好啊。哪一種？」媽媽：「白色軟軟的那種，不要太大。」Kai 傳了一張照片。媽媽：「對，就是那個！喔，順便買點牛奶。」"
+    },
+    {
+     "en": "Kai: \"Big or small?\" Mom: \"Big. And six eggs, please.\" Kai: \"Okay. Anything else?\" Mom: \"Some apples. Red ones, not green.\" Kai: \"Mom, my bag is full!\" Mom: \"Just one more thing. Turn around.\"",
+     "zh": "Kai：「大的還是小的？」媽媽：「大的。再買六顆蛋。」Kai：「好。還有別的嗎？」媽媽：「買幾顆蘋果，要紅的，不要綠的。」Kai：「媽，我的袋子滿了啦！」媽媽：「最後一件事。轉過來。」"
+    },
+    {
+     "en": "Kai turns around. Mom is right there, with a shopping cart and a big smile. \"Hi! I am at the store too,\" she says. \"But you have the bag, so you can carry it home!\"",
+     "zh": "Kai 轉過身，媽媽就站在那裡，推著購物車，笑得很開心。「嗨！我也在這家店喔，」她說，「不過袋子在你手上，所以你可以把它提回家！」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "anything": "任何事物",
+    "apples": "蘋果",
+    "around": "在…周圍；到處",
+    "bag": "書包；袋子",
+    "big": "大的",
+    "bread": "麵包",
+    "buy": "買",
+    "carry": "提；拿；搬",
+    "cart": "推車（shopping cart 購物車）",
+    "eggs": "蛋（複數）",
+    "else": "其他",
+    "full": "滿的",
+    "get": "買；拿",
+    "gets": "收到；得到",
+    "green": "綠色的",
+    "have": "有",
+    "hi": "嗨",
+    "home": "家",
+    "kind": "種類",
+    "message": "訊息",
+    "milk": "牛奶",
+    "mom": "媽媽",
+    "more": "再（one more thing 再一件事）",
+    "oh": "噢",
+    "okay": "好的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "photo": "照片",
+    "please": "請；拜託",
+    "red": "紅色的",
+    "right": "就（right there 就在那裡）",
+    "says": "說",
+    "school": "學校",
+    "sends": "傳送",
+    "shopping": "購物",
+    "six": "六",
+    "small": "小的",
+    "smile": "微笑",
+    "soft": "軟的",
+    "some": "一些",
+    "store": "商店",
+    "sure": "好啊；當然",
+    "thing": "事情；東西",
+    "turn": "轉（turn around 轉身）",
+    "turns": "轉（turns around 轉過身）",
+    "way": "路（on your way home 在你回家的路上）",
+    "white": "白色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"full\" mean?",
+     "options": [
+      "滿的",
+      "空的",
+      "重的",
+      "新的"
+     ],
+     "answer": 0,
+     "explain": "full 是「滿的」。Kai 買了太多東西，袋子裝滿了。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "curry",
+      "cart",
+      "care",
+      "carry"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 carry（提；搬）。媽媽要 Kai 把袋子提回家。",
+     "speak": "carry"
+    },
+    {
+     "type": "reading",
+     "prompt": "What kind of apples does Mom want?",
+     "options": [
+      "Big ones",
+      "Small ones",
+      "Red ones",
+      "Green ones"
+     ],
+     "answer": 2,
+     "explain": "Mom: \"Some apples. Red ones, not green.\" 要紅的，不要綠的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Mom say, \"Turn around\"?",
+     "options": [
+      "She wants Kai to take a photo.",
+      "She is in the same store, right behind Kai.",
+      "She wants Kai to go home now.",
+      "She sees a big apple."
+     ],
+     "answer": 1,
+     "explain": "Kai 轉身就看到媽媽推著購物車，原來她也在同一家店。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Mom keeps asking Kai to buy things, and then she shows up at the store.",
+      "Kai forgets to buy bread.",
+      "Kai and Mom bake bread at home.",
+      "Kai loses his phone at the store."
+     ],
+     "answer": 0,
+     "explain": "媽媽一直傳訊息加東西，最後發現她自己也在店裡，還要 Kai 提回家。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Rain in PE Class",
+   "zhTitle": "下雨的體育課",
+   "topic": "運動",
+   "words": [
+    {
+     "en": "field",
+     "pos": "n.",
+     "ipa": "/fiːld/",
+     "zh": "操場；運動場",
+     "exEn": "The boys play soccer on the field.",
+     "exZh": "男生們在操場上踢足球。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼",
+     "exEn": "The fans cheer for their team.",
+     "exZh": "球迷為他們的隊伍歡呼。"
+    },
+    {
+     "en": "whistle",
+     "pos": "n.",
+     "ipa": "/ˈwɪsəl/",
+     "zh": "哨子",
+     "exEn": "The coach blows his whistle.",
+     "exZh": "教練吹了哨子。"
+    },
+    {
+     "en": "tired",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪɚd/",
+     "zh": "累的",
+     "exEn": "I am tired after the long walk.",
+     "exZh": "走了很長的路後我好累。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It rains harder and harder.",
+     "zh": "雨越下越大。",
+     "breakdown": [
+      [
+       "harder and harder",
+       "越來越猛烈"
+      ]
+     ]
+    },
+    {
+     "en": "He has a whistle and a big smile.",
+     "zh": "他帶著一個哨子和大大的笑容。",
+     "breakdown": [
+      [
+       "whistle",
+       "哨子"
+      ],
+      [
+       "a big smile",
+       "大大的笑容"
+      ]
+     ]
+    },
+    {
+     "en": "The rain stops, and the sun comes out.",
+     "zh": "雨停了，太陽出來了。",
+     "breakdown": [
+      [
+       "come out",
+       "出來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Wednesday, the third class is PE. Everyone loves PE. Today the class wants to play dodgeball on the field. But at ten o'clock, it starts to rain. It rains harder and harder.",
+     "zh": "星期三第三節是體育課，大家都很愛上體育課。今天全班想在操場上打躲避球。可是十點的時候開始下雨，而且雨越下越大。"
+    },
+    {
+     "en": "The students cheer. \"No PE! Free time!\" says Jack. He takes out his comic book. Then Mr. Chen walks in. He has a whistle and a big smile. \"Rain is no problem,\" he says. \"Come with me.\"",
+     "zh": "同學們歡呼起來。「不用上體育課！自由時間！」Jack 說。他拿出他的漫畫書。這時陳老師走進來，帶著一個哨子和大大的笑容。「下雨沒關係，」他說，「跟我來。」"
+    },
+    {
+     "en": "He takes them to the stairs. \"Run up to the fifth floor and back. Ten times!\" He blows his whistle, and everyone runs. Soon they are very tired. At last, the bell rings. Jack looks out the window. The rain stops, and the sun comes out.",
+     "zh": "他帶大家到樓梯那裡。「跑上五樓再跑回來，十趟！」他吹了哨子，大家開始跑。很快大家都累壞了。終於，鐘聲響了。Jack 往窗外一看：雨停了，太陽出來了。"
+    }
+   ],
+   "gloss": {
+    "back": "回來",
+    "bell": "鐘",
+    "big": "大的",
+    "blows": "吹",
+    "book": "書",
+    "cheer": "歡呼",
+    "class": "一節課",
+    "come": "來",
+    "comes": "來",
+    "comic": "漫畫",
+    "dodgeball": "躲避球",
+    "everyone": "每個人",
+    "field": "球場；操場",
+    "fifth": "第五",
+    "floor": "樓層",
+    "free": "自由的；空閒的",
+    "harder": "更猛烈地",
+    "has": "有",
+    "last": "最後（at last 終於）",
+    "looks": "看；看起來",
+    "loves": "很愛",
+    "mr": "先生（稱呼）",
+    "o'clock": "點鐘",
+    "pe": "體育課",
+    "play": "玩；下（棋）",
+    "problem": "問題",
+    "rain": "雨",
+    "rains": "下雨",
+    "rings": "（鐘）響",
+    "run": "跑",
+    "runs": "跑",
+    "says": "說",
+    "smile": "微笑",
+    "soon": "很快",
+    "stairs": "樓梯",
+    "starts": "開始",
+    "stops": "停了",
+    "students": "學生們",
+    "sun": "太陽",
+    "takes": "帶（某人去）",
+    "ten": "十",
+    "third": "第三",
+    "time": "時間；次",
+    "times": "次",
+    "tired": "累的",
+    "today": "今天",
+    "walks": "走",
+    "wants": "想要",
+    "wednesday": "星期三",
+    "whistle": "哨子",
+    "window": "窗戶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"tired\" mean?",
+     "options": [
+      "生氣的",
+      "興奮的",
+      "無聊的",
+      "累的"
+     ],
+     "answer": 3,
+     "explain": "tired 是「累的」。跑了十趟樓梯，大家都累壞了。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "whisker",
+      "wrestle",
+      "whistle",
+      "whisper"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 whistle（哨子）。陳老師帶著哨子走進來。",
+     "speak": "whistle"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Mr. Chen ask the students to do?",
+     "options": [
+      "Clean the classroom",
+      "Run up to the fifth floor and back ten times",
+      "Play dodgeball in the rain",
+      "Read comic books"
+     ],
+     "answer": 1,
+     "explain": "\"Run up to the fifth floor and back. Ten times!\" 跑上五樓再下來，十趟。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The students cheer.\" What do they do?",
+     "options": [
+      "They shout because they are happy.",
+      "They cry because they are sad.",
+      "They sleep on their desks.",
+      "They run to the field."
+     ],
+     "answer": 0,
+     "explain": "他們以為不用上體育課、可以自由活動，所以高興地歡呼。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "The class plays dodgeball in the rain.",
+      "Mr. Chen loses his whistle.",
+      "Jack reads comic books in PE class.",
+      "The students hope for free time in the rain, but the teacher makes them run stairs."
+     ],
+     "answer": 3,
+     "explain": "大家以為下雨就不用上體育課，結果老師帶大家跑樓梯，下課時雨還停了。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Hello from Taipei",
+   "zhTitle": "來自台北的信",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "grade",
+     "pos": "n.",
+     "ipa": "/ɡreɪd/",
+     "zh": "年級",
+     "exEn": "My brother is in the third grade.",
+     "exZh": "我弟弟讀三年級。"
+    },
+    {
+     "en": "hobby",
+     "pos": "n.",
+     "ipa": "/ˈhɑːbi/",
+     "zh": "嗜好",
+     "exEn": "My hobby is drawing.",
+     "exZh": "我的嗜好是畫畫。"
+    },
+    {
+     "en": "favorite",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/",
+     "zh": "最喜歡的",
+     "exEn": "Blue is my favorite color.",
+     "exZh": "藍色是我最喜歡的顏色。"
+    },
+    {
+     "en": "soon",
+     "pos": "adv.",
+     "ipa": "/suːn/",
+     "zh": "很快地；不久",
+     "exEn": "See you soon!",
+     "exZh": "待會見！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I am in the seventh grade.",
+     "zh": "我讀七年級。",
+     "breakdown": [
+      [
+       "be in the...grade",
+       "讀…年級"
+      ],
+      [
+       "seventh",
+       "第七"
+      ]
+     ]
+    },
+    {
+     "en": "My hobby is chess.",
+     "zh": "我的嗜好是下西洋棋。",
+     "breakdown": [
+      [
+       "hobby",
+       "嗜好"
+      ]
+     ]
+    },
+    {
+     "en": "Please write back soon.",
+     "zh": "請快點回信喔。",
+     "breakdown": [
+      [
+       "write back",
+       "回信"
+      ],
+      [
+       "soon",
+       "很快地"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi Sam, Thank you for your email. My name is Wei, and I am twelve. I live in Taipei with my parents and my little sister. I am in the seventh grade. My school starts at seven-thirty, so I get up very early.",
+     "zh": "嗨 Sam：謝謝你的 e-mail。我叫 Wei，今年十二歲。我和爸媽還有妹妹住在台北。我讀七年級。我們學校七點半就開始上課，所以我很早就要起床。"
+    },
+    {
+     "en": "My hobby is chess. I play with my grandpa every Sunday, and he always wins. My favorite food is beef noodle soup. In Taiwan, many students buy breakfast at a breakfast shop. I love the egg pancakes there.",
+     "zh": "我的嗜好是下西洋棋。我每個星期天都和爺爺下棋，而且每次都是他贏。我最喜歡的食物是牛肉麵。在台灣，很多學生會在早餐店買早餐，我超愛那裡的蛋餅。"
+    },
+    {
+     "en": "What is school like in Canada? Do you eat lunch at school? What is your hobby? Please write back soon. Your friend, Wei",
+     "zh": "加拿大的學校是什麼樣子？你們在學校吃午餐嗎？你的嗜好是什麼？請快點回信喔。你的朋友 Wei"
+    },
+    {
+     "en": "P.S. My little sister wants to say hi. She asks, \"Is Canada cold? Do you have a pet polar bear?\"",
+     "zh": "附註：我妹妹想跟你打招呼。她問：「加拿大很冷嗎？你有養一隻北極熊當寵物嗎？」"
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "asks": "問",
+    "back": "回（write back 回信）",
+    "bear": "熊",
+    "beef": "牛肉",
+    "breakfast": "早餐",
+    "buy": "買",
+    "chess": "西洋棋",
+    "cold": "冷的",
+    "early": "早",
+    "eat": "吃",
+    "egg": "蛋",
+    "email": "電子郵件",
+    "every": "每一個",
+    "favorite": "最喜歡的",
+    "food": "食物",
+    "friend": "朋友",
+    "get": "（get up 起床）",
+    "grade": "年級",
+    "grandpa": "爺爺",
+    "have": "有",
+    "hi": "嗨（打招呼）",
+    "hobby": "嗜好",
+    "like": "像（What is...like? …是什麼樣子？）",
+    "little": "一點；小的",
+    "live": "居住",
+    "love": "超喜歡",
+    "lunch": "午餐",
+    "many": "很多",
+    "name": "名字",
+    "noodle": "麵",
+    "p": "（P.S. 附註）",
+    "pancakes": "餅（egg pancake 蛋餅）",
+    "parents": "父母",
+    "pet": "寵物",
+    "play": "玩；下（棋）",
+    "please": "請；拜託",
+    "polar": "北極的（polar bear 北極熊）",
+    "s": "（P.S. 附註）",
+    "say": "說",
+    "school": "學校",
+    "seven": "七",
+    "seventh": "第七",
+    "shop": "店",
+    "sister": "妹妹；姊妹",
+    "soon": "很快",
+    "soup": "湯",
+    "starts": "開始",
+    "students": "學生們",
+    "sunday": "星期天",
+    "taipei": "台北",
+    "taiwan": "台灣",
+    "thank": "謝謝",
+    "thirty": "三十",
+    "twelve": "十二",
+    "wants": "想要",
+    "wins": "贏",
+    "write": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"hobby\" mean?",
+     "options": [
+      "朋友",
+      "早餐",
+      "嗜好",
+      "作業"
+     ],
+     "answer": 2,
+     "explain": "hobby 是「嗜好」，就是空閒時喜歡做的事。Wei 的嗜好是西洋棋。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"My ____ food is beef noodle soup.\"",
+     "options": [
+      "cold",
+      "favorite",
+      "early",
+      "seventh"
+     ],
+     "answer": 1,
+     "explain": "favorite food = 最喜歡的食物。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who does Wei play chess with?",
+     "options": [
+      "Grandpa",
+      "A little sister",
+      "Sam",
+      "A teacher"
+     ],
+     "answer": 0,
+     "explain": "I play with my grandpa every Sunday, and he always wins."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Wei's sister ask about a polar bear?",
+     "options": [
+      "She has a pet bear.",
+      "She sees a bear in Taipei.",
+      "Sam sends her a photo of a bear.",
+      "She thinks Canada is very cold."
+     ],
+     "answer": 3,
+     "explain": "她以為加拿大很冷，所以猜 Sam 可能養北極熊當寵物，這是小孩子可愛的想像。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this email about?",
+     "options": [
+      "Wei's sister wants a pet.",
+      "Wei learns to make egg pancakes.",
+      "Wei tells a new pen pal about life in Taiwan.",
+      "Wei visits Sam in Canada."
+     ],
+     "answer": 2,
+     "explain": "這封 e-mail 裡 Wei 介紹自己的家人、學校、嗜好和食物，也問 Sam 的生活。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The Paper Plane Contest",
+   "zhTitle": "紙飛機大賽",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "contest",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/",
+     "zh": "比賽",
+     "exEn": "She wins the singing contest.",
+     "exZh": "她贏得了歌唱比賽。"
+    },
+    {
+     "en": "prize",
+     "pos": "n.",
+     "ipa": "/praɪz/",
+     "zh": "獎品；獎",
+     "exEn": "The prize is a new bike.",
+     "exZh": "獎品是一台新腳踏車。"
+    },
+    {
+     "en": "wing",
+     "pos": "n.",
+     "ipa": "/wɪŋ/",
+     "zh": "翅膀；機翼",
+     "exEn": "The bird has white wings.",
+     "exZh": "那隻鳥有白色的翅膀。"
+    },
+    {
+     "en": "worried",
+     "pos": "adj.",
+     "ipa": "/ˈwɝːid/",
+     "zh": "擔心的",
+     "exEn": "Mom is worried about my cold.",
+     "exZh": "媽媽很擔心我的感冒。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Today our class has a paper plane contest.",
+     "zh": "今天我們班舉行紙飛機比賽。",
+     "breakdown": [
+      [
+       "paper plane",
+       "紙飛機"
+      ],
+      [
+       "contest",
+       "比賽"
+      ]
+     ]
+    },
+    {
+     "en": "It goes up, turns around, and hits Max on the nose.",
+     "zh": "它往上飛、轉了一圈，然後打中 Max 的鼻子。",
+     "breakdown": [
+      [
+       "turn around",
+       "轉一圈；轉身"
+      ],
+      [
+       "hit...on the nose",
+       "打中…的鼻子"
+      ]
+     ]
+    },
+    {
+     "en": "His plane is his English homework.",
+     "zh": "他的飛機是用他的英文作業摺的。",
+     "breakdown": [
+      [
+       "homework",
+       "作業"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Today our class has a paper plane contest. Ms. Ho stands by the door. \"Your plane must fly from here to the window,\" she says. \"The best plane wins a prize.\" Everyone folds paper very quickly.",
+     "zh": "今天我們班舉行紙飛機比賽。何老師站在門邊。「你們的飛機要從這裡飛到窗邊，」她說，「飛得最好的飛機有獎品。」大家都很快地摺起紙來。"
+    },
+    {
+     "en": "Tina's plane is long and thin. It flies fast, but it drops near the first desk. Max's plane has very big wings. It goes up, turns around, and hits Max on the nose. Everyone laughs, and Max laughs too.",
+     "zh": "Tina 的飛機又長又細，飛得很快，可是在第一張桌子旁邊就掉下來了。Max 的飛機翅膀超大，它往上飛、轉了一圈，然後打中 Max 的鼻子。大家都笑了，Max 自己也笑了。"
+    },
+    {
+     "en": "Then it is Kevin's turn. His plane flies over the desks, over Ms. Ho's head, and right out the open window. \"Kevin wins!\" says Ms. Ho. Kevin looks very happy. Then he looks very worried. His plane is his English homework.",
+     "zh": "接著輪到 Kevin。他的飛機飛過桌子、飛過何老師的頭頂，直直飛出打開的窗戶。「Kevin 贏了！」何老師說。Kevin 看起來好開心，接著又看起來好擔心。他的飛機是用他的英文作業摺的。"
+    }
+   ],
+   "gloss": {
+    "around": "在…周圍；到處",
+    "best": "最好的",
+    "big": "大的",
+    "class": "班級",
+    "contest": "比賽",
+    "desk": "書桌",
+    "desks": "書桌",
+    "door": "門",
+    "drops": "掉下來",
+    "english": "英文",
+    "everyone": "每個人",
+    "fast": "快的；很快地",
+    "first": "第一",
+    "flies": "飛",
+    "fly": "飛",
+    "folds": "摺",
+    "goes": "去；通往",
+    "happy": "開心的",
+    "has": "有",
+    "head": "頭",
+    "here": "這裡",
+    "hits": "撞到",
+    "homework": "功課",
+    "laughs": "笑",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "ms": "女士（稱呼）",
+    "must": "必須",
+    "near": "近的",
+    "nose": "鼻子",
+    "open": "打開",
+    "paper": "紙",
+    "plane": "飛機",
+    "prize": "獎品；獎",
+    "quickly": "很快地",
+    "right": "直直地",
+    "says": "說",
+    "stands": "站",
+    "thin": "細的；薄的",
+    "today": "今天",
+    "turn": "輪到的機會（it is...'s turn 輪到…）",
+    "turns": "轉（turn around 轉一圈）",
+    "window": "窗戶",
+    "wings": "翅膀；機翼",
+    "wins": "贏",
+    "worried": "擔心的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"prize\" mean?",
+     "options": [
+      "窗戶",
+      "獎品",
+      "比賽",
+      "紙張"
+     ],
+     "answer": 1,
+     "explain": "prize 是「獎品」。飛得最好的飛機可以得獎。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "wings",
+      "wins",
+      "rings",
+      "things"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 wings（翅膀）。Max 的飛機有很大的翅膀。",
+     "speak": "wings"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens to Max's plane?",
+     "options": [
+      "It flies out the window.",
+      "It drops near the first desk.",
+      "It flies over Ms. Ho's head.",
+      "It turns around and hits Max on the nose."
+     ],
+     "answer": 3,
+     "explain": "Max's plane... goes up, turns around, and hits Max on the nose."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Kevin look worried at the end?",
+     "options": [
+      "Ms. Ho is angry at him.",
+      "His plane is too small.",
+      "His homework is gone out the window.",
+      "He does not like the prize."
+     ],
+     "answer": 2,
+     "explain": "他用英文作業摺飛機，飛機飛出窗外，作業也就不見了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Tina breaks a window.",
+      "Kevin wins a paper plane contest, but he loses his homework.",
+      "Max makes the best paper plane.",
+      "Ms. Ho teaches the class to fold planes."
+     ],
+     "answer": 1,
+     "explain": "Kevin 的飛機飛出窗外贏了比賽，可是那張紙是他的英文作業。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Night Market Night",
+   "zhTitle": "夜市之夜",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "crowded",
+     "pos": "adj.",
+     "ipa": "/ˈkraʊdɪd/",
+     "zh": "擁擠的",
+     "exEn": "The MRT is very crowded in the morning.",
+     "exZh": "早上的捷運很擠。"
+    },
+    {
+     "en": "noisy",
+     "pos": "adj.",
+     "ipa": "/ˈnɔɪzi/",
+     "zh": "吵鬧的",
+     "exEn": "The classroom is noisy before class.",
+     "exZh": "上課前教室很吵。"
+    },
+    {
+     "en": "snack",
+     "pos": "n.",
+     "ipa": "/snæk/",
+     "zh": "點心；小吃",
+     "exEn": "I eat a small snack after school.",
+     "exZh": "我放學後吃一點點心。"
+    },
+    {
+     "en": "choose",
+     "pos": "v.",
+     "ipa": "/tʃuːz/",
+     "zh": "選擇",
+     "exEn": "You can choose one color.",
+     "exZh": "你可以選一個顏色。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It is crowded and noisy, but I love it.",
+     "zh": "那裡人很多又很吵，可是我很喜歡。",
+     "breakdown": [
+      [
+       "crowded",
+       "擁擠的"
+      ],
+      [
+       "noisy",
+       "吵鬧的"
+      ]
+     ]
+    },
+    {
+     "en": "Stinky tofu smells bad, but it tastes great.",
+     "zh": "臭豆腐聞起來很臭，可是吃起來超好吃。",
+     "breakdown": [
+      [
+       "smell bad",
+       "聞起來很臭"
+      ],
+      [
+       "taste great",
+       "吃起來很棒"
+      ]
+     ]
+    },
+    {
+     "en": "Now Dad drives to work with all the windows open.",
+     "zh": "現在爸爸開車上班都要把所有車窗打開。",
+     "breakdown": [
+      [
+       "drive to work",
+       "開車上班"
+      ],
+      [
+       "with...open",
+       "讓…開著"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Friday night. Dear Diary, Tonight my family goes to the night market. It is crowded and noisy, but I love it. The air smells like fried chicken and sweet potato balls. There are lights and people everywhere.",
+     "zh": "星期五晚上。親愛的日記：今天晚上我們全家去逛夜市。那裡人很多又很吵，可是我很喜歡。空氣裡都是炸雞和地瓜球的味道，到處都是燈光和人潮。"
+    },
+    {
+     "en": "My little brother wants to eat everything. Dad says, \"Only three snacks each.\" I choose grilled corn, bubble tea, and stinky tofu. My brother chooses three bags of candy. Mom shakes her head.",
+     "zh": "我弟弟什麼都想吃。爸爸說：「每個人只能吃三樣小吃。」我選了烤玉米、珍珠奶茶和臭豆腐。我弟弟選了三包糖果。媽媽搖搖頭。"
+    },
+    {
+     "en": "Stinky tofu smells bad, but it tastes great. We buy a big box of it for Grandma. She is very happy. But the next morning, our car still smells like stinky tofu. Now Dad drives to work with all the windows open.",
+     "zh": "臭豆腐聞起來很臭，可是吃起來超好吃。我們買了一大盒要給奶奶，她好開心。可是隔天早上，我們的車子還是一股臭豆腐味。現在爸爸開車上班都要把所有車窗打開。"
+    }
+   ],
+   "gloss": {
+    "air": "空氣",
+    "all": "全部",
+    "bad": "壞的；不好的",
+    "bags": "袋子",
+    "balls": "球（sweet potato balls 地瓜球）",
+    "big": "大的",
+    "box": "盒子",
+    "brother": "弟弟；兄弟",
+    "bubble": "泡泡（bubble tea 珍珠奶茶）",
+    "buy": "買",
+    "candy": "糖果",
+    "car": "車",
+    "chicken": "雞肉",
+    "choose": "選擇",
+    "chooses": "選",
+    "corn": "玉米",
+    "crowded": "擁擠的",
+    "dad": "爸爸",
+    "dear": "親愛的",
+    "diary": "日記",
+    "drives": "開車",
+    "each": "每一個",
+    "eat": "吃",
+    "everything": "每件事",
+    "everywhere": "到處",
+    "family": "家人",
+    "friday": "星期五",
+    "fried": "炸的",
+    "goes": "去；通往",
+    "grandma": "奶奶；外婆",
+    "great": "很棒的",
+    "grilled": "烤的",
+    "happy": "開心的",
+    "head": "頭",
+    "lights": "燈光",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "love": "愛；超喜歡",
+    "market": "市場",
+    "mom": "媽媽",
+    "morning": "早上",
+    "next": "下一個（the next morning 隔天早上）",
+    "night": "晚上",
+    "noisy": "吵鬧的",
+    "now": "現在",
+    "only": "只有",
+    "open": "打開",
+    "people": "人們",
+    "potato": "馬鈴薯（sweet potato 地瓜）",
+    "says": "說",
+    "shakes": "搖",
+    "smells": "聞；聞起來",
+    "snacks": "點心；小吃",
+    "still": "還是；仍然",
+    "stinky": "臭的（stinky tofu 臭豆腐）",
+    "sweet": "甜的（sweet potato 地瓜）",
+    "tastes": "吃起來",
+    "tea": "茶",
+    "three": "三",
+    "tofu": "豆腐",
+    "tonight": "今晚",
+    "wants": "想要",
+    "windows": "窗戶",
+    "work": "上班；工作"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"crowded\" mean?",
+     "options": [
+      "擁擠的",
+      "安靜的",
+      "乾淨的",
+      "便宜的"
+     ],
+     "answer": 0,
+     "explain": "crowded 是「擁擠的」。夜市到處都是人。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Dad says, 'Only three ____ each.'\"",
+     "options": [
+      "windows",
+      "lights",
+      "cars",
+      "snacks"
+     ],
+     "answer": 3,
+     "explain": "爸爸說每個人只能吃三樣小吃（snacks）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the writer's little brother choose?",
+     "options": [
+      "Stinky tofu",
+      "Bubble tea",
+      "Three bags of candy",
+      "Grilled corn"
+     ],
+     "answer": 2,
+     "explain": "My brother chooses three bags of candy. 弟弟選了三包糖果。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Dad drive with all the windows open?",
+     "options": [
+      "The windows are broken.",
+      "The car smells like stinky tofu.",
+      "It is very hot in the car.",
+      "Grandma wants fresh air."
+     ],
+     "answer": 1,
+     "explain": "隔天車子還是一股臭豆腐味，所以爸爸只好開窗開車。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this diary about?",
+     "options": [
+      "A fun night at the night market, and a smelly car the next day.",
+      "The family cooks stinky tofu at home.",
+      "The writer gets lost at the night market.",
+      "Grandma takes the kids to buy candy."
+     ],
+     "answer": 0,
+     "explain": "日記寫全家逛夜市、選小吃，最後買臭豆腐讓車子臭到隔天。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Who Has the Remote?",
+   "zhTitle": "遙控器在誰手上？",
+   "topic": "家庭",
+   "words": [
+    {
+     "en": "remote",
+     "pos": "n.",
+     "ipa": "/rɪˈmoʊt/",
+     "zh": "遙控器",
+     "exEn": "Where is the remote? I want to watch TV.",
+     "exZh": "遙控器在哪裡？我想看電視。"
+    },
+    {
+     "en": "fair",
+     "pos": "adj.",
+     "ipa": "/fer/",
+     "zh": "公平的",
+     "exEn": "It is not fair! He has more cake.",
+     "exZh": "不公平！他的蛋糕比較多。"
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "ipa": "/ʃer/",
+     "zh": "分享；共用",
+     "exEn": "I share my room with my sister.",
+     "exZh": "我和妹妹共用一個房間。"
+    },
+    {
+     "en": "finish",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃ/",
+     "zh": "完成；做完",
+     "exEn": "I finish my homework at eight.",
+     "exZh": "我八點寫完功課。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "There is one TV and only one remote.",
+     "zh": "家裡只有一台電視，也只有一個遙控器。",
+     "breakdown": [
+      [
+       "There is...",
+       "有…"
+      ],
+      [
+       "only one",
+       "只有一個"
+      ]
+     ]
+    },
+    {
+     "en": "\"That is not fair!\" they both shout.",
+     "zh": "「這樣不公平！」兩人一起大叫。",
+     "breakdown": [
+      [
+       "fair",
+       "公平的"
+      ],
+      [
+       "both",
+       "兩個都"
+      ]
+     ]
+    },
+    {
+     "en": "He is watching a show about fishing.",
+     "zh": "他正在看一個釣魚節目。",
+     "breakdown": [
+      [
+       "a show about...",
+       "關於…的節目"
+      ],
+      [
+       "fishing",
+       "釣魚"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ethan and his little brother, Owen, sit on the sofa. There is one TV and only one remote. \"I want to watch my cartoon,\" says Owen. \"No way,\" says Ethan. \"My game show starts now.\" They both pull the remote.",
+     "zh": "Ethan 和弟弟 Owen 坐在沙發上。家裡只有一台電視，也只有一個遙控器。「我要看我的卡通，」Owen 說。「才不要，」Ethan 說，「我的益智節目現在要開始了。」兩個人都拉著遙控器不放。"
+    },
+    {
+     "en": "\"I am older!\" says Ethan. \"I am younger!\" says Owen. \"That is not fair!\" they both shout. Mom comes in from the kitchen. \"Stop it, you two,\" she says. \"You need to share. The remote goes to the first person who finishes his homework.\"",
+     "zh": "「我比較大！」Ethan 說。「我比較小！」Owen 說。「這樣不公平！」兩人一起大叫。媽媽從廚房走過來。「你們兩個別吵了，」她說，「你們要學會分享。誰先寫完功課，遙控器就給誰。」"
+    },
+    {
+     "en": "The boys run to their rooms. They write very fast. Twenty minutes later, they run back to the living room. Dad is on the sofa with the remote. He is watching a show about fishing. \"Shh,\" he says. \"The big fish is coming.\"",
+     "zh": "兩兄弟衝回房間，寫得飛快。二十分鐘後，他們跑回客廳。爸爸坐在沙發上，手裡拿著遙控器，正在看一個釣魚節目。「噓，」他說，「大魚要上鉤了。」"
+    }
+   ],
+   "gloss": {
+    "back": "回（run back 跑回去）",
+    "big": "大的",
+    "both": "兩個都",
+    "boys": "男孩們（這裡指兩兄弟）",
+    "brother": "弟弟；兄弟",
+    "cartoon": "卡通",
+    "comes": "來",
+    "coming": "來；快到了",
+    "dad": "爸爸",
+    "fair": "公平的",
+    "fast": "快的；很快地",
+    "finishes": "完成；做完",
+    "first": "第一",
+    "fish": "魚",
+    "fishing": "釣魚",
+    "game": "（game show 益智節目）",
+    "goes": "去；通往",
+    "homework": "功課",
+    "kitchen": "廚房",
+    "later": "之後",
+    "little": "一點；小的",
+    "living": "生活的（living room 客廳）",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "need": "需要",
+    "now": "現在",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "person": "人",
+    "pull": "拉",
+    "remote": "遙控器",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "run": "跑",
+    "says": "說",
+    "share": "分享",
+    "shh": "噓",
+    "shout": "大叫",
+    "show": "節目",
+    "sit": "坐",
+    "sofa": "沙發",
+    "starts": "開始",
+    "stop": "停止；阻止",
+    "twenty": "二十",
+    "two": "二",
+    "want": "想要",
+    "watch": "看",
+    "watching": "看",
+    "way": "（No way! 才不要！）",
+    "write": "寫",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"share\" mean?",
+     "options": [
+      "搶走",
+      "打破",
+      "買",
+      "分享；共用"
+     ],
+     "answer": 3,
+     "explain": "share 是「分享；共用」。媽媽說兩兄弟要學會分享。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "far",
+      "fear",
+      "fair",
+      "fire"
+     ],
+     "answer": 2,
+     "explain": "聽到的是 fair（公平的）。兩兄弟都覺得不公平。",
+     "speak": "fair"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Owen want to watch?",
+     "options": [
+      "A basketball game",
+      "His cartoon",
+      "A game show",
+      "A fishing show"
+     ],
+     "answer": 1,
+     "explain": "\"I want to watch my cartoon,\" says Owen."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Dad have the remote at the end?",
+     "options": [
+      "He takes it while the boys do their homework.",
+      "Mom gives it to Dad as a gift.",
+      "Owen gives it to him.",
+      "He finishes his homework first."
+     ],
+     "answer": 0,
+     "explain": "兄弟倆跑去寫功課的時候，遙控器留在客廳，爸爸就拿去看釣魚節目了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Two brothers watch a cartoon together.",
+      "Mom buys a second TV.",
+      "Dad teaches the boys to fish.",
+      "Two brothers fight over the remote, but Dad gets it in the end."
+     ],
+     "answer": 3,
+     "explain": "兩兄弟搶遙控器，媽媽叫他們先寫功課，結果回來時遙控器被爸爸拿走了。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "My First Bowl of Noodles",
+   "zhTitle": "第一碗泡麵",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "instant",
+     "pos": "adj.",
+     "ipa": "/ˈɪnstənt/",
+     "zh": "即食的；速成的（instant noodles 泡麵）",
+     "exEn": "We eat instant noodles on rainy days.",
+     "exZh": "下雨天我們吃泡麵。"
+    },
+    {
+     "en": "package",
+     "pos": "n.",
+     "ipa": "/ˈpækɪdʒ/",
+     "zh": "包裝；包裹",
+     "exEn": "Read the words on the package.",
+     "exZh": "讀一讀包裝上的字。"
+    },
+    {
+     "en": "boil",
+     "pos": "v.",
+     "ipa": "/bɔɪl/",
+     "zh": "煮沸；燒開",
+     "exEn": "Boil the eggs for ten minutes.",
+     "exZh": "把蛋煮十分鐘。"
+    },
+    {
+     "en": "pour",
+     "pos": "v.",
+     "ipa": "/pɔːr/",
+     "zh": "倒",
+     "exEn": "Pour some milk into the cup.",
+     "exZh": "倒一些牛奶到杯子裡。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He reads the steps on the package very carefully.",
+     "zh": "他非常仔細地讀包裝上的步驟。",
+     "breakdown": [
+      [
+       "steps",
+       "步驟"
+      ],
+      [
+       "package",
+       "包裝"
+      ],
+      [
+       "carefully",
+       "仔細地"
+      ]
+     ]
+    },
+    {
+     "en": "He pours it slowly, so he does not burn his hand.",
+     "zh": "他慢慢地倒，免得燙到手。",
+     "breakdown": [
+      [
+       "pour",
+       "倒"
+      ],
+      [
+       "slowly",
+       "慢慢地"
+      ],
+      [
+       "burn",
+       "燙傷"
+      ]
+     ]
+    },
+    {
+     "en": "The noodles taste like hot water.",
+     "zh": "麵吃起來就像熱開水。",
+     "breakdown": [
+      [
+       "taste like...",
+       "吃起來像…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Mom and Dad are out tonight. For the first time, Lucas makes his own dinner: instant noodles. He reads the steps on the package very carefully. Step 1: Boil water. Step 2: Put the noodles in a bowl. Step 3: Add the soup packet. Step 4: Pour in the hot water and wait three minutes.",
+     "zh": "今晚爸媽不在家。Lucas 第一次自己做晚餐：泡麵。他非常仔細地讀包裝上的步驟。步驟一：燒開水。步驟二：把麵放進碗裡。步驟三：加入湯包。步驟四：倒入熱水，等三分鐘。"
+    },
+    {
+     "en": "Lucas boils the water. He pours it slowly, so he does not burn his hand. He watches the clock. One minute. Two minutes. Three! He feels like a real cook. He takes a photo and sends it to Mom. \"Look! I can cook!\"",
+     "zh": "Lucas 把水燒開，慢慢地倒進碗裡，免得燙到手。他盯著時鐘看。一分鐘、兩分鐘、三分鐘！他覺得自己像個真正的廚師。他拍了一張照片傳給媽媽：「你看！我會煮飯了！」"
+    },
+    {
+     "en": "Then he takes a big bite. The noodles taste like hot water. There it is on the table: the little soup packet, still closed. His phone beeps. It is Mom. \"Great job! Don't forget the soup packet!\"",
+     "zh": "接著他大大吃了一口。麵吃起來就像熱開水。就在桌上：小小的湯包，根本還沒打開。他的手機響了一聲，是媽媽傳來的：「做得好！別忘了加湯包喔！」"
+    }
+   ],
+   "gloss": {
+    "add": "加入",
+    "beeps": "嗶一聲（手機提示音）",
+    "big": "大的",
+    "bite": "一口",
+    "boil": "燒開；煮沸",
+    "boils": "燒開",
+    "bowl": "碗",
+    "burn": "燙傷",
+    "carefully": "小心地",
+    "clock": "時鐘",
+    "closed": "封著的；沒打開的",
+    "cook": "廚師；會做菜的人",
+    "dad": "爸爸",
+    "dinner": "晚餐",
+    "feels": "覺得",
+    "first": "第一",
+    "forget": "忘記",
+    "great": "很棒的",
+    "hand": "手",
+    "hot": "熱的",
+    "instant": "即食的（instant noodles 泡麵）",
+    "job": "（Great job! 做得好！）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "look": "看",
+    "makes": "做",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "noodles": "麵（複數）",
+    "one": "一；一個",
+    "own": "自己的",
+    "package": "包裝",
+    "packet": "小包（soup packet 湯包）",
+    "phone": "手機",
+    "photo": "照片",
+    "pour": "倒",
+    "pours": "倒",
+    "put": "放",
+    "reads": "讀",
+    "real": "真的",
+    "sends": "傳送",
+    "slowly": "慢慢地",
+    "soup": "湯",
+    "step": "步驟",
+    "steps": "步驟",
+    "still": "還是；仍然",
+    "table": "桌子",
+    "takes": "拍（照）；吃（一口）",
+    "taste": "嚐",
+    "three": "三",
+    "time": "時間；次",
+    "tonight": "今晚",
+    "two": "二",
+    "wait": "等",
+    "watches": "看；注意",
+    "water": "水"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"pour\" mean?",
+     "options": [
+      "吃",
+      "等",
+      "倒",
+      "煮"
+     ],
+     "answer": 2,
+     "explain": "pour 是「倒」。Lucas 慢慢把熱水倒進碗裡。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Step 1: ____ water.\" (This is the first thing Lucas does.)",
+     "options": [
+      "Wait",
+      "Boil",
+      "Pour",
+      "Add"
+     ],
+     "answer": 1,
+     "explain": "第一步是把水燒開（boil），燒開以後才能倒進碗裡。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long does Lucas wait?",
+     "options": [
+      "Three minutes",
+      "One minute",
+      "Five minutes",
+      "Ten minutes"
+     ],
+     "answer": 0,
+     "explain": "Pour in the hot water and wait three minutes. 他盯著時鐘等了三分鐘。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do the noodles taste like hot water?",
+     "options": [
+      "The water is too cold.",
+      "Mom eats the soup packet.",
+      "Lucas waits too long.",
+      "Lucas forgets to add the soup packet."
+     ],
+     "answer": 3,
+     "explain": "湯包還放在桌上沒打開，表示他漏掉了步驟三。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Mom teaches Lucas to cook.",
+      "Lucas buys noodles at the store.",
+      "Lucas cooks instant noodles for the first time and forgets one step.",
+      "Lucas burns his hand in the kitchen."
+     ],
+     "answer": 2,
+     "explain": "Lucas 第一次自己煮泡麵，很得意地拍照，結果忘了加湯包。"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "A Day Without My Phone",
+   "zhTitle": "手機沒電的一天",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "battery",
+     "pos": "n.",
+     "ipa": "/ˈbætəri/",
+     "zh": "電池；電量",
+     "exEn": "My phone battery is low.",
+     "exZh": "我的手機快沒電了。"
+    },
+    {
+     "en": "dead",
+     "pos": "adj.",
+     "ipa": "/ded/",
+     "zh": "（電池）沒電的",
+     "exEn": "The remote does not work. The battery is dead.",
+     "exZh": "遙控器不能用了，電池沒電了。"
+    },
+    {
+     "en": "charge",
+     "pos": "v.",
+     "ipa": "/tʃɑːrdʒ/",
+     "zh": "充電",
+     "exEn": "I charge my tablet every night.",
+     "exZh": "我每天晚上都幫平板充電。"
+    },
+    {
+     "en": "important",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːrtənt/",
+     "zh": "重要的",
+     "exEn": "Sleep is important for kids.",
+     "exZh": "睡眠對孩子很重要。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My phone battery is at two percent, and my charger is at home.",
+     "zh": "我的手機電量只剩百分之二，充電器又放在家裡。",
+     "breakdown": [
+      [
+       "battery",
+       "電量；電池"
+      ],
+      [
+       "percent",
+       "百分之…"
+      ],
+      [
+       "charger",
+       "充電器"
+      ]
+     ]
+    },
+    {
+     "en": "I forget about my phone for a while.",
+     "zh": "我暫時忘了手機的事。",
+     "breakdown": [
+      [
+       "forget about...",
+       "忘了…"
+      ],
+      [
+       "for a while",
+       "一陣子"
+      ]
+     ]
+    },
+    {
+     "en": "Forty-nine are the same sticker of a dancing cat.",
+     "zh": "其中四十九則是同一張跳舞貓咪的貼圖。",
+     "breakdown": [
+      [
+       "the same...",
+       "同一個…"
+      ],
+      [
+       "sticker",
+       "貼圖"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "7:30 a.m. Oh no! My phone battery is at two percent, and my charger is at home. 8:05 a.m. My phone is dead. How can I live without it all day?",
+     "zh": "早上 7:30。糟了！我的手機電量只剩百分之二，充電器又放在家裡。早上 8:05。手機沒電了。我整天沒有手機要怎麼活啊？"
+    },
+    {
+     "en": "12:20 p.m. At lunch, I usually watch videos. Today I talk with Kim and Rosa. Kim tells a funny story about her dog, and we laugh a lot. Talking is fun. I forget about my phone for a while.",
+     "zh": "中午 12:20。午餐時我通常都在看影片。今天我和 Kim、Rosa 聊天。Kim 講了一個她家狗狗的好笑故事，我們笑得好開心。聊天其實很好玩，我暫時忘了手機的事。"
+    },
+    {
+     "en": "4:40 p.m. On the bus, I look out the window. The sky is pink and orange. I usually look down at my screen, so I never see it.",
+     "zh": "下午 4:40。在公車上，我看著窗外。天空是粉紅色和橘色的。我平常都低頭看螢幕，所以從來沒看過。"
+    },
+    {
+     "en": "9:00 p.m. I am home, and I charge my phone. Fifty new messages! Is something important happening? I open them. They are all from my class group chat. Forty-nine are the same sticker of a dancing cat.",
+     "zh": "晚上 9:00。我回到家，把手機充電。五十則新訊息！是發生什麼重要的事了嗎？我打開來看，全都是班上群組傳的。其中四十九則是同一張跳舞貓咪的貼圖。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "battery": "電池；電量",
+    "bus": "公車",
+    "cat": "貓",
+    "charge": "充電",
+    "charger": "充電器",
+    "chat": "聊天（group chat 群組）",
+    "class": "班級",
+    "dancing": "跳舞",
+    "day": "天",
+    "dead": "（電池）沒電的",
+    "dog": "狗",
+    "down": "向下",
+    "fifty": "五十",
+    "forget": "忘記",
+    "forty": "四十",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funny": "好笑的",
+    "group": "群組",
+    "happening": "發生",
+    "home": "家",
+    "important": "重要的",
+    "laugh": "笑",
+    "live": "活；生活",
+    "look": "看",
+    "lot": "很多（a lot 很多）",
+    "lunch": "午餐",
+    "m": "（a.m. 上午；p.m. 下午）",
+    "messages": "訊息",
+    "never": "從來沒有",
+    "new": "新的",
+    "nine": "九",
+    "oh": "噢",
+    "open": "打開",
+    "orange": "橘色的",
+    "p": "（p.m. 下午）",
+    "percent": "百分之…",
+    "phone": "手機",
+    "pink": "粉紅色的",
+    "same": "一樣的",
+    "screen": "螢幕；銀幕",
+    "see": "看見",
+    "sky": "天空",
+    "something": "某個東西",
+    "sticker": "貼圖；貼紙",
+    "story": "故事",
+    "talk": "說話",
+    "talking": "說話",
+    "tells": "說",
+    "today": "今天",
+    "two": "二",
+    "usually": "通常",
+    "videos": "影片（複數）",
+    "watch": "看",
+    "while": "一會兒（for a while 一陣子）",
+    "window": "窗戶",
+    "without": "沒有；不帶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"dead\" mean here?",
+     "options": [
+      "很新的",
+      "沒電的",
+      "死掉的",
+      "壞掉的"
+     ],
+     "answer": 1,
+     "explain": "這裡 My phone is dead 是「手機沒電了」，不是死掉。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "charge",
+      "change",
+      "charm",
+      "large"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 charge（充電）。作者回家才幫手機充電。",
+     "speak": "charge"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the writer see from the bus window?",
+     "options": [
+      "A dancing cat",
+      "Her friend Kim",
+      "A big dog",
+      "A pink and orange sky"
+     ],
+     "answer": 3,
+     "explain": "The sky is pink and orange. 作者在公車上看到粉紅和橘色的天空。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"I usually look down at my screen, so I never see it.\" What does the writer learn?",
+     "options": [
+      "The bus is too slow.",
+      "The sky is always pink.",
+      "The writer misses nice things when looking at a phone.",
+      "The screen is broken."
+     ],
+     "answer": 2,
+     "explain": "作者平常都低頭看手機，所以沒注意到漂亮的天空；手機沒電反而讓作者看到了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "The writer makes a sticker of a cat.",
+      "The writer spends a day without a phone and finds it is not so bad.",
+      "The writer buys a new charger.",
+      "The writer loses a phone on the bus."
+     ],
+     "answer": 1,
+     "explain": "手機沒電的一天，作者和朋友聊天、看見天空，最後發現五十則訊息幾乎都是貼圖。"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Saturday Basketball",
+   "zhTitle": "週六籃球",
+   "topic": "運動",
+   "words": [
+    {
+     "en": "give up",
+     "pos": "phr.",
+     "ipa": "/ɡɪv ʌp/",
+     "zh": "放棄",
+     "exEn": "Don't give up. You can do it!",
+     "exZh": "別放棄，你做得到的！"
+    },
+    {
+     "en": "steal",
+     "pos": "v.",
+     "ipa": "/stiːl/",
+     "zh": "抄（球）；偷",
+     "exEn": "He steals the ball and runs.",
+     "exZh": "他抄到球就往前跑。"
+    },
+    {
+     "en": "shoot",
+     "pos": "v.",
+     "ipa": "/ʃuːt/",
+     "zh": "投籃；射門",
+     "exEn": "She shoots from far away.",
+     "exZh": "她從很遠的地方投籃。"
+    },
+    {
+     "en": "bounce",
+     "pos": "v.",
+     "ipa": "/baʊns/",
+     "zh": "彈跳；反彈",
+     "exEn": "The ball bounces on the floor.",
+     "exZh": "球在地板上彈跳。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But he is fast, and he never gives up.",
+     "zh": "可是他速度很快，而且從不放棄。",
+     "breakdown": [
+      [
+       "fast",
+       "快的"
+      ],
+      [
+       "never give up",
+       "從不放棄"
+      ]
+     ]
+    },
+    {
+     "en": "Nick runs to him and steals it.",
+     "zh": "Nick 衝過去把球抄走。",
+     "breakdown": [
+      [
+       "steal",
+       "抄（球）"
+      ]
+     ]
+    },
+    {
+     "en": "But Brian jumps for the ball, and it bounces off his head.",
+     "zh": "可是 Brian 跳起來搶球，球從他的頭上彈開。",
+     "breakdown": [
+      [
+       "jump for...",
+       "跳起來搶…"
+      ],
+      [
+       "bounce off...",
+       "從…彈開"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every Saturday, Nick plays basketball at the park with some older boys. Nick is the shortest player, so he is usually the last one on a team. But he is fast, and he never gives up.",
+     "zh": "每個星期六，Nick 都會和一些比他大的男生在公園打籃球。Nick 是最矮的球員，所以分隊時他通常是最後一個被選的。可是他速度很快，而且從不放棄。"
+    },
+    {
+     "en": "Today the score is twenty to twenty. The next basket wins. A tall boy named Brian has the ball. Nick runs to him and steals it. He dribbles down the court. Everyone shouts. Nick jumps and shoots.",
+     "zh": "今天比數是二十比二十，下一球進就贏了。一個叫 Brian 的高個子男生拿著球。Nick 衝過去把球抄走，一路運球往前衝。大家都在大叫。Nick 跳起來出手投籃。"
+    },
+    {
+     "en": "The ball hits the rim. It goes around and around. Then it falls out. Nick's heart sinks. But Brian jumps for the ball, and it bounces off his head. It flies up and drops into the basket.",
+     "zh": "球打到籃框，在上面轉啊轉，然後掉了出來。Nick 的心一沉。可是 Brian 跳起來搶球，球從他的頭上彈開，往上飛，然後掉進了籃框。"
+    },
+    {
+     "en": "\"Is that our point?\" Nick asks. Brian rubs his head and laughs. \"Yes,\" he says. \"Next week, you are on my team.\"",
+     "zh": "「那球算我們的分嗎？」Nick 問。Brian 揉揉頭，笑了出來。「算，」他說，「下個星期，你跟我同一隊。」"
+    }
+   ],
+   "gloss": {
+    "around": "在…周圍；到處",
+    "asks": "問",
+    "ball": "球",
+    "basket": "籃框；（籃球的）一球進籃",
+    "basketball": "籃球",
+    "bounces": "彈開；反彈",
+    "boy": "男孩",
+    "boys": "男孩們",
+    "court": "球場",
+    "down": "向下",
+    "dribbles": "運球",
+    "drops": "掉下",
+    "every": "每一個",
+    "everyone": "每個人",
+    "falls": "掉",
+    "fast": "快的；很快地",
+    "flies": "飛",
+    "gives": "（give up 放棄）",
+    "goes": "去；通往",
+    "has": "有",
+    "head": "頭",
+    "heart": "心",
+    "hits": "撞到",
+    "jumps": "跳",
+    "last": "最後的（the last one 最後一個）",
+    "laughs": "笑",
+    "named": "名叫",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "older": "更年長的",
+    "one": "一；一個",
+    "park": "公園",
+    "player": "選手；下棋的人",
+    "plays": "玩；下（棋）",
+    "point": "分數；一分",
+    "rim": "籃框",
+    "rubs": "揉",
+    "runs": "跑",
+    "saturday": "星期六",
+    "says": "說",
+    "score": "比數",
+    "shoots": "投籃",
+    "shortest": "最矮的",
+    "shouts": "大喊",
+    "sinks": "往下沉（his heart sinks 心一沉）",
+    "some": "一些",
+    "steals": "抄（球）；偷",
+    "tall": "高的",
+    "team": "隊伍",
+    "today": "今天",
+    "twenty": "二十",
+    "usually": "通常",
+    "week": "星期",
+    "wins": "贏"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"give up\" mean?",
+     "options": [
+      "放棄",
+      "開始",
+      "贏得",
+      "跳起來"
+     ],
+     "answer": 0,
+     "explain": "give up 是「放棄」。Nick 雖然矮，但從不放棄。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "shot",
+      "shout",
+      "short",
+      "shoot"
+     ],
+     "answer": 3,
+     "explain": "聽到的是 shoot（投籃）。Nick 跳起來投籃。",
+     "speak": "shoot"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the score before the last shot?",
+     "options": [
+      "Twenty to nineteen",
+      "Twenty-one to twenty",
+      "Twenty to twenty",
+      "Ten to twenty"
+     ],
+     "answer": 2,
+     "explain": "Today the score is twenty to twenty. 比數二十比二十。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How does the ball go into the basket?",
+     "options": [
+      "It goes around the rim and drops in.",
+      "It bounces off Brian's head.",
+      "Nick shoots again.",
+      "Brian shoots it in."
+     ],
+     "answer": 1,
+     "explain": "Nick 的球從籃框掉出來，Brian 去搶，球打到他的頭彈進籃框。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story about?",
+     "options": [
+      "Nick misses his shot, but the ball goes in by luck, and Brian wants him on his team.",
+      "Nick is too short to play basketball.",
+      "Brian teaches Nick to dribble.",
+      "Nick hurts his head in a game."
+     ],
+     "answer": 0,
+     "explain": "Nick 的最後一投沒進，球卻碰到 Brian 的頭彈進去，Brian 還邀他下週同隊。"
+    }
+   ]
+  }
+ ]
+}

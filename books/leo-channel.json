@@ -1,0 +1,1854 @@
+{
+ "id": "leo-channel",
+ "level": 1,
+ "title": "Leo's Little Channel",
+ "titleZh": "Leo 的小頻道",
+ "author": "原創故事",
+ "levelNote": "L1・國一入門・每課約 210–240 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#0f8b8d",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "愛下棋、愛桌遊的國一生 Leo 開了一個只給親友看的小頻道。第一支影片只有 3 個人看，還收到一則超傷人的留言……他和妹妹、好朋友能拍出讓大家笑翻的影片嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Big Idea",
+   "zhTitle": "大點子",
+   "words": [
+    {
+     "en": "channel",
+     "pos": "n.",
+     "ipa": "/ˈtʃænəl/",
+     "zh": "頻道",
+     "exEn": "My cousin has a cooking channel.",
+     "exZh": "我表哥有一個做菜頻道。"
+    },
+    {
+     "en": "safe",
+     "pos": "adj.",
+     "ipa": "/seɪf/",
+     "zh": "安全的",
+     "exEn": "Is this park safe at night?",
+     "exZh": "這座公園晚上安全嗎？"
+    },
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/ruːl/",
+     "zh": "規則",
+     "exEn": "We have a rule: no phones at dinner.",
+     "exZh": "我們有一條規則：吃晚餐時不能用手機。"
+    },
+    {
+     "en": "private",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/",
+     "zh": "私人的；不公開的",
+     "exEn": "This is my private diary.",
+     "exZh": "這是我的私人日記。"
+    },
+    {
+     "en": "face",
+     "pos": "n.",
+     "ipa": "/feɪs/",
+     "zh": "臉",
+     "exEn": "Wash your face before bed.",
+     "exZh": "睡前要洗臉。"
+    },
+    {
+     "en": "promise",
+     "pos": "n.",
+     "ipa": "/ˈprɑːmɪs/",
+     "zh": "承諾；保證",
+     "exEn": "I always keep my promise.",
+     "exZh": "我一定會遵守承諾。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Only family and friends can watch.",
+     "zh": "只有家人和朋友可以看。",
+     "breakdown": [
+      [
+       "only",
+       "只有"
+      ],
+      [
+       "family and friends",
+       "家人和朋友"
+      ]
+     ]
+    },
+    {
+     "en": "Leo does not need to show his face.",
+     "zh": "Leo 不需要露臉。",
+     "breakdown": [
+      [
+       "does not need to",
+       "不需要"
+      ],
+      [
+       "show his face",
+       "露臉"
+      ]
+     ]
+    },
+    {
+     "en": "He can show only his hands and the game.",
+     "zh": "他可以只拍他的手和遊戲。",
+     "breakdown": [
+      [
+       "show only ...",
+       "只展示……"
+      ],
+      [
+       "hands",
+       "雙手"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Leo is twelve. He is in the seventh grade. He loves chess and board games. After school, he often plays chess with his dad or his little sister, Ivy. Ivy is nine, and she cheats a little. Leo also loves game videos. He watches them on his tablet every night.",
+     "zh": "Leo 十二歲，是國一生。他超愛西洋棋和桌遊。放學後，他常常跟爸爸或妹妹 Ivy 下棋。Ivy 九歲，下棋時會偷偷作弊一點點。Leo 也很愛看遊戲影片，每天晚上都用平板看。"
+    },
+    {
+     "en": "One night, Leo has a big idea. \"I want my own channel,\" he says at dinner. \"I can make videos about board games.\" Mom stops eating. Dad puts down his chopsticks. Ivy shouts, \"Can I be in it?\"",
+     "zh": "有一天晚上，Leo 想到一個大點子。「我想要有自己的頻道，」他在吃晚餐時說，「我可以拍介紹桌遊的影片。」媽媽停下來不吃了，爸爸放下筷子。Ivy 大喊：「我可以上鏡頭嗎？」"
+    },
+    {
+     "en": "\"The internet is not always safe,\" Mom says. \"Some people are not kind.\" Leo nods. \"I know. I can be careful.\" Dad thinks for a long time. Then he says, \"Okay. But we need some rules.\"",
+     "zh": "「網路不一定都很安全，」媽媽說，「有些人不太友善。」Leo 點點頭。「我知道，我會小心。」爸爸想了很久，然後說：「好吧，但我們需要訂一些規則。」"
+    },
+    {
+     "en": "Dad writes the rules on a piece of paper. Rule one: The channel is private. Only family and friends can watch. Rule two: No real name, no school name, and no address. Rule three: Leo does not need to show his face. He can show only his hands and the game. Rule four: Homework comes first. Leo reads the rules two times. Then he writes his name at the bottom. \"It's a promise,\" he says.",
+     "zh": "爸爸把規則寫在一張紙上。第一條：頻道設為私人，只有家人和朋友可以看。第二條：不寫真名、不寫學校名稱、不寫地址。第三條：Leo 不用露臉，只拍他的手和遊戲就好。第四條：功課第一。Leo 把規則讀了兩遍，然後在最下面寫上自己的名字。「我保證，」他說。"
+    },
+    {
+     "en": "Dad gives Leo his old phone. \"You can use this for your videos,\" he says. Leo holds the phone with both hands. His first video is on Saturday. But then he stops. What can he say in a video? He has no idea!",
+     "zh": "爸爸把他的舊手機給了 Leo。「你可以用這支拍影片，」他說。Leo 用雙手捧著手機。他的第一支影片要在星期六拍。可是他突然愣住了：在影片裡要說什麼呢？他完全不知道！"
+    }
+   ],
+   "gloss": {
+    "address": "地址",
+    "after": "在…之後",
+    "always": "總是；永遠",
+    "big": "大的",
+    "board": "棋盤",
+    "both": "兩個都",
+    "bottom": "最下面；底部",
+    "careful": "小心的",
+    "channel": "頻道",
+    "cheats": "作弊",
+    "chess": "西洋棋",
+    "chopsticks": "筷子",
+    "comes": "排在（comes first 排第一）",
+    "dad": "爸爸",
+    "dinner": "晚餐",
+    "down": "向下",
+    "eating": "吃",
+    "every": "每一個",
+    "face": "臉",
+    "family": "家人；家庭",
+    "first": "第一；優先",
+    "four": "四",
+    "friends": "朋友們",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gives": "給",
+    "grade": "年級",
+    "hands": "手（複數）",
+    "has": "有",
+    "holds": "拿著；捧著",
+    "homework": "功課",
+    "idea": "點子；主意",
+    "internet": "網路",
+    "kind": "友善的；親切的",
+    "know": "認識；知道",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "loves": "很愛",
+    "make": "做；製作",
+    "mom": "媽媽",
+    "name": "名字",
+    "need": "需要",
+    "night": "晚上",
+    "nine": "九",
+    "nods": "點頭",
+    "often": "常常",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "own": "自己的",
+    "paper": "紙",
+    "people": "人們",
+    "phone": "手機",
+    "piece": "一張（a piece of paper 一張紙）",
+    "plays": "玩；下（棋）",
+    "private": "私人的；不公開的",
+    "promise": "承諾；保證",
+    "puts": "放",
+    "reads": "讀",
+    "real": "真的；真實的",
+    "rule": "規則",
+    "rules": "規則",
+    "safe": "安全的",
+    "saturday": "星期六",
+    "say": "說",
+    "says": "說",
+    "school": "學校",
+    "seventh": "第七的（seventh grade 七年級＝國一）",
+    "shouts": "大喊",
+    "show": "展示；給……看（show his face 露臉）",
+    "sister": "姊妹",
+    "some": "一些",
+    "stops": "停下來",
+    "tablet": "平板電腦",
+    "thinks": "想",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "twelve": "十二",
+    "two": "二",
+    "use": "使用",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "want": "想要",
+    "watch": "看",
+    "watches": "看",
+    "writes": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"private\" mean?",
+     "options": [
+      "私人的；不公開的",
+      "免費的",
+      "有名的",
+      "很吵的"
+     ],
+     "answer": 0,
+     "explain": "private = 私人的、不公開的。Leo 的頻道只給家人和朋友看。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rule",
+      "role",
+      "rude",
+      "ruler"
+     ],
+     "answer": 0,
+     "explain": "rule 是「規則」，爸爸幫 Leo 訂了四條規則。",
+     "speak": "rule"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"The internet is not always ____,\" Mom says.",
+     "options": [
+      "safe",
+      "fast",
+      "old",
+      "free"
+     ],
+     "answer": 0,
+     "explain": "媽媽擔心網路不一定安全：The internet is not always safe."
+    },
+    {
+     "type": "reading",
+     "prompt": "Who cheats a little at chess?",
+     "options": [
+      "Ivy",
+      "Leo",
+      "Dad",
+      "Mom"
+     ],
+     "answer": 0,
+     "explain": "Ivy is nine, and she cheats a little.（Ivy 下棋會作弊一點點。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which is NOT one of Dad's rules?",
+     "options": [
+      "Leo must show his face.",
+      "Homework comes first.",
+      "Only family and friends can watch.",
+      "No real name or school name."
+     ],
+     "answer": 0,
+     "explain": "規則三說 Leo 不用露臉（does not need to show his face），所以「一定要露臉」不是規則。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Leo write his name under the rules?",
+     "options": [
+      "To show he promises to follow them.",
+      "Because Dad can't write.",
+      "To practice his writing.",
+      "Because it is his homework."
+     ],
+     "answer": 0,
+     "explain": "他寫完名字說 \"It's a promise.\"，表示他保證會遵守規則。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Leo wants a channel, and his family makes rules.",
+      "Leo wins a big chess game.",
+      "Ivy starts her own channel.",
+      "Dad buys Leo a new phone."
+     ],
+     "answer": 0,
+     "explain": "這課講 Leo 想開頻道，家人和他一起訂了安全規則。爸爸給的是舊手機，不是新的。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Only Three Views",
+   "zhTitle": "只有三個人看",
+   "words": [
+    {
+     "en": "record",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːrd/",
+     "zh": "錄影；錄音",
+     "exEn": "Let's record a song together.",
+     "exZh": "我們一起錄一首歌吧。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "Everyone makes mistakes.",
+     "exZh": "每個人都會犯錯。"
+    },
+    {
+     "en": "edit",
+     "pos": "v.",
+     "ipa": "/ˈedɪt/",
+     "zh": "剪輯；編輯",
+     "exEn": "I edit my photos on my phone.",
+     "exZh": "我用手機修我的照片。"
+    },
+    {
+     "en": "title",
+     "pos": "n.",
+     "ipa": "/ˈtaɪtəl/",
+     "zh": "標題；名稱",
+     "exEn": "What is the title of this book?",
+     "exZh": "這本書的書名是什麼？"
+    },
+    {
+     "en": "view",
+     "pos": "n.",
+     "ipa": "/vjuː/",
+     "zh": "（影片的）觀看次數",
+     "exEn": "The video has one hundred views.",
+     "exZh": "這支影片有一百次觀看。"
+    },
+    {
+     "en": "boring",
+     "pos": "adj.",
+     "ipa": "/ˈbɔːrɪŋ/",
+     "zh": "無聊的",
+     "exEn": "This movie is so boring.",
+     "exZh": "這部電影好無聊。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each time, he makes a mistake.",
+     "zh": "每一次他都出錯。",
+     "breakdown": [
+      [
+       "each time",
+       "每一次"
+      ],
+      [
+       "make a mistake",
+       "犯錯"
+      ]
+     ]
+    },
+    {
+     "en": "Next, he needs to edit it.",
+     "zh": "接下來，他需要剪輯影片。",
+     "breakdown": [
+      [
+       "next",
+       "接下來"
+      ],
+      [
+       "need to",
+       "需要"
+      ]
+     ]
+    },
+    {
+     "en": "Your title is boring.",
+     "zh": "你的標題很無聊。",
+     "breakdown": [
+      [
+       "title",
+       "標題"
+      ],
+      [
+       "boring",
+       "無聊的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday morning, Leo gets ready. He puts the chessboard on his desk. He puts the phone on a pile of books. The camera looks down at the board. Only his hands are in the picture. Perfect.",
+     "zh": "星期六早上，Leo 開始準備。他把西洋棋盤放在書桌上，再把手機架在一疊書上。鏡頭往下拍著棋盤，畫面裡只有他的手。完美。"
+    },
+    {
+     "en": "Leo presses the red button. \"Hello, everyone! Today I want to show you... um... the knight.\" He stops. He starts again. \"Hi! The knight moves like... um...\" He stops again. Leo records the video eleven times. Each time, he makes a mistake. Ivy watches from the door and laughs. \"Go away!\" Leo says.",
+     "zh": "Leo 按下紅色按鈕。「大家好！今天我要介紹……嗯……騎士。」他停下來，重新開始。「嗨！騎士的走法像……嗯……」他又停了。Leo 這支影片錄了十一次，每次都出錯。Ivy 站在門口看著，一直笑。「走開啦！」Leo 說。"
+    },
+    {
+     "en": "At last, he has a good one. Next, he needs to edit it. Dad shows him a free app on the laptop. Leo cuts out all the \"ums.\" He adds some soft music. The video is only three minutes long, but it takes two hours to edit! Then he types a title: \"Chess Video 1.\" He shares the link in the family chat.",
+     "zh": "終於，他拍到一支不錯的了。接下來要剪片。爸爸教他用筆電上一個免費的程式。Leo 把所有的「嗯」都剪掉，再加上一點輕柔的音樂。影片只有三分鐘長，卻花了兩個小時剪！然後他打上標題：「西洋棋影片 1」。他把連結分享到家庭群組。"
+    },
+    {
+     "en": "The next morning, Leo checks his channel. Three views. Only three: Mom, Dad, and Grandma. Grandma writes, \"Very good! What is a knight?\" Leo puts his head on the desk. \"Nobody wants to watch it,\" he says.",
+     "zh": "隔天早上，Leo 打開他的頻道看。三次觀看，只有三次：媽媽、爸爸和奶奶。奶奶留言：「很棒！騎士是什麼？」Leo 把頭趴在書桌上。「根本沒人想看嘛，」他說。"
+    },
+    {
+     "en": "Ivy looks at the screen. \"Of course nobody wants to watch it,\" she says. \"Your title is boring.\" Leo looks up. \"Do you have a better idea?\" Ivy smiles. \"Maybe. But it costs three cookies.\"",
+     "zh": "Ivy 看著螢幕。「當然沒人想看啊，」她說，「你的標題好無聊。」Leo 抬起頭。「那妳有更好的點子嗎？」Ivy 笑了。「也許有喔。不過要付三塊餅乾。」"
+    }
+   ],
+   "gloss": {
+    "adds": "加上；補充",
+    "again": "再一次",
+    "all": "全部",
+    "app": "應用程式",
+    "away": "離開；遠離",
+    "better": "更好的；比較",
+    "board": "棋盤",
+    "books": "書",
+    "boring": "無聊的",
+    "button": "按鈕",
+    "camera": "鏡頭；相機",
+    "channel": "頻道",
+    "chat": "聊天群組",
+    "checks": "查看",
+    "chess": "西洋棋",
+    "chessboard": "西洋棋盤",
+    "cookies": "餅乾",
+    "costs": "要價；要付",
+    "course": "當然（of course）",
+    "cuts": "剪掉（cut out）",
+    "dad": "爸爸",
+    "desk": "書桌",
+    "door": "門",
+    "down": "向下",
+    "each": "每一個",
+    "edit": "剪輯",
+    "eleven": "十一",
+    "everyone": "大家",
+    "family": "家人；家庭",
+    "free": "免費的",
+    "gets": "變得（get ready 準備好）",
+    "go": "走（Go away! 走開！）",
+    "good": "好的",
+    "grandma": "奶奶；外婆",
+    "hands": "手（複數）",
+    "has": "有",
+    "have": "有",
+    "head": "頭",
+    "hello": "喂；哈囉",
+    "hi": "嗨",
+    "hours": "小時（複數）",
+    "idea": "點子",
+    "knight": "騎士（西洋棋棋子）",
+    "laptop": "筆電",
+    "last": "最後（at last 終於）",
+    "laughs": "笑",
+    "like": "喜歡；像",
+    "link": "連結",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "makes": "做",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "morning": "早上",
+    "moves": "移動；走（棋）",
+    "music": "音樂",
+    "needs": "需要",
+    "next": "接下來；下一個",
+    "nobody": "沒有人",
+    "one": "一；一個",
+    "only": "只有",
+    "perfect": "完美的",
+    "phone": "手機",
+    "picture": "畫面",
+    "pile": "一疊；一堆",
+    "presses": "按",
+    "puts": "放",
+    "ready": "準備好的",
+    "records": "錄影",
+    "red": "紅色的",
+    "saturday": "星期六",
+    "says": "說",
+    "screen": "螢幕",
+    "shares": "分享",
+    "show": "給……看；介紹",
+    "shows": "教；給……看",
+    "smiles": "微笑",
+    "soft": "輕柔的",
+    "some": "一些",
+    "starts": "開始",
+    "stops": "停止",
+    "takes": "花（時間）",
+    "three": "三",
+    "time": "次；時間",
+    "times": "次",
+    "title": "標題",
+    "today": "今天",
+    "two": "二",
+    "types": "打（字）",
+    "um": "嗯",
+    "ums": "「嗯」（說話卡住時的聲音）",
+    "video": "影片",
+    "views": "觀看次數",
+    "want": "想要",
+    "wants": "想要",
+    "watch": "看",
+    "watches": "看",
+    "writes": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"edit\" mean?",
+     "options": [
+      "剪輯；編輯",
+      "購買",
+      "寄送",
+      "畫畫"
+     ],
+     "answer": 0,
+     "explain": "edit = 剪輯。Leo 把影片裡的「嗯」都剪掉。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "title",
+      "little",
+      "table",
+      "tight"
+     ],
+     "answer": 0,
+     "explain": "title 是「標題」。",
+     "speak": "title"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Leo ____ the video eleven times.",
+     "options": [
+      "records",
+      "watches",
+      "buys",
+      "forgets"
+     ],
+     "answer": 0,
+     "explain": "Leo records the video eleven times.（他錄了十一次。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Leo put the phone?",
+     "options": [
+      "On a pile of books",
+      "On the floor",
+      "In Ivy's hands",
+      "On Dad's laptop"
+     ],
+     "answer": 0,
+     "explain": "He puts the phone on a pile of books.（他把手機架在一疊書上。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who are the three viewers?",
+     "options": [
+      "Mom, Dad, and Grandma",
+      "Ivy, Owen, and Mom",
+      "Three friends from class",
+      "Dad, Ivy, and Grandma"
+     ],
+     "answer": 0,
+     "explain": "Only three: Mom, Dad, and Grandma."
+    },
+    {
+     "type": "infer",
+     "prompt": "Grandma asks, \"What is a knight?\" What does this tell us?",
+     "options": [
+      "Grandma does not know much about chess.",
+      "Grandma is a chess teacher.",
+      "Grandma does not like the video.",
+      "Grandma cannot see the video."
+     ],
+     "answer": 0,
+     "explain": "奶奶問「騎士是什麼？」，表示她不太懂西洋棋。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Leo makes his first video, but only three people watch it.",
+      "Leo wins a chess game against Ivy.",
+      "Ivy makes a video about cookies.",
+      "Dad teaches Leo how to play chess."
+     ],
+     "answer": 0,
+     "explain": "這課講 Leo 拍、剪第一支影片，結果只有三個人看。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Horse in Sunglasses",
+   "zhTitle": "戴墨鏡的馬",
+   "words": [
+    {
+     "en": "draw",
+     "pos": "v.",
+     "ipa": "/drɔː/",
+     "zh": "畫",
+     "exEn": "Can you draw a cat?",
+     "exZh": "你會畫貓嗎？"
+    },
+    {
+     "en": "funny",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/",
+     "zh": "好笑的",
+     "exEn": "My dad tells funny stories.",
+     "exZh": "我爸爸會講好笑的故事。"
+    },
+    {
+     "en": "slowly",
+     "pos": "adv.",
+     "ipa": "/ˈsloʊli/",
+     "zh": "慢慢地",
+     "exEn": "Please read slowly.",
+     "exZh": "請慢慢唸。"
+    },
+    {
+     "en": "together",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðɚ/",
+     "zh": "一起",
+     "exEn": "We eat lunch together.",
+     "exZh": "我們一起吃午餐。"
+    },
+    {
+     "en": "luck",
+     "pos": "n.",
+     "ipa": "/lʌk/",
+     "zh": "運氣",
+     "exEn": "Good luck on your test!",
+     "exZh": "祝你考試順利！"
+    },
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑːment/",
+     "zh": "留言；評論",
+     "exEn": "She writes a nice comment.",
+     "exZh": "她留了一則很暖心的留言。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "People can hear a smile.",
+     "zh": "別人聽得出你在笑。",
+     "breakdown": [
+      [
+       "people",
+       "人們；別人"
+      ],
+      [
+       "hear a smile",
+       "聽得出笑容"
+      ]
+     ]
+    },
+    {
+     "en": "The boys make a new video together.",
+     "zh": "兩個男生一起拍了一支新影片。",
+     "breakdown": [
+      [
+       "make a video",
+       "拍影片"
+      ],
+      [
+       "together",
+       "一起"
+      ]
+     ]
+    },
+    {
+     "en": "Leo reads it, and his smile goes away.",
+     "zh": "Leo 讀了之後，笑容就不見了。",
+     "breakdown": [
+      [
+       "go away",
+       "消失；不見"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Leo gives Ivy three cookies. She eats two and gives one back. \"Okay, watch this,\" she says. She takes out her colored pencils and draws a knight. In chess, the knight looks like a horse. Then she draws sunglasses on the horse. It looks cool and funny. \"This is the picture for your video,\" she says.",
+     "zh": "Leo 給了 Ivy 三塊餅乾。她吃了兩塊，還回一塊。「好，看好喔，」她說。她拿出色鉛筆，畫了一個騎士。在西洋棋裡，騎士長得像一匹馬。接著她在馬臉上畫了一副墨鏡，看起來又酷又好笑。「這就是你影片的封面圖，」她說。"
+    },
+    {
+     "en": "Then Ivy fixes the title. \"Chess Video 1\" becomes \"This Horse Can't Walk Straight!\" Leo laughs. \"That's true,\" he says. \"The knight moves like the letter L.\" Ivy has one more tip. \"Talk slowly,\" she says. \"And smile. People can hear a smile.\"",
+     "zh": "然後 Ivy 改了標題。「西洋棋影片 1」變成了「這匹馬不會走直線！」Leo 笑了。「說得沒錯，」他說，「騎士是走 L 形的。」Ivy 還有一個小建議。「講慢一點，」她說，「還有要微笑。別人聽得出你在笑。」"
+    },
+    {
+     "en": "On Sunday, Leo's friend Owen comes over. Owen is loud, and he loves board games too. The boys make a new video together. They play a race game with dice and little cars. Ivy holds the phone. Owen rolls a six and dances. Leo rolls a one three times. \"Bad luck, Leo!\" Owen shouts. Everyone laughs.",
+     "zh": "星期天，Leo 的朋友 Owen 來家裡玩。Owen 嗓門很大，也超愛桌遊。兩個男生一起拍了一支新影片。他們玩一個用骰子和小汽車的賽跑遊戲，Ivy 負責拿手機拍。Owen 擲出六點，開心得跳起舞來；Leo 連續三次擲出一點。「Leo，你運氣好差！」Owen 大喊。大家都笑了。"
+    },
+    {
+     "en": "That night, Leo edits the new video. He puts Ivy's picture at the start. He shares the link with Owen and some friends from class. By Monday, the video has twenty-five views and five comments. \"So funny!\" \"Owen's dance is the best!\" \"Make more!\" Leo smiles all day at school.",
+     "zh": "那天晚上，Leo 剪了新影片，把 Ivy 畫的圖放在開頭。他把連結分享給 Owen 和班上幾個朋友。到了星期一，影片有了二十五次觀看和五則留言。「好好笑！」「Owen 的舞最讚！」「多拍一點！」Leo 在學校笑了一整天。"
+    },
+    {
+     "en": "On Tuesday night, Leo checks his channel again. There is a new comment from someone called \"NoFun_88.\" Leo reads it, and his smile goes away. It says, \"Worst video ever. I can't hear you. Stop making videos.\"",
+     "zh": "星期二晚上，Leo 又去看他的頻道。有一則新留言，來自一個叫「NoFun_88」的人。Leo 讀了之後，笑容不見了。留言寫著：「史上最爛的影片。根本聽不到你在講什麼。別再拍了。」"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "away": "離開；不見",
+    "back": "回來；還回去",
+    "bad": "不好的",
+    "becomes": "變成",
+    "best": "最好的",
+    "board": "棋盤",
+    "boys": "男孩們",
+    "called": "叫做……的",
+    "cars": "小汽車",
+    "channel": "頻道",
+    "checks": "查看",
+    "chess": "西洋棋",
+    "class": "班級",
+    "colored": "彩色的（colored pencils 色鉛筆）",
+    "comes": "來（come over 來家裡玩）",
+    "comment": "留言",
+    "comments": "留言（複數）",
+    "cookies": "餅乾",
+    "cool": "酷的",
+    "dance": "舞蹈；跳舞",
+    "dances": "跳舞",
+    "day": "天",
+    "dice": "骰子",
+    "draws": "畫",
+    "eats": "吃",
+    "edits": "剪輯",
+    "ever": "有史以來",
+    "everyone": "每個人",
+    "five": "五",
+    "fixes": "修改",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "funny": "好笑的",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gives": "給",
+    "goes": "變得；走（go away 不見）",
+    "has": "有",
+    "hear": "聽到",
+    "holds": "拿著",
+    "horse": "馬",
+    "knight": "騎士（西洋棋的棋子）",
+    "l": "字母 L",
+    "laughs": "笑",
+    "letter": "字母",
+    "like": "喜歡；像",
+    "link": "連結",
+    "little": "一點；小的",
+    "looks": "看；看起來",
+    "loud": "大聲的",
+    "loves": "很愛",
+    "luck": "運氣",
+    "make": "做；製作",
+    "making": "拍；做",
+    "monday": "星期一",
+    "more": "更多",
+    "moves": "移動",
+    "new": "新的",
+    "night": "晚上",
+    "okay": "好的",
+    "one": "一；一個",
+    "pencils": "鉛筆",
+    "people": "人們",
+    "phone": "手機",
+    "picture": "圖片",
+    "play": "玩；下（棋）",
+    "puts": "放",
+    "race": "賽跑",
+    "reads": "讀",
+    "rolls": "擲（骰子）",
+    "says": "說",
+    "school": "學校",
+    "shares": "分享",
+    "shouts": "大喊",
+    "six": "六",
+    "slowly": "慢慢地",
+    "smile": "微笑",
+    "smiles": "微笑",
+    "some": "一些",
+    "someone": "某人",
+    "start": "開頭",
+    "stop": "停止",
+    "straight": "直直地",
+    "sunday": "星期天",
+    "sunglasses": "太陽眼鏡；墨鏡",
+    "takes": "拿；花（時間）",
+    "talk": "說話",
+    "three": "三",
+    "times": "次",
+    "tip": "小建議；訣竅",
+    "title": "標題",
+    "together": "一起",
+    "true": "真的",
+    "tuesday": "星期二",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "views": "觀看次數",
+    "walk": "走路",
+    "watch": "看",
+    "worst": "最糟的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"luck\" mean?",
+     "options": [
+      "運氣",
+      "規則",
+      "遊戲",
+      "骰子"
+     ],
+     "answer": 0,
+     "explain": "Bad luck = 運氣不好。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "draw",
+      "drop",
+      "dry",
+      "straw"
+     ],
+     "answer": 0,
+     "explain": "draw 是「畫」，Ivy 畫了一匹戴墨鏡的馬。",
+     "speak": "draw"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Talk ____,\" she says. \"And smile.\"",
+     "options": [
+      "slowly",
+      "loudly",
+      "quickly",
+      "sadly"
+     ],
+     "answer": 0,
+     "explain": "Ivy 建議 Leo 講慢一點：Talk slowly."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ivy draw on the horse?",
+     "options": [
+      "Sunglasses",
+      "A hat",
+      "A big smile",
+      "Cookies"
+     ],
+     "answer": 0,
+     "explain": "Then she draws sunglasses on the horse."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many views does the new video have by Monday?",
+     "options": [
+      "Twenty-five",
+      "Three",
+      "Five",
+      "Eighty-eight"
+     ],
+     "answer": 0,
+     "explain": "By Monday, the video has twenty-five views and five comments. 五是留言數，不是觀看數。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Owen rolls a six and dances.\" What does \"rolls\" mean here?",
+     "options": [
+      "擲（骰子）",
+      "吃",
+      "畫",
+      "唱"
+     ],
+     "answer": 0,
+     "explain": "他們在玩用骰子的遊戲，rolls a six 就是擲出六點。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Ivy and Owen help Leo, but then he gets a mean comment.",
+      "Leo stops making videos.",
+      "Owen makes his own channel.",
+      "Ivy wins a drawing contest."
+     ],
+     "answer": 0,
+     "explain": "Ivy 和 Owen 幫 Leo 做出更受歡迎的影片，最後卻來了一則難聽的留言。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Mean Comment",
+   "zhTitle": "不友善的留言",
+   "words": [
+    {
+     "en": "hurt",
+     "pos": "v.",
+     "ipa": "/hɝːt/",
+     "zh": "使受傷；使難過",
+     "exEn": "My leg hurts.",
+     "exZh": "我的腿好痛。"
+    },
+    {
+     "en": "angry",
+     "pos": "adj.",
+     "ipa": "/ˈæŋɡri/",
+     "zh": "生氣的",
+     "exEn": "Dad is angry about the mess.",
+     "exZh": "爸爸對那一團亂很生氣。"
+    },
+    {
+     "en": "delete",
+     "pos": "v.",
+     "ipa": "/dɪˈliːt/",
+     "zh": "刪除",
+     "exEn": "Please delete this photo.",
+     "exZh": "請刪掉這張照片。"
+    },
+    {
+     "en": "mean",
+     "pos": "adj.",
+     "ipa": "/miːn/",
+     "zh": "刻薄的；不友善的",
+     "exEn": "Don't be mean to your sister.",
+     "exZh": "不要對你妹妹那麼兇。"
+    },
+    {
+     "en": "block",
+     "pos": "v.",
+     "ipa": "/blɑːk/",
+     "zh": "封鎖",
+     "exEn": "You can block that account.",
+     "exZh": "你可以封鎖那個帳號。"
+    },
+    {
+     "en": "useful",
+     "pos": "adj.",
+     "ipa": "/ˈjuːsfəl/",
+     "zh": "有用的",
+     "exEn": "This app is very useful.",
+     "exZh": "這個應用程式很有用。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "First, never answer when you are angry.",
+     "zh": "第一，生氣的時候絕對不要回覆。",
+     "breakdown": [
+      [
+       "never",
+       "絕對不要"
+      ],
+      [
+       "when you are angry",
+       "當你生氣的時候"
+      ]
+     ]
+    },
+    {
+     "en": "Throw away the mean part.",
+     "zh": "把難聽的部分丟掉。",
+     "breakdown": [
+      [
+       "throw away",
+       "丟掉"
+      ],
+      [
+       "mean",
+       "刻薄的；難聽的"
+      ]
+     ]
+    },
+    {
+     "en": "Leo opens his mouth, but no words come out.",
+     "zh": "Leo 張開嘴巴，卻一個字也說不出來。",
+     "breakdown": [
+      [
+       "open his mouth",
+       "張開嘴"
+      ],
+      [
+       "no words come out",
+       "說不出話"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Leo reads the comment again and again. \"Worst video ever.\" His face feels hot. He does not want to eat dinner. He does not want to play chess with Ivy. He puts the phone under his pillow and lies on his bed.",
+     "zh": "Leo 把那則留言讀了一遍又一遍。「史上最爛的影片。」他覺得臉好燙。他不想吃晚餐，也不想跟 Ivy 下棋。他把手機塞到枕頭底下，躺在床上。"
+    },
+    {
+     "en": "Mom knocks on the door. \"Are you okay?\" she asks. Leo shows her the comment. Mom reads it and sits down next to him. \"That really hurts,\" she says. \"I'm sorry.\" Leo looks at the floor. \"Maybe it's true. Maybe my videos are bad.\"",
+     "zh": "媽媽敲敲門。「你還好嗎？」她問。Leo 把留言拿給她看。媽媽看完，在他旁邊坐下。「這真的很傷人，」她說，「媽媽好心疼。」Leo 盯著地板。「也許它說的是真的。也許我的影片真的很爛。」"
+    },
+    {
+     "en": "Mom thinks for a moment. \"Let's think about this together,\" she says. \"First, never answer when you are angry. Second, you can delete a mean comment. You can also block the person. Third, always tell us. You did that. Good job.\"",
+     "zh": "媽媽想了一下。「我們一起想想看，」她說，「第一，生氣的時候絕對不要回覆。第二，你可以刪掉不友善的留言，也可以封鎖那個人。第三，一定要告訴我們。你做到了，很棒。」"
+    },
+    {
+     "en": "Then Mom asks a question. \"Is there anything useful in it?\" Leo reads it one more time. \"I can't hear you.\" He thinks about the race game video. \"Owen is loud, but my voice is really quiet,\" he says. Mom nods. \"So that part is useful. Keep the useful part. Throw away the mean part.\"",
+     "zh": "接著媽媽問了一個問題：「裡面有沒有什麼有用的地方？」Leo 又讀了一次。「根本聽不到你在講什麼。」他想起那支賽跑遊戲的影片。「Owen 很大聲，可是我的聲音真的很小，」他說。媽媽點點頭。「那這部分就有用。把有用的留下，把難聽的丟掉。」"
+    },
+    {
+     "en": "Leo deletes the comment. He feels a little better. The next day, Mr. Lin, the teacher of the board game club, stops him in the hall. \"Owen says you have a channel,\" he says. \"Can you share it with our club next Friday?\" Leo opens his mouth, but no words come out.",
+     "zh": "Leo 刪掉了那則留言，覺得好過了一點。隔天，桌遊社的指導老師林老師在走廊上叫住他。「Owen 說你有一個頻道，」他說，「下星期五你可以在社團分享一下嗎？」Leo 張開嘴巴，卻一個字也說不出來。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "always": "總是；永遠",
+    "angry": "生氣的",
+    "answer": "回覆；回答",
+    "anything": "任何事物",
+    "asks": "問",
+    "away": "離開；遠離",
+    "bad": "不好的；很爛的",
+    "bed": "床",
+    "better": "好一點",
+    "block": "封鎖",
+    "board": "棋盤",
+    "channel": "頻道",
+    "chess": "西洋棋",
+    "club": "社團",
+    "come": "來",
+    "comment": "留言",
+    "day": "天",
+    "delete": "刪除",
+    "deletes": "刪除",
+    "dinner": "晚餐",
+    "door": "門",
+    "down": "向下",
+    "eat": "吃",
+    "ever": "有史以來",
+    "face": "臉",
+    "feels": "覺得；感覺",
+    "first": "第一",
+    "floor": "地板",
+    "friday": "星期五",
+    "game": "比賽；一盤棋；遊戲",
+    "good": "好的",
+    "hall": "走廊",
+    "have": "有",
+    "hear": "聽到",
+    "hot": "燙的；熱的",
+    "hurts": "使人難過；傷人",
+    "job": "工作（Good job! 做得好！）",
+    "keep": "留著",
+    "knocks": "敲（門）",
+    "lies": "躺",
+    "little": "一點；小的",
+    "looks": "看；看起來",
+    "loud": "大聲的",
+    "maybe": "也許",
+    "mean": "刻薄的；不友善的",
+    "mom": "媽媽",
+    "moment": "一下子；片刻",
+    "more": "更多",
+    "mouth": "嘴巴",
+    "mr": "先生（稱謂）",
+    "never": "絕對不要；從不",
+    "next": "下一個；旁邊（next to）",
+    "nods": "點頭",
+    "okay": "好的",
+    "one": "一；一個",
+    "opens": "打開",
+    "part": "部分",
+    "person": "人",
+    "phone": "手機",
+    "pillow": "枕頭",
+    "play": "玩；下（棋）",
+    "puts": "放",
+    "question": "問題",
+    "quiet": "小聲的",
+    "race": "賽跑",
+    "reads": "讀",
+    "really": "真的",
+    "says": "說",
+    "second": "第二",
+    "share": "分享",
+    "shows": "給……看",
+    "sits": "坐",
+    "sorry": "遺憾的；抱歉的",
+    "stops": "叫住；停下",
+    "teacher": "老師",
+    "tell": "說；告訴",
+    "think": "想；思考",
+    "thinks": "想",
+    "third": "第三",
+    "throw": "丟",
+    "time": "時間；次",
+    "together": "一起",
+    "true": "真的",
+    "under": "在…下面",
+    "useful": "有用的",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "voice": "聲音",
+    "want": "想要",
+    "words": "話；字",
+    "worst": "最糟的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"delete\" mean?",
+     "options": [
+      "刪除",
+      "複製",
+      "按讚",
+      "分享"
+     ],
+     "answer": 0,
+     "explain": "Leo deletes the comment.（Leo 刪掉那則留言。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "angry",
+      "hungry",
+      "anger",
+      "angle"
+     ],
+     "answer": 0,
+     "explain": "angry 是「生氣的」。",
+     "speak": "angry"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"You can also ____ the person.\"",
+     "options": [
+      "block",
+      "draw",
+      "visit",
+      "record"
+     ],
+     "answer": 0,
+     "explain": "媽媽說可以刪留言，也可以封鎖那個人：block the person."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Leo put his phone?",
+     "options": [
+      "Under his pillow",
+      "On his desk",
+      "In his bag",
+      "On the floor"
+     ],
+     "answer": 0,
+     "explain": "He puts the phone under his pillow."
+    },
+    {
+     "type": "reading",
+     "prompt": "What useful thing does Leo learn from the comment?",
+     "options": [
+      "His voice is too quiet.",
+      "His title is boring.",
+      "His video is too long.",
+      "His music is too loud."
+     ],
+     "answer": 0,
+     "explain": "留言說 I can't hear you，Leo 發現自己的聲音太小。"
+    },
+    {
+     "type": "infer",
+     "prompt": "\"Leo opens his mouth, but no words come out.\" How does Leo probably feel?",
+     "options": [
+      "Surprised and nervous",
+      "Bored",
+      "Angry at Mr. Lin",
+      "Sleepy"
+     ],
+     "answer": 0,
+     "explain": "老師突然邀他在社團分享，他驚訝又緊張，說不出話來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Mom helps Leo deal with a mean comment.",
+      "Leo writes a mean comment.",
+      "Leo and Ivy play chess.",
+      "Owen deletes Leo's channel."
+     ],
+     "answer": 0,
+     "explain": "這課講媽媽教 Leo 怎麼面對不友善的留言。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Team Leo",
+   "zhTitle": "Leo 小隊",
+   "words": [
+    {
+     "en": "team",
+     "pos": "n.",
+     "ipa": "/tiːm/",
+     "zh": "團隊；小隊",
+     "exEn": "Our team wins the game.",
+     "exZh": "我們隊贏了比賽。"
+    },
+    {
+     "en": "plan",
+     "pos": "v.",
+     "ipa": "/plæn/",
+     "zh": "規劃；計畫",
+     "exEn": "We plan a trip for the summer.",
+     "exZh": "我們在規劃暑假的旅行。"
+    },
+    {
+     "en": "agree",
+     "pos": "v.",
+     "ipa": "/əˈɡriː/",
+     "zh": "同意",
+     "exEn": "I agree with you.",
+     "exZh": "我同意你的看法。"
+    },
+    {
+     "en": "microphone",
+     "pos": "n.",
+     "ipa": "/ˈmaɪkrəfoʊn/",
+     "zh": "麥克風",
+     "exEn": "Please speak into the microphone.",
+     "exZh": "請對著麥克風說話。"
+    },
+    {
+     "en": "sneeze",
+     "pos": "n.",
+     "ipa": "/sniːz/",
+     "zh": "噴嚏",
+     "exEn": "What a loud sneeze!",
+     "exZh": "好大聲的噴嚏！"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；自豪的",
+     "exEn": "My parents are proud of me.",
+     "exZh": "我爸媽以我為榮。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But they do not agree.",
+     "zh": "可是大家意見不合。",
+     "breakdown": [
+      [
+       "agree",
+       "同意"
+      ],
+      [
+       "do not agree",
+       "意見不合"
+      ]
+     ]
+    },
+    {
+     "en": "Ivy can't stop laughing, and the picture shakes.",
+     "zh": "Ivy 笑到停不下來，畫面一直晃。",
+     "breakdown": [
+      [
+       "can't stop laughing",
+       "笑到停不下來"
+      ],
+      [
+       "shake",
+       "晃動"
+      ]
+     ]
+    },
+    {
+     "en": "Leo feels proud of his team.",
+     "zh": "Leo 為他的小隊感到驕傲。",
+     "breakdown": [
+      [
+       "feel proud of",
+       "為……感到驕傲"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Leo has one week before club day. He wants to make one great video. So he calls a team meeting in his room. Ivy brings her colored pencils. Owen brings an old headset with a small microphone. \"For your quiet voice,\" Owen says with a grin.",
+     "zh": "離社團日只剩一個星期。Leo 想拍一支很棒的影片，所以他在房間裡召開小隊會議。Ivy 帶來她的色鉛筆，Owen 帶來一副附小麥克風的舊耳機。「給你那個小小聲的聲音用，」Owen 咧嘴笑著說。"
+    },
+    {
+     "en": "The team plans the video on a big piece of paper. The topic is \"Chess or Checkers: Which Is More Fun?\" But they do not agree. Owen wants loud music and jokes. Ivy wants cute stickers. Leo wants clear rules. They argue for ten minutes. Then Leo says, \"Let's use a little of everything. Rules first, then jokes, then stickers.\" Everyone agrees.",
+     "zh": "小隊在一張大紙上規劃影片。主題是「西洋棋還是跳棋：哪個比較好玩？」可是大家意見不合。Owen 想要大聲的音樂和笑話，Ivy 想要可愛的貼圖，Leo 則想要清楚的規則。他們吵了十分鐘。然後 Leo 說：「每樣都用一點吧。先講規則，再來笑話，最後放貼圖。」大家都同意了。"
+    },
+    {
+     "en": "They record on Saturday. With the new microphone, Leo's voice is clear. Owen plays checkers against Leo, and Ivy holds the phone. Everything goes well. Then, in the middle of a big move, Owen sneezes. It is a huge sneeze! The pieces fly everywhere. Ivy can't stop laughing, and the picture shakes.",
+     "zh": "他們在星期六開拍。有了新麥克風，Leo 的聲音很清楚。Owen 跟 Leo 下跳棋，Ivy 拿著手機拍。一切都很順利。接著，就在一步關鍵棋的時候，Owen 打了個噴嚏，好大一個噴嚏！棋子飛得到處都是。Ivy 笑到停不下來，畫面一直晃。"
+    },
+    {
+     "en": "\"Let's record that part again,\" Leo says. But Ivy shakes her head. \"No way! Keep it. Put it at the end.\" Leo thinks about it, and then he smiles. He puts the sneeze at the very end, with a big yellow sticker that says \"Oops!\"",
+     "zh": "「那段我們重錄吧，」Leo 說。但 Ivy 搖搖頭。「才不要！留著啦，放在最後面。」Leo 想了想，然後笑了。他把噴嚏那段放在影片最後，再加上一張寫著「哎呀！」的大黃色貼圖。"
+    },
+    {
+     "en": "On Thursday night, the video is ready. It looks great, and it sounds great. Leo feels proud of his team. Then he thinks about tomorrow. He must stand in front of twenty kids and talk. Suddenly, his stomach feels funny.",
+     "zh": "星期四晚上，影片完成了。畫面好看，聲音也好聽。Leo 為他的小隊感到驕傲。然後他想到明天：他得站在二十個同學面前講話。突然間，他的胃怪怪的。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "against": "和……對打",
+    "agree": "同意",
+    "agrees": "同意",
+    "argue": "爭論；吵",
+    "before": "在…之前",
+    "big": "大的",
+    "brings": "帶來",
+    "calls": "召集",
+    "checkers": "跳棋",
+    "chess": "西洋棋",
+    "clear": "清楚的",
+    "club": "社團",
+    "colored": "彩色的（colored pencils 色鉛筆）",
+    "cute": "可愛的",
+    "day": "天",
+    "end": "最後；結尾",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "everywhere": "到處",
+    "feels": "覺得",
+    "first": "第一",
+    "fly": "飛",
+    "front": "前面（in front of 在……前面）",
+    "fun": "好玩的",
+    "funny": "怪怪的（這裡指肚子不舒服）",
+    "goes": "進行（goes well 很順利）",
+    "great": "很棒的",
+    "grin": "咧嘴笑",
+    "has": "有",
+    "head": "頭",
+    "headset": "頭戴式耳機",
+    "holds": "拿著",
+    "huge": "巨大的",
+    "jokes": "笑話",
+    "keep": "留著",
+    "kids": "小孩（複數）",
+    "laughing": "在笑",
+    "little": "一點；小的",
+    "looks": "看；看起來",
+    "loud": "大聲的",
+    "make": "做；製作",
+    "meeting": "會議",
+    "microphone": "麥克風",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "more": "更多",
+    "move": "一步（棋）",
+    "music": "音樂",
+    "must": "必須",
+    "new": "新的",
+    "night": "晚上",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "oops": "哎呀",
+    "paper": "紙",
+    "part": "部分；一段",
+    "pencils": "鉛筆",
+    "phone": "手機",
+    "picture": "畫面",
+    "piece": "一張（a piece of paper 一張紙）",
+    "pieces": "棋子",
+    "plans": "規劃",
+    "plays": "玩；下（棋）",
+    "proud": "驕傲的；自豪的",
+    "put": "放",
+    "puts": "放",
+    "quiet": "小聲的",
+    "ready": "完成的；準備好的",
+    "record": "錄影",
+    "room": "房間",
+    "rules": "規則",
+    "saturday": "星期六",
+    "says": "說",
+    "shakes": "搖晃；搖（頭）",
+    "small": "小的",
+    "smiles": "微笑",
+    "sneeze": "噴嚏",
+    "sneezes": "打噴嚏",
+    "sounds": "聽起來",
+    "stand": "站",
+    "sticker": "貼圖；貼紙",
+    "stickers": "貼圖；貼紙",
+    "stomach": "胃；肚子",
+    "stop": "停止；阻止",
+    "suddenly": "突然",
+    "talk": "說話",
+    "team": "小隊；團隊",
+    "ten": "十",
+    "thinks": "想",
+    "thursday": "星期四",
+    "tomorrow": "明天",
+    "topic": "主題",
+    "twenty": "二十",
+    "use": "使用",
+    "video": "影片",
+    "voice": "聲音",
+    "wants": "想要",
+    "way": "No way! 才不要！",
+    "week": "星期",
+    "well": "順利地",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"proud\" mean?",
+     "options": [
+      "驕傲的；自豪的",
+      "害怕的",
+      "生氣的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "Leo feels proud of his team.（Leo 為他的小隊感到驕傲。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "agree",
+      "angry",
+      "degree",
+      "argue"
+     ],
+     "answer": 0,
+     "explain": "agree 是「同意」。",
+     "speak": "agree"
+    },
+    {
+     "type": "cloze",
+     "prompt": "With the new ____, Leo's voice is clear.",
+     "options": [
+      "microphone",
+      "sticker",
+      "pencil",
+      "sofa"
+     ],
+     "answer": 0,
+     "explain": "Owen 帶來附麥克風的耳機，Leo 的聲音就清楚了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Owen bring to the meeting?",
+     "options": [
+      "An old headset with a microphone",
+      "Colored pencils",
+      "A new chessboard",
+      "Cookies"
+     ],
+     "answer": 0,
+     "explain": "Owen brings an old headset with a small microphone. 色鉛筆是 Ivy 帶的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where does Leo put the sneeze?",
+     "options": [
+      "At the very end of the video",
+      "At the start of the video",
+      "In the middle of the video",
+      "He deletes it."
+     ],
+     "answer": 0,
+     "explain": "He puts the sneeze at the very end."
+    },
+    {
+     "type": "infer",
+     "prompt": "\"Suddenly, his stomach feels funny.\" Why?",
+     "options": [
+      "He is nervous about talking in front of the club.",
+      "He eats too many cookies.",
+      "He doesn't like the new video.",
+      "He has a cold like Owen."
+     ],
+     "answer": 0,
+     "explain": "他想到明天要在二十個同學面前講話，所以緊張到胃怪怪的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Leo's team works together and makes a better video.",
+      "Owen gets sick and goes home.",
+      "Leo quits the board game club.",
+      "Ivy makes a video by herself."
+     ],
+     "answer": 0,
+     "explain": "這課講 Leo、Ivy、Owen 一起規劃、拍出一支更好的影片。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Club Day",
+   "zhTitle": "社團日",
+   "words": [
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I am nervous before tests.",
+     "exZh": "考試前我會緊張。"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/breθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath and relax.",
+     "exZh": "深呼吸，放輕鬆。"
+    },
+    {
+     "en": "laughter",
+     "pos": "n.",
+     "ipa": "/ˈlæftɚ/",
+     "zh": "笑聲",
+     "exEn": "I can hear laughter in the next room.",
+     "exZh": "我聽到隔壁房間傳來笑聲。"
+    },
+    {
+     "en": "question",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/",
+     "zh": "問題",
+     "exEn": "Can I ask a question?",
+     "exZh": "我可以問一個問題嗎？"
+    },
+    {
+     "en": "forget",
+     "pos": "v.",
+     "ipa": "/fɚˈɡet/",
+     "zh": "忘記",
+     "exEn": "Don't forget your homework.",
+     "exZh": "別忘了你的功課。",
+     "forms": "forgot"
+    },
+    {
+     "en": "mind",
+     "pos": "v.",
+     "ipa": "/maɪnd/",
+     "zh": "介意；在意",
+     "exEn": "I don't mind the rain.",
+     "exZh": "我不介意下雨。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Leo takes a deep breath.",
+     "zh": "Leo 深吸一口氣。",
+     "breakdown": [
+      [
+       "take a deep breath",
+       "深呼吸"
+      ]
+     ]
+    },
+    {
+     "en": "The whole room fills with laughter.",
+     "zh": "整間教室充滿笑聲。",
+     "breakdown": [
+      [
+       "whole",
+       "整個"
+      ],
+      [
+       "fill with",
+       "充滿"
+      ]
+     ]
+    },
+    {
+     "en": "It is not a big number, but Leo does not mind.",
+     "zh": "這不是很大的數字，但 Leo 一點也不在意。",
+     "breakdown": [
+      [
+       "number",
+       "數字"
+      ],
+      [
+       "not mind",
+       "不在意"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Friday, Leo stands in front of the board game club. Twenty kids look at him. He is very nervous. Owen gives him a thumbs-up. Leo takes a deep breath. \"Hi! I make videos about board games. Here is my newest one.\"",
+     "zh": "星期五，Leo 站在桌遊社的社員面前。二十個同學看著他。他非常緊張。Owen 對他比了個讚。Leo 深吸一口氣。「嗨！我會拍介紹桌遊的影片。這是我最新的一支。」"
+    },
+    {
+     "en": "Mr. Lin plays the video on the big screen. At the end, Owen sneezes, and the pieces fly everywhere. The whole room fills with laughter. One girl almost falls off her chair. Owen stands up and takes a bow.",
+     "zh": "林老師用大螢幕播放影片。到了結尾，Owen 打了個噴嚏，棋子飛得到處都是。整間教室充滿笑聲，有個女生笑到差點從椅子上摔下來。Owen 站起來，向大家鞠了個躬。"
+    },
+    {
+     "en": "Now the kids ask lots of questions. \"How do you edit?\" \"Is it safe?\" Leo answers each one. He talks about his family's rules too. \"I never show my face or my school,\" he says. \"And I tell my parents about mean comments.\" Then a quiet boy named Ray raises his hand. \"I make little game pieces out of clay. Can I join your team?\"",
+     "zh": "現在，大家問了好多問題。「你怎麼剪片？」「這樣安全嗎？」Leo 一一回答。他也講到家裡的規則。「我從來不露臉，也不說我讀哪間學校，」他說，「遇到不友善的留言，我會告訴爸媽。」接著，一個叫 Ray 的安靜男生舉起手。「我會用黏土做小小的遊戲棋子。我可以加入你們的小隊嗎？」"
+    },
+    {
+     "en": "Later, Mr. Lin asks, \"Leo, how many views does your channel have now?\" Leo opens his mouth. Then he laughs. \"I don't know. I forgot to check!\" It's true. He is too busy with his team to think about numbers.",
+     "zh": "後來，林老師問：「Leo，你的頻道現在有多少觀看次數？」Leo 張開嘴，然後笑了出來。「我不知道。我忘了看！」這是真的。他一直忙著跟小隊一起做影片，根本沒空去想數字。"
+    },
+    {
+     "en": "That night, Leo opens his channel. The new video has forty-two views. It is not a big number, but Leo does not mind. There is one new comment from NoFun_88: \"OK, this one is good. I can hear you now. The sneeze is the best part.\" Leo smiles. He takes out a piece of paper and writes: \"Video 4: The Club Team.\"",
+     "zh": "那天晚上，Leo 打開他的頻道。新影片有四十二次觀看。這不是很大的數字，但 Leo 一點也不在意。NoFun_88 留了一則新留言：「好吧，這支不錯。現在聽得到你的聲音了。噴嚏那段最好笑。」Leo 笑了。他拿出一張紙，寫下：「影片 4：社團小隊。」"
+    }
+   ],
+   "gloss": {
+    "almost": "幾乎；差點",
+    "answers": "回答",
+    "ask": "問；要求",
+    "asks": "問",
+    "best": "最好的",
+    "big": "大的",
+    "board": "棋盤",
+    "bow": "鞠躬（take a bow）",
+    "boy": "男孩",
+    "breath": "呼吸",
+    "busy": "忙碌的",
+    "chair": "椅子",
+    "channel": "頻道",
+    "check": "查看",
+    "clay": "黏土",
+    "club": "社團",
+    "comment": "留言",
+    "comments": "留言（複數）",
+    "deep": "深的",
+    "each": "每一個",
+    "edit": "剪輯",
+    "end": "最後；結尾",
+    "everywhere": "到處",
+    "face": "臉",
+    "falls": "跌落",
+    "family's": "家人的；家裡的",
+    "fills": "充滿",
+    "fly": "飛",
+    "forgot": "忘記（forget 的過去式）",
+    "forty": "四十",
+    "friday": "星期五",
+    "front": "前面（in front of 在……前面）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "girl": "女孩",
+    "gives": "給",
+    "good": "好的",
+    "hand": "手",
+    "has": "有",
+    "have": "有",
+    "hear": "聽到",
+    "here": "這裡",
+    "hi": "嗨",
+    "join": "加入",
+    "kids": "小孩（複數）",
+    "know": "認識；知道",
+    "later": "之後",
+    "laughs": "笑",
+    "laughter": "笑聲",
+    "little": "一點；小的",
+    "look": "看",
+    "lots": "很多（lots of）",
+    "make": "做；製作",
+    "many": "很多",
+    "mean": "不友善的",
+    "mind": "介意；在意",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "named": "名叫……的",
+    "nervous": "緊張的",
+    "never": "從不",
+    "new": "新的",
+    "newest": "最新的",
+    "night": "晚上",
+    "now": "現在",
+    "number": "數字",
+    "numbers": "數字",
+    "ok": "好吧",
+    "one": "一；一個",
+    "opens": "打開",
+    "paper": "紙",
+    "parents": "父母",
+    "part": "部分",
+    "piece": "一張（a piece of paper 一張紙）",
+    "pieces": "棋子；小東西",
+    "plays": "玩；下（棋）",
+    "questions": "問題（複數）",
+    "quiet": "安靜的",
+    "raises": "舉起",
+    "room": "房間",
+    "rules": "規則",
+    "safe": "安全的",
+    "says": "說",
+    "school": "學校",
+    "screen": "螢幕",
+    "show": "露（臉）；給……看",
+    "smiles": "微笑",
+    "sneeze": "噴嚏",
+    "sneezes": "打噴嚏",
+    "stands": "站",
+    "takes": "做（take a breath / take a bow）；拿出（take out）",
+    "talks": "說話；談論",
+    "team": "小隊",
+    "tell": "說；告訴",
+    "think": "想；思考",
+    "thumbs": "大拇指（thumbs-up 比讚）",
+    "true": "真的",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "views": "觀看次數",
+    "whole": "整個",
+    "writes": "寫下"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"nervous\" mean?",
+     "options": [
+      "緊張的",
+      "開心的",
+      "生氣的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "He is very nervous.（他非常緊張。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "breath",
+      "bread",
+      "breathe",
+      "break"
+     ],
+     "answer": 0,
+     "explain": "breath 是名詞「呼吸；一口氣」，breathe 是動詞「呼吸」。",
+     "speak": "breath"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"I don't know. I ____ to check!\"",
+     "options": [
+      "forgot",
+      "wanted",
+      "needed",
+      "liked"
+     ],
+     "answer": 0,
+     "explain": "Leo 忙著跟小隊做影片，忘了看觀看次數：I forgot to check."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ray make?",
+     "options": [
+      "Little game pieces out of clay",
+      "Videos about chess",
+      "Pictures of horses",
+      "Colored stickers"
+     ],
+     "answer": 0,
+     "explain": "\"I make little game pieces out of clay.\""
+    },
+    {
+     "type": "reading",
+     "prompt": "How many views does the new video have that night?",
+     "options": [
+      "Forty-two",
+      "Twenty",
+      "Three",
+      "Twenty-five"
+     ],
+     "answer": 0,
+     "explain": "The new video has forty-two views."
+    },
+    {
+     "type": "infer",
+     "prompt": "How is NoFun_88's new comment different from the first one?",
+     "options": [
+      "It is kind, and it says the sound is better.",
+      "It is meaner than before.",
+      "It asks Leo to stop.",
+      "It is about Ivy's picture."
+     ],
+     "answer": 0,
+     "explain": "新留言說 I can hear you now，還說噴嚏那段最好，比第一次友善多了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Leo shares his channel and learns that fun matters more than views.",
+      "Leo gets one million views.",
+      "Leo stops making videos.",
+      "Mr. Lin starts his own channel."
+     ],
+     "answer": 0,
+     "explain": "Leo 在社團分享，也發現做影片的樂趣比觀看數更重要。"
+    }
+   ]
+  }
+ ]
+}

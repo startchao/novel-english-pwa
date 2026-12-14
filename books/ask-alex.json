@@ -1,0 +1,3187 @@
+{
+ "id": "ask-alex",
+ "kind": "shorts",
+ "level": 3,
+ "title": "Ask Alex",
+ "titleZh": "問問 Alex",
+ "author": "原創短文",
+ "levelNote": "L3・國二到國三・每篇約 220–250 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#5c7c3a",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "國際中學生雜誌的煩惱信箱：來自世界各地的 12–16 歲讀者寫信給 Alex，聊遊戲、考試、朋友、追星和家人，Alex 用溫暖又實際的建議回信。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Game Over Every Night",
+   "zhTitle": "每晚都 Game Over",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑːrɡjuː/",
+     "zh": "爭吵；爭論",
+     "exEn": "My brother and I argue about the TV remote.",
+     "exZh": "我和我弟會為了電視遙控器吵架。"
+    },
+    {
+     "en": "unfair",
+     "pos": "adj.",
+     "ipa": "/ʌnˈfer/",
+     "zh": "不公平的",
+     "exEn": "It's unfair that I always have to wash the dishes.",
+     "exZh": "每次都要我洗碗，這不公平。",
+     "forms": "fair（公平的）→ unfair（不公平的）"
+    },
+    {
+     "en": "creative",
+     "pos": "adj.",
+     "ipa": "/kriˈeɪtɪv/",
+     "zh": "有創意的",
+     "exEn": "Her drawings are colorful and creative.",
+     "exZh": "她的畫色彩豐富又有創意。"
+    },
+    {
+     "en": "ruin",
+     "pos": "v.",
+     "ipa": "/ˈruːɪn/",
+     "zh": "破壞；毀掉",
+     "exEn": "The rain ruined our picnic.",
+     "exZh": "那場雨毀了我們的野餐。"
+    },
+    {
+     "en": "calm",
+     "pos": "adj.",
+     "ipa": "/kɑːm/",
+     "zh": "平靜的；冷靜的",
+     "exEn": "Try to stay calm during the test.",
+     "exZh": "考試時試著保持冷靜。"
+    },
+    {
+     "en": "trust",
+     "pos": "v.",
+     "ipa": "/trʌst/",
+     "zh": "信任",
+     "exEn": "I trust my best friend with my secrets.",
+     "exZh": "我很信任我最好的朋友，什麼祕密都敢說。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I think that's unfair because I always finish my homework first.",
+     "zh": "我覺得這樣很不公平，因為我每次都先把功課寫完了。",
+     "breakdown": [
+      [
+       "I think (that) + 子句",
+       "我覺得…"
+      ],
+      [
+       "because + 子句",
+       "因為…（說明理由）"
+      ]
+     ]
+    },
+    {
+     "en": "When parents understand a game, they usually worry less about it.",
+     "zh": "當爸媽了解一款遊戲，通常就比較不會那麼擔心了。",
+     "breakdown": [
+      [
+       "When + 子句",
+       "當…的時候"
+      ],
+      [
+       "worry less about",
+       "比較不擔心…（less 是 little 的比較級）"
+      ]
+     ]
+    },
+    {
+     "en": "If you keep your promise for two weeks, they will trust you more.",
+     "zh": "如果你連續兩個星期都遵守承諾，他們會更信任你。",
+     "breakdown": [
+      [
+       "If + 現在式, … will …",
+       "如果…，就會…"
+      ],
+      [
+       "keep your promise",
+       "遵守承諾"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, I love playing games on my tablet, especially a building game where I create whole cities. The problem is my parents. Every night they tell me to stop, and every night we argue. Last week my mom took my tablet away for three days. I think that's unfair because I always finish my homework first. How can I make them understand? —Game Over in Taipei",
+     "zh": "親愛的 Alex：我很愛用平板玩遊戲，尤其是一款可以蓋出一整座城市的建造遊戲。問題出在我爸媽。每天晚上他們都叫我停下來，每天晚上我們都會吵架。上星期我媽把我的平板收走了三天。我覺得這樣很不公平，因為我每次都先把功課寫完了。我要怎麼讓他們理解呢？——台北的「Game Over」"
+    },
+    {
+     "en": "Dear Game Over, I can tell that you really care about your game, and building whole cities sounds creative! Still, your parents probably aren't trying to ruin your fun. They might worry about your sleep, your eyes, or how little time you spend with them.",
+     "zh": "親愛的 Game Over：看得出來你真的很在乎你的遊戲，而且蓋出整座城市聽起來很有創意！不過，你爸媽大概不是想破壞你的樂趣。他們可能是擔心你的睡眠、你的眼睛，或是你跟他們相處的時間太少。"
+    },
+    {
+     "en": "Here are a few ideas. First, choose a calm moment to talk, not the minute they say, \"Stop!\" Arguments late at night usually end badly for everyone. Second, suggest a clear plan together, such as one hour on school nights and a little more on weekends. When the time is up, save your game and stop without a fight. If you keep your promise for two weeks, they will trust you more.",
+     "zh": "給你幾個點子。第一，挑一個大家都平靜的時候來談，不要在他們說「停！」的那一分鐘談。深夜吵架通常對誰都沒好結果。第二，一起提出一個清楚的計畫，例如上學日的晚上玩一小時，週末可以多玩一點。時間到了就存檔、停下來，不要吵。如果你連續兩個星期都遵守承諾，他們會更信任你。"
+    },
+    {
+     "en": "Finally, why not invite them into your world? Show your dad a city you built, or teach your mom how to play for ten minutes. When parents understand a game, they usually worry less about it. Good luck, Mayor! —Alex",
+     "zh": "最後，何不邀請他們進入你的世界？給爸爸看你蓋的城市，或花十分鐘教媽媽怎麼玩。當爸媽了解一款遊戲，通常就比較不會那麼擔心了。祝你好運，市長大人！——Alex"
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "argue": "爭論",
+    "away": "離開（take away 拿走）",
+    "badly": "不好地；糟糕地",
+    "because": "因為",
+    "building": "建造；蓋房子的",
+    "built": "建造（過去式）",
+    "calm": "冷靜的",
+    "care": "在乎",
+    "choose": "選擇",
+    "cities": "城市",
+    "city": "城市",
+    "clear": "清楚的",
+    "create": "創造；創作",
+    "creative": "有創意的",
+    "dad": "爸爸",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "end": "結束（end badly 收場不好）",
+    "especially": "尤其",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "few": "一些；少數",
+    "fight": "爭吵；打架",
+    "finally": "最後",
+    "finish": "完成",
+    "first": "第一",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "遊戲",
+    "games": "遊戲",
+    "good": "好的",
+    "here": "這裡",
+    "homework": "功課",
+    "hour": "小時",
+    "ideas": "點子；想法",
+    "if": "如果（what if 萬一）",
+    "invite": "邀請",
+    "keep": "遵守（keep a promise 守信用）",
+    "last": "最後的",
+    "late": "晚的",
+    "less": "更少的",
+    "little": "一點；小的",
+    "love": "愛；超喜歡",
+    "luck": "運氣",
+    "make": "做；製作",
+    "mayor": "市長",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "moment": "時刻；時機",
+    "more": "更多",
+    "night": "晚上",
+    "nights": "晚上",
+    "one": "一；一個",
+    "parents": "父母",
+    "plan": "計畫",
+    "play": "玩",
+    "playing": "玩",
+    "probably": "大概",
+    "problem": "問題",
+    "promise": "承諾",
+    "really": "真的",
+    "ruin": "破壞；毀掉",
+    "save": "存（檔）；儲存",
+    "say": "說",
+    "school": "學校",
+    "second": "第二；一秒",
+    "show": "表演給…看",
+    "sleep": "睡覺",
+    "sounds": "聽起來",
+    "spend": "花（時間、錢）",
+    "still": "還是；仍然",
+    "stop": "停止；阻止",
+    "such": "像是（such as）",
+    "suggest": "推薦；建議",
+    "tablet": "平板電腦",
+    "taipei": "台北",
+    "talk": "說話",
+    "teach": "教",
+    "tell": "說；告訴",
+    "ten": "十",
+    "think": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "together": "一起",
+    "took": "拿走（take 的過去式）",
+    "trust": "信任",
+    "trying": "嘗試",
+    "two": "二",
+    "understand": "懂",
+    "unfair": "不公平的",
+    "usually": "通常",
+    "week": "星期",
+    "weekends": "週末（複數）",
+    "weeks": "星期（複數）",
+    "whole": "整個",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "world": "世界",
+    "worry": "擔心"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"argue\" mean?",
+     "options": [
+      "道歉",
+      "同意",
+      "抱怨",
+      "爭吵"
+     ],
+     "answer": 3,
+     "explain": "argue = 爭吵。來信說每天晚上 every night we argue，跟爸媽吵架。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "claim",
+      "clam",
+      "calm",
+      "come"
+     ],
+     "answer": 2,
+     "explain": "calm 的 l 不發音，唸作 /kɑːm/，意思是「平靜的」。",
+     "speak": "calm"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex says arguments late at night usually end ____ for everyone.",
+     "options": [
+      "quickly",
+      "badly",
+      "happily",
+      "quietly"
+     ],
+     "answer": 1,
+     "explain": "文中說 Arguments late at night usually end badly for everyone，深夜吵架通常沒好結果。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened last week?",
+     "options": [
+      "Mom took the tablet away for three days.",
+      "Dad deleted the building game.",
+      "The writer forgot to do homework.",
+      "The family played a game together."
+     ],
+     "answer": 0,
+     "explain": "來信說 Last week my mom took my tablet away for three days。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex suggest showing Dad a city the writer built?",
+     "options": [
+      "To prove the writer is better than Dad",
+      "To get a new tablet",
+      "To finish homework faster",
+      "To help the parents understand the game better"
+     ],
+     "answer": 3,
+     "explain": "Alex 說爸媽了解遊戲後就比較不擔心，所以邀他們進入你的世界，是為了讓他們更了解。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Your parents probably aren't trying to ruin your fun.\" What does \"ruin\" mean here?",
+     "options": [
+      "to start",
+      "to pay for",
+      "to spoil or destroy",
+      "to share"
+     ],
+     "answer": 2,
+     "explain": "ruin 是「破壞、毀掉」，爸媽不是故意要破壞你的樂趣。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is Alex's main advice?",
+     "options": [
+      "Ask a teacher to talk to your parents.",
+      "Talk calmly, make a clear plan, and keep your promise.",
+      "Play games secretly after your parents sleep.",
+      "Stop playing games forever."
+     ],
+     "answer": 1,
+     "explain": "Alex 建議找平靜的時機談、訂清楚的計畫、遵守承諾，並邀爸媽了解遊戲。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "I Hate Losing!",
+   "zhTitle": "我最討厭輸！",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "knock",
+     "pos": "v.",
+     "ipa": "/nɑːk/",
+     "zh": "撞；敲（knock over 撞倒）",
+     "exEn": "Be careful not to knock over your cup.",
+     "exZh": "小心不要把杯子撞倒。"
+    },
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/",
+     "zh": "拒絕",
+     "exEn": "The cat refused to eat the new food.",
+     "exZh": "那隻貓不肯吃新的飼料。"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/breθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath before you start.",
+     "exZh": "開始之前先深吸一口氣。",
+     "forms": "breath（名）/ breathe（動）"
+    },
+    {
+     "en": "opponent",
+     "pos": "n.",
+     "ipa": "/əˈpoʊnənt/",
+     "zh": "對手",
+     "exEn": "My opponent moved her queen too early.",
+     "exZh": "我的對手太早動皇后了。"
+    },
+    {
+     "en": "improve",
+     "pos": "v.",
+     "ipa": "/ɪmˈpruːv/",
+     "zh": "進步；改善",
+     "exEn": "Reading every day can improve your English.",
+     "exZh": "每天閱讀能讓你的英文進步。"
+    },
+    {
+     "en": "apology",
+     "pos": "n.",
+     "ipa": "/əˈpɑːlədʒi/",
+     "zh": "道歉",
+     "exEn": "He wrote a short apology to his teacher.",
+     "exZh": "他寫了一段簡短的道歉給老師。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When I lose a game, I get so angry that I sometimes knock the pieces over.",
+     "zh": "我輸棋的時候會氣到有時把棋子撞倒。",
+     "breakdown": [
+      [
+       "so + 形容詞 + that …",
+       "太…以致於…"
+      ],
+      [
+       "knock … over",
+       "把…撞倒"
+      ]
+     ]
+    },
+    {
+     "en": "Most players are happy to explain, and you will improve faster than if you just sit and feel angry.",
+     "zh": "大部分棋手都很樂意解釋，這樣你進步的速度會比只坐著生氣快得多。",
+     "breakdown": [
+      [
+       "be happy to + 動詞",
+       "樂意做…"
+      ],
+      [
+       "faster than if …",
+       "比起…的情況更快（比較級）"
+      ]
+     ]
+    },
+    {
+     "en": "What makes them great is how they come back.",
+     "zh": "讓他們偉大的，是他們怎麼再站起來。",
+     "breakdown": [
+      [
+       "What makes them great",
+       "讓他們偉大的（東西）"
+      ],
+      [
+       "come back",
+       "重新振作；回來"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, I'm twelve, and I joined the chess club at my school this year. I really like chess, but I have a big problem. When I lose a game, I get so angry that I sometimes knock the pieces over. Last Friday, I even refused to shake hands with the boy who beat me. Now some kids don't want to play with me. I hate losing! What should I do? —Angry Knight in Madrid",
+     "zh": "親愛的 Alex：我十二歲，今年加入了學校的西洋棋社。我真的很喜歡西洋棋，可是我有一個大問題。我輸棋的時候會氣到有時把棋子撞倒。上星期五，我甚至拒絕跟贏我的那個男生握手。現在有些同學不想跟我下了。我超討厭輸！我該怎麼辦？——馬德里的「生氣騎士」"
+    },
+    {
+     "en": "Dear Angry Knight, thank you for being honest. Lots of strong players felt the same way when they were young, so you are not alone. Losing hurts because you care, and caring is a good thing. The trick is learning what to do with that feeling.",
+     "zh": "親愛的生氣騎士：謝謝你這麼誠實。很多厲害的棋手小時候也有一樣的感覺，所以你並不孤單。輸了會難過是因為你在乎，而在乎是一件好事。訣竅在於學會怎麼處理這種感覺。"
+    },
+    {
+     "en": "Try this. When you lose, take three slow breaths before you do anything else. Then shake hands and say, \"Good game.\" It may feel hard at first, but it gets easier each time. Next, turn every loss into a lesson. After the game, ask your opponent, \"Where did I go wrong?\" Most players are happy to explain, and you will improve faster than if you just sit and feel angry.",
+     "zh": "試試看這樣做。輸棋的時候，先慢慢深呼吸三次，再做其他任何事。然後握手說：「下得好。」一開始可能很難，但每次都會變得比較容易。接下來，把每一次輸棋都變成一堂課。下完之後問問你的對手：「我是哪裡下錯了？」大部分棋手都很樂意解釋，這樣你進步的速度會比只坐著生氣快得多。"
+    },
+    {
+     "en": "Finally, say sorry to the boy from last Friday. A short apology can fix more than you think. Remember, even world champions lose games. What makes them great is how they come back. —Alex",
+     "zh": "最後，去跟上星期五那個男生說聲對不起。一句簡短的道歉能修補的，比你想的還要多。記住，就連世界冠軍也會輸棋。讓他們偉大的，是他們怎麼再站起來。——Alex"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "alone": "獨自",
+    "angry": "生氣的",
+    "anything": "任何事物",
+    "apology": "道歉",
+    "ask": "問；要求",
+    "back": "回來（come back 重新振作）",
+    "beat": "打敗（過去式）",
+    "because": "因為",
+    "before": "在…之前",
+    "big": "大的",
+    "boy": "男孩",
+    "breaths": "呼吸（複數；take a breath 吸一口氣）",
+    "care": "在乎",
+    "caring": "在乎；關心",
+    "champions": "冠軍（複數）",
+    "chess": "西洋棋",
+    "club": "社團",
+    "come": "來（come back 重新振作）",
+    "dear": "親愛的",
+    "each": "每一個",
+    "easier": "比較容易的",
+    "else": "其他",
+    "even": "甚至；連",
+    "every": "每一個",
+    "explain": "解釋",
+    "faster": "更快",
+    "feel": "覺得",
+    "feeling": "感覺",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "fix": "修補；解決",
+    "friday": "星期五",
+    "game": "一盤棋；比賽",
+    "games": "棋局；比賽（複數）",
+    "get": "得到",
+    "gets": "得到",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "great": "很棒的",
+    "hands": "手（複數）",
+    "happy": "開心的",
+    "hard": "困難的；用力地",
+    "hate": "討厭",
+    "have": "有",
+    "honest": "誠實的",
+    "hurts": "使難過；痛",
+    "if": "如果（what if 萬一）",
+    "improve": "改善；進步",
+    "joined": "加入",
+    "kids": "小孩（複數）",
+    "knight": "騎士（西洋棋的棋子）",
+    "knock": "撞；敲（knock over 撞倒）",
+    "last": "最後的",
+    "learning": "正在學",
+    "lesson": "教訓；課",
+    "like": "喜歡；像",
+    "lose": "輸",
+    "losing": "輸；落後",
+    "loss": "輸；敗",
+    "makes": "使得",
+    "more": "更多",
+    "most": "大部分",
+    "next": "旁邊；下一個",
+    "now": "現在",
+    "opponent": "對手",
+    "pieces": "棋子（複數）",
+    "play": "下（棋）",
+    "players": "棋手（複數）",
+    "problem": "問題",
+    "really": "真的",
+    "refused": "拒絕（過去式）",
+    "remember": "記得",
+    "same": "一樣的",
+    "say": "說",
+    "school": "學校",
+    "shake": "搖；握（手）",
+    "short": "短的",
+    "should": "應該",
+    "sit": "坐",
+    "slow": "慢的",
+    "some": "一些",
+    "sometimes": "有時候",
+    "sorry": "抱歉",
+    "strong": "厲害的；強的",
+    "take": "做（take a breath 吸一口氣）",
+    "thank": "謝謝",
+    "thing": "事情；東西",
+    "think": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "trick": "訣竅",
+    "try": "試",
+    "turn": "變成（turn A into B）",
+    "twelve": "十二",
+    "want": "想要",
+    "way": "方式（by the way 對了）",
+    "will": "將會",
+    "world": "世界",
+    "wrong": "錯的；不對勁",
+    "year": "年",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"opponent\" mean?",
+     "options": [
+      "教練",
+      "裁判",
+      "對手",
+      "隊友"
+     ],
+     "answer": 2,
+     "explain": "opponent = 對手，就是跟你下棋的另一方。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "breast",
+      "breath",
+      "breathe",
+      "bread"
+     ],
+     "answer": 1,
+     "explain": "breath /breθ/ 是名詞「呼吸」；breathe /briːð/ 是動詞，發音不同。",
+     "speak": "breath"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Last Friday, the writer ____ to shake hands with the boy who won.",
+     "options": [
+      "refused",
+      "wanted",
+      "hurried",
+      "learned"
+     ],
+     "answer": 0,
+     "explain": "來信說 I even refused to shake hands，拒絕握手。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Alex tell the writer to do right after losing?",
+     "options": [
+      "Leave the chess club",
+      "Ask for a new game immediately",
+      "Write a long letter",
+      "Take three slow breaths"
+     ],
+     "answer": 3,
+     "explain": "Alex 說 When you lose, take three slow breaths before you do anything else。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why don't some kids want to play with the writer now?",
+     "options": [
+      "Because the writer is new at school",
+      "Because the writer plays too slowly",
+      "Because the writer acts angrily after losing",
+      "Because the writer always wins"
+     ],
+     "answer": 2,
+     "explain": "寫信者輸了會撞倒棋子、拒絕握手，所以別人不想跟寫信者下棋。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"A short apology can fix more than you think.\" What is an \"apology\"?",
+     "options": [
+      "a long game",
+      "saying you are sorry",
+      "a chess move",
+      "a kind of prize"
+     ],
+     "answer": 1,
+     "explain": "前一句叫寫信者 say sorry，所以 apology 就是「道歉」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of Alex's reply?",
+     "options": [
+      "Learn to handle losing and use each loss to improve.",
+      "Only play against weaker players.",
+      "Chess is not a good hobby for angry kids.",
+      "Winning is the most important thing."
+     ],
+     "answer": 0,
+     "explain": "Alex 教他輸棋後冷靜、握手、向對手請教，把每次輸棋變成一課。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The New Kid",
+   "zhTitle": "新來的轉學生",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "pretend",
+     "pos": "v.",
+     "ipa": "/prɪˈtend/",
+     "zh": "假裝",
+     "exEn": "My dog pretends to sleep when it's bath time.",
+     "exZh": "要洗澡的時候，我家的狗就假裝在睡覺。"
+    },
+    {
+     "en": "invisible",
+     "pos": "adj.",
+     "ipa": "/ɪnˈvɪzəbəl/",
+     "zh": "看不見的；隱形的",
+     "exEn": "In the story, the boy wears an invisible coat.",
+     "exZh": "故事裡，那個男孩穿著一件隱形外套。",
+     "forms": "visible（看得見的）→ invisible"
+    },
+    {
+     "en": "patient",
+     "pos": "adj.",
+     "ipa": "/ˈpeɪʃənt/",
+     "zh": "有耐心的",
+     "exEn": "Be patient. The bus will come soon.",
+     "exZh": "有耐心一點，公車快來了。"
+    },
+    {
+     "en": "friendship",
+     "pos": "n.",
+     "ipa": "/ˈfrendʃɪp/",
+     "zh": "友誼",
+     "exEn": "Their friendship started in first grade.",
+     "exZh": "他們的友誼從一年級就開始了。"
+    },
+    {
+     "en": "clever",
+     "pos": "adj.",
+     "ipa": "/ˈklevɚ/",
+     "zh": "聰明的；巧妙的",
+     "exEn": "That was a clever way to solve the puzzle.",
+     "exZh": "那是解開謎題的一個好聰明的方法。"
+    },
+    {
+     "en": "hobby",
+     "pos": "n.",
+     "ipa": "/ˈhɑːbi/",
+     "zh": "嗜好",
+     "exEn": "My hobby is playing Go.",
+     "exZh": "我的嗜好是下圍棋。",
+     "forms": "複數 hobbies"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "At lunch, I usually sit alone and pretend to look at my phone.",
+     "zh": "午餐時間我通常一個人坐，假裝在看手機。",
+     "breakdown": [
+      [
+       "sit alone",
+       "一個人坐"
+      ],
+      [
+       "pretend to + 動詞",
+       "假裝做…"
+      ]
+     ]
+    },
+    {
+     "en": "It is much easier to talk to people when you are doing something together, like painting or playing basketball.",
+     "zh": "跟別人一起做某件事的時候，像是畫畫或打籃球，聊天會容易得多。",
+     "breakdown": [
+      [
+       "It is much easier to …",
+       "做…容易得多（much 加強比較級）"
+      ],
+      [
+       "like + V-ing",
+       "像是…"
+      ]
+     ]
+    },
+    {
+     "en": "You don't have to give up one friend to make another.",
+     "zh": "交一個新朋友，不代表要放棄另一個朋友。",
+     "breakdown": [
+      [
+       "don't have to",
+       "不必"
+      ],
+      [
+       "give up",
+       "放棄"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, my family moved to a new city this summer, so I started at a new school three weeks ago. Everyone here already has friends. At lunch, I usually sit alone and pretend to look at my phone. At my old school, I had a best friend and lots of people to talk to. Here, I feel invisible. How do I make new friends when all the groups are already full? —New Kid in Vancouver",
+     "zh": "親愛的 Alex：我們家今年夏天搬到一個新的城市，所以我三個星期前開始在新學校上課。這裡每個人都已經有朋友了。午餐時間我通常一個人坐，假裝在看手機。在以前的學校，我有一個最要好的朋友，也有很多人可以聊天。在這裡，我覺得自己像隱形人。當所有小圈圈都已經滿了，我要怎麼交新朋友？——溫哥華的「新來的」"
+    },
+    {
+     "en": "Dear New Kid, starting at a new school is one of the hardest things a teenager can do, and three weeks is not very long. Be patient with yourself. Real friendships take time to grow. Still, there are some things you could try.",
+     "zh": "親愛的新來的：到新學校上學是青少年最難的事情之一，而三個星期其實不算長。對自己有耐心一點。真正的友誼需要時間慢慢長大。不過，還是有一些事情你可以試試。"
+    },
+    {
+     "en": "First, put your phone away at lunch. A phone is like a wall; it tells people you are busy. Instead, look around for someone else who is sitting alone. There is almost always one. Second, join a club or team. It is much easier to talk to people when you are doing something together, like painting or playing basketball. You don't need to think of clever things to say, because the activity gives you something to talk about.",
+     "zh": "第一，午餐時把手機收起來。手機就像一道牆，它告訴別人你在忙。不如看看四周，找找看還有誰也是一個人坐。幾乎每次都會有一個。第二，加入社團或球隊。跟別人一起做某件事的時候，像是畫畫或打籃球，聊天會容易得多。你不需要想出什麼聰明的話來說，因為活動本身就給了你話題。"
+    },
+    {
+     "en": "Third, ask questions. Most people love talking about their hobbies, pets, or favorite shows. If someone likes the same game as you, that's your chance! Finally, keep in touch with your old best friend. You don't have to give up one friend to make another. —Alex",
+     "zh": "第三，多問問題。大部分人都很喜歡聊自己的嗜好、寵物，或最喜歡的節目。如果有人跟你喜歡同一款遊戲，那就是你的機會！最後，要跟以前的好朋友保持聯絡。交一個新朋友，不代表要放棄另一個朋友。——Alex"
+    }
+   ],
+   "gloss": {
+    "activity": "活動",
+    "ago": "…以前",
+    "all": "全部",
+    "almost": "幾乎",
+    "alone": "獨自",
+    "already": "已經",
+    "always": "總是；永遠",
+    "another": "另一個",
+    "around": "在…周圍；到處",
+    "ask": "問；要求",
+    "away": "離開；遠離",
+    "basketball": "籃球",
+    "because": "因為",
+    "best": "最好的",
+    "busy": "忙碌的",
+    "chance": "機會",
+    "city": "城市",
+    "clever": "聰明的；巧妙的",
+    "club": "社團",
+    "dear": "親愛的",
+    "doing": "做",
+    "easier": "比較容易的",
+    "else": "其他",
+    "everyone": "每個人",
+    "family": "家庭（host family 寄宿家庭）",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "finally": "最後",
+    "first": "第一",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "friendships": "友誼（複數）",
+    "full": "滿的",
+    "game": "遊戲",
+    "give": "給（give up 放棄）",
+    "gives": "給",
+    "groups": "小圈圈；團體",
+    "grow": "成長",
+    "hardest": "最難的",
+    "has": "有",
+    "have": "有",
+    "here": "這裡",
+    "hobbies": "嗜好（複數）",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "invisible": "隱形的；看不見的",
+    "join": "參加",
+    "keep": "一直（keep + V-ing）；保留",
+    "kid": "小孩",
+    "like": "喜歡；像",
+    "likes": "喜歡",
+    "long": "長的；很久",
+    "look": "看（look at 看著；look around 環顧四周）",
+    "lots": "很多（lots of）",
+    "love": "愛；超喜歡",
+    "lunch": "午餐",
+    "make": "做；製作",
+    "most": "大部分",
+    "moved": "搬家（過去式）",
+    "much": "很多",
+    "need": "需要",
+    "new": "新的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "painting": "畫畫",
+    "patient": "有耐心的",
+    "people": "人們",
+    "pets": "寵物（複數）",
+    "phone": "手機",
+    "playing": "打（球）",
+    "pretend": "假裝",
+    "put": "放",
+    "questions": "問題（複數）",
+    "real": "真的",
+    "same": "一樣的",
+    "say": "說",
+    "school": "學校",
+    "second": "第二；一秒",
+    "shows": "節目（複數）",
+    "sit": "坐",
+    "sitting": "坐",
+    "some": "一些",
+    "someone": "某人",
+    "something": "某個東西",
+    "started": "開始",
+    "starting": "開始",
+    "still": "還是；仍然",
+    "summer": "夏天；暑假",
+    "take": "需要（時間）",
+    "talk": "說話",
+    "talking": "說話",
+    "team": "隊伍",
+    "teenager": "青少年",
+    "tells": "說",
+    "things": "事情",
+    "think": "想；思考",
+    "third": "第三",
+    "three": "三",
+    "time": "時間；次",
+    "together": "一起",
+    "touch": "接觸（keep in touch 保持聯絡）",
+    "try": "試",
+    "usually": "通常",
+    "wall": "牆",
+    "weeks": "星期（複數）",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"patient\" mean in Alex's reply?",
+     "options": [
+      "害羞的",
+      "有耐心的",
+      "病人",
+      "生氣的"
+     ],
+     "answer": 1,
+     "explain": "Be patient with yourself 是「對自己有耐心」。patient 當名詞是「病人」，但這裡是形容詞。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "clever",
+      "cleaver",
+      "clover",
+      "closer"
+     ],
+     "answer": 0,
+     "explain": "clever /ˈklevɚ/ 是「聰明的」。",
+     "speak": "clever"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex says a phone is like a ____; it tells people you are busy.",
+     "options": [
+      "door",
+      "window",
+      "bridge",
+      "wall"
+     ],
+     "answer": 3,
+     "explain": "文中說 A phone is like a wall，手機像一道牆。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long has the writer been at the new school?",
+     "options": [
+      "One year",
+      "Three days",
+      "Three weeks",
+      "Three months"
+     ],
+     "answer": 2,
+     "explain": "來信說 I started at a new school three weeks ago。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the writer feel \"invisible\"?",
+     "options": [
+      "The writer is often absent.",
+      "Nobody seems to notice or talk to the writer.",
+      "The writer wears dark clothes.",
+      "The writer is very short."
+     ],
+     "answer": 1,
+     "explain": "寫信者午餐都一個人坐，沒人聊天，覺得自己好像沒被看見。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Most people love talking about their hobbies, pets, or favorite shows.\" What are \"hobbies\"?",
+     "options": [
+      "things you enjoy doing in your free time",
+      "school subjects",
+      "family members",
+      "kinds of food"
+     ],
+     "answer": 0,
+     "explain": "跟寵物、喜歡的節目放在一起，可以猜到 hobbies 是「嗜好、空閒時喜歡做的事」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is Alex's main point?",
+     "options": [
+      "Go back to your old school.",
+      "Wait for others to talk to you first.",
+      "Spend lunch time studying.",
+      "Be patient, and take small steps like joining clubs and asking questions."
+     ],
+     "answer": 3,
+     "explain": "Alex 說交朋友需要時間，並建議收起手機、參加社團、多問問題。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "My Best Friend Has a New Group",
+   "zhTitle": "好朋友有了新圈子",
+   "topic": "朋友",
+   "words": [
+    {
+     "en": "jealous",
+     "pos": "adj.",
+     "ipa": "/ˈdʒeləs/",
+     "zh": "嫉妒的；吃醋的",
+     "exEn": "He felt jealous when his sister got a new bike.",
+     "exZh": "妹妹拿到新腳踏車時，他覺得很嫉妒。"
+    },
+    {
+     "en": "drift",
+     "pos": "v.",
+     "ipa": "/drɪft/",
+     "zh": "漂流；（關係）慢慢疏遠",
+     "exEn": "The boat drifted away from the beach.",
+     "exZh": "那艘小船漂離了海灘。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice her new haircut?",
+     "exZh": "你有注意到她的新髮型嗎？"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "忽視；不理會",
+     "exEn": "Don't ignore your mom when she calls you.",
+     "exZh": "媽媽叫你的時候不要不理她。"
+    },
+    {
+     "en": "blame",
+     "pos": "n.",
+     "ipa": "/bleɪm/",
+     "zh": "責怪；責備",
+     "exEn": "Nobody wants to take the blame for the broken window.",
+     "exZh": "沒有人想為打破的窗戶揹黑鍋。",
+     "forms": "也可當動詞：blame someone for…"
+    },
+    {
+     "en": "depend",
+     "pos": "v.",
+     "ipa": "/dɪˈpend/",
+     "zh": "依靠；依賴（depend on）",
+     "exEn": "Babies depend on their parents for everything.",
+     "exZh": "嬰兒什麼都要依靠爸媽。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mia joining the dance team doesn't mean she cares about you less.",
+     "zh": "Mia 加入舞蹈隊，不代表她比較不在乎你。",
+     "breakdown": [
+      [
+       "Mia joining the dance team",
+       "Mia 加入舞蹈隊（這件事）當主詞"
+      ],
+      [
+       "care about",
+       "在乎"
+      ]
+     ]
+    },
+    {
+     "en": "The first sounds like blame; the second sounds like an invitation.",
+     "zh": "前一句聽起來像在怪她，後一句聽起來像邀請。",
+     "breakdown": [
+      [
+       "the first … the second …",
+       "前者…後者…"
+      ],
+      [
+       "sound like + 名詞",
+       "聽起來像…"
+      ]
+     ]
+    },
+    {
+     "en": "That way, you won't depend on just one person to feel happy.",
+     "zh": "這樣一來，你就不會只靠一個人才能開心。",
+     "breakdown": [
+      [
+       "That way",
+       "這樣一來"
+      ],
+      [
+       "depend on",
+       "依靠"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, my best friend Mia and I have been close since we were seven. But this year she joined the dance team, and now she spends all her time with the girls from the team. They have their own jokes that I don't understand, and they sit together at lunch. Yesterday, Mia walked right past me in the hallway. I feel jealous and hurt. Should I tell her how I feel, or should I just find new friends? —Left Behind in Sydney",
+     "zh": "親愛的 Alex：我跟我最好的朋友 Mia 從七歲起就很要好。可是今年她加入了舞蹈隊，現在她所有時間都跟隊上的女生在一起。她們有自己的笑話，我都聽不懂，午餐時她們也坐在一起。昨天 Mia 在走廊上直接從我旁邊走過去。我覺得又嫉妒又受傷。我該告訴她我的感受，還是乾脆去交新朋友就好？——雪梨的「被丟下的人」"
+    },
+    {
+     "en": "Dear Left Behind, I'm sorry. Watching a close friend drift toward a new group can hurt a lot, especially after so many years. But remember that people can have more than one group of friends. Mia joining the dance team doesn't mean she cares about you less. She might be excited about something new and not notice how you feel.",
+     "zh": "親愛的被丟下的人：我很遺憾。看著好朋友慢慢飄向一個新團體真的會很難受，尤其是在一起這麼多年之後。但要記得，人可以有不只一群朋友。Mia 加入舞蹈隊，不代表她比較不在乎你。她可能只是對新事物很興奮，沒有注意到你的感受。"
+    },
+    {
+     "en": "That's why I think you should talk to her, but choose your words carefully. Instead of saying, \"You ignored me,\" try, \"I miss hanging out with you. Can we do something this weekend?\" The first sounds like blame; the second sounds like an invitation. Most people respond better to invitations.",
+     "zh": "所以我覺得你應該跟她談談，但要小心挑選你的用詞。與其說「你都不理我」，不如試試：「我好想跟你一起出去玩。這個週末我們要不要一起做點什麼？」前一句聽起來像在怪她，後一句聽起來像邀請。大部分人對邀請的反應會比較好。"
+    },
+    {
+     "en": "At the same time, try a new activity or get to know other classmates. That way, you won't depend on just one person to feel happy. Friendships change as we grow. Sometimes they get weaker, but often they simply become different, and that's okay. —Alex",
+     "zh": "同時，也試試新的活動，或認識其他同學。這樣一來，你就不會只靠一個人才能開心。友誼會隨著我們長大而改變。有時候會變淡，但更常見的是只是變得不一樣，而那也沒關係。——Alex"
+    }
+   ],
+   "gloss": {
+    "activity": "活動",
+    "after": "在…之後",
+    "all": "全部",
+    "become": "變成",
+    "behind": "在…後面",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "blame": "責怪",
+    "carefully": "小心地",
+    "cares": "在乎（care about）",
+    "change": "改變",
+    "choose": "選擇",
+    "classmates": "同學",
+    "close": "親近的；要好的",
+    "dance": "舞蹈；跳舞",
+    "dear": "親愛的",
+    "depend": "依靠（depend on）",
+    "different": "不一樣的",
+    "drift": "漂流；慢慢疏遠",
+    "especially": "尤其",
+    "excited": "興奮的",
+    "feel": "覺得",
+    "find": "找到",
+    "first": "第一",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "get": "得到",
+    "girls": "女生",
+    "group": "團體；一群",
+    "grow": "成長；長大",
+    "hallway": "走廊",
+    "hanging": "hang out 出去玩；一起混",
+    "happy": "開心的",
+    "have": "有",
+    "hurt": "痛；受傷",
+    "ignored": "忽略；不理會（過去式）",
+    "instead": "反而；代替",
+    "invitation": "邀請",
+    "invitations": "邀請（複數）",
+    "jealous": "嫉妒的；吃醋的",
+    "joined": "加入",
+    "joining": "加入",
+    "jokes": "笑話",
+    "know": "認識；知道",
+    "left": "剩下；左邊；離開",
+    "less": "更少的",
+    "like": "喜歡；像",
+    "lot": "很多（a lot of）",
+    "lunch": "午餐",
+    "many": "很多",
+    "mean": "意思是；代表",
+    "miss": "想念",
+    "more": "更多",
+    "most": "大部分",
+    "new": "新的",
+    "notice": "注意到",
+    "now": "現在",
+    "often": "常常",
+    "okay": "好的",
+    "one": "一；一個",
+    "other": "其他的",
+    "own": "自己的",
+    "past": "經過（walk past 從旁走過）",
+    "people": "人們",
+    "person": "人",
+    "remember": "記得",
+    "respond": "回覆；回應",
+    "right": "直接地；就",
+    "same": "一樣的",
+    "saying": "說",
+    "second": "第二；一秒",
+    "seven": "七",
+    "should": "應該",
+    "simply": "只是",
+    "since": "自從",
+    "sit": "坐",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "sorry": "抱歉",
+    "sounds": "聽起來",
+    "spends": "花（時間）",
+    "talk": "說話",
+    "team": "隊伍",
+    "tell": "說；告訴",
+    "think": "想；思考",
+    "time": "時間；次",
+    "together": "一起",
+    "toward": "朝向",
+    "try": "試",
+    "understand": "懂",
+    "walked": "走",
+    "watching": "看",
+    "way": "方式（that way 這樣一來）",
+    "weaker": "比較淡的；比較弱的",
+    "weekend": "週末",
+    "words": "話；字",
+    "year": "年",
+    "years": "年；歲",
+    "yesterday": "昨天"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"jealous\" mean?",
+     "options": [
+      "嫉妒的",
+      "興奮的",
+      "無聊的",
+      "驕傲的"
+     ],
+     "answer": 0,
+     "explain": "jealous = 嫉妒的。好朋友和新團體在一起，寫信者覺得 jealous and hurt。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "draft",
+      "gift",
+      "drip",
+      "drift"
+     ],
+     "answer": 3,
+     "explain": "drift /drɪft/ 是「漂流；慢慢疏遠」。",
+     "speak": "drift"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex says most people respond better to ____.",
+     "options": [
+      "rules",
+      "gifts",
+      "invitations",
+      "jokes"
+     ],
+     "answer": 2,
+     "explain": "文中說 Most people respond better to invitations。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened yesterday?",
+     "options": [
+      "The writer and Mia had lunch together.",
+      "Mia walked past the writer in the hallway.",
+      "Mia invited the writer to a dance.",
+      "The writer joined the dance team."
+     ],
+     "answer": 1,
+     "explain": "來信說 Yesterday, Mia walked right past me in the hallway。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex suggest saying \"I miss hanging out with you\" instead of \"You ignored me\"?",
+     "options": [
+      "It is less likely to make Mia feel attacked.",
+      "It is shorter and easier to remember.",
+      "Mia doesn't understand English well.",
+      "It sounds more like a joke."
+     ],
+     "answer": 0,
+     "explain": "Alex 說前一句聽起來像責怪，後一句像邀請，比較不會讓對方覺得被指責。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Watching a close friend drift toward a new group can hurt a lot.\" Here, \"drift\" means ____.",
+     "options": [
+      "run quickly",
+      "fight with",
+      "call often",
+      "slowly move away"
+     ],
+     "answer": 3,
+     "explain": "朋友慢慢「飄」向新團體，也就是慢慢疏遠。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of Alex's reply?",
+     "options": [
+      "Join the dance team even if you don't like dancing.",
+      "Tell the teacher about Mia.",
+      "Talk kindly with your friend, and build your own world too.",
+      "Stop being friends with Mia right away."
+     ],
+     "answer": 2,
+     "explain": "Alex 建議用邀請的方式跟 Mia 談，同時也去認識其他人、參加新活動。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Too Much NOVA9?",
+   "zhTitle": "太迷 NOVA9 了嗎？",
+   "topic": "K-pop",
+   "words": [
+    {
+     "en": "allowance",
+     "pos": "n.",
+     "ipa": "/əˈlaʊəns/",
+     "zh": "零用錢",
+     "exEn": "I get a small allowance every week.",
+     "exZh": "我每個星期都有一點零用錢。"
+    },
+    {
+     "en": "upset",
+     "pos": "adj.",
+     "ipa": "/ʌpˈset/",
+     "zh": "難過的；不高興的",
+     "exEn": "She was upset when she lost her keys.",
+     "exZh": "她弄丟鑰匙時很不高興。"
+    },
+    {
+     "en": "benefit",
+     "pos": "n.",
+     "ipa": "/ˈbenəfɪt/",
+     "zh": "好處；益處",
+     "exEn": "One benefit of walking to school is fresh air.",
+     "exZh": "走路上學的一個好處是能呼吸新鮮空氣。"
+    },
+    {
+     "en": "version",
+     "pos": "n.",
+     "ipa": "/ˈvɝːʒən/",
+     "zh": "版本",
+     "exEn": "I like the movie version better than the book.",
+     "exZh": "比起書，我比較喜歡電影版。"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "Our class has a small budget for the party.",
+     "exZh": "我們班辦派對的預算不多。"
+    },
+    {
+     "en": "responsible",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɑːnsəbəl/",
+     "zh": "負責任的",
+     "exEn": "A responsible pet owner walks the dog every day.",
+     "exZh": "負責任的飼主每天都會遛狗。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Albums and photo cards can be expensive, and some albums come in several versions because sellers know fans want to collect them all.",
+     "zh": "專輯和小卡可能很貴，而且有些專輯會出好幾個版本，因為賣家知道粉絲會想全部收集。",
+     "breakdown": [
+      [
+       "come in several versions",
+       "有好幾個版本"
+      ],
+      [
+       "want to collect them all",
+       "想把它們全部收集"
+      ]
+     ]
+    },
+    {
+     "en": "Ask yourself: Am I buying this because I love it, or because I feel I have to?",
+     "zh": "問問自己：我買這個是因為我喜歡，還是因為我覺得非買不可？",
+     "breakdown": [
+      [
+       "ask yourself",
+       "問問自己"
+      ],
+      [
+       "feel I have to",
+       "覺得非…不可"
+      ]
+     ]
+    },
+    {
+     "en": "They may never become fans, but they will understand you better.",
+     "zh": "他們也許永遠不會變成粉絲，但他們會更了解你。",
+     "breakdown": [
+      [
+       "may never …",
+       "也許永遠不會…"
+      ],
+      [
+       "understand you better",
+       "更了解你（better 是 well 的比較級）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, I'm a huge fan of NOVA9, a K-pop group with nine amazing members. I watch their videos every day, I know all their dances, and I spend most of my allowance on their albums and photo cards. My parents say I'm wasting money on \"nine strangers who don't even know your name.\" That made me really upset. Being a fan makes me happy! Is it wrong to love something this much? —Superfan in Manila",
+     "zh": "親愛的 Alex：我是 NOVA9 的超級粉絲，那是一個有九位超棒成員的韓團。我每天看他們的影片，會跳他們所有的舞，零用錢大部分都花在他們的專輯和小卡上。我爸媽說我把錢浪費在「九個連你名字都不知道的陌生人」身上。這句話讓我很難過。當粉絲讓我很快樂！這麼喜歡一樣東西是錯的嗎？——馬尼拉的「超級粉絲」"
+    },
+    {
+     "en": "Dear Superfan, no, it isn't wrong to love music! Being a fan can bring a lot of joy. Learning dances keeps you active, and many fans make friends around the world through their favorite groups. Those are real benefits.",
+     "zh": "親愛的超級粉絲：不，喜歡音樂一點也沒錯！當粉絲可以帶來很多快樂。學跳舞讓你保持活力，很多粉絲也透過喜歡的團體交到世界各地的朋友。這些都是真正的好處。"
+    },
+    {
+     "en": "However, your parents may have a point about money. Albums and photo cards can be expensive, and some albums come in several versions because sellers know fans want to collect them all. Ask yourself: Am I buying this because I love it, or because I feel I have to? Here is a suggestion. Make a simple budget. For example, save half of your allowance every month and use the other half for NOVA9. Write down everything you buy. After a few months, your parents will see that you are being responsible.",
+     "zh": "不過，你爸媽講錢的部分也許有點道理。專輯和小卡可能很貴，而且有些專輯會出好幾個版本，因為賣家知道粉絲會想全部收集。問問自己：我買這個是因為我喜歡，還是因為我覺得非買不可？給你一個建議：做一個簡單的預算。例如，每個月把一半的零用錢存起來，另一半用在 NOVA9 身上。把你買的每樣東西都記下來。幾個月之後，你爸媽就會看到你是個負責任的人。"
+    },
+    {
+     "en": "You could also share your hobby with them. Show them your favorite song and explain why it means so much to you. They may never become fans, but they will understand you better. —Alex",
+     "zh": "你也可以跟他們分享你的嗜好。給他們聽你最喜歡的歌，解釋為什麼這首歌對你這麼重要。他們也許永遠不會變成粉絲，但他們會更了解你。——Alex"
+    }
+   ],
+   "gloss": {
+    "active": "活躍的；積極的",
+    "after": "在…之後",
+    "albums": "專輯（複數）",
+    "all": "全部",
+    "allowance": "零用錢",
+    "amazing": "超棒的",
+    "around": "在…周圍；到處",
+    "ask": "問；要求",
+    "because": "因為",
+    "become": "變成",
+    "benefits": "好處（複數）",
+    "better": "更好的；比較",
+    "bring": "帶來",
+    "budget": "預算",
+    "buy": "買",
+    "buying": "買",
+    "cards": "卡片（photo card 小卡）",
+    "collect": "收集",
+    "come": "（商品）有…款式（come in）",
+    "dances": "舞蹈",
+    "day": "天",
+    "dear": "親愛的",
+    "down": "下來（write down 寫下）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everything": "每件事",
+    "example": "例子",
+    "expensive": "昂貴的",
+    "explain": "解釋",
+    "fan": "粉絲",
+    "fans": "粉絲",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "few": "一些；少數",
+    "friends": "朋友們",
+    "group": "團體；一群",
+    "groups": "團體；組",
+    "half": "一半",
+    "happy": "開心的",
+    "have": "有",
+    "here": "這裡",
+    "hobby": "嗜好",
+    "however": "然而；不過",
+    "huge": "巨大的",
+    "joy": "快樂；喜悅",
+    "k": "K（K-pop 韓國流行音樂）",
+    "keeps": "使保持",
+    "know": "認識；知道",
+    "learning": "正在學",
+    "lot": "很多（a lot of）",
+    "love": "愛；超喜歡",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "makes": "做",
+    "many": "很多",
+    "means": "意思是（mean a lot 很重要）",
+    "members": "成員；社員",
+    "money": "錢",
+    "month": "月",
+    "months": "月（複數）",
+    "most": "大部分",
+    "much": "很多",
+    "music": "音樂",
+    "name": "名字",
+    "never": "從來沒有",
+    "nine": "九",
+    "other": "其他的",
+    "parents": "父母",
+    "photo": "照片",
+    "point": "論點（have a point 說得有道理）",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "real": "真的",
+    "really": "真的",
+    "responsible": "負責任的",
+    "save": "存（錢）",
+    "say": "說",
+    "see": "看見",
+    "sellers": "賣家（複數）",
+    "several": "幾個",
+    "share": "分享",
+    "show": "表演給…看",
+    "simple": "簡單的",
+    "some": "一些",
+    "something": "某個東西",
+    "song": "歌",
+    "spend": "花（錢）",
+    "strangers": "陌生人",
+    "suggestion": "建議",
+    "through": "透過",
+    "understand": "懂",
+    "upset": "難過的；心煩的",
+    "use": "使用",
+    "versions": "版本（複數）",
+    "videos": "影片（複數）",
+    "want": "想要",
+    "wasting": "浪費",
+    "watch": "看",
+    "will": "將會",
+    "world": "世界",
+    "write": "寫",
+    "wrong": "錯的；不對勁",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"allowance\" mean?",
+     "options": [
+      "薪水",
+      "學費",
+      "獎金",
+      "零用錢"
+     ],
+     "answer": 3,
+     "explain": "allowance = 爸媽定期給的零用錢。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "badge",
+      "button",
+      "budget",
+      "bucket"
+     ],
+     "answer": 2,
+     "explain": "budget /ˈbʌdʒɪt/ 是「預算」。",
+     "speak": "budget"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex suggests saving ____ of the allowance every month.",
+     "options": [
+      "a little",
+      "half",
+      "all",
+      "none"
+     ],
+     "answer": 1,
+     "explain": "文中說 save half of your allowance every month，存一半。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the parents call the members of NOVA9?",
+     "options": [
+      "nine strangers who don't know your name",
+      "nine great dancers",
+      "nine bad singers",
+      "nine of your friends"
+     ],
+     "answer": 0,
+     "explain": "爸媽說 nine strangers who don't even know your name。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex tell the writer to write down everything bought?",
+     "options": [
+      "To make a fan website",
+      "To win a prize from NOVA9",
+      "To sell the albums later",
+      "To see clearly how much money is being spent"
+     ],
+     "answer": 3,
+     "explain": "記帳可以看清楚花了多少錢，也能讓爸媽看到你很負責任。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Those are real benefits.\" Here, \"benefits\" means ____.",
+     "options": [
+      "expensive things",
+      "old songs",
+      "good things you get",
+      "problems"
+     ],
+     "answer": 2,
+     "explain": "前面說當粉絲帶來快樂、保持活力、交朋友，這些都是「好處」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of Alex's reply?",
+     "options": [
+      "K-pop is a waste of time.",
+      "Being a fan is fine, but plan your spending and share your hobby.",
+      "Fans should buy every version of an album.",
+      "Parents are always right about money."
+     ],
+     "answer": 1,
+     "explain": "Alex 說喜歡音樂沒錯，但要做預算、記帳，並跟爸媽分享你的嗜好。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Always Second Best",
+   "zhTitle": "永遠的第二名",
+   "topic": "家庭",
+   "words": [
+    {
+     "en": "compare",
+     "pos": "v.",
+     "ipa": "/kəmˈper/",
+     "zh": "比較",
+     "exEn": "Don't compare your drawing with mine.",
+     "exZh": "不要拿你的畫跟我的比。",
+     "forms": "comparison（名）比較"
+    },
+    {
+     "en": "painful",
+     "pos": "adj.",
+     "ipa": "/ˈpeɪnfəl/",
+     "zh": "痛苦的；令人難受的",
+     "exEn": "Saying goodbye to old friends can be painful.",
+     "exZh": "跟老朋友道別可能很令人難受。"
+    },
+    {
+     "en": "strength",
+     "pos": "n.",
+     "ipa": "/streŋθ/",
+     "zh": "長處；力量",
+     "exEn": "Being a good listener is one of her strengths.",
+     "exZh": "很會傾聽是她的長處之一。"
+    },
+    {
+     "en": "valuable",
+     "pos": "adj.",
+     "ipa": "/ˈvæljuəbəl/",
+     "zh": "有價值的；寶貴的",
+     "exEn": "Time with family is very valuable.",
+     "exZh": "跟家人相處的時間非常寶貴。"
+    },
+    {
+     "en": "realize",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/",
+     "zh": "意識到；明白",
+     "exEn": "I didn't realize it was so late.",
+     "exZh": "我沒意識到已經這麼晚了。"
+    },
+    {
+     "en": "encourage",
+     "pos": "v.",
+     "ipa": "/ɪnˈkɝːɪdʒ/",
+     "zh": "鼓勵",
+     "exEn": "My coach always encourages us to try again.",
+     "exZh": "我的教練總是鼓勵我們再試一次。",
+     "forms": "encourage ↔ discourage（使洩氣）"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You are a completely different person with your own strengths.",
+     "zh": "你是一個完全不同的人，有你自己的長處。",
+     "breakdown": [
+      [
+       "completely different",
+       "完全不同"
+      ],
+      [
+       "with your own strengths",
+       "有你自己的長處"
+      ]
+     ]
+    },
+    {
+     "en": "Those things are just as valuable as high grades, even if nobody gives you a report card for them.",
+     "zh": "這些事情跟好成績一樣有價值，就算沒有人為它們發成績單也一樣。",
+     "breakdown": [
+      [
+       "just as + 形容詞 + as",
+       "跟…一樣…"
+      ],
+      [
+       "even if",
+       "即使；就算"
+      ]
+     ]
+    },
+    {
+     "en": "Are you doing better than you did last year?",
+     "zh": "你有比去年的自己進步嗎？",
+     "breakdown": [
+      [
+       "better than",
+       "比…好（比較級）"
+      ],
+      [
+       "than you did last year",
+       "比你去年做的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, my older brother is perfect. He gets the highest grades in his class, he plays the piano beautifully, and all the teachers love him. I'm at the same school three years after him, and teachers often say, \"Oh, you're Ken's sister!\" At home, my parents ask why I can't be more like him. My grades are okay, but not as good as his. Sometimes I feel like I will always be second best. What can I do? —Second Best in Osaka",
+     "zh": "親愛的 Alex：我哥哥很完美。他是班上成績最好的，鋼琴彈得很棒，所有老師都很喜歡他。我跟他讀同一所學校，晚他三年，老師常常說：「喔，你是 Ken 的妹妹！」在家裡，爸媽會問我為什麼不能多像他一點。我的成績還可以，但沒有他那麼好。有時候我覺得自己永遠都會是第二名。我能怎麼辦？——大阪的「永遠第二」"
+    },
+    {
+     "en": "Dear Second Best, being compared to a brother or sister is painful, and many readers know exactly how you feel. But remember: you are not a smaller copy of your brother. You are a completely different person with your own strengths.",
+     "zh": "親愛的永遠第二：被拿來跟哥哥姊姊或弟弟妹妹比較很痛苦，很多讀者都完全懂你的感受。但要記住：你不是你哥哥的縮小版。你是一個完全不同的人，有你自己的長處。"
+    },
+    {
+     "en": "Start by thinking about what you enjoy and what you are good at. Maybe you are funnier, kinder, or more creative. Maybe you are great at drawing, cooking, or helping friends solve problems. Those things are just as valuable as high grades, even if nobody gives you a report card for them.",
+     "zh": "先想想你喜歡做什麼、擅長什麼。也許你比較好笑、比較善良，或比較有創意。也許你很會畫畫、做菜，或幫朋友解決問題。這些事情跟好成績一樣有價值，就算沒有人為它們發成績單也一樣。"
+    },
+    {
+     "en": "Next, try telling your parents how the comparisons make you feel. Pick a quiet time and say something like, \"When you compare me to Ken, I feel like I'm not good enough.\" Many parents don't realize how much their words hurt. They probably want to encourage you, not discourage you. Finally, compare yourself only with yourself. Are you doing better than you did last year? That's the comparison that really matters. —Alex",
+     "zh": "接下來，試著告訴爸媽那些比較讓你有什麼感受。挑一個安靜的時候，說像這樣的話：「你們拿我跟 Ken 比的時候，我會覺得自己不夠好。」很多爸媽沒有意識到他們的話有多傷人。他們大概是想鼓勵你，而不是讓你洩氣。最後，只拿自己跟自己比。你有比去年的自己進步嗎？那才是真正重要的比較。——Alex"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "always": "總是；永遠",
+    "ask": "問；要求",
+    "beautifully": "美妙地",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "card": "卡片（report card 成績單）",
+    "class": "班級",
+    "compare": "比較",
+    "compared": "被比較（compare 的過去分詞）",
+    "comparison": "比較",
+    "comparisons": "比較（複數）",
+    "completely": "完全地",
+    "cooking": "烹飪",
+    "copy": "複製品；翻版",
+    "creative": "有創意的",
+    "dear": "親愛的",
+    "different": "不一樣的",
+    "discourage": "使洩氣；使灰心",
+    "doing": "做",
+    "drawing": "畫畫",
+    "encourage": "鼓勵",
+    "enjoy": "喜歡；享受",
+    "enough": "足夠的",
+    "even": "甚至；連",
+    "exactly": "完全地；正好",
+    "feel": "覺得",
+    "finally": "最後",
+    "friends": "朋友們",
+    "funnier": "更好笑的",
+    "gets": "得到",
+    "gives": "給",
+    "good": "好的",
+    "grades": "成績（複數）",
+    "great": "很棒的",
+    "helping": "幫忙",
+    "high": "高的（high school 高中）",
+    "highest": "最高的",
+    "home": "家",
+    "hurt": "痛；受傷",
+    "if": "如果（what if 萬一）",
+    "kinder": "比較善良的",
+    "know": "認識；知道",
+    "last": "最後的",
+    "like": "喜歡；像",
+    "love": "愛；超喜歡",
+    "make": "做；製作",
+    "many": "很多",
+    "matters": "重要；要緊",
+    "maybe": "也許",
+    "more": "更多",
+    "much": "很多",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "often": "常常",
+    "oh": "噢",
+    "okay": "好的",
+    "older": "更年長的",
+    "only": "只有",
+    "own": "自己的",
+    "painful": "痛苦的；令人難受的",
+    "parents": "父母",
+    "perfect": "完美的",
+    "person": "人",
+    "piano": "鋼琴",
+    "plays": "彈奏（樂器）",
+    "probably": "大概",
+    "problems": "問題（複數）",
+    "quiet": "安靜的",
+    "readers": "讀者（複數）",
+    "realize": "意識到；明白",
+    "really": "真的",
+    "remember": "記得",
+    "report": "報告（report card 成績單）",
+    "same": "一樣的",
+    "say": "說",
+    "school": "學校",
+    "second": "第二",
+    "sister": "姊妹",
+    "smaller": "更小",
+    "solve": "解決；解開",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "start": "開始",
+    "strengths": "長處；優點（複數）",
+    "teachers": "老師們",
+    "telling": "說",
+    "things": "事情",
+    "thinking": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "try": "試",
+    "valuable": "有價值的",
+    "want": "想要",
+    "will": "將會",
+    "words": "話；字",
+    "year": "年",
+    "years": "年；歲",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"encourage\" mean?",
+     "options": [
+      "批評",
+      "忽略",
+      "鼓勵",
+      "比較"
+     ],
+     "answer": 2,
+     "explain": "encourage = 鼓勵；反義字 discourage 是「使洩氣」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "string",
+      "strength",
+      "strange",
+      "stretch"
+     ],
+     "answer": 1,
+     "explain": "strength /streŋθ/ 是「長處、力量」。",
+     "speak": "strength"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex says the writer is not a smaller ____ of the brother.",
+     "options": [
+      "copy",
+      "photo",
+      "friend",
+      "teacher"
+     ],
+     "answer": 0,
+     "explain": "文中說 you are not a smaller copy of your brother，你不是哥哥的縮小版。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do teachers often say to the writer?",
+     "options": [
+      "\"You are better than Ken.\"",
+      "\"Please play the piano.\"",
+      "\"Your grades are the highest.\"",
+      "\"Oh, you're Ken's sister!\""
+     ],
+     "answer": 3,
+     "explain": "來信說老師常說 \"Oh, you're Ken's sister!\""
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex suggest a quiet time to talk to the parents?",
+     "options": [
+      "Because the parents are always busy at night",
+      "So she can avoid the conversation",
+      "So they can listen calmly and understand her feelings",
+      "So her brother can join the talk"
+     ],
+     "answer": 2,
+     "explain": "安靜的時候大家比較能冷靜傾聽，爸媽也比較能明白她的感受。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Many parents don't realize how much their words hurt.\" What does \"realize\" mean?",
+     "options": [
+      "write down",
+      "understand or become aware of",
+      "forget",
+      "repeat"
+     ],
+     "answer": 1,
+     "explain": "爸媽沒「意識到」自己的話有多傷人，realize = 明白、意識到。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of Alex's reply?",
+     "options": [
+      "Find your own strengths and compare yourself only with yourself.",
+      "Work hard until you beat your brother.",
+      "Ask your brother to get lower grades.",
+      "Change to a different school."
+     ],
+     "answer": 0,
+     "explain": "Alex 說你有自己的長處，要跟爸媽說出感受，並且只跟過去的自己比。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Should I Enter the Contest?",
+   "zhTitle": "要不要參加比賽？",
+   "topic": "比賽",
+   "words": [
+    {
+     "en": "contest",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/",
+     "zh": "比賽；競賽",
+     "exEn": "She won first place in the drawing contest.",
+     "exZh": "她在繪畫比賽中得了第一名。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɑːdiəns/",
+     "zh": "觀眾；聽眾",
+     "exEn": "The audience clapped after the show.",
+     "exZh": "表演結束後觀眾都鼓掌了。"
+    },
+    {
+     "en": "pause",
+     "pos": "v.",
+     "ipa": "/pɑːz/",
+     "zh": "暫停；停頓",
+     "exEn": "He paused to drink some water.",
+     "exZh": "他停下來喝了點水。"
+    },
+    {
+     "en": "gain",
+     "pos": "v.",
+     "ipa": "/ɡeɪn/",
+     "zh": "獲得；得到",
+     "exEn": "You can gain confidence by practicing.",
+     "exZh": "你可以透過練習獲得自信。"
+    },
+    {
+     "en": "prepare",
+     "pos": "v.",
+     "ipa": "/prɪˈper/",
+     "zh": "準備",
+     "exEn": "We need to prepare for the science fair.",
+     "exZh": "我們得為科展做準備。"
+    },
+    {
+     "en": "regret",
+     "pos": "v.",
+     "ipa": "/rɪˈɡret/",
+     "zh": "後悔",
+     "exEn": "I regret not bringing an umbrella.",
+     "exZh": "我很後悔沒帶傘。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Part of me wants to try, but a bigger part wants to say no and stay safe.",
+     "zh": "我有一部分想試試看，但更大一部分想拒絕，待在安全的地方。",
+     "breakdown": [
+      [
+       "part of me",
+       "我的一部分（心裡有一部分）"
+      ],
+      [
+       "a bigger part",
+       "更大的一部分（比較級）"
+      ]
+     ]
+    },
+    {
+     "en": "If you lose in the first round, you will still have gained experience that most people your age don't have.",
+     "zh": "如果你第一輪就輸了，你還是得到了大部分同齡人沒有的經驗。",
+     "breakdown": [
+      [
+       "will have gained",
+       "（到那時）將已經獲得"
+      ],
+      [
+       "people your age",
+       "跟你同年紀的人"
+      ]
+     ]
+    },
+    {
+     "en": "Most people regret the chances they didn't take.",
+     "zh": "大部分人後悔的，都是自己沒把握住的機會。",
+     "breakdown": [
+      [
+       "regret + 名詞",
+       "後悔…"
+      ],
+      [
+       "the chances they didn't take",
+       "他們沒抓住的機會"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, my English teacher wants me to enter the city speech contest next month. She says I have a clear voice and great ideas. The problem is that I have never spoken in front of more than thirty people, and the contest will have hundreds in the audience. What if I forget my words? What if I lose in the first round? Part of me wants to try, but a bigger part wants to say no and stay safe. —Not Sure in Hanoi",
+     "zh": "親愛的 Alex：我的英文老師希望我參加下個月的全市演講比賽。她說我的聲音很清楚，想法也很棒。問題是，我從來沒有在超過三十個人面前說過話，而比賽會有好幾百位觀眾。萬一我忘詞怎麼辦？萬一我第一輪就被刷掉怎麼辦？我有一部分想試試看，但更大一部分想拒絕，待在安全的地方。——河內的「不確定」"
+    },
+    {
+     "en": "Dear Not Sure, your teacher sees something special in you. It's natural to feel nervous. Almost everyone feels this way before speaking in public, even adults. But notice that all your worries begin with \"What if.\" Let's answer them. If you forget your words, you pause, look at your notes, and continue. The audience will hardly notice. If you lose in the first round, you will still have gained experience that most people your age don't have.",
+     "zh": "親愛的不確定：你的老師在你身上看到了特別的地方。會緊張是很正常的。幾乎每個人在公開演講前都會這樣，就連大人也是。但你有沒有發現，你所有的擔心都是用「萬一」開頭？我們來一個一個回答。如果你忘詞了，你就停一下，看看小抄，再繼續講。觀眾幾乎不會注意到。如果你第一輪就輸了，你還是得到了大部分同齡人沒有的經驗。"
+    },
+    {
+     "en": "If you decide to enter, prepare well. Practice your speech in front of a mirror, then in front of your family, then in front of a few friends. Each audience makes the next one feel less scary. Record yourself, too, so you can hear where to slow down.",
+     "zh": "如果你決定參加，就好好準備。先對著鏡子練習演講，再對家人講，然後對幾個朋友講。每一群聽眾都會讓下一群感覺沒那麼可怕。也把自己錄下來，這樣你就能聽出哪裡該放慢。"
+    },
+    {
+     "en": "In the end, ask yourself which choice you might regret more in a year: trying and losing, or never trying at all. Most people regret the chances they didn't take. Whatever you decide, be proud that you were asked. —Alex",
+     "zh": "最後，問問自己：一年後，哪一個選擇你可能會比較後悔？是試了但輸了，還是根本沒試？大部分人後悔的，都是自己沒把握住的機會。不管你怎麼決定，都要為老師找上你感到驕傲。——Alex"
+    }
+   ],
+   "gloss": {
+    "adults": "大人（複數）",
+    "age": "年紀",
+    "all": "全部",
+    "almost": "幾乎",
+    "answer": "答案；回答",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "audience": "觀眾",
+    "before": "在…之前",
+    "begin": "開始",
+    "bigger": "更大的",
+    "chances": "機會（複數）",
+    "choice": "選擇",
+    "city": "城市",
+    "clear": "清楚的",
+    "contest": "比賽",
+    "continue": "繼續",
+    "dear": "親愛的",
+    "decide": "決定",
+    "down": "向下",
+    "each": "每一個",
+    "end": "結尾",
+    "english": "英文",
+    "enter": "參加（比賽）",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "experience": "經驗；經歷",
+    "family": "家庭（host family 寄宿家庭）",
+    "feel": "覺得",
+    "feels": "感覺起來",
+    "few": "一些；少數",
+    "first": "第一",
+    "forget": "忘記",
+    "friends": "朋友們",
+    "front": "前面（in front of 在…前面）",
+    "gained": "得到",
+    "great": "很棒的",
+    "hardly": "幾乎不",
+    "have": "有",
+    "hear": "聽到",
+    "hundreds": "好幾百",
+    "ideas": "點子；想法",
+    "if": "如果（what if 萬一）",
+    "less": "更少的",
+    "look": "看起來",
+    "lose": "輸",
+    "losing": "輸；落後",
+    "makes": "做",
+    "mirror": "鏡子",
+    "month": "月",
+    "more": "更多",
+    "most": "大部分",
+    "natural": "自然的；正常的",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "next": "下一個",
+    "notes": "筆記；小抄",
+    "notice": "注意到",
+    "one": "一；一個",
+    "part": "部分；一段",
+    "pause": "暫停；停頓",
+    "people": "人們",
+    "practice": "練習",
+    "prepare": "準備",
+    "problem": "問題",
+    "proud": "驕傲的",
+    "public": "公開場合（in public）",
+    "record": "紀錄",
+    "regret": "後悔",
+    "round": "（比賽的）一輪",
+    "safe": "安全的；保住的",
+    "say": "說",
+    "says": "說",
+    "scary": "可怕的",
+    "sees": "看到",
+    "slow": "慢的",
+    "something": "某個東西",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "special": "特別的",
+    "speech": "演講",
+    "spoken": "說話（speak 的過去分詞）",
+    "stay": "保持；待在",
+    "still": "還是；仍然",
+    "sure": "當然好",
+    "take": "把握（take a chance）",
+    "teacher": "老師",
+    "thirty": "三十",
+    "try": "試",
+    "trying": "嘗試",
+    "voice": "聲音",
+    "wants": "想要",
+    "way": "方式（by the way 對了）",
+    "well": "好好地",
+    "whatever": "不管什麼",
+    "will": "將會",
+    "words": "話；字",
+    "worries": "擔心的事（複數）",
+    "year": "年",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"audience\" mean?",
+     "options": [
+      "老師",
+      "觀眾",
+      "評審",
+      "選手"
+     ],
+     "answer": 1,
+     "explain": "audience = 觀眾、聽眾。比賽會有好幾百位 audience。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pause",
+      "pose",
+      "purse",
+      "passed"
+     ],
+     "answer": 0,
+     "explain": "pause /pɑːz/ 是「暫停」。pose 唸 /poʊz/，purse 唸 /pɝːs/。",
+     "speak": "pause"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex suggests practicing in front of a ____ first.",
+     "options": [
+      "window",
+      "crowd",
+      "teacher",
+      "mirror"
+     ],
+     "answer": 3,
+     "explain": "文中說 Practice your speech in front of a mirror, then … family, then … friends。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many people has the writer spoken in front of before?",
+     "options": [
+      "Hundreds",
+      "Only one",
+      "Not more than thirty",
+      "About a hundred"
+     ],
+     "answer": 2,
+     "explain": "來信說 I have never spoken in front of more than thirty people。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex point out that all the worries begin with \"What if\"?",
+     "options": [
+      "To prove the writer will win",
+      "To show they are only imagined problems that can be answered",
+      "To teach a grammar rule",
+      "To say the writer asks too many questions"
+     ],
+     "answer": 1,
+     "explain": "Alex 接著一一回答這些「萬一」，表示它們只是想像中的擔心，都有辦法處理。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"You will still have gained experience.\" What does \"gained\" mean?",
+     "options": [
+      "got something useful",
+      "lost",
+      "paid",
+      "forgot"
+     ],
+     "answer": 0,
+     "explain": "就算輸了，你還是「得到」經驗。gain = 獲得。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is Alex's main message?",
+     "options": [
+      "Only enter contests you are sure to win.",
+      "Speech contests are too scary for students.",
+      "Ask your teacher to choose someone else.",
+      "Your fears can be managed, so prepare well and give it a try."
+     ],
+     "answer": 3,
+     "explain": "Alex 回答每個擔心，建議好好練習，並提醒不試可能更後悔。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Afraid to Press Upload",
+   "zhTitle": "不敢按下上傳",
+   "topic": "網路",
+   "words": [
+    {
+     "en": "review",
+     "pos": "v.",
+     "ipa": "/rɪˈvjuː/",
+     "zh": "評論；介紹（書、電影等）",
+     "exEn": "My sister reviews new books on her blog.",
+     "exZh": "我姊在她的部落格上介紹新書。"
+    },
+    {
+     "en": "script",
+     "pos": "n.",
+     "ipa": "/skrɪpt/",
+     "zh": "腳本；講稿",
+     "exEn": "The actors read the script together.",
+     "exZh": "演員們一起讀劇本。"
+    },
+    {
+     "en": "upload",
+     "pos": "v.",
+     "ipa": "/ˈʌpˌloʊd/",
+     "zh": "上傳",
+     "exEn": "Please upload your homework before Friday.",
+     "exZh": "請在星期五前上傳你的作業。"
+    },
+    {
+     "en": "judge",
+     "pos": "v.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評斷；評判",
+     "exEn": "Don't judge a book by its cover.",
+     "exZh": "不要以封面評斷一本書。"
+    },
+    {
+     "en": "privacy",
+     "pos": "n.",
+     "ipa": "/ˈpraɪvəsi/",
+     "zh": "隱私",
+     "exEn": "Check your privacy settings on every app.",
+     "exZh": "每個 app 的隱私設定都要檢查。"
+    },
+    {
+     "en": "creator",
+     "pos": "n.",
+     "ipa": "/kriˈeɪtɚ/",
+     "zh": "創作者",
+     "exEn": "The creator of this game is only fifteen.",
+     "exZh": "這款遊戲的創作者才十五歲。",
+     "forms": "create（動）→ creator（名）"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Many people dream about starting a channel but never write a single script.",
+     "zh": "很多人夢想開頻道，卻連一份腳本都沒寫過。",
+     "breakdown": [
+      [
+       "dream about + V-ing",
+       "夢想做…"
+      ],
+      [
+       "never … a single …",
+       "連一個…都沒有"
+      ]
+     ]
+    },
+    {
+     "en": "They can help you check the privacy settings, and you can decide together whether comments should be turned on.",
+     "zh": "他們可以幫你檢查隱私設定，你們也可以一起決定要不要開放留言。",
+     "breakdown": [
+      [
+       "help you + 動詞",
+       "幫你做…"
+      ],
+      [
+       "whether …",
+       "是否…"
+      ],
+      [
+       "be turned on",
+       "被打開"
+      ]
+     ]
+    },
+    {
+     "en": "And if even one viewer reads a book because of you, that's a real success.",
+     "zh": "而且只要有一位觀眾因為你去讀了一本書，那就是真正的成功。",
+     "breakdown": [
+      [
+       "even one viewer",
+       "就算只有一位觀眾"
+      ],
+      [
+       "because of you",
+       "因為你"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, I want to start a video channel where I review fantasy novels. I've already written scripts for my first three videos, and I've practiced talking to the camera in my room. But I haven't uploaded anything yet. I'm scared that kids from my class will find my channel and laugh at me, or that strangers will leave mean comments. My cousin says only famous people can succeed online anyway. Should I give up? —Camera Shy in Berlin",
+     "zh": "親愛的 Alex：我想開一個影片頻道，介紹奇幻小說。我已經寫好前三支影片的腳本，也在房間裡練習過對著鏡頭說話。可是我還沒有上傳任何東西。我怕班上同學會找到我的頻道然後笑我，或是陌生人會留下很難聽的留言。我表哥說，反正只有名人才能在網路上成功。我該放棄嗎？——柏林的「鏡頭害羞」"
+    },
+    {
+     "en": "Dear Camera Shy, please don't give up! You have already done the hardest part: you've planned your videos and practiced. Many people dream about starting a channel but never write a single script. Your fear makes sense, though. Putting your work online means other people can judge it. So let's make it feel safer.",
+     "zh": "親愛的鏡頭害羞：拜託不要放棄！最難的部分你已經做完了：你規劃好了影片，也練習過了。很多人夢想開頻道，卻連一份腳本都沒寫過。不過，你會害怕也很合理。把作品放上網，代表別人可以評斷它。所以我們來讓這件事感覺安全一點。"
+    },
+    {
+     "en": "First, talk to your parents before you upload anything. They can help you check the privacy settings, and you can decide together whether comments should be turned on. You don't need to show your face or use your real name, either. Some creators only show their hands and the book covers. Second, remember that every creator started with zero viewers. Your first videos won't be perfect, and that's fine. Each one will teach you something about lighting, editing, or explaining ideas more clearly.",
+     "zh": "第一，上傳任何東西之前，先跟爸媽談一談。他們可以幫你檢查隱私設定，你們也可以一起決定要不要開放留言。你也不需要露臉或用真名。有些創作者只拍自己的手和書的封面。第二，要記得每個創作者都是從零個觀眾開始的。你的前幾支影片不會很完美，那也沒關係。每一支都會教你一些關於打光、剪輯，或怎麼把想法解釋得更清楚的東西。"
+    },
+    {
+     "en": "Some people might laugh. But others might quietly think, \"That's brave. I wish I could do that.\" And if even one viewer reads a book because of you, that's a real success. —Alex",
+     "zh": "也許有些人會笑。但也會有人在心裡默默想：「好勇敢喔，真希望我也做得到。」而且只要有一位觀眾因為你去讀了一本書，那就是真正的成功。——Alex"
+    }
+   ],
+   "gloss": {
+    "already": "已經",
+    "anything": "任何事物",
+    "anyway": "反正；無論如何",
+    "because": "因為",
+    "before": "在…之前",
+    "book": "書",
+    "brave": "勇敢的",
+    "camera": "鏡頭；相機",
+    "channel": "頻道",
+    "check": "檢查",
+    "class": "班級",
+    "clearly": "清楚地",
+    "comments": "留言（複數）",
+    "cousin": "表（堂）兄弟姊妹",
+    "covers": "封面（複數）",
+    "creator": "創作者",
+    "creators": "創作者（複數）",
+    "dear": "親愛的",
+    "decide": "決定",
+    "done": "完成了",
+    "dream": "夢想；夢",
+    "each": "每一個",
+    "editing": "剪輯；編輯",
+    "either": "也（不）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "explaining": "解釋",
+    "face": "臉",
+    "famous": "有名的",
+    "fantasy": "奇幻",
+    "fear": "恐懼",
+    "feel": "覺得",
+    "find": "找到",
+    "fine": "沒問題的；好的",
+    "first": "第一",
+    "give": "給",
+    "hands": "手（複數）",
+    "hardest": "最難的",
+    "have": "有",
+    "haven't": "還沒有（have not）",
+    "help": "幫忙",
+    "ideas": "點子；想法",
+    "if": "如果（what if 萬一）",
+    "judge": "評斷",
+    "kids": "小孩（複數）",
+    "laugh": "笑",
+    "leave": "留下（留言）",
+    "lighting": "打光",
+    "make": "做；製作",
+    "makes": "做",
+    "many": "很多",
+    "mean": "刻薄的；難聽的",
+    "means": "意思是",
+    "more": "更多",
+    "name": "名字",
+    "need": "需要",
+    "never": "從來沒有",
+    "novels": "小說（複數）",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "other": "其他的",
+    "others": "其他人",
+    "parents": "父母",
+    "part": "部分；一段",
+    "people": "人們",
+    "perfect": "完美的",
+    "planned": "計畫（過去式）",
+    "please": "請；拜託",
+    "practiced": "練習了",
+    "privacy": "隱私",
+    "putting": "放",
+    "quietly": "小聲地",
+    "reads": "讀",
+    "real": "真的",
+    "remember": "記得",
+    "review": "評論",
+    "room": "房間",
+    "safer": "更安全的",
+    "says": "說",
+    "scared": "害怕的",
+    "script": "腳本",
+    "scripts": "腳本（複數）",
+    "second": "第二；一秒",
+    "sense": "make sense 合理；說得通",
+    "settings": "設定（複數）",
+    "should": "應該",
+    "show": "露出；展示",
+    "shy": "害羞的",
+    "single": "單一的；not a single 一個也沒有",
+    "some": "一些",
+    "something": "某個東西",
+    "start": "開始",
+    "started": "開始",
+    "starting": "開始",
+    "strangers": "陌生人",
+    "succeed": "成功",
+    "success": "成功",
+    "talk": "說話",
+    "talking": "說話",
+    "teach": "教",
+    "think": "想；思考",
+    "though": "不過（放句尾）",
+    "three": "三",
+    "together": "一起",
+    "turned": "turn on 打開",
+    "upload": "上傳",
+    "uploaded": "上傳（過去式）",
+    "use": "使用",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "viewer": "觀眾",
+    "viewers": "觀眾（複數）",
+    "want": "想要",
+    "whether": "是否",
+    "will": "將會",
+    "wish": "希望；許願",
+    "work": "作品",
+    "write": "寫",
+    "written": "寫（過去分詞）",
+    "yet": "還（沒）（用在否定句）",
+    "you've": "你已經（you have）",
+    "zero": "零"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"privacy\" mean?",
+     "options": [
+      "隱私",
+      "名氣",
+      "留言",
+      "廣告"
+     ],
+     "answer": 0,
+     "explain": "privacy = 隱私。Alex 建議和爸媽一起檢查 privacy settings。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "strict",
+      "strip",
+      "scrub",
+      "script"
+     ],
+     "answer": 3,
+     "explain": "script /skrɪpt/ 是「腳本」。",
+     "speak": "script"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex says every creator started with ____ viewers.",
+     "options": [
+      "a hundred",
+      "many",
+      "zero",
+      "ten"
+     ],
+     "answer": 2,
+     "explain": "文中說 every creator started with zero viewers。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the writer want to make videos about?",
+     "options": [
+      "Dancing",
+      "Fantasy novels",
+      "Cooking",
+      "Board games"
+     ],
+     "answer": 1,
+     "explain": "來信說 I want to start a video channel where I review fantasy novels。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex mention that some creators only show their hands and book covers?",
+     "options": [
+      "To show you can make videos without showing your face",
+      "To say faces are not allowed online",
+      "To suggest buying more books",
+      "To explain how to edit videos"
+     ],
+     "answer": 0,
+     "explain": "前一句說不需要露臉或用真名，這是舉例說明可以保護自己。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Putting your work online means other people can judge it.\" Here, \"judge\" means ____.",
+     "options": [
+      "copy",
+      "delete",
+      "pay for",
+      "give opinions about"
+     ],
+     "answer": 3,
+     "explain": "放上網別人就能「評斷」你的作品，也就是發表看法。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is Alex's main advice?",
+     "options": [
+      "Wait until your videos are perfect.",
+      "Show your real name so people trust you.",
+      "Start safely with your parents' help, and don't let fear stop you.",
+      "Only famous people should make videos."
+     ],
+     "answer": 2,
+     "explain": "Alex 鼓勵寫信者不要放棄，先和爸媽一起設定好隱私，再慢慢進步。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "When My Mind Goes Blank",
+   "zhTitle": "腦袋一片空白的時候",
+   "topic": "考試",
+   "words": [
+    {
+     "en": "blank",
+     "pos": "adj.",
+     "ipa": "/blæŋk/",
+     "zh": "空白的",
+     "exEn": "Write your name on the blank line.",
+     "exZh": "在空白的那一行寫上你的名字。"
+    },
+    {
+     "en": "regular",
+     "pos": "adj.",
+     "ipa": "/ˈreɡjəlɚ/",
+     "zh": "規律的；固定的",
+     "exEn": "Regular exercise keeps you healthy.",
+     "exZh": "規律運動讓你保持健康。"
+    },
+    {
+     "en": "stretch",
+     "pos": "v.",
+     "ipa": "/stretʃ/",
+     "zh": "伸展",
+     "exEn": "Cats like to stretch after a nap.",
+     "exZh": "貓咪午睡後喜歡伸懶腰。"
+    },
+    {
+     "en": "rehearsal",
+     "pos": "n.",
+     "ipa": "/rɪˈhɝːsəl/",
+     "zh": "彩排；預演",
+     "exEn": "We have a rehearsal before the school play.",
+     "exZh": "學校話劇演出前我們有一次彩排。"
+    },
+    {
+     "en": "recharge",
+     "pos": "v.",
+     "ipa": "/riːˈtʃɑːrdʒ/",
+     "zh": "（替電池）充電；恢復精力",
+     "exEn": "A weekend trip helps me recharge.",
+     "exZh": "週末出去玩一趟能讓我恢復精力。"
+    },
+    {
+     "en": "counselor",
+     "pos": "n.",
+     "ipa": "/ˈkaʊnsəlɚ/",
+     "zh": "輔導老師；顧問",
+     "exEn": "You can talk to the school counselor about anything.",
+     "exZh": "你什麼事都可以找學校的輔導老師談。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "My parents and teachers keep telling me how important this exam is, which makes me even more stressed.",
+     "zh": "爸媽和老師一直跟我說這次考試有多重要，這讓我壓力更大。",
+     "breakdown": [
+      [
+       "keep + V-ing",
+       "一直做…"
+      ],
+      [
+       ", which …",
+       "這件事…（which 指前面整句）"
+      ],
+      [
+       "even more stressed",
+       "壓力更大"
+      ]
+     ]
+    },
+    {
+     "en": "Working hard is good, but studying longer is not always the same as studying better.",
+     "zh": "努力是好事，但讀得比較久不一定等於讀得比較好。",
+     "breakdown": [
+      [
+       "not always",
+       "不一定"
+      ],
+      [
+       "the same as",
+       "跟…一樣"
+      ]
+     ]
+    },
+    {
+     "en": "Asking for help is a sign of strength, not weakness.",
+     "zh": "開口求助是堅強的表現，不是軟弱。",
+     "breakdown": [
+      [
+       "Asking for help",
+       "求助（動名詞當主詞）"
+      ],
+      [
+       "a sign of …",
+       "…的表現"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, I'm in ninth grade, and the big exam that decides which high school I go to is only four months away. Every night I study until midnight, but I feel like I'm forgetting everything. During practice tests, my hands get cold and my mind goes blank. My parents and teachers keep telling me how important this exam is, which makes me even more stressed. How can I stay calm? —Stressed in Kaohsiung",
+     "zh": "親愛的 Alex：我現在國三，決定我上哪所高中的大考只剩四個月了。我每天晚上都讀到半夜，可是我覺得自己什麼都在忘。寫模擬考的時候，我的手會變冰，腦袋一片空白。爸媽和老師一直跟我說這次考試有多重要，這讓我壓力更大。我要怎麼保持冷靜？——高雄的「壓力山大」"
+    },
+    {
+     "en": "Dear Stressed, first, take a deep breath. Working hard is good, but studying longer is not always the same as studying better. Your brain needs sleep to store what you learned during the day, so try to go to bed at a regular time instead of staying up until midnight. It also helps to study in short blocks, such as forty minutes of work followed by a ten-minute break. During the break, stand up and stretch instead of checking your phone.",
+     "zh": "親愛的壓力山大：首先，深呼吸一下。努力是好事，但讀得比較久不一定等於讀得比較好。你的大腦需要睡眠，才能把白天學的東西存起來，所以試著每天固定時間上床睡覺，不要熬到半夜。用短時段讀書也很有幫助，例如讀四十分鐘，接著休息十分鐘。休息的時候站起來伸展一下，不要去看手機。"
+    },
+    {
+     "en": "To make practice tests less frightening, treat them as rehearsals, not final judgments. After each one, look closely at your mistakes and write down what you need to review. That turns a scary score into a useful to-do list. Also, make time for things that help you relax, such as music or a short walk. These aren't wastes of time; they help you recharge.",
+     "zh": "為了讓模擬考沒那麼可怕，把它們當成彩排，而不是最後的審判。每考完一次，就仔細看看自己錯在哪裡，寫下需要複習的地方。這樣一來，可怕的分數就變成一張有用的待辦清單。另外，也要留時間做讓你放鬆的事，例如聽音樂或散散步。這些不是浪費時間，而是幫你充電。"
+    },
+    {
+     "en": "If the stress ever feels too heavy to carry alone, talk to a parent, a teacher, or your school counselor. Asking for help is a sign of strength, not weakness. —Alex",
+     "zh": "如果壓力大到你覺得一個人扛不住，就去跟爸媽、老師或學校的輔導老師談談。開口求助是堅強的表現，不是軟弱。——Alex"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "asking": "問",
+    "away": "離開；遠離",
+    "bed": "床",
+    "better": "更好的；比較",
+    "big": "大的",
+    "blank": "空白的",
+    "blocks": "時段；區塊",
+    "brain": "大腦",
+    "break": "休息（lunch break 午休）",
+    "breath": "呼吸",
+    "calm": "冷靜的",
+    "carry": "背負；扛",
+    "checking": "查看",
+    "closely": "仔細地",
+    "cold": "冰冷的",
+    "counselor": "輔導老師",
+    "day": "天",
+    "dear": "親愛的",
+    "decides": "決定",
+    "deep": "深的",
+    "down": "向下",
+    "during": "在…期間",
+    "each": "每一個",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everything": "每件事",
+    "exam": "考試",
+    "feel": "覺得",
+    "feels": "覺得",
+    "final": "最後的",
+    "first": "第一",
+    "followed": "接著是（followed by）",
+    "forgetting": "遺忘",
+    "forty": "四十",
+    "four": "四",
+    "frightening": "嚇人的",
+    "get": "得到",
+    "go": "去；圍棋（Go）",
+    "goes": "變得（go blank 變得一片空白）",
+    "good": "好的",
+    "grade": "年級",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "heavy": "重的",
+    "help": "幫忙",
+    "helps": "幫忙",
+    "high": "高的（high school 高中）",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "instead": "反而；代替",
+    "judgments": "審判；評判（複數）",
+    "keep": "一直（keep + V-ing）；保留",
+    "learned": "學會了",
+    "less": "更少的",
+    "like": "喜歡；像",
+    "list": "清單",
+    "longer": "更久的",
+    "look": "看起來",
+    "make": "做；製作",
+    "makes": "做",
+    "midnight": "半夜",
+    "mind": "腦袋；心思",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "mistakes": "錯誤",
+    "months": "月（複數）",
+    "more": "更多",
+    "music": "音樂",
+    "need": "需要",
+    "needs": "需要",
+    "night": "晚上",
+    "ninth": "第九的",
+    "one": "一；一個",
+    "only": "只有",
+    "parent": "家長；父或母",
+    "parents": "父母",
+    "phone": "手機",
+    "practice": "練習（practice test 模擬考）",
+    "recharge": "充電；恢復精力",
+    "regular": "規律的；固定的",
+    "rehearsals": "彩排；預演（複數）",
+    "relax": "放鬆",
+    "review": "複習",
+    "same": "一樣的",
+    "scary": "可怕的",
+    "school": "學校",
+    "score": "比分；得分",
+    "short": "短的",
+    "sign": "跡象；表現",
+    "sleep": "睡覺",
+    "stand": "站",
+    "stay": "住；待",
+    "staying": "保持（stay up 熬夜）",
+    "store": "儲存",
+    "strength": "堅強；力量",
+    "stress": "壓力",
+    "stressed": "壓力大的",
+    "stretch": "伸展",
+    "study": "讀書；學習",
+    "studying": "研究；讀書",
+    "such": "像是（such as）",
+    "take": "做（take a breath 吸口氣）",
+    "talk": "說話",
+    "teacher": "老師",
+    "teachers": "老師們",
+    "telling": "說",
+    "ten": "十",
+    "tests": "測驗（複數）",
+    "things": "事情",
+    "time": "時間；次",
+    "treat": "看待；對待（treat A as B）",
+    "try": "試",
+    "turns": "使變成（turn A into B）",
+    "until": "直到",
+    "useful": "有用的",
+    "walk": "走路",
+    "wastes": "浪費（複數；a waste of time 浪費時間）",
+    "weakness": "軟弱；弱點",
+    "work": "工作；作品",
+    "working": "運作",
+    "write": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"counselor\" mean?",
+     "options": [
+      "校長",
+      "醫生",
+      "班長",
+      "輔導老師"
+     ],
+     "answer": 3,
+     "explain": "school counselor = 學校的輔導老師。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "street",
+      "strength",
+      "stretch",
+      "stress"
+     ],
+     "answer": 2,
+     "explain": "stretch /stretʃ/ 是「伸展」。",
+     "speak": "stretch"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex suggests studying for forty minutes and then taking a ____-minute break.",
+     "options": [
+      "sixty",
+      "ten",
+      "five",
+      "thirty"
+     ],
+     "answer": 1,
+     "explain": "文中說 forty minutes of work followed by a ten-minute break。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How far away is the big exam?",
+     "options": [
+      "Four months",
+      "Four weeks",
+      "One year",
+      "Two months"
+     ],
+     "answer": 0,
+     "explain": "來信說 the big exam … is only four months away。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex suggest going to bed at a regular time?",
+     "options": [
+      "Because the exam starts very early",
+      "Because phones are bad at night",
+      "Because parents want quiet",
+      "Because sleep helps the brain remember what you studied"
+     ],
+     "answer": 3,
+     "explain": "Alex 說大腦需要睡眠才能存下白天學的東西，所以熬夜不一定比較好。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Treat them as rehearsals, not final judgments.\" What is a \"rehearsal\"?",
+     "options": [
+      "a punishment",
+      "a final score",
+      "a practice before the real event",
+      "a prize"
+     ],
+     "answer": 2,
+     "explain": "rehearsal 是正式上場前的「彩排、預演」，把模擬考當練習。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of Alex's reply?",
+     "options": [
+      "The exam is not important at all.",
+      "Study in smarter, healthier ways, and ask for help if stress gets too heavy.",
+      "Study until midnight every night.",
+      "Stop taking practice tests."
+     ],
+     "answer": 1,
+     "explain": "Alex 建議規律睡眠、分段讀書、把模擬考當彩排、留時間放鬆，壓力太大就求助。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Doing All the Work",
+   "zhTitle": "報告都是我在做",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "frustration",
+     "pos": "n.",
+     "ipa": "/frʌˈstreɪʃən/",
+     "zh": "挫折感；沮喪",
+     "exEn": "I shouted in frustration when my game froze.",
+     "exZh": "遊戲當機時，我氣得大叫。",
+     "forms": "frustrated（形）感到挫折的"
+    },
+    {
+     "en": "reasonable",
+     "pos": "adj.",
+     "ipa": "/ˈriːzənəbəl/",
+     "zh": "合理的",
+     "exEn": "Ten dollars is a reasonable price for lunch.",
+     "exZh": "十美元的午餐是合理的價格。"
+    },
+    {
+     "en": "divide",
+     "pos": "v.",
+     "ipa": "/dɪˈvaɪd/",
+     "zh": "分配；分開",
+     "exEn": "Let's divide the cake into eight pieces.",
+     "exZh": "我們把蛋糕分成八塊吧。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the report is Monday.",
+     "exZh": "報告的截止日是星期一。"
+    },
+    {
+     "en": "vague",
+     "pos": "adj.",
+     "ipa": "/veɪɡ/",
+     "zh": "模糊的；不明確的",
+     "exEn": "His answer was too vague to understand.",
+     "exZh": "他的回答太模糊了，聽不懂。"
+    },
+    {
+     "en": "confirm",
+     "pos": "v.",
+     "ipa": "/kənˈfɝːm/",
+     "zh": "確認",
+     "exEn": "Please confirm the meeting time by email.",
+     "exZh": "請用電子郵件確認開會時間。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Group projects can feel deeply unfair, especially when you're the one who cares most about the result.",
+     "zh": "分組報告真的會讓人覺得很不公平，尤其當你是最在乎結果的那個人。",
+     "breakdown": [
+      [
+       "especially when …",
+       "尤其是當…"
+      ],
+      [
+       "the one who cares most",
+       "最在乎的那個人（最高級）"
+      ]
+     ]
+    },
+    {
+     "en": "Clear jobs are harder to ignore than vague requests like \"Can someone help?\"",
+     "zh": "清楚的分工比「有沒有人可以幫忙？」這種模糊的請求更難被忽略。",
+     "breakdown": [
+      [
+       "harder to ignore than",
+       "比…更難忽略（比較級）"
+      ],
+      [
+       "like …",
+       "像是…"
+      ]
+     ]
+    },
+    {
+     "en": "Show what you've done, describe what's missing, and ask for advice rather than punishment.",
+     "zh": "拿出你做過的部分、說明還缺什麼，然後請老師給建議，而不是要求處罰誰。",
+     "breakdown": [
+      [
+       "what's missing",
+       "缺少的部分"
+      ],
+      [
+       "A rather than B",
+       "是 A 而不是 B"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dear Alex, our history teacher put us in groups of four for a project on ancient trade routes. The presentation is in two weeks, and I've done almost everything: the research, the slides, and the script. One member says he's too busy with basketball, another hasn't answered our group chat in days, and the third only changes the font colors. If I complain to the teacher, the others will say I'm telling on them. If I don't, I'll do all the work while they get the same grade. What's the fairest solution? —Doing It All in Toronto",
+     "zh": "親愛的 Alex：我們歷史老師把我們分成四人一組，做一份關於古代貿易路線的報告。兩個星期後就要上台報告，幾乎所有事情都是我做的：查資料、做投影片，還有寫講稿。一個組員說他籃球太忙，另一個好幾天都沒回群組訊息，第三個只會改字體顏色。如果我跟老師抱怨，其他人會說我在打小報告。如果我不講，所有工作都是我做，他們卻拿一樣的分數。最公平的解決辦法是什麼？——多倫多的「全都我來」"
+    },
+    {
+     "en": "Dear Doing It All, I hear you. Group projects can feel deeply unfair, especially when you're the one who cares most about the result. Your frustration is completely reasonable. Still, before you either do everything yourself or go to the teacher, there is a middle path.",
+     "zh": "親愛的全都我來：我懂你的感受。分組報告真的會讓人覺得很不公平，尤其當你是最在乎結果的那個人。你會覺得挫折完全合理。不過，在你決定全部自己扛、或是去找老師之前，還有一條中間的路。"
+    },
+    {
+     "en": "Start by making the work visible. Create a shared list that divides the remaining tasks, with a name and a deadline next to each one. Clear jobs are harder to ignore than vague requests like \"Can someone help?\" Post it in the group chat and ask everyone to confirm. Teammates who seem lazy are sometimes just confused about what to do. If someone still doesn't respond after a few days, talking to your teacher isn't \"telling on\" anyone; it's giving honest information. Show what you've done, describe what's missing, and ask for advice rather than punishment.",
+     "zh": "先讓工作變得看得見。做一張大家共用的清單，把剩下的工作分好，每一項旁邊寫上負責人的名字和截止日期。清楚的分工比「有沒有人可以幫忙？」這種模糊的請求更難被忽略。把清單貼到群組裡，請每個人確認。看起來偷懶的組員，有時候其實只是搞不清楚自己該做什麼。如果過了幾天還是有人沒回應，這時去找老師就不是「打小報告」，而是提供誠實的資訊。拿出你做過的部分、說明還缺什麼，然後請老師給建議，而不是要求處罰誰。"
+    },
+    {
+     "en": "Learning to organize a team is a skill you'll use all your life. You're already practicing leadership. —Alex",
+     "zh": "學會帶領一個團隊，是你一輩子都用得到的能力。你其實已經在練習領導力了。——Alex"
+    }
+   ],
+   "gloss": {
+    "advice": "建議",
+    "after": "在…之後",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "ancient": "古代的",
+    "another": "另一個",
+    "answered": "回答；回覆",
+    "anyone": "任何人",
+    "ask": "問；要求",
+    "basketball": "籃球",
+    "before": "在…之前",
+    "busy": "忙碌的",
+    "cares": "在乎（care about）",
+    "changes": "改變",
+    "chat": "聊天（group chat 群組）",
+    "clear": "清楚的",
+    "colors": "顏色",
+    "complain": "抱怨",
+    "completely": "完全地",
+    "confirm": "確認",
+    "confused": "困惑的；搞不清楚的",
+    "create": "創造；創作",
+    "days": "天（複數）",
+    "deadline": "截止期限",
+    "dear": "親愛的",
+    "deeply": "非常；深深地",
+    "describe": "描述",
+    "divides": "分配；劃分",
+    "doing": "做",
+    "done": "完成了",
+    "each": "每一個",
+    "either": "也（不）",
+    "especially": "尤其",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "fairest": "最公平的",
+    "far": "遠（so far 到目前為止）",
+    "feel": "覺得",
+    "few": "一些；少數",
+    "font": "字體",
+    "four": "四",
+    "frustration": "挫折感；沮喪",
+    "get": "得到",
+    "giving": "給",
+    "go": "去；圍棋（Go）",
+    "grade": "分數；成績",
+    "group": "團體；一群",
+    "groups": "團體；組",
+    "harder": "更難的",
+    "hasn't": "還沒有（has not）",
+    "hear": "聽到（I hear you 我懂你的意思）",
+    "help": "幫忙",
+    "history": "歷史",
+    "honest": "誠實的",
+    "if": "如果（what if 萬一）",
+    "ignore": "忽視",
+    "information": "資訊",
+    "jobs": "工作；任務（複數）",
+    "lazy": "懶惰的",
+    "leadership": "領導力",
+    "learning": "正在學",
+    "life": "人生",
+    "like": "喜歡；像",
+    "list": "清單",
+    "making": "製作",
+    "member": "成員；社員",
+    "middle": "中間的",
+    "missing": "不見的",
+    "most": "大部分",
+    "name": "名字",
+    "next": "旁邊；下一個",
+    "one": "一；一個",
+    "only": "只有",
+    "organize": "組織；安排",
+    "others": "其他人",
+    "path": "道路；途徑",
+    "post": "貼文；發文",
+    "practicing": "練習",
+    "presentation": "（上台）報告；簡報",
+    "project": "專題",
+    "projects": "專題（複數）",
+    "punishment": "懲罰",
+    "put": "安排；分（組）",
+    "rather": "而不是（rather than）",
+    "reasonable": "合理的",
+    "remaining": "剩下的",
+    "requests": "請求（複數）",
+    "research": "研究；查資料",
+    "respond": "回覆；回應",
+    "result": "結果",
+    "routes": "路線（複數）",
+    "same": "一樣的",
+    "say": "說",
+    "says": "說",
+    "script": "講稿；腳本",
+    "seem": "似乎；顯得",
+    "shared": "共用的",
+    "show": "表演給…看",
+    "skill": "技能；能力",
+    "slides": "投影片（複數）",
+    "solution": "解決辦法",
+    "someone": "某人",
+    "sometimes": "有時候",
+    "start": "開始",
+    "still": "還是；仍然",
+    "talking": "說話",
+    "tasks": "任務（複數）",
+    "teacher": "老師",
+    "team": "隊伍",
+    "telling": "告訴（tell on 告狀、打小報告）",
+    "third": "第三",
+    "trade": "貿易",
+    "two": "二",
+    "unfair": "不公平的",
+    "use": "使用",
+    "vague": "模糊的",
+    "visible": "看得見的",
+    "weeks": "星期（複數）",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "work": "工作；作品",
+    "you'll": "你將會（you will）",
+    "you've": "你們已經（you have）",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"deadline\" mean?",
+     "options": [
+      "組員",
+      "分數",
+      "截止期限",
+      "報告題目"
+     ],
+     "answer": 2,
+     "explain": "deadline = 截止期限。Alex 建議每項工作旁寫上名字和 deadline。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "wage",
+      "vague",
+      "vogue",
+      "vase"
+     ],
+     "answer": 1,
+     "explain": "vague /veɪɡ/ 是「模糊的」。",
+     "speak": "vague"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Alex suggests making a shared list that ____ the remaining tasks.",
+     "options": [
+      "divides",
+      "hides",
+      "forgets",
+      "repeats"
+     ],
+     "answer": 0,
+     "explain": "文中說 Create a shared list that divides the remaining tasks，把剩下的工作分配好。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the third group member do?",
+     "options": [
+      "Plays basketball every day",
+      "Never answers the group chat",
+      "Writes the whole script",
+      "Only changes the font colors"
+     ],
+     "answer": 3,
+     "explain": "來信說 the third only changes the font colors。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Alex say some teammates who seem lazy may just be confused?",
+     "options": [
+      "They don't like history.",
+      "They want a lower grade.",
+      "They might not know exactly what their jobs are.",
+      "They are too young to help."
+     ],
+     "answer": 2,
+     "explain": "Alex 建議把工作寫清楚，是因為有些人不是懶，而是不知道自己該做什麼。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Your frustration is completely reasonable.\" What does \"reasonable\" mean?",
+     "options": [
+      "unusual",
+      "fair and makes sense",
+      "silly",
+      "dangerous"
+     ],
+     "answer": 1,
+     "explain": "Alex 認同寫信者的感受，reasonable = 合理的、說得通的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is Alex's main advice?",
+     "options": [
+      "Make the tasks clear first, and then ask the teacher for advice if needed.",
+      "Do all the work yourself and say nothing.",
+      "Tell the teacher on the first day.",
+      "Give the lazy members a lower grade yourself."
+     ],
+     "answer": 0,
+     "explain": "Alex 建議先做清楚的分工清單請大家確認，還是沒人回應再找老師求助。"
+    }
+   ]
+  }
+ ]
+}

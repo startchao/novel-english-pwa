@@ -1,0 +1,2121 @@
+{
+ "id": "summer-seattle",
+ "level": 2,
+ "title": "Summer in Seattle",
+ "titleZh": "西雅圖的夏天",
+ "author": "原創故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 260–290 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#3a7ca5",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "14 歲的 Jenny 第一次自己飛到美國西雅圖，在表姊家住三週。超大的超市、聽不懂的點餐、要上台的戲劇營……不敢開口的她，能撐過這個夏天嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Alone on a Plane",
+   "zhTitle": "一個人搭飛機",
+   "words": [
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I always get nervous before a test.",
+     "exZh": "我考試前總是會緊張。"
+    },
+    {
+     "en": "flight attendant",
+     "pos": "n.",
+     "ipa": "/flaɪt əˈtɛndənt/",
+     "zh": "空服員",
+     "exEn": "The flight attendant gave me a blanket.",
+     "exZh": "空服員給了我一條毯子。"
+    },
+    {
+     "en": "thirsty",
+     "pos": "adj.",
+     "ipa": "/ˈθɝːsti/",
+     "zh": "口渴的",
+     "exEn": "After the game, we were all thirsty.",
+     "exZh": "比賽完，我們都好渴。"
+    },
+    {
+     "en": "land",
+     "pos": "v.",
+     "ipa": "/lænd/",
+     "zh": "（飛機）降落",
+     "exEn": "Our plane will land at six.",
+     "exZh": "我們的飛機六點會降落。"
+    },
+    {
+     "en": "umbrella",
+     "pos": "n.",
+     "ipa": "/ʌmˈbrɛlə/",
+     "zh": "雨傘",
+     "exEn": "Take an umbrella. It's going to rain.",
+     "exZh": "帶把傘吧，快下雨了。"
+    },
+    {
+     "en": "luggage",
+     "pos": "n.",
+     "ipa": "/ˈlʌɡɪdʒ/",
+     "zh": "行李",
+     "exEn": "My luggage was too heavy to carry.",
+     "exZh": "我的行李太重了，提不動。"
+    },
+    {
+     "en": "cousin",
+     "pos": "n.",
+     "ipa": "/ˈkʌzən/",
+     "zh": "表（堂）兄弟姊妹",
+     "exEn": "My cousin lives in Kaohsiung.",
+     "exZh": "我的表哥住在高雄。"
+    },
+    {
+     "en": "nod",
+     "pos": "v.",
+     "ipa": "/nɑːd/",
+     "zh": "點頭",
+     "exEn": "He nodded and smiled at me.",
+     "exZh": "他對我點點頭，笑了笑。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But the words got stuck in her mouth.",
+     "zh": "可是那些字卡在嘴巴裡出不來。",
+     "breakdown": [
+      [
+       "the words",
+       "那些字；想說的話"
+      ],
+      [
+       "got stuck",
+       "卡住了"
+      ],
+      [
+       "in her mouth",
+       "在她嘴裡"
+      ]
+     ]
+    },
+    {
+     "en": "The last time they saw each other, they were both seven.",
+     "zh": "她們上次見面時，兩個人都才七歲。",
+     "breakdown": [
+      [
+       "The last time",
+       "上一次"
+      ],
+      [
+       "saw each other",
+       "見到彼此"
+      ],
+      [
+       "were both seven",
+       "都是七歲"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Jenny was fourteen, and this summer she was going to fly to Seattle by herself. Her cousin Chloe lived there with Aunt Joy and Uncle Dave. Jenny was going to stay with them for three weeks. At the airport, her mom hugged her for a long time. \"Speak English every day,\" Mom said. \"Don't be shy.\" Jenny nodded, but she was very nervous.",
+     "zh": "Jenny 十四歲，這個暑假她要自己一個人搭飛機去西雅圖。她的表姊 Chloe 和 Joy 阿姨、Dave 姨丈住在那裡，Jenny 要在他們家住三個星期。在機場，媽媽抱了她好久。「每天都要說英文喔，」媽媽說，「不要害羞。」Jenny 點點頭，但她非常緊張。"
+    },
+    {
+     "en": "The flight was more than ten hours long. A kind flight attendant checked on her many times. \"Are you okay, sweetie? Do you need anything?\" she asked. Jenny wanted to say, \"Can I have some water, please?\" But the words got stuck in her mouth. She only said, \"No, thank you.\" She was thirsty for the whole flight.",
+     "zh": "這趟飛行超過十個小時。一位親切的空服員來看了她好幾次。「親愛的，你還好嗎？需要什麼嗎？」她問。Jenny 想說：「可以給我一點水嗎？」可是那些字卡在嘴巴裡出不來。她只說了：「不用，謝謝。」結果她整趟飛行都很渴。"
+    },
+    {
+     "en": "When the plane landed, it was raining. Seattle was famous for rain, and Jenny was ready with her umbrella. She got her luggage and walked out. \"JENNY! Over here!\" someone shouted. A tall girl with a ponytail ran to her and gave her a big hug. It was Chloe. The last time they saw each other, they were both seven.",
+     "zh": "飛機降落的時候正在下雨。西雅圖以多雨出名，Jenny 早就準備好雨傘了。她拿了行李走出去。「JENNY！這裡！」有人大喊。一個綁馬尾的高個子女生跑過來，給了她一個大大的擁抱。是 Chloe。她們上次見面時，兩個人都才七歲。"
+    },
+    {
+     "en": "In the car, Chloe talked and talked. She talked about her friends and her dog, Biscuit. She spoke very fast, and Jenny understood maybe half of it. She just nodded and said, \"Yeah,\" and \"Cool.\" Aunt Joy laughed. \"Chloe, slow down. Jenny just got off a long flight! And Jenny, don't worry about the rain. Summer here is usually sunny.\"",
+     "zh": "在車上，Chloe 一直講一直講。她講她的朋友，還有她的狗 Biscuit。她講得很快，Jenny 大概只聽懂一半。她只是點頭，說「嗯」和「酷」。Joy 阿姨笑了：「Chloe，講慢一點。Jenny 才剛下長途飛機耶！還有 Jenny，別擔心下雨。這裡的夏天通常是晴天。」"
+    },
+    {
+     "en": "That night, Jenny was tired, but she couldn't sleep. Outside, the rain stopped, and the sky was still light at nine o'clock. Chloe knocked on her door. \"Hey, I have a surprise for you,\" she said. \"Next week, you're coming to summer camp with me!\"",
+     "zh": "那天晚上，Jenny 很累，卻睡不著。外面的雨停了，九點鐘天空還是亮的。Chloe 來敲她的門。「嘿，我有一個驚喜要給你，」她說，「下個星期，你要跟我一起去參加夏令營！」"
+    }
+   ],
+   "gloss": {
+    "airport": "機場",
+    "anything": "任何事物",
+    "asked": "問；請求",
+    "attendant": "服務員（flight attendant 空服員）",
+    "aunt": "阿姨；姑姑",
+    "big": "大的",
+    "biscuit": "Biscuit（狗的名字；原意是「小餅乾」）",
+    "both": "兩個都",
+    "camp": "營隊；夏令營",
+    "car": "車",
+    "checked": "檢查",
+    "coming": "來；快到了",
+    "cool": "酷的；很棒的",
+    "couldn't": "不能（could not）",
+    "cousin": "表（堂）兄弟姊妹",
+    "day": "天",
+    "dog": "狗",
+    "door": "門",
+    "down": "向下（slow down 放慢）",
+    "each": "每一個",
+    "english": "英文",
+    "every": "每一個",
+    "famous": "有名的",
+    "fast": "快的；很快地",
+    "flight": "飛行；班機",
+    "fly": "搭飛機；飛",
+    "fourteen": "十四",
+    "friends": "朋友們",
+    "gave": "給（過去式）",
+    "girl": "女孩",
+    "going": "去；進行",
+    "got": "變得；下（車、飛機）",
+    "half": "一半",
+    "have": "有",
+    "here": "這裡",
+    "herself": "她自己",
+    "hey": "嘿",
+    "hours": "小時（複數）",
+    "hug": "擁抱",
+    "hugged": "擁抱（過去式）",
+    "jenny": "Jenny（人名）",
+    "joy": "Joy（人名；原意是「喜悅」）",
+    "kind": "善良的；親切的",
+    "knocked": "敲（門）",
+    "landed": "降落（過去式）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "light": "亮的（天還亮著）",
+    "lived": "住",
+    "long": "長的；很久",
+    "luggage": "行李",
+    "many": "很多",
+    "maybe": "也許",
+    "mom": "媽媽",
+    "more": "更多",
+    "mouth": "嘴巴",
+    "need": "需要",
+    "nervous": "緊張的",
+    "next": "下一個",
+    "night": "晚上",
+    "nine": "九",
+    "nodded": "點頭（過去式）",
+    "o'clock": "點鐘",
+    "okay": "好的",
+    "only": "只有",
+    "other": "其他的",
+    "outside": "在…外面",
+    "plane": "飛機",
+    "please": "請；拜託",
+    "ponytail": "馬尾",
+    "rain": "雨",
+    "raining": "下雨",
+    "ran": "跑（run 的過去式）",
+    "ready": "準備好的",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "seven": "七",
+    "shouted": "大喊",
+    "shy": "害羞的",
+    "sky": "天空",
+    "sleep": "睡覺",
+    "slow": "慢的",
+    "some": "一些",
+    "someone": "某人",
+    "speak": "說話",
+    "spoke": "說話（speak 的過去式）",
+    "stay": "住；待",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "stuck": "卡住的",
+    "summer": "夏天；暑假",
+    "sunny": "晴朗的",
+    "surprise": "驚喜；意外",
+    "sweetie": "親愛的（對小孩的暱稱）",
+    "talked": "講話",
+    "tall": "高的",
+    "ten": "十",
+    "thank": "謝謝",
+    "thirsty": "口渴的",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "tired": "累的",
+    "umbrella": "雨傘",
+    "uncle": "叔叔；伯伯；舅舅",
+    "understood": "聽懂（understand 的過去式）",
+    "usually": "通常",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "water": "水",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "whole": "整個",
+    "words": "話；字",
+    "worry": "擔心",
+    "yeah": "對啊；嗯"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"nervous\" mean?",
+     "options": [
+      "生氣的",
+      "緊張的",
+      "口渴的",
+      "無聊的"
+     ],
+     "answer": 1,
+     "explain": "nervous = 緊張的。Jenny 第一次自己搭飛機，所以 she was very nervous。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "language",
+      "lounge",
+      "luggage",
+      "luck"
+     ],
+     "answer": 2,
+     "explain": "luggage 是「行李」，She got her luggage and walked out.",
+     "speak": "luggage"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did Jenny stay in Seattle?",
+     "options": [
+      "Ten hours",
+      "One week",
+      "Seven days",
+      "Three weeks"
+     ],
+     "answer": 3,
+     "explain": "第一段說 Jenny was going to stay with them for three weeks."
+    },
+    {
+     "type": "cloze",
+     "prompt": "Seattle was famous for rain, and Jenny was ready with her ____.",
+     "options": [
+      "umbrella",
+      "luggage",
+      "cousin",
+      "ponytail"
+     ],
+     "answer": 0,
+     "explain": "下雨天要準備的是 umbrella（雨傘）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Jenny thirsty for the whole flight?",
+     "options": [
+      "There was no water on the plane.",
+      "She was too shy to ask for water.",
+      "The flight attendant was not kind.",
+      "She didn't like water."
+     ],
+     "answer": 1,
+     "explain": "她想要水，但話卡在嘴裡說不出來，只說了 No, thank you，所以一路都很渴。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Chloe spoke very fast, and Jenny understood \"maybe half\" of it. What does this tell us?",
+     "options": [
+      "Jenny understood every word.",
+      "Chloe spoke Chinese.",
+      "Jenny did not understand everything.",
+      "Jenny was asleep."
+     ],
+     "answer": 2,
+     "explain": "half 是「一半」，表示 Jenny 只聽懂大約一半，不是全部。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "How to make a pizza",
+      "Chloe's summer camp in Taiwan",
+      "A flight attendant who lost her way",
+      "Jenny's trip to Seattle and her first day there"
+     ],
+     "answer": 3,
+     "explain": "這課講 Jenny 自己搭飛機到西雅圖，和表姊一家見面的第一天。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Everything Is Huge",
+   "zhTitle": "什麼都好大",
+   "words": [
+    {
+     "en": "huge",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/",
+     "zh": "巨大的",
+     "exEn": "The new school gym is huge.",
+     "exZh": "新的學校體育館超大。"
+    },
+    {
+     "en": "cart",
+     "pos": "n.",
+     "ipa": "/kɑːrt/",
+     "zh": "推車；購物車",
+     "exEn": "Put the eggs on top of the cart.",
+     "exZh": "把蛋放在推車最上面。"
+    },
+    {
+     "en": "cereal",
+     "pos": "n.",
+     "ipa": "/ˈsɪriəl/",
+     "zh": "早餐穀片",
+     "exEn": "I eat cereal with milk every morning.",
+     "exZh": "我每天早上吃穀片加牛奶。"
+    },
+    {
+     "en": "cashier",
+     "pos": "n.",
+     "ipa": "/kæˈʃɪr/",
+     "zh": "收銀員",
+     "exEn": "The cashier gave me my change.",
+     "exZh": "收銀員把找的錢給我。"
+    },
+    {
+     "en": "server",
+     "pos": "n.",
+     "ipa": "/ˈsɝːvɚ/",
+     "zh": "（餐廳）服務生",
+     "exEn": "Our server brought us some bread.",
+     "exZh": "我們的服務生幫我們送來一些麵包。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbɛrəst/",
+     "zh": "尷尬的；難為情的",
+     "exEn": "I was embarrassed when I fell in class.",
+     "exZh": "我在班上跌倒時好尷尬。"
+    },
+    {
+     "en": "order",
+     "pos": "v.",
+     "ipa": "/ˈɔːrdɚ/",
+     "zh": "點（餐）",
+     "exEn": "Can I order a large milk tea?",
+     "exZh": "我可以點一杯大杯奶茶嗎？"
+    },
+    {
+     "en": "tip",
+     "pos": "n.",
+     "ipa": "/tɪp/",
+     "zh": "小費",
+     "exEn": "We left a tip for the server.",
+     "exZh": "我們留了小費給服務生。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Chloe laughed so hard that she almost fell off her chair.",
+     "zh": "Chloe 笑到差點從椅子上摔下來。",
+     "breakdown": [
+      [
+       "laughed so hard",
+       "笑得太厲害"
+      ],
+      [
+       "so ... that ...",
+       "太……以致於……"
+      ],
+      [
+       "fell off her chair",
+       "從椅子上摔下來"
+      ]
+     ]
+    },
+    {
+     "en": "In the end, she ordered the soup, and it was delicious.",
+     "zh": "最後她點了湯，而且非常好喝。",
+     "breakdown": [
+      [
+       "In the end",
+       "最後"
+      ],
+      [
+       "ordered the soup",
+       "點了湯"
+      ],
+      [
+       "delicious",
+       "美味的"
+      ]
+     ]
+    },
+    {
+     "en": "Did you find everything okay?",
+     "zh": "東西都有找到嗎？",
+     "breakdown": [
+      [
+       "find everything",
+       "找到所有東西"
+      ],
+      [
+       "okay",
+       "順利；沒問題"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next morning, Uncle Dave took the girls to the supermarket. The store was huge, and so were the shopping carts. The milk came in big plastic jugs. \"Is that one week of milk?\" Jenny asked. Uncle Dave laughed. \"In this house? That's two days.\"",
+     "zh": "隔天早上，Dave 姨丈帶兩個女孩去超市。這家店好大，連購物車也好大。牛奶是裝在大大的塑膠桶裡。「那是一個星期的牛奶嗎？」Jenny 問。Dave 姨丈笑了：「在我們家？那只夠兩天。」"
+    },
+    {
+     "en": "There was a whole aisle of cereal, with hundreds of boxes in every color. Jenny picked up a box with a smiling bear on it. It was bigger than her head! Chloe put three bags of chips into the cart. \"Snacks for camp,\" she said with a wink.",
+     "zh": "有一整排走道都是早餐穀片，幾百盒，什麼顏色都有。Jenny 拿起一盒上面有隻微笑小熊的，那盒子比她的頭還大！Chloe 把三包洋芋片丟進推車。「夏令營的零食，」她眨眨眼說。"
+    },
+    {
+     "en": "At the checkout, the cashier smiled at Jenny. \"Hi! Did you find everything okay?\" Jenny's mind went blank. Find what? Was something lost? \"I... I'm sorry,\" she said quietly. Chloe jumped in. \"Yes, we did. Thanks!\" Jenny's cheeks turned pink. Later, Chloe told her, \"It's just a friendly question. People here ask it all the time.\"",
+     "zh": "結帳的時候，收銀員對 Jenny 微笑：「嗨！東西都有找到嗎？」Jenny 腦袋一片空白。找什麼？是有東西不見了嗎？「我……對不起，」她小聲地說。Chloe 趕快接話：「有，都找到了。謝謝！」Jenny 的臉頰都紅了。後來 Chloe 跟她說：「那只是一句客氣的問候，這裡的人常常這樣問。」"
+    },
+    {
+     "en": "For lunch, they went to a small restaurant near the water. The server asked Jenny, \"Soup or salad?\" But Jenny heard \"super salad.\" \"Yes, please. One super salad,\" she said. The server looked confused. Chloe laughed so hard that she almost fell off her chair. Jenny was so embarrassed. But after a second, she laughed, too. In the end, she ordered the soup, and it was delicious.",
+     "zh": "午餐時，他們去了水邊一家小餐廳。服務生問 Jenny：「要湯還是沙拉？」可是 Jenny 聽成了「超級沙拉」。「好，麻煩你，一份超級沙拉，」她說。服務生一臉困惑。Chloe 笑到差點從椅子上摔下來。Jenny 好尷尬，但過了一下，她也笑了。最後她點了湯，而且非常好喝。"
+    },
+    {
+     "en": "After Uncle Dave paid, he left some money on the table. Jenny grabbed it and ran after him. \"Uncle Dave! You forgot your money!\" \"That's the tip,\" Chloe said. \"Here, we give the server some extra money, usually about fifteen or twenty percent.\" Jenny put the money back slowly. So many new rules! Then Chloe said, \"Tomorrow, you and I are taking the bus downtown. My friends want to meet you.\"",
+     "zh": "Dave 姨丈付完錢後，在桌上留了一些錢。Jenny 一把抓起來追上去：「Dave 姨丈！你忘了你的錢！」「那是小費啦，」Chloe 說，「在這裡，我們會多給服務生一些錢，通常是大約百分之十五到二十。」Jenny 慢慢把錢放回去。好多新規矩啊！接著 Chloe 說：「明天，你跟我要搭公車去市中心。我的朋友們想見見你。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "aisle": "走道（超市貨架間）",
+    "all": "全部",
+    "almost": "幾乎",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "back": "回去；回原處",
+    "bags": "袋子",
+    "bear": "熊",
+    "big": "大的",
+    "bigger": "更大的",
+    "blank": "空白的",
+    "box": "盒子",
+    "boxes": "箱子",
+    "bus": "公車",
+    "came": "來（過去式）",
+    "camp": "營隊；夏令營",
+    "cart": "購物車",
+    "carts": "推車（複數）",
+    "cashier": "收銀員",
+    "cereal": "早餐穀片",
+    "chair": "椅子",
+    "checkout": "結帳處",
+    "cheeks": "臉頰",
+    "chips": "洋芋片",
+    "color": "顏色",
+    "confused": "困惑的",
+    "days": "天（複數）",
+    "delicious": "美味的",
+    "downtown": "到市中心",
+    "embarrassed": "尷尬的",
+    "end": "結尾（in the end 最後）",
+    "every": "每一個",
+    "everything": "每件事",
+    "extra": "額外的",
+    "fell": "跌倒（過去式）",
+    "fifteen": "十五",
+    "find": "找到",
+    "forgot": "忘記了（forget 的過去式）",
+    "friendly": "友善的",
+    "friends": "朋友們",
+    "girls": "女生",
+    "give": "給",
+    "grabbed": "抓住（過去式）",
+    "hard": "用力地；厲害地",
+    "head": "頭",
+    "heard": "聽到（hear 的過去式）",
+    "here": "這裡",
+    "hi": "嗨",
+    "house": "房子",
+    "huge": "巨大的",
+    "hundreds": "好幾百",
+    "jenny": "Jenny（人名）",
+    "jugs": "（有把手的）大罐子",
+    "jumped": "跳了一下",
+    "later": "之後",
+    "laughed": "笑了",
+    "left": "留下（leave 的過去式）",
+    "looked": "看了",
+    "lost": "不見的；弄丟（lose 的過去式）",
+    "lunch": "午餐",
+    "many": "很多",
+    "meet": "認識；碰面",
+    "milk": "牛奶",
+    "mind": "腦袋；心思",
+    "money": "錢",
+    "morning": "早上",
+    "near": "近的",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "okay": "好的",
+    "one": "一；一個",
+    "ordered": "點（餐）（過去式）",
+    "paid": "付錢（過去式）",
+    "people": "人們",
+    "percent": "百分之…",
+    "picked": "拿起（pick up）",
+    "pink": "粉紅色的",
+    "plastic": "塑膠的",
+    "please": "請；拜託",
+    "put": "放",
+    "question": "題目；問題",
+    "quietly": "小聲地",
+    "ran": "跑（run 的過去式）",
+    "restaurant": "餐廳",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "salad": "沙拉",
+    "second": "一秒；一下子",
+    "server": "服務生",
+    "shopping": "購物",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiled": "微笑",
+    "smiling": "微笑",
+    "snacks": "零食",
+    "some": "一些",
+    "something": "某個東西",
+    "sorry": "抱歉",
+    "soup": "湯",
+    "store": "商店",
+    "super": "超級",
+    "supermarket": "超市",
+    "table": "桌子",
+    "taking": "搭乘",
+    "thanks": "謝謝",
+    "three": "三",
+    "time": "時間；次",
+    "tip": "小費",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "took": "帶（take 的過去式）",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "two": "二",
+    "uncle": "叔叔；伯伯；舅舅",
+    "usually": "通常",
+    "want": "想要",
+    "water": "水",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "wink": "眨眼"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"cashier\" mean?",
+     "options": [
+      "服務生",
+      "司機",
+      "收銀員",
+      "空服員"
+     ],
+     "answer": 2,
+     "explain": "cashier 是在結帳處收錢的人，也就是「收銀員」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "several",
+      "serious",
+      "circle",
+      "cereal"
+     ],
+     "answer": 3,
+     "explain": "cereal 是「早餐穀片」，There was a whole aisle of cereal。",
+     "speak": "cereal"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long does a big jug of milk last in Chloe's house?",
+     "options": [
+      "Two days",
+      "One week",
+      "Three weeks",
+      "One day"
+     ],
+     "answer": 0,
+     "explain": "Dave 姨丈說：In this house? That's two days."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the server really say to Jenny?",
+     "options": [
+      "\"Super salad?\"",
+      "\"Soup or salad?\"",
+      "\"Paper or plastic?\"",
+      "\"For here or to go?\""
+     ],
+     "answer": 1,
+     "explain": "服務生說的是 Soup or salad?，Jenny 聽成了 super salad。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "In the U.S., people often give the server some extra money. That money is called a ____.",
+     "options": [
+      "cart",
+      "cereal",
+      "tip",
+      "jug"
+     ],
+     "answer": 2,
+     "explain": "給服務生的額外的錢叫做 tip（小費）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Jenny grab the money on the table?",
+     "options": [
+      "She wanted to buy snacks.",
+      "She wanted to pay for lunch.",
+      "The server asked her to.",
+      "She thought Uncle Dave forgot it."
+     ],
+     "answer": 3,
+     "explain": "她不知道美國要給小費，以為姨丈忘了錢，所以喊 You forgot your money!"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Jenny learns about shopping, ordering, and tipping in the U.S.",
+      "Jenny cooks dinner for her family.",
+      "Chloe loses her money at a store.",
+      "Jenny takes the bus downtown alone."
+     ],
+     "answer": 0,
+     "explain": "這課講 Jenny 在超市、餐廳遇到的新鮮事和小糗事，還學到小費。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Bus Downtown",
+   "zhTitle": "搭公車去市中心",
+   "words": [
+    {
+     "en": "tap",
+     "pos": "v.",
+     "ipa": "/tæp/",
+     "zh": "輕敲；（卡片）感應",
+     "exEn": "Tap your card here, please.",
+     "exZh": "請在這裡感應你的卡。"
+    },
+    {
+     "en": "cord",
+     "pos": "n.",
+     "ipa": "/kɔːrd/",
+     "zh": "繩子；拉繩",
+     "exEn": "Pull the cord to turn on the light.",
+     "exZh": "拉這條繩子就會開燈。"
+    },
+    {
+     "en": "downtown",
+     "pos": "adv.",
+     "ipa": "/ˌdaʊnˈtaʊn/",
+     "zh": "在（往）市中心",
+     "exEn": "We took the train downtown.",
+     "exZh": "我們搭火車到市中心。"
+    },
+    {
+     "en": "harbor",
+     "pos": "n.",
+     "ipa": "/ˈhɑːrbɚ/",
+     "zh": "港口",
+     "exEn": "Many boats were in the harbor.",
+     "exZh": "港口裡有很多船。"
+    },
+    {
+     "en": "ferry",
+     "pos": "n.",
+     "ipa": "/ˈfɛri/",
+     "zh": "渡輪",
+     "exEn": "We took a ferry to the island.",
+     "exZh": "我們搭渡輪去那座島。"
+    },
+    {
+     "en": "library",
+     "pos": "n.",
+     "ipa": "/ˈlaɪbrɛri/",
+     "zh": "圖書館",
+     "exEn": "I study at the library after school.",
+     "exZh": "我放學後在圖書館讀書。"
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "ipa": "/ˈbɑːroʊ/",
+     "zh": "借（入）",
+     "exEn": "Can I borrow your pen?",
+     "exZh": "我可以跟你借筆嗎？"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；低語",
+     "exEn": "She whispered the answer to me.",
+     "exZh": "她小聲地把答案告訴我。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When we want to get off, we pull this.",
+     "zh": "我們要下車的時候就拉這個。",
+     "breakdown": [
+      [
+       "When we want to",
+       "當我們想要"
+      ],
+      [
+       "get off",
+       "下車"
+      ],
+      [
+       "pull this",
+       "拉這個"
+      ]
+     ]
+    },
+    {
+     "en": "She had practiced that sentence ten times on the bus.",
+     "zh": "這句話她在公車上已經練習了十遍。",
+     "breakdown": [
+      [
+       "had practiced",
+       "（之前）已經練習過"
+      ],
+      [
+       "ten times",
+       "十次"
+      ],
+      [
+       "on the bus",
+       "在公車上"
+      ]
+     ]
+    },
+    {
+     "en": "Her answers were short, but Abby listened carefully.",
+     "zh": "她的回答很短，但 Abby 很認真地聽。",
+     "breakdown": [
+      [
+       "Her answers were short",
+       "她的回答很短"
+      ],
+      [
+       "listened carefully",
+       "仔細地聽"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "At the bus stop, Chloe gave Jenny a bus card. \"Just tap it when you get on,\" she said. When the bus came, Jenny tapped her card, and the machine beeped. She felt a little proud. On the bus, Chloe pointed to a long cord above the windows. \"When we want to get off, we pull this. Then the driver knows to stop.\"",
+     "zh": "在公車站，Chloe 給了 Jenny 一張公車卡。「上車的時候嗶一下就好，」她說。公車來了，Jenny 刷了卡，機器「嗶」了一聲。她覺得有一點小驕傲。在車上，Chloe 指著窗戶上方一條長長的拉繩。「我們要下車的時候就拉這個，司機就知道要停車。」"
+    },
+    {
+     "en": "They got off downtown, and two kids waved at them. \"This is Abby, and this is Jake,\" Chloe said. Abby had curly hair and a book under her arm. Jake wore a baseball cap and ate a granola bar. \"Nice to meet you,\" Jenny said. She had practiced that sentence ten times on the bus.",
+     "zh": "她們在市中心下了車，有兩個孩子在對他們揮手。「這是 Abby，這是 Jake，」Chloe 說。Abby 留著一頭捲髮，手臂下夾著一本書。Jake 戴著棒球帽，正在吃一條燕麥棒。「很高興認識你們，」Jenny 說。這句話她在公車上已經練習了十遍。"
+    },
+    {
+     "en": "First, they walked to the harbor. The water was blue and shiny, and big white ferries moved slowly across it. Far away, there was a tall mountain with snow on top. \"Snow in summer?\" Jenny asked. \"Yep,\" Jake said. \"It looks like a giant ice cream cone.\" Everyone laughed, even Jenny. She understood the joke!",
+     "zh": "他們先走到港口。海水又藍又亮，大大的白色渡輪慢慢地從水面上開過去。遠處有一座高山，山頂有雪。「夏天也有雪？」Jenny 問。「對啊，」Jake 說，「看起來像一支超大的冰淇淋甜筒。」大家都笑了，連 Jenny 也是。她聽懂這個笑話了！"
+    },
+    {
+     "en": "Then Abby took them to the library. It was big, bright, and very quiet. Abby borrowed five books. \"I read one book a day in summer,\" she whispered. Jenny found an easy English book about a lost cat and read the first page. Abby asked her questions about Taiwan, and Jenny tried to answer. Her answers were short, but Abby listened carefully.",
+     "zh": "接著 Abby 帶他們去圖書館。圖書館又大又明亮，而且非常安靜。Abby 借了五本書。「暑假我一天讀一本書，」她小聲地說。Jenny 找到一本關於一隻走失的貓的簡單英文書，讀了第一頁。Abby 問了她一些關於台灣的問題，Jenny 努力回答。她的回答很短，但 Abby 很認真地聽。"
+    },
+    {
+     "en": "On the way home, Jenny pulled the cord at the right stop. Many people said \"Thank you!\" to the driver as they got off. So Jenny said it, too. At home, Chloe gave her a T-shirt. On the front, it said DRAMA CAMP. \"Wait,\" Jenny said. \"Drama? Acting on a stage? In English?\" Chloe just grinned.",
+     "zh": "回家的路上，Jenny 在正確的站拉了拉繩。很多人下車時都對司機說「謝謝！」，所以 Jenny 也說了。回到家，Chloe 給她一件 T 恤，正面寫著「戲劇營」。「等等，」Jenny 說，「戲劇？在舞台上演戲？用英文？」Chloe 只是咧嘴一笑。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "across": "橫越；穿過",
+    "acting": "演戲",
+    "answer": "答案；回答",
+    "answers": "回答",
+    "arm": "手臂",
+    "asked": "問；請求",
+    "ate": "吃（eat 的過去式）",
+    "away": "離開；遠離",
+    "bar": "條（granola bar 燕麥棒）",
+    "baseball": "棒球",
+    "beeped": "發出嗶聲",
+    "big": "大的",
+    "blue": "藍色的",
+    "book": "書",
+    "books": "書",
+    "borrowed": "借（過去式）",
+    "bright": "明亮的",
+    "bus": "公車",
+    "came": "來（過去式）",
+    "camp": "營隊；夏令營",
+    "cap": "鴨舌帽",
+    "card": "卡",
+    "carefully": "小心地",
+    "cat": "貓",
+    "cone": "甜筒",
+    "cord": "拉繩",
+    "cream": "奶油（ice cream 冰淇淋）",
+    "curly": "捲的（捲髮）",
+    "day": "天",
+    "downtown": "市中心；到市中心",
+    "drama": "戲劇",
+    "driver": "駕駛",
+    "easy": "簡單的",
+    "english": "英文",
+    "even": "連……也",
+    "everyone": "每個人",
+    "far": "遠的",
+    "felt": "覺得（feel 的過去式）",
+    "ferries": "渡輪（複數）",
+    "first": "第一",
+    "five": "五",
+    "found": "找到（過去式）",
+    "front": "正面",
+    "gave": "給（過去式）",
+    "get": "上（車）；下（車）（get on / get off）",
+    "giant": "巨大的",
+    "got": "下（車）（get off 的過去式）",
+    "granola": "燕麥穀物（granola bar 燕麥棒）",
+    "grinned": "咧嘴笑",
+    "hair": "頭髮",
+    "harbor": "港口",
+    "home": "家",
+    "ice": "冰",
+    "jenny": "Jenny（人名）",
+    "joke": "玩笑",
+    "kids": "小孩（複數）",
+    "knows": "知道",
+    "laughed": "笑了",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "listened": "聽（過去式）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "lost": "輸了（lose 的過去式）",
+    "machine": "機器",
+    "many": "很多",
+    "meet": "認識；碰面",
+    "mountain": "山",
+    "moved": "移動了",
+    "nice": "好的；友善的",
+    "one": "一；一個",
+    "page": "頁",
+    "people": "人們",
+    "pointed": "指（過去式）",
+    "practiced": "練習了",
+    "proud": "以…為榮",
+    "pull": "拉；吸",
+    "pulled": "拉（過去式）",
+    "questions": "問題（複數）",
+    "quiet": "安靜的",
+    "read": "讀",
+    "right": "正確的",
+    "said": "說（say 的過去式）",
+    "sentence": "句子",
+    "shiny": "閃亮的",
+    "shirt": "上衣（T-shirt T恤）",
+    "short": "短的",
+    "slowly": "慢慢地",
+    "snow": "雪",
+    "stage": "舞台",
+    "stop": "站（bus stop 公車站）",
+    "summer": "夏天；暑假",
+    "t": "T（T-shirt T恤）",
+    "taiwan": "台灣",
+    "tall": "高的",
+    "tap": "感應；輕碰",
+    "tapped": "感應；輕碰（過去式）",
+    "ten": "十",
+    "thank": "謝謝",
+    "times": "次",
+    "took": "帶（take 的過去式）",
+    "top": "上面；頂端",
+    "tried": "試過",
+    "two": "二",
+    "under": "在…下面",
+    "understood": "聽懂（understand 的過去式）",
+    "wait": "等",
+    "walked": "走",
+    "want": "想要",
+    "water": "水",
+    "waved": "揮動",
+    "way": "路（on the way home 回家路上）",
+    "whispered": "小聲說（過去式）",
+    "white": "白色的",
+    "windows": "窗戶（複數）",
+    "wore": "穿（wear 的過去式）",
+    "yep": "對啊（口語）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"harbor\" mean?",
+     "options": [
+      "圖書館",
+      "山頂",
+      "公車站",
+      "港口"
+     ],
+     "answer": 3,
+     "explain": "harbor 是船停靠的地方，也就是「港口」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "ferry",
+      "furry",
+      "fancy",
+      "very"
+     ],
+     "answer": 0,
+     "explain": "ferry 是「渡輪」，big white ferries moved slowly across it。",
+     "speak": "ferry"
+    },
+    {
+     "type": "reading",
+     "prompt": "What should you do when you want to get off the bus?",
+     "options": [
+      "Tap your card.",
+      "Pull the cord.",
+      "Shout at the driver.",
+      "Wave your hand."
+     ],
+     "answer": 1,
+     "explain": "Chloe 說：When we want to get off, we pull this.（拉拉繩）"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many books did Abby borrow?",
+     "options": [
+      "One",
+      "Ten",
+      "Five",
+      "Three"
+     ],
+     "answer": 2,
+     "explain": "原文：Abby borrowed five books."
+    },
+    {
+     "type": "guess",
+     "prompt": "Jake said the mountain looked like \"a giant ice cream cone.\" Why?",
+     "options": [
+      "It was made of ice cream.",
+      "It was very small.",
+      "It was brown and hot.",
+      "It was tall with white snow on top."
+     ],
+     "answer": 3,
+     "explain": "山很高、山頂有白雪，形狀就像冰淇淋甜筒。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Jenny feel at the end of the lesson?",
+     "options": [
+      "Surprised and worried",
+      "Bored and sleepy",
+      "Angry at Abby",
+      "Hungry and thirsty"
+     ],
+     "answer": 0,
+     "explain": "她看到 DRAMA CAMP 的 T 恤，連問好幾個問題（Drama? On a stage? In English?），可見又驚訝又擔心。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Jenny's first day at drama camp",
+      "Jenny's day downtown with Chloe and her friends",
+      "How to buy a bus card",
+      "A lost cat in the library"
+     ],
+     "answer": 1,
+     "explain": "這課講 Jenny 和 Chloe 搭公車到市中心，認識 Abby 和 Jake，去港口和圖書館。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Island of Lost Socks",
+   "zhTitle": "失落襪子島",
+   "words": [
+    {
+     "en": "stage",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/",
+     "zh": "舞台",
+     "exEn": "The singers walked onto the stage.",
+     "exZh": "歌手們走上了舞台。"
+    },
+    {
+     "en": "counselor",
+     "pos": "n.",
+     "ipa": "/ˈkaʊnsəlɚ/",
+     "zh": "（營隊）輔導員",
+     "exEn": "Our camp counselor taught us a new game.",
+     "exZh": "我們的營隊輔導員教我們一個新遊戲。"
+    },
+    {
+     "en": "role",
+     "pos": "n.",
+     "ipa": "/roʊl/",
+     "zh": "角色",
+     "exEn": "He got the role of the king.",
+     "exZh": "他拿到了國王這個角色。"
+    },
+    {
+     "en": "line",
+     "pos": "n.",
+     "ipa": "/laɪn/",
+     "zh": "台詞",
+     "exEn": "I forgot my first line!",
+     "exZh": "我忘了我的第一句台詞！"
+    },
+    {
+     "en": "costume",
+     "pos": "n.",
+     "ipa": "/ˈkɑːstuːm/",
+     "zh": "戲服；服裝",
+     "exEn": "She made a cat costume for the play.",
+     "exZh": "她為了演戲做了一套貓咪裝。"
+    },
+    {
+     "en": "adventure",
+     "pos": "n.",
+     "ipa": "/ədˈvɛntʃɚ/",
+     "zh": "冒險",
+     "exEn": "Our trip to the mountains was a real adventure.",
+     "exZh": "我們去山上的旅行真是一場冒險。"
+    },
+    {
+     "en": "voice",
+     "pos": "n.",
+     "ipa": "/vɔɪs/",
+     "zh": "聲音（說話聲）",
+     "exEn": "Her voice is soft and kind.",
+     "exZh": "她的聲音輕柔又溫和。"
+    },
+    {
+     "en": "by heart",
+     "pos": "phr.",
+     "ipa": "/baɪ hɑːrt/",
+     "zh": "背起來；熟記",
+     "exEn": "I know this song by heart.",
+     "exZh": "這首歌我已經背起來了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Sock Number Five had no lines.",
+     "zh": "五號襪子沒有台詞。",
+     "breakdown": [
+      [
+       "Sock Number Five",
+       "五號襪子"
+      ],
+      [
+       "had no lines",
+       "沒有台詞"
+      ]
+     ]
+    },
+    {
+     "en": "When it was Jenny's turn, her voice was tiny.",
+     "zh": "輪到 Jenny 時，她的聲音好小。",
+     "breakdown": [
+      [
+       "When it was Jenny's turn",
+       "輪到 Jenny 的時候"
+      ],
+      [
+       "her voice was tiny",
+       "她的聲音很小"
+      ]
+     ]
+    },
+    {
+     "en": "Jenny, you know the whole play by heart, right?",
+     "zh": "Jenny，整齣戲你都背起來了，對吧？",
+     "breakdown": [
+      [
+       "the whole play",
+       "整齣戲"
+      ],
+      [
+       "by heart",
+       "背起來"
+      ],
+      [
+       "right?",
+       "對吧？"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday morning, Jenny walked into a big room with a small stage. There were about twenty kids, and everyone seemed to know each other. A woman with bright red glasses clapped her hands. \"Good morning, actors! I'm Ms. Bell, your camp counselor. This week, we are going to put on a play. On Friday, your families will come to watch!\"",
+     "zh": "星期一早上，Jenny 走進一間有小舞台的大房間。裡面大約有二十個孩子，每個人好像都互相認識。一位戴著亮紅色眼鏡的女士拍了拍手。「早安，各位演員！我是 Bell 老師，你們的營隊輔導員。這個星期，我們要演一齣戲。星期五，你們的家人會來看！」"
+    },
+    {
+     "en": "The play was called The Island of Lost Socks. In the story, some socks lost their partners in the washing machine, so they went on an adventure to find them. Ms. Bell gave out the roles. Chloe became the brave Captain Stripe. Jenny got the role of Sock Number Five. Sock Number Five had no lines. She only had to stand on the stage and look sad. \"Perfect,\" Jenny thought. \"No talking.\"",
+     "zh": "這齣戲叫做《失落襪子島》。故事裡，有些襪子在洗衣機裡弄丟了自己的另一半，於是它們展開一場冒險去找回來。Bell 老師分配角色。Chloe 當上了勇敢的條紋船長。Jenny 拿到的角色是「五號襪子」。五號襪子沒有台詞，她只要站在舞台上、看起來很難過就好。「太完美了，」Jenny 心想，「不用講話。」"
+    },
+    {
+     "en": "Every day, the kids played games, made costumes, and practiced the play. Jenny made a great costume. It was a long white sock with a pink heart on it, and everyone loved it. But she still spoke very little. In one game, everyone had to shout their name and do a funny move. When it was Jenny's turn, her voice was tiny. \"Louder, Jenny!\" Ms. Bell said kindly. \"Your voice matters here.\"",
+     "zh": "每天，孩子們玩遊戲、做戲服、排練這齣戲。Jenny 做了一件很棒的戲服：一隻長長的白襪子，上面有一顆粉紅色的愛心，大家都好喜歡。可是她還是很少說話。在一個遊戲裡，每個人都要大聲喊出自己的名字，再做一個好笑的動作。輪到 Jenny 時，她的聲音好小。「大聲一點，Jenny！」Bell 老師溫柔地說，「在這裡，你的聲音很重要。」"
+    },
+    {
+     "en": "On Wednesday, there was a problem. Daisy, the girl in the role of the Sock Queen, had to leave early for a family trip. The Sock Queen had twelve lines. Who could learn them in two days? Ms. Bell looked around the room, and her eyes stopped on Jenny. \"Jenny, you know the whole play by heart, right? I saw your lips moving during practice.\" Jenny's heart almost stopped. \"Me?\" she said. \"The Queen?\"",
+     "zh": "星期三出了一個問題。演襪子女王的女生 Daisy 要提早離開，跟家人去旅行。襪子女王有十二句台詞，誰能在兩天內學會呢？Bell 老師看了看整個房間，目光停在 Jenny 身上。「Jenny，整齣戲你都背起來了，對吧？排練的時候，我看到你的嘴唇一直在動。」Jenny 的心臟差點停止。「我？」她說，「當女王？」"
+    }
+   ],
+   "gloss": {
+    "actors": "演員（複數）",
+    "adventure": "冒險",
+    "almost": "幾乎",
+    "around": "在…周圍；到處",
+    "became": "變成（過去式）",
+    "bell": "Bell（人名；原意是「鐘」）",
+    "big": "大的",
+    "brave": "勇敢的",
+    "bright": "明亮的",
+    "called": "叫做；名為",
+    "camp": "營隊；夏令營",
+    "captain": "船長；隊長",
+    "clapped": "鼓掌（過去式）",
+    "come": "來",
+    "costume": "（節日）服裝；戲服",
+    "costumes": "表演服（複數）",
+    "counselor": "（營隊）輔導員",
+    "day": "天",
+    "days": "天（複數）",
+    "during": "在…期間",
+    "each": "每一個",
+    "early": "提早",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "find": "找到",
+    "five": "五",
+    "friday": "星期五",
+    "funny": "好笑的",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "girl": "女孩",
+    "glasses": "眼鏡",
+    "going": "去；進行",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "great": "很棒的",
+    "hands": "手（複數）",
+    "heart": "心（by heart 背起來）",
+    "here": "這裡",
+    "island": "島",
+    "jenny": "Jenny（人名）",
+    "kids": "小孩（複數）",
+    "kindly": "好心地",
+    "know": "認識；知道",
+    "learn": "學習",
+    "leave": "離開",
+    "lines": "台詞（複數）",
+    "lips": "嘴唇（複數）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "louder": "更大聲",
+    "loved": "愛；很喜歡",
+    "machine": "機器（washing machine 洗衣機）",
+    "made": "做（過去式）",
+    "matters": "重要",
+    "monday": "星期一",
+    "morning": "早上",
+    "move": "動作",
+    "moving": "在動",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "number": "號碼",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "partners": "夥伴；（襪子的）另一隻",
+    "perfect": "完美的",
+    "pink": "粉紅色的",
+    "play": "戲劇；一齣戲",
+    "played": "玩（過去式）",
+    "practice": "練習",
+    "practiced": "練習了",
+    "problem": "問題",
+    "put": "放；演出（put on a play 演一齣戲）",
+    "queen": "女王；（西洋棋的）皇后",
+    "red": "紅色的",
+    "right": "右邊；對的",
+    "role": "角色",
+    "roles": "角色（複數）",
+    "room": "房間",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "seemed": "似乎",
+    "shout": "大喊",
+    "small": "小的",
+    "sock": "襪子",
+    "socks": "襪子（複數）",
+    "some": "一些",
+    "spoke": "說話（speak 的過去式）",
+    "stage": "舞台",
+    "stand": "站",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "story": "故事",
+    "stripe": "條紋（這裡是角色名字）",
+    "talking": "說話",
+    "thought": "想（think 的過去式）",
+    "tiny": "很小的",
+    "trip": "出門；旅程",
+    "turn": "輪到的機會",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "voice": "聲音",
+    "walked": "走",
+    "washing": "洗（washing machine 洗衣機）",
+    "watch": "看",
+    "wednesday": "星期三",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "white": "白色的",
+    "whole": "整個",
+    "will": "將會",
+    "woman": "女士"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"costume\" mean?",
+     "options": [
+      "戲服",
+      "舞台",
+      "台詞",
+      "觀眾"
+     ],
+     "answer": 0,
+     "explain": "costume 是演戲時穿的衣服，也就是「戲服」。Jenny 做了一件白襪子戲服。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rule",
+      "role",
+      "roof",
+      "rose"
+     ],
+     "answer": 1,
+     "explain": "role 是「角色」，Ms. Bell gave out the roles。",
+     "speak": "role"
+    },
+    {
+     "type": "reading",
+     "prompt": "What role did Jenny get at first?",
+     "options": [
+      "The Sock Queen",
+      "Captain Stripe",
+      "Sock Number Five",
+      "The washing machine"
+     ],
+     "answer": 2,
+     "explain": "原文：Jenny got the role of Sock Number Five."
+    },
+    {
+     "type": "cloze",
+     "prompt": "Sock Number Five had no ____. She only had to stand on the stage and look sad.",
+     "options": [
+      "socks",
+      "costumes",
+      "games",
+      "lines"
+     ],
+     "answer": 3,
+     "explain": "lines 在這裡是「台詞」。五號襪子不用講話，所以沒有台詞。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Jenny think the role of Sock Number Five was \"perfect\"?",
+     "options": [
+      "She did not have to talk.",
+      "It was the biggest role.",
+      "She liked the color of the sock.",
+      "Chloe was Sock Number Six."
+     ],
+     "answer": 0,
+     "explain": "她心想 Perfect. No talking. 因為她不敢說英文，沒有台詞讓她鬆一口氣。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Ms. Bell said, \"Your voice matters here.\" What does she mean?",
+     "options": [
+      "You should be quiet.",
+      "What you say is important.",
+      "Your voice sounds funny.",
+      "You should sing a song."
+     ],
+     "answer": 1,
+     "explain": "matter 是「重要」。老師是在鼓勵 Jenny：你說的話很重要，大聲說出來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Jenny loses her socks in the washing machine.",
+      "Daisy teaches Jenny how to sing.",
+      "Jenny joins drama camp and gets a big surprise.",
+      "Chloe leaves camp for a family trip."
+     ],
+     "answer": 2,
+     "explain": "這課講 Jenny 參加戲劇營、只演沒台詞的角色，最後老師想讓她演女王。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Burgers and Big Lines",
+   "zhTitle": "漢堡與台詞",
+   "words": [
+    {
+     "en": "memorize",
+     "pos": "v.",
+     "ipa": "/ˈmɛməraɪz/",
+     "zh": "背誦；記住",
+     "exEn": "I need to memorize ten new words today.",
+     "exZh": "我今天要背十個新單字。"
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "ipa": "/ˈmɪrɚ/",
+     "zh": "鏡子",
+     "exEn": "He looked at his hair in the mirror.",
+     "exZh": "他照鏡子看自己的頭髮。"
+    },
+    {
+     "en": "barbecue",
+     "pos": "n.",
+     "ipa": "/ˈbɑːrbɪkjuː/",
+     "zh": "烤肉（聚會）",
+     "exEn": "We have a barbecue every Moon Festival.",
+     "exZh": "我們每年中秋節都會烤肉。"
+    },
+    {
+     "en": "backyard",
+     "pos": "n.",
+     "ipa": "/ˌbækˈjɑːrd/",
+     "zh": "後院",
+     "exEn": "The kids played soccer in the backyard.",
+     "exZh": "孩子們在後院踢足球。"
+    },
+    {
+     "en": "grill",
+     "pos": "n.",
+     "ipa": "/ɡrɪl/",
+     "zh": "烤架",
+     "exEn": "Dad put the corn on the grill.",
+     "exZh": "爸爸把玉米放上烤架。"
+    },
+    {
+     "en": "neighbor",
+     "pos": "n.",
+     "ipa": "/ˈneɪbɚ/",
+     "zh": "鄰居",
+     "exEn": "Our neighbor has a big brown dog.",
+     "exZh": "我們的鄰居養了一隻大棕狗。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "It's okay to make mistakes when you learn.",
+     "exZh": "學習的時候犯錯沒關係。"
+    },
+    {
+     "en": "confident",
+     "pos": "adj.",
+     "ipa": "/ˈkɑːnfɪdənt/",
+     "zh": "有自信的",
+     "exEn": "After a lot of practice, I felt confident.",
+     "exZh": "練習很多次之後，我覺得有自信了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She had only two days to memorize twelve lines!",
+     "zh": "她只有兩天可以背十二句台詞！",
+     "breakdown": [
+      [
+       "had only two days",
+       "只有兩天"
+      ],
+      [
+       "to memorize",
+       "去背"
+      ],
+      [
+       "twelve lines",
+       "十二句台詞"
+      ]
+     ]
+    },
+    {
+     "en": "She made a few mistakes, but Mr. Fisher didn't mind.",
+     "zh": "她犯了幾個錯，但 Fisher 先生一點也不在意。",
+     "breakdown": [
+      [
+       "made a few mistakes",
+       "犯了幾個錯"
+      ],
+      [
+       "didn't mind",
+       "不介意"
+      ]
+     ]
+    },
+    {
+     "en": "The sun went down after nine, and the sky turned orange and purple.",
+     "zh": "太陽九點多才下山，天空變成了橘色和紫色。",
+     "breakdown": [
+      [
+       "went down",
+       "（太陽）落下"
+      ],
+      [
+       "after nine",
+       "九點以後"
+      ],
+      [
+       "turned orange",
+       "變成橘色"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Jenny said yes. Her voice was small, but it was a yes. Then she worried all night. She had only two days to memorize twelve lines! The next morning, she practiced in front of the bathroom mirror. \"I am the Sock Queen! No sock gets left behind!\" Chloe knocked on the door. \"You sound great, but the whole street can hear you!\" Jenny laughed. For the first time, she didn't care.",
+     "zh": "Jenny 答應了。她的聲音很小，但那是一個「好」。然後她擔心了一整晚。她只有兩天可以背十二句台詞！隔天早上，她在浴室的鏡子前練習：「我是襪子女王！沒有一隻襪子會被丟下！」Chloe 敲敲門：「你聽起來很棒，可是整條街都聽得到你啦！」Jenny 笑了。這是她第一次一點都不在意。"
+    },
+    {
+     "en": "On Thursday evening, Uncle Dave had a barbecue in the backyard. The neighbors came, and so did Abby and Jake. Uncle Dave stood at the grill and cooked burgers, hot dogs, and corn. The burgers smelled amazing, but the hot dogs were a little black. \"They're extra crispy,\" Uncle Dave said. Everyone laughed, and Biscuit waited under the table for a hot dog.",
+     "zh": "星期四傍晚，Dave 姨丈在後院辦了一場烤肉。鄰居們都來了，Abby 和 Jake 也來了。Dave 姨丈站在烤架前烤漢堡、熱狗和玉米。漢堡聞起來香得不得了，可是熱狗有點焦黑。「這是特別酥脆的，」Dave 姨丈說。大家都笑了，Biscuit 則在桌子底下等著分一根熱狗。"
+    },
+    {
+     "en": "At first, Jenny stayed near the food table. Then an older neighbor, Mr. Fisher, sat down next to her. \"So you're from Taiwan?\" he asked. \"I hear the food there is wonderful.\" Jenny took a deep breath. She told him about night markets, bubble tea, and her grandma's dumplings. She made a few mistakes, but Mr. Fisher didn't mind. They talked for twenty minutes!",
+     "zh": "一開始，Jenny 一直待在食物桌旁邊。後來，一位年紀比較大的鄰居 Fisher 先生在她旁邊坐下。「所以你是從台灣來的？」他問，「我聽說那裡的食物很棒。」Jenny 深吸一口氣，跟他聊夜市、珍珠奶茶，還有奶奶包的餃子。她犯了幾個錯，但 Fisher 先生一點也不在意。他們聊了整整二十分鐘！"
+    },
+    {
+     "en": "Later, Abby and Jake helped her with her lines. Jake read the other parts in funny voices, and Abby checked the script. Jenny said every line without a mistake. \"You're a real queen now,\" Abby said. Jenny felt warm and confident. The sun went down after nine, and the sky turned orange and purple.",
+     "zh": "後來，Abby 和 Jake 幫她練台詞。Jake 用好笑的聲音唸其他角色的台詞，Abby 對照劇本檢查。Jenny 每一句都講對了。「你現在是真正的女王了，」Abby 說。Jenny 心裡暖暖的，覺得很有自信。太陽九點多才下山，天空變成了橘色和紫色。"
+    },
+    {
+     "en": "Before bed, Jenny checked her costume one more time. Then her heart dropped. Her shiny Sock Queen crown was not in her bag. She looked everywhere, but it was gone. The show was tomorrow afternoon!",
+     "zh": "睡覺前，Jenny 又檢查了一次她的戲服。接著她的心一沉。她那頂亮晶晶的襪子女王皇冠不在袋子裡。她到處找，可是皇冠就是不見了。明天下午就要演出了！"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "amazing": "超棒的",
+    "asked": "問；請求",
+    "backyard": "後院",
+    "bag": "書包；袋子",
+    "barbecue": "烤肉（聚會）",
+    "bathroom": "浴室",
+    "bed": "床",
+    "before": "在…之前",
+    "behind": "在後面（left behind 被丟下）",
+    "biscuit": "Biscuit（狗的名字；原意是「小餅乾」）",
+    "black": "黑色的",
+    "breath": "呼吸",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "burgers": "漢堡（複數）",
+    "came": "來（過去式）",
+    "care": "在乎",
+    "checked": "檢查",
+    "confident": "有自信的",
+    "cooked": "煮",
+    "corn": "玉米",
+    "costume": "（節日）服裝；戲服",
+    "crispy": "酥脆的",
+    "crown": "皇冠",
+    "days": "天（複數）",
+    "deep": "深的",
+    "dog": "狗",
+    "dogs": "狗（hot dogs 熱狗）",
+    "door": "門",
+    "down": "向下",
+    "dropped": "往下沉（heart dropped 心一沉）",
+    "dumplings": "餃子（複數）",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everywhere": "到處",
+    "extra": "額外的",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "first": "第一",
+    "food": "食物",
+    "front": "前面",
+    "funny": "好笑的",
+    "gets": "被（gets left behind 被丟下）",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "grandma's": "奶奶；外婆",
+    "great": "很棒的",
+    "grill": "烤架",
+    "hear": "聽說",
+    "heart": "心",
+    "helped": "幫忙",
+    "hot": "熱的（hot dog 熱狗）",
+    "jenny": "Jenny（人名）",
+    "knocked": "敲（門）",
+    "later": "之後",
+    "laughed": "笑了",
+    "left": "留下（left behind 被丟下）",
+    "line": "台詞",
+    "lines": "台詞（複數）",
+    "little": "一點；小的",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "markets": "市場（night markets 夜市）",
+    "memorize": "背誦；記住",
+    "mind": "腦袋；心思",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "mistake": "錯誤",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "near": "近的",
+    "neighbor": "鄰居；旁邊的人",
+    "neighbors": "鄰居（複數）",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "now": "現在",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "orange": "橘色的",
+    "other": "其他的",
+    "parts": "角色；（劇中）部分",
+    "practiced": "練習了",
+    "purple": "紫色的",
+    "queen": "女王；（西洋棋的）皇后",
+    "read": "讀",
+    "real": "真的",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "script": "劇本",
+    "shiny": "閃亮的",
+    "show": "演出；表演",
+    "sky": "天空",
+    "small": "小的",
+    "smelled": "聞起來（過去式）",
+    "sock": "襪子",
+    "sound": "聽起來",
+    "stayed": "待著；留在",
+    "stood": "站（stand 的過去式）",
+    "street": "街道",
+    "sun": "太陽",
+    "table": "桌子",
+    "taiwan": "台灣",
+    "talked": "講話",
+    "tea": "茶（bubble tea 珍珠奶茶）",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "took": "做（took a deep breath 深吸一口氣）",
+    "turned": "轉；變成",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "uncle": "叔叔；伯伯；舅舅",
+    "under": "在…下面",
+    "voice": "聲音",
+    "voices": "聲音（複數）",
+    "waited": "等待",
+    "warm": "溫暖的",
+    "went": "去；（太陽）落下（went down）",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "wonderful": "很棒的",
+    "worried": "擔心的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"neighbor\" mean?",
+     "options": [
+      "表姊",
+      "鄰居",
+      "老師",
+      "服務生"
+     ],
+     "answer": 1,
+     "explain": "neighbor 是住在附近的人，也就是「鄰居」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "memory",
+      "member",
+      "memorize",
+      "mirror"
+     ],
+     "answer": 2,
+     "explain": "memorize 是「背誦、記住」。She had only two days to memorize twelve lines!",
+     "speak": "memorize"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Uncle Dave cook on the grill?",
+     "options": [
+      "Dumplings and bubble tea",
+      "Pizza and salad",
+      "Soup and bread",
+      "Burgers, hot dogs, and corn"
+     ],
+     "answer": 3,
+     "explain": "原文：cooked burgers, hot dogs, and corn。餃子和珍珠奶茶是 Jenny 介紹台灣時講的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Jenny talk about with Mr. Fisher?",
+     "options": [
+      "Food in Taiwan",
+      "Her school in Seattle",
+      "The bus in Seattle",
+      "His dog"
+     ],
+     "answer": 0,
+     "explain": "她跟 Fisher 先生聊夜市、珍珠奶茶和奶奶的餃子，都是台灣的食物。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Uncle Dave said the black hot dogs were \"extra crispy.\" What did he really mean?",
+     "options": [
+      "They were the best hot dogs.",
+      "He burned them a little, but he made a joke.",
+      "They were cold.",
+      "He bought them at a store."
+     ],
+     "answer": 1,
+     "explain": "熱狗烤得有點焦，他開玩笑說是「特別酥脆」，所以大家都笑了。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Jenny felt warm and ____ after she said every line without a mistake.",
+     "options": [
+      "embarrassed",
+      "nervous",
+      "confident",
+      "thirsty"
+     ],
+     "answer": 2,
+     "explain": "她把台詞全講對，感覺很有自信，所以是 confident。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Uncle Dave learns to cook hot dogs.",
+      "Mr. Fisher visits Taiwan.",
+      "Abby and Jake join the play.",
+      "Jenny practices her lines and gets braver at a barbecue."
+     ],
+     "answer": 3,
+     "explain": "這課講 Jenny 練台詞、在烤肉派對上敢開口聊天，越來越有自信，最後皇冠卻不見了。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Sock Queen Speaks",
+   "zhTitle": "襪子女王開口了",
+   "words": [
+    {
+     "en": "crown",
+     "pos": "n.",
+     "ipa": "/kraʊn/",
+     "zh": "皇冠",
+     "exEn": "The king wore a gold crown.",
+     "exZh": "國王戴著一頂金色的皇冠。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɔːdiəns/",
+     "zh": "觀眾",
+     "exEn": "The audience clapped for a long time.",
+     "exZh": "觀眾鼓掌了好久。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "歡呼；加油",
+     "exEn": "We cheered for our team.",
+     "exZh": "我們為我們的隊伍加油。"
+    },
+    {
+     "en": "bow",
+     "pos": "n.",
+     "ipa": "/baʊ/",
+     "zh": "鞠躬（take a bow 鞠躬謝幕）",
+     "exEn": "The actors took a bow at the end.",
+     "exZh": "演員們在最後鞠躬謝幕。"
+    },
+    {
+     "en": "farmers market",
+     "pos": "n.",
+     "ipa": "/ˈfɑːrmɚz ˌmɑːrkɪt/",
+     "zh": "農夫市集",
+     "exEn": "We buy fruit at the farmers market on Sundays.",
+     "exZh": "我們星期天會去農夫市集買水果。"
+    },
+    {
+     "en": "fresh",
+     "pos": "adj.",
+     "ipa": "/frɛʃ/",
+     "zh": "新鮮的",
+     "exEn": "This fish is very fresh.",
+     "exZh": "這條魚很新鮮。"
+    },
+    {
+     "en": "honey",
+     "pos": "n.",
+     "ipa": "/ˈhʌni/",
+     "zh": "蜂蜜",
+     "exEn": "I put some honey in my tea.",
+     "exZh": "我在茶裡加了一點蜂蜜。"
+    },
+    {
+     "en": "promise",
+     "pos": "v.",
+     "ipa": "/ˈprɑːmɪs/",
+     "zh": "答應；保證",
+     "exEn": "I promise I will call you.",
+     "exZh": "我保證我會打給你。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Even a queen forgets things sometimes!",
+     "zh": "就算是女王，有時候也會忘東忘西！",
+     "breakdown": [
+      [
+       "Even a queen",
+       "就算是女王"
+      ],
+      [
+       "forgets things",
+       "忘記事情"
+      ],
+      [
+       "sometimes",
+       "有時候"
+      ]
+     ]
+    },
+    {
+     "en": "This time, she didn't need any help.",
+     "zh": "這一次，她完全不需要別人幫忙。",
+     "breakdown": [
+      [
+       "This time",
+       "這一次"
+      ],
+      [
+       "didn't need any help",
+       "一點幫忙都不需要"
+      ]
+     ]
+    },
+    {
+     "en": "Three weeks went by too fast.",
+     "zh": "三個星期過得太快了。",
+     "breakdown": [
+      [
+       "went by",
+       "（時間）過去"
+      ],
+      [
+       "too fast",
+       "太快"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next morning, Biscuit came out from under Chloe's bed. On his head was a shiny paper crown. \"Biscuit!\" both girls shouted. The crown was a little wet, but it was fine. \"Even the dog wants to be the queen,\" Chloe said.",
+     "zh": "隔天早上，Biscuit 從 Chloe 的床底下鑽出來，頭上戴著一頂亮晶晶的紙皇冠。「Biscuit！」兩個女孩同時大叫。皇冠有點濕濕的，但沒有壞。「連狗都想當女王耶，」Chloe 說。"
+    },
+    {
+     "en": "That afternoon, the room was full. Aunt Joy and Uncle Dave sat in the front row with Abby and Jake. When Jenny walked on stage in her crown, her legs shook. She said her first line. Then her mind went blank, and the audience waited. Suddenly, she remembered the super salad. She smiled and said loudly, \"Sorry! Even a queen forgets things sometimes!\" The audience laughed, and her next line came back to her. At the end, everyone stood up and cheered. Jenny took a bow with the other socks.",
+     "zh": "那天下午，房間裡坐滿了人。Joy 阿姨和 Dave 姨丈跟 Abby、Jake 一起坐在第一排。Jenny 戴著皇冠走上舞台時，她的腿在發抖。她說出第一句台詞，接著腦袋一片空白，觀眾都在等。突然，她想起了那份「超級沙拉」。她笑了笑，大聲說：「抱歉！就算是女王，有時候也會忘東忘西！」觀眾哈哈大笑，下一句台詞也回到她的腦海裡。演出結束時，每個人都站起來歡呼。Jenny 和其他襪子一起向大家鞠躬。"
+    },
+    {
+     "en": "In her last week, Jenny went to a farmers market with Chloe and her friends. There were fresh cherries, flowers, and warm bread everywhere. Jenny walked up to a honey stand by herself. \"Hi! How much is this jar?\" she asked. \"Twelve dollars,\" the farmer said. \"Where are you from?\" They chatted for a while, and Jenny bought a jar for her mom. This time, she didn't need any help.",
+     "zh": "最後一個星期，Jenny 跟 Chloe 和她的朋友們去逛農夫市集。到處都是新鮮的櫻桃、花，還有熱騰騰的麵包。Jenny 自己一個人走到一個賣蜂蜜的攤位。「嗨！這一罐多少錢？」她問。「十二塊美金，」農夫說，「你是從哪裡來的？」他們聊了一會兒，Jenny 買了一罐要送給媽媽。這一次，她完全不需要別人幫忙。"
+    },
+    {
+     "en": "Three weeks went by too fast. At the airport, Abby gave her a book, and Jake gave her a baseball cap. Chloe gave her a notebook. On the first page, it said, \"Write to me in English. Every week!\" \"I promise,\" Jenny said. On the plane, she asked the flight attendant for water, a blanket, and some extra cookies. Then she opened the notebook and began to write. \"Dear Chloe,\" she wrote. \"Next summer, it's your turn to visit Taiwan...\"",
+     "zh": "三個星期過得太快了。在機場，Abby 送她一本書，Jake 送她一頂棒球帽，Chloe 則送她一本筆記本。第一頁寫著：「用英文寫信給我，每個星期喔！」「我保證，」Jenny 說。在飛機上，她跟空服員要了水、一條毯子，還多要了一些餅乾。接著她打開筆記本，開始寫：「親愛的 Chloe，」她寫道，「明年夏天，換你來台灣玩了……」"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "airport": "機場",
+    "any": "任何",
+    "asked": "問；請求",
+    "attendant": "服務員（flight attendant 空服員）",
+    "audience": "觀眾",
+    "aunt": "阿姨；姑姑",
+    "back": "後面",
+    "baseball": "棒球",
+    "bed": "床",
+    "began": "開始（begin 的過去式）",
+    "biscuit": "Biscuit（狗的名字；原意是「小餅乾」）",
+    "blank": "空白的",
+    "blanket": "毯子",
+    "book": "書",
+    "both": "兩個都",
+    "bought": "買（buy 的過去式）",
+    "bow": "鞠躬（take a bow 鞠躬謝幕）",
+    "bread": "麵包",
+    "came": "來（過去式）",
+    "cap": "鴨舌帽",
+    "chatted": "聊天（過去式）",
+    "cheered": "歡呼（過去式）",
+    "cherries": "櫻桃（複數）",
+    "cookies": "餅乾（複數）",
+    "crown": "皇冠",
+    "dear": "親愛的",
+    "dog": "狗",
+    "dollars": "美元",
+    "end": "結尾",
+    "english": "英文",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everywhere": "到處",
+    "extra": "額外的",
+    "farmer": "農夫",
+    "farmers": "農夫（farmers market 農夫市集）",
+    "fast": "快的；很快地",
+    "fine": "沒事的；好好的",
+    "first": "第一",
+    "flight": "班機",
+    "flowers": "花（複數）",
+    "forgets": "忘記",
+    "fresh": "新鮮的",
+    "friends": "朋友們",
+    "front": "前面",
+    "full": "滿的",
+    "gave": "給（過去式）",
+    "girls": "女生",
+    "head": "頭",
+    "help": "幫忙",
+    "herself": "她自己",
+    "hi": "嗨",
+    "honey": "蜂蜜",
+    "jar": "罐子",
+    "jenny": "Jenny（人名）",
+    "joy": "Joy（人名；原意是「喜悅」）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "legs": "腿（複數）",
+    "line": "一排；一條線",
+    "little": "一點；小的",
+    "loudly": "大聲地",
+    "market": "市場",
+    "mind": "腦袋；心思",
+    "mom": "媽媽",
+    "morning": "早上",
+    "much": "多少（how much 多少錢）",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "notebook": "筆記本",
+    "opened": "打開了",
+    "other": "其他的",
+    "page": "頁",
+    "paper": "紙；考卷",
+    "plane": "飛機",
+    "promise": "答應",
+    "queen": "女王；（西洋棋的）皇后",
+    "remembered": "想起；記得",
+    "room": "房間",
+    "row": "排（front row 第一排）",
+    "said": "說（say 的過去式）",
+    "salad": "沙拉",
+    "sat": "坐（sit 的過去式）",
+    "shiny": "閃亮的",
+    "shook": "發抖（shake 的過去式）",
+    "shouted": "大喊",
+    "smiled": "微笑",
+    "socks": "襪子（複數）",
+    "some": "一些",
+    "sometimes": "有時候",
+    "sorry": "抱歉",
+    "stage": "舞台",
+    "stand": "攤位",
+    "stood": "站（stand 的過去式）",
+    "suddenly": "突然",
+    "summer": "夏天；暑假",
+    "super": "超級",
+    "taiwan": "台灣",
+    "things": "事情",
+    "three": "三",
+    "time": "時間；次",
+    "took": "做（took a bow 鞠躬）",
+    "turn": "輪到的機會",
+    "twelve": "十二",
+    "uncle": "叔叔；伯伯；舅舅",
+    "under": "在…下面",
+    "visit": "探望",
+    "waited": "等待",
+    "walked": "走",
+    "wants": "想要",
+    "warm": "溫暖的",
+    "water": "水",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去；（時間）過去（went by）",
+    "wet": "濕的",
+    "while": "一會兒（for a while）",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"audience\" mean?",
+     "options": [
+      "演員",
+      "農夫",
+      "觀眾",
+      "服務生"
+     ],
+     "answer": 2,
+     "explain": "audience 是來看表演的人，也就是「觀眾」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "clown",
+      "brown",
+      "crowd",
+      "crown"
+     ],
+     "answer": 3,
+     "explain": "crown 是「皇冠」，Biscuit 頭上戴著 a shiny paper crown。",
+     "speak": "crown"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where was the crown?",
+     "options": [
+      "On Biscuit's head",
+      "In Jenny's bag",
+      "At the camp",
+      "In the backyard"
+     ],
+     "answer": 0,
+     "explain": "Biscuit 從床底下出來，On his head was a shiny paper crown."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Jenny buy at the farmers market?",
+     "options": [
+      "Fresh cherries",
+      "A jar of honey",
+      "Warm bread",
+      "Some flowers"
+     ],
+     "answer": 1,
+     "explain": "她走到蜂蜜攤，bought a jar for her mom。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Jenny remember the \"super salad\" when she forgot her line?",
+     "options": [
+      "She was very hungry on stage.",
+      "Super Salad was the name of the play.",
+      "It reminded her that mistakes can be funny, not scary.",
+      "The audience was eating salad."
+     ],
+     "answer": 2,
+     "explain": "她想起之前點餐出糗、大家笑一笑就過去了，所以她也用一句玩笑話化解忘詞。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Write to me in English. Every week!\" \"I ____,\" Jenny said.",
+     "options": [
+      "whisper",
+      "borrow",
+      "order",
+      "promise"
+     ],
+     "answer": 3,
+     "explain": "Jenny 答應每週用英文寫信，所以是 I promise（我保證）。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Jenny becomes brave, does well in the show, and keeps using English.",
+      "Biscuit becomes the star of the play.",
+      "Jenny decides to stay in Seattle.",
+      "Chloe forgets her lines in the show."
+     ],
+     "answer": 0,
+     "explain": "這課講 Jenny 在演出中化解忘詞、在市集自己開口買東西，回台灣時決定繼續用英文。"
+    }
+   ]
+  }
+ ]
+}

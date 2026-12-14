@@ -1,0 +1,2729 @@
+{
+ "id": "dance-cover-club",
+ "level": 3,
+ "title": "The Dance Cover Club",
+ "titleZh": "舞蹈翻跳社",
+ "author": "原創故事",
+ "levelNote": "L3・國二到國三・每課約 350–400 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#d9468f",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十五歲的 Hana 從新竹搬到加州念高中，午餐時間只能一個人看 STARLINE 的影片。她決定自己成立 K-pop 舞蹈翻跳社——可是要找指導老師、湊滿五個社員，還得用英文在學生會面前報告！",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "So Start One Here",
+   "zhTitle": "那就自己成立一個",
+   "words": [
+    {
+     "en": "sophomore",
+     "pos": "n.",
+     "ipa": "/ˈsɑːfəmɔːr/",
+     "zh": "美國高中十年級生（四年制高中的二年級）",
+     "exEn": "My brother is a sophomore in high school.",
+     "exZh": "我哥哥是高中十年級生。"
+    },
+    {
+     "en": "counselor",
+     "pos": "n.",
+     "ipa": "/ˈkaʊnsəlɚ/",
+     "zh": "輔導老師",
+     "exEn": "You can talk to the school counselor about your classes.",
+     "exZh": "你可以找學校的輔導老師談選課的事。"
+    },
+    {
+     "en": "expect",
+     "pos": "v.",
+     "ipa": "/ɪkˈspekt/",
+     "zh": "預期；料想",
+     "exEn": "The test was easier than I expected.",
+     "exZh": "考試比我預期的簡單。"
+    },
+    {
+     "en": "hallway",
+     "pos": "n.",
+     "ipa": "/ˈhɔːlweɪ/",
+     "zh": "走廊",
+     "exEn": "Please don't run in the hallway.",
+     "exZh": "請不要在走廊上奔跑。"
+    },
+    {
+     "en": "favorite",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/",
+     "zh": "最喜歡的",
+     "exEn": "Blue is my favorite color.",
+     "exZh": "藍色是我最喜歡的顏色。"
+    },
+    {
+     "en": "fair",
+     "pos": "n.",
+     "ipa": "/fer/",
+     "zh": "博覽會；展覽會",
+     "exEn": "We visited a book fair last weekend.",
+     "exZh": "我們上週末去逛了書展。"
+    },
+    {
+     "en": "shrug",
+     "pos": "v.",
+     "ipa": "/ʃrʌɡ/",
+     "zh": "聳肩",
+     "exEn": "When I asked him, he just shrugged.",
+     "exZh": "我問他的時候，他只是聳聳肩。"
+    },
+    {
+     "en": "empty",
+     "pos": "adj.",
+     "ipa": "/ˈempti/",
+     "zh": "空的；沒有人的",
+     "exEn": "The bus was almost empty this morning.",
+     "exZh": "今天早上公車上幾乎沒人。"
+    },
+    {
+     "en": "practice",
+     "pos": "v.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "She practices the piano every day.",
+     "exZh": "她每天練鋼琴。"
+    },
+    {
+     "en": "hopeful",
+     "pos": "adj.",
+     "ipa": "/ˈhoʊpfəl/",
+     "zh": "充滿希望的；期待的",
+     "exEn": "He gave me a hopeful look.",
+     "exZh": "他用充滿期待的眼神看著我。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The first two weeks were harder than she expected.",
+     "zh": "最初的兩個星期比她預期的還難。",
+     "breakdown": [
+      [
+       "The first two weeks",
+       "最初的兩個星期"
+      ],
+      [
+       "were harder than",
+       "比……更難"
+      ],
+      [
+       "she expected",
+       "她預期的"
+      ]
+     ]
+    },
+    {
+     "en": "For the first time since she arrived, she felt like herself again.",
+     "zh": "自從來到這裡，她第一次又覺得自己像自己了。",
+     "breakdown": [
+      [
+       "For the first time",
+       "第一次"
+      ],
+      [
+       "since she arrived",
+       "自從她來到這裡"
+      ],
+      [
+       "felt like herself again",
+       "又覺得像原本的自己"
+      ]
+     ]
+    },
+    {
+     "en": "Hana nodded and smiled, but the new word felt strange in her mouth.",
+     "zh": "Hana 點點頭、笑了笑，但這個新單字在她嘴裡唸起來怪怪的。",
+     "breakdown": [
+      [
+       "nodded and smiled",
+       "點頭微笑"
+      ],
+      [
+       "felt strange",
+       "感覺怪怪的"
+      ],
+      [
+       "in her mouth",
+       "在她嘴裡"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hana Kuo was fifteen when her family moved from Hsinchu, Taiwan, to a quiet city in California. In Taiwan, Hana was going to start senior high school in September. In California, she started tenth grade at Cedar Ridge High School instead. \"Most American high schools have four years,\" her counselor explained. \"Ninth graders are freshmen, and tenth graders are sophomores. So you're a sophomore.\" Hana nodded and smiled, but the new word felt strange in her mouth.",
+     "zh": "郭 Hana 十五歲那年，全家從台灣新竹搬到加州一座安靜的城市。在台灣，Hana 九月本來要升高中；到了加州，她改成在杉嶺高中（Cedar Ridge High School）讀十年級。「美國大部分的高中都是四年，」她的輔導老師解釋，「九年級生叫 freshman，十年級生叫 sophomore。所以你是 sophomore。」Hana 點點頭、笑了笑，但這個新單字在她嘴裡唸起來怪怪的。"
+    },
+    {
+     "en": "The first two weeks were harder than she expected. Her English was fine in class, but in the hallway, everyone talked much faster than the people in her textbooks. At lunch, students sat in groups with friends they had known for years. Hana usually ate alone and watched STARLINE videos on her phone. STARLINE was her favorite K-pop group, and their new song, \"Neon Compass,\" had the coolest dance she had ever seen.",
+     "zh": "最初的兩個星期比她預期的還難。上課時她的英文還可以，但在走廊上，每個人講話都比課本裡的人快得多。午餐時間，學生們跟認識好多年的朋友一群一群坐在一起。Hana 通常一個人吃飯，用手機看 STARLINE 的影片。STARLINE 是她最喜歡的 K-pop 團體，他們的新歌〈Neon Compass〉有她看過最帥的一支舞。"
+    },
+    {
+     "en": "On Thursday, there was a club fair in the gym. Hana walked past more than fifty tables: chess, robotics, hiking, even a cheese club. She looked for a K-pop dance club, but there wasn't one. \"At my old school, we had a dance cover club,\" she told a girl at the art table. \"We learned K-pop dances and made videos.\" The girl shrugged. \"So start one here,\" she said, as if it was the easiest thing in the world.",
+     "zh": "星期四，體育館裡辦社團博覽會。Hana 走過五十多張桌子：西洋棋社、機器人社、健行社，甚至還有起司社。她想找 K-pop 舞蹈社，卻一個也沒有。「我以前的學校有舞蹈翻跳社，」她對美術社攤位的一個女生說，「我們會學 K-pop 的舞，還會拍影片。」那個女生聳聳肩。「那就在這裡成立一個啊，」她說，好像那是全世界最簡單的事。"
+    },
+    {
+     "en": "The next day, Hana found an empty classroom near the music room. She put her phone on a desk, played \"Neon Compass,\" and began to practice. For the first time since she arrived, she felt like herself again. Her arms remembered every move, and her feet hit every beat.",
+     "zh": "隔天，Hana 在音樂教室附近找到一間空教室。她把手機放在桌上，播放〈Neon Compass〉，開始練習。自從來到這裡，她第一次又覺得自己像自己了。她的手臂記得每一個動作，她的腳踩中每一個節拍。"
+    },
+    {
+     "en": "When the song ended, she heard clapping. Hana turned around fast. A tall boy was standing at the door, holding half a sandwich. \"That was amazing,\" he said. \"I'm Wes. I can't dance at all. Seriously, my dog dances better than I do.\" He stepped into the room with a hopeful smile. \"Could you teach me that?\" Hana didn't know what to say. She had come here to be alone. But suddenly she remembered the words she had heard at the club fair: So start one here.",
+     "zh": "歌一結束，她聽到有人在拍手。Hana 很快轉過身。一個高個子男生站在門口，手裡拿著半個三明治。「太厲害了，」他說，「我叫 Wes。我完全不會跳舞。說真的，我家的狗都跳得比我好。」他走進教室，臉上帶著充滿期待的笑容。「你可以教我那支舞嗎？」Hana 不知道該說什麼。她來這裡本來是想一個人待著。但她突然想起在社團博覽會聽到的那句話：那就在這裡成立一個啊。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "alone": "獨自",
+    "amazing": "超棒的",
+    "american": "美國的",
+    "arms": "手臂",
+    "around": "在…周圍；到處",
+    "arrived": "抵達",
+    "art": "美術",
+    "ate": "吃（eat 的過去式）",
+    "beat": "節拍",
+    "began": "開始（begin 的過去式）",
+    "better": "更好的；比較",
+    "boy": "男孩",
+    "california": "加州",
+    "cedar": "雪松",
+    "cheese": "起司",
+    "chess": "西洋棋",
+    "city": "城市",
+    "clapping": "鼓掌",
+    "class": "班級",
+    "classroom": "教室",
+    "club": "社團",
+    "come": "來",
+    "compass": "羅盤；指南針",
+    "coolest": "最酷的；最帥的",
+    "counselor": "輔導老師",
+    "cover": "翻跳（dance cover 舞蹈翻跳）",
+    "dance": "舞蹈；跳舞",
+    "dances": "舞蹈",
+    "day": "天",
+    "desk": "書桌",
+    "dog": "狗",
+    "door": "門",
+    "easiest": "最簡單的",
+    "empty": "空的",
+    "ended": "結束",
+    "english": "英文",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "expected": "期望；應該",
+    "explained": "解釋",
+    "fair": "博覽會（club fair 社團博覽會）",
+    "family": "家庭（host family 寄宿家庭）",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "favorite": "最喜歡的",
+    "feet": "腳",
+    "felt": "感覺（feel 的過去式）",
+    "fifteen": "十五",
+    "fifty": "五十",
+    "fine": "沒問題的；好的",
+    "first": "第一",
+    "found": "找到（過去式）",
+    "four": "四",
+    "freshmen": "九年級生（freshman 的複數）",
+    "friends": "朋友們",
+    "girl": "女孩",
+    "going": "去；進行",
+    "grade": "年級",
+    "graders": "……年級的學生",
+    "group": "團體；一群",
+    "groups": "團體；組",
+    "gym": "體育館；健身房",
+    "half": "一半",
+    "hallway": "走廊",
+    "harder": "更難的",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "here": "這裡",
+    "herself": "她自己",
+    "high": "高的（high school 高中）",
+    "hiking": "健行",
+    "hit": "踩中；打中",
+    "holding": "拿著；舉著",
+    "hopeful": "充滿期待的",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "k": "K（K-pop 韓國流行音樂）",
+    "know": "認識；知道",
+    "known": "知道（過去分詞）",
+    "learned": "學會了",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "more": "更多",
+    "most": "大部分",
+    "mouth": "嘴巴",
+    "move": "移動",
+    "moved": "移動了",
+    "much": "很多",
+    "music": "音樂",
+    "near": "近的",
+    "neon": "霓虹",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "ninth": "第九的",
+    "nodded": "點頭（過去式）",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "past": "經過",
+    "people": "人們",
+    "phone": "手機",
+    "played": "播放；玩",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "practice": "練習",
+    "put": "放",
+    "quiet": "安靜的",
+    "remembered": "想起；記得",
+    "ridge": "山脊",
+    "robotics": "機器人學；機器人社",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sandwich": "三明治",
+    "sat": "坐（sit 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "seen": "看過（see 的過去分詞）",
+    "senior": "（senior high school）高中",
+    "september": "九月",
+    "seriously": "說真的；認真地",
+    "shrugged": "聳肩（過去式）",
+    "since": "自從",
+    "smile": "微笑",
+    "smiled": "微笑",
+    "song": "歌",
+    "sophomore": "十年級生（美國高中二年級）",
+    "sophomores": "十年級生（複數）",
+    "standing": "站著",
+    "start": "開始",
+    "started": "開始",
+    "stepped": "踏進",
+    "strange": "奇怪的",
+    "students": "學生們",
+    "suddenly": "突然",
+    "table": "桌子",
+    "tables": "桌子",
+    "taiwan": "台灣",
+    "talked": "講話",
+    "tall": "高的",
+    "teach": "教",
+    "tenth": "第十的",
+    "textbooks": "課本（複數）",
+    "thing": "事情；東西",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "turned": "轉；變成",
+    "two": "二",
+    "usually": "通常",
+    "videos": "影片（複數）",
+    "walked": "走",
+    "watched": "看著",
+    "weeks": "星期（複數）",
+    "word": "字",
+    "words": "話；字",
+    "world": "世界",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"sophomore\" mean?",
+     "options": [
+      "剛轉學來的學生",
+      "學校的輔導老師",
+      "高中最後一年的學生",
+      "美國高中十年級生"
+     ],
+     "answer": 3,
+     "explain": "輔導老師說 tenth graders are sophomores，sophomore 就是十年級生（四年制高中的第二年）。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"shrug\" mean?",
+     "options": [
+      "點頭",
+      "聳肩",
+      "搖頭",
+      "揮手"
+     ],
+     "answer": 1,
+     "explain": "shrug = 聳肩，表示「無所謂、不知道」。點頭是 nod，搖頭是 shake one's head。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "halfway",
+      "highway",
+      "hallway",
+      "holiday"
+     ],
+     "answer": 2,
+     "explain": "hallway 是「走廊」。halfway 是「半路」，highway 是「公路」，holiday 是「假日」。",
+     "speak": "hallway"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The first two weeks were ____ than she expected.",
+     "options": [
+      "hard",
+      "hardest",
+      "harder",
+      "more hard"
+     ],
+     "answer": 2,
+     "explain": "後面有 than，要用比較級 harder。hard 的比較級不是 more hard。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is Hana a sophomore in California?",
+     "options": [
+      "She is in tenth grade, the second year of American high school.",
+      "She failed a class in Taiwan.",
+      "She is the youngest student at her school.",
+      "Her counselor made a mistake."
+     ],
+     "answer": 0,
+     "explain": "美國高中多半是四年，她讀十年級，所以是 sophomore（第二年）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What could Hana NOT find at the club fair?",
+     "options": [
+      "A chess club",
+      "A K-pop dance club",
+      "A cheese club",
+      "A robotics club"
+     ],
+     "answer": 1,
+     "explain": "She looked for a K-pop dance club, but there wasn't one. 其他三個社團都有。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her feet hit every beat.\" What does \"beat\" mean here?",
+     "options": [
+      "A hard hit in a fight",
+      "The steady rhythm of the music",
+      "A win over another team",
+      "A kind of dance shoe"
+     ],
+     "answer": 1,
+     "explain": "跳舞時腳「踩中每一個 beat」，這裡的 beat 是音樂的節拍。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Hana go to an empty classroom to dance?",
+     "options": [
+      "Her teacher told her to go there.",
+      "The gym was closed for the club fair.",
+      "She planned to meet Wes there.",
+      "She wanted to practice where nobody was watching."
+     ],
+     "answer": 3,
+     "explain": "她 had come here to be alone（想一個人待著），所以選沒人的教室練舞。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "A lonely new student feels like herself when she dances, and someone asks her to teach him.",
+      "Hana learns how American teachers give grades.",
+      "Hana joins the cheese club at the club fair.",
+      "Wes teaches Hana a new K-pop dance."
+     ],
+     "answer": 0,
+     "explain": "Hana 剛搬來很孤單，跳舞讓她找回自己，最後 Wes 請她教他跳舞。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Four Out of Five",
+   "zhTitle": "五缺一",
+   "words": [
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "ipa": "/ˈterəbəl/",
+     "zh": "很糟的；很爛的",
+     "exEn": "The weather was terrible yesterday.",
+     "exZh": "昨天天氣很糟。"
+    },
+    {
+     "en": "elbow",
+     "pos": "n.",
+     "ipa": "/ˈelboʊ/",
+     "zh": "手肘",
+     "exEn": "He hurt his elbow in the game.",
+     "exZh": "他在比賽中弄傷了手肘。"
+    },
+    {
+     "en": "advisor",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪzɚ/",
+     "zh": "（社團）指導老師；顧問",
+     "exEn": "Our club advisor helps us plan events.",
+     "exZh": "我們社團的指導老師幫我們規劃活動。"
+    },
+    {
+     "en": "member",
+     "pos": "n.",
+     "ipa": "/ˈmembɚ/",
+     "zh": "成員；社員",
+     "exEn": "Every member of the team must come on Friday.",
+     "exZh": "每位隊員星期五都必須到。"
+    },
+    {
+     "en": "application",
+     "pos": "n.",
+     "ipa": "/ˌæplɪˈkeɪʃən/",
+     "zh": "申請書；申請",
+     "exEn": "I filled out the application online.",
+     "exZh": "我在網路上填好了申請表。"
+    },
+    {
+     "en": "council",
+     "pos": "n.",
+     "ipa": "/ˈkaʊnsəl/",
+     "zh": "委員會；會（student council 學生會）",
+     "exEn": "She wants to join the student council.",
+     "exZh": "她想加入學生會。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the report is Friday.",
+     "exZh": "報告的截止期限是星期五。"
+    },
+    {
+     "en": "musical",
+     "pos": "n.",
+     "ipa": "/ˈmjuːzɪkəl/",
+     "zh": "音樂劇",
+     "exEn": "Our school puts on a musical every spring.",
+     "exZh": "我們學校每年春天都會演一齣音樂劇。"
+    },
+    {
+     "en": "edit",
+     "pos": "v.",
+     "ipa": "/ˈedɪt/",
+     "zh": "剪輯；編輯",
+     "exEn": "It took me two hours to edit the video.",
+     "exZh": "我花了兩個小時剪這支影片。"
+    },
+    {
+     "en": "footwork",
+     "pos": "n.",
+     "ipa": "/ˈfʊtwɝːk/",
+     "zh": "步法；腳步動作",
+     "exEn": "Good footwork helps you move faster on the court.",
+     "exZh": "好的步法能讓你在球場上移動得更快。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "To start a club, they needed four things: a teacher to be their advisor, at least five members, a written application, and a short presentation to the student council.",
+     "zh": "要成立社團，他們需要四樣東西：一位擔任指導老師的老師、至少五名社員、一份書面申請書，還有在學生會面前做一場簡短的報告。",
+     "breakdown": [
+      [
+       "To start a club",
+       "為了成立社團"
+      ],
+      [
+       "a teacher to be their advisor",
+       "一位當指導老師的老師"
+      ],
+      [
+       "at least five members",
+       "至少五名社員"
+      ],
+      [
+       "a written application",
+       "一份書面申請"
+      ],
+      [
+       "a short presentation to the student council",
+       "向學生會做的簡短報告"
+      ]
+     ]
+    },
+    {
+     "en": "If the dance teacher says no, who will say yes?",
+     "zh": "如果連舞蹈老師都說不行，還有誰會說好？",
+     "breakdown": [
+      [
+       "If the dance teacher says no",
+       "如果舞蹈老師說不"
+      ],
+      [
+       "who will say yes?",
+       "誰會說好？"
+      ]
+     ]
+    },
+    {
+     "en": "Help came from a place they didn't expect.",
+     "zh": "幫助來自他們意想不到的地方。",
+     "breakdown": [
+      [
+       "Help came from",
+       "幫助來自"
+      ],
+      [
+       "a place they didn't expect",
+       "一個他們沒料到的地方"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For the next week, Hana taught Wes during lunch. He was terrible. He turned left when the dance went right, and once he hit a desk with his elbow so hard that he shouted. But he never stopped smiling, and he practiced every night in his kitchen. \"My mom says I'm scaring the cat,\" he reported proudly. On Friday, they went to the student activities office and asked how to start a new club. The woman at the desk gave them a sheet of paper. To start a club, they needed four things: a teacher to be their advisor, at least five members, a written application, and a short presentation to the student council. The deadline was in three weeks.",
+     "zh": "接下來一個星期，Hana 每天午餐時間教 Wes 跳舞。他跳得超爛。舞往右邊走，他就往左轉；有一次他的手肘重重撞到桌子，痛得大叫。但他從來沒停止微笑，而且每天晚上都在家裡的廚房練習。「我媽說我把貓都嚇壞了，」他很得意地報告。星期五，他們去學生活動辦公室，問要怎麼成立新社團。櫃台的女士給了他們一張紙。要成立社團，他們需要四樣東西：一位擔任指導老師的老師、至少五名社員、一份書面申請書，還有在學生會面前做一場簡短的報告。截止期限是三個星期後。"
+    },
+    {
+     "en": "First, they asked Ms. Delgado, the dance teacher. She listened kindly, but then she shook her head. \"I'd love to help,\" she said, \"but I'm already directing the spring musical and advising two other clubs. I'm sorry.\" Outside her room, Hana leaned against the wall. \"If the dance teacher says no, who will say yes?\"",
+     "zh": "首先，他們去問舞蹈老師 Delgado 老師。她很親切地聽完，但接著搖了搖頭。「我很想幫忙，」她說，「可是我已經在導春季音樂劇，還在指導另外兩個社團。很抱歉。」走出她的教室，Hana 靠在牆上。「如果連舞蹈老師都說不行，還有誰會說好？」"
+    },
+    {
+     "en": "Help came from a place they didn't expect. Wes had filmed one of their lunch practices, and the video was shaky and dark. Sofia Reyes, a junior who edited videos for the school news channel, saw it on his phone in the library. \"Who filmed this? A potato?\" she asked. Then she smiled. \"I'm not much of a dancer, but I can make your videos look ten times better.\" That made three members.",
+     "zh": "幫助來自他們意想不到的地方。Wes 拍過一次他們午餐練舞的影片，畫面又晃又暗。Sofia Reyes 是十一年級的學姊，負責幫學校新聞頻道剪影片，她在圖書館看到 Wes 手機裡的這段影片。「這是誰拍的？一顆馬鈴薯嗎？」她問。接著她笑了。「我不太會跳舞，但我可以讓你們的影片好看十倍。」這樣就有三個社員了。"
+    },
+    {
+     "en": "The fourth member surprised everyone. In PE class, Hana noticed Darius Cole, a sophomore on the basketball team, moving his feet faster than anyone else. After class, she asked him to join. He laughed, but he didn't say no. \"My little sister is crazy about STARLINE,\" he said. \"And Coach says dance is good for footwork. But I have practice on Tuesdays and Thursdays.\" \"Then we'll meet on Mondays and Wednesdays,\" Hana said quickly.",
+     "zh": "第四個社員讓大家都很驚訝。上體育課的時候，Hana 注意到籃球隊的十年級生 Darius Cole，腳步移動得比任何人都快。下課後，她邀他加入。他笑了，但沒有拒絕。「我妹超迷 STARLINE，」他說，「而且教練說跳舞對步法很有幫助。可是我星期二和星期四要練球。」「那我們就星期一和星期三練，」Hana 馬上說。"
+    },
+    {
+     "en": "Now they had four members and no advisor. That afternoon, as Hana, Wes, and Sofia walked past the chemistry lab, Hana suddenly stopped. Someone inside was playing music, and it was a song she knew very well. It was \"Neon Compass.\"",
+     "zh": "現在他們有四個社員，卻沒有指導老師。那天下午，Hana、Wes 和 Sofia 走過化學實驗室時，Hana 突然停下腳步。裡面有人在放音樂，而且是一首她非常熟悉的歌。是〈Neon Compass〉。"
+    }
+   ],
+   "gloss": {
+    "activities": "活動",
+    "advising": "指導（社團）",
+    "advisor": "指導老師",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "against": "對抗；跟…對戰",
+    "already": "已經",
+    "anyone": "任何人",
+    "application": "申請；申請書",
+    "asked": "問；請求",
+    "basketball": "籃球",
+    "better": "更好的；比較",
+    "came": "來（過去式）",
+    "cat": "貓",
+    "channel": "頻道",
+    "chemistry": "化學",
+    "class": "班級",
+    "club": "社團",
+    "clubs": "社團（複數）",
+    "coach": "教練",
+    "compass": "羅盤；指南針",
+    "council": "會；委員會（student council 學生會）",
+    "crazy": "瘋狂的（crazy about 超迷）",
+    "dance": "舞蹈；跳舞",
+    "dancer": "舞者；跳舞的人",
+    "dark": "暗的；深色的",
+    "deadline": "截止期限",
+    "desk": "書桌",
+    "directing": "導演；指導（戲劇）",
+    "during": "在…期間",
+    "edited": "剪輯（過去式）",
+    "elbow": "手肘",
+    "else": "其他",
+    "every": "每一個",
+    "everyone": "每個人",
+    "expect": "預期；料想",
+    "faster": "更快",
+    "feet": "腳",
+    "filmed": "拍攝（過去式）",
+    "first": "第一",
+    "five": "五",
+    "footwork": "步法",
+    "four": "四",
+    "fourth": "第四",
+    "friday": "星期五",
+    "gave": "給（過去式）",
+    "good": "好的",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "head": "頭",
+    "help": "幫忙",
+    "hit": "拍；打",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "join": "參加",
+    "junior": "十一年級生（美國高中三年級）",
+    "kindly": "好心地",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "lab": "實驗室",
+    "laughed": "笑了",
+    "leaned": "靠著",
+    "least": "至少（at least）",
+    "left": "剩下；左邊；離開",
+    "library": "圖書館",
+    "listened": "聽（過去式）",
+    "little": "一點；小的",
+    "look": "看起來",
+    "love": "愛；超喜歡",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "meet": "認識；碰面",
+    "member": "成員；社員",
+    "members": "成員；社員",
+    "mom": "媽媽",
+    "mondays": "星期一（複數）",
+    "moving": "在動",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "music": "音樂",
+    "musical": "音樂劇",
+    "needed": "需要",
+    "neon": "霓虹",
+    "never": "從來沒有",
+    "new": "新的",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noticed": "注意到",
+    "now": "現在",
+    "office": "辦公室",
+    "once": "一次",
+    "one": "一；一個",
+    "other": "其他的",
+    "outside": "在…外面",
+    "paper": "紙；考卷",
+    "past": "經過",
+    "pe": "體育課（PE class）",
+    "phone": "手機",
+    "place": "名次；地方",
+    "playing": "玩；下（棋）",
+    "potato": "馬鈴薯",
+    "practice": "練習",
+    "practiced": "練習了",
+    "practices": "練習（複數）",
+    "presentation": "（上台）報告；簡報",
+    "proudly": "得意地；驕傲地",
+    "quickly": "很快地",
+    "reported": "報告（過去式）",
+    "right": "右邊；對的",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "says": "說",
+    "scaring": "嚇；使害怕",
+    "school": "學校",
+    "shaky": "搖晃的",
+    "sheet": "一張（紙）",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "shouted": "大喊",
+    "sister": "姊妹",
+    "smiled": "微笑",
+    "smiling": "微笑",
+    "someone": "某人",
+    "song": "歌",
+    "sophomore": "十年級生",
+    "sorry": "抱歉",
+    "spring": "春天",
+    "start": "開始",
+    "stopped": "停止了",
+    "student": "學生",
+    "suddenly": "突然",
+    "surprised": "驚訝的",
+    "taught": "教了（teach 的過去式）",
+    "teacher": "老師",
+    "team": "隊伍",
+    "ten": "十",
+    "terrible": "很糟的",
+    "things": "事情",
+    "three": "三",
+    "thursdays": "星期四（複數）",
+    "times": "次",
+    "tuesdays": "每個星期二",
+    "turned": "轉；變成",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "walked": "走",
+    "wall": "牆",
+    "we'll": "我們會（we will）",
+    "wednesdays": "星期三（複數；on Wednesdays 每週三）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "well": "好地；嗯",
+    "went": "去（go 的過去式）",
+    "will": "將會",
+    "woman": "女士",
+    "written": "寫（過去分詞）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"advisor\" mean in this story?",
+     "options": [
+      "學校的校長",
+      "球隊的教練",
+      "社團的指導老師",
+      "社團的社長"
+     ],
+     "answer": 2,
+     "explain": "advisor 是指導、給建議的人；學校社團的 advisor 就是指導老師。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"deadline\" mean?",
+     "options": [
+      "截止期限",
+      "開學日",
+      "報名表",
+      "會議時間"
+     ],
+     "answer": 0,
+     "explain": "The deadline was in three weeks. 表示三週後就要交，是截止期限。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "below",
+      "elbow",
+      "elder",
+      "allow"
+     ],
+     "answer": 1,
+     "explain": "elbow 是「手肘」。below 是「在下面」，elder 是「年長的」，allow 是「允許」。",
+     "speak": "elbow"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Help came from a place they didn't ____.",
+     "options": [
+      "expected",
+      "expect",
+      "expecting",
+      "expects"
+     ],
+     "answer": 1,
+     "explain": "didn't 後面接原形動詞，所以是 expect。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Ms. Delgado say no?",
+     "options": [
+      "She doesn't like K-pop.",
+      "She was leaving the school.",
+      "She thought Hana danced badly.",
+      "She was already busy with the musical and two other clubs."
+     ],
+     "answer": 3,
+     "explain": "I'm already directing the spring musical and advising two other clubs. 她太忙了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "On which days can Darius NOT come to club practice?",
+     "options": [
+      "Tuesdays and Thursdays",
+      "Mondays and Wednesdays",
+      "Mondays and Fridays",
+      "Saturdays and Sundays"
+     ],
+     "answer": 0,
+     "explain": "I have practice on Tuesdays and Thursdays. 他那兩天要練籃球。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Who filmed this? A potato?\" What does Sofia mean?",
+     "options": [
+      "The video looks really bad.",
+      "Wes likes to eat potatoes.",
+      "There is a potato in the video.",
+      "She wants to film a cooking show."
+     ],
+     "answer": 0,
+     "explain": "她在開玩笑：影片拍得又晃又暗，爛到像是馬鈴薯拍的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Darius agree to join?",
+     "options": [
+      "He wants to quit the basketball team.",
+      "Hana promised him money.",
+      "His sister loves STARLINE, and dance can help his basketball.",
+      "Ms. Delgado told him to join."
+     ],
+     "answer": 2,
+     "explain": "他提到妹妹迷 STARLINE，而且教練說跳舞對步法有幫助。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did they hear outside the chemistry lab?",
+     "options": [
+      "A teacher was shouting at a student.",
+      "Students were laughing at a video.",
+      "Wes's phone was ringing.",
+      "Someone was playing \"Neon Compass.\""
+     ],
+     "answer": 3,
+     "explain": "Someone inside was playing music... It was \"Neon Compass.\""
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Hana decides to join the school musical.",
+      "Wes becomes a great dancer in one week.",
+      "Sofia teaches everyone how to edit videos.",
+      "Hana finds new members for the club, but she still needs an advisor."
+     ],
+     "answer": 3,
+     "explain": "這課 Sofia、Darius 陸續加入，湊到四人，但還缺指導老師。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "One Condition",
+   "zhTitle": "一個條件",
+   "words": [
+    {
+     "en": "grade",
+     "pos": "v.",
+     "ipa": "/ɡreɪd/",
+     "zh": "打分數；改（考卷）",
+     "exEn": "The teacher is grading our essays this weekend.",
+     "exZh": "老師這個週末要改我們的作文。"
+    },
+    {
+     "en": "condition",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃən/",
+     "zh": "條件",
+     "exEn": "You can go, on one condition: be home by nine.",
+     "exZh": "你可以去，但有一個條件：九點前回家。"
+    },
+    {
+     "en": "welcome",
+     "pos": "v.",
+     "ipa": "/ˈwelkəm/",
+     "zh": "歡迎",
+     "exEn": "Our class welcomed the new student with a card.",
+     "exZh": "我們班用一張卡片歡迎新同學。"
+    },
+    {
+     "en": "frown",
+     "pos": "v.",
+     "ipa": "/fraʊn/",
+     "zh": "皺眉",
+     "exEn": "Dad frowned when he saw the mess.",
+     "exZh": "爸爸看到一團亂時皺起了眉頭。"
+    },
+    {
+     "en": "culture",
+     "pos": "n.",
+     "ipa": "/ˈkʌltʃɚ/",
+     "zh": "文化",
+     "exEn": "Food is an important part of every culture.",
+     "exZh": "食物是每種文化中很重要的一部分。"
+    },
+    {
+     "en": "bow",
+     "pos": "v.",
+     "ipa": "/baʊ/",
+     "zh": "鞠躬",
+     "exEn": "The actors bowed at the end of the play.",
+     "exZh": "演員們在戲的最後鞠躬。"
+    },
+    {
+     "en": "respect",
+     "pos": "n.",
+     "ipa": "/rɪˈspekt/",
+     "zh": "尊重；尊敬",
+     "exEn": "We should treat everyone with respect.",
+     "exZh": "我們應該尊重每一個人。"
+    },
+    {
+     "en": "locker",
+     "pos": "n.",
+     "ipa": "/ˈlɑːkɚ/",
+     "zh": "置物櫃",
+     "exEn": "I left my math book in my locker.",
+     "exZh": "我把數學課本放在置物櫃裡了。"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "Our trip has a small budget.",
+     "exZh": "我們這趟旅行的預算不多。"
+    },
+    {
+     "en": "costume",
+     "pos": "n.",
+     "ipa": "/ˈkɑːstuːm/",
+     "zh": "表演服裝；戲服",
+     "exEn": "She made her own costume for the play.",
+     "exZh": "她自己做了這齣戲的戲服。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Okay, I'll be your advisor, but on one condition.",
+     "zh": "好，我當你們的指導老師，但有一個條件。",
+     "breakdown": [
+      [
+       "I'll be your advisor",
+       "我會當你們的指導老師"
+      ],
+      [
+       "but",
+       "但是"
+      ],
+      [
+       "on one condition",
+       "有一個條件"
+      ]
+     ]
+    },
+    {
+     "en": "Since she arrived, two different people had asked her whether Taiwan and Thailand were the same place.",
+     "zh": "自從她來到這裡，已經有兩個不同的人問過她，台灣和泰國是不是同一個地方。",
+     "breakdown": [
+      [
+       "Since she arrived",
+       "自從她來到這裡"
+      ],
+      [
+       "two different people had asked her",
+       "已經有兩個不同的人問過她"
+      ],
+      [
+       "whether ... were the same place",
+       "……是不是同一個地方"
+      ]
+     ]
+    },
+    {
+     "en": "It's a way to show respect.",
+     "zh": "這是表示尊重的方式。",
+     "breakdown": [
+      [
+       "a way to",
+       "……的方式"
+      ],
+      [
+       "show respect",
+       "表示尊重"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hana knocked on the door of the lab. Mr. Fischer, the chemistry teacher, was grading tests at his desk while the song played from his laptop. When he saw them, he turned the music down. \"My daughter plays this song all day,\" he said with a laugh. \"Now I can't stop listening to it either.\"",
+     "zh": "Hana 敲了敲實驗室的門。化學老師 Fischer 先生正坐在桌前改考卷，那首歌從他的筆電裡播出來。看到他們，他把音樂關小聲。「我女兒整天都在放這首歌，」他笑著說，「現在連我也停不下來了。」"
+    },
+    {
+     "en": "Hana told him about the club, and then she asked the big question. Mr. Fischer took off his glasses and was quiet for a long moment. \"When I was in college, I was on a breakdance team,\" he finally said. \"I still miss it. Okay, I'll be your advisor, but on one condition. This club has to welcome everyone, and I mean everyone: good dancers, bad dancers, and people who have never danced before.\" Wes raised his hand. \"That's me,\" he said. \"I'm the never-danced-before part.\"",
+     "zh": "Hana 跟他介紹了這個社團，然後問出那個最重要的問題。Fischer 老師拿下眼鏡，安靜了好一會兒。「我念大學的時候參加過霹靂舞隊，」他終於開口，「到現在還很懷念。好，我當你們的指導老師，但有一個條件。這個社團必須歡迎每一個人，我是說每一個人：跳得好的、跳得不好的，還有從來沒跳過舞的人。」Wes 舉起手。「那就是我，」他說，「我就是『從來沒跳過舞』的那一個。」"
+    },
+    {
+     "en": "Now they needed only one more member. Hana thought of Esther Yoon, a quiet junior who sat in front of her in chemistry. Hana had heard her speak Korean on the phone. But when Hana asked, Esther frowned. \"Every time people find out I'm Korean, they ask me about K-pop,\" she said. \"Korea is a lot more than idols, you know.\" Hana understood that feeling. Since she arrived, two different people had asked her whether Taiwan and Thailand were the same place.",
+     "zh": "現在他們只差一個社員了。Hana 想到了 Esther Yoon，一個化學課坐在她前面、很安靜的十一年級學姊。Hana 聽過她講電話時說韓文。可是當 Hana 開口邀她，Esther 皺起了眉頭。「每次別人發現我是韓國人，就會問我 K-pop 的事，」她說，「韓國可不是只有偶像而已，你知道吧。」Hana 懂那種感覺。自從她來到這裡，已經有兩個不同的人問過她，台灣和泰國是不是同一個地方。"
+    },
+    {
+     "en": "So Hana made her an offer. \"Then help us learn more than idols. Teach us about Korean culture, too.\" Esther thought about it for a day. The next morning, she was waiting at Hana's locker. \"Okay. Lesson one,\" she said. \"In Korea, people often bow a little when they say hello, especially to older people. It's a way to show respect. That's why you see idols bow on stage.\" Hana grinned. They had five members at last.",
+     "zh": "於是 Hana 提出一個提議。「那就幫我們認識偶像以外的東西吧。也教我們韓國文化。」Esther 考慮了一天。隔天早上，她在 Hana 的置物櫃旁邊等著。「好。第一課，」她說，「在韓國，人們打招呼時常常會微微鞠躬，尤其是對長輩。這是表示尊重的方式。所以你才會看到偶像在舞台上鞠躬。」Hana 咧嘴笑了。他們終於湊滿五個社員了。"
+    },
+    {
+     "en": "That weekend, the five of them sat in Hana's living room and wrote the application. Sofia designed a logo, Darius made a practice schedule, Esther checked every sentence, and Wes brought snacks. The hardest part was the budget. Costumes, a speaker, and music editing all cost money, and the club had none. They asked for two hundred dollars. Then Hana read the last line of the form, and her stomach dropped. The presentation was next Monday, and the club's leader had to speak for five minutes. In English. In front of the whole student council.",
+     "zh": "那個週末，五個人坐在 Hana 家的客廳寫申請書。Sofia 設計了社團標誌，Darius 排了練習時間表，Esther 檢查每一個句子，Wes 負責帶零食。最難的部分是預算。服裝、音響、剪輯音樂都要花錢，而社團一毛錢也沒有。他們申請了兩百美元。接著 Hana 讀到表格的最後一行，心頭一沉。報告就在下星期一，而且社長必須講五分鐘。用英文講。在整個學生會面前講。"
+    }
+   ],
+   "gloss": {
+    "advisor": "指導老師",
+    "all": "全部",
+    "application": "申請；申請書",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "bad": "壞的；不好的",
+    "before": "在…之前",
+    "big": "大的",
+    "bow": "鞠躬",
+    "breakdance": "霹靂舞",
+    "brought": "帶來（bring 的過去式）",
+    "budget": "預算",
+    "checked": "檢查",
+    "chemistry": "化學",
+    "club": "社團",
+    "club's": "社團的",
+    "college": "大學",
+    "condition": "條件",
+    "cost": "花費（過去式）",
+    "costumes": "表演服裝（複數）",
+    "council": "會（student council 學生會）",
+    "culture": "文化",
+    "danced": "跳舞（過去式）",
+    "dancers": "舞者",
+    "daughter": "女兒",
+    "day": "天",
+    "designed": "設計（過去式）",
+    "desk": "書桌",
+    "different": "不一樣的",
+    "dollars": "美元",
+    "door": "門",
+    "down": "向下",
+    "dropped": "往下掉；一沉",
+    "editing": "剪輯",
+    "either": "也（不）",
+    "english": "英文",
+    "especially": "尤其",
+    "every": "每一個",
+    "everyone": "每個人",
+    "feeling": "感覺",
+    "finally": "最後",
+    "find": "找到",
+    "five": "五",
+    "form": "表格",
+    "front": "前面",
+    "frowned": "皺眉（過去式）",
+    "glasses": "眼鏡",
+    "good": "好的",
+    "grading": "打分數；改考卷",
+    "grinned": "咧嘴笑（過去式）",
+    "hand": "手",
+    "hardest": "最難的",
+    "has": "有",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "hello": "喂；哈囉",
+    "help": "幫忙",
+    "hundred": "百",
+    "idols": "偶像（複數）",
+    "junior": "十一年級生（美國高中三年級）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "knocked": "敲（過去式）",
+    "know": "認識；知道",
+    "korea": "韓國",
+    "korean": "韓國的；韓文；韓國人",
+    "lab": "實驗室",
+    "laptop": "筆記型電腦",
+    "last": "最後的",
+    "laugh": "笑",
+    "leader": "領導者",
+    "learn": "學習",
+    "lesson": "教訓；課",
+    "line": "一排；一條線",
+    "listening": "聽",
+    "little": "一點；小的",
+    "living": "生活的（living room 客廳）",
+    "locker": "置物櫃",
+    "logo": "標誌；商標",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "made": "做（過去式）",
+    "mean": "刻薄的；惡劣的",
+    "member": "成員；社員",
+    "members": "成員；社員",
+    "minutes": "分鐘",
+    "miss": "想念",
+    "moment": "一下子",
+    "monday": "星期一",
+    "money": "錢",
+    "more": "更多",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "music": "音樂",
+    "needed": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "none": "沒有一個",
+    "now": "現在",
+    "offer": "提議；提供",
+    "often": "常常",
+    "okay": "好的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "part": "部分；一段",
+    "people": "人們",
+    "phone": "手機",
+    "place": "名次；地方",
+    "played": "播放；玩",
+    "plays": "玩；下（棋）",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "practice": "練習",
+    "presentation": "（上台）報告；簡報",
+    "question": "題目；問題",
+    "quiet": "安靜的",
+    "raised": "舉起（過去式）",
+    "read": "讀",
+    "respect": "尊重",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "schedule": "課表",
+    "see": "看見",
+    "sentence": "句子",
+    "show": "表演給…看",
+    "since": "自從",
+    "snacks": "零食（複數）",
+    "song": "歌",
+    "speak": "說話",
+    "speaker": "喇叭；音響",
+    "stage": "舞台",
+    "still": "還是；仍然",
+    "stomach": "胃（stomach dropped 心頭一沉）",
+    "stop": "停止；阻止",
+    "student": "學生",
+    "taiwan": "台灣",
+    "teach": "教",
+    "teacher": "老師",
+    "team": "隊伍",
+    "tests": "考卷",
+    "thailand": "泰國",
+    "thought": "想（think 的過去式）",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "turned": "轉；變成",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "waiting": "等待",
+    "way": "方式（by the way 對了）",
+    "weekend": "週末",
+    "welcome": "歡迎",
+    "whether": "是否",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"condition\" mean in \"on one condition\"?",
+     "options": [
+      "成績",
+      "條件",
+      "規則手冊",
+      "時間表"
+     ],
+     "answer": 1,
+     "explain": "on one condition = 有一個條件，後面接著說出那個條件。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"frown\" mean?",
+     "options": [
+      "微笑",
+      "點頭",
+      "臉紅",
+      "皺眉"
+     ],
+     "answer": 3,
+     "explain": "Esther frowned 表示她不太高興、皺起眉頭。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "budget",
+      "bucket",
+      "badger",
+      "gadget"
+     ],
+     "answer": 0,
+     "explain": "budget 是「預算」。bucket 是「水桶」，badger 是「獾」，gadget 是「小裝置」。",
+     "speak": "budget"
+    },
+    {
+     "type": "cloze",
+     "prompt": "This club has to ____ everyone.",
+     "options": [
+      "welcome",
+      "welcomes",
+      "welcoming",
+      "welcomed"
+     ],
+     "answer": 0,
+     "explain": "has to 後面接原形動詞，所以是 welcome。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Mr. Fischer do when he was in college?",
+     "options": [
+      "He studied Korean.",
+      "He played on the basketball team.",
+      "He was on a breakdance team.",
+      "He made music videos."
+     ],
+     "answer": 2,
+     "explain": "When I was in college, I was on a breakdance team."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Mr. Fischer's condition?",
+     "options": [
+      "Only good dancers can join.",
+      "The club must win the talent show.",
+      "Every member must take chemistry.",
+      "The club must welcome everyone, even people who have never danced."
+     ],
+     "answer": 3,
+     "explain": "This club has to welcome everyone... and people who have never danced before."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Esther frown when Hana asked her to join?",
+     "options": [
+      "She hates dancing.",
+      "She didn't like Hana.",
+      "She had too much homework.",
+      "She was tired of people thinking of her only as a K-pop fan."
+     ],
+     "answer": 3,
+     "explain": "她說每次別人知道她是韓國人就問 K-pop，Korea is a lot more than idols。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Esther, why do people in Korea often bow when they say hello?",
+     "options": [
+      "To say sorry",
+      "To show respect",
+      "To ask a question",
+      "To start a dance"
+     ],
+     "answer": 1,
+     "explain": "It's a way to show respect."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her stomach dropped.\" How did Hana feel?",
+     "options": [
+      "Very hungry",
+      "Sick from eating snacks",
+      "Suddenly worried and nervous",
+      "Happy and excited"
+     ],
+     "answer": 2,
+     "explain": "她讀到要用英文在學生會面前講五分鐘，心頭一沉，表示突然很緊張、擔心。"
+    },
+    {
+     "type": "main",
+     "prompt": "What happens in this lesson?",
+     "options": [
+      "Hana learns to speak Korean in one day.",
+      "Mr. Fischer teaches the club how to breakdance.",
+      "The club gets an advisor and a fifth member, but Hana must now give a speech in English.",
+      "The student council gives the club two hundred dollars."
+     ],
+     "answer": 2,
+     "explain": "Fischer 老師答應當指導老師、Esther 加入，但最後 Hana 發現自己要上台報告。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Just a Fan Club?",
+   "zhTitle": "只是粉絲俱樂部？",
+   "words": [
+    {
+     "en": "president",
+     "pos": "n.",
+     "ipa": "/ˈprezɪdənt/",
+     "zh": "會長；總統",
+     "exEn": "He was elected president of the chess club.",
+     "exZh": "他被選為西洋棋社的社長。"
+    },
+    {
+     "en": "tightly",
+     "pos": "adv.",
+     "ipa": "/ˈtaɪtli/",
+     "zh": "緊緊地",
+     "exEn": "The little girl held her mom's hand tightly.",
+     "exZh": "小女孩緊緊握著媽媽的手。"
+    },
+    {
+     "en": "impressed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈprest/",
+     "zh": "印象深刻的；佩服的",
+     "exEn": "I was impressed by her speech.",
+     "exZh": "她的演講讓我印象深刻。"
+    },
+    {
+     "en": "copy",
+     "pos": "v.",
+     "ipa": "/ˈkɑːpi/",
+     "zh": "模仿；抄",
+     "exEn": "Don't copy your friend's homework.",
+     "exZh": "不要抄朋友的作業。"
+    },
+    {
+     "en": "blank",
+     "pos": "adj.",
+     "ipa": "/blæŋk/",
+     "zh": "空白的",
+     "exEn": "Write your name on the blank line.",
+     "exZh": "在空白線上寫下你的名字。"
+    },
+    {
+     "en": "proof",
+     "pos": "n.",
+     "ipa": "/pruːf/",
+     "zh": "證據；證明",
+     "exEn": "Do you have any proof?",
+     "exZh": "你有任何證據嗎？"
+    },
+    {
+     "en": "exercise",
+     "pos": "n.",
+     "ipa": "/ˈeksɚsaɪz/",
+     "zh": "運動",
+     "exEn": "Walking is good exercise.",
+     "exZh": "走路是很好的運動。"
+    },
+    {
+     "en": "vote",
+     "pos": "v.",
+     "ipa": "/voʊt/",
+     "zh": "投票",
+     "exEn": "The class voted on the trip plan.",
+     "exZh": "全班針對旅行計畫投票。"
+    },
+    {
+     "en": "complain",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/",
+     "zh": "抱怨",
+     "exEn": "He always complains about the food.",
+     "exZh": "他總是抱怨食物。"
+    },
+    {
+     "en": "perform",
+     "pos": "v.",
+     "ipa": "/pɚˈfɔːrm/",
+     "zh": "表演；演出",
+     "exEn": "The band will perform tonight.",
+     "exZh": "樂團今晚會演出。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The first three minutes went better than she had hoped.",
+     "zh": "前三分鐘進行得比她希望的還順利。",
+     "breakdown": [
+      [
+       "The first three minutes",
+       "前三分鐘"
+      ],
+      [
+       "went better than",
+       "進行得比……好"
+      ],
+      [
+       "she had hoped",
+       "她（先前）所希望的"
+      ]
+     ]
+    },
+    {
+     "en": "To learn one minute of a dance, we have to practice for hours as a team.",
+     "zh": "為了學會一分鐘的舞，我們必須以團隊的方式練好幾個小時。",
+     "breakdown": [
+      [
+       "To learn one minute of a dance",
+       "為了學會一分鐘的舞"
+      ],
+      [
+       "we have to practice",
+       "我們必須練習"
+      ],
+      [
+       "for hours",
+       "好幾個小時"
+      ],
+      [
+       "as a team",
+       "以團隊的方式"
+      ]
+     ]
+    },
+    {
+     "en": "Then the real work began, and so did the problems.",
+     "zh": "接著真正的工作開始了，問題也跟著來了。",
+     "breakdown": [
+      [
+       "the real work began",
+       "真正的工作開始了"
+      ],
+      [
+       "and so did the problems",
+       "問題也一樣（開始了）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday afternoon, Hana stood in front of the student council. Seven students sat behind a long table, and Brooke Sutton, the council president, held a pen over her notebook. Hana's hands were shaking, so she held her note cards tightly. Behind her, Sofia's slides appeared on the screen: the club's name, its goals, a practice schedule, and a short video of the five of them dancing.",
+     "zh": "星期一下午，Hana 站在學生會面前。七個學生坐在一張長桌後面，學生會會長 Brooke Sutton 拿著筆，準備在筆記本上記錄。Hana 的手在發抖，所以她緊緊抓著小抄。在她身後，Sofia 做的投影片出現在螢幕上：社團名稱、目標、練習時間表，還有一段五個人跳舞的短片。"
+    },
+    {
+     "en": "The first three minutes went better than she had hoped. Then a boy at the end of the table raised his hand. His name was Connor Walsh, and he didn't look impressed. \"Isn't this just a fan club?\" he asked. \"Why should the school pay for students to copy their favorite singers?\" Hana's mind went blank. All the English words she had practiced seemed to disappear.",
+     "zh": "前三分鐘進行得比她希望的還順利。接著，坐在桌子尾端的一個男生舉起手。他叫 Connor Walsh，看起來一點也不佩服。「這不就只是個粉絲俱樂部嗎？」他問，「為什麼學校要出錢讓學生模仿自己喜歡的歌手？」Hana 腦袋一片空白。她練習過的所有英文好像都消失了。"
+    },
+    {
+     "en": "In the second row, Esther caught her eye and silently mouthed one word: culture. Hana took a deep breath. \"A dance cover is not just copying,\" she said slowly. \"To learn one minute of a dance, we have to practice for hours as a team. We get exercise, we learn about Korean culture, and we make videos together. And our club is open to everyone, even people who have never danced.\" Wes stood up. \"I'm the proof,\" he said. \"Three weeks ago, I couldn't do anything. Now I can almost do something.\" Everyone laughed, even Connor.",
+     "zh": "坐在第二排的 Esther 跟她對上眼，無聲地用嘴型說了一個字：culture（文化）。Hana 深吸一口氣。「翻跳不只是模仿，」她慢慢地說，「為了學會一分鐘的舞，我們必須以團隊的方式練好幾個小時。我們可以運動、認識韓國文化，還一起拍影片。而且我們的社團歡迎每一個人，就連從沒跳過舞的人也可以。」Wes 站了起來。「我就是證據，」他說，「三個星期前，我什麼都不會。現在我幾乎會一點點了。」大家都笑了，連 Connor 也笑了。"
+    },
+    {
+     "en": "The council voted six to one, and the Dance Cover Club was born. They didn't get two hundred dollars, only one hundred and fifty, but nobody complained. Mr. Fischer helped them sign up for the spring talent show in March. They would perform \"Neon Compass\" in front of the whole school.",
+     "zh": "學生會以六比一投票通過，舞蹈翻跳社正式誕生。他們沒拿到兩百美元，只有一百五十元，但沒有人抱怨。Fischer 老師幫他們報名了三月的春季才藝表演。他們要在全校面前表演〈Neon Compass〉。"
+    },
+    {
+     "en": "Then the real work began, and so did the problems. Darius missed practice twice because of basketball games. Wes still turned the wrong way. Sofia, who had agreed to dance in the back row, kept stopping to fix the camera. And Hana, who wanted everything to be perfect, became stricter every week. \"Again. From the top,\" she said for the tenth time one Wednesday. Darius dropped his arms. \"Hana, we're not a real idol group,\" he said quietly. \"Maybe this isn't for me.\" He picked up his bag and walked out of the room.",
+     "zh": "接著真正的工作開始了，問題也跟著來了。Darius 因為籃球比賽缺席了兩次練習。Wes 還是會轉錯方向。答應站在後排一起跳的 Sofia，卻一直停下來調整攝影機。而一心想要一切完美的 Hana，一週比一週嚴格。某個星期三，她第十次說：「再一次。從頭開始。」Darius 垂下雙手。「Hana，我們又不是真的偶像團體，」他小聲說，「也許這不適合我。」他拿起包包，走出了教室。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "again": "再一次",
+    "ago": "…以前",
+    "agreed": "同意",
+    "all": "全部",
+    "almost": "幾乎",
+    "anything": "任何事物",
+    "appeared": "出現（過去式）",
+    "arms": "手臂",
+    "asked": "問；請求",
+    "back": "後面",
+    "bag": "書包；袋子",
+    "basketball": "籃球",
+    "became": "變成（過去式）",
+    "because": "因為",
+    "began": "開始（begin 的過去式）",
+    "behind": "在…後面",
+    "better": "更好的；比較",
+    "blank": "空白的",
+    "born": "出生",
+    "boy": "男孩",
+    "breath": "呼吸",
+    "camera": "鏡頭；相機",
+    "cards": "卡片；business cards 名片",
+    "caught": "抓住（caught her eye 引起她注意、對上眼）",
+    "club": "社團",
+    "club's": "社團的",
+    "compass": "羅盤；指南針",
+    "complained": "抱怨（過去式）",
+    "copy": "抄；複製",
+    "copying": "模仿",
+    "couldn't": "不能（could not）",
+    "council": "會（student council 學生會）",
+    "cover": "翻跳（dance cover 舞蹈翻跳）",
+    "culture": "文化",
+    "dance": "舞蹈；跳舞",
+    "danced": "跳舞（過去式）",
+    "dancing": "跳舞",
+    "deep": "深的",
+    "disappear": "消失",
+    "dollars": "美元",
+    "dropped": "掉落（過去式）",
+    "end": "結尾",
+    "english": "英文",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "exercise": "運動",
+    "eye": "眼睛（caught her eye 對上她的視線）",
+    "fan": "粉絲；迷",
+    "favorite": "最喜歡的",
+    "fifty": "五十",
+    "first": "第一",
+    "five": "五",
+    "fix": "調整；修理",
+    "front": "前面",
+    "games": "遊戲",
+    "get": "得到",
+    "goals": "目標（複數）",
+    "group": "團體；一群",
+    "hand": "手",
+    "hands": "手（複數）",
+    "have": "有",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "helped": "幫忙",
+    "hoped": "希望（過去式）",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "idol": "偶像",
+    "impressed": "佩服的；印象深刻的",
+    "kept": "保存；持續（keep 的過去式）",
+    "korean": "韓國的；韓文；韓國人",
+    "laughed": "笑了",
+    "learn": "學習",
+    "long": "長的；很久",
+    "look": "看起來",
+    "make": "做；製作",
+    "march": "三月",
+    "maybe": "也許",
+    "mind": "腦袋；心思",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "missed": "想念（過去式）",
+    "monday": "星期一",
+    "mouthed": "用嘴型無聲地說",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "neon": "霓虹",
+    "never": "從來沒有",
+    "nobody": "沒有人",
+    "note": "紙條；筆記",
+    "notebook": "筆記本",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "pay": "付錢",
+    "pen": "筆",
+    "people": "人們",
+    "perfect": "完美的",
+    "perform": "表演；演出",
+    "picked": "學會（pick up）；挑選",
+    "practice": "練習",
+    "practiced": "練習了",
+    "president": "社長；總統",
+    "problems": "題目；問題（複數）",
+    "proof": "證據；證明",
+    "quietly": "小聲地",
+    "raised": "舉起",
+    "real": "真的",
+    "room": "房間",
+    "row": "排",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "schedule": "課表",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "second": "第二；一秒",
+    "seemed": "似乎",
+    "seven": "七",
+    "shaking": "發抖",
+    "short": "短的",
+    "should": "應該",
+    "show": "表演給…看",
+    "sign": "牌子；標誌；報名（sign up）",
+    "silently": "無聲地；安靜地",
+    "singers": "歌手（複數）",
+    "six": "六",
+    "slides": "投影片（複數）",
+    "slowly": "慢慢地",
+    "something": "某個東西",
+    "spring": "春天",
+    "still": "還是；仍然",
+    "stood": "站（stand 的過去式）",
+    "stopping": "停下",
+    "stricter": "更嚴格的",
+    "student": "學生",
+    "students": "學生們",
+    "table": "桌子",
+    "talent": "才藝（talent show 才藝表演）",
+    "team": "隊伍",
+    "tenth": "第十的",
+    "three": "三",
+    "tightly": "緊緊地",
+    "time": "時間；次",
+    "together": "一起",
+    "took": "拿；花（時間）；負責",
+    "top": "上面；頂端",
+    "turned": "轉；變成",
+    "twice": "兩次",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "voted": "投票（過去式）",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "way": "方式（by the way 對了）",
+    "wednesday": "星期三",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "word": "字",
+    "words": "話；字",
+    "work": "工作；作品",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"impressed\" mean?",
+     "options": [
+      "印象深刻的；佩服的",
+      "生氣的",
+      "害羞的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "he didn't look impressed 表示他看起來一點也不佩服、不覺得厲害。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"proof\" mean?",
+     "options": [
+      "問題",
+      "例外",
+      "證據；證明",
+      "規則"
+     ],
+     "answer": 2,
+     "explain": "Wes 說 I'm the proof，意思是他本人就是「誰都能加入」的證明。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "prefer",
+      "perfume",
+      "permit",
+      "perform"
+     ],
+     "answer": 3,
+     "explain": "perform 是「表演」。prefer 是「比較喜歡」，perfume 是「香水」，permit 是「允許」。",
+     "speak": "perform"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Hana's hands were shaking, so she held her note cards ____.",
+     "options": [
+      "loudly",
+      "happily",
+      "lazily",
+      "tightly"
+     ],
+     "answer": 3,
+     "explain": "手在發抖，所以「緊緊地」抓著小抄，用 tightly。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What question did Connor ask?",
+     "options": [
+      "\"Can I join your club?\"",
+      "\"Isn't this just a fan club?\"",
+      "\"Who is your advisor?\"",
+      "\"When is the talent show?\""
+     ],
+     "answer": 1,
+     "explain": "Connor 問：Isn't this just a fan club?"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much money did the student council give the club?",
+     "options": [
+      "$200",
+      "$210",
+      "$150",
+      "$50"
+     ],
+     "answer": 2,
+     "explain": "They didn't get two hundred dollars, only one hundred and fifty."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Hana's mind went blank.\" What does this mean?",
+     "options": [
+      "She fell asleep for a moment.",
+      "She wrote on a blank page.",
+      "She suddenly couldn't think of what to say.",
+      "She felt very happy."
+     ],
+     "answer": 2,
+     "explain": "mind went blank = 腦袋一片空白，後一句也說她練過的英文都好像消失了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did everyone laugh when Wes spoke?",
+     "options": [
+      "He made a funny joke about how bad he was at dancing.",
+      "He fell down in front of the table.",
+      "He said something rude to Connor.",
+      "He sang a STARLINE song."
+     ],
+     "answer": 0,
+     "explain": "他說「三週前什麼都不會，現在幾乎會一點點」，用自嘲讓大家笑出來。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Darius walk out of practice?",
+     "options": [
+      "He had a basketball game that afternoon.",
+      "Hana was pushing everyone too hard, and it wasn't fun for him.",
+      "He hurt his foot during practice.",
+      "Mr. Fischer asked him to leave."
+     ],
+     "answer": 1,
+     "explain": "Hana 一週比一週嚴格，一直要大家重來；Darius 說「我們又不是真的偶像團體」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Connor starts a new fan club.",
+      "Hana answers a hard question, the club is approved, but problems begin at practice.",
+      "The club wins the talent show.",
+      "Hana quits the club because of Darius."
+     ],
+     "answer": 1,
+     "explain": "報告過關、社團成立，但排練時開始出現衝突。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "What a Leader Does",
+   "zhTitle": "隊長該做的事",
+   "words": [
+    {
+     "en": "lately",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtli/",
+     "zh": "最近",
+     "exEn": "I've been very busy lately.",
+     "exZh": "我最近很忙。"
+    },
+    {
+     "en": "strict",
+     "pos": "adj.",
+     "ipa": "/strɪkt/",
+     "zh": "嚴格的",
+     "exEn": "Our coach is strict but fair.",
+     "exZh": "我們的教練很嚴格，但很公平。"
+    },
+    {
+     "en": "push",
+     "pos": "v.",
+     "ipa": "/pʊʃ/",
+     "zh": "逼迫；推",
+     "exEn": "Don't push yourself too hard.",
+     "exZh": "別把自己逼得太緊。"
+    },
+    {
+     "en": "bounce",
+     "pos": "v.",
+     "ipa": "/baʊns/",
+     "zh": "拍（球）；彈跳",
+     "exEn": "He bounced the ball twice before he shot.",
+     "exZh": "他投籃前先拍了兩下球。"
+    },
+    {
+     "en": "solo",
+     "pos": "n.",
+     "ipa": "/ˈsoʊloʊ/",
+     "zh": "獨舞；獨奏；獨唱",
+     "exEn": "She has a short piano solo in the concert.",
+     "exZh": "她在音樂會中有一段短短的鋼琴獨奏。"
+    },
+    {
+     "en": "energy",
+     "pos": "n.",
+     "ipa": "/ˈenɚdʒi/",
+     "zh": "活力；精力",
+     "exEn": "Kids have so much energy in the morning.",
+     "exZh": "孩子們早上精力超旺盛。"
+    },
+    {
+     "en": "crowd",
+     "pos": "n.",
+     "ipa": "/kraʊd/",
+     "zh": "人群；觀眾",
+     "exEn": "The crowd cheered when the team scored.",
+     "exZh": "球隊得分時，觀眾歡呼起來。"
+    },
+    {
+     "en": "raise",
+     "pos": "v.",
+     "ipa": "/reɪz/",
+     "zh": "籌（錢）；舉起",
+     "exEn": "Our class raised money for the animal shelter.",
+     "exZh": "我們班為動物收容所募款。"
+    },
+    {
+     "en": "wrap",
+     "pos": "v.",
+     "ipa": "/ræp/",
+     "zh": "包；裹",
+     "exEn": "She wrapped the gift in red paper.",
+     "exZh": "她用紅色的紙把禮物包起來。"
+    },
+    {
+     "en": "plain",
+     "pos": "adj.",
+     "ipa": "/pleɪn/",
+     "zh": "素面的；樸素的",
+     "exEn": "I want a plain white T-shirt.",
+     "exZh": "我想要一件素面白 T 恤。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She had been so worried about the show that she had forgotten why she started the club in the first place: so that nobody would have to eat lunch alone.",
+     "zh": "她太擔心表演，擔心到忘了自己當初為什麼要成立這個社團：就是為了讓沒有人必須一個人吃午餐。",
+     "breakdown": [
+      [
+       "She had been so worried about the show",
+       "她一直太擔心表演"
+      ],
+      [
+       "that she had forgotten",
+       "以至於她忘了"
+      ],
+      [
+       "why she started the club",
+       "她為什麼成立社團"
+      ],
+      [
+       "in the first place",
+       "當初；起初"
+      ],
+      [
+       "so that nobody would have to",
+       "為了讓沒有人必須"
+      ]
+     ]
+    },
+    {
+     "en": "Practice became louder, funnier, and much better than before.",
+     "zh": "練習變得更熱鬧、更好笑，也比以前好得多。",
+     "breakdown": [
+      [
+       "became louder, funnier",
+       "變得更大聲、更好笑"
+      ],
+      [
+       "much better than before",
+       "比以前好得多"
+      ]
+     ]
+    },
+    {
+     "en": "Everything sold out in less than an hour, and they raised two hundred and ten dollars.",
+     "zh": "不到一個小時就全部賣光，他們籌到了兩百一十美元。",
+     "breakdown": [
+      [
+       "sold out",
+       "賣光"
+      ],
+      [
+       "in less than an hour",
+       "不到一小時內"
+      ],
+      [
+       "raised two hundred and ten dollars",
+       "籌到兩百一十美元"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Nobody said anything for a long time after Darius left. Wes looked at the floor, and Sofia turned off her camera. Finally, Esther spoke. \"You know, the leader of a group isn't always the best dancer,\" she said. \"A good leader takes care of the team. Lately you've been acting like a strict coach, Hana, not a leader.\" The words hurt, but Hana knew they were true. She had been so worried about the show that she had forgotten why she started the club in the first place: so that nobody would have to eat lunch alone.",
+     "zh": "Darius 離開後，好一陣子都沒有人說話。Wes 盯著地板，Sofia 關掉了攝影機。最後，Esther 開口了。「你知道嗎，一個團體的隊長不一定是跳得最好的人，」她說，「好的隊長會照顧整個團隊。Hana，你最近比較像一個嚴格的教練，而不是隊長。」這些話很刺耳，但 Hana 知道是真的。她太擔心表演，擔心到忘了自己當初為什麼要成立這個社團：就是為了讓沒有人必須一個人吃午餐。"
+    },
+    {
+     "en": "The next day, Hana found Darius in the gym after basketball practice. \"I'm sorry,\" she said. \"I pushed everyone too hard. I really want you in the club, and I want it to be fun again.\" Darius bounced the ball a few times without looking at her. \"Okay,\" he said at last. \"But what if we change the dance a little? Let me do a footwork part, like on the court.\" Hana's eyes lit up. It was a great idea.",
+     "zh": "隔天，Hana 等籃球隊練完球後，到體育館找 Darius。「對不起，」她說，「我把大家逼得太緊了。我真的希望你留在社團，也希望社團能再變得好玩。」Darius 沒看她，拍了幾下球。「好吧，」他終於說，「不過，如果我們把舞稍微改一下呢？讓我跳一段步法，就像在球場上那樣。」Hana 的眼睛亮了起來。這是個好主意。"
+    },
+    {
+     "en": "At the next meeting, they changed the plan together. Darius got a short footwork solo in the middle of the song. Wes, who had more energy than anyone, would open the show by running out and getting the crowd excited. Sofia would make an intro video to play on the big screen. Esther would introduce the song in both Korean and English. Practice became louder, funnier, and much better than before.",
+     "zh": "下一次社課，他們一起修改了計畫。Darius 在歌曲中段有一小段步法獨舞。比誰都有活力的 Wes，負責跑出來炒熱觀眾的氣氛，替表演開場。Sofia 要做一支開場影片，在大螢幕上播放。Esther 要用韓文和英文介紹這首歌。練習變得更熱鬧、更好笑，也比以前好得多。"
+    },
+    {
+     "en": "But there was still a money problem. Five costumes cost about forty dollars each, and they also needed a speaker for practice. One hundred and fifty dollars wasn't enough. So they held a snack sale at a home basketball game. Esther's grandmother made kimbap, Korean rice rolls wrapped in seaweed, and Hana's mom made Taiwanese tea eggs. Everything sold out in less than an hour, and they raised two hundred and ten dollars. With the money, they bought plain black jackets and painted silver stars on the back.",
+     "zh": "但錢的問題還在。五套服裝每套大約四十美元，他們還需要一台練習用的音響。一百五十美元根本不夠。於是他們在一場主場籃球賽時辦了點心販售。Esther 的奶奶做了紫菜飯捲（kimbap）——用海苔包起來的韓式飯捲，Hana 的媽媽做了台灣茶葉蛋。不到一個小時就全部賣光，他們籌到了兩百一十美元。他們用這筆錢買了素面的黑色外套，在背後畫上銀色的星星。"
+    },
+    {
+     "en": "The night before the talent show, everyone was ready. The jackets were dry, the dance was clean, and Sofia's intro video was finished. Then, at ten o'clock, Hana's phone rang. It was Sofia, and she sounded like she was about to cry. \"My laptop just died,\" she said. \"It won't turn on, and the music and the video were both on it.\"",
+     "zh": "才藝表演前一晚，大家都準備好了。外套乾了，舞跳得整齊俐落，Sofia 的開場影片也完成了。接著，十點鐘的時候，Hana 的手機響了。是 Sofia，她的聲音聽起來快哭了。「我的筆電剛剛掛了，」她說，「開不了機，而且音樂和影片都在裡面。」"
+    }
+   ],
+   "gloss": {
+    "acting": "表現得；舉止",
+    "after": "在…之後",
+    "again": "再一次",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "back": "後面",
+    "ball": "球",
+    "basketball": "籃球",
+    "became": "變成（過去式）",
+    "before": "在…之前",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "big": "大的",
+    "black": "黑色的",
+    "both": "兩個都",
+    "bought": "買（buy 的過去式）",
+    "bounced": "拍（球）（過去式）",
+    "camera": "鏡頭；相機",
+    "care": "在乎",
+    "change": "改變",
+    "changed": "改變（過去式）",
+    "clean": "（舞跳得）整齊俐落的",
+    "club": "社團",
+    "coach": "教練",
+    "cost": "花費（過去式）",
+    "costumes": "表演服裝（複數）",
+    "court": "（籃球）球場",
+    "crowd": "人群",
+    "cry": "哭",
+    "dance": "舞蹈；跳舞",
+    "dancer": "舞者",
+    "day": "天",
+    "died": "（機器）壞掉；掛掉",
+    "dollars": "美元",
+    "dry": "弄乾；乾的",
+    "each": "每一個",
+    "eat": "吃",
+    "eggs": "蛋（tea eggs 茶葉蛋）",
+    "energy": "能量；活力",
+    "english": "英文",
+    "enough": "足夠的",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "excited": "興奮的",
+    "eyes": "眼睛",
+    "few": "一些；少數",
+    "fifty": "五十",
+    "finally": "最後",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "footwork": "步法",
+    "forgotten": "忘記（forget 的過去分詞）",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funnier": "更好笑的",
+    "game": "比賽；一盤棋；遊戲",
+    "getting": "變得",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "grandmother": "奶奶；外婆",
+    "great": "很棒的",
+    "group": "團體；一群",
+    "gym": "體育館；健身房",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "home": "家",
+    "hour": "小時",
+    "hundred": "百",
+    "hurt": "使難過；刺痛",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "intro": "開場；片頭",
+    "introduce": "介紹",
+    "jackets": "外套（複數）",
+    "kimbap": "韓式紫菜飯捲",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "korean": "韓國的；韓文；韓國人",
+    "laptop": "筆電",
+    "last": "最後的",
+    "lately": "最近",
+    "leader": "領導者",
+    "left": "剩下；左邊；離開",
+    "less": "更少的",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "lit": "亮起（light up 的過去式）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looked": "看了",
+    "looking": "看",
+    "louder": "更大聲的；更熱鬧的",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "meeting": "會議",
+    "middle": "中間",
+    "mom": "媽媽",
+    "money": "錢",
+    "more": "更多",
+    "much": "很多",
+    "music": "音樂",
+    "needed": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "o'clock": "點鐘",
+    "okay": "好的",
+    "one": "一；一個",
+    "open": "打開",
+    "painted": "畫上；漆（過去式）",
+    "part": "部分；一段",
+    "phone": "手機",
+    "place": "名次；地方",
+    "plain": "素面的",
+    "plan": "計畫",
+    "play": "玩；下（棋）",
+    "practice": "練習",
+    "problem": "問題",
+    "pushed": "逼迫；推（過去式）",
+    "raised": "籌到（錢）",
+    "rang": "響（過去式）",
+    "ready": "準備好的",
+    "really": "真的",
+    "rice": "米飯",
+    "rolls": "滾動；滑行",
+    "running": "跑",
+    "said": "說（say 的過去式）",
+    "sale": "販售；拍賣",
+    "screen": "螢幕；銀幕",
+    "seaweed": "海苔；海藻",
+    "short": "短的",
+    "show": "表演給…看",
+    "silver": "銀色的",
+    "snack": "點心；零食",
+    "sold": "賣（過去式）",
+    "solo": "獨舞",
+    "song": "歌",
+    "sorry": "抱歉",
+    "sounded": "聽起來",
+    "speaker": "喇叭；音響",
+    "spoke": "說話（speak 的過去式）",
+    "stars": "星星；星等",
+    "started": "開始",
+    "still": "還是；仍然",
+    "strict": "嚴格的",
+    "taiwanese": "台灣的",
+    "takes": "拿；花（時間）",
+    "talent": "才藝；天賦",
+    "tea": "茶",
+    "team": "隊伍",
+    "ten": "十",
+    "time": "時間；次",
+    "times": "次",
+    "together": "一起",
+    "true": "真實的",
+    "turn": "輪到的機會；轉動；變成",
+    "turned": "轉；變成",
+    "two": "二",
+    "video": "影片",
+    "want": "想要",
+    "without": "沒有；不帶",
+    "words": "話；字",
+    "worried": "擔心的",
+    "wrapped": "包著（過去式）",
+    "you've": "你們已經（you have）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"strict\" mean?",
+     "options": [
+      "溫柔的",
+      "懶惰的",
+      "緊張的",
+      "嚴格的"
+     ],
+     "answer": 3,
+     "explain": "Esther 說 Hana 像 a strict coach，一直要大家重來，就是「嚴格的」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"plain\" mean in \"plain black jackets\"?",
+     "options": [
+      "昂貴的",
+      "素面的；沒有圖案的",
+      "閃亮的",
+      "有花紋的"
+     ],
+     "answer": 1,
+     "explain": "他們買素面的外套，再自己畫上銀色星星。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "bounded",
+      "announced",
+      "bounced",
+      "pounced"
+     ],
+     "answer": 2,
+     "explain": "bounced 是「拍（球）」的過去式。announced 是「宣布」，pounced 是「猛撲」，bounded 是「跳躍前進」。",
+     "speak": "bounced"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Practice became louder, funnier, and much ____ than before.",
+     "options": [
+      "good",
+      "best",
+      "better",
+      "well"
+     ],
+     "answer": 2,
+     "explain": "後面有 than，要用比較級；good 的比較級是 better。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Esther, what does a good leader do?",
+     "options": [
+      "Takes care of the team",
+      "Dances better than everyone",
+      "Makes all the rules",
+      "Films every practice"
+     ],
+     "answer": 0,
+     "explain": "A good leader takes care of the team."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Darius ask to add to the dance?",
+     "options": [
+      "A Korean song",
+      "A footwork part, like on the basketball court",
+      "A video of his sister",
+      "A part where he sings"
+     ],
+     "answer": 1,
+     "explain": "Let me do a footwork part, like on the court."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the club get more money?",
+     "options": [
+      "They asked the student council again.",
+      "They held a snack sale at a basketball game.",
+      "Mr. Fischer paid for everything.",
+      "They sold their old costumes."
+     ],
+     "answer": 1,
+     "explain": "So they held a snack sale at a home basketball game."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Everything sold out.\" What does this mean?",
+     "options": [
+      "They threw all the food out.",
+      "Nobody bought anything.",
+      "They sold food outside the gym.",
+      "All the food was sold, and nothing was left."
+     ],
+     "answer": 3,
+     "explain": "sold out = 賣光了，一點都不剩。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Sofia's phone call such bad news?",
+     "options": [
+      "The music and the intro video were lost the night before the show.",
+      "Sofia decided to quit the club.",
+      "The talent show was canceled.",
+      "Sofia's grandmother was sick."
+     ],
+     "answer": 0,
+     "explain": "筆電壞了，音樂和開場影片都在裡面，而隔天就要表演。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Hana becomes a better leader and the team solves its problems, but a new problem appears.",
+      "Hana decides to make Darius the leader.",
+      "The club cancels the snack sale.",
+      "Esther teaches everyone to make kimbap."
+     ],
+     "answer": 0,
+     "explain": "Hana 道歉、大家一起改舞、籌到錢，但表演前一晚又出事了。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Audience Choice",
+   "zhTitle": "觀眾票選",
+   "words": [
+    {
+     "en": "barely",
+     "pos": "adv.",
+     "ipa": "/ˈberli/",
+     "zh": "幾乎沒有；勉強",
+     "exEn": "I was so tired that I could barely walk.",
+     "exZh": "我累到幾乎走不動。"
+    },
+    {
+     "en": "version",
+     "pos": "n.",
+     "ipa": "/ˈvɝːʒən/",
+     "zh": "版本",
+     "exEn": "This is the new version of the game.",
+     "exZh": "這是這款遊戲的新版本。"
+    },
+    {
+     "en": "clip",
+     "pos": "n.",
+     "ipa": "/klɪp/",
+     "zh": "（影片）片段",
+     "exEn": "He shared a funny clip from the game.",
+     "exZh": "他分享了比賽中一段好笑的片段。"
+    },
+    {
+     "en": "calm",
+     "pos": "adj.",
+     "ipa": "/kɑːm/",
+     "zh": "冷靜的；平靜的",
+     "exEn": "Stay calm and read the question again.",
+     "exZh": "保持冷靜，再讀一次題目。"
+    },
+    {
+     "en": "auditorium",
+     "pos": "n.",
+     "ipa": "/ˌɔːdɪˈtɔːriəm/",
+     "zh": "禮堂",
+     "exEn": "The graduation was held in the auditorium.",
+     "exZh": "畢業典禮在禮堂舉行。"
+    },
+    {
+     "en": "backstage",
+     "pos": "adv.",
+     "ipa": "/ˌbækˈsteɪdʒ/",
+     "zh": "在後台",
+     "exEn": "The dancers waited backstage.",
+     "exZh": "舞者們在後台等待。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；低語",
+     "exEn": "She whispered the answer to me.",
+     "exZh": "她小聲把答案告訴我。"
+    },
+    {
+     "en": "circle",
+     "pos": "n.",
+     "ipa": "/ˈsɝːkəl/",
+     "zh": "圓圈",
+     "exEn": "We sat in a circle on the floor.",
+     "exZh": "我們圍成一圈坐在地板上。"
+    },
+    {
+     "en": "award",
+     "pos": "n.",
+     "ipa": "/əˈwɔːrd/",
+     "zh": "獎；獎項",
+     "exEn": "Her short film won an award.",
+     "exZh": "她的短片得了獎。"
+    },
+    {
+     "en": "include",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːd/",
+     "zh": "包括",
+     "exEn": "The price includes lunch.",
+     "exZh": "價格包含午餐。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I should have saved a copy somewhere else.",
+     "zh": "我早該把檔案另外存一份的。",
+     "breakdown": [
+      [
+       "I should have saved",
+       "我早該存的（但沒有）"
+      ],
+      [
+       "a copy",
+       "一份副本"
+      ],
+      [
+       "somewhere else",
+       "別的地方"
+      ]
+     ]
+    },
+    {
+     "en": "It was shorter than the first one, but Sofia said it was even better.",
+     "zh": "它比第一支短，但 Sofia 說甚至更好。",
+     "breakdown": [
+      [
+       "shorter than the first one",
+       "比第一支短"
+      ],
+      [
+       "even better",
+       "甚至更好"
+      ]
+     ]
+    },
+    {
+     "en": "In August, she had eaten lunch alone.",
+     "zh": "八月的時候，她還一個人吃午餐。",
+     "breakdown": [
+      [
+       "In August",
+       "八月的時候"
+      ],
+      [
+       "she had eaten lunch alone",
+       "她（當時）一個人吃午餐"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hana barely slept that night. Early the next morning, the five of them met in Mr. Fischer's lab before school. Sofia's eyes were red. \"I have nothing,\" she said. \"I should have saved a copy somewhere else.\" Then Esther took out her phone. \"Wait. Last Sunday, you sent me the final music so I could practice at home. I still have it.\" She pressed play, and the edited version of \"Neon Compass\" filled the room. Everyone cheered so loudly that the teacher next door knocked on the wall.",
+     "zh": "那天晚上 Hana 幾乎沒睡。隔天一大早，五個人在上課前到 Fischer 老師的實驗室集合。Sofia 的眼睛紅紅的。「我什麼都沒了，」她說，「我早該把檔案另外存一份的。」這時 Esther 拿出她的手機。「等一下。上星期天你把最終版的音樂傳給我，讓我在家練習。我還留著。」她按下播放鍵，剪輯過的〈Neon Compass〉立刻充滿整個教室。大家歡呼得太大聲，隔壁的老師還敲了敲牆壁。"
+    },
+    {
+     "en": "The intro video was harder. Sofia had to make it again from her old clips, so she spent lunch in the library with Mr. Fischer, who knew nothing about video editing but brought her snacks and kept her calm. By three o'clock, she had finished a new video. It was shorter than the first one, but Sofia said it was even better.",
+     "zh": "開場影片就比較麻煩了。Sofia 必須用以前拍的片段重新做一次，所以她午餐時間都待在圖書館，Fischer 老師陪著她。他對剪片一竅不通，但幫她帶了零食，也讓她保持冷靜。到了三點，她完成了一支新影片。它比第一支短，但 Sofia 說甚至更好。"
+    },
+    {
+     "en": "That evening, the auditorium was full. The Dance Cover Club was act number twelve out of fifteen. Backstage, Hana looked through the curtain and saw hundreds of faces. Her heart was beating so fast that she could almost hear it. Esther took her hand. \"Every great team needs a cheer,\" she whispered. So the five of them put their hands together in a circle and shouted, \"Cedar Ridge, let's go!\"",
+     "zh": "那天晚上，禮堂坐滿了人。舞蹈翻跳社是十五個節目中的第十二個。在後台，Hana 從布幕縫隙往外看，看到好幾百張臉。她的心跳快到她幾乎聽得到。Esther 握住她的手。「每個厲害的團隊都需要一句口號，」她小聲說。於是五個人把手疊在一起圍成一圈，大喊：「杉嶺，衝啊！」"
+    },
+    {
+     "en": "Then the lights went down. Wes ran onto the stage and shouted, \"Are you ready?\" so loudly that the crowd shouted back. Sofia's video lit up the screen, and the music began. For three minutes, the five of them moved together like one team, and Wes even turned the right way. When Darius did his footwork solo, the whole basketball team jumped to its feet. Hana looked out and saw her mom in the third row, filming with both hands.",
+     "zh": "接著燈光暗了下來。Wes 衝上舞台大喊：「準備好了嗎？」聲音大到觀眾也跟著喊回來。Sofia 的影片照亮了螢幕，音樂響起。整整三分鐘，五個人像一個團隊一樣一起舞動，Wes 甚至轉對了方向。Darius 跳他的步法獨舞時，整支籃球隊都跳起來站著歡呼。Hana 往台下看，看到媽媽坐在第三排，用雙手拿著手機錄影。"
+    },
+    {
+     "en": "They didn't win first place. A senior who played the piano did. But the Dance Cover Club won the Audience Choice Award, and after the show, eleven students asked how to join, including Connor Walsh. That night, Hana made a video call to her old friends in Taiwan. \"You started a club in America?\" one of them asked. Hana smiled and looked at the silver star on her jacket. In August, she had eaten lunch alone. Now she had a team, and their next song was already waiting.",
+     "zh": "他們沒有拿到第一名，第一名是一位彈鋼琴的十二年級生。但舞蹈翻跳社拿到了「觀眾票選獎」，而且表演結束後，有十一個學生來問怎麼加入，其中包括 Connor Walsh。那天晚上，Hana 跟台灣的老朋友視訊。「你在美國成立了一個社團？」其中一個人問。Hana 笑了，看著外套上的銀色星星。八月的時候，她還一個人吃午餐。現在她有了一個團隊，而他們的下一首歌已經在等著了。"
+    }
+   ],
+   "gloss": {
+    "act": "（表演）節目",
+    "after": "在…之後",
+    "again": "再一次",
+    "almost": "幾乎",
+    "alone": "獨自",
+    "already": "已經",
+    "america": "美國",
+    "asked": "問；請求",
+    "audience": "觀眾",
+    "auditorium": "禮堂",
+    "august": "八月",
+    "award": "獎項",
+    "back": "後面",
+    "backstage": "在後台",
+    "barely": "幾乎沒有",
+    "basketball": "籃球",
+    "beating": "跳動",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "better": "更好的；比較",
+    "both": "兩個都",
+    "brought": "帶來（bring 的過去式）",
+    "call": "叫；打電話",
+    "calm": "冷靜的",
+    "cedar": "雪松",
+    "cheer": "口號；加油歡呼",
+    "cheered": "歡呼",
+    "choice": "選擇（Audience Choice 觀眾票選）",
+    "circle": "圓圈",
+    "clips": "（影片）片段（複數）",
+    "club": "社團",
+    "compass": "羅盤；指南針",
+    "copy": "抄；複製",
+    "cover": "翻唱；摀住",
+    "crowd": "人群",
+    "curtain": "布幕；簾子",
+    "dance": "舞蹈；跳舞",
+    "door": "門",
+    "down": "向下",
+    "early": "初；早的",
+    "eaten": "吃（eat 的過去分詞）",
+    "edited": "剪輯過的",
+    "editing": "剪輯",
+    "eleven": "十一",
+    "else": "其他",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "faces": "臉；表情（複數）",
+    "fast": "快的；很快地",
+    "feet": "腳（jump to one's feet 跳起來站著）",
+    "fifteen": "十五",
+    "filled": "充滿；擠滿",
+    "filming": "拍攝；錄影",
+    "final": "最後的",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "footwork": "步法",
+    "friends": "朋友們",
+    "full": "滿的",
+    "go": "去；圍棋（Go）",
+    "great": "很棒的",
+    "hand": "手",
+    "hands": "手（複數）",
+    "harder": "更難的",
+    "have": "有",
+    "hear": "聽到",
+    "heart": "心",
+    "home": "家",
+    "hundreds": "好幾百",
+    "including": "包括",
+    "intro": "開場；片頭",
+    "jacket": "外套",
+    "join": "參加",
+    "jumped": "跳了一下",
+    "kept": "保存；持續（keep 的過去式）",
+    "knew": "知道；會（know 的過去式）",
+    "knocked": "敲（門）",
+    "lab": "實驗室",
+    "last": "最後的",
+    "library": "圖書館",
+    "lights": "燈光",
+    "like": "喜歡；像",
+    "lit": "照亮（light 的過去式）",
+    "looked": "看了",
+    "loudly": "大聲地",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "met": "碰面（meet 的過去式）",
+    "minutes": "分鐘",
+    "mom": "媽媽",
+    "morning": "早上",
+    "moved": "移動了",
+    "mr": "先生（稱呼）",
+    "music": "音樂",
+    "needs": "需要",
+    "neon": "霓虹",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "number": "號碼",
+    "o'clock": "點鐘",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "onto": "到…上面",
+    "phone": "手機",
+    "piano": "鋼琴",
+    "place": "名次；地方",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "practice": "練習",
+    "pressed": "按下（過去式）",
+    "put": "放",
+    "ran": "跑（run 的過去式）",
+    "ready": "準備好的",
+    "red": "紅色的",
+    "ridge": "山脊",
+    "right": "右邊；對的",
+    "room": "房間",
+    "row": "排",
+    "said": "說（say 的過去式）",
+    "saved": "儲存（過去式）",
+    "saw": "看到了（see 的過去式）",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "senior": "十二年級生（美國高中四年級）",
+    "sent": "傳送（send 的過去式）",
+    "shorter": "較短的",
+    "should": "應該",
+    "shouted": "大喊",
+    "show": "表演給…看",
+    "silver": "銀色的",
+    "slept": "睡了（sleep 的過去式）",
+    "smiled": "微笑",
+    "snacks": "零食",
+    "solo": "獨舞",
+    "somewhere": "某個地方",
+    "song": "歌",
+    "spent": "花（時間）",
+    "stage": "舞台",
+    "star": "星星",
+    "started": "開始",
+    "still": "還是；仍然",
+    "students": "學生們",
+    "sunday": "星期天",
+    "taiwan": "台灣",
+    "teacher": "老師",
+    "team": "隊伍",
+    "third": "第三",
+    "three": "三",
+    "through": "穿過",
+    "together": "一起",
+    "took": "拿；花（時間）；負責",
+    "turned": "轉；變成",
+    "twelve": "十二",
+    "version": "版本",
+    "video": "影片",
+    "wait": "等",
+    "waiting": "等待",
+    "wall": "牆",
+    "way": "方式（by the way 對了）",
+    "went": "去（go 的過去式）",
+    "whispered": "小聲說（過去式）",
+    "whole": "整個",
+    "win": "贏",
+    "won": "贏了（win 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"barely\" mean in \"Hana barely slept\"?",
+     "options": [
+      "很早地",
+      "開心地",
+      "幾乎沒有；勉強",
+      "很久地"
+     ],
+     "answer": 2,
+     "explain": "barely slept = 幾乎沒睡，因為她太擔心了。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"whisper\" mean?",
+     "options": [
+      "小聲說；低語",
+      "大叫",
+      "唱歌",
+      "哭泣"
+     ],
+     "answer": 0,
+     "explain": "Esther 在後台 whispered，是小聲地說。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "aquarium",
+      "auditorium",
+      "audition",
+      "laboratory"
+     ],
+     "answer": 1,
+     "explain": "auditorium 是「禮堂」。aquarium 是「水族館」，audition 是「試鏡」，laboratory 是「實驗室」。",
+     "speak": "auditorium"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"I should have ____ a copy somewhere else,\" Sofia said.",
+     "options": [
+      "save",
+      "saved",
+      "saving",
+      "saves"
+     ],
+     "answer": 1,
+     "explain": "should have 後面接過去分詞（saved），表示「早該做卻沒做」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who still had the music?",
+     "options": [
+      "Wes",
+      "Darius",
+      "Mr. Fischer",
+      "Esther"
+     ],
+     "answer": 3,
+     "explain": "Esther: Last Sunday, you sent me the final music... I still have it."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which act was the Dance Cover Club in the talent show?",
+     "options": [
+      "Number twelve",
+      "Number fifteen",
+      "Number one",
+      "Number three"
+     ],
+     "answer": 0,
+     "explain": "The Dance Cover Club was act number twelve out of fifteen."
+    },
+    {
+     "type": "reading",
+     "prompt": "What prize did the club win?",
+     "options": [
+      "The Audience Choice Award",
+      "First place",
+      "Best Video Award",
+      "No prize at all"
+     ],
+     "answer": 0,
+     "explain": "第一名是彈鋼琴的十二年級生，但他們拿到了 Audience Choice Award。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is it surprising that Connor Walsh asked to join?",
+     "options": [
+      "He is the best dancer in the school.",
+      "He is Hana's old friend from Taiwan.",
+      "At first, he thought the club was just a fan club.",
+      "He was the student council president."
+     ],
+     "answer": 2,
+     "explain": "第四課他問「這不就只是粉絲俱樂部嗎？」，現在卻想加入，表示他改變了想法。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The whole basketball team jumped to its feet.\" What did the team do?",
+     "options": [
+      "They started dancing on the stage.",
+      "They left the auditorium.",
+      "They hurt their feet.",
+      "They stood up quickly because they were excited."
+     ],
+     "answer": 3,
+     "explain": "jump to one's feet = 興奮地一下子站起來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Sofia buys a new laptop.",
+      "Hana goes back to Taiwan.",
+      "The club loses and decides to stop dancing.",
+      "The team solves its last problem, performs well, and Hana finds a place where she belongs."
+     ],
+     "answer": 3,
+     "explain": "靠團隊合作救回音樂和影片、成功演出，Hana 在新學校找到了自己的團隊。"
+    }
+   ]
+  }
+ ]
+}
