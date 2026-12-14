@@ -4,7 +4,7 @@
  "title": "Kai's Next Move",
  "titleZh": "Kai 的下一步",
  "author": "原創分級故事",
- "levelNote": "L1・國一入門・每課約 260 字、6 個生字",
+ "levelNote": "L1・國一入門・每課約 220–250 字、6 個生字",
  "passLine": 0.8,
  "accent": "#2f6fb3",
  "quizCount": 5,
@@ -197,94 +197,2581 @@
     }
    ],
    "gloss": {
-    "twelve": "十二",
-    "years": "年；歲",
-    "old": "舊的；老的",
-    "loves": "很愛",
-    "things": "事情",
-    "games": "遊戲",
-    "ipad": "iPad 平板",
-    "go": "去；圍棋（Go）",
-    "every": "每一個",
-    "sunday": "星期天",
-    "plays": "玩；下（棋）",
-    "grandpa": "爺爺",
-    "good": "好的",
-    "wins": "贏",
-    "sometimes": "有時候",
-    "new": "新的",
-    "school": "學校",
-    "looks": "看；看起來",
-    "club": "社團",
-    "only": "只有",
-    "chess": "西洋棋",
-    "okay": "好的",
-    "says": "說",
-    "tuesday": "星期二",
-    "opens": "打開",
-    "door": "門",
-    "students": "學生們",
-    "sit": "坐",
-    "small": "小的",
-    "tables": "桌子",
-    "each": "每一個",
-    "table": "桌子",
-    "has": "有",
+    "again": "再一次",
+    "beat": "打敗",
+    "believe": "相信",
     "black": "黑色的",
-    "white": "白色的",
     "board": "棋盤",
-    "tall": "高的",
+    "calls": "取名為；叫",
+    "camera": "鏡頭；相機",
+    "cannot": "不能",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "club": "社團",
+    "dad": "爸爸",
+    "day": "天",
+    "door": "門",
+    "down": "向下",
+    "each": "每一個",
+    "every": "每一個",
+    "everyone": "每個人",
+    "excited": "興奮的",
+    "fast": "快的；很快地",
+    "feel": "覺得",
+    "feels": "覺得",
+    "first": "第一",
+    "five": "五",
+    "game": "遊戲；一盤棋",
+    "games": "遊戲",
     "girl": "女孩",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "has": "有",
     "hi": "嗨",
     "i'm": "我是（I am）",
-    "want": "想要",
-    "play": "玩；下（棋）",
-    "sits": "坐",
-    "sure": "當然好",
+    "ipad": "iPad 平板",
     "know": "認識；知道",
-    "rules": "規則",
-    "makes": "做",
-    "first": "第一",
-    "move": "移動",
-    "fast": "快的；很快地",
-    "thinks": "想",
-    "moves": "移動",
-    "again": "再一次",
-    "queen": "皇后（西洋棋的棋子）",
-    "checkmate": "將死（西洋棋獲勝）",
-    "cannot": "不能",
-    "believe": "相信",
-    "game": "遊戲；一盤棋",
-    "five": "五",
-    "beat": "打敗",
-    "smiles": "微笑",
-    "everyone": "每個人",
-    "loses": "輸",
-    "time": "時間；次",
-    "night": "晚上",
-    "feel": "覺得",
-    "sad": "難過的",
-    "feels": "覺得",
-    "excited": "興奮的",
-    "wants": "想要",
-    "takes": "拿",
-    "short": "短的",
-    "video": "影片",
-    "camera": "鏡頭；相機",
-    "today": "今天",
-    "lost": "輸了（lose 的過去式）",
-    "tomorrow": "明天",
-    "will": "將會",
+    "looks": "看；看起來",
     "lose": "輸",
-    "twenty": "二十",
-    "day": "天",
-    "win": "贏",
-    "calls": "取名為；叫",
-    "people": "人們",
-    "watch": "看",
+    "loses": "輸",
+    "lost": "輸了（lose 的過去式）",
+    "loves": "很愛",
+    "makes": "做",
     "mom": "媽媽",
+    "move": "移動",
+    "moves": "移動",
+    "new": "新的",
+    "night": "晚上",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "opens": "打開",
+    "people": "人們",
+    "play": "玩；下（棋）",
+    "plays": "玩；下（棋）",
+    "queen": "皇后（西洋棋的棋子）",
+    "rules": "規則",
+    "sad": "難過的",
+    "says": "說",
+    "school": "學校",
+    "short": "短的",
+    "sit": "坐",
+    "sits": "坐",
+    "small": "小的",
+    "smiles": "微笑",
+    "sometimes": "有時候",
+    "start": "開始",
+    "students": "學生們",
+    "sunday": "星期天",
+    "sure": "當然好",
+    "table": "桌子",
+    "tables": "桌子",
+    "takes": "拿",
+    "tall": "高的",
+    "ten": "十",
+    "things": "事情",
+    "thinks": "想",
+    "three": "三",
+    "time": "時間；次",
+    "today": "今天",
+    "tomorrow": "明天",
+    "tuesday": "星期二",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "want": "想要",
+    "wants": "想要",
+    "watch": "看",
+    "white": "白色的",
+    "will": "將會",
+    "win": "贏",
+    "wins": "贏",
+    "years": "年；歲"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Grandpa's Advice",
+   "zhTitle": "爺爺的建議",
+   "words": [
+    {
+     "en": "think",
+     "pos": "v.",
+     "ipa": "/θɪŋk/",
+     "zh": "想；思考",
+     "exEn": "Think before you answer.",
+     "exZh": "回答前先想一想。"
+    },
+    {
+     "en": "slow",
+     "pos": "adj.",
+     "ipa": "/sloʊ/",
+     "zh": "慢的",
+     "exEn": "The bus is very slow today.",
+     "exZh": "今天公車好慢。"
+    },
+    {
+     "en": "whole",
+     "pos": "adj.",
+     "ipa": "/hoʊl/",
+     "zh": "整個的；全部的",
+     "exEn": "I ate the whole cake!",
+     "exZh": "我把整個蛋糕吃掉了！"
+    },
+    {
+     "en": "plan",
+     "pos": "n./v.",
+     "ipa": "/plæn/",
+     "zh": "計畫",
+     "exEn": "What is your plan for Sunday?",
+     "exZh": "你星期天有什麼計畫？"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "I made a mistake on my test.",
+     "exZh": "我考試寫錯了一題。"
+    },
+    {
+     "en": "learn",
+     "pos": "v.",
+     "ipa": "/lɝːn/",
+     "zh": "學習",
+     "exEn": "I want to learn Korean.",
+     "exZh": "我想學韓文。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You must think before you move.",
+     "zh": "你下棋前一定要先想。"
+    },
+    {
+     "en": "Look at the whole board.",
+     "zh": "看整個棋盤。"
+    },
+    {
+     "en": "Every mistake is a teacher.",
+     "zh": "每個錯誤都是老師。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Sunday, Kai visits his grandpa. Grandpa lives in a small apartment near the park. He has a big Go board on his table. The black and white stones sit in two wooden bowls. \"So, how is your new school?\" Grandpa asks. Kai tells him about the chess club and about Zoe. \"I lost in five moves,\" he says.",
+     "zh": "星期天，Kai 去看爺爺。爺爺住在公園旁邊的一間小公寓。他桌上有一個大大的圍棋棋盤，黑子和白子放在兩個木頭碗裡。「怎麼樣，新學校好嗎？」爺爺問。Kai 跟他說了西洋棋社和 Zoe 的事。「我五步就輸了，」他說。"
+    },
+    {
+     "en": "Grandpa laughs. \"Go and chess are different games,\" he says. \"But they are the same in one way. You must think before you move. You play too fast, Kai. In Go, you play fast too.\" Kai knows it is true. He always wants to move fast. Waiting is boring.",
+     "zh": "爺爺笑了。「圍棋和西洋棋是不一樣的遊戲，」他說，「但有一點是一樣的：你下棋前一定要先想。Kai，你下得太快了。你下圍棋也下得很快。」Kai 知道這是真的。他總是想快快下，等待很無聊。"
+    },
+    {
+     "en": "They start a game of Go. This time, Kai plays slow. Before every move, he stops and thinks. \"Don't look at one corner,\" Grandpa says. \"Look at the whole board. Make a plan.\" Kai makes a plan. It is not a great plan, but it is a plan. He still loses, but the game is long and close.",
+     "zh": "他們開始下一盤圍棋。這一次，Kai 下得很慢。每下一步之前，他都停下來想。「不要只看一個角，」爺爺說，「看整個棋盤，想一個計畫。」Kai 想了一個計畫。不是很厲害的計畫，但總算是個計畫。他還是輸了，但這盤棋下得很久，也輸得很接近。"
+    },
+    {
+     "en": "After the game, Grandpa points at the board. \"Here, you made a mistake. And here. That's okay. Every mistake is a teacher. Learn from it.\" At home, Kai makes his second video. He calls it \"Day 6: Slow Is Not Bad.\" This time, five people watch it. He sends it to Zoe too. She writes back, \"See you on Tuesday!\"",
+     "zh": "下完棋，爺爺指著棋盤。「這裡你下錯了，還有這裡。沒關係，每個錯誤都是老師，從錯誤裡學習。」回到家，Kai 錄了他的第二支影片，取名叫「第 6 天：慢不是壞事」。這一次有五個人看。他也傳給 Zoe，她回：「星期二見！」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「whole」是什麼意思？",
+     "options": [
+      "整個的；全部的",
+      "一半的",
+      "很小的",
+      "新的"
+     ],
+     "answer": 0,
+     "explain": "whole 是整個的。Look at the whole board. 看整個棋盤。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「mistake」是什麼意思？",
+     "options": [
+      "錯誤",
+      "計畫",
+      "棋子",
+      "老師"
+     ],
+     "answer": 0,
+     "explain": "mistake 是錯誤，make a mistake 就是犯錯。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "slow",
+      "snow",
+      "show",
+      "low"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 slow（慢的）。",
+     "speak": "slow"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I made a ______ on my test. I wrote 3 + 3 = 7.",
+     "options": [
+      "mistake",
+      "plan",
+      "board",
+      "club"
+     ],
+     "answer": 0,
+     "explain": "3 + 3 = 7 寫錯了，是 mistake（錯誤）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "爺爺住在哪裡？",
+     "options": [
+      "公園旁邊的小公寓",
+      "學校裡面",
+      "Kai 家隔壁",
+      "很遠的鄉下"
+     ],
+     "answer": 0,
+     "explain": "文章說：Grandpa lives in a small apartment near the park."
+    },
+    {
+     "type": "reading",
+     "prompt": "爺爺說 Kai 下棋有什麼問題？",
+     "options": [
+      "下得太快",
+      "下得太慢",
+      "不懂規則",
+      "常常遲到"
+     ],
+     "answer": 0,
+     "explain": "爺爺說：You play too fast, Kai."
+    },
+    {
+     "type": "reading",
+     "prompt": "第二支影片叫什麼名字？",
+     "options": [
+      "Day 6: Slow Is Not Bad",
+      "Day 1",
+      "I Lost Again",
+      "Go Is Fun"
+     ],
+     "answer": 0,
+     "explain": "文章說：He calls it \"Day 6: Slow Is Not Bad.\""
+    },
+    {
+     "type": "infer",
+     "prompt": "爺爺說「Every mistake is a teacher.」意思是？",
+     "options": [
+      "犯錯可以讓你學到東西",
+      "老師常常犯錯",
+      "不可以犯錯",
+      "要去找老師幫忙"
+     ],
+     "answer": 0,
+     "explain": "爺爺接著說 Learn from it.，要從錯誤裡學習。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "always": "總是；永遠",
+    "apartment": "公寓",
+    "asks": "問",
+    "back": "後面",
+    "bad": "壞的；不好的",
+    "before": "在…之前",
+    "big": "大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "boring": "無聊的",
+    "bowls": "碗",
+    "calls": "取名為；叫",
+    "chess": "西洋棋",
+    "close": "近的；接近的",
+    "club": "社團",
+    "corner": "角落",
+    "day": "天",
+    "different": "不一樣的",
+    "don't": "不（do not）",
+    "every": "每一個",
+    "fast": "快的；很快地",
+    "five": "五",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "go": "去；圍棋（Go）",
+    "grandpa": "爺爺",
+    "great": "很棒的",
+    "here": "這裡",
+    "home": "家",
+    "knows": "知道",
+    "laughs": "笑",
+    "learn": "學習",
+    "lives": "住",
+    "long": "長的；很久",
+    "look": "看起來",
+    "loses": "輸",
+    "lost": "輸了（lose 的過去式）",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "makes": "做",
+    "mistake": "錯誤",
+    "move": "移動",
+    "moves": "移動",
+    "near": "近的",
+    "new": "新的",
+    "okay": "好的",
+    "one": "一；一個",
+    "people": "人們",
+    "plan": "計畫",
+    "play": "玩；下（棋）",
+    "plays": "玩；下（棋）",
+    "points": "分數；指向",
+    "same": "一樣的",
+    "says": "說",
+    "school": "學校",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sends": "傳送",
+    "sit": "坐",
+    "slow": "慢的",
+    "small": "小的",
+    "start": "開始",
+    "still": "還是；仍然",
+    "stones": "棋子（複數）",
+    "stops": "停止",
+    "sunday": "星期天",
+    "table": "桌子",
+    "teacher": "老師",
+    "tells": "說",
+    "that's": "那是（that is）",
+    "think": "想；思考",
+    "thinks": "想",
+    "time": "時間；次",
+    "true": "真實的",
+    "tuesday": "星期二",
+    "two": "二",
+    "video": "影片",
+    "visits": "拜訪",
+    "waiting": "等待",
+    "wants": "想要",
+    "watch": "看",
+    "way": "方式（by the way 對了）",
+    "white": "白色的",
+    "whole": "整個",
+    "wooden": "木頭做的",
+    "writes": "寫"
+   }
+  },
+  {
+   "n": 3,
+   "title": "Protect Your King",
+   "zhTitle": "保護你的國王",
+   "words": [
+    {
+     "en": "king",
+     "pos": "n.",
+     "ipa": "/kɪŋ/",
+     "zh": "國王（西洋棋的棋子）",
+     "exEn": "The king is the most important piece.",
+     "exZh": "國王是最重要的棋子。"
+    },
+    {
+     "en": "piece",
+     "pos": "n.",
+     "ipa": "/piːs/",
+     "zh": "棋子；一塊",
+     "exEn": "I lost a piece of my puzzle.",
+     "exZh": "我的拼圖少了一塊。"
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "ipa": "/prəˈtɛkt/",
+     "zh": "保護",
+     "exEn": "A helmet can protect your head.",
+     "exZh": "安全帽可以保護你的頭。"
+    },
+    {
+     "en": "careful",
+     "pos": "adj.",
+     "ipa": "/ˈkɛrfəl/",
+     "zh": "小心的",
+     "exEn": "Be careful! The floor is wet.",
+     "exZh": "小心！地板是濕的。"
+    },
+    {
+     "en": "teach",
+     "pos": "v.",
+     "ipa": "/tiːtʃ/",
+     "zh": "教",
+     "exEn": "My mom teaches English.",
+     "exZh": "我媽媽教英文。",
+     "forms": "teach – taught – taught"
+    },
+    {
+     "en": "again",
+     "pos": "adv.",
+     "ipa": "/əˈɡɛn/",
+     "zh": "再一次",
+     "exEn": "Can you say that again?",
+     "exZh": "你可以再說一次嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Your king is all alone.",
+     "zh": "你的國王孤零零的。"
+    },
+    {
+     "en": "You must protect your king.",
+     "zh": "你必須保護你的國王。"
+    },
+    {
+     "en": "Twelve is better than five.",
+     "zh": "十二步比五步好。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Tuesday, Kai goes back to the chess club. Zoe is there again. \"Ready to lose?\" she asks with a smile. \"Ready to lose slowly,\" Kai says. They set up the pieces. Each player has sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns.",
+     "zh": "星期二，Kai 又去了西洋棋社。Zoe 也在。「準備好要輸了嗎？」她笑著問。「準備好要慢慢輸了，」Kai 說。他們把棋子擺好。每個人有十六顆棋子：一個國王、一個皇后、兩個城堡、兩個主教、兩個騎士和八個小兵。"
+    },
+    {
+     "en": "Kai thinks before every move, like Grandpa says. The game is longer this time. Zoe moves fast, but Kai does not hurry. He watches her pieces too, not only his own. But after twelve moves, Zoe's knight jumps in. \"Checkmate,\" she says again. Kai looks at the board. \"How did you do that?\"",
+     "zh": "Kai 照爺爺說的，每一步都先想再下。這次下得比較久。Zoe 下得很快，但 Kai 不慌不忙，他不只看自己的棋子，也注意她的棋子。但十二步之後，Zoe 的騎士跳了進來。「將死，」她又說了一次。Kai 看著棋盤：「你怎麼做到的？」"
+    },
+    {
+     "en": "Zoe points at his king. \"Look. Your king is all alone. You moved all your other pieces away. You must protect your king. Keep some pieces near him.\" Kai nods. \"Can you teach me?\" he asks. \"Sure,\" Zoe says. \"But be careful. I'm a hard teacher.\"",
+     "zh": "Zoe 指著他的國王。「你看，你的國王孤零零的。你把其他棋子全都移走了。你必須保護你的國王，留幾顆棋子在他旁邊。」Kai 點點頭：「你可以教我嗎？」「當然，」Zoe 說，「不過要小心，我是很嚴格的老師喔。」"
+    },
+    {
+     "en": "For thirty minutes, Zoe teaches him. She shows him three easy ways to protect the king. Kai writes them in a notebook. That night, he makes a video: \"Day 8: Protect Your King.\" He shows the three ways on his own board. Now twenty people watch. \"Twelve is better than five,\" he says to the camera. \"See you next time.\"",
+     "zh": "Zoe 教了他三十分鐘，給他看三個保護國王的簡單方法。Kai 把它們寫在筆記本裡。那天晚上，他錄了一支影片：「第 8 天：保護你的國王」。他在自己的棋盤上示範這三個方法。這次有二十個人看。「十二步比五步好，」他對著鏡頭說，「下次見。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「protect」是什麼意思？",
+     "options": [
+      "保護",
+      "攻擊",
+      "丟掉",
+      "數數"
+     ],
+     "answer": 0,
+     "explain": "protect 是保護。You must protect your king."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「careful」是什麼意思？",
+     "options": [
+      "小心的",
+      "快樂的",
+      "生氣的",
+      "很快的"
+     ],
+     "answer": 0,
+     "explain": "careful 是小心的。Be careful! 小心！"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "king",
+      "kick",
+      "kind",
+      "keep"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 king（國王）。",
+     "speak": "king"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Can you ______ me how to play Go?",
+     "options": [
+      "teach",
+      "protect",
+      "lose",
+      "move"
+     ],
+     "answer": 0,
+     "explain": "「教我」怎麼下圍棋，是 teach。"
+    },
+    {
+     "type": "reading",
+     "prompt": "西洋棋每個人有幾顆棋子？",
+     "options": [
+      "十六顆",
+      "八顆",
+      "十二顆",
+      "三十二顆"
+     ],
+     "answer": 0,
+     "explain": "文章說：Each player has sixteen pieces."
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 這次為什麼輸了？",
+     "options": [
+      "他的國王旁邊沒有棋子保護",
+      "他下得太快",
+      "他忘了規則",
+      "他的皇后被吃掉"
+     ],
+     "answer": 0,
+     "explain": "Zoe 說：Your king is all alone."
+    },
+    {
+     "type": "reading",
+     "prompt": "「Day 8」這支影片有幾個人看？",
+     "options": [
+      "二十個",
+      "五個",
+      "三個",
+      "十二個"
+     ],
+     "answer": 0,
+     "explain": "文章說：Now twenty people watch."
+    },
+    {
+     "type": "infer",
+     "prompt": "Zoe 說「I'm a hard teacher.」是什麼意思？",
+     "options": [
+      "她教得很嚴格",
+      "她教的東西很簡單",
+      "她不想教",
+      "她不是老師"
+     ],
+     "answer": 0,
+     "explain": "hard 在這裡是「嚴格的」，她開玩笑說自己會很嚴格。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "alone": "獨自",
+    "asks": "問",
+    "away": "離開；遠離",
+    "back": "後面",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "bishops": "主教（西洋棋的棋子）",
+    "board": "棋盤",
+    "camera": "鏡頭；相機",
+    "careful": "小心的",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "club": "社團",
+    "day": "天",
+    "each": "每一個",
+    "easy": "簡單的",
+    "eight": "八",
+    "every": "每一個",
+    "fast": "快的；很快地",
+    "five": "五",
+    "game": "比賽；一盤棋；遊戲",
+    "goes": "去；通往",
+    "grandpa": "爺爺",
+    "hard": "困難的；用力地",
+    "hurry": "趕快；匆忙",
+    "i'm": "我是（I am）",
+    "jumps": "跳",
+    "keep": "一直（keep + V-ing）；保留",
+    "king": "國王（西洋棋的棋子）",
+    "knight": "騎士（西洋棋的棋子）",
+    "knights": "騎士（複數）",
+    "like": "喜歡；像",
+    "longer": "更久的",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lose": "輸",
+    "makes": "做",
+    "minutes": "分鐘",
+    "move": "移動",
+    "moved": "移動了",
+    "moves": "移動",
+    "near": "近的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nods": "點頭",
+    "notebook": "筆記本",
+    "now": "現在",
+    "one": "一；一個",
+    "other": "其他的",
+    "own": "自己的",
+    "pawns": "小兵（複數）",
+    "people": "人們",
+    "pieces": "一塊塊",
+    "player": "選手；下棋的人",
+    "points": "分數；指向",
+    "protect": "保護",
+    "queen": "女王；（西洋棋的）皇后",
+    "ready": "準備好的",
+    "rooks": "城堡（複數）",
+    "says": "說",
+    "see": "看見",
+    "set": "擺好（set up 擺好）",
+    "shows": "顯示；畫出",
+    "sixteen": "十六",
+    "slowly": "慢慢地",
+    "smile": "微笑",
+    "some": "一些",
+    "sure": "當然好",
+    "teach": "教",
+    "teacher": "老師",
+    "teaches": "教",
+    "thinks": "想",
+    "thirty": "三十",
+    "three": "三",
+    "time": "時間；次",
+    "tuesday": "星期二",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "watch": "看",
+    "watches": "看；注意",
+    "ways": "方法（複數）",
+    "writes": "寫"
+   }
+  },
+  {
+   "n": 4,
+   "title": "Chess on the iPad",
+   "zhTitle": "平板上的西洋棋",
+   "words": [
+    {
+     "en": "app",
+     "pos": "n.",
+     "ipa": "/æp/",
+     "zh": "應用程式；App",
+     "exEn": "This app helps me learn words.",
+     "exZh": "這個 App 幫我背單字。"
+    },
+    {
+     "en": "level",
+     "pos": "n.",
+     "ipa": "/ˈlɛvəl/",
+     "zh": "關卡；等級",
+     "exEn": "I am on level five now.",
+     "exZh": "我現在在第五關。"
+    },
+    {
+     "en": "practice",
+     "pos": "n./v.",
+     "ipa": "/ˈpræktɪs/",
+     "zh": "練習",
+     "exEn": "I practice the piano every day.",
+     "exZh": "我每天練鋼琴。"
+    },
+    {
+     "en": "screen",
+     "pos": "n.",
+     "ipa": "/skriːn/",
+     "zh": "螢幕",
+     "exEn": "Don't sit too close to the screen.",
+     "exZh": "不要坐得離螢幕太近。"
+    },
+    {
+     "en": "hour",
+     "pos": "n.",
+     "ipa": "/aʊr/",
+     "zh": "小時",
+     "exEn": "I sleep eight hours a night.",
+     "exZh": "我每晚睡八小時。"
+    },
+    {
+     "en": "stop",
+     "pos": "v.",
+     "ipa": "/stɑːp/",
+     "zh": "停止",
+     "exEn": "Stop! The light is red.",
+     "exZh": "停！紅燈了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "There are twenty levels.",
+     "zh": "一共有二十關。"
+    },
+    {
+     "en": "You can play one hour a day.",
+     "zh": "你一天可以玩一個小時。"
+    },
+    {
+     "en": "A computer is not a person.",
+     "zh": "電腦不是人。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Kai's friend Sam loves games too. Sam plays a building game on his iPad every day. One day at lunch, Sam shows Kai a new app. \"It's a chess app,\" Sam says. \"You can play against the computer. There are twenty levels.\" Kai's eyes get big. \"Twenty levels? I want it!\"",
+     "zh": "Kai 的朋友 Sam 也很愛玩遊戲，他每天都在 iPad 上玩一個蓋房子的遊戲。有一天午餐時，Sam 給 Kai 看一個新的 App。「這是西洋棋 App，」Sam 說，「你可以跟電腦下，一共有二十關。」Kai 眼睛都亮了。「二十關？我要！」"
+    },
+    {
+     "en": "That night, Kai downloads the app. Level one is easy. Level two is easy too. Level three is not easy. The computer moves very fast, and it never makes a mistake. Kai loses again and again. But he does not stop. He wants to beat level ten before Friday.",
+     "zh": "那天晚上，Kai 下載了這個 App。第一關很簡單，第二關也很簡單，第三關就不簡單了。電腦下得超快，而且從來不會出錯。Kai 一輸再輸，但他沒有停下來。他想在星期五之前打贏第十關。"
+    },
+    {
+     "en": "At nine o'clock, Mom comes into his room. Kai's face is very close to the screen. \"Kai, how long are you playing?\" she asks. \"Um... three hours?\" Mom sits down. \"Your eyes need a rest. You can play one hour a day. Then you stop. Okay?\" Kai is not happy, but he says okay.",
+     "zh": "九點的時候，媽媽走進他的房間。Kai 的臉離螢幕好近。「Kai，你玩多久了？」她問。「嗯……三個小時？」媽媽坐下來：「你的眼睛需要休息。你一天可以玩一個小時，時間到就停，好嗎？」Kai 不太開心，但還是說好。"
+    },
+    {
+     "en": "The next week, Kai plays one hour every night. He gets to level seven. On Tuesday, he plays Zoe at the club. He loses, but it takes twenty moves! \"You're getting better,\" Zoe says. \"Practice,\" Kai says. \"One hour a day.\" In his video \"Day 15,\" he says, \"Practice is good. But a computer is not a person. I like real people better.\"",
+     "zh": "接下來那一週，Kai 每天晚上玩一個小時，打到了第七關。星期二，他在社團跟 Zoe 下棋。他還是輸了，但撐了二十步！「你越來越厲害了，」Zoe 說。「練習，」Kai 說，「一天一小時。」在「第 15 天」的影片裡，他說：「練習很好，但電腦不是人。我比較喜歡跟真人下。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「level」是什麼意思？",
+     "options": [
+      "關卡；等級",
+      "螢幕",
+      "小時",
+      "遊戲"
+     ],
+     "answer": 0,
+     "explain": "level 是關卡。There are twenty levels. 一共有二十關。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「practice」是什麼意思？",
+     "options": [
+      "練習",
+      "休息",
+      "下載",
+      "停止"
+     ],
+     "answer": 0,
+     "explain": "practice 是練習。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "screen",
+      "scream",
+      "green",
+      "clean"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 screen（螢幕）。",
+     "speak": "screen"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I play this ______ on my phone every day.",
+     "options": [
+      "app",
+      "hour",
+      "level",
+      "screen"
+     ],
+     "answer": 0,
+     "explain": "在手機上玩的是 app（應用程式）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Sam 給 Kai 看的 App 有幾關？",
+     "options": [
+      "二十關",
+      "十關",
+      "三關",
+      "七關"
+     ],
+     "answer": 0,
+     "explain": "Sam 說：There are twenty levels."
+    },
+    {
+     "type": "reading",
+     "prompt": "媽媽進房間時，Kai 已經玩了多久？",
+     "options": [
+      "大約三個小時",
+      "一個小時",
+      "十分鐘",
+      "一整天"
+     ],
+     "answer": 0,
+     "explain": "Kai 說：Um... three hours?"
+    },
+    {
+     "type": "reading",
+     "prompt": "這一週跟 Zoe 下棋，Kai 撐了幾步？",
+     "options": [
+      "二十步",
+      "五步",
+      "十二步",
+      "七步"
+     ],
+     "answer": 0,
+     "explain": "文章說：He loses, but it takes twenty moves!"
+    },
+    {
+     "type": "infer",
+     "prompt": "媽媽為什麼要 Kai 一天只玩一小時？",
+     "options": [
+      "她擔心 Kai 的眼睛",
+      "她不喜歡西洋棋",
+      "她想自己玩 iPad",
+      "Kai 的功課沒寫完"
+     ],
+     "answer": 0,
+     "explain": "媽媽說：Your eyes need a rest."
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "against": "對抗；跟…對戰",
+    "app": "應用程式；App",
+    "asks": "問",
+    "beat": "打敗",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "big": "大的",
+    "building": "建造；蓋房子的",
+    "chess": "西洋棋",
+    "close": "近的；接近的",
+    "club": "社團",
+    "comes": "來",
+    "computer": "電腦",
+    "day": "天",
+    "down": "向下",
+    "downloads": "下載",
+    "easy": "簡單的",
+    "every": "每一個",
+    "eyes": "眼睛",
+    "face": "臉",
+    "fast": "快的；很快地",
+    "friday": "星期五",
+    "friend": "朋友",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "get": "得到",
+    "gets": "得到",
+    "getting": "變得",
+    "good": "好的",
+    "happy": "開心的",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "ipad": "iPad 平板",
+    "it's": "它是（it is）",
+    "level": "關卡；等級",
+    "levels": "關卡（複數）",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "loses": "輸",
+    "loves": "很愛",
+    "lunch": "午餐",
+    "makes": "做",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "moves": "移動",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "o'clock": "點鐘",
+    "okay": "好的",
+    "one": "一；一個",
+    "people": "人們",
+    "person": "人",
+    "play": "玩；下（棋）",
+    "playing": "玩；下（棋）",
+    "plays": "玩；下（棋）",
+    "practice": "練習",
+    "real": "真的",
+    "rest": "休息",
+    "room": "房間",
+    "says": "說",
+    "screen": "螢幕；銀幕",
+    "seven": "七",
+    "shows": "顯示；畫出",
+    "sits": "坐",
+    "stop": "停止；阻止",
+    "takes": "拿；花（時間）",
+    "ten": "十",
+    "three": "三",
+    "tuesday": "星期二",
+    "twenty": "二十",
+    "two": "二",
+    "um": "嗯",
+    "video": "影片",
+    "want": "想要",
+    "wants": "想要",
+    "week": "星期",
+    "you're": "你是（you are）"
+   }
+  },
+  {
+   "n": 5,
+   "title": "A Bad Comment",
+   "zhTitle": "一則難聽的留言",
+   "words": [
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑːmɛnt/",
+     "zh": "留言；評論",
+     "exEn": "She left a nice comment on my photo.",
+     "exZh": "她在我的照片下留了好話。"
+    },
+    {
+     "en": "boring",
+     "pos": "adj.",
+     "ipa": "/ˈbɔːrɪŋ/",
+     "zh": "無聊的",
+     "exEn": "This TV show is boring.",
+     "exZh": "這個電視節目好無聊。"
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "ipa": "/ʃɛr/",
+     "zh": "分享",
+     "exEn": "Can I share this video with my friends?",
+     "exZh": "我可以把這支影片分享給朋友嗎？"
+    },
+    {
+     "en": "idea",
+     "pos": "n.",
+     "ipa": "/aɪˈdiːə/",
+     "zh": "主意；想法",
+     "exEn": "I have a good idea!",
+     "exZh": "我有個好主意！"
+    },
+    {
+     "en": "change",
+     "pos": "v./n.",
+     "ipa": "/tʃeɪndʒ/",
+     "zh": "改變",
+     "exEn": "You can change your password here.",
+     "exZh": "你可以在這裡改密碼。"
+    },
+    {
+     "en": "funny",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/",
+     "zh": "好笑的",
+     "exEn": "My dad tells funny stories.",
+     "exZh": "我爸爸會講好笑的故事。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "This video is so boring.",
+     "zh": "這支影片好無聊。"
+    },
+    {
+     "en": "Is the comment right?",
+     "zh": "這則留言說得對嗎？"
+    },
+    {
+     "en": "Change. Make it better.",
+     "zh": "要改變，把它做得更好。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Kai now has thirty videos. About fifty people watch each one. Most comments are nice: \"Good tip!\" \"Thanks, Kai!\" But one morning, he reads a new comment: \"This video is so boring. Why does a kid talk about chess for ten minutes?\" Kai reads it again and again. He feels bad all day.",
+     "zh": "Kai 現在有三十支影片了，每支大約有五十個人看。大部分留言都很友善：「好技巧！」「謝啦，Kai！」但有一天早上，他看到一則新留言：「這支影片好無聊。為什麼一個小孩要講西洋棋講十分鐘？」Kai 一看再看，整天心情都很差。"
+    },
+    {
+     "en": "At dinner, he is very quiet. \"What's wrong?\" Dad asks. Kai shows him the comment. Dad reads it. \"That's not nice,\" he says. \"But is the comment right? Is ten minutes too long?\" Kai thinks. \"Maybe,\" he says. \"I talk a lot. And I don't show the board very much.\"",
+     "zh": "晚餐時他很安靜。「怎麼了？」爸爸問。Kai 給他看那則留言。爸爸看完說：「這樣講很不友善。但這則留言說得對嗎？十分鐘會太長嗎？」Kai 想了想：「也許吧。我講太多話了，而且很少給大家看棋盤。」"
+    },
+    {
+     "en": "\"So don't stop,\" Dad says. \"Change. Make it better.\" After dinner, Kai has an idea. He makes a new video. It is only three minutes long. He shows the board from the top. He uses a funny voice for the king: \"Help me! Help me! I'm all alone!\" Then he shares one tip. That's all.",
+     "zh": "「所以不要停下來，」爸爸說，「要改變，把它做得更好。」吃完飯，Kai 有了一個主意。他錄了一支新影片，只有三分鐘長。他從上面拍棋盤，還幫國王配了一個好笑的聲音：「救我！救我！我好孤單！」然後他分享一個技巧，就這樣。"
+    },
+    {
+     "en": "The next day, the new video has two hundred views. People write, \"Ha ha, the king's voice!\" and \"Short and good!\" Kai smiles. He still thinks about the bad comment sometimes. But now he knows something: a bad comment can be a good teacher too, just like a mistake. He calls the video \"Day 30: The King Says Help.\"",
+     "zh": "隔天，新影片有兩百次觀看。大家留言：「哈哈，國王的聲音！」還有「短短的，很讚！」Kai 笑了。他有時候還是會想起那則難聽的留言，但現在他明白一件事：難聽的留言也可以是好老師，就像錯誤一樣。他把這支影片取名叫「第 30 天：國王喊救命」。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「boring」是什麼意思？",
+     "options": [
+      "無聊的",
+      "好笑的",
+      "可怕的",
+      "很長的"
+     ],
+     "answer": 0,
+     "explain": "boring 是無聊的。This video is so boring."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「share」是什麼意思？",
+     "options": [
+      "分享",
+      "改變",
+      "留言",
+      "觀看"
+     ],
+     "answer": 0,
+     "explain": "share 是分享。He shares one tip. 他分享一個技巧。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "idea",
+      "ideal",
+      "India",
+      "eye"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 idea（主意）。",
+     "speak": "idea"
+    },
+    {
+     "type": "cloze",
+     "prompt": "This movie is very ______. Everyone is laughing.",
+     "options": [
+      "funny",
+      "boring",
+      "slow",
+      "quiet"
+     ],
+     "answer": 0,
+     "explain": "大家都在笑，所以是 funny（好笑的）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "那則留言嫌 Kai 的影片什麼？",
+     "options": [
+      "講西洋棋講十分鐘太無聊",
+      "棋下得太爛",
+      "聲音太小",
+      "畫面太暗"
+     ],
+     "answer": 0,
+     "explain": "留言說：Why does a kid talk about chess for ten minutes?"
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 的新影片有多長？",
+     "options": [
+      "三分鐘",
+      "十分鐘",
+      "三十分鐘",
+      "一個小時"
+     ],
+     "answer": 0,
+     "explain": "文章說：It is only three minutes long."
+    },
+    {
+     "type": "reading",
+     "prompt": "大家最喜歡新影片的哪一點？",
+     "options": [
+      "國王好笑的聲音",
+      "Kai 的新衣服",
+      "很長的說明",
+      "背景音樂"
+     ],
+     "answer": 0,
+     "explain": "大家留言：Ha ha, the king's voice!"
+    },
+    {
+     "type": "infer",
+     "prompt": "爸爸說「Don't stop. Change.」是想告訴 Kai 什麼？",
+     "options": [
+      "不要放棄，把影片改得更好",
+      "不要再拍影片了",
+      "去換一台 iPad",
+      "不要理留言，什麼都不用改"
+     ],
+     "answer": 0,
+     "explain": "爸爸接著說 Make it better.，要他繼續拍、把影片變得更好。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "alone": "獨自",
+    "asks": "問",
+    "bad": "壞的；不好的",
+    "better": "更好的；比較",
+    "board": "棋盤",
+    "boring": "無聊的",
+    "calls": "取名為；叫",
+    "change": "改變",
+    "chess": "西洋棋",
+    "comment": "評論；評語",
+    "comments": "留言（複數）",
     "dad": "爸爸",
-    "start": "開始"
+    "day": "天",
+    "dinner": "晚餐",
+    "don't": "不（do not）",
+    "each": "每一個",
+    "feels": "覺得",
+    "fifty": "五十",
+    "funny": "好笑的",
+    "good": "好的",
+    "ha": "哈（笑聲）",
+    "help": "幫忙",
+    "hundred": "百",
+    "i'm": "我是（I am）",
+    "idea": "點子",
+    "kid": "小孩",
+    "king": "國王（西洋棋的棋子）",
+    "king's": "國王的",
+    "knows": "知道",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "make": "做；製作",
+    "makes": "做",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "morning": "早上",
+    "most": "大部分",
+    "much": "很多",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nice": "好的；友善的",
+    "now": "現在",
+    "one": "一；一個",
+    "people": "人們",
+    "quiet": "安靜的",
+    "reads": "讀",
+    "right": "右邊；對的",
+    "says": "說",
+    "shares": "分享",
+    "short": "短的",
+    "show": "表演給…看",
+    "shows": "顯示；畫出",
+    "smiles": "微笑",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "still": "還是；仍然",
+    "stop": "停止；阻止",
+    "talk": "說話",
+    "teacher": "老師",
+    "ten": "十",
+    "thanks": "謝謝",
+    "that's": "那是（that is）",
+    "thinks": "想",
+    "thirty": "三十",
+    "three": "三",
+    "tip": "小技巧",
+    "top": "上面；頂端",
+    "two": "二",
+    "uses": "使用",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "views": "觀看次數",
+    "voice": "聲音",
+    "watch": "看",
+    "what's": "什麼是（what is）",
+    "write": "寫",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 6,
+   "title": "Book Videos",
+   "zhTitle": "說書影片",
+   "words": [
+    {
+     "en": "story",
+     "pos": "n.",
+     "ipa": "/ˈstɔːri/",
+     "zh": "故事",
+     "exEn": "Grandma tells me a story every night.",
+     "exZh": "奶奶每天晚上講故事給我聽。"
+    },
+    {
+     "en": "chapter",
+     "pos": "n.",
+     "ipa": "/ˈtʃæptɚ/",
+     "zh": "（書的）章",
+     "exEn": "I read one chapter a day.",
+     "exZh": "我一天讀一章。"
+    },
+    {
+     "en": "ending",
+     "pos": "n.",
+     "ipa": "/ˈɛndɪŋ/",
+     "zh": "結局",
+     "exEn": "The movie has a happy ending.",
+     "exZh": "這部電影有快樂的結局。"
+    },
+    {
+     "en": "hero",
+     "pos": "n.",
+     "ipa": "/ˈhɪroʊ/",
+     "zh": "主角；英雄",
+     "exEn": "The hero of the story is a little girl.",
+     "exZh": "故事的主角是一個小女孩。"
+    },
+    {
+     "en": "favorite",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/",
+     "zh": "最喜歡的",
+     "exEn": "Pizza is my favorite food.",
+     "exZh": "披薩是我最喜歡的食物。"
+    },
+    {
+     "en": "recommend",
+     "pos": "v.",
+     "ipa": "/ˌrɛkəˈmɛnd/",
+     "zh": "推薦",
+     "exEn": "Can you recommend a good book?",
+     "exZh": "你可以推薦一本好書嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "She never tells the ending.",
+     "zh": "她從來不說結局。"
+    },
+    {
+     "en": "Read it and find out!",
+     "zh": "去讀讀看就知道了！"
+    },
+    {
+     "en": "I recommend this book.",
+     "zh": "我推薦這本書。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Kai likes one more kind of video. Every night before bed, he watches book videos. In each video, a young woman talks about a book for five minutes. She never tells the ending. \"You must read it yourself!\" she always says. Kai doesn't read many books. But he likes her videos.",
+     "zh": "Kai 還喜歡另一種影片。每天晚上睡覺前，他會看說書影片。每支影片裡，一個年輕女生花五分鐘介紹一本書。她從來不說結局。「你一定要自己去讀！」她總是這樣說。Kai 不常讀書，但他喜歡她的影片。"
+    },
+    {
+     "en": "One night, she talks about a book called The Last Pawn. It is a story about a boy from a small village. He is poor, but he plays chess very well. In chapter one, he loses every game. In chapter ten, he plays the king of the country. \"Does he win?\" the woman asks. \"Read it and find out!\"",
+     "zh": "有一天晚上，她介紹一本叫《最後的小兵》的書。故事講一個從小村莊來的男孩。他很窮，但西洋棋下得很好。在第一章，他每盤都輸；到了第十章，他跟國家的國王下棋。「他贏了嗎？」那個女生問，「去讀讀看就知道了！」"
+    },
+    {
+     "en": "Kai wants to know the ending. The next day, he finds the book in the school library. It has twenty chapters. He reads two chapters on the bus and three before bed. The hero makes many mistakes, just like Kai. But he never stops. In four days, Kai finishes the whole book. It is now his favorite book.",
+     "zh": "Kai 很想知道結局。隔天，他在學校圖書館找到這本書，一共有二十章。他在公車上讀兩章，睡前再讀三章。主角犯了很多錯，就跟 Kai 一樣，但他從來不放棄。四天之內，Kai 就把整本書讀完了。現在這是他最喜歡的書。"
+    },
+    {
+     "en": "Kai has an idea. He makes a new kind of video: \"Day 45: A Book for Chess Kids.\" He holds up The Last Pawn. \"I recommend this book,\" he says. \"The hero loses a lot, and then... no, I can't tell you the ending. Read it yourself!\" Kai laughs. Now he sounds like the woman in the book videos.",
+     "zh": "Kai 有了一個主意。他拍了一種新影片：「第 45 天：給愛下棋小孩的一本書」。他把《最後的小兵》舉起來。「我推薦這本書，」他說，「主角輸了很多次，然後……不行，我不能告訴你結局。自己去讀！」Kai 笑了。現在他講話就像那個說書影片裡的女生。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「chapter」是什麼意思？",
+     "options": [
+      "（書的）章",
+      "結局",
+      "圖書館",
+      "故事"
+     ],
+     "answer": 0,
+     "explain": "chapter 是章。The book has twenty chapters. 這本書有二十章。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「recommend」是什麼意思？",
+     "options": [
+      "推薦",
+      "讀完",
+      "借",
+      "寫"
+     ],
+     "answer": 0,
+     "explain": "recommend 是推薦。I recommend this book."
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "story",
+      "store",
+      "sorry",
+      "stair"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 story（故事）。",
+     "speak": "story"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Blue is my ______ color.",
+     "options": [
+      "favorite",
+      "whole",
+      "boring",
+      "slow"
+     ],
+     "answer": 0,
+     "explain": "最喜歡的顏色，是 favorite。"
+    },
+    {
+     "type": "reading",
+     "prompt": "說書影片裡的女生從來不說什麼？",
+     "options": [
+      "書的結局",
+      "書的名字",
+      "她的名字",
+      "書有幾頁"
+     ],
+     "answer": 0,
+     "explain": "文章說：She never tells the ending."
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 在哪裡找到這本書？",
+     "options": [
+      "學校圖書館",
+      "書店",
+      "爺爺家",
+      "網路上"
+     ],
+     "answer": 0,
+     "explain": "文章說：he finds the book in the school library."
+    },
+    {
+     "type": "order",
+     "prompt": "下面哪一個是正確的事情順序？",
+     "options": [
+      "看說書影片 → 在圖書館找到書 → 四天讀完 → 拍自己的說書影片",
+      "在圖書館找到書 → 看說書影片 → 拍自己的影片 → 四天讀完",
+      "拍自己的影片 → 看說書影片 → 四天讀完 → 找到書",
+      "四天讀完 → 看說書影片 → 找到書 → 拍自己的影片"
+     ],
+     "answer": 0,
+     "explain": "Kai 先看影片想知道結局，再去圖書館找書、讀完，最後自己拍影片推薦。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Kai 為什麼喜歡這本書的主角？",
+     "options": [
+      "主角常犯錯但從不放棄，跟他很像",
+      "主角很有錢",
+      "主角從來不輸",
+      "主角會下圍棋"
+     ],
+     "answer": 0,
+     "explain": "文章說：The hero makes many mistakes, just like Kai. But he never stops."
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "asks": "問",
+    "bed": "床",
+    "before": "在…之前",
+    "book": "書",
+    "books": "書",
+    "boy": "男孩",
+    "bus": "公車",
+    "called": "叫做；名為",
+    "can't": "不能",
+    "chapter": "（書的）章",
+    "chapters": "章（複數）",
+    "chess": "西洋棋",
+    "country": "國家",
+    "day": "天",
+    "days": "天（複數）",
+    "doesn't": "不（does not）",
+    "each": "每一個",
+    "ending": "結局",
+    "every": "每一個",
+    "favorite": "最喜歡的",
+    "find": "找到",
+    "finds": "找到",
+    "finishes": "完成",
+    "five": "五",
+    "four": "四",
+    "game": "比賽；一盤棋；遊戲",
+    "hero": "英雄",
+    "holds": "拿著",
+    "idea": "點子",
+    "kids": "小孩（複數）",
+    "kind": "善良的；親切的",
+    "king": "國王（西洋棋的棋子）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughs": "笑",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "likes": "喜歡",
+    "loses": "輸",
+    "lot": "很多（a lot of）",
+    "makes": "做",
+    "many": "很多",
+    "minutes": "分鐘",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "now": "現在",
+    "one": "一；一個",
+    "pawn": "小兵（西洋棋的棋子）",
+    "plays": "玩；下（棋）",
+    "poor": "窮的",
+    "read": "讀",
+    "reads": "讀",
+    "recommend": "推薦",
+    "says": "說",
+    "school": "學校",
+    "small": "小的",
+    "sounds": "聽起來",
+    "stops": "停止",
+    "story": "故事",
+    "talks": "說話；談論",
+    "tell": "說；告訴",
+    "tells": "說",
+    "ten": "十",
+    "three": "三",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "village": "村莊",
+    "wants": "想要",
+    "watches": "看；注意",
+    "well": "好地；嗯",
+    "whole": "整個",
+    "win": "贏",
+    "woman": "女士",
+    "young": "年輕的",
+    "yourself": "你自己"
+   }
+  },
+  {
+   "n": 7,
+   "title": "Teaching Zoe Go",
+   "zhTitle": "教 Zoe 下圍棋",
+   "words": [
+    {
+     "en": "stone",
+     "pos": "n.",
+     "ipa": "/stoʊn/",
+     "zh": "石頭；（圍棋的）棋子",
+     "exEn": "Go players use black and white stones.",
+     "exZh": "下圍棋用黑白棋子。"
+    },
+    {
+     "en": "corner",
+     "pos": "n.",
+     "ipa": "/ˈkɔːrnɚ/",
+     "zh": "角落",
+     "exEn": "The cat sleeps in the corner.",
+     "exZh": "貓睡在角落。"
+    },
+    {
+     "en": "easy",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/",
+     "zh": "簡單的",
+     "exEn": "This math problem is easy.",
+     "exZh": "這題數學很簡單。"
+    },
+    {
+     "en": "surprise",
+     "pos": "n./v.",
+     "ipa": "/sɚˈpraɪz/",
+     "zh": "驚訝；驚喜",
+     "exEn": "She looked at me in surprise.",
+     "exZh": "她驚訝地看著我。"
+    },
+    {
+     "en": "fair",
+     "pos": "adj.",
+     "ipa": "/fɛr/",
+     "zh": "公平的",
+     "exEn": "That's not fair!",
+     "exZh": "這樣不公平！"
+    },
+    {
+     "en": "together",
+     "pos": "adv.",
+     "ipa": "/təˈɡɛðɚ/",
+     "zh": "一起",
+     "exEn": "Let's eat lunch together.",
+     "exZh": "我們一起吃午餐吧。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "How hard can it be?",
+     "zh": "能有多難？"
+    },
+    {
+     "en": "You'll see.",
+     "zh": "你等著看。"
+    },
+    {
+     "en": "I teach you, and you teach me.",
+     "zh": "我教你，你教我。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "One Tuesday, Kai brings a small Go board to the chess club. Zoe looks at it. \"What is that? Where are the pieces?\" \"These are stones,\" Kai says. \"This is Go. It's from China, and it's very old. Do you want to try?\" Zoe sits down. \"Sure. It looks easy. Black and white stones. How hard can it be?\"",
+     "zh": "有個星期二，Kai 帶了一個小圍棋盤去西洋棋社。Zoe 看著它：「那是什麼？棋子在哪裡？」「這些叫棋子，是石頭做的，」Kai 說，「這是圍棋，從中國來的，歷史很悠久。你想試試看嗎？」Zoe 坐下來：「好啊，看起來很簡單。黑子跟白子嘛，能有多難？」"
+    },
+    {
+     "en": "Kai tells her the rules. Each turn, you put one stone on the board. You try to make your space bigger. If you go around the other player's stones, you take them. Zoe puts her first stone in the middle. Kai puts his stone in a corner. \"Why the corner?\" Zoe asks. \"You'll see,\" Kai says.",
+     "zh": "Kai 跟她說規則：每一回合，在棋盤上放一顆棋子。你要想辦法讓自己的地盤變大。如果你把對方的棋子圍起來，就可以把它們吃掉。Zoe 把第一顆棋子放在正中間，Kai 把他的放在一個角落。「為什麼放角落？」Zoe 問。「你等著看，」Kai 說。"
+    },
+    {
+     "en": "Twenty minutes later, the game is over. Kai has big spaces in every corner. Zoe has almost nothing. She looks at the board in surprise. \"I lost!\" Kai smiles. \"Everyone loses to me the first time.\" Zoe laughs out loud. \"Okay, okay. That's fair.\"",
+     "zh": "二十分鐘後，棋下完了。Kai 在每個角落都有一大片地盤，Zoe 幾乎什麼都沒有。她驚訝地看著棋盤：「我輸了！」Kai 笑了：「每個人第一次都會輸給我。」Zoe 大笑出聲：「好啦好啦，這很公平。」"
+    },
+    {
+     "en": "Then Zoe has an idea. \"Let's play two games every Tuesday,\" she says. \"First chess, then Go. I teach you, and you teach me.\" Mr. Park, the club teacher, hears them. \"Go? Can I learn too?\" he asks. Soon, five students stand around the little board together. That night, Kai's video is \"Day 60: Teaching Go at a Chess Club.\" It is his best video so far.",
+     "zh": "接著 Zoe 有了一個主意。「我們每個星期二下兩盤吧，」她說，「先下西洋棋，再下圍棋。我教你，你教我。」社團老師朴老師聽到了。「圍棋？我也可以學嗎？」他問。很快地，五個學生一起圍在小棋盤旁邊。那天晚上，Kai 的影片是「第 60 天：在西洋棋社教圍棋」。這是他到目前為止最好的一支影片。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「corner」是什麼意思？",
+     "options": [
+      "角落",
+      "中間",
+      "棋盤",
+      "石頭"
+     ],
+     "answer": 0,
+     "explain": "corner 是角落。Kai puts his stone in a corner."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「fair」是什麼意思？",
+     "options": [
+      "公平的",
+      "簡單的",
+      "有趣的",
+      "很難的"
+     ],
+     "answer": 0,
+     "explain": "fair 是公平的。That's fair. 這很公平。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "stone",
+      "store",
+      "stop",
+      "phone"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 stone（石頭；圍棋棋子）。",
+     "speak": "stone"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Let's do our homework ______ after school.",
+     "options": [
+      "together",
+      "again",
+      "easy",
+      "fair"
+     ],
+     "answer": 0,
+     "explain": "「一起」寫功課是 together。"
+    },
+    {
+     "type": "reading",
+     "prompt": "圍棋是從哪裡來的？",
+     "options": [
+      "中國",
+      "美國",
+      "日本",
+      "台灣"
+     ],
+     "answer": 0,
+     "explain": "Kai 說：It's from China, and it's very old."
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 的第一顆棋子放在哪裡？",
+     "options": [
+      "一個角落",
+      "正中間",
+      "棋盤外面",
+      "Zoe 的棋子旁邊"
+     ],
+     "answer": 0,
+     "explain": "文章說：Kai puts his stone in a corner."
+    },
+    {
+     "type": "reading",
+     "prompt": "誰也想學圍棋？",
+     "options": [
+      "社團老師朴老師",
+      "Kai 的媽媽",
+      "爺爺",
+      "Sam"
+     ],
+     "answer": 0,
+     "explain": "文章說：Mr. Park, the club teacher... \"Go? Can I learn too?\""
+    },
+    {
+     "type": "infer",
+     "prompt": "Zoe 聽到「Everyone loses to me the first time.」為什麼大笑？",
+     "options": [
+      "這是她第一課對 Kai 說過的話",
+      "她覺得 Kai 在說謊",
+      "她不懂這句英文",
+      "她其實贏了"
+     ],
+     "answer": 0,
+     "explain": "第 1 課 Zoe 贏了 Kai 之後說過一模一樣的話，現在換 Kai 說回來。"
+    }
+   ],
+   "gloss": {
+    "almost": "幾乎",
+    "around": "在…周圍；到處",
+    "asks": "問",
+    "best": "最好的",
+    "big": "大的",
+    "bigger": "更大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "brings": "帶來",
+    "chess": "西洋棋",
+    "china": "中國",
+    "club": "社團",
+    "corner": "角落",
+    "day": "天",
+    "down": "向下",
+    "each": "每一個",
+    "easy": "簡單的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "fair": "公平的",
+    "far": "遠的",
+    "first": "第一",
+    "five": "五",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "go": "去；圍棋（Go）",
+    "hard": "困難的；用力地",
+    "hears": "聽到",
+    "idea": "點子",
+    "it's": "它是（it is）",
+    "later": "之後",
+    "laughs": "笑",
+    "learn": "學習",
+    "let's": "我們一起…吧",
+    "little": "一點；小的",
+    "looks": "看；看起來",
+    "loses": "輸",
+    "lost": "輸了（lose 的過去式）",
+    "loud": "大聲的",
+    "make": "做；製作",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "mr": "先生（稱呼）",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "other": "其他的",
+    "pieces": "一塊塊",
+    "play": "玩；下（棋）",
+    "player's": "選手的；對手的",
+    "put": "放",
+    "puts": "放",
+    "rules": "規則",
+    "says": "說",
+    "see": "看見",
+    "sits": "坐",
+    "small": "小的",
+    "smiles": "微笑",
+    "soon": "很快",
+    "space": "空間；地盤",
+    "spaces": "地盤（複數）",
+    "stand": "站",
+    "stone": "石頭；（圍棋的）棋子",
+    "stones": "棋子（複數）",
+    "students": "學生們",
+    "sure": "當然好",
+    "surprise": "驚喜；意外",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "teach": "教",
+    "teacher": "老師",
+    "teaching": "教",
+    "tells": "說",
+    "that's": "那是（that is）",
+    "time": "時間；次",
+    "together": "一起",
+    "try": "試",
+    "tuesday": "星期二",
+    "turn": "輪到的機會；轉動；變成",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "want": "想要",
+    "white": "白色的",
+    "you'll": "你將會（you will）"
+   }
+  },
+  {
+   "n": 8,
+   "title": "The Tournament",
+   "zhTitle": "西洋棋比賽",
+   "words": [
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtʊrnəmənt/",
+     "zh": "比賽；錦標賽",
+     "exEn": "Our school has a tennis tournament.",
+     "exZh": "我們學校有網球比賽。"
+    },
+    {
+     "en": "round",
+     "pos": "n.",
+     "ipa": "/raʊnd/",
+     "zh": "（比賽的）一輪",
+     "exEn": "She won the first round.",
+     "exZh": "她贏了第一輪。"
+    },
+    {
+     "en": "prize",
+     "pos": "n.",
+     "ipa": "/praɪz/",
+     "zh": "獎品",
+     "exEn": "The prize is a new bike.",
+     "exZh": "獎品是一台新腳踏車。"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I feel nervous before a test.",
+     "exZh": "考試前我會緊張。"
+    },
+    {
+     "en": "shake",
+     "pos": "v.",
+     "ipa": "/ʃeɪk/",
+     "zh": "搖；握（手）",
+     "exEn": "Shake the bottle first.",
+     "exZh": "先搖一搖瓶子。",
+     "forms": "shake hands 握手"
+    },
+    {
+     "en": "hand",
+     "pos": "n.",
+     "ipa": "/hænd/",
+     "zh": "手",
+     "exEn": "Raise your hand.",
+     "exZh": "舉手。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I hope we play each other.",
+     "zh": "我希望我們會對上。"
+    },
+    {
+     "en": "His hands are cold.",
+     "zh": "他的手冰冰的。"
+    },
+    {
+     "en": "Not bad for a Go player.",
+     "zh": "對一個下圍棋的人來說，不錯了。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "In spring, the school has a chess tournament. Thirty-two students sign up. There are five rounds, and the winner gets a prize: a big gold cup. Mr. Park puts the names on the wall. Kai finds his name. Zoe's name is there too. \"I hope we play each other,\" Zoe says. \"I don't,\" Kai says, and they both laugh.",
+     "zh": "春天時，學校舉辦西洋棋比賽，有三十二個學生報名。比賽一共五輪，冠軍可以得到獎品：一個大大的金盃。朴老師把名單貼在牆上。Kai 找到自己的名字，Zoe 的名字也在上面。「我希望我們會對上，」Zoe 說。「我才不希望，」Kai 說，兩個人都笑了。"
+    },
+    {
+     "en": "On Saturday morning, Kai feels very nervous. His hands are cold. Grandpa comes to watch. \"Remember,\" he says. \"Slow. Look at the whole board.\" Before each game, the players shake hands. Kai shakes hands with a tall boy from the eighth grade. In round one, Kai thinks before every move. He wins!",
+     "zh": "星期六早上，Kai 很緊張，他的手冰冰的。爺爺來看他比賽。「記住，」爺爺說，「慢慢來，看整個棋盤。」每盤棋開始前，兩個選手要握手。Kai 跟一個八年級的高個子男生握手。第一輪，Kai 每一步都先想再下。他贏了！"
+    },
+    {
+     "en": "In round two, he wins again. In round three, he plays a very fast girl. She moves her pieces like lightning. Kai gets nervous and plays fast too. He forgets to protect his king. Checkmate. He loses. Kai wants to cry, but Grandpa puts a hand on his shoulder. \"Two wins, one loss,\" Grandpa says. \"Not bad for a Go player.\"",
+     "zh": "第二輪，他又贏了。第三輪，他遇到一個下得超快的女生，她移動棋子快得像閃電一樣。Kai 一緊張，也跟著下得很快，結果忘了保護國王。將死，他輸了。Kai 很想哭，但爺爺把手放在他肩膀上。「兩勝一敗，」爺爺說，「對一個下圍棋的人來說，不錯了。」"
+    },
+    {
+     "en": "Kai wins round four too. Then Mr. Park reads the names for the last round. \"The last round is tomorrow. Kai will play... Zoe!\" Kai looks at Zoe. Zoe looks at Kai. \"Well,\" Zoe says. \"I got my wish.\" Kai's heart beats fast. That night, he makes a very short video: \"Day 80: Tomorrow I play my teacher.\"",
+     "zh": "第四輪 Kai 也贏了。接著朴老師宣布最後一輪的對手。「最後一輪在明天。Kai 的對手是……Zoe！」Kai 看著 Zoe，Zoe 看著 Kai。「嗯，」Zoe 說，「我的願望成真了。」Kai 的心跳得好快。那天晚上，他拍了一支很短的影片：「第 80 天：明天我要跟我的老師下棋。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「nervous」是什麼意思？",
+     "options": [
+      "緊張的",
+      "興奮的",
+      "累的",
+      "生氣的"
+     ],
+     "answer": 0,
+     "explain": "nervous 是緊張的。Kai feels very nervous."
+    },
+    {
+     "type": "meaning",
+     "prompt": "「prize」是什麼意思？",
+     "options": [
+      "獎品",
+      "比賽",
+      "名單",
+      "選手"
+     ],
+     "answer": 0,
+     "explain": "prize 是獎品，這次的獎品是金盃。"
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "round",
+      "brown",
+      "around",
+      "sound"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 round（一輪）。",
+     "speak": "round"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Before the game, the two players shake ______.",
+     "options": [
+      "hands",
+      "rounds",
+      "prizes",
+      "pieces"
+     ],
+     "answer": 0,
+     "explain": "shake hands 是握手。"
+    },
+    {
+     "type": "reading",
+     "prompt": "這次比賽一共有幾輪？",
+     "options": [
+      "五輪",
+      "三輪",
+      "兩輪",
+      "三十二輪"
+     ],
+     "answer": 0,
+     "explain": "文章說：There are five rounds."
+    },
+    {
+     "type": "reading",
+     "prompt": "第三輪 Kai 為什麼輸了？",
+     "options": [
+      "他跟著下太快，忘了保護國王",
+      "他遲到了",
+      "他不懂規則",
+      "他的手受傷了"
+     ],
+     "answer": 0,
+     "explain": "文章說：Kai gets nervous and plays fast too. He forgets to protect his king."
+    },
+    {
+     "type": "reading",
+     "prompt": "誰來看 Kai 比賽？",
+     "options": [
+      "爺爺",
+      "Sam",
+      "媽媽",
+      "說書影片的女生"
+     ],
+     "answer": 0,
+     "explain": "文章說：Grandpa comes to watch."
+    },
+    {
+     "type": "infer",
+     "prompt": "Zoe 說「I got my wish.」是什麼意思？",
+     "options": [
+      "她一開始就希望跟 Kai 對上",
+      "她得到金盃了",
+      "她想回家",
+      "她希望 Kai 輸"
+     ],
+     "answer": 0,
+     "explain": "第 1 段 Zoe 說過 I hope we play each other.，現在真的要對上了。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "bad": "壞的；不好的",
+    "beats": "跳動（心跳）",
+    "before": "在…之前",
+    "big": "大的",
+    "board": "棋盤",
+    "both": "兩個都",
+    "boy": "男孩",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "cold": "冰冷的",
+    "comes": "來",
+    "cry": "哭",
+    "cup": "獎盃；杯子",
+    "day": "天",
+    "don't": "不（do not）",
+    "each": "每一個",
+    "eighth": "第八的",
+    "every": "每一個",
+    "fast": "快的；很快地",
+    "feels": "覺得",
+    "finds": "找到",
+    "five": "五",
+    "forgets": "忘記",
+    "four": "四",
+    "game": "比賽；一盤棋；遊戲",
+    "gets": "得到",
+    "girl": "女孩",
+    "go": "去；圍棋（Go）",
+    "gold": "金色的",
+    "got": "得到；起來（過去式）",
+    "grade": "年級",
+    "grandpa": "爺爺",
+    "hand": "手",
+    "hands": "手（複數）",
+    "heart": "心",
+    "hope": "希望",
+    "king": "國王（西洋棋的棋子）",
+    "last": "最後的",
+    "laugh": "笑",
+    "lightning": "閃電",
+    "like": "喜歡；像",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "loses": "輸",
+    "loss": "輸；敗",
+    "makes": "做",
+    "morning": "早上",
+    "move": "移動",
+    "moves": "移動",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "names": "名字（複數）",
+    "nervous": "緊張的",
+    "night": "晚上",
+    "one": "一；一個",
+    "other": "其他的",
+    "pieces": "一塊塊",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "plays": "玩；下（棋）",
+    "prize": "獎",
+    "protect": "保護",
+    "puts": "放",
+    "reads": "讀",
+    "remember": "記得",
+    "round": "圓的",
+    "rounds": "輪（複數）",
+    "saturday": "星期六",
+    "says": "說",
+    "school": "學校",
+    "shake": "搖；握（手）",
+    "shakes": "搖",
+    "short": "短的",
+    "shoulder": "肩膀",
+    "sign": "牌子；標誌；報名（sign up）",
+    "slow": "慢的",
+    "spring": "春天",
+    "students": "學生們",
+    "tall": "高的",
+    "teacher": "老師",
+    "thinks": "想",
+    "thirty": "三十",
+    "three": "三",
+    "tomorrow": "明天",
+    "tournament": "比賽；錦標賽",
+    "two": "二",
+    "video": "影片",
+    "wall": "牆",
+    "wants": "想要",
+    "watch": "看",
+    "well": "好地；嗯",
+    "whole": "整個",
+    "winner": "贏家；冠軍",
+    "wins": "贏",
+    "wish": "希望；許願"
+   }
+  },
+  {
+   "n": 9,
+   "title": "Kai vs. Zoe",
+   "zhTitle": "決戰 Zoe",
+   "words": [
+    {
+     "en": "final",
+     "pos": "adj.",
+     "ipa": "/ˈfaɪnəl/",
+     "zh": "最後的",
+     "exEn": "This is the final question.",
+     "exZh": "這是最後一題。"
+    },
+    {
+     "en": "crowd",
+     "pos": "n.",
+     "ipa": "/kraʊd/",
+     "zh": "人群",
+     "exEn": "A big crowd waits for the singer.",
+     "exZh": "一大群人在等那位歌手。"
+    },
+    {
+     "en": "quiet",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/",
+     "zh": "安靜的",
+     "exEn": "Please be quiet in the library.",
+     "exZh": "在圖書館請保持安靜。"
+    },
+    {
+     "en": "chance",
+     "pos": "n.",
+     "ipa": "/tʃæns/",
+     "zh": "機會",
+     "exEn": "This is your last chance.",
+     "exZh": "這是你最後的機會。"
+    },
+    {
+     "en": "draw",
+     "pos": "n.",
+     "ipa": "/drɔː/",
+     "zh": "平手；和局",
+     "exEn": "The soccer game ended in a draw.",
+     "exZh": "那場足球賽踢成平手。",
+     "forms": "draw 也有「畫畫」的意思"
+    },
+    {
+     "en": "both",
+     "pos": "pron.",
+     "ipa": "/boʊθ/",
+     "zh": "兩者都",
+     "exEn": "We both like pizza.",
+     "exZh": "我們兩個都喜歡披薩。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The room becomes very quiet.",
+     "zh": "整個房間變得好安靜。"
+    },
+    {
+     "en": "It is a trap.",
+     "zh": "這是一個陷阱。"
+    },
+    {
+     "en": "Nobody wins, and nobody loses.",
+     "zh": "沒有人贏，也沒有人輸。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Sunday, the final game starts at ten o'clock. A crowd stands around the table. Mom, Dad, and Grandpa are there. Sam is there too, with his iPad. \"I'm filming this for your channel,\" he says. Kai and Zoe shake hands. The room becomes very quiet.",
+     "zh": "星期天，最後一盤棋在十點開始。一群人圍在桌子旁邊。媽媽、爸爸和爺爺都來了。Sam 也來了，還帶著他的 iPad。「我幫你的頻道錄下來，」他說。Kai 和 Zoe 握手。整個房間變得好安靜。"
+    },
+    {
+     "en": "Zoe plays white, so she moves first. Kai does not play fast today. He looks at the whole board, like in Go. He keeps two pieces near his king. Ten moves. Twenty moves. Thirty moves. Neither player makes a big mistake. Some people in the crowd sit down on the floor. The game is long.",
+     "zh": "Zoe 拿白棋，所以她先走。Kai 今天沒有下得很快。他看著整個棋盤，就像下圍棋一樣，也在國王旁邊留了兩顆棋子。十步、二十步、三十步，兩個人都沒有犯大錯。人群裡有些人乾脆坐到地上。這盤棋下得好久。"
+    },
+    {
+     "en": "After fifty moves, there are only a few pieces on the board. Kai sees a chance. He can take Zoe's last rook! But wait. He stops and thinks. It is a trap. If he takes the rook, Zoe can checkmate him. Kai does not take it. Zoe looks up at him and smiles. \"You saw it,\" she says quietly.",
+     "zh": "下了五十步之後，棋盤上只剩幾顆棋子。Kai 看到一個機會：他可以吃掉 Zoe 最後一個城堡！可是等等，他停下來想了想。這是一個陷阱。如果他吃掉城堡，Zoe 就可以將死他。Kai 沒有吃。Zoe 抬頭看他，笑了。「你看出來了，」她小聲地說。"
+    },
+    {
+     "en": "Ten moves later, neither player can win. \"It's a draw,\" Mr. Park says. Nobody wins, and nobody loses. The crowd claps loudly. Zoe shakes Kai's hand again. \"Next year, I will beat you,\" she says. \"Next year, I will beat you,\" Kai says. They both laugh. Sam's video of the game gets one thousand views. It is called \"Day 90: The Draw.\"",
+     "zh": "又下了十步，兩個人都沒辦法贏。「和局，」朴老師說。沒有人贏，也沒有人輸。人群大聲鼓掌。Zoe 又跟 Kai 握了一次手。「明年我會打敗你，」她說。「明年我會打敗你，」Kai 說。兩個人都笑了。Sam 拍的這盤棋影片有一千次觀看，片名叫「第 90 天：和局」。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「draw」在這一課是什麼意思？",
+     "options": [
+      "平手；和局",
+      "畫畫",
+      "陷阱",
+      "握手"
+     ],
+     "answer": 0,
+     "explain": "It's a draw. 是和局、平手。draw 也有畫畫的意思，要看句子判斷。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「crowd」是什麼意思？",
+     "options": [
+      "人群",
+      "選手",
+      "棋盤",
+      "老師"
+     ],
+     "answer": 0,
+     "explain": "crowd 是人群。A crowd stands around the table."
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "quiet",
+      "quite",
+      "quit",
+      "white"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 quiet（安靜的）。",
+     "speak": "quiet"
+    },
+    {
+     "type": "cloze",
+     "prompt": "This is the ______ game. After this, the tournament is over.",
+     "options": [
+      "final",
+      "quiet",
+      "fair",
+      "easy"
+     ],
+     "answer": 0,
+     "explain": "比賽之後就結束，是 final（最後的）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "誰幫 Kai 把這盤棋錄下來？",
+     "options": [
+      "Sam",
+      "爸爸",
+      "Zoe",
+      "朴老師"
+     ],
+     "answer": 0,
+     "explain": "Sam 說：I'm filming this for your channel."
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 為什麼沒有吃掉 Zoe 的城堡？",
+     "options": [
+      "那是陷阱，吃了會被將死",
+      "他沒看到",
+      "時間到了",
+      "Zoe 叫他不要吃"
+     ],
+     "answer": 0,
+     "explain": "文章說：It is a trap. If he takes the rook, Zoe can checkmate him."
+    },
+    {
+     "type": "order",
+     "prompt": "下面哪一個是正確的事情順序？",
+     "options": [
+      "握手 → 三十步沒有大錯 → 看出陷阱 → 和局",
+      "看出陷阱 → 握手 → 和局 → 三十步沒有大錯",
+      "和局 → 握手 → 看出陷阱 → 三十步沒有大錯",
+      "三十步沒有大錯 → 和局 → 握手 → 看出陷阱"
+     ],
+     "answer": 0,
+     "explain": "先握手開始，下了很久都沒犯錯，五十步後 Kai 看出陷阱，最後和局。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Zoe 說「You saw it.」時為什麼在笑？",
+     "options": [
+      "她很高興 Kai 進步到能看出她的陷阱",
+      "她覺得自己要贏了",
+      "她在笑 Kai 下錯",
+      "她想回家了"
+     ],
+     "answer": 0,
+     "explain": "Zoe 是 Kai 的老師，看到他沒中計，她是替他高興。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "around": "在…周圍；到處",
+    "beat": "打敗",
+    "becomes": "變得",
+    "big": "大的",
+    "board": "棋盤",
+    "both": "兩個都",
+    "called": "叫做；名為",
+    "chance": "機會",
+    "channel": "頻道",
+    "checkmate": "將死（西洋棋獲勝）",
+    "claps": "拍手",
+    "crowd": "人群",
+    "dad": "爸爸",
+    "day": "天",
+    "down": "向下",
+    "draw": "畫",
+    "fast": "快的；很快地",
+    "few": "一些；少數",
+    "fifty": "五十",
+    "filming": "錄影；拍攝",
+    "final": "最後的",
+    "first": "第一",
+    "floor": "地板",
+    "game": "比賽；一盤棋；遊戲",
+    "gets": "得到",
+    "go": "去；圍棋（Go）",
+    "grandpa": "爺爺",
+    "hand": "手",
+    "hands": "手（複數）",
+    "i'm": "我是（I am）",
+    "ipad": "iPad 平板",
+    "it's": "它是（it is）",
+    "keeps": "持續",
+    "king": "國王（西洋棋的棋子）",
+    "last": "最後的",
+    "later": "之後",
+    "laugh": "笑",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "loses": "輸",
+    "loudly": "大聲地",
+    "makes": "做",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "moves": "移動",
+    "mr": "先生（稱呼）",
+    "near": "近的",
+    "neither": "兩者都不",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "people": "人們",
+    "pieces": "一塊塊",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "plays": "玩；下（棋）",
+    "quiet": "安靜的",
+    "quietly": "小聲地",
+    "rook": "城堡（西洋棋的棋子）",
+    "room": "房間",
+    "saw": "看到了（see 的過去式）",
+    "says": "說",
+    "sees": "看到",
+    "shake": "搖；握（手）",
+    "shakes": "搖",
+    "sit": "坐",
+    "smiles": "微笑",
+    "some": "一些",
+    "stands": "看台；站",
+    "starts": "開始",
+    "stops": "停止",
+    "sunday": "星期天",
+    "table": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "takes": "拿；花（時間）",
+    "ten": "十",
+    "thinks": "想",
+    "thirty": "三十",
+    "thousand": "一千",
+    "today": "今天",
+    "trap": "陷阱",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "views": "觀看次數",
+    "wait": "等",
+    "white": "白色的",
+    "whole": "整個",
+    "win": "贏",
+    "wins": "贏",
+    "year": "年"
+   }
+  },
+  {
+   "n": 10,
+   "title": "Day 100",
+   "zhTitle": "第 100 天",
+   "words": [
+    {
+     "en": "hundred",
+     "pos": "num.",
+     "ipa": "/ˈhʌndrəd/",
+     "zh": "一百",
+     "exEn": "There are a hundred students in the hall.",
+     "exZh": "禮堂裡有一百個學生。"
+    },
+    {
+     "en": "thank",
+     "pos": "v.",
+     "ipa": "/θæŋk/",
+     "zh": "感謝",
+     "exEn": "I want to thank my teacher.",
+     "exZh": "我想謝謝我的老師。"
+    },
+    {
+     "en": "member",
+     "pos": "n.",
+     "ipa": "/ˈmɛmbɚ/",
+     "zh": "成員；社員",
+     "exEn": "She is a member of the art club.",
+     "exZh": "她是美術社的社員。"
+    },
+    {
+     "en": "dream",
+     "pos": "n.",
+     "ipa": "/driːm/",
+     "zh": "夢想；夢",
+     "exEn": "My dream is to be a pilot.",
+     "exZh": "我的夢想是當飛行員。"
+    },
+    {
+     "en": "future",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃɚ/",
+     "zh": "未來",
+     "exEn": "What do you want to do in the future?",
+     "exZh": "你將來想做什麼？"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "驕傲的；感到光榮的",
+     "exEn": "My parents are proud of me.",
+     "exZh": "我爸媽以我為榮。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He remembers that day very well.",
+     "zh": "他把那一天記得很清楚。"
+    },
+    {
+     "en": "I want to thank some people.",
+     "zh": "我想感謝一些人。"
+    },
+    {
+     "en": "My dream is simple.",
+     "zh": "我的夢想很簡單。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Today is Kai's one hundredth day of videos. He sits in front of his iPad and looks at the numbers. His channel has five hundred followers now. \"Day 1\" still has only three views. Kai smiles. He remembers that day very well. Zoe beat him in five moves, and he felt excited, not sad.",
+     "zh": "今天是 Kai 拍影片的第一百天。他坐在 iPad 前面看著數字。他的頻道現在有五百個追蹤者，「第 1 天」那支影片還是只有三次觀看。Kai 笑了。他把那一天記得很清楚：Zoe 五步就打敗了他，而他覺得很興奮，不是難過。"
+    },
+    {
+     "en": "He starts the video. \"Hi, I'm Kai, and this is Day 100,\" he says. \"I want to thank some people. Thank you, Grandpa. You taught me to play slow. Thank you, Zoe. You beat me many times, and you taught me a lot. Thank you, Sam, for the chess app. And thank you, Mom, for the one-hour rule. My eyes thank you too.\"",
+     "zh": "他開始錄影。「嗨，我是 Kai，今天是第 100 天，」他說，「我想感謝一些人。謝謝爺爺，你教我慢慢下。謝謝 Zoe，你打敗我很多次，也教了我很多。謝謝 Sam 介紹西洋棋 App。還有謝謝媽媽訂的一小時規定，我的眼睛也謝謝你。」"
+    },
+    {
+     "en": "Then he shares some good news. \"Next month, our school will have a Go club! Mr. Park says yes. We already have eight members. Zoe is one of them. She still loses to me in Go. But not in five moves. Now it takes about a hundred moves.\" He laughs. Zoe will be angry when she sees this video. Or maybe she will laugh too.",
+     "zh": "接著他分享一個好消息。「下個月，我們學校會有圍棋社！朴老師答應了。我們已經有八個社員，Zoe 也是其中一個。她下圍棋還是會輸給我，但不是五步就輸了，現在要下大概一百步。」他笑了。Zoe 看到這支影片一定會生氣，也或許她也會笑。"
+    },
+    {
+     "en": "At the end, Kai talks about the future. \"My dream is simple,\" he says. \"I want to play Go and chess for a long, long time. I want to read more books like The Last Pawn. And one day, I want to beat Grandpa at Go.\" Grandpa watches the video that night. He is very proud. He writes the first comment: \"Good luck. That day is still far away!\"",
+     "zh": "最後，Kai 談到未來。「我的夢想很簡單，」他說，「我想下圍棋和西洋棋下很久很久。我想讀更多像《最後的小兵》這樣的書。還有，總有一天，我要在圍棋上打敗爺爺。」那天晚上爺爺看了這支影片，他非常驕傲。他留下第一則留言：「祝你好運。那一天還遠得很呢！」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "「proud」是什麼意思？",
+     "options": [
+      "驕傲的；感到光榮的",
+      "害羞的",
+      "難過的",
+      "累的"
+     ],
+     "answer": 0,
+     "explain": "proud 是驕傲的。Grandpa is very proud. 爺爺很以他為榮。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "「member」是什麼意思？",
+     "options": [
+      "成員；社員",
+      "老師",
+      "追蹤者",
+      "觀眾"
+     ],
+     "answer": 0,
+     "explain": "member 是成員。We already have eight members."
+    },
+    {
+     "type": "listen",
+     "prompt": "聽一聽，選出你聽到的單字。",
+     "options": [
+      "dream",
+      "drum",
+      "drink",
+      "green"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 dream（夢想）。",
+     "speak": "dream"
+    },
+    {
+     "type": "cloze",
+     "prompt": "My ______ is to be a doctor one day.",
+     "options": [
+      "dream",
+      "member",
+      "hundred",
+      "prize"
+     ],
+     "answer": 0,
+     "explain": "「我的夢想」是當醫生，用 dream。"
+    },
+    {
+     "type": "reading",
+     "prompt": "「Day 1」那支影片現在有幾次觀看？",
+     "options": [
+      "還是只有三次",
+      "五百次",
+      "一百次",
+      "一千次"
+     ],
+     "answer": 0,
+     "explain": "文章說：\"Day 1\" still has only three views."
+    },
+    {
+     "type": "reading",
+     "prompt": "Kai 分享了什麼好消息？",
+     "options": [
+      "學校下個月會有圍棋社",
+      "他贏得金盃",
+      "他買了新 iPad",
+      "Zoe 要轉學"
+     ],
+     "answer": 0,
+     "explain": "Kai 說：Next month, our school will have a Go club!"
+    },
+    {
+     "type": "main",
+     "prompt": "這一課主要在說什麼？",
+     "options": [
+      "Kai 拍第 100 支影片，感謝大家並說出未來的夢想",
+      "Kai 在比賽中打敗 Zoe",
+      "Kai 決定不再拍影片",
+      "爺爺教 Kai 下西洋棋"
+     ],
+     "answer": 0,
+     "explain": "Day 100 影片裡，Kai 感謝幫過他的人、宣布圍棋社，最後談夢想。"
+    },
+    {
+     "type": "infer",
+     "prompt": "爺爺留言「That day is still far away!」是什麼意思？",
+     "options": [
+      "Kai 要贏過爺爺還早得很",
+      "爺爺要搬到很遠的地方",
+      "爺爺不想看影片",
+      "爺爺明天就會輸"
+     ],
+     "answer": 0,
+     "explain": "Kai 說總有一天要打敗爺爺，爺爺開玩笑說那一天還很遠，但他其實很驕傲。"
+    }
+   ],
+   "gloss": {
+    "already": "已經",
+    "angry": "生氣的",
+    "app": "應用程式；App",
+    "away": "離開；遠離",
+    "beat": "打敗",
+    "books": "書",
+    "channel": "頻道",
+    "chess": "西洋棋",
+    "club": "社團",
+    "comment": "評論；評語",
+    "day": "天",
+    "dream": "夢想；夢",
+    "eight": "八",
+    "end": "結尾",
+    "excited": "興奮的",
+    "eyes": "眼睛",
+    "far": "遠的",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "five": "五",
+    "followers": "追蹤者",
+    "front": "前面",
+    "future": "未來",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "hi": "嗨",
+    "hour": "小時",
+    "hundred": "百",
+    "hundredth": "第一百",
+    "i'm": "我是（I am）",
+    "ipad": "iPad 平板",
+    "last": "最後的",
+    "laugh": "笑",
+    "laughs": "笑",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "loses": "輸",
+    "lot": "很多（a lot of）",
+    "luck": "運氣",
+    "many": "很多",
+    "maybe": "也許",
+    "members": "成員；社員",
+    "mom": "媽媽",
+    "month": "月",
+    "more": "更多",
+    "moves": "移動",
+    "mr": "先生（稱呼）",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "now": "現在",
+    "numbers": "數字",
+    "one": "一；一個",
+    "pawn": "小兵（西洋棋的棋子）",
+    "people": "人們",
+    "play": "玩；下（棋）",
+    "proud": "以…為榮",
+    "read": "讀",
+    "remembers": "記得",
+    "rule": "規則",
+    "sad": "難過的",
+    "says": "說",
+    "school": "學校",
+    "sees": "看到",
+    "shares": "分享",
+    "simple": "簡單的",
+    "sits": "坐",
+    "slow": "慢的",
+    "smiles": "微笑",
+    "some": "一些",
+    "starts": "開始",
+    "still": "還是；仍然",
+    "takes": "拿；花（時間）",
+    "talks": "說話；談論",
+    "taught": "教了（teach 的過去式）",
+    "thank": "謝謝",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "today": "今天",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "views": "觀看次數",
+    "want": "想要",
+    "watches": "看；注意",
+    "well": "好地；嗯",
+    "writes": "寫"
    }
   }
  ]
