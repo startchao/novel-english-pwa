@@ -1,5 +1,5 @@
 const CACHE='novel-english-pwa-v5';
-const ASSETS=['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg','./icon-180.png','./books/catalog.json','./books/pip-and-me.json','./books/kai-next-move.json','./books/max-comes-home.json','./books/mina-dances.json','./books/go-club-mystery.json','./books/phone-free-week.json','./books/hello-lincoln-high.json','./books/night-market-detectives.json','./books/game-jam.json','./books/trainee.json','./books/ai-science-fair.json'];
+const ASSETS=['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg','./icon-180.png','./books/catalog.json','./books/pip-and-me.json','./books/kai-next-move.json','./books/max-comes-home.json','./books/mina-dances.json','./books/go-club-mystery.json','./books/phone-free-week.json','./books/hello-lincoln-high.json','./books/night-market-detectives.json','./books/game-jam.json','./books/trainee.json','./books/ai-science-fair.json','./books/intern-brightwave.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{

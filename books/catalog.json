@@ -54,6 +54,11 @@
       "id": "ai-science-fair",
       "level": 4,
       "file": "books/ai-science-fair.json"
+    },
+    {
+      "id": "intern-brightwave",
+      "level": 5,
+      "file": "books/intern-brightwave.json"
     }
   ]
 }

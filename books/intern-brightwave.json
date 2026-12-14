@@ -1,0 +1,2730 @@
+{
+ "id": "intern-brightwave",
+ "level": 5,
+ "title": "Intern at Brightwave",
+ "titleZh": "Brightwave 實習生",
+ "author": "原創分級故事",
+ "levelNote": "L5・高二以上・多益閱讀風格・每課約 480–540 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#2b5797",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "剛畢業的 Grace 到台北一家新創公司當暑期實習生。信件、會議、客訴、出差、上市危機——每一課都是一份真實的職場文件。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome Aboard",
+   "zhTitle": "歡迎加入",
+   "words": [
+    {
+     "en": "intern",
+     "pos": "n.",
+     "ipa": "/ˈɪntɝːn/",
+     "zh": "實習生",
+     "exEn": "She worked as a summer intern.",
+     "exZh": "她當過暑期實習生。"
+    },
+    {
+     "en": "orientation",
+     "pos": "n.",
+     "ipa": "/ˌɔːriənˈteɪʃən/",
+     "zh": "新人說明會；迎新",
+     "exEn": "Orientation starts at 9 a.m.",
+     "exZh": "新人說明會早上九點開始。"
+    },
+    {
+     "en": "supervisor",
+     "pos": "n.",
+     "ipa": "/ˈsuːpɚvaɪzɚ/",
+     "zh": "主管；上司",
+     "exEn": "Ask your supervisor first.",
+     "exZh": "先問你的主管。"
+    },
+    {
+     "en": "department",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːrtmənt/",
+     "zh": "部門",
+     "exEn": "She works in the marketing department.",
+     "exZh": "她在行銷部工作。"
+    },
+    {
+     "en": "attach",
+     "pos": "v.",
+     "ipa": "/əˈtætʃ/",
+     "zh": "附加（檔案）",
+     "exEn": "Please see the attached file.",
+     "exZh": "請參閱附件。",
+     "forms": "attached"
+    },
+    {
+     "en": "identification",
+     "pos": "n.",
+     "ipa": "/aɪˌdentəfɪˈkeɪʃən/",
+     "zh": "身分證明（文件）",
+     "exEn": "Bring a photo identification.",
+     "exZh": "請攜帶有照片的身分證件。"
+    },
+    {
+     "en": "reception",
+     "pos": "n.",
+     "ipa": "/rɪˈsepʃən/",
+     "zh": "接待處；櫃台",
+     "exEn": "Please check in at reception.",
+     "exZh": "請到櫃台報到。"
+    },
+    {
+     "en": "equipment",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪpmənt/",
+     "zh": "設備",
+     "exEn": "The company provides all equipment.",
+     "exZh": "公司提供所有設備。"
+    },
+    {
+     "en": "assign",
+     "pos": "v.",
+     "ipa": "/əˈsaɪn/",
+     "zh": "分配；指派",
+     "exEn": "She was assigned to the design team.",
+     "exZh": "她被分派到設計團隊。",
+     "forms": "assigned"
+    },
+    {
+     "en": "responsibility",
+     "pos": "n.",
+     "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+     "zh": "職責；責任",
+     "exEn": "What are your main responsibilities?",
+     "exZh": "你的主要職責是什麼？",
+     "forms": "responsibilities"
+    },
+    {
+     "en": "dress code",
+     "pos": "n.",
+     "ipa": "/ˈdres koʊd/",
+     "zh": "服裝規定",
+     "exEn": "The dress code is business casual.",
+     "exZh": "服裝規定是商務休閒。"
+    },
+    {
+     "en": "hesitate",
+     "pos": "v.",
+     "ipa": "/ˈhezɪteɪt/",
+     "zh": "猶豫",
+     "exEn": "Please don't hesitate to contact me.",
+     "exZh": "請不要猶豫，隨時與我聯繫。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Please arrive at reception by 8:45 a.m. on Monday.",
+     "zh": "請於星期一上午八點四十五分前到櫃台報到。"
+    },
+    {
+     "en": "You have been assigned to the Product Marketing team.",
+     "zh": "您已被分派到產品行銷團隊。"
+    },
+    {
+     "en": "Please do not hesitate to contact me.",
+     "zh": "如有任何問題，請不要猶豫，隨時與我聯繫。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Grace Tsai had graduated from high school in June, and in September she would start university in Taichung. Between those two dates were ten weeks that her older cousin called \"the most useful summer of your life.\" Grace had applied for twelve summer internships and received two replies, one of which was a rejection. The other was from Brightwave, a young technology company in Taipei that made smart home devices. On a Thursday evening, she found the following email in her inbox.",
+     "zh": "蔡 Grace 六月高中畢業，九月要到台中念大學。這兩個日期之間有十週，她的表姊稱之為「你人生中最有用的暑假」。Grace 投了十二個暑期實習，收到兩封回覆，其中一封是拒絕信。另一封來自 Brightwave，一家在台北製造智慧家電的年輕科技公司。某個星期四晚上，她在收件匣裡看到了下面這封信。"
+    },
+    {
+     "en": "Subject: Welcome to Brightwave! From: Daphne Liu, Human Resources. \"Dear Ms. Tsai, On behalf of everyone at Brightwave, I am delighted to welcome you as a summer intern. Your internship will begin on Monday, July 7, and end on Friday, August 29. You have been assigned to the Product Marketing team, which is part of our Marketing Department. Your supervisor will be Mr. Kevin Hsu, Senior Product Manager.\"",
+     "zh": "主旨：歡迎加入 Brightwave！寄件人：人力資源部 劉 Daphne。「親愛的蔡小姐：我謹代表 Brightwave 全體同仁，非常高興歡迎您成為暑期實習生。您的實習將於七月七日星期一開始，八月二十九日星期五結束。您已被分派到產品行銷團隊，隸屬行銷部。您的主管將是資深產品經理 許 Kevin 先生。」"
+    },
+    {
+     "en": "\"Please arrive at reception by 8:45 a.m. on Monday. Our office is on the 12th floor of the Xinyi Commerce Tower. Remember to bring a photo identification, such as your national ID card or passport, so that we can prepare your building pass. Orientation will run from 9:00 a.m. to 12:00 p.m. and will include a tour of the office, an introduction to our products, and a short training session on data security.\"",
+     "zh": "「請於星期一上午八點四十五分前到櫃台報到。我們的辦公室位於信義商業大樓十二樓。請記得攜帶有照片的身分證件，例如身分證或護照，以便我們為您製作大樓通行證。新人說明會將於上午九點至十二點進行，內容包括參觀辦公室、產品介紹，以及一堂簡短的資料安全訓練。」"
+    },
+    {
+     "en": "\"All necessary equipment, including a laptop, will be provided on your first day. Our dress code is business casual; jeans are acceptable from Monday to Thursday, and on Fridays you may wear whatever you feel comfortable in. Lunch is provided on your first day. I have attached three documents: your internship agreement, a guide to our office facilities, and a description of your main responsibilities. Please read the agreement carefully, sign it, and return it to me by Friday, July 4.\"",
+     "zh": "「所有必要設備，包括一台筆電，都會在您上班第一天提供。我們的服裝規定是商務休閒；星期一到星期四可以穿牛仔褲，星期五則可以穿任何您覺得舒適的服裝。第一天公司提供午餐。我附上了三份文件：您的實習合約、辦公設施指南，以及您主要職責的說明。請仔細閱讀合約、簽名，並於七月四日星期五前寄回給我。」"
+    },
+    {
+     "en": "\"If you have any questions before your first day, please do not hesitate to contact me at this address or by phone at extension 214. We look forward to working with you. Best regards, Daphne Liu.\" Grace read the email twice. Then she opened the description of responsibilities. It listed five tasks: assisting with market research, preparing materials for meetings, responding to customer feedback, helping organize a product launch, and \"other duties as assigned.\" She wondered what the last one meant.",
+     "zh": "「如果您在上班前有任何問題，請不要猶豫，隨時透過這個信箱或撥打分機 214 與我聯繫。我們期待與您共事。敬祝順心，劉 Daphne。」Grace 把信讀了兩遍，然後打開職責說明。上面列了五項工作：協助市場調查、準備會議資料、回覆顧客意見、協助籌辦一場產品發表會，以及「其他指派事項」。她很好奇最後一項是什麼意思。"
+    },
+    {
+     "en": "Her cousin, who had worked at an accounting firm for three years, gave her some advice over bubble tea. \"Arrive early. Write everything down. Never say 'That's not my job.' And when you don't understand something, ask, but try to find the answer yourself first.\" Grace signed the agreement that night, scanned it, and sent it back with a short, polite reply. She read her own email four times before she pressed send. It was, she realized, the first professional email she had ever written.",
+     "zh": "在會計師事務所工作了三年的表姊，一邊喝珍奶一邊給她一些建議。「早點到。什麼都寫下來。永遠別說『那不是我的工作』。不懂的時候要問，但先試著自己找答案。」Grace 當晚就簽了合約，掃描後附上一封簡短有禮的回信寄回去。按下傳送鍵前，她把自己的信讀了四遍。她發現，這是她這輩子寫的第一封正式商業書信。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"hesitate\" mean?",
+     "options": [
+      "猶豫",
+      "附加",
+      "分派",
+      "接待"
+     ],
+     "answer": 0,
+     "explain": "hesitate = 猶豫。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "orientation",
+      "organization",
+      "orientated",
+      "origination"
+     ],
+     "answer": 0,
+     "explain": "orientation 是「新人說明會」。",
+     "speak": "orientation"
+    },
+    {
+     "type": "cloze",
+     "prompt": "You have been ____ to the Product Marketing team.",
+     "options": [
+      "assigned",
+      "attached",
+      "applied",
+      "arrived"
+     ],
+     "answer": 0,
+     "explain": "be assigned to = 被分派到。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the main purpose of Daphne Liu's email?",
+     "options": [
+      "To welcome Grace and give her first-day information",
+      "To reject Grace's application",
+      "To ask Grace for an interview",
+      "To sell a smart home device"
+     ],
+     "answer": 0,
+     "explain": "整封信是歡迎並說明報到資訊。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What should Grace bring on her first day?",
+     "options": [
+      "A photo identification",
+      "Her own laptop",
+      "Lunch",
+      "A signed product report"
+     ],
+     "answer": 0,
+     "explain": "Remember to bring a photo identification."
+    },
+    {
+     "type": "reading",
+     "prompt": "By when must Grace return the signed agreement?",
+     "options": [
+      "Friday, July 4",
+      "Monday, July 7",
+      "Friday, August 29",
+      "Thursday evening"
+     ],
+     "answer": 0,
+     "explain": "return it to me by Friday, July 4."
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the email, what is true about the dress code?",
+     "options": [
+      "Jeans are acceptable from Monday to Thursday.",
+      "Suits are required every day.",
+      "Jeans are not allowed.",
+      "Fridays require formal clothes."
+     ],
+     "answer": 0,
+     "explain": "jeans are acceptable from Monday to Thursday."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Grace read her own email four times?",
+     "options": [
+      "It is her first professional email and she wants it to be correct.",
+      "She forgot the address.",
+      "Her cousin told her to.",
+      "The email was very long."
+     ],
+     "answer": 0,
+     "explain": "這是她第一封正式書信，她想確保沒有錯。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Other duties as assigned\" most likely means...",
+     "options": [
+      "any extra tasks her supervisor gives her",
+      "duties she can refuse",
+      "tasks for other interns",
+      "her lunch break"
+     ],
+     "answer": 0,
+     "explain": "指主管另外交辦的任何事項。"
+    }
+   ],
+   "gloss": {
+    "acceptable": "可以接受的",
+    "accounting": "會計",
+    "address": "地址",
+    "advice": "建議",
+    "agreement": "合約；協議",
+    "all": "全部",
+    "answer": "答案；回答",
+    "any": "任何",
+    "applied": "申請；報名（過去式）",
+    "arrive": "抵達",
+    "ask": "問；要求",
+    "assigned": "被指派（過去分詞）",
+    "assisting": "協助",
+    "attached": "附上（過去式）",
+    "back": "後面",
+    "before": "在…之前",
+    "begin": "開始",
+    "behalf": "on behalf of 代表；替",
+    "best": "最好的",
+    "between": "在…之間",
+    "bring": "帶來",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "building": "建造；蓋房子的",
+    "business": "生意",
+    "called": "叫做；名為",
+    "card": "卡片",
+    "carefully": "小心地",
+    "casual": "休閒的",
+    "code": "程式碼；寫程式",
+    "comfortable": "舒適的",
+    "commerce": "商業",
+    "company": "公司",
+    "contact": "聯絡",
+    "cousin": "表（堂）兄弟姊妹",
+    "customer": "顧客",
+    "data": "資料",
+    "dates": "日期",
+    "day": "天",
+    "dear": "親愛的",
+    "delighted": "非常高興的",
+    "department": "部門",
+    "description": "說明；描述",
+    "devices": "裝置（複數）",
+    "documents": "文件（複數）",
+    "don't": "不（do not）",
+    "down": "向下",
+    "dress": "洋裝；禮服",
+    "duties": "職責（複數）",
+    "early": "初；早的",
+    "email": "電子郵件",
+    "end": "結尾",
+    "evening": "傍晚；晚上",
+    "ever": "曾經",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "extension": "分機",
+    "facilities": "設施（複數）",
+    "feedback": "意見回饋",
+    "feel": "覺得",
+    "find": "找到",
+    "firm": "公司；事務所",
+    "first": "第一",
+    "five": "五",
+    "floor": "地板",
+    "following": "追蹤中",
+    "forward": "向前",
+    "found": "找到（過去式）",
+    "four": "四",
+    "fridays": "每個星期五",
+    "gave": "給（過去式）",
+    "graduated": "畢業（過去式）",
+    "guide": "嚮導；引導",
+    "helping": "幫忙",
+    "high": "高的（high school 高中）",
+    "home": "家",
+    "human": "人類（的）",
+    "id": "身分證（ID）",
+    "inbox": "收件匣",
+    "include": "包括；接納",
+    "including": "包括",
+    "intern": "實習生",
+    "internship": "實習",
+    "internships": "實習（複數）",
+    "introduction": "引言；介紹",
+    "jeans": "牛仔褲",
+    "job": "工作",
+    "laptop": "筆電",
+    "last": "最後的",
+    "launch": "上市；發表",
+    "life": "生活；人生",
+    "listed": "列出（過去式）",
+    "look": "看起來",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "manager": "經理",
+    "market": "市場",
+    "marketing": "行銷",
+    "materials": "資料（複數）",
+    "meant": "意思是（過去式）",
+    "meetings": "會議（複數）",
+    "most": "大部分",
+    "national": "國家的；national ID card 國民身分證",
+    "necessary": "必要的",
+    "never": "從來沒有",
+    "night": "晚上",
+    "office": "辦公室",
+    "older": "更年長的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "organize": "組織；安排",
+    "other": "其他的",
+    "own": "自己的",
+    "p": "（p.m. 下午）",
+    "part": "部分；一段",
+    "pass": "傳球；傳遞",
+    "passport": "護照",
+    "phone": "手機",
+    "photo": "照片",
+    "please": "請；拜託",
+    "polite": "有禮貌的",
+    "prepare": "準備",
+    "preparing": "準備",
+    "pressed": "按下（過去式）",
+    "product": "產品",
+    "products": "產品（複數）",
+    "professional": "職業的",
+    "provided": "提供（過去分詞）",
+    "questions": "問題（複數）",
+    "read": "讀",
+    "realized": "發現；意識到",
+    "received": "收到",
+    "regards": "問候；Best regards 敬祝順心",
+    "rejection": "拒絕",
+    "remember": "記得",
+    "replies": "回覆（複數）",
+    "reply": "回覆",
+    "research": "研究；查資料",
+    "resources": "資源；Human Resources 人力資源部",
+    "responding": "回覆",
+    "responsibilities": "職責（複數）",
+    "return": "歸還",
+    "run": "跑",
+    "say": "說",
+    "scanned": "掃描（過去式）",
+    "school": "學校",
+    "security": "安全",
+    "send": "傳送",
+    "senior": "（高中）四年級生",
+    "sent": "傳送（send 的過去式）",
+    "session": "一堂（課）；一段時間",
+    "short": "短的",
+    "sign": "牌子；標誌；報名（sign up）",
+    "signed": "簽名（過去式）",
+    "smart": "聰明的",
+    "some": "一些",
+    "something": "某個東西",
+    "start": "開始",
+    "subject": "主旨",
+    "such": "像是（such as）",
+    "summer": "夏天；暑假",
+    "supervisor": "主管",
+    "tasks": "任務（複數）",
+    "tea": "茶",
+    "team": "隊伍",
+    "technology": "技術；科技",
+    "ten": "十",
+    "th": "（日期序數詞尾）",
+    "that's": "那是（that is）",
+    "three": "三",
+    "times": "次",
+    "tour": "參觀；導覽",
+    "tower": "大樓",
+    "training": "訓練",
+    "try": "試",
+    "twelve": "十二",
+    "twice": "兩次",
+    "two": "二",
+    "understand": "懂",
+    "university": "大學",
+    "useful": "有用的",
+    "wear": "穿著",
+    "weeks": "星期（複數）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "whatever": "不管什麼",
+    "wondered": "想知道（過去式）",
+    "worked": "工作",
+    "working": "運作",
+    "write": "寫",
+    "written": "寫（過去分詞）",
+    "years": "年；歲",
+    "young": "年輕的",
+    "yourself": "你自己"
+   }
+  },
+  {
+   "n": 2,
+   "title": "The Double Booking",
+   "zhTitle": "重複預約",
+   "words": [
+    {
+     "en": "agenda",
+     "pos": "n.",
+     "ipa": "/əˈdʒendə/",
+     "zh": "議程",
+     "exEn": "What's on the agenda today?",
+     "exZh": "今天議程有什麼？"
+    },
+    {
+     "en": "conference room",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnfərəns ruːm/",
+     "zh": "會議室",
+     "exEn": "The meeting is in Conference Room B.",
+     "exZh": "會議在 B 會議室。"
+    },
+    {
+     "en": "reschedule",
+     "pos": "v.",
+     "ipa": "/riːˈskedʒuːl/",
+     "zh": "重新安排時間",
+     "exEn": "Can we reschedule the meeting?",
+     "exZh": "我們可以改期開會嗎？",
+     "forms": "rescheduled"
+    },
+    {
+     "en": "participant",
+     "pos": "n.",
+     "ipa": "/pɑːrˈtɪsəpənt/",
+     "zh": "參加者",
+     "exEn": "There were twelve participants.",
+     "exZh": "共有十二位參加者。",
+     "forms": "participants"
+    },
+    {
+     "en": "available",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbəl/",
+     "zh": "有空的；可用的",
+     "exEn": "Are you available on Friday?",
+     "exZh": "你星期五有空嗎？"
+    },
+    {
+     "en": "confirm",
+     "pos": "v.",
+     "ipa": "/kənˈfɝːm/",
+     "zh": "確認",
+     "exEn": "Please confirm your attendance.",
+     "exZh": "請確認您是否出席。",
+     "forms": "confirmed"
+    },
+    {
+     "en": "conflict",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnflɪkt/",
+     "zh": "衝突；（時間）撞期",
+     "exEn": "I have a scheduling conflict.",
+     "exZh": "我時間撞期了。"
+    },
+    {
+     "en": "client",
+     "pos": "n.",
+     "ipa": "/ˈklaɪənt/",
+     "zh": "客戶",
+     "exEn": "We're meeting a client at two.",
+     "exZh": "我們兩點要見一位客戶。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "We apologize for the delay.",
+     "exZh": "我們對延誤深感抱歉。"
+    },
+    {
+     "en": "inconvenience",
+     "pos": "n.",
+     "ipa": "/ˌɪnkənˈviːniəns/",
+     "zh": "不便",
+     "exEn": "Sorry for any inconvenience.",
+     "exZh": "造成不便，敬請見諒。"
+    },
+    {
+     "en": "minutes",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/",
+     "zh": "會議紀錄",
+     "exEn": "Who will take the minutes?",
+     "exZh": "誰負責做會議紀錄？"
+    },
+    {
+     "en": "priority",
+     "pos": "n.",
+     "ipa": "/praɪˈɔːrəti/",
+     "zh": "優先事項",
+     "exEn": "Safety is our top priority.",
+     "exZh": "安全是我們的首要之務。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Two meetings had been booked in the same room at the same time.",
+     "zh": "同一間會議室在同一時間被訂了兩場會議。"
+    },
+    {
+     "en": "We apologize for any inconvenience this may cause.",
+     "zh": "若因此造成任何不便，敬請見諒。"
+    },
+    {
+     "en": "Could you take the minutes?",
+     "zh": "你可以做會議紀錄嗎？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Grace's first week passed quickly. She learned the names of thirty-two coworkers, how to use the coffee machine, and the difference between the company's three smart speakers, which looked almost identical. Her supervisor, Kevin Hsu, was friendly but extremely busy; he often answered her questions while walking between meetings. On Thursday afternoon, he stopped at her desk. \"Can you help me with something? I need you to set up Monday's planning meeting.\"",
+     "zh": "Grace 的第一週過得很快。她記住了三十二位同事的名字、學會用咖啡機，也搞清楚公司三款看起來幾乎一模一樣的智慧音箱有什麼不同。她的主管許 Kevin 很友善，但極度忙碌，常常一邊在會議之間走動一邊回答她的問題。星期四下午，他在她桌邊停下來。「可以幫我一個忙嗎？我需要你安排星期一的規劃會議。」"
+    },
+    {
+     "en": "He gave her a list. The meeting was for the launch of the company's newest product, a smart air purifier called the AiroOne. There would be eight participants from three departments. It needed a room with a large screen, and it would last two hours. Grace checked the online calendar, booked Conference Room C from 10:00 a.m. to 12:00 p.m., and sent the invitations. By Friday morning, seven people had confirmed. She felt very professional.",
+     "zh": "他給了她一份清單。這場會議是為了公司最新產品——一款叫做 AiroOne 的智慧空氣清淨機——的上市。會有來自三個部門的八位參加者，需要一間有大螢幕的會議室，會議長兩個小時。Grace 查了線上行事曆，訂了 C 會議室上午十點到十二點，並寄出邀請。到星期五早上，已經有七個人確認出席。她覺得自己很專業。"
+    },
+    {
+     "en": "On Friday at 4:30 p.m., she received a message from someone she didn't know: Linda Chen, Sales Department. \"Hi Grace, I think there is a mistake. Sales has had Conference Room C booked for Monday morning for two weeks. We are meeting an important client from Japan at 10:30. Could you please check?\" Grace's stomach dropped. She opened the calendar again and saw the problem immediately. Two meetings had been booked in the same room at the same time. The system should have stopped her, but it hadn't.",
+     "zh": "星期五下午四點半，她收到一位不認識的人的訊息：業務部 陳 Linda。「Grace 你好，我想有個錯誤。業務部兩週前就訂了星期一上午的 C 會議室，我們十點半要接待一位很重要的日本客戶。可以麻煩你確認一下嗎？」Grace 的心一沉。她再次打開行事曆，馬上就看到問題了：同一間會議室在同一時間被訂了兩場會議。系統本該阻止她，但沒有。"
+    },
+    {
+     "en": "Her first instinct was to hide, or to wait until Monday and hope someone else would solve it. Instead, she remembered her cousin's advice and tried to find a solution first. She checked every room. Conference Room A was too small. Room B was available on Monday, but only from 1:00 p.m. to 3:00 p.m. She checked each participant's calendar; all eight were free in the afternoon, except Kevin, who had a conflict: a call with a supplier at 2:00 p.m. that could possibly be moved.",
+     "zh": "她的第一個直覺是躲起來，或是等到星期一，希望別人會解決。但她想起表姊的建議，決定先試著找出解決辦法。她查了每一間會議室：A 會議室太小；B 會議室星期一有空，但只有下午一點到三點。她查了每位參加者的行事曆：八個人下午都有空，只有 Kevin 時間有衝突：他下午兩點要和一家供應商通電話，但那通電話或許可以挪。"
+    },
+    {
+     "en": "She walked to Kevin's desk with her notes and explained the situation in three sentences: what had happened, what the options were, and what she recommended. \"Sales should keep the room, because a client meeting is a higher priority,\" she said. \"If you can move your supplier call, we can use Room B from one to three.\" Kevin looked at her notes for a moment. \"Good. Move it,\" he said. \"And next time, call the calendar team when the system lets you double-book. That's a bug.\" Then he added, \"Thanks for not waiting until Monday.\"",
+     "zh": "她帶著筆記走到 Kevin 桌前，用三句話說明狀況：發生了什麼、有哪些選項，以及她的建議。「業務部應該保留那間會議室，因為客戶會議的優先順序比較高，」她說，「如果你能挪開和供應商的電話，我們可以用下午一點到三點的 B 會議室。」Kevin 看了她的筆記一會兒。「很好，就這樣改，」他說，「下次如果系統讓你重複預約，打給行事曆管理組，那是個 bug。」接著他補了一句：「謝謝你沒有拖到星期一。」"
+    },
+    {
+     "en": "Grace sent a new invitation with a short note: \"Please note that Monday's AiroOne planning meeting has been rescheduled to 1:00–3:00 p.m. in Conference Room B, due to a booking error. We apologize for any inconvenience this may cause. The agenda is attached.\" Then she wrote to Linda to apologize and confirm that the room was hers. Linda replied with a smiley face. On Monday, at the end of the meeting, Kevin turned to Grace. \"Could you take the minutes? You seem to be good at details.\"",
+     "zh": "Grace 寄出新的邀請，附上一段簡短說明：「請注意，由於預約錯誤，星期一的 AiroOne 規劃會議已改至下午一點到三點，地點 B 會議室。若因此造成任何不便，敬請見諒。議程請見附件。」接著她寫信向 Linda 道歉，並確認會議室歸業務部使用。Linda 回了一個笑臉。星期一會議結束時，Kevin 轉向 Grace。「你可以做會議紀錄嗎？你好像很擅長處理細節。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"reschedule\" mean?",
+     "options": [
+      "重新安排時間",
+      "確認",
+      "道歉",
+      "預約"
+     ],
+     "answer": 0,
+     "explain": "reschedule = 重新安排時間。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "inconvenience",
+      "convenience",
+      "inconsistent",
+      "incidence"
+     ],
+     "answer": 0,
+     "explain": "inconvenience 是「不便」。",
+     "speak": "inconvenience"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Sales should keep the room, because a client meeting is a higher ____.",
+     "options": [
+      "priority",
+      "conflict",
+      "agenda",
+      "participant"
+     ],
+     "answer": 0,
+     "explain": "priority = 優先事項。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the AiroOne?",
+     "options": [
+      "A smart air purifier",
+      "A smart speaker",
+      "A conference room",
+      "A client from Japan"
+     ],
+     "answer": 0,
+     "explain": "a smart air purifier called the AiroOne."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Linda Chen contact Grace?",
+     "options": [
+      "Sales had already booked the same room for a client meeting.",
+      "She wanted to join the meeting.",
+      "She needed a laptop.",
+      "She was Grace's new supervisor."
+     ],
+     "answer": 0,
+     "explain": "Sales has had Conference Room C booked for Monday morning for two weeks."
+    },
+    {
+     "type": "reading",
+     "prompt": "What time was the planning meeting moved to?",
+     "options": [
+      "1:00–3:00 p.m.",
+      "10:00 a.m.–12:00 p.m.",
+      "10:30 a.m.",
+      "2:00 p.m."
+     ],
+     "answer": 0,
+     "explain": "rescheduled to 1:00–3:00 p.m. in Conference Room B."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Kevin say Grace should do next time?",
+     "options": [
+      "Call the calendar team if the system allows a double booking",
+      "Cancel all meetings",
+      "Ask Linda first",
+      "Book two rooms"
+     ],
+     "answer": 0,
+     "explain": "call the calendar team when the system lets you double-book."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Kevin thank Grace \"for not waiting until Monday\"?",
+     "options": [
+      "She solved the problem quickly instead of hiding it.",
+      "She worked on the weekend.",
+      "She canceled the client meeting.",
+      "She brought coffee."
+     ],
+     "answer": 0,
+     "explain": "她沒有逃避，馬上提出解決方案。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Grace's stomach dropped.\" This means she suddenly felt...",
+     "options": [
+      "worried and shocked",
+      "hungry",
+      "sick from food",
+      "happy"
+     ],
+     "answer": 0,
+     "explain": "stomach dropped = 心一沉。"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "advice": "建議",
+    "afternoon": "下午",
+    "again": "再一次",
+    "air": "空中",
+    "all": "全部",
+    "almost": "幾乎",
+    "answered": "回答；回覆",
+    "any": "任何",
+    "apologize": "道歉",
+    "attached": "附上（過去式）",
+    "b": "B（代號）",
+    "because": "因為",
+    "between": "在…之間",
+    "book": "書",
+    "booked": "預訂（過去式）",
+    "booking": "預約；預訂",
+    "bug": "程式錯誤",
+    "busy": "忙碌的",
+    "calendar": "行事曆",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "cause": "原因",
+    "check": "檢查",
+    "checked": "檢查",
+    "coffee": "咖啡（coffee table 茶几）",
+    "company's": "公司的",
+    "conference": "會議",
+    "confirmed": "確認；證實（過去式）",
+    "conflict": "衝突",
+    "cousin's": "表姊的",
+    "coworkers": "同事（複數）",
+    "department": "部門",
+    "departments": "部門（複數）",
+    "desk": "書桌",
+    "details": "細節（複數）",
+    "didn't": "沒有（did not）",
+    "difference": "不同；差別",
+    "double": "重複的；雙重的",
+    "dropped": "掉落（過去式）",
+    "due": "due to 由於",
+    "each": "每一個",
+    "eight": "八",
+    "else": "其他",
+    "end": "結尾",
+    "error": "錯誤",
+    "every": "每一個",
+    "except": "除了",
+    "explained": "解釋",
+    "extremely": "極度地",
+    "face": "臉",
+    "felt": "覺得（feel 的過去式）",
+    "find": "找到",
+    "first": "第一",
+    "free": "免費的；空閒的",
+    "friendly": "友善的",
+    "gave": "給（過去式）",
+    "good": "好的",
+    "hadn't": "還沒有（had not）",
+    "happened": "發生",
+    "help": "幫忙",
+    "hi": "嗨",
+    "hide": "躲藏；藏",
+    "higher": "更高的",
+    "hope": "希望",
+    "hours": "小時（複數）",
+    "identical": "一模一樣的",
+    "immediately": "立刻",
+    "important": "重要的",
+    "instead": "反而；代替",
+    "instinct": "直覺",
+    "invitation": "邀請",
+    "invitations": "邀請（複數）",
+    "keep": "一直（keep + V-ing）；保留",
+    "know": "認識；知道",
+    "large": "大的",
+    "last": "最後的",
+    "launch": "上市；發表",
+    "learned": "學會了",
+    "lets": "讓",
+    "list": "名單",
+    "looked": "看了",
+    "m": "（p.m. 下午）",
+    "machine": "機器",
+    "meeting": "會議",
+    "meetings": "會議（複數）",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "moment": "一下子",
+    "monday's": "星期一的",
+    "morning": "早上",
+    "move": "移動",
+    "moved": "移動了",
+    "names": "名字（複數）",
+    "need": "需要",
+    "needed": "需要",
+    "new": "新的",
+    "newest": "最新的",
+    "next": "旁邊；下一個",
+    "note": "紙條；筆記",
+    "notes": "音符",
+    "often": "常常",
+    "one": "一；一個",
+    "online": "網路上",
+    "opened": "打開了",
+    "options": "選項（複數）",
+    "p": "（p.m. 下午）",
+    "participant's": "參加者的",
+    "participants": "參加者（複數）",
+    "passed": "通過（考試）；傳遞；（時間）過去",
+    "people": "人們",
+    "planning": "計畫",
+    "please": "請；拜託",
+    "possibly": "或許",
+    "problem": "問題",
+    "product": "產品",
+    "professional": "職業的",
+    "purifier": "清淨機",
+    "questions": "問題（複數）",
+    "quickly": "很快地",
+    "received": "收到",
+    "recommended": "建議（過去式）",
+    "remembered": "想起；記得",
+    "replied": "回答（過去式）",
+    "rescheduled": "改期（過去分詞）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sales": "業務部；銷售",
+    "same": "一樣的",
+    "saw": "看到了（see 的過去式）",
+    "screen": "螢幕；銀幕",
+    "seem": "似乎；顯得",
+    "sent": "傳送（send 的過去式）",
+    "sentences": "句子（複數）",
+    "set": "擺好（set up 擺好）",
+    "seven": "七",
+    "short": "短的",
+    "situation": "狀況",
+    "small": "小的",
+    "smart": "聰明的",
+    "smiley": "笑臉",
+    "solution": "解決辦法",
+    "solve": "解決；解開",
+    "someone": "某人",
+    "something": "某個東西",
+    "speakers": "音箱（複數）",
+    "stomach": "胃",
+    "stopped": "停止了",
+    "supervisor": "主管",
+    "supplier": "供應商",
+    "system": "系統",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "team": "隊伍",
+    "thanks": "謝謝",
+    "that's": "那是（that is）",
+    "think": "想；思考",
+    "thirty": "三十",
+    "three": "三",
+    "time": "時間；次",
+    "tried": "試過",
+    "turned": "轉；變成",
+    "two": "二",
+    "until": "直到",
+    "use": "使用",
+    "wait": "等",
+    "waiting": "等待",
+    "walked": "走",
+    "walking": "走路",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "while": "而；當…的時候",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 3,
+   "title": "One-Star Reviews",
+   "zhTitle": "一星評價",
+   "words": [
+    {
+     "en": "complaint",
+     "pos": "n.",
+     "ipa": "/kəmˈpleɪnt/",
+     "zh": "抱怨；客訴",
+     "exEn": "We received a complaint.",
+     "exZh": "我們收到一則客訴。",
+     "forms": "complaints"
+    },
+    {
+     "en": "customer service",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmɚ ˈsɝːvɪs/",
+     "zh": "客服",
+     "exEn": "Call customer service.",
+     "exZh": "打電話給客服。"
+    },
+    {
+     "en": "defective",
+     "pos": "adj.",
+     "ipa": "/dɪˈfektɪv/",
+     "zh": "有瑕疵的",
+     "exEn": "The product was defective.",
+     "exZh": "產品有瑕疵。"
+    },
+    {
+     "en": "refund",
+     "pos": "n./v.",
+     "ipa": "/ˈriːfʌnd/",
+     "zh": "退款",
+     "exEn": "I'd like a refund.",
+     "exZh": "我想要退款。"
+    },
+    {
+     "en": "replacement",
+     "pos": "n.",
+     "ipa": "/rɪˈpleɪsmənt/",
+     "zh": "替換品",
+     "exEn": "We'll send a replacement.",
+     "exZh": "我們會寄送替換品。"
+    },
+    {
+     "en": "warranty",
+     "pos": "n.",
+     "ipa": "/ˈwɔːrənti/",
+     "zh": "保固",
+     "exEn": "It has a two-year warranty.",
+     "exZh": "它有兩年保固。"
+    },
+    {
+     "en": "categorize",
+     "pos": "v.",
+     "ipa": "/ˈkætəɡəraɪz/",
+     "zh": "分類",
+     "exEn": "Categorize the feedback by topic.",
+     "exZh": "依主題把意見分類。",
+     "forms": "categorized"
+    },
+    {
+     "en": "frequent",
+     "pos": "adj.",
+     "ipa": "/ˈfriːkwənt/",
+     "zh": "頻繁的；常見的",
+     "exEn": "It's a frequent problem.",
+     "exZh": "這是常見的問題。"
+    },
+    {
+     "en": "instructions",
+     "pos": "n.",
+     "ipa": "/ɪnˈstrʌkʃənz/",
+     "zh": "說明；指示",
+     "exEn": "Follow the instructions.",
+     "exZh": "依照說明操作。"
+    },
+    {
+     "en": "unclear",
+     "pos": "adj.",
+     "ipa": "/ʌnˈklɪr/",
+     "zh": "不清楚的",
+     "exEn": "The manual is unclear.",
+     "exZh": "說明書寫得不清楚。"
+    },
+    {
+     "en": "summarize",
+     "pos": "v.",
+     "ipa": "/ˈsʌməraɪz/",
+     "zh": "總結；摘要",
+     "exEn": "Please summarize the report.",
+     "exZh": "請摘要這份報告。"
+    },
+    {
+     "en": "firmware",
+     "pos": "n.",
+     "ipa": "/ˈfɝːmwer/",
+     "zh": "韌體",
+     "exEn": "Update the firmware.",
+     "exZh": "更新韌體。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Most of the complaints were not about defective products.",
+     "zh": "大部分客訴其實不是產品瑕疵。"
+    },
+    {
+     "en": "The printed instructions were unclear.",
+     "zh": "紙本說明寫得不清楚。"
+    },
+    {
+     "en": "Could you summarize the main problems in one page?",
+     "zh": "你可以把主要問題整理成一頁嗎？"
+    }
+   ],
+   "reading": [
+    {
+     "en": "In her third week, Grace was given a task that nobody else wanted. Brightwave's best-selling product, a smart light bulb called the GlowMate, had received more than six hundred customer reviews and support emails in the past two months, and the average rating had dropped from 4.6 to 3.8 stars. Kevin asked her to read them all and categorize the complaints. \"Could you summarize the main problems in one page?\" he asked. \"The engineering team wants to know what to fix.\"",
+     "zh": "第三週，Grace 拿到一個沒人想做的任務。Brightwave 最暢銷的產品——一款叫 GlowMate 的智慧燈泡——過去兩個月收到六百多則顧客評論和客服信件，平均評分從 4.6 顆星掉到 3.8 顆星。Kevin 請她全部讀完並把客訴分類。「你可以把主要問題整理成一頁嗎？」他問，「工程團隊想知道要修什麼。」"
+    },
+    {
+     "en": "Grace created a spreadsheet with categories: \"bulb doesn't turn on,\" \"app problems,\" \"Wi-Fi connection,\" \"color quality,\" \"delivery,\" and \"other.\" Many of the emails were angry. One customer wrote, \"I've had this defective bulb for three days and it still won't connect. I want a full refund immediately.\" Another wrote, \"Third replacement in a month. Is anyone at your company actually testing these?\" A few were funny. One man complained that the bulb had turned purple during his wife's birthday dinner and ruined the photos.",
+     "zh": "Grace 建了一個試算表，分成幾個類別：「燈泡不亮」、「App 問題」、「Wi-Fi 連線」、「色彩品質」、「配送」和「其他」。很多信都很生氣。一位顧客寫道：「這個有瑕疵的燈泡我買了三天還是連不上，我要立刻全額退款。」另一位寫：「一個月內第三個替換品了。你們公司真的有人在測試嗎？」有些很好笑。一位先生抱怨燈泡在他太太的生日晚餐上變成紫色，毀了所有照片。"
+    },
+    {
+     "en": "After four days of reading, Grace noticed something surprising. Most of the complaints were not about defective products. The most frequent complaint was about the connection. Nearly sixty percent of them came from customers who could not connect the bulb to their home Wi-Fi network. When she read the details more carefully, she found the same pattern again and again: the problem had started after a firmware update in May. Customers with older routers were the most affected. And when they contacted customer service, they were told to \"restart the device,\" which didn't help.",
+     "zh": "讀了四天之後，Grace 發現一件令人意外的事：大部分客訴其實不是產品瑕疵。最常見的客訴是關於連線。將近百分之六十來自無法把燈泡連上家中 Wi-Fi 網路的顧客。她更仔細讀細節時，一再看到相同的模式：問題是五月一次韌體更新後開始的。使用舊型路由器的顧客受影響最大。而當他們聯絡客服時，得到的回答都是「重新啟動裝置」，但這沒有用。"
+    },
+    {
+     "en": "She also found a second, smaller pattern. About fifteen percent of the customers who had problems had not followed the setup steps in the right order, because the printed instructions were unclear. Step 4 told them to open the app, but the app only worked after Step 6, when the bulb had been turned on for thirty seconds. Grace tried the setup herself with a bulb from the storage room, following the instructions exactly. It failed. Then she did Step 6 first. It worked.",
+     "zh": "她還發現了第二個比較小的模式。遇到問題的顧客中，約百分之十五沒有照正確順序完成設定，因為紙本說明寫得不清楚。第四步叫他們打開 App，但 App 要到第六步、燈泡開啟三十秒之後才能運作。Grace 從倉庫拿了一顆燈泡，完全照說明自己試一次，失敗了。接著她先做第六步，成功了。"
+    },
+    {
+     "en": "Her one-page summary had three sections. First, the main problem: a firmware update had caused connection failures with older routers, and this accounted for most of the complaints. Second, a secondary problem: the setup instructions listed the steps in the wrong order. Third, a customer service issue: support staff were giving advice that did not solve the problem, which made customers angrier. She added a short list of recommendations, including updating the instructions and offering an extended warranty to affected customers.",
+     "zh": "她的一頁摘要分成三個部分。第一，主要問題：一次韌體更新造成燈泡與舊型路由器連線失敗，這占了大部分客訴。第二，次要問題：設定說明的步驟順序有誤。第三，客服問題：客服人員給的建議解決不了問題，讓顧客更生氣。她附上一份簡短的建議清單，包括更新說明書，以及為受影響的顧客延長保固。"
+    },
+    {
+     "en": "Kevin read the summary twice and forwarded it to the head of engineering without changing a word. Two days later, the engineering team confirmed that the firmware update had a compatibility problem with certain older routers, and they began working on a fix. The customer service team received new instructions that afternoon. At the weekly team meeting, Kevin mentioned the report. \"Six hundred emails,\" he said. \"Most people would have just counted the angry ones. Grace found out why they were angry.\" Grace pretended to look at her notes so that nobody would see her smile.",
+     "zh": "Kevin 把摘要讀了兩遍，一個字都沒改就轉寄給工程部主管。兩天後，工程團隊證實那次韌體更新與某些舊型路由器有相容性問題，並開始著手修正。客服團隊當天下午就收到了新的指示。在每週團隊會議上，Kevin 提到這份報告。「六百封信，」他說，「大部分人只會數有多少封在生氣。Grace 找出了他們為什麼生氣。」Grace 假裝看著筆記，免得大家看到她在笑。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"defective\" mean?",
+     "options": [
+      "有瑕疵的",
+      "不清楚的",
+      "頻繁的",
+      "受影響的"
+     ],
+     "answer": 0,
+     "explain": "defective = 有瑕疵的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "warranty",
+      "warrant",
+      "guarantee",
+      "variety"
+     ],
+     "answer": 0,
+     "explain": "warranty 是「保固」。",
+     "speak": "warranty"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The printed ____ were unclear.",
+     "options": [
+      "instructions",
+      "refunds",
+      "complaints",
+      "routers"
+     ],
+     "answer": 0,
+     "explain": "instructions = 說明。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What caused most of the complaints?",
+     "options": [
+      "A firmware update that caused Wi-Fi connection problems",
+      "Broken glass in the bulbs",
+      "Late deliveries",
+      "High prices"
+     ],
+     "answer": 0,
+     "explain": "the problem had started after a firmware update in May."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which customers were most affected?",
+     "options": [
+      "Customers with older routers",
+      "Customers in Japan",
+      "Customers who bought three bulbs",
+      "New customers only"
+     ],
+     "answer": 0,
+     "explain": "Customers with older routers were the most affected."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was wrong with the setup instructions?",
+     "options": [
+      "The steps were in the wrong order.",
+      "They were in the wrong language.",
+      "They were missing.",
+      "They were too long."
+     ],
+     "answer": 0,
+     "explain": "Step 4 told them to open the app, but the app only worked after Step 6."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which recommendation did Grace include?",
+     "options": [
+      "Offering an extended warranty to affected customers",
+      "Stopping all sales",
+      "Firing the support staff",
+      "Lowering the price"
+     ],
+     "answer": 0,
+     "explain": "offering an extended warranty to affected customers."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Kevin forward the summary without changing a word?",
+     "options": [
+      "It was clear and useful as it was.",
+      "He didn't read it.",
+      "He was too busy to edit it.",
+      "Grace asked him not to."
+     ],
+     "answer": 0,
+     "explain": "摘要清楚有用，不需修改。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"This accounted for most of the complaints.\" \"Accounted for\" means...",
+     "options": [
+      "made up; was the reason for",
+      "counted money for",
+      "explained to customers",
+      "ignored"
+     ],
+     "answer": 0,
+     "explain": "account for = 占……的比例；是……的原因。"
+    }
+   ],
+   "gloss": {
+    "accounted": "account for 占；是…的原因（過去式）",
+    "actually": "其實；真的",
+    "added": "補充；加上",
+    "advice": "建議",
+    "affected": "受影響的",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "angrier": "更生氣的",
+    "angry": "生氣的",
+    "another": "另一個",
+    "anyone": "任何人",
+    "app": "應用程式；App",
+    "asked": "問；請求",
+    "average": "平均的",
+    "because": "因為",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "birthday": "生日",
+    "brightwave's": "Brightwave 公司的",
+    "bulb": "燈泡",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "carefully": "小心地",
+    "categories": "類別（複數）",
+    "caused": "造成（過去式）",
+    "certain": "某些",
+    "changing": "改變",
+    "color": "顏色",
+    "company": "公司",
+    "compatibility": "相容性",
+    "complained": "抱怨（過去式）",
+    "complaints": "客訴（複數）",
+    "confirmed": "確認；證實（過去式）",
+    "connect": "連線",
+    "connection": "連線",
+    "contacted": "聯絡（過去式）",
+    "counted": "數（過去式）",
+    "created": "建立（過去式）",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "days": "天（複數）",
+    "defective": "有瑕疵的",
+    "delivery": "配送",
+    "details": "細節（複數）",
+    "device": "裝置",
+    "didn't": "沒有（did not）",
+    "dinner": "晚餐",
+    "doesn't": "不（does not）",
+    "dropped": "掉落（過去式）",
+    "during": "在…期間",
+    "else": "其他",
+    "emails": "電子郵件（複數）",
+    "engineering": "工程",
+    "exactly": "完全地；正好",
+    "extended": "延長的",
+    "failed": "失敗的",
+    "failures": "失敗（複數）",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "first": "第一",
+    "fix": "修理",
+    "followed": "遵循（過去式）",
+    "following": "追蹤中",
+    "forwarded": "轉寄（過去式）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "full": "滿的",
+    "funny": "好笑的",
+    "given": "被給予",
+    "giving": "給",
+    "head": "頭",
+    "help": "幫忙",
+    "herself": "她自己",
+    "home": "家",
+    "hundred": "百",
+    "i've": "我已經（I have）",
+    "immediately": "立刻",
+    "including": "包括",
+    "issue": "問題",
+    "know": "認識；知道",
+    "later": "之後",
+    "light": "輕的",
+    "list": "名單",
+    "listed": "列出（過去式）",
+    "look": "看起來",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "man": "男人",
+    "many": "很多",
+    "meeting": "會議",
+    "mentioned": "提到",
+    "month": "月",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "nearly": "將近",
+    "network": "網路",
+    "new": "新的",
+    "nobody": "沒有人",
+    "notes": "音符",
+    "noticed": "注意到",
+    "offering": "提供",
+    "older": "更年長的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "open": "打開",
+    "order": "順序；訂單",
+    "other": "其他的",
+    "page": "頁",
+    "past": "經過",
+    "pattern": "模式；規律",
+    "people": "人們",
+    "percent": "百分之…",
+    "photos": "照片",
+    "pretended": "假裝",
+    "printed": "印好的",
+    "problem": "問題",
+    "problems": "題目；問題（複數）",
+    "product": "產品",
+    "products": "產品（複數）",
+    "purple": "紫色的",
+    "quality": "品質",
+    "rating": "評分",
+    "read": "讀",
+    "reading": "閱讀",
+    "received": "收到",
+    "recommendations": "建議（複數）",
+    "replacement": "替換品",
+    "report": "報告",
+    "restart": "重新啟動",
+    "reviews": "評論（複數）",
+    "right": "右邊；對的",
+    "room": "房間",
+    "routers": "路由器（複數）",
+    "ruined": "毀掉（過去式）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "second": "第二；一秒",
+    "secondary": "次要的",
+    "seconds": "秒",
+    "sections": "部分（複數）",
+    "see": "看見",
+    "selling": "銷售",
+    "service": "服務；customer service 客服",
+    "setup": "設定",
+    "short": "短的",
+    "six": "六",
+    "sixty": "六十",
+    "smaller": "更小",
+    "smart": "聰明的",
+    "smile": "微笑",
+    "solve": "解決；解開",
+    "something": "某個東西",
+    "spreadsheet": "試算表",
+    "staff": "員工",
+    "stars": "星星；星等",
+    "started": "開始",
+    "step": "一步；舞步",
+    "steps": "步驟；舞步",
+    "still": "還是；仍然",
+    "storage": "倉庫；儲藏",
+    "summary": "摘要",
+    "support": "客服；支持",
+    "surprising": "令人驚訝的",
+    "task": "任務",
+    "team": "隊伍",
+    "testing": "測試",
+    "third": "第三",
+    "thirty": "三十",
+    "three": "三",
+    "told": "告訴（tell 的過去式）",
+    "tried": "試過",
+    "turn": "輪到的機會；轉動；變成",
+    "turned": "轉；變成",
+    "twice": "兩次",
+    "two": "二",
+    "update": "更新",
+    "updating": "更新",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "wants": "想要",
+    "week": "星期",
+    "weekly": "每週的",
+    "wife's": "太太的",
+    "won't": "不會（will not）",
+    "word": "字",
+    "worked": "工作",
+    "working": "運作",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 4,
+   "title": "The Itinerary",
+   "zhTitle": "出差行程",
+   "words": [
+    {
+     "en": "itinerary",
+     "pos": "n.",
+     "ipa": "/aɪˈtɪnəreri/",
+     "zh": "行程表",
+     "exEn": "Here is your travel itinerary.",
+     "exZh": "這是您的行程表。"
+    },
+    {
+     "en": "trade show",
+     "pos": "n.",
+     "ipa": "/ˈtreɪd ʃoʊ/",
+     "zh": "商展",
+     "exEn": "We have a booth at the trade show.",
+     "exZh": "我們在商展有一個攤位。"
+    },
+    {
+     "en": "booth",
+     "pos": "n.",
+     "ipa": "/buːθ/",
+     "zh": "攤位",
+     "exEn": "Visit our booth.",
+     "exZh": "歡迎參觀我們的攤位。"
+    },
+    {
+     "en": "accommodation",
+     "pos": "n.",
+     "ipa": "/əˌkɑːməˈdeɪʃən/",
+     "zh": "住宿",
+     "exEn": "Accommodation is included.",
+     "exZh": "包含住宿。"
+    },
+    {
+     "en": "reimburse",
+     "pos": "v.",
+     "ipa": "/ˌriːɪmˈbɝːs/",
+     "zh": "核銷；償還（費用）",
+     "exEn": "The company will reimburse your taxi fare.",
+     "exZh": "公司會核銷你的計程車費。",
+     "forms": "reimbursed"
+    },
+    {
+     "en": "receipt",
+     "pos": "n.",
+     "ipa": "/rɪˈsiːt/",
+     "zh": "收據",
+     "exEn": "Keep all your receipts.",
+     "exZh": "保留所有收據。",
+     "forms": "receipts"
+    },
+    {
+     "en": "depart",
+     "pos": "v.",
+     "ipa": "/dɪˈpɑːrt/",
+     "zh": "出發；離開",
+     "exEn": "The flight departs at 7:40.",
+     "exZh": "班機七點四十分起飛。",
+     "forms": "departs"
+    },
+    {
+     "en": "delay",
+     "pos": "n./v.",
+     "ipa": "/dɪˈleɪ/",
+     "zh": "延誤",
+     "exEn": "The flight was delayed.",
+     "exZh": "班機延誤了。",
+     "forms": "delayed"
+    },
+    {
+     "en": "distribute",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɪbjuːt/",
+     "zh": "分發",
+     "exEn": "Distribute the brochures.",
+     "exZh": "分發這些手冊。",
+     "forms": "distributing"
+    },
+    {
+     "en": "brochure",
+     "pos": "n.",
+     "ipa": "/broʊˈʃʊr/",
+     "zh": "手冊；簡介",
+     "exEn": "Take a brochure.",
+     "exZh": "拿一份簡介。",
+     "forms": "brochures"
+    },
+    {
+     "en": "potential",
+     "pos": "adj.",
+     "ipa": "/pəˈtenʃəl/",
+     "zh": "潛在的",
+     "exEn": "We met many potential customers.",
+     "exZh": "我們遇到很多潛在客戶。"
+    },
+    {
+     "en": "expense",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/",
+     "zh": "費用；開支",
+     "exEn": "Travel expenses are covered.",
+     "exZh": "差旅費用由公司支付。",
+     "forms": "expenses"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Please arrive at the airport no later than 5:40 a.m.",
+     "zh": "請最晚於清晨五點四十分抵達機場。"
+    },
+    {
+     "en": "Please keep all receipts for meals and transportation.",
+     "zh": "請保留所有餐費與交通費的收據。"
+    },
+    {
+     "en": "The flight had been delayed by three hours.",
+     "zh": "班機延誤了三個小時。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "In her fifth week, Grace learned that she would travel to Singapore for the Asia Smart Living Expo, a three-day trade show where Brightwave would present the AiroOne to distributors and journalists. She had never been on a business trip before. The day before departure, she received her itinerary from Wendy Lo, the team's office coordinator.",
+     "zh": "第五週，Grace 得知她要去新加坡參加亞洲智慧生活展，那是一場為期三天的商展，Brightwave 會在展會上向經銷商和記者介紹 AiroOne。她以前從沒出過差。出發前一天，她收到團隊行政協調 羅 Wendy 寄來的行程表。"
+    },
+    {
+     "en": "\"Travel Itinerary: Asia Smart Living Expo, Singapore. Tuesday, August 5: Your flight (BW-related staff group booking, Flight SQ 877) departs from Taoyuan Terminal 2 at 7:40 a.m. Please arrive at the airport no later than 5:40 a.m. Accommodation: Harbor View Hotel, two nights, breakfast included. The hotel is a ten-minute walk from the exhibition center. Wednesday, August 6, and Thursday, August 7: Expo days. Our booth, number C-112, opens at 9:00 a.m. and closes at 6:00 p.m. Friday, August 8: Return flight departs at 3:15 p.m.\"",
+     "zh": "「差旅行程表：亞洲智慧生活展，新加坡。八月五日星期二：您的班機（公司團體訂位，SQ 877 航班）上午七點四十分從桃園第二航廈出發。請最晚於清晨五點四十分抵達機場。住宿：港景飯店，兩晚，含早餐。飯店步行十分鐘即可到達展覽中心。八月六日星期三及八月七日星期四：展覽日。我們的攤位編號 C-112，上午九點開放，下午六點關閉。八月八日星期五：回程班機下午三點十五分起飛。」"
+    },
+    {
+     "en": "\"Expenses: Brightwave will reimburse reasonable expenses for meals and local transportation up to NT$2,000 per day. Please keep all receipts for meals and transportation, and submit them with an expense form within two weeks of your return. Note that alcohol and personal purchases cannot be reimbursed. Your responsibilities at the booth include greeting visitors, distributing brochures, collecting contact information from potential customers, and demonstrating the AiroOne app.\"",
+     "zh": "「費用：Brightwave 將核銷合理的餐費與當地交通費，每日上限新台幣兩千元。請保留所有餐費與交通費的收據，並於返國後兩週內連同費用申請單一併提交。請注意，酒類與個人購物恕不核銷。您在攤位的職責包括接待訪客、分發手冊、收集潛在客戶的聯絡資料，以及示範 AiroOne App。」"
+    },
+    {
+     "en": "Grace arrived at Taoyuan Airport at 5:30 a.m., proud to be ten minutes early. At 6:15, the board above the gate changed. The flight had been delayed by three hours because of a typhoon near Hong Kong. The team would arrive in Singapore in the late afternoon instead of the early afternoon, which meant they would have less time to set up the booth. Kevin made two phone calls, then gathered everyone. \"Plan B,\" he said. \"We set up tonight instead of this afternoon.\"",
+     "zh": "Grace 清晨五點半到了桃園機場，很得意自己早到十分鐘。六點十五分，登機門上方的看板變了：因為香港附近有颱風，班機延誤三個小時。團隊會在傍晚而不是午後抵達新加坡，這代表他們佈置攤位的時間會變少。Kevin 打了兩通電話，然後把大家集合起來。「B 計畫，」他說，「我們改成今晚佈置，而不是下午。」"
+    },
+    {
+     "en": "They didn't reach the exhibition center until 7:30 p.m., and the hall closed to exhibitors at 10:00 p.m. For two and a half hours, the team worked without stopping. Grace unpacked two hundred brochures, connected six demonstration units to the Wi-Fi, and discovered that the banner had been printed with the wrong product name: \"AiroOn.\" There was no time to print a new one. Instead, Kevin's colleague Ben used black tape to make a very convincing letter \"e.\" At 9:58 p.m., they turned off the lights.",
+     "zh": "他們晚上七點半才到展覽中心，而展館十點就不讓參展商進出。整整兩個半小時，團隊一刻也沒停。Grace 拆開兩百份手冊、把六台展示機連上 Wi-Fi，還發現布條把產品名稱印錯了，印成「AiroOn」。沒時間重印了，於是 Kevin 的同事 Ben 用黑色膠帶做了一個以假亂真的字母「e」。晚上九點五十八分，他們關了燈。"
+    },
+    {
+     "en": "The next two days were the most exhausting and the most exciting of Grace's summer. She spoke to more than a hundred visitors, collected forty-three business cards, and explained the AiroOne app so many times that she started explaining it in her sleep. A buyer from a Malaysian electronics chain asked her a technical question she couldn't answer. Instead of guessing, she said, \"That's a great question. Let me find out and email you by tomorrow.\" She did. On the flight home, Kevin told her that the buyer had requested a sample order.",
+     "zh": "接下來兩天是 Grace 整個暑假最累、也最興奮的日子。她和一百多位訪客交談，收了四十三張名片，把 AiroOne App 解釋了太多次，連睡覺都在解釋。一位馬來西亞電子連鎖店的採購問了一個她答不出來的技術問題。她沒有亂猜，而是說：「這是個好問題，讓我查清楚，明天前寄信給您。」她做到了。回程的飛機上，Kevin 告訴她，那位採購已經下了一張樣品訂單。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"reimburse\" mean?",
+     "options": [
+      "核銷；償還費用",
+      "分發",
+      "延誤",
+      "出發"
+     ],
+     "answer": 0,
+     "explain": "reimburse = 償還（代墊的費用）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "itinerary",
+      "literary",
+      "inventory",
+      "itinerant"
+     ],
+     "answer": 0,
+     "explain": "itinerary 是「行程表」。",
+     "speak": "itinerary"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Please keep all ____ for meals and transportation.",
+     "options": [
+      "receipts",
+      "brochures",
+      "booths",
+      "delays"
+     ],
+     "answer": 0,
+     "explain": "receipts = 收據。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the maximum daily amount for meals and local transportation?",
+     "options": [
+      "NT$2,000",
+      "NT$200",
+      "NT$20,000",
+      "There is no limit."
+     ],
+     "answer": 0,
+     "explain": "up to NT$2,000 per day."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which expense CANNOT be reimbursed?",
+     "options": [
+      "Alcohol",
+      "Taxi fares",
+      "Lunch",
+      "Bus tickets"
+     ],
+     "answer": 0,
+     "explain": "alcohol and personal purchases cannot be reimbursed."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the flight delayed?",
+     "options": [
+      "A typhoon near Hong Kong",
+      "A problem with the plane",
+      "The airport was closed",
+      "Kevin was late"
+     ],
+     "answer": 0,
+     "explain": "because of a typhoon near Hong Kong."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the team fix the banner?",
+     "options": [
+      "They used black tape to make the letter \"e\".",
+      "They printed a new one.",
+      "They threw it away.",
+      "They wrote on it with a pen."
+     ],
+     "answer": 0,
+     "explain": "Ben used black tape to make a very convincing letter \"e.\""
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the buyer probably request a sample order?",
+     "options": [
+      "Grace answered honestly and followed up quickly.",
+      "Grace gave a discount.",
+      "The booth was the biggest.",
+      "Kevin called him."
+     ],
+     "answer": 0,
+     "explain": "她沒亂猜，隔天就寄信回覆。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"No later than 5:40 a.m.\" means...",
+     "options": [
+      "at 5:40 a.m. or earlier",
+      "after 5:40 a.m.",
+      "exactly at 7:40 a.m.",
+      "any time in the morning"
+     ],
+     "answer": 0,
+     "explain": "no later than = 不晚於。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "afternoon": "下午",
+    "airport": "機場",
+    "alcohol": "酒類",
+    "all": "全部",
+    "answer": "答案；回答",
+    "app": "應用程式；App",
+    "arrive": "抵達",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "b": "B（代號）",
+    "banner": "布條",
+    "because": "因為",
+    "before": "在…之前",
+    "black": "黑色的",
+    "board": "棋盤",
+    "booking": "預約；預訂",
+    "breakfast": "早餐",
+    "brochures": "手冊（複數）",
+    "business": "生意",
+    "buyer": "採購人員",
+    "calls": "取名為；叫",
+    "cannot": "不能",
+    "cards": "卡片；business cards 名片",
+    "center": "中央",
+    "chain": "鍊子",
+    "changed": "改變（過去式）",
+    "closed": "閉上；關上",
+    "closes": "關閉",
+    "colleague": "同事",
+    "collected": "收集；收走",
+    "collecting": "收集",
+    "connected": "連上（過去式）",
+    "contact": "聯絡",
+    "convincing": "以假亂真的；有說服力的",
+    "coordinator": "負責人；協調人",
+    "couldn't": "不能（could not）",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "days": "天（複數）",
+    "delayed": "延誤（過去分詞）",
+    "demonstrating": "示範",
+    "demonstration": "示範用的",
+    "departs": "出發",
+    "departure": "出發",
+    "didn't": "沒有（did not）",
+    "discovered": "發現",
+    "distributing": "分發",
+    "distributors": "經銷商（複數）",
+    "e": "（e.g. 的一部分）",
+    "early": "初；早的",
+    "electronics": "電子產品",
+    "email": "電子郵件",
+    "everyone": "每個人",
+    "exciting": "令人興奮的",
+    "exhausting": "令人筋疲力盡的",
+    "exhibition": "展覽",
+    "exhibitors": "參展商（複數）",
+    "expenses": "費用（複數）",
+    "explained": "解釋",
+    "explaining": "解釋",
+    "expo": "博覽會；展覽",
+    "fifth": "第五",
+    "find": "找到",
+    "flight": "班機",
+    "form": "表單",
+    "forty": "四十",
+    "gate": "大門；校門",
+    "gathered": "聚集",
+    "great": "很棒的",
+    "greeting": "接待；問候",
+    "group": "團體；一群",
+    "guessing": "猜測",
+    "half": "一半",
+    "hall": "大廳",
+    "home": "家",
+    "hotel": "飯店",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "include": "包括；接納",
+    "included": "包括（過去式）",
+    "information": "資訊",
+    "instead": "反而；代替",
+    "journalists": "記者（複數）",
+    "keep": "一直（keep + V-ing）；保留",
+    "late": "晚的",
+    "later": "之後",
+    "learned": "學會了",
+    "less": "更少的",
+    "let": "讓（let's 我們一起…吧）",
+    "letter": "字母",
+    "lights": "燈光",
+    "living": "生活的（living room 客廳）",
+    "local": "當地的",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "many": "很多",
+    "meals": "餐（複數）",
+    "meant": "意思是（過去式）",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "more": "更多",
+    "most": "大部分",
+    "name": "名字",
+    "near": "近的",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nights": "晚上",
+    "note": "紙條；筆記",
+    "number": "號碼",
+    "office": "辦公室",
+    "one": "一；一個",
+    "opens": "打開",
+    "order": "順序；訂單",
+    "p": "（p.m. 下午）",
+    "per": "每",
+    "personal": "個人的",
+    "phone": "手機",
+    "plan": "計畫",
+    "please": "請；拜託",
+    "present": "禮物",
+    "print": "印刷",
+    "printed": "印好的",
+    "product": "產品",
+    "proud": "以…為榮",
+    "purchases": "購物（複數）",
+    "question": "題目；問題",
+    "reach": "抵達",
+    "reasonable": "合理的",
+    "receipts": "收據（複數）",
+    "received": "收到",
+    "reimbursed": "核銷（過去分詞）",
+    "related": "相關的",
+    "requested": "要求（過去式）",
+    "responsibilities": "職責（複數）",
+    "return": "歸還",
+    "said": "說（say 的過去式）",
+    "sample": "樣品；樣本",
+    "set": "擺好（set up 擺好）",
+    "show": "表演給…看",
+    "six": "六",
+    "sleep": "睡覺",
+    "smart": "聰明的",
+    "spoke": "說話（speak 的過去式）",
+    "staff": "員工",
+    "started": "開始",
+    "stopping": "停下",
+    "submit": "提交",
+    "summer": "夏天；暑假",
+    "tape": "膠帶",
+    "team": "隊伍",
+    "team's": "團隊的",
+    "technical": "技術的",
+    "ten": "十",
+    "terminal": "航廈",
+    "that's": "那是（that is）",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "tonight": "今晚",
+    "trade": "貿易；trade show 商展",
+    "transportation": "交通運輸",
+    "travel": "差旅",
+    "trip": "出門；旅程",
+    "turned": "轉；變成",
+    "two": "二",
+    "typhoon": "颱風",
+    "units": "台；單位（複數）",
+    "unpacked": "拆開（過去式）",
+    "until": "直到",
+    "used": "使用",
+    "view": "景色",
+    "visitors": "訪客（複數）",
+    "walk": "走路",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "within": "在…之內",
+    "worked": "工作",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 5,
+   "title": "The Launch Crisis",
+   "zhTitle": "上市危機",
+   "words": [
+    {
+     "en": "launch",
+     "pos": "n./v.",
+     "ipa": "/lɔːntʃ/",
+     "zh": "上市；發表",
+     "exEn": "The launch is next Monday.",
+     "exZh": "下週一上市。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止期限",
+     "exEn": "We can't miss the deadline.",
+     "exZh": "我們不能錯過截止期限。"
+    },
+    {
+     "en": "shipment",
+     "pos": "n.",
+     "ipa": "/ˈʃɪpmənt/",
+     "zh": "一批貨；出貨",
+     "exEn": "The shipment arrived late.",
+     "exZh": "那批貨晚到了。"
+    },
+    {
+     "en": "supplier",
+     "pos": "n.",
+     "ipa": "/səˈplaɪɚ/",
+     "zh": "供應商",
+     "exEn": "We changed suppliers.",
+     "exZh": "我們換了供應商。"
+    },
+    {
+     "en": "inspect",
+     "pos": "v.",
+     "ipa": "/ɪnˈspekt/",
+     "zh": "檢查",
+     "exEn": "They inspected every unit.",
+     "exZh": "他們檢查了每一台。",
+     "forms": "inspected"
+    },
+    {
+     "en": "postpone",
+     "pos": "v.",
+     "ipa": "/poʊstˈpoʊn/",
+     "zh": "延後",
+     "exEn": "The launch was postponed.",
+     "exZh": "上市延後了。",
+     "forms": "postponed"
+    },
+    {
+     "en": "announcement",
+     "pos": "n.",
+     "ipa": "/əˈnaʊnsmənt/",
+     "zh": "公告",
+     "exEn": "Read the announcement.",
+     "exZh": "閱讀公告。"
+    },
+    {
+     "en": "transparent",
+     "pos": "adj.",
+     "ipa": "/trænsˈperənt/",
+     "zh": "透明的；坦誠的",
+     "exEn": "We want to be transparent with customers.",
+     "exZh": "我們想對顧客坦誠。"
+    },
+    {
+     "en": "reputation",
+     "pos": "n.",
+     "ipa": "/ˌrepjəˈteɪʃən/",
+     "zh": "聲譽",
+     "exEn": "The company has a good reputation.",
+     "exZh": "這家公司聲譽很好。"
+    },
+    {
+     "en": "pre-order",
+     "pos": "n./v.",
+     "ipa": "/ˌpriːˈɔːrdɚ/",
+     "zh": "預購",
+     "exEn": "Pre-orders open today.",
+     "exZh": "今天開放預購。",
+     "forms": "pre-orders"
+    },
+    {
+     "en": "compensate",
+     "pos": "v.",
+     "ipa": "/ˈkɑːmpənseɪt/",
+     "zh": "補償",
+     "exEn": "We will compensate you for the delay.",
+     "exZh": "我們會補償延誤。"
+    },
+    {
+     "en": "draft",
+     "pos": "n./v.",
+     "ipa": "/dræft/",
+     "zh": "草稿；起草",
+     "exEn": "Here's the first draft.",
+     "exZh": "這是初稿。",
+     "forms": "drafted"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "About ten percent of the filters failed the test.",
+     "zh": "大約百分之十的濾網沒通過測試。"
+    },
+    {
+     "en": "Should we postpone the launch or not?",
+     "zh": "我們該不該延後上市？"
+    },
+    {
+     "en": "We would rather be late than sell a product we can't stand behind.",
+     "zh": "我們寧可延後，也不要賣一個我們無法掛保證的產品。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The AiroOne launch was scheduled for Monday, August 18. Two thousand customers had already placed pre-orders, a popular tech reviewer had a video ready to publish, and the marketing team had paid for advertisements on three websites. On Wednesday, August 13, at 4:00 p.m., Grace was preparing launch-day social media posts when she noticed that every manager on the floor had disappeared into Conference Room B. Thirty minutes later, Kevin came out and asked her to join them.",
+     "zh": "AiroOne 預定八月十八日星期一上市。已經有兩千位顧客預購，一位知名科技評論者的影片準備發布，行銷團隊也在三個網站上買了廣告。八月十三日星期三下午四點，Grace 正在準備上市當天的社群貼文，發現樓層上所有主管都消失在 B 會議室裡。三十分鐘後，Kevin 走出來，請她一起加入。"
+    },
+    {
+     "en": "The problem was explained on the screen. The air filters for the first shipment came from a new supplier. When the quality team inspected a sample of five hundred units that morning, about ten percent of the filters failed the test; they were not sealed correctly, which meant some air could pass around the filter instead of through it. The units would still work, but not as well as Brightwave had promised. Replacement filters could be produced, but not until August 29, eleven days after the launch. With the launch deadline only five days away, there was no time to wait.",
+     "zh": "問題投影在螢幕上：第一批貨的空氣濾網來自一家新供應商。品管團隊當天早上抽檢五百台時，大約百分之十的濾網沒通過測試——它們沒有密封好，代表部分空氣可能從濾網周圍繞過去，而不是穿過濾網。機器仍然能運作，但效果不如 Brightwave 承諾的那麼好。替換濾網可以生產，但要到八月二十九日，也就是上市後十一天。離上市期限只剩五天，已經沒有時間等了。"
+    },
+    {
+     "en": "The room was divided. The head of sales argued that they should launch on time and send replacement filters later. \"Ninety percent of the units are perfect,\" he said. \"If we postpone, we lose the reviewer's video, the advertisements, and maybe our customers' trust.\" The head of quality disagreed. \"We don't know which units are defective. If a customer with asthma buys one of the bad ones, that's not a delay. That's a real problem.\" Everyone looked at the CEO, Ms. Ho, who had been silent so far.",
+     "zh": "會議室裡意見分歧。業務部主管主張準時上市，之後再寄替換濾網。「百分之九十的機器是完美的，」他說，「如果延後，我們會失去評論者的影片、廣告，也許還會失去顧客的信任。」品管部主管不同意。「我們不知道哪幾台有瑕疵。如果有氣喘的顧客買到不好的那一台，那就不是延誤，而是真正的問題。」大家都看向一直沉默的執行長何女士。"
+    },
+    {
+     "en": "\"Should we postpone the launch or not?\" she asked. Then, surprisingly, she turned to Grace. \"You've read six hundred customer emails this summer. What do our customers care about most?\" Grace's heart was pounding, but she had the data in her head. \"Honesty,\" she said. \"In the GlowMate emails, customers weren't angriest about the problem. They were angriest when they felt we weren't telling them the truth.\" Ms. Ho nodded slowly. \"We would rather be late than sell a product we can't stand behind,\" she said. \"We postpone. Two weeks.\"",
+     "zh": "「我們該不該延後上市？」她問。接著，出乎意料地，她轉向 Grace。「你這個暑假讀了六百封顧客來信。我們的顧客最在乎什麼？」Grace 心跳得很快，但數據就在她腦子裡。「誠實，」她說，「在 GlowMate 的信裡，顧客最生氣的不是問題本身，而是覺得我們沒有說實話。」何女士慢慢點頭。「我們寧可延後，也不要賣一個我們無法掛保證的產品，」她說，「延後，兩週。」"
+    },
+    {
+     "en": "The next eighteen hours were busy. Grace helped Kevin draft the announcement to pre-order customers. They wrote three versions. The first was full of vague phrases like \"unexpected circumstances.\" Kevin deleted it. \"Be transparent,\" he said. \"Tell them exactly what happened.\" The final email explained that a quality check had found a problem with some filters from a new supplier, that the launch would be postponed to September 1, and that every pre-order customer would receive a free extra filter, worth NT$890, to compensate them for the delay.",
+     "zh": "接下來的十八個小時非常忙碌。Grace 協助 Kevin 起草給預購顧客的公告，他們寫了三個版本。第一版充滿「突發狀況」這類模糊字眼，Kevin 刪掉了。「要透明，」他說，「明確告訴他們發生了什麼事。」最終版的信說明品管檢查發現新供應商的部分濾網有問題，上市將延到九月一日，而每位預購顧客都會免費獲得一個價值新台幣 890 元的額外濾網，作為延誤的補償。"
+    },
+    {
+     "en": "Grace expected a flood of angry replies. Instead, within twenty-four hours, only thirty-one customers canceled their pre-orders, and more than two hundred replied with messages of support. \"Thank you for being honest,\" one wrote. \"I'll wait.\" The tech reviewer agreed to publish his video on September 1 and even mentioned the delay in it, calling it \"a rare example of a company protecting its reputation the right way.\" Grace saved that comment in a folder she had started on her laptop. She called it \"Things I want to remember.\"",
+     "zh": "Grace 以為會湧進大量憤怒的回信。結果二十四小時內，只有三十一位顧客取消預購，卻有兩百多位回信表示支持。「謝謝你們這麼誠實，」有人寫道，「我願意等。」那位科技評論者同意在九月一日發布影片，甚至在影片裡提到延後這件事，稱之為「一家公司用正確方式保護自己聲譽的罕見例子」。Grace 把這則評論存進她筆電裡新開的一個資料夾，取名為「我想記住的事」。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"postpone\" mean?",
+     "options": [
+      "延後",
+      "檢查",
+      "補償",
+      "起草"
+     ],
+     "answer": 0,
+     "explain": "postpone = 延後。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "transparent",
+      "transport",
+      "transparency",
+      "transferred"
+     ],
+     "answer": 0,
+     "explain": "transparent 是「透明的；坦誠的」。",
+     "speak": "transparent"
+    },
+    {
+     "type": "cloze",
+     "prompt": "We would rather be late than sell a product we can't ____ behind.",
+     "options": [
+      "stand",
+      "stay",
+      "stop",
+      "step"
+     ],
+     "answer": 0,
+     "explain": "stand behind a product = 為產品掛保證。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was wrong with some of the filters?",
+     "options": [
+      "They were not sealed correctly.",
+      "They were the wrong color.",
+      "They were too expensive.",
+      "They were missing."
+     ],
+     "answer": 0,
+     "explain": "they were not sealed correctly."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the head of sales want to launch on time?",
+     "options": [
+      "Ninety percent of the units were perfect, and delay would cost them.",
+      "He didn't know about the problem.",
+      "The supplier asked him to.",
+      "Grace recommended it."
+     ],
+     "answer": 0,
+     "explain": "Ninety percent of the units are perfect... If we postpone, we lose..."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did pre-order customers receive?",
+     "options": [
+      "A free extra filter worth NT$890",
+      "A full refund",
+      "A new air purifier",
+      "A discount code"
+     ],
+     "answer": 0,
+     "explain": "every pre-order customer would receive a free extra filter, worth NT$890."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many customers canceled their pre-orders?",
+     "options": [
+      "Thirty-one",
+      "Two hundred",
+      "Two thousand",
+      "None"
+     ],
+     "answer": 0,
+     "explain": "only thirty-one customers canceled their pre-orders."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ms. Ho ask Grace for her opinion?",
+     "options": [
+      "Grace had read many customer emails and knew what customers cared about.",
+      "Grace was the head of quality.",
+      "Grace wanted to launch on time.",
+      "Ms. Ho didn't know anyone else."
+     ],
+     "answer": 0,
+     "explain": "Grace 讀過六百封顧客來信。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Vague phrases like 'unexpected circumstances'\" are phrases that are...",
+     "options": [
+      "not clear or specific",
+      "very honest",
+      "funny",
+      "too long"
+     ],
+     "answer": 0,
+     "explain": "vague = 含糊不清的。"
+    }
+   ],
+   "gloss": {
+    "advertisements": "廣告（複數）",
+    "after": "在…之後",
+    "agreed": "同意",
+    "air": "空中",
+    "already": "已經",
+    "angriest": "最生氣的",
+    "angry": "生氣的",
+    "argued": "主張；爭論（過去式）",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "asthma": "氣喘",
+    "away": "離開；遠離",
+    "b": "B（代號）",
+    "bad": "壞的；不好的",
+    "behind": "在…後面",
+    "busy": "忙碌的",
+    "buys": "買",
+    "called": "叫做；名為",
+    "calling": "打電話",
+    "came": "來（過去式）",
+    "can't": "不能",
+    "canceled": "取消（過去式）",
+    "care": "在乎",
+    "check": "檢查",
+    "circumstances": "狀況（複數）",
+    "comment": "評論；評語",
+    "company": "公司",
+    "conference": "會議",
+    "correctly": "正確地",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "customers'": "顧客們的",
+    "data": "資料",
+    "day": "天",
+    "days": "天（複數）",
+    "deadline": "截止期限",
+    "defective": "有瑕疵的",
+    "delay": "延誤；延後",
+    "deleted": "刪除（過去式）",
+    "disagreed": "不同意",
+    "disappeared": "消失（過去式）",
+    "divided": "意見分歧的",
+    "don't": "不（do not）",
+    "eighteen": "十八",
+    "eleven": "十一",
+    "email": "電子郵件",
+    "emails": "電子郵件（複數）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exactly": "完全地；正好",
+    "example": "例子",
+    "expected": "期望；應該",
+    "explained": "解釋",
+    "extra": "額外的",
+    "failed": "失敗的",
+    "far": "遠的",
+    "felt": "覺得（feel 的過去式）",
+    "filter": "濾網",
+    "filters": "濾網（複數）",
+    "final": "最後的",
+    "first": "第一",
+    "five": "五",
+    "flood": "大量湧入",
+    "floor": "地板",
+    "folder": "資料夾",
+    "found": "找到（過去式）",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "happened": "發生",
+    "head": "頭",
+    "heart": "心",
+    "helped": "幫忙",
+    "honest": "誠實的",
+    "honesty": "誠實",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "i'll": "我會（I will）",
+    "inspected": "檢查（過去式）",
+    "instead": "反而；代替",
+    "join": "參加",
+    "know": "認識；知道",
+    "laptop": "筆電",
+    "late": "晚的",
+    "later": "之後",
+    "launch": "上市；發表",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "lose": "輸",
+    "m": "（p.m. 下午）",
+    "manager": "經理",
+    "marketing": "行銷",
+    "maybe": "也許",
+    "meant": "意思是（過去式）",
+    "media": "媒體；social media 社群媒體",
+    "mentioned": "提到",
+    "messages": "訊息",
+    "minutes": "分鐘",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "ninety": "九十",
+    "nodded": "點頭",
+    "noticed": "注意到",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "order": "順序；訂單",
+    "orders": "訂單（複數）",
+    "p": "（p.m. 下午）",
+    "paid": "付錢（過去式）",
+    "pass": "傳球；傳遞",
+    "percent": "百分之…",
+    "perfect": "完美的",
+    "phrases": "詞句（複數）",
+    "placed": "下（訂單）（過去式）",
+    "popular": "受歡迎的",
+    "postponed": "延後（過去分詞）",
+    "posts": "張貼；上傳",
+    "pounding": "（心臟）砰砰跳",
+    "pre": "預先的（pre-order 預購）",
+    "preparing": "準備",
+    "problem": "問題",
+    "produced": "生產（過去分詞）",
+    "product": "產品",
+    "promised": "答應（過去式）",
+    "protecting": "保護",
+    "publish": "發布",
+    "quality": "品質",
+    "rare": "難得的；少見的",
+    "rather": "寧願（would rather）",
+    "read": "讀",
+    "ready": "準備好的",
+    "real": "真的",
+    "receive": "收到",
+    "remember": "記得",
+    "replacement": "替換品",
+    "replied": "回答（過去式）",
+    "replies": "回覆（複數）",
+    "reviewer": "評論者",
+    "reviewer's": "評論者的",
+    "right": "右邊；對的",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sales": "業務部；銷售",
+    "sample": "樣品；樣本",
+    "saved": "儲存（過去式）",
+    "scheduled": "預定（過去分詞）",
+    "screen": "螢幕；銀幕",
+    "sealed": "密封的",
+    "sell": "賣",
+    "send": "傳送",
+    "silent": "安靜的；沉默的",
+    "six": "六",
+    "slowly": "慢慢地",
+    "social": "社群的",
+    "some": "一些",
+    "stand": "站",
+    "started": "開始",
+    "still": "還是；仍然",
+    "summer": "夏天；暑假",
+    "supplier": "供應商",
+    "support": "客服；支持",
+    "surprisingly": "出乎意料地",
+    "team": "隊伍",
+    "tech": "科技",
+    "tell": "說；告訴",
+    "telling": "說",
+    "ten": "十",
+    "test": "考試；測試",
+    "thank": "謝謝",
+    "that's": "那是（that is）",
+    "things": "事情",
+    "thirty": "三十",
+    "thousand": "一千",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "trust": "信任",
+    "truth": "真相；事實",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "two": "二",
+    "unexpected": "突發的；意外的",
+    "units": "台；單位（複數）",
+    "until": "直到",
+    "vague": "模糊的",
+    "versions": "版本（複數）",
+    "video": "影片",
+    "wait": "等",
+    "want": "想要",
+    "way": "方式（by the way 對了）",
+    "websites": "網站（複數）",
+    "weeks": "星期（複數）",
+    "well": "好地；嗯",
+    "weren't": "不是（were not）",
+    "within": "在…之內",
+    "work": "工作；作品",
+    "worth": "值得",
+    "wrote": "寫（write 的過去式）",
+    "you've": "你們已經（you have）"
+   }
+  },
+  {
+   "n": 6,
+   "title": "The Reference Letter",
+   "zhTitle": "推薦信",
+   "words": [
+    {
+     "en": "presentation",
+     "pos": "n.",
+     "ipa": "/ˌpriːzenˈteɪʃən/",
+     "zh": "簡報",
+     "exEn": "She gave a great presentation.",
+     "exZh": "她做了一場很棒的簡報。"
+    },
+    {
+     "en": "evaluate",
+     "pos": "v.",
+     "ipa": "/ɪˈvæljueɪt/",
+     "zh": "評估",
+     "exEn": "We will evaluate your work.",
+     "exZh": "我們會評估你的工作。"
+    },
+    {
+     "en": "performance",
+     "pos": "n.",
+     "ipa": "/pɚˈfɔːrməns/",
+     "zh": "表現；績效",
+     "exEn": "Her performance was excellent.",
+     "exZh": "她的表現很優秀。"
+    },
+    {
+     "en": "initiative",
+     "pos": "n.",
+     "ipa": "/ɪˈnɪʃətɪv/",
+     "zh": "主動性；積極性",
+     "exEn": "He showed a lot of initiative.",
+     "exZh": "他非常積極主動。"
+    },
+    {
+     "en": "reliable",
+     "pos": "adj.",
+     "ipa": "/rɪˈlaɪəbəl/",
+     "zh": "可靠的",
+     "exEn": "He is a reliable worker.",
+     "exZh": "他是個可靠的員工。"
+    },
+    {
+     "en": "recommendation",
+     "pos": "n.",
+     "ipa": "/ˌrekəmenˈdeɪʃən/",
+     "zh": "推薦；建議",
+     "exEn": "I wrote a letter of recommendation.",
+     "exZh": "我寫了一封推薦信。"
+    },
+    {
+     "en": "colleague",
+     "pos": "n.",
+     "ipa": "/ˈkɑːliːɡ/",
+     "zh": "同事",
+     "exEn": "She is a respected colleague.",
+     "exZh": "她是備受尊敬的同事。",
+     "forms": "colleagues"
+    },
+    {
+     "en": "contribution",
+     "pos": "n.",
+     "ipa": "/ˌkɑːntrəˈbjuːʃən/",
+     "zh": "貢獻",
+     "exEn": "Thank you for your contribution.",
+     "exZh": "謝謝你的貢獻。",
+     "forms": "contributions"
+    },
+    {
+     "en": "feedback",
+     "pos": "n.",
+     "ipa": "/ˈfiːdbæk/",
+     "zh": "回饋意見",
+     "exEn": "Thanks for the feedback.",
+     "exZh": "謝謝你的意見。"
+    },
+    {
+     "en": "improvement",
+     "pos": "n.",
+     "ipa": "/ɪmˈpruːvmənt/",
+     "zh": "改進之處",
+     "exEn": "There is room for improvement.",
+     "exZh": "還有改進空間。"
+    },
+    {
+     "en": "candidate",
+     "pos": "n.",
+     "ipa": "/ˈkændɪdeɪt/",
+     "zh": "候選人；應徵者",
+     "exEn": "She is a strong candidate.",
+     "exZh": "她是很有力的人選。"
+    },
+    {
+     "en": "sincerely",
+     "pos": "adv.",
+     "ipa": "/sɪnˈsɪrli/",
+     "zh": "真誠地；（書信結尾）敬上",
+     "exEn": "Sincerely, Kevin Hsu",
+     "exZh": "許 Kevin 敬上"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each intern gave a fifteen-minute presentation.",
+     "zh": "每位實習生做一場十五分鐘的簡報。"
+    },
+    {
+     "en": "She consistently showed initiative.",
+     "zh": "她始終表現出積極主動的態度。"
+    },
+    {
+     "en": "I recommend her without hesitation.",
+     "zh": "我毫無保留地推薦她。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "In the last week of August, each intern gave a fifteen-minute presentation to the managers about what they had learned during the summer. Grace spent three evenings preparing. Her first version had twenty-five slides full of charts. When she practiced it in front of her cousin, her cousin fell asleep on slide eleven. The second version had eight slides and one simple message: \"Listen to customers, and tell them the truth.\" She organized it around three stories: the double booking, the GlowMate emails, and the AiroOne delay.",
+     "zh": "八月最後一週，每位實習生要向主管們做一場十五分鐘的簡報，說明這個暑假學到了什麼。Grace 花了三個晚上準備。她的第一版有二十五張投影片，塞滿圖表。在表姊面前練習時，表姊在第十一張睡著了。第二版只有八張投影片和一個簡單的訊息：「傾聽顧客，並對他們說實話。」她用三個故事組織內容：重複預約、GlowMate 的來信，以及 AiroOne 的延後。"
+    },
+    {
+     "en": "After the presentations, each intern had a private meeting with their supervisor to evaluate their performance. Kevin had a printed form on the table with five categories, from \"communication\" to \"teamwork.\" He went through each category and gave Grace specific examples of what she had done well. Then he said, \"Now the part that's more useful: feedback for improvement.\" He told her that she sometimes waited too long to ask for help, and that her emails, although polite, were often longer than necessary. \"Busy people read the first two lines,\" he said. \"Put the important thing there.\"",
+     "zh": "簡報結束後，每位實習生和主管單獨面談，評估實習表現。Kevin 桌上放著一張印好的表格，有五個項目，從「溝通」到「團隊合作」。他逐項說明，並舉出具體例子告訴 Grace 哪些地方做得很好。接著他說：「現在是比較有用的部分：需要改進的地方。」他告訴她，她有時候太晚求助，還有她的信雖然有禮貌，但常常比需要的長。「忙碌的人只讀前兩行，」他說，「把重要的事放在那裡。」"
+    },
+    {
+     "en": "At the end of the meeting, Kevin slid an envelope across the table. \"You'll need this someday,\" he said. \"Read it at home.\" That evening, Grace opened it at her desk. It was a letter of recommendation on Brightwave letterhead. \"To Whom It May Concern,\" it began. \"It is my pleasure to recommend Ms. Grace Tsai, who worked as a Product Marketing intern at Brightwave from July 7 to August 29. During this period, I was her direct supervisor.\"",
+     "zh": "面談結束時，Kevin 把一個信封推過桌面。「你總有一天會用到這個，」他說，「回家再看。」那天晚上，Grace 在書桌前打開它。那是一封印在 Brightwave 公司信紙上的推薦信。「敬啟者，」信的開頭寫著，「我很榮幸推薦蔡 Grace 小姐，她於七月七日至八月二十九日在 Brightwave 擔任產品行銷實習生。在此期間，我是她的直屬主管。」"
+    },
+    {
+     "en": "\"Ms. Tsai made several significant contributions to our team. She analyzed more than six hundred customer messages and identified the main cause of a serious product issue, which our engineering team later confirmed. At an international trade show in Singapore, she represented the company professionally and helped secure a new distribution partner. During a difficult product delay, she provided insight that directly influenced our decision. Throughout the summer, she consistently showed initiative, attention to detail, and a strong sense of responsibility.\"",
+     "zh": "「蔡小姐對我們的團隊做出了數項重要貢獻。她分析了六百多則顧客訊息，找出一項嚴重產品問題的主因，並經工程團隊證實。在新加坡的國際商展上，她專業地代表公司，並協助爭取到一位新的經銷合作夥伴。在一次困難的產品延後事件中，她提供的見解直接影響了我們的決策。整個暑假，她始終展現出積極主動、注重細節和強烈的責任感。」"
+    },
+    {
+     "en": "\"Her colleagues found her reliable and easy to work with. She accepts feedback well and improves quickly. I believe she would be an excellent candidate for any internship, scholarship, or position that requires clear thinking and honest communication. I recommend her without hesitation. Please feel free to contact me if you require further information. Sincerely, Kevin Hsu, Senior Product Manager, Brightwave Inc.\"",
+     "zh": "「她的同事都認為她可靠又容易合作。她樂於接受回饋，而且進步很快。我相信她會是任何需要清晰思考與誠實溝通的實習、獎學金或職位的優秀人選。我毫無保留地推薦她。如需進一步資訊，歡迎與我聯繫。Brightwave 公司資深產品經理 許 Kevin 敬上。」"
+    },
+    {
+     "en": "Grace read the letter three times, then put it carefully in a folder with her internship agreement and the boarding pass from Singapore. On her last day, the team gave her a GlowMate bulb with a note that said, \"May you never turn purple at a birthday dinner.\" She laughed so hard that she had to sit down. Two weeks later, on her first day of university, a professor asked the students to introduce themselves and describe something they had learned recently. Grace thought for a moment. \"Put the important thing in the first two lines,\" she said. Then she sat down.",
+     "zh": "Grace 把信讀了三遍，然後小心地把它跟實習合約和新加坡的登機證一起放進資料夾。最後一天，團隊送她一顆 GlowMate 燈泡，附上一張紙條寫著：「祝你永遠不會在生日晚餐上變成紫色。」她笑到得坐下來。兩週後，大學開學第一天，教授請學生自我介紹，並說一件最近學到的事。Grace 想了一下。「把重要的事放在前兩行，」她說，然後坐了下來。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"initiative\" mean?",
+     "options": [
+      "主動性；積極性",
+      "推薦人",
+      "貢獻",
+      "候選人"
+     ],
+     "answer": 0,
+     "explain": "initiative = 主動性。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "colleague",
+      "college",
+      "collect",
+      "collage"
+     ],
+     "answer": 0,
+     "explain": "colleague 是「同事」。",
+     "speak": "colleague"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I recommend her without ____.",
+     "options": [
+      "hesitation",
+      "feedback",
+      "reference",
+      "improvement"
+     ],
+     "answer": 0,
+     "explain": "without hesitation = 毫無保留、毫不猶豫。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the main message of Grace's presentation?",
+     "options": [
+      "Listen to customers, and tell them the truth.",
+      "Use more charts.",
+      "Always launch on time.",
+      "Work longer hours."
+     ],
+     "answer": 0,
+     "explain": "one simple message: \"Listen to customers, and tell them the truth.\""
+    },
+    {
+     "type": "reading",
+     "prompt": "What feedback for improvement did Kevin give?",
+     "options": [
+      "Ask for help sooner and write shorter emails.",
+      "Dress more formally.",
+      "Talk more in meetings.",
+      "Use more slides."
+     ],
+     "answer": 0,
+     "explain": "she sometimes waited too long to ask for help... emails... longer than necessary."
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the letter, what did Grace do at the trade show?",
+     "options": [
+      "Helped secure a new distribution partner",
+      "Designed the booth",
+      "Fixed the firmware",
+      "Canceled a meeting"
+     ],
+     "answer": 0,
+     "explain": "helped secure a new distribution partner."
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the purpose of the letter?",
+     "options": [
+      "To recommend Grace for future opportunities",
+      "To offer Grace a full-time job",
+      "To complain about Grace",
+      "To invite Grace to a party"
+     ],
+     "answer": 0,
+     "explain": "It was a letter of recommendation."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Grace introduce herself with \"Put the important thing in the first two lines\"?",
+     "options": [
+      "She had learned it from Kevin and was showing it in action.",
+      "She forgot her name.",
+      "She didn't want to talk.",
+      "Her professor asked for a quote."
+     ],
+     "answer": 0,
+     "explain": "她把 Kevin 的建議直接用在自我介紹上。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"To Whom It May Concern\" is used when...",
+     "options": [
+      "the writer doesn't know exactly who will read the letter",
+      "writing to a friend",
+      "writing to a family member",
+      "the letter is a complaint"
+     ],
+     "answer": 0,
+     "explain": "敬啟者：收信人不特定時使用。"
+    }
+   ],
+   "gloss": {
+    "accepts": "接受",
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "agreement": "合約；協議",
+    "although": "雖然",
+    "analyzed": "分析（過去式）",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "asleep": "睡著的",
+    "attention": "注意力；關注",
+    "began": "開始（begin 的過去式）",
+    "believe": "相信",
+    "birthday": "生日",
+    "boarding": "登機；boarding pass 登機證",
+    "booking": "預約；預訂",
+    "bulb": "燈泡",
+    "busy": "忙碌的",
+    "carefully": "小心地",
+    "categories": "類別（複數）",
+    "category": "類別",
+    "cause": "原因",
+    "charts": "圖表（複數）",
+    "clear": "清楚的",
+    "colleagues": "同事（複數）",
+    "communication": "溝通",
+    "company": "公司",
+    "concern": "與…有關；To Whom It May Concern 敬啟者",
+    "confirmed": "確認；證實（過去式）",
+    "consistently": "始終一致地",
+    "contact": "聯絡",
+    "contributions": "貢獻（複數）",
+    "cousin": "表（堂）兄弟姊妹",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "decision": "決定",
+    "delay": "延誤；延後",
+    "describe": "描述",
+    "desk": "書桌",
+    "detail": "細節",
+    "difficult": "困難的",
+    "dinner": "晚餐",
+    "direct": "直屬的；直接的",
+    "directly": "直接地",
+    "distribution": "經銷",
+    "double": "重複的；雙重的",
+    "down": "向下",
+    "during": "在…期間",
+    "each": "每一個",
+    "easy": "簡單的",
+    "eight": "八",
+    "eleven": "十一",
+    "emails": "電子郵件（複數）",
+    "end": "結尾",
+    "engineering": "工程",
+    "envelope": "信封",
+    "evening": "傍晚；晚上",
+    "evenings": "傍晚；晚上",
+    "examples": "例子（複數）",
+    "excellent": "優秀的",
+    "feedback": "意見回饋",
+    "feel": "覺得",
+    "fell": "跌倒（過去式）",
+    "fifteen": "十五",
+    "first": "第一",
+    "five": "五",
+    "folder": "資料夾",
+    "form": "表單",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "front": "前面",
+    "full": "滿的",
+    "further": "進一步的",
+    "gave": "給（過去式）",
+    "hard": "困難的；用力地",
+    "help": "幫忙",
+    "helped": "幫忙",
+    "hesitation": "猶豫",
+    "home": "家",
+    "honest": "誠實的",
+    "hundred": "百",
+    "identified": "找出（過去式）",
+    "important": "重要的",
+    "improves": "進步",
+    "influenced": "影響（過去式）",
+    "information": "資訊",
+    "insight": "見解",
+    "intern": "實習生",
+    "international": "國際的",
+    "internship": "實習",
+    "introduce": "介紹",
+    "issue": "問題",
+    "last": "最後的",
+    "later": "之後",
+    "laughed": "笑了",
+    "learned": "學會了",
+    "letter": "字母",
+    "letterhead": "公司信紙（信頭）",
+    "lines": "隊伍；行（複數）",
+    "listen": "聽",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "manager": "經理",
+    "managers": "主管；經理（複數）",
+    "marketing": "行銷",
+    "meeting": "會議",
+    "message": "訊息",
+    "messages": "訊息",
+    "minute": "分鐘",
+    "moment": "一下子",
+    "more": "更多",
+    "necessary": "必要的",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "note": "紙條；筆記",
+    "now": "現在",
+    "often": "常常",
+    "one": "一；一個",
+    "opened": "打開了",
+    "organized": "組織；分組",
+    "part": "部分；一段",
+    "partner": "合作夥伴",
+    "pass": "傳球；傳遞",
+    "people": "人們",
+    "performance": "表演",
+    "period": "一節課",
+    "please": "請；拜託",
+    "pleasure": "榮幸",
+    "polite": "有禮貌的",
+    "position": "職位",
+    "practiced": "練習了",
+    "preparing": "準備",
+    "presentation": "（上台）報告；簡報",
+    "presentations": "簡報（複數）",
+    "printed": "印好的",
+    "private": "私人的；私立的",
+    "product": "產品",
+    "professionally": "專業地",
+    "professor": "教授",
+    "provided": "提供（過去分詞）",
+    "purple": "紫色的",
+    "put": "放",
+    "quickly": "很快地",
+    "read": "讀",
+    "recently": "最近",
+    "recommend": "推薦",
+    "represented": "代表（過去式）",
+    "require": "需要",
+    "requires": "要求；規定",
+    "responsibility": "責任",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "scholarship": "獎學金",
+    "second": "第二；一秒",
+    "secure": "爭取到；確保",
+    "senior": "（高中）四年級生",
+    "sense": "感覺；sense of responsibility 責任感",
+    "serious": "嚴肅的",
+    "several": "幾個",
+    "show": "表演給…看",
+    "showed": "給…看",
+    "significant": "重要的；顯著的",
+    "simple": "簡單的",
+    "sit": "坐",
+    "six": "六",
+    "slid": "推過去；滑（過去式）",
+    "slide": "投影片",
+    "slides": "投影片（複數）",
+    "someday": "有一天",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "specific": "具體的",
+    "spent": "花（時間）",
+    "stories": "故事",
+    "strong": "強烈的",
+    "students": "學生們",
+    "summer": "夏天；暑假",
+    "supervisor": "主管",
+    "table": "桌子",
+    "team": "隊伍",
+    "teamwork": "團隊合作",
+    "tell": "說；告訴",
+    "that's": "那是（that is）",
+    "themselves": "他們自己",
+    "thing": "事情；東西",
+    "thinking": "想；思考",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "through": "穿過",
+    "throughout": "在整個…期間",
+    "times": "次",
+    "told": "告訴（tell 的過去式）",
+    "trade": "貿易；trade show 商展",
+    "truth": "真相；事實",
+    "turn": "輪到的機會；轉動；變成",
+    "twenty": "二十",
+    "two": "二",
+    "university": "大學",
+    "useful": "有用的",
+    "version": "版本",
+    "waited": "等待",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "well": "好地；嗯",
+    "went": "去（go 的過去式）",
+    "work": "工作；作品",
+    "worked": "工作",
+    "you'll": "你將會（you will）"
+   }
+  }
+ ]
+}
