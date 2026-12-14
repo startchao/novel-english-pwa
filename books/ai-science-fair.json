@@ -1,0 +1,2677 @@
+{
+ "id": "ai-science-fair",
+ "level": 4,
+ "title": "The AI Science Fair",
+ "titleZh": "AI 科展",
+ "author": "原創分級故事",
+ "levelNote": "L4・高一・英檢中級・每課約 450–500 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#1f7a8c",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "西雅圖的高一生 Daniel 和 Aisha 想用 AI 解決學校餐廳的剩食問題。他們很快發現，最難的不是寫程式，而是做對的決定。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Fifty Kilograms",
+   "zhTitle": "五十公斤",
+   "words": [
+    {
+     "en": "cafeteria",
+     "pos": "n.",
+     "ipa": "/ˌkæfəˈtɪriə/",
+     "zh": "（學校、公司的）餐廳",
+     "exEn": "We eat lunch in the cafeteria.",
+     "exZh": "我們在餐廳吃午餐。"
+    },
+    {
+     "en": "waste",
+     "pos": "n./v.",
+     "ipa": "/weɪst/",
+     "zh": "浪費；廢棄物",
+     "exEn": "Food waste is a big problem.",
+     "exZh": "剩食是個大問題。"
+    },
+    {
+     "en": "project",
+     "pos": "n.",
+     "ipa": "/ˈprɑːdʒekt/",
+     "zh": "專題；計畫",
+     "exEn": "Our science project is due in May.",
+     "exZh": "我們的科學專題五月要交。"
+    },
+    {
+     "en": "partner",
+     "pos": "n.",
+     "ipa": "/ˈpɑːrtnɚ/",
+     "zh": "夥伴；搭檔",
+     "exEn": "She is my lab partner.",
+     "exZh": "她是我的實驗搭檔。"
+    },
+    {
+     "en": "measure",
+     "pos": "v.",
+     "ipa": "/ˈmeʒɚ/",
+     "zh": "測量",
+     "exEn": "We measured the water every day.",
+     "exZh": "我們每天測量水量。",
+     "forms": "measured"
+    },
+    {
+     "en": "estimate",
+     "pos": "v./n.",
+     "ipa": "/ˈestəmeɪt/",
+     "zh": "估計",
+     "exEn": "I estimate it will take two hours.",
+     "exZh": "我估計要花兩個小時。",
+     "forms": "estimated"
+    },
+    {
+     "en": "artificial",
+     "pos": "adj.",
+     "ipa": "/ˌɑːrtəˈfɪʃəl/",
+     "zh": "人工的",
+     "exEn": "AI means artificial intelligence.",
+     "exZh": "AI 是人工智慧的意思。"
+    },
+    {
+     "en": "organized",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrɡənaɪzd/",
+     "zh": "有條理的",
+     "exEn": "She is very organized.",
+     "exZh": "她做事很有條理。"
+    },
+    {
+     "en": "solution",
+     "pos": "n.",
+     "ipa": "/səˈluːʃən/",
+     "zh": "解決辦法",
+     "exEn": "We need a better solution.",
+     "exZh": "我們需要更好的解決辦法。"
+    },
+    {
+     "en": "identify",
+     "pos": "v.",
+     "ipa": "/aɪˈdentəfaɪ/",
+     "zh": "辨識；找出",
+     "exEn": "Can you identify this bird?",
+     "exZh": "你認得出這是什麼鳥嗎？"
+    },
+    {
+     "en": "ambitious",
+     "pos": "adj.",
+     "ipa": "/æmˈbɪʃəs/",
+     "zh": "有雄心的；野心大的",
+     "exEn": "That's an ambitious plan.",
+     "exZh": "那是一個很有野心的計畫。"
+    },
+    {
+     "en": "propose",
+     "pos": "v.",
+     "ipa": "/prəˈpoʊz/",
+     "zh": "提議",
+     "exEn": "She proposed a new idea.",
+     "exZh": "她提出了一個新點子。",
+     "forms": "proposed"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The school threw away about fifty kilograms of food every day.",
+     "zh": "學校每天丟掉大約五十公斤的食物。"
+    },
+    {
+     "en": "What if a computer could identify the food on each tray?",
+     "zh": "如果電腦能辨識每個餐盤上的食物呢？"
+    },
+    {
+     "en": "It's ambitious, but it isn't impossible.",
+     "zh": "這很有野心，但不是不可能。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Daniel Huang had never paid attention to the trash cans in his school cafeteria until the day his science teacher made the whole class stand next to them for ten minutes. Ms. Okafor, who taught biology at Lakeview High School in Seattle, believed that good science started with good questions. \"Look,\" she said. \"Don't think yet. Just look.\" Daniel looked. Students walked past in a steady line and dropped their trays: half a sandwich, a full apple, a box of untouched broccoli.",
+     "zh": "黃 Daniel 從來沒注意過學校餐廳的垃圾桶，直到那天自然老師叫全班站在垃圾桶旁邊十分鐘。在西雅圖湖景高中教生物的 Okafor 老師相信，好的科學從好的問題開始。「看，」她說，「先不要想，只要看。」Daniel 看著。學生排成一條穩定的隊伍經過，把餐盤上的東西倒掉：半個三明治、一顆完整的蘋果、一盒完全沒碰過的花椰菜。"
+    },
+    {
+     "en": "Back in the classroom, Ms. Okafor announced the spring project. Every student would work with a partner to design a science fair project about a problem they had seen in their own school. \"The best projects,\" she added, \"are the ones that could actually change something.\" Daniel's partner was Aisha Rahman, a quiet, extremely organized girl who color-coded her notes and had never missed a deadline in her life. Daniel, who often started his homework at eleven p.m., was a little afraid of her.",
+     "zh": "回到教室，Okafor 老師宣布了春季專題。每個學生都要和一位夥伴合作，針對他們在自己學校看到的問題，設計一個科展專題。「最好的專題，」她補充，「是那些真的能改變一些事情的專題。」Daniel 的搭檔是 Aisha Rahman，一個安靜、極有條理的女生，她的筆記用顏色分類，這輩子從沒錯過一次截止日。常常晚上十一點才開始寫功課的 Daniel 有點怕她。"
+    },
+    {
+     "en": "Their first step was to measure the problem. For one week, with permission from the cafeteria manager, they weighed the food that students threw away at the end of each lunch period. Aisha recorded every number in a spreadsheet. The result surprised them both. The school threw away about fifty kilograms of food every day, which meant roughly nine thousand kilograms in a school year. \"That's the weight of two elephants,\" Aisha said, checking her estimate on her phone.",
+     "zh": "他們的第一步是測量問題的大小。在餐廳經理的同意下，他們花了一週，在每個午餐時段結束時秤學生丟掉的食物。Aisha 把每個數字記在試算表裡。結果讓他們兩個都很驚訝：學校每天丟掉大約五十公斤的食物，也就是說，一個學年大約九千公斤。「這相當於兩頭大象的重量，」Aisha 一邊說，一邊用手機核對她的估算。"
+    },
+    {
+     "en": "Knowing the total was useful, but it wasn't a solution. Which foods were being wasted, and why? Weighing every item by hand would take forever. That night, Daniel was playing online chess when an idea came to him. The chess app used artificial intelligence to analyze his games and tell him which moves were mistakes. \"What if a computer could identify the food on each tray?\" he texted Aisha. \"Take a photo before the tray goes into the trash, and let AI count what's left.\"",
+     "zh": "知道總量很有用，但那還不是解決辦法。被浪費的是哪些食物？為什麼？每一樣都用手秤要秤到天荒地老。那天晚上，Daniel 在下線上西洋棋時想到一個點子。那個西洋棋 App 用人工智慧分析他的棋局，告訴他哪幾步是失誤。「如果電腦能辨識每個餐盤上的食物呢？」他傳訊息給 Aisha，「在餐盤倒進垃圾桶之前拍張照，讓 AI 算剩下什麼。」"
+    },
+    {
+     "en": "Aisha didn't answer for twenty minutes, and Daniel assumed she thought it was a stupid idea. Then a long message arrived, with a numbered list. She had already researched free image-recognition tools, found three articles about similar projects at universities, and written down five problems they would have to solve. At the bottom, she wrote: \"It's ambitious, but it isn't impossible. Let's propose it tomorrow.\"",
+     "zh": "Aisha 二十分鐘都沒回，Daniel 以為她覺得這個點子很蠢。接著一則長訊息傳來，還附了編號清單。她已經查好免費的影像辨識工具，找到三篇大學做過類似專題的文章，還寫下他們必須解決的五個問題。最底下她寫著：「這很有野心，但不是不可能。我們明天就去提案吧。」"
+    },
+    {
+     "en": "The next day, they proposed the project to Ms. Okafor: a camera above the trash area, an AI model that could recognize different foods, and a weekly report for the cafeteria. Ms. Okafor listened carefully, asked several questions, and then approved it. But before they left, she said something that Daniel didn't fully understand until much later. \"Remember,\" she said, \"the technology is the easy part. The hard part is using it in a way that is fair to everyone.\"",
+     "zh": "隔天，他們向 Okafor 老師提案：在倒餐區上方裝一台攝影機、一個能辨識不同食物的 AI 模型，以及每週給餐廳的報告。Okafor 老師仔細聽完，問了幾個問題，然後批准了。但在他們離開前，她說了一句話，Daniel 直到很久以後才完全明白。「記住，」她說，「技術是簡單的部分。難的是用一種對每個人都公平的方式去使用它。」"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"estimate\" mean?",
+     "options": [
+      "估計",
+      "測量",
+      "辨識",
+      "提議"
+     ],
+     "answer": 0,
+     "explain": "estimate = 估計。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "artificial",
+      "official",
+      "artistic",
+      "artifact"
+     ],
+     "answer": 0,
+     "explain": "artificial 是「人工的」。",
+     "speak": "artificial"
+    },
+    {
+     "type": "cloze",
+     "prompt": "It's ____, but it isn't impossible.",
+     "options": [
+      "ambitious",
+      "organized",
+      "artificial",
+      "useful"
+     ],
+     "answer": 0,
+     "explain": "ambitious = 有野心的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much food does the school throw away every day?",
+     "options": [
+      "About fifty kilograms",
+      "About nine thousand kilograms",
+      "About two elephants",
+      "About five kilograms"
+     ],
+     "answer": 0,
+     "explain": "about fifty kilograms of food every day."
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Daniel get the idea of using AI?",
+     "options": [
+      "From his online chess app",
+      "From Ms. Okafor",
+      "From a university article",
+      "From the cafeteria manager"
+     ],
+     "answer": 0,
+     "explain": "The chess app used artificial intelligence to analyze his games."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Aisha do after Daniel's message?",
+     "options": [
+      "She researched tools and listed problems to solve.",
+      "She said it was a stupid idea.",
+      "She went to sleep.",
+      "She asked another partner."
+     ],
+     "answer": 0,
+     "explain": "She had already researched free image-recognition tools..."
+    },
+    {
+     "type": "infer",
+     "prompt": "What kind of person is Aisha?",
+     "options": [
+      "Careful and well prepared",
+      "Lazy and late",
+      "Rude and loud",
+      "Afraid of computers"
+     ],
+     "answer": 0,
+     "explain": "她用顏色分類筆記、從不錯過截止日，還列出問題清單。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Weighing every item by hand would take forever.\" This means it would...",
+     "options": [
+      "take an extremely long time",
+      "be very easy",
+      "be fun",
+      "cost a lot of money"
+     ],
+     "answer": 0,
+     "explain": "take forever = 花非常久的時間。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Daniel and Aisha plan an AI project to study food waste.",
+      "Daniel wins a chess game.",
+      "The cafeteria closes.",
+      "Ms. Okafor rejects their idea."
+     ],
+     "answer": 0,
+     "explain": "兩人規劃用 AI 研究剩食的專題。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "actually": "其實；真的",
+    "added": "補充；加上",
+    "afraid": "害怕的",
+    "already": "已經",
+    "analyze": "分析",
+    "announced": "宣布（過去式）",
+    "answer": "答案；回答",
+    "app": "應用程式；App",
+    "apple": "蘋果",
+    "approved": "批准（過去式）",
+    "area": "區域",
+    "arrived": "抵達",
+    "articles": "文章（複數）",
+    "asked": "問；請求",
+    "assumed": "以為（過去式）",
+    "attention": "注意力；關注",
+    "away": "離開；遠離",
+    "back": "後面",
+    "before": "在…之前",
+    "believed": "相信（過去式）",
+    "best": "最好的",
+    "biology": "生物",
+    "both": "兩個都",
+    "bottom": "底部",
+    "box": "盒子",
+    "broccoli": "花椰菜",
+    "cafeteria": "學生餐廳",
+    "came": "來（過去式）",
+    "camera": "鏡頭；相機",
+    "cans": "罐頭",
+    "carefully": "小心地",
+    "change": "改變",
+    "checking": "查看",
+    "chess": "西洋棋",
+    "class": "班級",
+    "classroom": "教室",
+    "coded": "編碼；color-coded 用顏色分類的",
+    "color": "顏色",
+    "computer": "電腦",
+    "count": "數；拍子",
+    "day": "天",
+    "deadline": "截止期限",
+    "design": "設計",
+    "didn't": "沒有（did not）",
+    "different": "不一樣的",
+    "don't": "不（do not）",
+    "down": "向下",
+    "dropped": "掉落（過去式）",
+    "each": "每一個",
+    "easy": "簡單的",
+    "elephants": "大象（複數）",
+    "eleven": "十一",
+    "end": "結尾",
+    "every": "每一個",
+    "everyone": "每個人",
+    "extremely": "極度地",
+    "fair": "公平的",
+    "fifty": "五十",
+    "first": "第一",
+    "five": "五",
+    "food": "食物",
+    "foods": "食物（複數）",
+    "forever": "永遠",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "fully": "完全地",
+    "games": "遊戲",
+    "girl": "女孩",
+    "goes": "去；通往",
+    "good": "好的",
+    "half": "一半",
+    "hand": "手",
+    "hard": "困難的；用力地",
+    "high": "高的（high school 高中）",
+    "homework": "功課",
+    "idea": "點子",
+    "image": "影像",
+    "impossible": "不可能的",
+    "intelligence": "智慧；artificial intelligence 人工智慧",
+    "isn't": "不是（is not）",
+    "it's": "它是（it is）",
+    "item": "品項",
+    "kilograms": "公斤（複數）",
+    "knowing": "知道",
+    "later": "之後",
+    "left": "剩下；左邊；離開",
+    "let": "讓（let's 我們一起…吧）",
+    "let's": "我們一起…吧",
+    "life": "生活；人生",
+    "line": "一排；一條線",
+    "list": "名單",
+    "listened": "聽（過去式）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "manager": "經理",
+    "meant": "意思是（過去式）",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "missed": "想念（過去式）",
+    "mistakes": "錯誤",
+    "model": "模型",
+    "moves": "移動",
+    "much": "很多",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "notes": "音符",
+    "number": "號碼",
+    "numbered": "編號的",
+    "often": "常常",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "online": "網路上",
+    "organized": "組織；分組",
+    "own": "自己的",
+    "p": "（p.m. 下午）",
+    "paid": "付錢（過去式）",
+    "part": "部分；一段",
+    "past": "經過",
+    "period": "一節課",
+    "permission": "許可",
+    "phone": "手機",
+    "photo": "照片",
+    "playing": "玩；下（棋）",
+    "problem": "問題",
+    "problems": "題目；問題（複數）",
+    "project": "專題",
+    "projects": "專題（複數）",
+    "proposed": "提議（過去式）",
+    "questions": "問題（複數）",
+    "quiet": "安靜的",
+    "recognition": "辨識",
+    "recognize": "認出",
+    "recorded": "錄製（過去式）",
+    "remember": "記得",
+    "report": "報告",
+    "researched": "研究；查（過去式）",
+    "result": "結果",
+    "roughly": "大約",
+    "said": "說（say 的過去式）",
+    "sandwich": "三明治",
+    "school": "學校",
+    "science": "自然科學",
+    "seen": "看過（see 的過去分詞）",
+    "several": "幾個",
+    "similar": "類似的",
+    "solve": "解決；解開",
+    "something": "某個東西",
+    "spreadsheet": "試算表",
+    "spring": "春天",
+    "stand": "站",
+    "started": "開始",
+    "steady": "穩定的",
+    "step": "一步；舞步",
+    "student": "學生",
+    "students": "學生們",
+    "stupid": "愚蠢的",
+    "surprised": "驚訝的",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "taught": "教了（teach 的過去式）",
+    "teacher": "老師",
+    "technology": "技術；科技",
+    "tell": "說；告訴",
+    "ten": "十",
+    "texted": "傳訊息（過去式）",
+    "that's": "那是（that is）",
+    "think": "想；思考",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "three": "三",
+    "threw": "丟；傳（throw 的過去式）",
+    "tomorrow": "明天",
+    "tools": "工具",
+    "total": "總數",
+    "trash": "垃圾",
+    "tray": "餐盤",
+    "trays": "餐盤（複數）",
+    "twenty": "二十",
+    "two": "二",
+    "understand": "懂",
+    "universities": "大學（複數）",
+    "until": "直到",
+    "untouched": "沒碰過的",
+    "used": "使用",
+    "useful": "有用的",
+    "using": "使用",
+    "walked": "走",
+    "wasn't": "不是（was not）",
+    "wasted": "浪費的",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "weekly": "每週的",
+    "weighed": "秤重（過去式）",
+    "weighing": "秤重",
+    "weight": "體重；重量",
+    "what's": "什麼是（what is）",
+    "whole": "整個",
+    "work": "工作；作品",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "yet": "然而；卻"
+   }
+  },
+  {
+   "n": 2,
+   "title": "Garbage In, Garbage Out",
+   "zhTitle": "垃圾進，垃圾出",
+   "words": [
+    {
+     "en": "data",
+     "pos": "n.",
+     "ipa": "/ˈdeɪtə/",
+     "zh": "資料；數據",
+     "exEn": "We collected a lot of data.",
+     "exZh": "我們收集了很多資料。"
+    },
+    {
+     "en": "label",
+     "pos": "v./n.",
+     "ipa": "/ˈleɪbəl/",
+     "zh": "標記；標籤",
+     "exEn": "Label each photo with the food's name.",
+     "exZh": "每張照片都標上食物名稱。",
+     "forms": "labeled"
+    },
+    {
+     "en": "accurate",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/",
+     "zh": "準確的",
+     "exEn": "The results were not accurate.",
+     "exZh": "結果不準確。"
+    },
+    {
+     "en": "accuracy",
+     "pos": "n.",
+     "ipa": "/ˈækjərəsi/",
+     "zh": "準確度",
+     "exEn": "The accuracy was only 60 percent.",
+     "exZh": "準確度只有百分之六十。"
+    },
+    {
+     "en": "confuse",
+     "pos": "v.",
+     "ipa": "/kənˈfjuːz/",
+     "zh": "混淆；使困惑",
+     "exEn": "It confused pasta with rice.",
+     "exZh": "它把義大利麵跟飯搞混了。",
+     "forms": "confused"
+    },
+    {
+     "en": "variety",
+     "pos": "n.",
+     "ipa": "/vəˈraɪəti/",
+     "zh": "多樣性；各式各樣",
+     "exEn": "The menu has a lot of variety.",
+     "exZh": "菜單的種類很多。"
+    },
+    {
+     "en": "biased",
+     "pos": "adj.",
+     "ipa": "/ˈbaɪəst/",
+     "zh": "有偏差的；偏頗的",
+     "exEn": "The survey was biased.",
+     "exZh": "那份調查有偏差。"
+    },
+    {
+     "en": "patient",
+     "pos": "adj.",
+     "ipa": "/ˈpeɪʃənt/",
+     "zh": "有耐心的",
+     "exEn": "Be patient. It takes time.",
+     "exZh": "要有耐心，這需要時間。"
+    },
+    {
+     "en": "tedious",
+     "pos": "adj.",
+     "ipa": "/ˈtiːdiəs/",
+     "zh": "冗長乏味的",
+     "exEn": "Labeling photos is tedious.",
+     "exZh": "標記照片很乏味。"
+    },
+    {
+     "en": "improve",
+     "pos": "v.",
+     "ipa": "/ɪmˈpruːv/",
+     "zh": "改善；進步",
+     "exEn": "The model improved a lot.",
+     "exZh": "模型進步了很多。",
+     "forms": "improved"
+    },
+    {
+     "en": "sample",
+     "pos": "n.",
+     "ipa": "/ˈsæmpəl/",
+     "zh": "樣本",
+     "exEn": "We need a bigger sample.",
+     "exZh": "我們需要更大的樣本。"
+    },
+    {
+     "en": "realize",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/",
+     "zh": "意識到；明白",
+     "exEn": "I realized my mistake.",
+     "exZh": "我發現了自己的錯誤。",
+     "forms": "realized"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "An AI model is only as good as its data.",
+     "zh": "AI 模型的好壞取決於它的資料。"
+    },
+    {
+     "en": "The model confused the tortillas with paper plates.",
+     "zh": "模型把墨西哥餅皮跟紙盤搞混了。"
+    },
+    {
+     "en": "Our data was biased.",
+     "zh": "我們的資料有偏差。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "A computer cannot recognize a banana unless someone has shown it thousands of bananas first. Daniel learned this on the first weekend, when he tried to use a free image-recognition tool on a photo of his own lunch tray. The tool was confident that his chicken burrito was \"a rolled-up towel.\" Aisha laughed so hard that she had to put her phone down. \"We'll have to train our own model,\" she said, \"with photos from our cafeteria.\"",
+     "zh": "電腦要認得香蕉，得先有人給它看幾千根香蕉。Daniel 在第一個週末就學到了這一點。那時他用一個免費的影像辨識工具辨識自己午餐餐盤的照片，結果工具很有把握地說他的雞肉捲餅是「一條捲起來的毛巾」。Aisha 笑到得把手機放下。「我們得訓練自己的模型，」她說，「用我們餐廳的照片。」"
+    },
+    {
+     "en": "For two weeks, a small camera on a shelf above the trash area took a photo of every tray. Then came the tedious part. Daniel and Aisha had to label each photo by hand, drawing boxes around every piece of food and typing its name: \"apple,\" \"pizza,\" \"green beans,\" \"milk carton.\" After three thousand photos, Daniel's eyes hurt and he dreamed about broccoli. Aisha, who was more patient, put on music and kept going.",
+     "zh": "兩個星期裡，倒餐區上方架子上的一台小攝影機替每個餐盤拍照。接著就是乏味的部分了。Daniel 和 Aisha 得用手標記每一張照片，在每一份食物周圍畫框，再打上名稱：「蘋果」、「披薩」、「四季豆」、「牛奶盒」。標了三千張照片之後，Daniel 眼睛很痛，晚上還夢到花椰菜。比較有耐心的 Aisha 戴上音樂，繼續標。"
+    },
+    {
+     "en": "When they finally trained the model and tested it, the accuracy was disappointing: only 61 percent. They studied its mistakes. The model confused the tortillas with paper plates. It thought that every orange object was a carrot, including, one day, a basketball. And for some reason, it was very accurate on Mondays and very inaccurate on Thursdays. Daniel was ready to give up. Aisha opened her spreadsheet and started looking for a pattern.",
+     "zh": "他們終於訓練好模型並測試時，準確度令人失望：只有百分之六十一。他們研究它的錯誤。模型把墨西哥餅皮跟紙盤搞混了；它覺得每個橘色的東西都是紅蘿蔔，有一天甚至包括一顆籃球。而且不知為什麼，它星期一很準，星期四卻很不準。Daniel 已經想放棄了。Aisha 打開她的試算表，開始找規律。"
+    },
+    {
+     "en": "It took her an hour to find it. \"Look at our sample,\" she said. \"Most of our photos are from the first week, when the menu was pizza, pasta, and sandwiches. Thursday is curry day, and we only have forty photos of curry.\" She looked up. \"Our data was biased. We didn't give the model enough variety, so it never learned what curry looks like.\" Daniel realized she was right. The model wasn't stupid; it simply hadn't seen enough.",
+     "zh": "她花了一個小時才找到。「看看我們的樣本，」她說，「我們大部分的照片是第一週的，那時的菜單是披薩、義大利麵和三明治。星期四是咖哩日，我們只有四十張咖哩的照片。」她抬起頭。「我們的資料有偏差。我們沒給模型足夠的多樣性，所以它從來沒學會咖哩長什麼樣子。」Daniel 發現她說得對。模型不是笨，它只是看得不夠多。"
+    },
+    {
+     "en": "Ms. Okafor was delighted when they explained the problem. \"Congratulations,\" she said. \"You've discovered one of the most important ideas in computer science. Programmers say, 'Garbage in, garbage out.' An AI model is only as good as its data. If the data is incomplete or biased, the results will be too. And this doesn't only happen with lunch trays. It happens with AI that makes decisions about people, too.\"",
+     "zh": "他們向 Okafor 老師解釋這個問題時，她非常高興。「恭喜，」她說，「你們發現了電腦科學裡最重要的觀念之一。寫程式的人常說：『垃圾進，垃圾出。』AI 模型的好壞取決於它的資料。如果資料不完整或有偏差，結果也會一樣。而且這不只發生在午餐餐盤上，也發生在替人做決定的 AI 身上。」"
+    },
+    {
+     "en": "So they collected two more weeks of photos, making sure they included every day of the menu, every type of tray, and different lighting in the morning and afternoon. Labeling was still tedious, but now Daniel understood why it mattered. When they trained the model again, the accuracy improved to 89 percent. Aisha wrote the number in green, her color for good news. Daniel suggested celebrating with pizza. Aisha pointed out that they had labeled four hundred photos of pizza that week, and suggested sushi instead.",
+     "zh": "於是他們又收集了兩週的照片，確保涵蓋菜單上的每一天、每一種餐盤，還有早上和下午不同的光線。標記還是很乏味，但現在 Daniel 明白為什麼這很重要了。他們再次訓練模型時，準確度提高到百分之八十九。Aisha 用綠色寫下這個數字，那是她代表好消息的顏色。Daniel 提議吃披薩慶祝。Aisha 指出他們這週標了四百張披薩照片，提議改吃壽司。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"biased\" mean?",
+     "options": [
+      "有偏差的",
+      "準確的",
+      "乏味的",
+      "有耐心的"
+     ],
+     "answer": 0,
+     "explain": "biased = 有偏差的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "accuracy",
+      "accurate",
+      "accident",
+      "actually"
+     ],
+     "answer": 0,
+     "explain": "accuracy 是「準確度」。",
+     "speak": "accuracy"
+    },
+    {
+     "type": "cloze",
+     "prompt": "An AI model is only as good as its ____.",
+     "options": [
+      "data",
+      "camera",
+      "partner",
+      "teacher"
+     ],
+     "answer": 0,
+     "explain": "only as good as its data = 好壞取決於資料。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the first accuracy of their model?",
+     "options": [
+      "61 percent",
+      "89 percent",
+      "40 percent",
+      "100 percent"
+     ],
+     "answer": 0,
+     "explain": "the accuracy was disappointing: only 61 percent."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the model inaccurate on Thursdays?",
+     "options": [
+      "They had very few photos of curry.",
+      "The camera was off on Thursdays.",
+      "Thursday had no lunch.",
+      "The lights were broken."
+     ],
+     "answer": 0,
+     "explain": "Thursday is curry day, and we only have forty photos of curry."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did they improve the model?",
+     "options": [
+      "They collected more varied photos.",
+      "They bought a new camera.",
+      "They asked another school.",
+      "They stopped labeling."
+     ],
+     "answer": 0,
+     "explain": "making sure they included every day of the menu..."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ms. Okafor mention AI that makes decisions about people?",
+     "options": [
+      "Biased data can be unfair to real people, too.",
+      "She wants them to change topics.",
+      "She thinks AI is useless.",
+      "She likes pizza."
+     ],
+     "answer": 0,
+     "explain": "偏差的資料用在人身上會造成不公平。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Garbage in, garbage out\" means...",
+     "options": [
+      "Bad input leads to bad results.",
+      "Throw away your trash.",
+      "Computers make garbage.",
+      "Food waste is bad."
+     ],
+     "answer": 0,
+     "explain": "輸入的資料差，結果就差。"
+    },
+    {
+     "type": "main",
+     "prompt": "What do Daniel and Aisha learn in this lesson?",
+     "options": [
+      "A model needs enough varied data to be accurate.",
+      "AI can never recognize food.",
+      "Labeling is not important.",
+      "Curry is unhealthy."
+     ],
+     "answer": 0,
+     "explain": "資料要夠多元，模型才會準。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "accuracy": "準確度",
+    "accurate": "準確的",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "apple": "蘋果",
+    "area": "區域",
+    "around": "在…周圍；到處",
+    "banana": "香蕉",
+    "bananas": "香蕉（複數）",
+    "basketball": "籃球",
+    "beans": "豆子（複數）；green beans 四季豆",
+    "boxes": "箱子",
+    "broccoli": "花椰菜",
+    "burrito": "墨西哥捲餅",
+    "cafeteria": "學生餐廳",
+    "came": "來（過去式）",
+    "camera": "鏡頭；相機",
+    "cannot": "不能",
+    "carrot": "紅蘿蔔",
+    "carton": "紙盒",
+    "celebrating": "慶祝",
+    "chicken": "雞肉",
+    "collected": "收集；收走",
+    "color": "顏色",
+    "computer": "電腦",
+    "confident": "有自信的",
+    "confused": "搞混（過去式）",
+    "congratulations": "恭喜",
+    "curry": "咖哩",
+    "data": "資料",
+    "day": "天",
+    "decisions": "決定（複數）",
+    "delighted": "非常高興的",
+    "didn't": "沒有（did not）",
+    "different": "不一樣的",
+    "disappointing": "令人失望的",
+    "discovered": "發現",
+    "doesn't": "不（does not）",
+    "down": "向下",
+    "drawing": "圖畫",
+    "dreamed": "夢到（過去式）",
+    "each": "每一個",
+    "enough": "足夠的",
+    "every": "每一個",
+    "explained": "解釋",
+    "eyes": "眼睛",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "food": "食物",
+    "forty": "四十",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "garbage": "垃圾",
+    "give": "給",
+    "going": "去；進行",
+    "good": "好的",
+    "green": "綠色的",
+    "hadn't": "還沒有（had not）",
+    "hand": "手",
+    "happen": "發生",
+    "happens": "發生",
+    "hard": "困難的；用力地",
+    "hour": "小時",
+    "hundred": "百",
+    "hurt": "痛；受傷",
+    "ideas": "點子；想法",
+    "image": "影像",
+    "important": "重要的",
+    "improved": "進步",
+    "inaccurate": "不準確的",
+    "included": "包括（過去式）",
+    "including": "包括",
+    "incomplete": "不完整的",
+    "instead": "反而；代替",
+    "kept": "保存；持續（keep 的過去式）",
+    "labeled": "標記（過去式）",
+    "labeling": "標記",
+    "laughed": "笑了",
+    "learned": "學會了",
+    "lighting": "光線",
+    "like": "喜歡；像",
+    "look": "看起來",
+    "looked": "看了",
+    "looking": "看",
+    "looks": "看；看起來",
+    "lunch": "午餐",
+    "makes": "做",
+    "making": "製作",
+    "mattered": "重要（過去式）",
+    "menu": "菜單",
+    "milk": "牛奶",
+    "mistakes": "錯誤",
+    "model": "模型",
+    "mondays": "星期一（複數）",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "music": "音樂",
+    "name": "名字",
+    "never": "從來沒有",
+    "news": "消息",
+    "now": "現在",
+    "number": "號碼",
+    "object": "物體",
+    "one": "一；一個",
+    "opened": "打開了",
+    "orange": "橘色的",
+    "own": "自己的",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "pasta": "義大利麵",
+    "pattern": "模式；規律",
+    "people": "人們",
+    "percent": "百分之…",
+    "phone": "手機",
+    "photo": "照片",
+    "photos": "照片",
+    "piece": "一塊",
+    "pizza": "披薩",
+    "plates": "盤子（複數）",
+    "pointed": "指（過去式）",
+    "problem": "問題",
+    "programmers": "程式設計師（複數）",
+    "put": "放",
+    "ready": "準備好的",
+    "realized": "發現；意識到",
+    "reason": "原因",
+    "recognition": "辨識",
+    "recognize": "認出",
+    "results": "結果（複數）",
+    "right": "右邊；對的",
+    "rolled": "擲了",
+    "said": "說（say 的過去式）",
+    "sandwiches": "三明治（複數）",
+    "say": "說",
+    "science": "自然科學",
+    "seen": "看過（see 的過去分詞）",
+    "shelf": "架子",
+    "shown": "顯示；讓…看到（過去分詞）",
+    "simply": "只是",
+    "small": "小的",
+    "some": "一些",
+    "someone": "某人",
+    "spreadsheet": "試算表",
+    "started": "開始",
+    "still": "還是；仍然",
+    "studied": "學習（過去式）",
+    "stupid": "愚蠢的",
+    "suggested": "建議",
+    "sure": "當然好",
+    "sushi": "壽司",
+    "tested": "測試（過去式）",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "thousands": "數千",
+    "three": "三",
+    "thursday": "星期四",
+    "thursdays": "星期四（複數）",
+    "took": "拿；花（時間）；負責",
+    "tool": "工具",
+    "tortillas": "墨西哥餅皮（複數）",
+    "towel": "毛巾",
+    "train": "訓練",
+    "trained": "訓練（過去式）",
+    "trash": "垃圾",
+    "tray": "餐盤",
+    "trays": "餐盤（複數）",
+    "tried": "試過",
+    "two": "二",
+    "type": "種類",
+    "typing": "打字",
+    "understood": "聽懂（understand 的過去式）",
+    "unless": "除非",
+    "use": "使用",
+    "wasn't": "不是（was not）",
+    "we'll": "我們會（we will）",
+    "week": "星期",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "wrote": "寫（write 的過去式）",
+    "you've": "你們已經（you have）"
+   }
+  },
+  {
+   "n": 3,
+   "title": "Faces in the Photos",
+   "zhTitle": "照片裡的臉",
+   "words": [
+    {
+     "en": "privacy",
+     "pos": "n.",
+     "ipa": "/ˈpraɪvəsi/",
+     "zh": "隱私",
+     "exEn": "Everyone has a right to privacy.",
+     "exZh": "每個人都有隱私權。"
+    },
+    {
+     "en": "consent",
+     "pos": "n.",
+     "ipa": "/kənˈsent/",
+     "zh": "同意",
+     "exEn": "You need their consent first.",
+     "exZh": "你需要先取得他們同意。"
+    },
+    {
+     "en": "concern",
+     "pos": "n.",
+     "ipa": "/kənˈsɝːn/",
+     "zh": "擔憂；關心",
+     "exEn": "She raised a concern.",
+     "exZh": "她提出了一個疑慮。"
+    },
+    {
+     "en": "principal",
+     "pos": "n.",
+     "ipa": "/ˈprɪnsəpəl/",
+     "zh": "校長",
+     "exEn": "The principal visited our class.",
+     "exZh": "校長來我們班參觀。"
+    },
+    {
+     "en": "store",
+     "pos": "v.",
+     "ipa": "/stɔːr/",
+     "zh": "儲存",
+     "exEn": "Where do you store the photos?",
+     "exZh": "你把照片存在哪裡？",
+     "forms": "stored"
+    },
+    {
+     "en": "delete",
+     "pos": "v.",
+     "ipa": "/dɪˈliːt/",
+     "zh": "刪除",
+     "exEn": "Delete it after you use it.",
+     "exZh": "用完就刪掉。",
+     "forms": "deleted"
+    },
+    {
+     "en": "responsible",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɑːnsəbəl/",
+     "zh": "負責任的",
+     "exEn": "Be responsible with other people's data.",
+     "exZh": "對別人的資料要負責任。"
+    },
+    {
+     "en": "blur",
+     "pos": "v.",
+     "ipa": "/blɝː/",
+     "zh": "使模糊",
+     "exEn": "The app can blur faces.",
+     "exZh": "這個 App 可以把臉模糊化。",
+     "forms": "blurred"
+    },
+    {
+     "en": "upset",
+     "pos": "adj.",
+     "ipa": "/ʌpˈset/",
+     "zh": "不高興的；難過的",
+     "exEn": "She was upset about the photo.",
+     "exZh": "她因為那張照片很不高興。"
+    },
+    {
+     "en": "redesign",
+     "pos": "v.",
+     "ipa": "/ˌriːdɪˈzaɪn/",
+     "zh": "重新設計",
+     "exEn": "We redesigned the system.",
+     "exZh": "我們重新設計了系統。",
+     "forms": "redesigned"
+    },
+    {
+     "en": "trust",
+     "pos": "n./v.",
+     "ipa": "/trʌst/",
+     "zh": "信任",
+     "exEn": "You have to earn people's trust.",
+     "exZh": "你必須贏得別人的信任。"
+    },
+    {
+     "en": "policy",
+     "pos": "n.",
+     "ipa": "/ˈpɑːləsi/",
+     "zh": "政策；規定",
+     "exEn": "The school has a new phone policy.",
+     "exZh": "學校有新的手機規定。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Did anyone ask for my consent?",
+     "zh": "有人徵求過我的同意嗎？"
+    },
+    {
+     "en": "Where are the photos stored, and who can see them?",
+     "zh": "照片存在哪裡？誰看得到？"
+    },
+    {
+     "en": "Being responsible is part of good science.",
+     "zh": "負起責任，是好的科學的一部分。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The problem appeared on a Tuesday, in the form of a girl named Jasmine Ortiz, who was waiting for Daniel outside the chemistry lab with her arms crossed. \"Is that camera above the trash cans yours?\" she asked. Daniel said yes and started to explain the project proudly. Jasmine didn't let him finish. \"My friend saw a photo on your laptop in the library,\" she said. \"My face was in it. Did anyone ask for my consent?\"",
+     "zh": "問題在一個星期二出現了，以一個名叫 Jasmine Ortiz 的女生的形式。她雙手抱胸，在化學實驗室外面等 Daniel。「垃圾桶上面那台攝影機是你的嗎？」她問。Daniel 說是，然後開始得意地解釋他們的專題。Jasmine 沒讓他說完。「我朋友在圖書館看到你筆電裡的一張照片，」她說，「我的臉在裡面。有人徵求過我的同意嗎？」"
+    },
+    {
+     "en": "Daniel opened his mouth and closed it again. The camera was supposed to point at the trays, but when students leaned over the trash, their faces sometimes appeared at the top of the picture. He and Aisha had seen it, of course, but they had been so focused on labeling broccoli that they hadn't thought about it. \"We only look at the food,\" he said weakly. \"That's not the point,\" Jasmine replied. \"I didn't know I was being photographed. That's creepy.\" She was clearly upset, and Daniel knew she had a right to be.",
+     "zh": "Daniel 張開嘴，又閉上。攝影機應該是對著餐盤，但學生靠在垃圾桶上方時，臉有時會出現在照片上緣。他和 Aisha 當然看過，但他們太專心標花椰菜，根本沒想過這件事。「我們只看食物，」他無力地說。「那不是重點，」Jasmine 回答，「我不知道自己被拍了，這很毛。」她顯然很不高興，而 Daniel 知道她有權不高興。"
+    },
+    {
+     "en": "By the next morning, the vice principal, Mr. Delgado, had heard about it from three parents. He called Daniel and Aisha into his office, along with Ms. Okafor. He wasn't angry, but he was serious. \"I like your project,\" he said. \"But I have some concerns. Where are the photos stored, and who can see them? How long do you keep them? Did students know about the camera?\" Aisha answered each question honestly. The photos were on Daniel's laptop. They had kept all of them. And no, students hadn't been told.",
+     "zh": "到了隔天早上，副校長 Delgado 先生已經從三位家長那裡聽說了這件事。他把 Daniel 和 Aisha 叫進辦公室，Okafor 老師也在。他沒有生氣，但很嚴肅。「我喜歡你們的專題，」他說，「但我有一些疑慮。照片存在哪裡？誰看得到？你們保存多久？學生知道有攝影機嗎？」Aisha 誠實回答每一個問題：照片在 Daniel 的筆電裡，他們全部都留著，而且沒有，學生沒被告知。"
+    },
+    {
+     "en": "Mr. Delgado explained that the school had a policy about cameras and student data, and that their project had broken it without meaning to. He could have canceled the project. Instead, he gave them two weeks to fix it. \"Show me that you can do this in a way that respects people's privacy,\" he said. \"If you can't, the camera comes down.\" Ms. Okafor added quietly, \"Being responsible is part of good science. Not an extra. A part.\"",
+     "zh": "Delgado 先生說明學校對攝影機和學生資料有規定，而他們的專題在無意間違反了規定。他大可以取消這個專題，但他給了他們兩週時間修正。「證明給我看，你們能用尊重別人隱私的方式做這件事，」他說，「如果做不到，攝影機就得拆掉。」Okafor 老師小聲補充：「負起責任，是好的科學的一部分。不是額外的，是一部分。」"
+    },
+    {
+     "en": "They spent the weekend redesigning the system, and for once Daniel worked harder than Aisha. First, they moved the camera lower and pointed it straight down, so that it could only see the inside of the trash area. Second, Daniel added a step that automatically blurred anything that looked like a face or a hand before the photo was saved. Third, they changed the system so that each photo was deleted as soon as the model had counted the food. Only the numbers were stored.",
+     "zh": "他們整個週末都在重新設計系統，這是 Daniel 難得比 Aisha 更拚的一次。第一，他們把攝影機移低，讓它垂直朝下，只看得到倒餐區裡面。第二，Daniel 加了一個步驟，在照片存檔前自動把任何像臉或手的東西模糊化。第三，他們改了系統，讓每張照片在模型算完食物後立刻刪除，只保存數字。"
+    },
+    {
+     "en": "Finally, Aisha made a sign for the cafeteria that explained the project in simple words, and they wrote an article for the school newspaper. They also deleted every old photo, including three thousand labeled pictures that had cost them days of work. It hurt, but it was the right thing to do. Mr. Delgado approved the new design. And Jasmine, after reading the article, sent Daniel a short message: \"Thanks for fixing it. Respect.\" It was the first time Daniel understood that trust was something you had to earn.",
+     "zh": "最後，Aisha 為餐廳做了一個告示牌，用簡單的文字說明這個專題，他們也為校刊寫了一篇文章。他們還刪除了所有舊照片，包括花了好幾天標記的三千張。很心痛，但這是對的事。Delgado 先生批准了新設計。而 Jasmine 讀了那篇文章後，傳了一則短訊給 Daniel：「謝謝你們改好了。尊重。」這是 Daniel 第一次明白，信任是必須去贏得的。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"consent\" mean?",
+     "options": [
+      "同意",
+      "隱私",
+      "疑慮",
+      "政策"
+     ],
+     "answer": 0,
+     "explain": "consent = 同意。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "privacy",
+      "private",
+      "primary",
+      "priority"
+     ],
+     "answer": 0,
+     "explain": "privacy 是「隱私」。",
+     "speak": "privacy"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Being ____ is part of good science.",
+     "options": [
+      "responsible",
+      "upset",
+      "biased",
+      "tedious"
+     ],
+     "answer": 0,
+     "explain": "responsible = 負責任的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was Jasmine upset?",
+     "options": [
+      "Her face was in a photo, and nobody asked her.",
+      "Her lunch was thrown away.",
+      "Daniel broke her laptop.",
+      "She wanted to join the project."
+     ],
+     "answer": 0,
+     "explain": "My face was in it. Did anyone ask for my consent?"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which was NOT one of Mr. Delgado's questions?",
+     "options": [
+      "How much did the camera cost?",
+      "Where are the photos stored?",
+      "How long do you keep them?",
+      "Did students know about the camera?"
+     ],
+     "answer": 0,
+     "explain": "他沒問攝影機多少錢。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did they change the system?",
+     "options": [
+      "Point the camera down, blur faces, delete photos after counting",
+      "Add more cameras",
+      "Show photos to everyone",
+      "Stop using AI"
+     ],
+     "answer": 0,
+     "explain": "三項修正：鏡頭朝下、模糊臉和手、算完就刪照片。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did deleting the old photos \"hurt\"?",
+     "options": [
+      "They had spent days labeling them.",
+      "The laptop broke.",
+      "Jasmine was angry.",
+      "They lost the project."
+     ],
+     "answer": 0,
+     "explain": "那三千張照片花了好幾天才標好。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Trust was something you had to earn.\" \"Earn\" here means...",
+     "options": [
+      "get by doing the right things",
+      "buy with money",
+      "steal",
+      "forget"
+     ],
+     "answer": 0,
+     "explain": "earn trust = 用行動贏得信任。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Fixing a privacy problem in a responsible way",
+      "Making the model more accurate",
+      "Winning the science fair",
+      "Eating healthier food"
+     ],
+     "answer": 0,
+     "explain": "負責任地處理隱私問題。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "added": "補充；加上",
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "along": "一起；along with 連同",
+    "angry": "生氣的",
+    "answered": "回答；回覆",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "appeared": "出現（過去式）",
+    "approved": "批准（過去式）",
+    "area": "區域",
+    "arms": "手臂",
+    "article": "文章",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "automatically": "自動地",
+    "before": "在…之前",
+    "blurred": "模糊化（過去式）",
+    "broccoli": "花椰菜",
+    "broken": "壞掉的",
+    "cafeteria": "學生餐廳",
+    "called": "叫做；名為",
+    "camera": "鏡頭；相機",
+    "cameras": "攝影機（複數）",
+    "can't": "不能",
+    "canceled": "取消（過去式）",
+    "cans": "罐頭",
+    "changed": "改變（過去式）",
+    "chemistry": "化學",
+    "clearly": "顯然",
+    "closed": "閉上；關上",
+    "comes": "來",
+    "concerns": "疑慮（複數）",
+    "cost": "花費（過去式）",
+    "counted": "數（過去式）",
+    "course": "（of course 當然）",
+    "creepy": "令人發毛的",
+    "crossed": "交叉（過去式）；arms crossed 雙手抱胸",
+    "data": "資料",
+    "days": "天（複數）",
+    "deleted": "刪除（過去式）",
+    "design": "設計",
+    "didn't": "沒有（did not）",
+    "down": "向下",
+    "each": "每一個",
+    "earn": "賺（錢）",
+    "every": "每一個",
+    "explain": "解釋",
+    "explained": "解釋",
+    "extra": "額外的",
+    "face": "臉",
+    "faces": "臉；表情（複數）",
+    "finally": "最後",
+    "finish": "完成",
+    "first": "第一",
+    "fix": "修理",
+    "fixing": "修理",
+    "focused": "專注的",
+    "food": "食物",
+    "form": "表單",
+    "friend": "朋友",
+    "gave": "給（過去式）",
+    "girl": "女孩",
+    "good": "好的",
+    "hadn't": "還沒有（had not）",
+    "hand": "手",
+    "harder": "更難的",
+    "heard": "聽說（hear 的過去式）",
+    "honestly": "誠實地",
+    "hurt": "痛；受傷",
+    "including": "包括",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "keep": "一直（keep + V-ing）；保留",
+    "kept": "保存；持續（keep 的過去式）",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "lab": "實驗室",
+    "labeled": "標記（過去式）",
+    "labeling": "標記",
+    "laptop": "筆電",
+    "leaned": "靠過去",
+    "let": "讓（let's 我們一起…吧）",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "lower": "更低",
+    "made": "做（過去式）",
+    "meaning": "意圖；without meaning to 無意間",
+    "message": "訊息",
+    "model": "模型",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "moved": "移動了",
+    "named": "名叫",
+    "new": "新的",
+    "newspaper": "報紙；校刊",
+    "next": "旁邊；下一個",
+    "numbers": "數字",
+    "office": "辦公室",
+    "old": "舊的；老的",
+    "once": "一次",
+    "opened": "打開了",
+    "outside": "在…外面",
+    "parents": "父母",
+    "part": "部分；一段",
+    "people's": "人們的",
+    "photo": "照片",
+    "photographed": "被拍照（過去分詞）",
+    "photos": "照片",
+    "picture": "照片；圖片",
+    "pictures": "照片（複數）",
+    "point": "指出（point out）",
+    "pointed": "指（過去式）",
+    "principal": "校長",
+    "privacy": "隱私",
+    "problem": "問題",
+    "project": "專題",
+    "proudly": "驕傲地",
+    "question": "題目；問題",
+    "quietly": "小聲地",
+    "reading": "閱讀",
+    "redesigning": "重新設計",
+    "replied": "回答（過去式）",
+    "respect": "尊重",
+    "respects": "尊重",
+    "responsible": "負責任的",
+    "right": "右邊；對的",
+    "said": "說（say 的過去式）",
+    "saved": "儲存（過去式）",
+    "saw": "看到了（see 的過去式）",
+    "school": "學校",
+    "science": "自然科學",
+    "second": "第二；一秒",
+    "see": "看見",
+    "seen": "看過（see 的過去分詞）",
+    "sent": "傳送（send 的過去式）",
+    "serious": "嚴肅的",
+    "short": "短的",
+    "show": "表演給…看",
+    "sign": "牌子；標誌；報名（sign up）",
+    "simple": "簡單的",
+    "some": "一些",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "soon": "很快",
+    "spent": "花（時間）",
+    "started": "開始",
+    "step": "一步；舞步",
+    "stored": "儲存（過去式）",
+    "straight": "正的；直的",
+    "student": "學生",
+    "students": "學生們",
+    "supposed": "應該（be supposed to）",
+    "system": "系統",
+    "thanks": "謝謝",
+    "that's": "那是（that is）",
+    "thing": "事情；東西",
+    "third": "第三",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "top": "上面；頂端",
+    "trash": "垃圾",
+    "trays": "餐盤（複數）",
+    "trust": "信任",
+    "tuesday": "星期二",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "upset": "難過的；心煩的",
+    "vice": "副的；vice principal 副校長",
+    "waiting": "等待",
+    "wasn't": "不是（was not）",
+    "way": "方式（by the way 對了）",
+    "weakly": "無力地",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "words": "話；字",
+    "work": "工作；作品",
+    "worked": "工作",
+    "wrote": "寫（write 的過去式）"
+   }
+  },
+  {
+   "n": 4,
+   "title": "The Shortcut",
+   "zhTitle": "捷徑",
+   "words": [
+    {
+     "en": "report",
+     "pos": "n.",
+     "ipa": "/rɪˈpɔːrt/",
+     "zh": "報告",
+     "exEn": "I finished my lab report.",
+     "exZh": "我寫完實驗報告了。"
+    },
+    {
+     "en": "chatbot",
+     "pos": "n.",
+     "ipa": "/ˈtʃætbɑːt/",
+     "zh": "聊天機器人",
+     "exEn": "I asked the chatbot a question.",
+     "exZh": "我問了聊天機器人一個問題。"
+    },
+    {
+     "en": "tempting",
+     "pos": "adj.",
+     "ipa": "/ˈtemptɪŋ/",
+     "zh": "誘人的",
+     "exEn": "The offer is tempting.",
+     "exZh": "這個提議很誘人。"
+    },
+    {
+     "en": "honesty",
+     "pos": "n.",
+     "ipa": "/ˈɑːnəsti/",
+     "zh": "誠實",
+     "exEn": "Honesty is important.",
+     "exZh": "誠實很重要。"
+    },
+    {
+     "en": "disclose",
+     "pos": "v.",
+     "ipa": "/dɪsˈkloʊz/",
+     "zh": "公開說明；揭露",
+     "exEn": "You must disclose how you used AI.",
+     "exZh": "你必須說明你怎麼使用 AI。"
+    },
+    {
+     "en": "original",
+     "pos": "adj.",
+     "ipa": "/əˈrɪdʒənəl/",
+     "zh": "原創的；原本的",
+     "exEn": "This is my original work.",
+     "exZh": "這是我的原創作品。"
+    },
+    {
+     "en": "cheat",
+     "pos": "v.",
+     "ipa": "/tʃiːt/",
+     "zh": "作弊",
+     "exEn": "Don't cheat on the test.",
+     "exZh": "考試不要作弊。",
+     "forms": "cheating"
+    },
+    {
+     "en": "argument",
+     "pos": "n.",
+     "ipa": "/ˈɑːrɡjəmənt/",
+     "zh": "爭執；論點",
+     "exEn": "We had an argument.",
+     "exZh": "我們吵了一架。"
+    },
+    {
+     "en": "grammar",
+     "pos": "n.",
+     "ipa": "/ˈɡræmɚ/",
+     "zh": "文法",
+     "exEn": "Check your grammar.",
+     "exZh": "檢查你的文法。"
+    },
+    {
+     "en": "tool",
+     "pos": "n.",
+     "ipa": "/tuːl/",
+     "zh": "工具",
+     "exEn": "AI is a tool.",
+     "exZh": "AI 是一種工具。"
+    },
+    {
+     "en": "pressure",
+     "pos": "n.",
+     "ipa": "/ˈpreʃɚ/",
+     "zh": "壓力",
+     "exEn": "I'm under a lot of pressure.",
+     "exZh": "我壓力很大。"
+    },
+    {
+     "en": "own",
+     "pos": "adj.",
+     "ipa": "/oʊn/",
+     "zh": "自己的",
+     "exEn": "Write it in your own words.",
+     "exZh": "用你自己的話寫。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Why don't you just let a chatbot write it?",
+     "zh": "你們為什麼不乾脆讓聊天機器人寫？"
+    },
+    {
+     "en": "If it isn't our own work, it isn't our project.",
+     "zh": "如果不是我們自己做的，那就不是我們的專題。"
+    },
+    {
+     "en": "You must disclose how you used AI.",
+     "zh": "你們必須說明怎麼使用 AI。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Three weeks before the science fair, Daniel and Aisha had a working system, a spreadsheet full of numbers, and no report. The report had to be fifteen pages long, with an introduction, a description of their method, their results, and a discussion. Daniel had a history test, a chemistry quiz, and a tournament on the chess team that weekend. Aisha had three exams and a violin concert. They were both under a lot of pressure.",
+     "zh": "科展前三週，Daniel 和 Aisha 有了一個能運作的系統、一份塞滿數字的試算表，但報告一個字都還沒寫。報告要十五頁，包括引言、方法說明、結果和討論。Daniel 那週有歷史考試、化學小考，週末還有西洋棋隊的比賽。Aisha 有三場考試和一場小提琴演奏會。他們兩個壓力都很大。"
+    },
+    {
+     "en": "At lunch, their friend Kevin listened to them complain. \"Why don't you just let a chatbot write it?\" he said, as if it were obvious. \"Give it your numbers, ask for fifteen pages, done. Everybody does it.\" He showed them his phone. In thirty seconds, a chatbot had written a perfect-sounding introduction about food waste, with statistics and big words. Daniel had to admit that it was tempting. It was better than anything he could write at eleven p.m.",
+     "zh": "午餐時，他們的朋友 Kevin 聽他們抱怨。「你們為什麼不乾脆讓聊天機器人寫？」他說，好像這理所當然，「把數字丟給它，叫它寫十五頁，搞定。大家都這樣。」他把手機拿給他們看。三十秒內，聊天機器人寫出一段聽起來很完美、講剩食問題的引言，有統計數字也有艱深的詞彙。Daniel 不得不承認這很誘人，比他晚上十一點能寫出來的任何東西都好。"
+    },
+    {
+     "en": "Aisha read the introduction carefully. Then she pointed at the screen. \"This number is wrong,\" she said. \"It says American schools waste forty percent of their food. I read that study. It's a different number, and it's about restaurants, not schools.\" She scrolled down. \"And this sentence says 'our survey of five hundred students.' We never did a survey.\" Kevin shrugged. \"So fix those parts.\" Aisha shook her head. \"If I have to check every sentence, I might as well write it myself.\"",
+     "zh": "Aisha 仔細讀了那段引言，接著指著螢幕。「這個數字是錯的，」她說，「它說美國學校浪費了百分之四十的食物。我讀過那份研究，數字不一樣，而且講的是餐廳，不是學校。」她往下滑。「還有這句說『我們對五百名學生的調查』。我們根本沒做調查。」Kevin 聳聳肩。「那就改掉那幾個部分啊。」Aisha 搖頭。「如果每句話我都得檢查，那還不如我自己寫。」"
+    },
+    {
+     "en": "That evening, they had their first real argument. Daniel thought Aisha was being too strict. \"Everyone uses AI,\" he said on the video call. \"Our whole project is about AI. Why can't we use it for the report?\" Aisha was quiet for a long time. Then she said, \"Because the report is where we explain what we learned. If a chatbot writes it, then it's the chatbot's understanding, not ours. If it isn't our own work, it isn't our project. That's not using a tool. That's cheating.\"",
+     "zh": "那天晚上，他們第一次真正吵架。Daniel 覺得 Aisha 太嚴格了。「大家都在用 AI，」他在視訊時說，「我們整個專題都在講 AI，為什麼報告不能用？」Aisha 沉默了很久，然後說：「因為報告是我們解釋自己學到什麼的地方。如果聊天機器人寫了，那就是聊天機器人的理解，不是我們的。如果不是我們自己做的，那就不是我們的專題。那不是在用工具，那是作弊。」"
+    },
+    {
+     "en": "Daniel didn't agree completely, so they asked Ms. Okafor the next day. Her answer surprised both of them. \"AI can be a useful tool,\" she said. \"You can use it to check your grammar, or to find articles you should read. But the ideas, the analysis, and the writing must be your own. And you must disclose how you used AI. Write it in your report, honestly. Honesty is the most important rule in science. Without it, nobody can trust your results.\"",
+     "zh": "Daniel 不完全同意，所以隔天他們去問 Okafor 老師。她的答案讓兩人都很意外。「AI 可以是很有用的工具，」她說，「你們可以用它檢查文法，或找你們該讀的文章。但想法、分析和寫作必須是你們自己的。而且你們必須說明怎麼使用 AI，誠實地寫在報告裡。誠實是科學最重要的規則，沒有誠實，沒有人能相信你們的結果。」"
+    },
+    {
+     "en": "So they made a plan. Aisha would write the introduction and method, Daniel would write the results and the discussion, and they would read each other's parts. They used a chatbot to check their grammar and to suggest three articles, which they then read themselves. On the last page, they added a section called \"How We Used AI,\" which listed exactly what they had done. The report took them eighteen hours. It wasn't perfect, but every sentence was true, and every idea was original and theirs.",
+     "zh": "於是他們擬了計畫：Aisha 寫引言和方法，Daniel 寫結果和討論，然後互相讀對方的部分。他們用聊天機器人檢查文法，並請它推薦三篇文章，再自己去讀。在最後一頁，他們加了一節叫做「我們如何使用 AI」，詳細列出他們做了什麼。這份報告花了他們十八個小時。它不完美，但每一句都是真的，每個想法都是原創的、屬於他們自己的。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"disclose\" mean?",
+     "options": [
+      "公開說明；揭露",
+      "作弊",
+      "檢查",
+      "推薦"
+     ],
+     "answer": 0,
+     "explain": "disclose = 公開說明。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "tempting",
+      "attempting",
+      "tempting's",
+      "temperature"
+     ],
+     "answer": 0,
+     "explain": "tempting 是「誘人的」。",
+     "speak": "tempting"
+    },
+    {
+     "type": "cloze",
+     "prompt": "If it isn't our ____ work, it isn't our project.",
+     "options": [
+      "own",
+      "original",
+      "only",
+      "other"
+     ],
+     "answer": 0,
+     "explain": "our own work = 我們自己的作品。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Aisha find wrong in the chatbot's introduction?",
+     "options": [
+      "A wrong statistic and a survey they never did",
+      "Spelling mistakes only",
+      "It was too short",
+      "It was about chess"
+     ],
+     "answer": 0,
+     "explain": "This number is wrong... We never did a survey."
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Ms. Okafor, what can AI be used for?",
+     "options": [
+      "Checking grammar and finding articles",
+      "Writing the whole report",
+      "Making up data",
+      "Doing the analysis"
+     ],
+     "answer": 0,
+     "explain": "You can use it to check your grammar, or to find articles."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did they add on the last page?",
+     "options": [
+      "A section called \"How We Used AI\"",
+      "A thank-you note to Kevin",
+      "More statistics",
+      "A chess puzzle"
+     ],
+     "answer": 0,
+     "explain": "they added a section called \"How We Used AI.\""
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Aisha think letting a chatbot write the report is cheating?",
+     "options": [
+      "The understanding wouldn't be theirs.",
+      "It is too slow.",
+      "Chatbots are expensive.",
+      "Ms. Okafor hates computers."
+     ],
+     "answer": 0,
+     "explain": "報告是說明自己學到什麼的地方。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"I might as well write it myself\" means...",
+     "options": [
+      "It would be just as easy to write it myself.",
+      "I will never write it.",
+      "I want Kevin to write it.",
+      "I can't write."
+     ],
+     "answer": 0,
+     "explain": "might as well = 還不如。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main lesson here?",
+     "options": [
+      "AI can help, but your work and ideas must be your own, and you must be honest.",
+      "AI should never be used.",
+      "Kevin is right.",
+      "Reports are not important."
+     ],
+     "answer": 0,
+     "explain": "AI 可以輔助，但作品要是自己的，而且要誠實說明。"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "admit": "承認",
+    "agree": "同意",
+    "analysis": "分析",
+    "answer": "答案；回答",
+    "anything": "任何事物",
+    "articles": "文章（複數）",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "because": "因為",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "big": "大的",
+    "both": "兩個都",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "can't": "不能",
+    "carefully": "小心地",
+    "chatbot": "聊天機器人",
+    "cheating": "作弊",
+    "check": "檢查",
+    "chemistry": "化學",
+    "chess": "西洋棋",
+    "complain": "抱怨",
+    "completely": "完全地",
+    "concert": "演奏會",
+    "day": "天",
+    "description": "說明；描述",
+    "didn't": "沒有（did not）",
+    "different": "不一樣的",
+    "discussion": "討論",
+    "don't": "不（do not）",
+    "down": "向下",
+    "each": "每一個",
+    "eighteen": "十八",
+    "eleven": "十一",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everybody": "每個人",
+    "everyone": "每個人",
+    "exactly": "完全地；正好",
+    "exams": "考試（複數）",
+    "explain": "解釋",
+    "fair": "公平的",
+    "fifteen": "十五",
+    "find": "找到",
+    "first": "第一",
+    "five": "五",
+    "fix": "修理",
+    "food": "食物",
+    "forty": "四十",
+    "friend": "朋友",
+    "full": "滿的",
+    "give": "給",
+    "grammar": "文法",
+    "head": "頭",
+    "history": "歷史",
+    "honestly": "誠實地",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "idea": "點子",
+    "ideas": "點子；想法",
+    "important": "重要的",
+    "introduction": "引言；介紹",
+    "isn't": "不是（is not）",
+    "it's": "它是（it is）",
+    "last": "最後的",
+    "learned": "學會了",
+    "let": "讓（let's 我們一起…吧）",
+    "listed": "列出（過去式）",
+    "listened": "聽（過去式）",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "method": "方法",
+    "most": "大部分",
+    "myself": "我自己",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "number": "號碼",
+    "numbers": "數字",
+    "obvious": "顯而易見的",
+    "other's": "each other's 彼此的",
+    "ours": "我們的",
+    "own": "自己的",
+    "p": "（p.m. 下午）",
+    "page": "頁",
+    "pages": "頁（複數）",
+    "parts": "部分（複數）",
+    "percent": "百分之…",
+    "perfect": "完美的",
+    "phone": "手機",
+    "plan": "計畫",
+    "pointed": "指（過去式）",
+    "project": "專題",
+    "quiet": "安靜的",
+    "quiz": "小考",
+    "read": "讀",
+    "real": "真的",
+    "report": "報告",
+    "restaurants": "餐廳（複數）",
+    "results": "結果（複數）",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "schools": "學校（複數）",
+    "science": "自然科學",
+    "screen": "螢幕；銀幕",
+    "scrolled": "滑動（過去式）",
+    "seconds": "秒",
+    "section": "章節；一節",
+    "sentence": "句子",
+    "shook": "搖（shake 的過去式）",
+    "showed": "給…看",
+    "shrugged": "聳肩（過去式）",
+    "sounding": "聽起來…的",
+    "spreadsheet": "試算表",
+    "statistics": "統計數字",
+    "strict": "嚴格的",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "suggest": "推薦；建議",
+    "surprised": "驚訝的",
+    "survey": "調查",
+    "system": "系統",
+    "team": "隊伍",
+    "test": "考試；測試",
+    "that's": "那是（that is）",
+    "theirs": "他們的",
+    "themselves": "他們自己",
+    "thirty": "三十",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "tool": "工具",
+    "tournament": "比賽；錦標賽",
+    "true": "真實的",
+    "trust": "信任",
+    "understanding": "理解",
+    "use": "使用",
+    "used": "使用",
+    "useful": "有用的",
+    "uses": "使用",
+    "using": "使用",
+    "video": "影片",
+    "violin": "小提琴",
+    "wasn't": "不是（was not）",
+    "waste": "浪費",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "well": "好地；嗯",
+    "whole": "整個",
+    "words": "話；字",
+    "work": "工作；作品",
+    "working": "運作",
+    "write": "寫",
+    "writes": "寫",
+    "writing": "寫",
+    "written": "寫（過去分詞）",
+    "wrong": "錯的；不對勁"
+   }
+  },
+  {
+   "n": 5,
+   "title": "What the Numbers Said",
+   "zhTitle": "數字說了什麼",
+   "words": [
+    {
+     "en": "result",
+     "pos": "n.",
+     "ipa": "/rɪˈzʌlt/",
+     "zh": "結果",
+     "exEn": "The results surprised us.",
+     "exZh": "結果讓我們很驚訝。"
+    },
+    {
+     "en": "analyze",
+     "pos": "v.",
+     "ipa": "/ˈænəlaɪz/",
+     "zh": "分析",
+     "exEn": "We analyzed the data.",
+     "exZh": "我們分析了資料。",
+     "forms": "analyzed"
+    },
+    {
+     "en": "assume",
+     "pos": "v.",
+     "ipa": "/əˈsuːm/",
+     "zh": "假設；以為",
+     "exEn": "Don't assume you're right.",
+     "exZh": "別以為你一定對。",
+     "forms": "assumed"
+    },
+    {
+     "en": "interview",
+     "pos": "v./n.",
+     "ipa": "/ˈɪntɚvjuː/",
+     "zh": "訪談；面試",
+     "exEn": "We interviewed the cook.",
+     "exZh": "我們訪問了廚師。",
+     "forms": "interviewed"
+    },
+    {
+     "en": "recommend",
+     "pos": "v.",
+     "ipa": "/ˌrekəˈmend/",
+     "zh": "建議；推薦",
+     "exEn": "I recommend this book.",
+     "exZh": "我推薦這本書。",
+     "forms": "recommended"
+    },
+    {
+     "en": "reduce",
+     "pos": "v.",
+     "ipa": "/rɪˈduːs/",
+     "zh": "減少",
+     "exEn": "We need to reduce waste.",
+     "exZh": "我們必須減少浪費。",
+     "forms": "reduced"
+    },
+    {
+     "en": "experiment",
+     "pos": "n.",
+     "ipa": "/ɪkˈsperɪmənt/",
+     "zh": "實驗",
+     "exEn": "Let's try a small experiment.",
+     "exZh": "我們來做個小實驗。"
+    },
+    {
+     "en": "flavor",
+     "pos": "n.",
+     "ipa": "/ˈfleɪvɚ/",
+     "zh": "味道；風味",
+     "exEn": "I like this flavor.",
+     "exZh": "我喜歡這個口味。"
+    },
+    {
+     "en": "portion",
+     "pos": "n.",
+     "ipa": "/ˈpɔːrʃən/",
+     "zh": "（食物的）一份",
+     "exEn": "The portions are too big.",
+     "exZh": "份量太大了。"
+    },
+    {
+     "en": "significant",
+     "pos": "adj.",
+     "ipa": "/sɪɡˈnɪfɪkənt/",
+     "zh": "顯著的；重要的",
+     "exEn": "There was a significant change.",
+     "exZh": "有顯著的變化。"
+    },
+    {
+     "en": "surprisingly",
+     "pos": "adv.",
+     "ipa": "/sɚˈpraɪzɪŋli/",
+     "zh": "出人意料地",
+     "exEn": "Surprisingly, he won.",
+     "exZh": "出乎意料地，他贏了。"
+    },
+    {
+     "en": "staff",
+     "pos": "n.",
+     "ipa": "/stæf/",
+     "zh": "員工",
+     "exEn": "The kitchen staff work hard.",
+     "exZh": "廚房員工工作很辛苦。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The most wasted food wasn't what they had expected.",
+     "zh": "被浪費最多的食物，跟他們預期的不一樣。"
+    },
+    {
+     "en": "Data can tell you what happens, but not always why.",
+     "zh": "資料能告訴你發生了什麼，但不一定能告訴你為什麼。"
+    },
+    {
+     "en": "Food waste dropped by thirty percent.",
+     "zh": "剩食減少了百分之三十。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "After six weeks of counting, the system had analyzed more than eleven thousand trays. Daniel and Aisha spread the results across the kitchen table at Aisha's house, along with a large bowl of her mother's samosas. Before they looked, they made predictions. Daniel assumed pizza crusts would be the biggest problem, because he never ate his. Aisha guessed apples. They were both wrong. The most wasted food wasn't what they had expected.",
+     "zh": "計算了六個星期後，系統已經分析了一萬一千多個餐盤。Daniel 和 Aisha 把結果攤在 Aisha 家的餐桌上，旁邊還有一大碗她媽媽做的咖哩角。看之前，他們先做預測。Daniel 以為披薩邊會是最大的問題，因為他自己從來不吃。Aisha 猜蘋果。兩個人都錯了。被浪費最多的食物，跟他們預期的不一樣。"
+    },
+    {
+     "en": "First place, by a significant amount, went to steamed broccoli. Students threw away almost seventy percent of it. Second was a new \"power bean salad\" that the cafeteria had added in January. Third, surprisingly, was milk: students took a carton because it came with the meal, but most of them never opened it. Pizza crusts were only ninth. Daniel looked a little offended on behalf of pizza.",
+     "zh": "第一名、而且遙遙領先的，是清蒸花椰菜。學生丟掉了將近百分之七十。第二名是餐廳一月新加的「能量豆沙拉」。第三名出乎意料，是牛奶：學生因為套餐附贈就拿了一盒，但大部分人根本沒打開。披薩邊只排第九。Daniel 看起來有點替披薩打抱不平。"
+    },
+    {
+     "en": "But the numbers raised a new question. \"The data tells us what students throw away,\" Aisha said, \"but not why. Maybe they don't like broccoli. Maybe the portions are too big. Maybe it's cold by the time they eat it.\" Daniel nodded. \"Data can tell you what happens, but not always why.\" So they did something they hadn't planned: they put away the laptop and went to talk to people.",
+     "zh": "但這些數字帶出了新問題。「資料告訴我們學生丟掉什麼，」Aisha 說，「卻沒說為什麼。也許他們不喜歡花椰菜，也許份量太大，也許等他們吃的時候已經冷了。」Daniel 點點頭。「資料能告訴你發生了什麼，但不一定能告訴你為什麼。」於是他們做了一件原本沒計畫的事：他們把筆電收起來，去找人聊。"
+    },
+    {
+     "en": "They interviewed twenty students and, most importantly, the kitchen staff. The head cook, Ms. Rosa, had worked at the school for nineteen years. She laughed when they showed her the chart. \"I could have told you about the broccoli,\" she said. \"We steam it at nine in the morning, and by lunch it's gray and soft. Nobody wants that. The bean salad is a recipe from the district office. It has no flavor. I've complained, but nobody listens to the cook.\"",
+     "zh": "他們訪問了二十個學生，最重要的是，還訪問了廚房員工。主廚 Rosa 女士在學校工作了十九年。看到他們的圖表時她笑了。「花椰菜的事我早就能告訴你們，」她說，「我們早上九點就蒸好，到了午餐時間已經變得灰灰軟軟的，沒人想吃。豆沙拉是教育局給的食譜，一點味道都沒有。我抱怨過，但沒人聽廚師的話。」"
+    },
+    {
+     "en": "Daniel and Aisha looked at each other. They had spent weeks building an AI system to discover something that the cook had known all along. For a moment, Daniel felt foolish. But Ms. Rosa shook her head. \"No, no. This is good,\" she said, pointing at the numbers. \"When I say 'kids don't like it,' the office says it's just my opinion. But this? This is evidence. They can't ignore this.\" The two of them realized that their data was most powerful when it was combined with her experience.",
+     "zh": "Daniel 和 Aisha 對看了一眼。他們花了好幾週打造一個 AI 系統，發現的卻是廚師早就知道的事。有那麼一刻，Daniel 覺得自己很蠢。但 Rosa 女士搖搖頭。「不不，這很好，」她指著數字說，「我說『孩子們不喜歡』的時候，教育局說那只是我的意見。但這個呢？這是證據，他們不能忽視。」兩人發現，他們的資料跟她的經驗結合在一起時，力量最大。"
+    },
+    {
+     "en": "Together, they designed a small experiment to reduce waste during the last two weeks before the fair. Ms. Rosa roasted the broccoli with garlic just before lunch instead of steaming it in the morning. She added lemon and a little salt to the bean salad. And the cafeteria stopped putting milk on every tray; students could take it if they wanted. Daniel and Aisha recommended nothing else. They just let the system count. The results were better than any of them had hoped. Food waste dropped by thirty percent.",
+     "zh": "他們一起設計了一個減少剩食的小實驗，在科展前的最後兩週進行。Rosa 女士不再早上蒸花椰菜，改成午餐前才用大蒜烤。她在豆沙拉裡加了檸檬和一點鹽。餐廳也不再在每個餐盤上放牛奶，學生想要再自己拿。Daniel 和 Aisha 沒有建議別的，就只是讓系統去算。結果比他們每個人期望的都好：剩食減少了百分之三十。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"significant\" mean?",
+     "options": [
+      "顯著的；重要的",
+      "令人驚訝的",
+      "原創的",
+      "準確的"
+     ],
+     "answer": 0,
+     "explain": "significant = 顯著的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "portion",
+      "position",
+      "potion",
+      "option"
+     ],
+     "answer": 0,
+     "explain": "portion 是「一份（食物）」。",
+     "speak": "portion"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Food waste dropped by thirty ____.",
+     "options": [
+      "percent",
+      "portions",
+      "trays",
+      "kilograms"
+     ],
+     "answer": 0,
+     "explain": "dropped by thirty percent = 減少百分之三十。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which food was wasted the most?",
+     "options": [
+      "Steamed broccoli",
+      "Pizza crusts",
+      "Apples",
+      "Milk"
+     ],
+     "answer": 0,
+     "explain": "First place... went to steamed broccoli."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the broccoli a problem, according to Ms. Rosa?",
+     "options": [
+      "It was steamed in the morning and was gray and soft by lunch.",
+      "It was too expensive.",
+      "Students are allergic to it.",
+      "It came from the district office."
+     ],
+     "answer": 0,
+     "explain": "We steam it at nine in the morning, and by lunch it's gray and soft."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Ms. Rosa say the data is good?",
+     "options": [
+      "It is evidence that the office can't ignore.",
+      "It proves she is wrong.",
+      "It is fun to read.",
+      "It helps her cook faster."
+     ],
+     "answer": 0,
+     "explain": "This is evidence. They can't ignore this."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Daniel feel foolish at first?",
+     "options": [
+      "The cook already knew what their AI had discovered.",
+      "He lost his laptop.",
+      "The model was wrong.",
+      "He didn't like samosas."
+     ],
+     "answer": 0,
+     "explain": "他們花好幾週做出的發現，主廚早就知道了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Daniel looked a little offended on behalf of pizza.\" This sentence is...",
+     "options": [
+      "a joke about how much Daniel loves pizza",
+      "a serious problem",
+      "about Daniel's health",
+      "a mistake in the data"
+     ],
+     "answer": 0,
+     "explain": "幽默地表示他很愛披薩。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Data is most useful when combined with people's experience.",
+      "AI is always better than people.",
+      "Broccoli is unhealthy.",
+      "Milk should be banned."
+     ],
+     "answer": 0,
+     "explain": "資料加上人的經驗才最有力量。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "added": "補充；加上",
+    "after": "在…之後",
+    "all": "全部",
+    "almost": "幾乎",
+    "along": "一起；along with 連同",
+    "always": "總是；永遠",
+    "amount": "數量；差距",
+    "analyzed": "分析（過去式）",
+    "any": "任何",
+    "apples": "蘋果",
+    "assumed": "以為（過去式）",
+    "ate": "吃（eat 的過去式）",
+    "away": "離開；遠離",
+    "bean": "豆子",
+    "because": "因為",
+    "before": "在…之前",
+    "behalf": "on behalf of 代表；替",
+    "better": "更好的；比較",
+    "big": "大的",
+    "biggest": "最大的",
+    "both": "兩個都",
+    "bowl": "碗；棋罐",
+    "broccoli": "花椰菜",
+    "building": "建造；蓋房子的",
+    "cafeteria": "學生餐廳",
+    "came": "來（過去式）",
+    "can't": "不能",
+    "carton": "紙盒",
+    "chart": "圖表",
+    "cold": "冰冷的",
+    "combined": "結合（過去式）",
+    "complained": "抱怨（過去式）",
+    "cook": "廚師；烹煮",
+    "count": "數；拍子",
+    "counting": "計算",
+    "crusts": "（披薩）邊（複數）",
+    "data": "資料",
+    "designed": "設計（過去式）",
+    "discover": "發現",
+    "district": "學區",
+    "don't": "不（do not）",
+    "dropped": "掉落（過去式）",
+    "during": "在…期間",
+    "each": "每一個",
+    "eat": "吃",
+    "eleven": "十一",
+    "else": "其他",
+    "every": "每一個",
+    "evidence": "證據",
+    "expected": "期望；應該",
+    "experience": "經驗；經歷",
+    "fair": "公平的",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "food": "食物",
+    "foolish": "愚蠢的",
+    "garlic": "大蒜",
+    "good": "好的",
+    "gray": "灰色的",
+    "guessed": "猜（過去式）",
+    "hadn't": "還沒有（had not）",
+    "happens": "發生",
+    "head": "頭",
+    "hoped": "希望（過去式）",
+    "house": "房子",
+    "i've": "我已經（I have）",
+    "ignore": "忽視",
+    "importantly": "重要地",
+    "instead": "反而；代替",
+    "interviewed": "訪問（過去式）",
+    "it's": "它是（it is）",
+    "january": "一月",
+    "kids": "小孩（複數）",
+    "kitchen": "廚房",
+    "known": "知道（過去分詞）",
+    "laptop": "筆電",
+    "large": "大的",
+    "last": "最後的",
+    "laughed": "笑了",
+    "lemon": "檸檬",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "listens": "聽",
+    "little": "一點；小的",
+    "looked": "看了",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "maybe": "也許",
+    "meal": "一餐",
+    "milk": "牛奶",
+    "moment": "一下子",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "mother's": "媽媽的",
+    "never": "從來沒有",
+    "new": "新的",
+    "nine": "九",
+    "nineteen": "十九",
+    "ninth": "第九的",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "nothing": "沒有東西",
+    "numbers": "數字",
+    "offended": "被冒犯的；不滿的",
+    "office": "辦公室",
+    "opened": "打開了",
+    "opinion": "意見；看法",
+    "other": "其他的",
+    "people": "人們",
+    "percent": "百分之…",
+    "pizza": "披薩",
+    "place": "名次；地方",
+    "planned": "計畫（過去式）",
+    "pointing": "指著",
+    "portions": "份量",
+    "power": "能量",
+    "powerful": "有力量的",
+    "predictions": "預測（複數）",
+    "problem": "問題",
+    "put": "放",
+    "putting": "放",
+    "question": "題目；問題",
+    "raised": "舉起",
+    "realized": "發現；意識到",
+    "recipe": "食譜",
+    "recommended": "建議（過去式）",
+    "results": "結果（複數）",
+    "roasted": "烤（過去式）",
+    "said": "說（say 的過去式）",
+    "salad": "沙拉",
+    "salt": "鹽",
+    "samosas": "咖哩角（印度炸餃）",
+    "say": "說",
+    "says": "說",
+    "school": "學校",
+    "second": "第二；一秒",
+    "seventy": "七十",
+    "shook": "搖（shake 的過去式）",
+    "showed": "給…看",
+    "six": "六",
+    "small": "小的",
+    "soft": "輕柔的",
+    "something": "某個東西",
+    "spent": "花（時間）",
+    "spread": "分散（spread out）",
+    "steam": "蒸",
+    "steamed": "蒸的",
+    "steaming": "蒸",
+    "stopped": "停止了",
+    "students": "學生們",
+    "system": "系統",
+    "table": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talk": "說話",
+    "tell": "說；告訴",
+    "tells": "說",
+    "third": "第三",
+    "thirty": "三十",
+    "thousand": "一千",
+    "threw": "丟；傳（throw 的過去式）",
+    "throw": "丟",
+    "time": "時間；次",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "tray": "餐盤",
+    "trays": "餐盤（複數）",
+    "twenty": "二十",
+    "two": "二",
+    "wanted": "想要（過去式）",
+    "wants": "想要",
+    "wasn't": "不是（was not）",
+    "waste": "浪費",
+    "wasted": "浪費的",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "worked": "工作",
+    "wrong": "錯的；不對勁",
+    "years": "年；歲"
+   }
+  },
+  {
+   "n": 6,
+   "title": "The Judges' Questions",
+   "zhTitle": "評審的提問",
+   "words": [
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審",
+     "exEn": "The judges asked hard questions.",
+     "exZh": "評審問了很難的問題。"
+    },
+    {
+     "en": "professional",
+     "pos": "adj.",
+     "ipa": "/prəˈfeʃənəl/",
+     "zh": "專業的",
+     "exEn": "The video looks professional.",
+     "exZh": "這支影片看起來很專業。"
+    },
+    {
+     "en": "detect",
+     "pos": "v.",
+     "ipa": "/dɪˈtekt/",
+     "zh": "偵測；察覺",
+     "exEn": "The app can detect smoke.",
+     "exZh": "這個 App 能偵測煙霧。"
+    },
+    {
+     "en": "limitation",
+     "pos": "n.",
+     "ipa": "/ˌlɪmɪˈteɪʃən/",
+     "zh": "限制；局限",
+     "exEn": "Every study has limitations.",
+     "exZh": "每項研究都有局限。"
+    },
+    {
+     "en": "innovation",
+     "pos": "n.",
+     "ipa": "/ˌɪnəˈveɪʃən/",
+     "zh": "創新",
+     "exEn": "The company is famous for innovation.",
+     "exZh": "這家公司以創新聞名。"
+    },
+    {
+     "en": "ethical",
+     "pos": "adj.",
+     "ipa": "/ˈeθɪkəl/",
+     "zh": "合乎倫理的",
+     "exEn": "Is it ethical to use these photos?",
+     "exZh": "使用這些照片合乎倫理嗎？"
+    },
+    {
+     "en": "impressed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈprest/",
+     "zh": "印象深刻的",
+     "exEn": "The judges were impressed.",
+     "exZh": "評審印象深刻。"
+    },
+    {
+     "en": "district",
+     "pos": "n.",
+     "ipa": "/ˈdɪstrɪkt/",
+     "zh": "（行政）區；學區",
+     "exEn": "The school district has fifty schools.",
+     "exZh": "這個學區有五十所學校。"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "It's okay to admit a mistake.",
+     "exZh": "承認錯誤沒關係。",
+     "forms": "admitted"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "He apologized to her.",
+     "exZh": "他向她道歉。",
+     "forms": "apologized"
+    },
+    {
+     "en": "decision",
+     "pos": "n.",
+     "ipa": "/dɪˈsɪʒən/",
+     "zh": "決定",
+     "exEn": "People should make the final decision.",
+     "exZh": "最後的決定應該由人來做。"
+    },
+    {
+     "en": "engineer",
+     "pos": "n.",
+     "ipa": "/ˌendʒɪˈnɪr/",
+     "zh": "工程師",
+     "exEn": "She wants to be an engineer.",
+     "exZh": "她想當工程師。",
+     "forms": "engineers"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "What are the limitations of your study?",
+     "zh": "你們的研究有什麼局限？"
+    },
+    {
+     "en": "The judges had been more impressed by that answer than by the accuracy.",
+     "zh": "比起準確度，評審對那個回答更印象深刻。"
+    },
+    {
+     "en": "AI didn't make the decision.",
+     "zh": "做決定的不是 AI。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "The city science fair was held in a huge convention center, with more than three hundred projects from forty schools. Some of them looked professional: robots that sorted recycling, a drone that measured air pollution, an app that could detect skin cancer from a photo. Daniel looked at their own simple poster and felt very small. Aisha straightened the corners of the poster for the fifth time. \"Our project is good,\" she said, mostly to herself. \"We know it's good.\"",
+     "zh": "市科展在一個巨大的會展中心舉行，有來自四十所學校的三百多個專題。有些看起來很專業：會分類回收物的機器人、測量空氣污染的無人機、一個能從照片偵測皮膚癌的 App。Daniel 看著他們自己簡單的海報，覺得自己好渺小。Aisha 第五次把海報的角弄平。「我們的專題很好，」她說，主要是說給自己聽，「我們知道它很好。」"
+    },
+    {
+     "en": "The first two judges asked friendly questions about the model and the accuracy. The third judge was a professor of computer science from the University of Washington. She was in her sixties, with short white hair and reading glasses on a chain, and she didn't smile. She read their poster for a long time. Then she asked, \"What are the limitations of your study?\" Daniel's mind went blank. He had prepared for questions about the code, not this.",
+     "zh": "前兩位評審問了一些關於模型和準確度的友善問題。第三位評審是華盛頓大學的資訊工程教授，六十幾歲，一頭白色短髮，老花眼鏡掛在鍊子上，她沒有笑。她讀了他們的海報很久，然後問：「你們的研究有什麼局限？」Daniel 腦袋一片空白。他準備的是程式相關的問題，不是這個。"
+    },
+    {
+     "en": "Aisha answered first, and she was honest. \"Our model is only 89 percent accurate, so some of the numbers are estimates,\" she said. \"We only studied one school for eight weeks. And our first design had a privacy problem.\" The professor raised an eyebrow. \"Tell me about the privacy problem.\" So they told her everything: Jasmine, the faces, Mr. Delgado's office, the blurred images, and the three thousand photos they had deleted. Daniel even admitted that he had wanted to use a chatbot to write the report.",
+     "zh": "Aisha 先回答，而且很誠實。「我們的模型準確度只有百分之八十九，所以有些數字是估計值，」她說，「我們只研究了一所學校八週，而且我們的第一版設計有隱私問題。」教授挑起一邊眉毛。「說說那個隱私問題。」於是他們把一切都告訴她：Jasmine、照片裡的臉、Delgado 先生的辦公室、模糊化的影像，還有他們刪掉的三千張照片。Daniel 甚至承認，他曾經想用聊天機器人寫報告。"
+    },
+    {
+     "en": "The professor wrote something in her notebook. Then she took off her glasses. \"Do you know how many projects I have seen today that use cameras in schools?\" she asked. \"Six. You are the only team that asked whether it was ethical. In my field, that is the question that matters most, and it is the one that young engineers forget.\" Later, Ms. Okafor told them that the judges had been more impressed by that answer than by the accuracy.",
+     "zh": "教授在筆記本上寫了些東西，然後摘下眼鏡。「你們知道我今天看了多少個在學校用攝影機的專題嗎？」她問，「六個。你們是唯一一組問過這樣做合不合乎倫理的。在我的領域裡，這是最重要的問題，也是年輕工程師最常忘記的問題。」後來 Okafor 老師告訴他們，比起準確度，評審對那個回答更印象深刻。"
+    },
+    {
+     "en": "They didn't win first place; that went to the drone. But they won second place and a special award called \"Responsible Innovation,\" which nobody at their school had ever heard of. More importantly, someone from the school district office had been listening. A week later, the district announced that it would test the system in five more cafeterias, using the privacy rules that Daniel and Aisha had designed, and that Ms. Rosa would help rewrite the menu.",
+     "zh": "他們沒拿到第一名，第一名是那台無人機。但他們拿了第二名，還有一個叫做「負責任創新獎」的特別獎，學校裡從來沒人聽過這個獎。更重要的是，學區辦公室有人一直在聽。一週後，學區宣布將在另外五所學校的餐廳試行這個系統，採用 Daniel 和 Aisha 設計的隱私規則，並且請 Rosa 女士協助重新設計菜單。"
+    },
+    {
+     "en": "On the bus home, Daniel thought about what Ms. Okafor had said at the very beginning: the technology is the easy part. Now he understood. Their AI had counted broccoli, but it hadn't decided to cook it differently. It hadn't apologized to Jasmine or chosen to delete the photos or written an honest report. \"AI didn't make the decision,\" he said to Aisha. \"People did.\" She smiled and wrote it in her notebook, in green.",
+     "zh": "在回家的公車上，Daniel 想起 Okafor 老師一開始說的話：技術是簡單的部分。現在他懂了。他們的 AI 算出了花椰菜，但決定換個方式煮的不是它；向 Jasmine 道歉、選擇刪除照片、寫出誠實報告的也不是它。「做決定的不是 AI，」他對 Aisha 說，「是人。」她笑了，用綠色把這句話寫進筆記本裡。"
+    }
+   ],
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"ethical\" mean?",
+     "options": [
+      "合乎倫理的",
+      "專業的",
+      "準確的",
+      "有局限的"
+     ],
+     "answer": 0,
+     "explain": "ethical = 合乎倫理的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "limitation",
+      "imitation",
+      "limited",
+      "illustration"
+     ],
+     "answer": 0,
+     "explain": "limitation 是「局限」。",
+     "speak": "limitation"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"AI didn't make the ____. People did.\"",
+     "options": [
+      "decision",
+      "report",
+      "poster",
+      "award"
+     ],
+     "answer": 0,
+     "explain": "make a decision = 做決定。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who was the third judge?",
+     "options": [
+      "A computer science professor",
+      "Ms. Okafor",
+      "Ms. Rosa",
+      "Mr. Delgado"
+     ],
+     "answer": 0,
+     "explain": "a professor of computer science from the University of Washington."
+    },
+    {
+     "type": "reading",
+     "prompt": "What awards did Daniel and Aisha win?",
+     "options": [
+      "Second place and Responsible Innovation",
+      "First place",
+      "No award",
+      "Best Robot"
+     ],
+     "answer": 0,
+     "explain": "they won second place and a special award called \"Responsible Innovation.\""
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the school district decide?",
+     "options": [
+      "To test the system in five more cafeterias",
+      "To stop the project",
+      "To buy drones",
+      "To ban broccoli"
+     ],
+     "answer": 0,
+     "explain": "the district announced that it would test the system in five more cafeterias."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the professor value their answer so much?",
+     "options": [
+      "They were the only team that thought about ethics.",
+      "Their model was the most accurate.",
+      "Their poster was beautiful.",
+      "They knew her personally."
+     ],
+     "answer": 0,
+     "explain": "You are the only team that asked whether it was ethical."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The professor raised an eyebrow.\" This shows she was...",
+     "options": [
+      "interested or surprised",
+      "angry",
+      "sleepy",
+      "sad"
+     ],
+     "answer": 0,
+     "explain": "挑眉表示感興趣或驚訝。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of the whole story?",
+     "options": [
+      "Technology is a tool; people must use it honestly and responsibly.",
+      "AI can solve every problem by itself.",
+      "Winning first place is all that matters.",
+      "Science fairs are unfair."
+     ],
+     "answer": 0,
+     "explain": "科技是工具，人必須誠實、負責任地使用。"
+    }
+   ],
+   "gloss": {
+    "accuracy": "準確度",
+    "accurate": "準確的",
+    "admitted": "承認",
+    "air": "空中",
+    "announced": "宣布（過去式）",
+    "answer": "答案；回答",
+    "answered": "回答；回覆",
+    "apologized": "道歉（過去式）",
+    "app": "應用程式；App",
+    "asked": "問；請求",
+    "award": "獎項；頒獎",
+    "beginning": "開頭",
+    "blank": "空白的",
+    "blurred": "模糊化（過去式）",
+    "broccoli": "花椰菜",
+    "bus": "公車",
+    "cafeterias": "餐廳（複數）",
+    "called": "叫做；名為",
+    "cameras": "攝影機（複數）",
+    "cancer": "癌症",
+    "center": "中央",
+    "chain": "鍊子",
+    "chatbot": "聊天機器人",
+    "chosen": "選擇（過去分詞）",
+    "city": "城市",
+    "code": "程式碼；寫程式",
+    "computer": "電腦",
+    "convention": "會議；convention center 會展中心",
+    "cook": "廚師；烹煮",
+    "corners": "角（複數）",
+    "counted": "數（過去式）",
+    "decided": "決定",
+    "decision": "決定",
+    "delete": "刪除",
+    "deleted": "刪除（過去式）",
+    "delgado's": "Delgado 的",
+    "design": "設計",
+    "designed": "設計（過去式）",
+    "didn't": "沒有（did not）",
+    "differently": "不同地",
+    "district": "學區",
+    "drone": "無人機",
+    "easy": "簡單的",
+    "eight": "八",
+    "engineers": "工程師（複數）",
+    "estimates": "估計值（複數）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "everything": "每件事",
+    "eyebrow": "眉毛",
+    "faces": "臉；表情（複數）",
+    "fair": "公平的",
+    "felt": "覺得（feel 的過去式）",
+    "field": "球場；操場",
+    "fifth": "第五",
+    "first": "第一",
+    "five": "五",
+    "forget": "忘記",
+    "forty": "四十",
+    "friendly": "友善的",
+    "glasses": "眼鏡",
+    "good": "好的",
+    "green": "綠色的",
+    "hadn't": "還沒有（had not）",
+    "hair": "頭髮",
+    "heard": "聽說（hear 的過去式）",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "help": "幫忙",
+    "herself": "她自己",
+    "home": "家",
+    "honest": "誠實的",
+    "huge": "巨大的",
+    "hundred": "百",
+    "images": "影像（複數）",
+    "importantly": "重要地",
+    "impressed": "佩服的",
+    "it's": "它是（it is）",
+    "judge": "評審；評判",
+    "judges": "評審",
+    "know": "認識；知道",
+    "later": "之後",
+    "limitations": "局限（複數）",
+    "listening": "聽",
+    "long": "長的；很久",
+    "looked": "看了",
+    "make": "做；製作",
+    "many": "很多",
+    "matters": "重要",
+    "measured": "測量（過去式）",
+    "menu": "菜單",
+    "mind": "腦袋；心思",
+    "model": "模型",
+    "more": "更多",
+    "most": "大部分",
+    "mostly": "大部分",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "now": "現在",
+    "numbers": "數字",
+    "office": "辦公室",
+    "one": "一；一個",
+    "own": "自己的",
+    "part": "部分；一段",
+    "people": "人們",
+    "percent": "百分之…",
+    "photo": "照片",
+    "photos": "照片",
+    "place": "名次；地方",
+    "pollution": "污染",
+    "poster": "海報",
+    "prepared": "使準備好",
+    "privacy": "隱私",
+    "problem": "問題",
+    "professional": "職業的",
+    "professor": "教授",
+    "project": "專題",
+    "projects": "專題（複數）",
+    "question": "題目；問題",
+    "questions": "問題（複數）",
+    "raised": "舉起",
+    "read": "讀",
+    "reading": "閱讀",
+    "recycling": "回收物",
+    "report": "報告",
+    "responsible": "負責任的",
+    "rewrite": "重寫",
+    "robots": "機器人（複數）",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "science": "自然科學",
+    "second": "第二；一秒",
+    "seen": "看過（see 的過去分詞）",
+    "short": "短的",
+    "simple": "簡單的",
+    "six": "六",
+    "sixties": "六十幾歲",
+    "skin": "皮膚",
+    "small": "小的",
+    "smile": "微笑",
+    "smiled": "微笑",
+    "some": "一些",
+    "someone": "某人",
+    "something": "某個東西",
+    "sorted": "分類",
+    "special": "特別的",
+    "straightened": "弄平（過去式）",
+    "studied": "學習（過去式）",
+    "study": "讀書；學習",
+    "system": "系統",
+    "team": "隊伍",
+    "technology": "技術；科技",
+    "tell": "說；告訴",
+    "test": "考試；測試",
+    "third": "第三",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "three": "三",
+    "time": "時間；次",
+    "today": "今天",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "university": "大學",
+    "use": "使用",
+    "using": "使用",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "whether": "是否",
+    "white": "白色的",
+    "win": "贏",
+    "won": "贏了（win 的過去式）",
+    "write": "寫",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "young": "年輕的"
+   }
+  }
+ ]
+}

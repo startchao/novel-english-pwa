@@ -49,6 +49,11 @@
       "id": "trainee",
       "level": 4,
       "file": "books/trainee.json"
+    },
+    {
+      "id": "ai-science-fair",
+      "level": 4,
+      "file": "books/ai-science-fair.json"
     }
   ]
 }
