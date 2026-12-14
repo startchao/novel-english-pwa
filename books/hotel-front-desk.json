@@ -1,0 +1,3060 @@
+{
+ "id": "hotel-front-desk",
+ "level": 5,
+ "title": "At the Front Desk",
+ "titleZh": "飯店櫃檯的一週",
+ "author": "原創分級故事",
+ "levelNote": "L5・高二以上・多益閱讀風格・每課約 470–530 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#7b4b94",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "21 歲的 Marco 在海邊的海風飯店當櫃檯儲備人員，偏偏碰上最忙的一週：超賣、會場漏水、暴風雨滯留、失物、一星負評……每一課都有一份真實的飯店文件。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Full House",
+   "zhTitle": "客滿的夜晚",
+   "words": [
+    {
+     "en": "trainee",
+     "pos": "n.",
+     "ipa": "/treɪˈniː/",
+     "zh": "受訓人員；儲備人員",
+     "exEn": "She is a management trainee at a bank.",
+     "exZh": "她是一家銀行的儲備幹部。"
+    },
+    {
+     "en": "hospitality",
+     "pos": "n.",
+     "ipa": "/ˌhɑːspɪˈtæləti/",
+     "zh": "餐旅業；款待",
+     "exEn": "He wants to work in the hospitality industry.",
+     "exZh": "他想在餐旅業工作。"
+    },
+    {
+     "en": "occupancy",
+     "pos": "n.",
+     "ipa": "/ˈɑːkjəpənsi/",
+     "zh": "住房率；入住",
+     "exEn": "Hotel occupancy is high in summer.",
+     "exZh": "夏天飯店的住房率很高。"
+    },
+    {
+     "en": "shift",
+     "pos": "n.",
+     "ipa": "/ʃɪft/",
+     "zh": "輪班；班",
+     "exEn": "I work the morning shift this week.",
+     "exZh": "我這週上早班。"
+    },
+    {
+     "en": "confirmation",
+     "pos": "n.",
+     "ipa": "/ˌkɑːnfɚˈmeɪʃən/",
+     "zh": "確認（信）",
+     "exEn": "You will receive a confirmation by email.",
+     "exZh": "您會收到一封確認信。"
+    },
+    {
+     "en": "reservation",
+     "pos": "n.",
+     "ipa": "/ˌrezɚˈveɪʃən/",
+     "zh": "預訂；訂位",
+     "exEn": "I made a reservation for two nights.",
+     "exZh": "我訂了兩晚的房間。"
+    },
+    {
+     "en": "arrival",
+     "pos": "n.",
+     "ipa": "/əˈraɪvəl/",
+     "zh": "抵達；到達的客人",
+     "exEn": "Please tell us your arrival time.",
+     "exZh": "請告訴我們您的抵達時間。"
+    },
+    {
+     "en": "departure",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːrtʃɚ/",
+     "zh": "離開；出發",
+     "exEn": "Our departure is at noon.",
+     "exZh": "我們中午出發。"
+    },
+    {
+     "en": "guarantee",
+     "pos": "v.",
+     "ipa": "/ˌɡerənˈtiː/",
+     "zh": "保證；擔保",
+     "exEn": "The room is guaranteed with a deposit.",
+     "exZh": "這間房已用訂金擔保。",
+     "forms": "guaranteed"
+    },
+    {
+     "en": "accessible",
+     "pos": "adj.",
+     "ipa": "/əkˈsesəbəl/",
+     "zh": "無障礙的；方便進出的",
+     "exEn": "The building is accessible to wheelchairs.",
+     "exZh": "這棟建築輪椅可以通行。"
+    },
+    {
+     "en": "availability",
+     "pos": "n.",
+     "ipa": "/əˌveɪləˈbɪləti/",
+     "zh": "（房間、座位的）空位；可得性",
+     "exEn": "Please check room availability for Friday.",
+     "exZh": "請查一下星期五還有沒有空房。"
+    },
+    {
+     "en": "overbook",
+     "pos": "v.",
+     "ipa": "/ˌoʊvɚˈbʊk/",
+     "zh": "超額預訂；超賣",
+     "exEn": "The airline overbooked the flight.",
+     "exZh": "航空公司超賣了那班飛機。",
+     "forms": "overbooked"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Occupancy is expected to reach 100 percent from Monday to Saturday.",
+     "zh": "預計星期一到星期六的住房率將達到百分之百。",
+     "breakdown": [
+      [
+       "Occupancy",
+       "住房率"
+      ],
+      [
+       "is expected to",
+       "預計會"
+      ],
+      [
+       "reach 100 percent",
+       "達到百分之百"
+      ],
+      [
+       "from Monday to Saturday",
+       "從星期一到星期六"
+      ]
+     ]
+    },
+    {
+     "en": "Your reservation is guaranteed by credit card.",
+     "zh": "您的訂房已用信用卡擔保。",
+     "breakdown": [
+      [
+       "Your reservation",
+       "您的訂房"
+      ],
+      [
+       "is guaranteed",
+       "已被擔保"
+      ],
+      [
+       "by credit card",
+       "用信用卡"
+      ]
+     ]
+    },
+    {
+     "en": "Four reservations had been accepted that never should have been.",
+     "zh": "有四筆根本不該被接受的訂房成立了。",
+     "breakdown": [
+      [
+       "Four reservations",
+       "四筆訂房"
+      ],
+      [
+       "had been accepted",
+       "已經被接受了"
+      ],
+      [
+       "that never should have been",
+       "（那些）本來根本不應該（被接受）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Marco Reyes was twenty-one, and he had been a front desk trainee at the Saltwind Hotel for exactly three weeks. The hotel stood at the end of a quiet road in Coral Bay, a small beach town known for its old lighthouse, its fresh seafood, and its long white beach. It had ninety-six guest rooms, a restaurant called the Tide Table, and a ballroom that could seat two hundred people. Marco had studied hospitality at a community college, and he still carried a small notebook in his jacket pocket so that he could write down everything he learned.",
+     "zh": "Marco Reyes 二十一歲，在海風飯店（Saltwind Hotel）當櫃檯儲備人員剛好滿三個星期。飯店位在珊瑚灣（Coral Bay）一條安靜小路的盡頭。珊瑚灣是個海邊小鎮，以古老的燈塔、新鮮海產和綿長的白色沙灘出名。飯店有九十六間客房、一間叫「潮汐餐桌」的餐廳，還有一間能坐兩百人的宴會廳。Marco 在社區大學念過餐旅管理，他的西裝外套口袋裡還是隨時放著一本小筆記本，好把學到的每件事都記下來。"
+    },
+    {
+     "en": "On Monday morning, he found a notice on the board in the staff room. \"STAFF NOTICE. From: Linda Moreau, Front Office Manager. This will be one of our busiest weeks of the year. Occupancy is expected to reach 100 percent from Monday to Saturday. On Thursday and Friday, the Pacific Coast Water Conference will be held in our ballroom. Please check your shift schedule carefully. Vacation requests for this week cannot be approved. Thank you all for your hard work.\" Below the notice was the schedule. Marco's name appeared next to the evening shift, from 3:00 to 11:00 p.m., together with Julian Okafor, the senior front desk agent who had trained him since his first day.",
+     "zh": "星期一早上，他在員工休息室的布告欄上看到一張公告。「員工公告。發布人：客務部經理 Linda Moreau。本週將是今年最忙碌的幾週之一。預計星期一到星期六的住房率將達到百分之百。星期四和星期五，太平洋沿岸水資源研討會將在本飯店宴會廳舉行。請仔細確認你的班表。本週的休假申請恕無法核准。謝謝大家的辛勞。」公告下面就是班表。Marco 的名字排在晚班，下午三點到晚上十一點，搭檔是資深櫃檯接待 Julian Okafor——從 Marco 上班第一天起就一直帶他的人。"
+    },
+    {
+     "en": "The evening began smoothly. Marco checked in a businessman with one small suitcase, two college students with surfboards, and a family whose children raced straight to the window to look at the waves. Around seven, Julian asked him to print the confirmation for a late arrival. \"Whitfield,\" he said. \"Party of four. They called this morning to say they'd arrive around nine.\" Marco found the reservation and read the email the hotel had sent three months earlier.",
+     "zh": "晚班一開始很順利。Marco 幫一位只帶一個小行李箱的商務客、兩個帶著衝浪板的大學生，還有一家人辦了入住——那家的孩子一進門就衝到窗邊看海浪。七點左右，Julian 請他把一位晚到客人的訂房確認信印出來。「Whitfield，」他說，「一行四人。他們今天早上打電話來，說大概九點會到。」Marco 找到那筆訂房，讀了飯店三個月前寄出的那封信。"
+    },
+    {
+     "en": "\"Dear Mr. Whitfield, Thank you for choosing the Saltwind Hotel. We are pleased to confirm your reservation as follows. Arrival: Monday, June 16. Departure: Thursday, June 19. Rooms: two connecting ocean-view rooms. Guests: three adults and one child. Special request: a birthday cake on Tuesday evening for Mrs. Eleanor Whitfield's 70th birthday. Your reservation is guaranteed by credit card. Cancellations made less than 48 hours before arrival will be charged one night's rate.\"",
+     "zh": "「親愛的 Whitfield 先生：感謝您選擇海風飯店。我們很高興為您確認以下訂房內容。入住日：六月十六日（星期一）。退房日：六月十九日（星期四）。房間：兩間相通的海景房。住客：成人三位、兒童一位。特殊需求：星期二晚上準備一個生日蛋糕，慶祝 Eleanor Whitfield 女士七十歲生日。您的訂房已用信用卡擔保。於入住前四十八小時內取消，將收取一晚房價。」"
+    },
+    {
+     "en": "Marco smiled at the birthday request and opened the room plan. Then he frowned. Every ocean-view room was already occupied. He checked the garden-view rooms, the accessible rooms, and even the two small rooms normally kept for staff training. There was no availability anywhere. \"Julian,\" he said slowly, \"I think we've overbooked.\" Julian studied the screen for a long moment. A software update the week before had allowed one travel website to keep selling rooms after the hotel was full. Four reservations had been accepted that never should have been. Three of those guests had already been moved to a partner hotel that afternoon. The fourth was the Whitfield family. Julian picked up the phone to call Ms. Moreau. Marco looked at the clock: 8:41. Outside, headlights turned into the driveway, and a silver minivan stopped at the main entrance. An elderly woman in a bright yellow hat stepped out, holding her granddaughter's hand and smiling up at the hotel.",
+     "zh": "Marco 看到生日的需求，笑了一下，接著打開房態表。然後他皺起眉頭。所有海景房都已經住滿了。他又查了花園景觀房、無障礙客房，甚至連平常留給員工訓練用的兩間小房間都查了。哪裡都沒有空房。「Julian，」他慢慢地說，「我想我們超賣了。」Julian 盯著螢幕看了好一陣子。原來上週的一次軟體更新，讓某個訂房網站在飯店客滿後還繼續賣房。有四筆根本不該被接受的訂房成立了。其中三組客人當天下午已經被安排到合作飯店去。第四組，就是 Whitfield 一家。Julian 拿起電話打給 Moreau 經理。Marco 看了看時鐘：八點四十一分。外面，車燈轉進了車道，一輛銀色休旅車停在大門口。一位戴著鮮黃色帽子的老太太下了車，牽著孫女的手，抬頭對著飯店微笑。"
+    }
+   ],
+   "gloss": {
+    "accepted": "被接受；錄取",
+    "accessible": "無障礙的",
+    "adults": "成人（複數）",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "agent": "接待人員；專員",
+    "all": "全部",
+    "allowed": "允許",
+    "already": "已經",
+    "anywhere": "任何地方",
+    "appeared": "出現（過去式）",
+    "approved": "批准（過去式）",
+    "around": "在…周圍；到處",
+    "arrival": "抵達；到達",
+    "arrive": "抵達",
+    "asked": "問；請求",
+    "availability": "空房；可預訂的狀況",
+    "ballroom": "宴會廳",
+    "beach": "海灘",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "below": "在…下面",
+    "birthday": "生日",
+    "board": "布告欄",
+    "bright": "明亮的",
+    "busiest": "最忙的",
+    "businessman": "商務人士；生意人",
+    "cake": "蛋糕",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "cancellations": "取消（複數）",
+    "cannot": "不能",
+    "card": "卡片",
+    "carefully": "小心地",
+    "carried": "攜帶（過去式）",
+    "charged": "收費（過去式分詞）",
+    "check": "檢查；辦理（check out 退房）",
+    "checked": "辦理（入住／退房）；檢查（過去式）",
+    "child": "小孩",
+    "children": "孩子們",
+    "choosing": "選擇",
+    "clock": "時鐘",
+    "college": "大學",
+    "community": "社區",
+    "conference": "會議",
+    "confirm": "確認",
+    "confirmation": "確認（信）",
+    "connecting": "相通的（connecting rooms 連通房）",
+    "credit": "信用（credit card 信用卡）",
+    "day": "天",
+    "dear": "親愛的",
+    "departure": "出發",
+    "desk": "櫃檯（front desk 飯店櫃檯）",
+    "down": "向下",
+    "driveway": "車道（通往建築物的路）",
+    "earlier": "較早的",
+    "elderly": "年長的",
+    "email": "電子郵件",
+    "end": "結尾",
+    "entrance": "入口；大門",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "expected": "預計的；預期",
+    "family": "家人；家庭",
+    "first": "第一",
+    "follows": "如下（as follows）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "fourth": "第四",
+    "fresh": "新鮮的",
+    "friday": "星期五",
+    "front": "前面（front desk 櫃檯；front office 客務部）",
+    "frowned": "皺眉（過去式）",
+    "full": "滿的",
+    "garden": "花園",
+    "granddaughter's": "孫女的",
+    "guaranteed": "擔保的；保證的",
+    "guest": "客人；房客",
+    "guests": "客人；房客（複數）",
+    "hand": "手",
+    "hard": "困難的；用力地",
+    "hat": "帽子",
+    "have": "有",
+    "headlights": "車頭燈",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "holding": "拿著；舉著",
+    "hospitality": "餐旅業",
+    "hotel": "飯店",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "jacket": "外套",
+    "keep": "一直（keep + V-ing）；保留",
+    "kept": "保存；持續（keep 的過去式）",
+    "known": "出名的（be known for 以…聞名）",
+    "late": "晚的",
+    "learned": "學會了",
+    "less": "更少的",
+    "lighthouse": "燈塔",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "manager": "經理",
+    "minivan": "休旅車；廂型車",
+    "moment": "一下子",
+    "monday": "星期一",
+    "months": "月（複數）",
+    "morning": "早上",
+    "moved": "移動了",
+    "mr": "先生（稱呼）",
+    "mrs": "太太；女士（Mrs.）",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "ninety": "九十",
+    "normally": "通常；平常",
+    "notebook": "筆記本",
+    "notice": "公告；通知",
+    "occupancy": "住房率",
+    "occupied": "有人住的；已被占用的",
+    "ocean": "海洋",
+    "office": "辦公室",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "outside": "在…外面",
+    "overbooked": "超額預訂；超賣（過去式）",
+    "p": "（p.m. 下午）",
+    "partner": "合作的；夥伴",
+    "party": "一行人（訂房、訂位的人數）",
+    "people": "人們",
+    "percent": "百分之…",
+    "phone": "電話；手機",
+    "picked": "拿起；取件（pick up）",
+    "plan": "（房態）表；配置圖",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "pocket": "口袋",
+    "print": "印刷",
+    "quiet": "安靜的",
+    "raced": "飛奔（過去式）",
+    "rate": "價格；房價",
+    "reach": "達到；抵達",
+    "read": "讀",
+    "request": "要求；需求",
+    "requests": "申請；要求（複數）",
+    "reservation": "預訂；訂房",
+    "reservations": "預訂；訂房（複數）",
+    "restaurant": "餐廳",
+    "road": "路",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "say": "說",
+    "schedule": "時間表；班表",
+    "screen": "螢幕；銀幕",
+    "seafood": "海產",
+    "seat": "容納…人就座",
+    "selling": "銷售",
+    "senior": "資深的",
+    "sent": "傳送（send 的過去式）",
+    "seven": "七",
+    "shift": "輪班；班",
+    "should": "應該",
+    "silver": "銀色的",
+    "since": "自從",
+    "six": "六",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiled": "微笑",
+    "smiling": "微笑",
+    "smoothly": "順利地",
+    "software": "軟體",
+    "special": "特別的",
+    "staff": "員工",
+    "stepped": "走（下車）（過去式）",
+    "still": "還是；仍然",
+    "stood": "位於；坐落（stand 的過去式）",
+    "stopped": "停止了",
+    "straight": "直接地",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "suitcase": "行李箱",
+    "surfboards": "衝浪板",
+    "table": "桌子",
+    "th": "（日期序數詞尾）",
+    "thank": "謝謝",
+    "they'd": "他們會（they would 的縮寫）",
+    "think": "想；思考",
+    "three": "三",
+    "thursday": "星期四",
+    "together": "一起",
+    "town": "城鎮",
+    "trained": "訓練（過去式）",
+    "trainee": "受訓人員；儲備人員",
+    "training": "訓練",
+    "travel": "旅遊",
+    "tuesday": "星期二",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "two": "二",
+    "update": "更新",
+    "vacation": "休假；假期",
+    "view": "景觀；景色",
+    "water": "水",
+    "waves": "海浪",
+    "we've": "我們已經（we have 的縮寫）",
+    "website": "網站",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "white": "白色的",
+    "will": "將會",
+    "window": "窗戶",
+    "woman": "女士",
+    "work": "工作；作品",
+    "write": "寫",
+    "year": "年",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"availability\" mean in this lesson?",
+     "options": [
+      "空房；可預訂的房間",
+      "住房率",
+      "確認信",
+      "輪班"
+     ],
+     "answer": 0,
+     "explain": "availability 在飯店裡指「還有沒有空房」。There was no availability anywhere = 哪裡都沒有空房。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "occupancy",
+      "occupation",
+      "accuracy",
+      "agency"
+     ],
+     "answer": 0,
+     "explain": "occupancy /ˈɑːkjəpənsi/ 是「住房率」。",
+     "speak": "occupancy"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Your reservation is ____ by credit card, so you will be charged if you cancel late.",
+     "options": [
+      "guaranteed",
+      "overbooked",
+      "accessible",
+      "occupied"
+     ],
+     "answer": 0,
+     "explain": "be guaranteed by credit card = 用信用卡擔保，晚取消就會被收費。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the staff notice, what will happen on Thursday and Friday?",
+     "options": [
+      "A conference will be held in the ballroom.",
+      "The hotel will close for training.",
+      "Staff can take vacation days.",
+      "The restaurant will be repaired."
+     ],
+     "answer": 0,
+     "explain": "公告說 the Pacific Coast Water Conference will be held in our ballroom。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the Whitfields reserve?",
+     "options": [
+      "Two connecting ocean-view rooms",
+      "One garden-view suite",
+      "Two accessible rooms",
+      "A room for staff training"
+     ],
+     "answer": 0,
+     "explain": "確認信寫 Rooms: two connecting ocean-view rooms."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the hotel accept too many reservations?",
+     "options": [
+      "A software update let a travel website keep selling rooms.",
+      "Marco entered the dates incorrectly.",
+      "Julian forgot to check the schedule.",
+      "The Whitfields booked twice."
+     ],
+     "answer": 0,
+     "explain": "A software update ... allowed one travel website to keep selling rooms after the hotel was full."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Marco smile when he first read the special request?",
+     "options": [
+      "He liked that the family was celebrating a birthday.",
+      "He knew the cake was free.",
+      "He thought the request was a joke.",
+      "He had already found a room."
+     ],
+     "answer": 0,
+     "explain": "特殊需求是幫奶奶過七十歲生日，他看了覺得溫馨才笑；那時他還沒發現沒房間。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Party of four\" in this lesson most likely means...",
+     "options": [
+      "a group of four guests",
+      "a birthday party for four hours",
+      "four rooms",
+      "a meeting at four o'clock"
+     ],
+     "answer": 0,
+     "explain": "在飯店、餐廳裡，party 指「一行人」，party of four = 四位客人。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Marco discovers that a family arriving that night has no room.",
+      "Marco learns how to make a birthday cake.",
+      "The hotel prepares a conference room.",
+      "Marco applies for a job at a travel website."
+     ],
+     "answer": 0,
+     "explain": "這課的重點是 Marco 發現超賣，Whitfield 一家晚上要到卻沒有房間。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Lighthouse Suite",
+   "zhTitle": "燈塔套房",
+   "words": [
+    {
+     "en": "upgrade",
+     "pos": "v.",
+     "ipa": "/ˌʌpˈɡreɪd/",
+     "zh": "升級；（房間）升等",
+     "exEn": "We upgraded him to a larger room.",
+     "exZh": "我們幫他升等到比較大的房間。"
+    },
+    {
+     "en": "suite",
+     "pos": "n.",
+     "ipa": "/swiːt/",
+     "zh": "套房",
+     "exEn": "The suite has a kitchen and two bedrooms.",
+     "exZh": "這間套房有廚房和兩間臥室。"
+    },
+    {
+     "en": "standard",
+     "pos": "adj.",
+     "ipa": "/ˈstændɚd/",
+     "zh": "標準的；一般的",
+     "exEn": "A standard room has one bed.",
+     "exZh": "標準房有一張床。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "We apologize for the delay.",
+     "exZh": "我們為延誤致歉。"
+    },
+    {
+     "en": "inconvenience",
+     "pos": "n.",
+     "ipa": "/ˌɪnkənˈviːniəns/",
+     "zh": "不便；麻煩",
+     "exEn": "Sorry for any inconvenience this may cause.",
+     "exZh": "如有造成任何不便，敬請見諒。"
+    },
+    {
+     "en": "additional",
+     "pos": "adj.",
+     "ipa": "/əˈdɪʃənəl/",
+     "zh": "額外的；附加的",
+     "exEn": "There is no additional fee for Wi-Fi.",
+     "exZh": "使用無線網路不另外收費。"
+    },
+    {
+     "en": "complimentary",
+     "pos": "adj.",
+     "ipa": "/ˌkɑːmpləˈmentəri/",
+     "zh": "免費招待的；贈送的",
+     "exEn": "Guests enjoy complimentary coffee in the lobby.",
+     "exZh": "房客可在大廳享用免費咖啡。"
+    },
+    {
+     "en": "voucher",
+     "pos": "n.",
+     "ipa": "/ˈvaʊtʃɚ/",
+     "zh": "禮券；兌換券",
+     "exEn": "You can use this voucher for a free meal.",
+     "exZh": "你可以用這張券換一頓免費餐點。"
+    },
+    {
+     "en": "arrange",
+     "pos": "v.",
+     "ipa": "/əˈreɪndʒ/",
+     "zh": "安排",
+     "exEn": "I will arrange a taxi for you.",
+     "exZh": "我會幫您安排計程車。",
+     "forms": "arranged"
+    },
+    {
+     "en": "sincerely",
+     "pos": "adv.",
+     "ipa": "/sɪnˈsɪrli/",
+     "zh": "誠摯地；（信尾）敬上",
+     "exEn": "We sincerely thank you for your support.",
+     "exZh": "我們誠摯感謝您的支持。"
+    },
+    {
+     "en": "appreciate",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃieɪt/",
+     "zh": "感激；感謝",
+     "exEn": "I really appreciate your help.",
+     "exZh": "真的很感謝你的幫忙。"
+    },
+    {
+     "en": "blame",
+     "pos": "v.",
+     "ipa": "/bleɪm/",
+     "zh": "責怪；歸咎",
+     "exEn": "Don't blame others for your mistakes.",
+     "exZh": "別把自己的錯怪到別人身上。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We'll upgrade them at no extra charge.",
+     "zh": "我們免費幫他們升等。",
+     "breakdown": [
+      [
+       "We'll upgrade them",
+       "我們會幫他們升等"
+      ],
+      [
+       "at no extra charge",
+       "不另外收費"
+      ]
+     ]
+    },
+    {
+     "en": "I'm very sorry for the inconvenience.",
+     "zh": "造成您的不便，我們非常抱歉。",
+     "breakdown": [
+      [
+       "I'm very sorry",
+       "我非常抱歉"
+      ],
+      [
+       "for the inconvenience",
+       "為（造成的）不便"
+      ]
+     ]
+    },
+    {
+     "en": "We sincerely appreciate your patience and hope you enjoy your stay.",
+     "zh": "由衷感謝您的耐心，祝您住宿愉快。",
+     "breakdown": [
+      [
+       "We sincerely appreciate",
+       "我們由衷感謝"
+      ],
+      [
+       "your patience",
+       "您的耐心"
+      ],
+      [
+       "hope you enjoy your stay",
+       "希望您住得愉快"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ms. Moreau reached the front desk in less than two minutes. She listened to Julian, glanced at the minivan through the glass doors, and made a decision almost immediately. \"The Lighthouse Suite,\" she said. \"Two bedrooms, a living room, and the best view in the building. We'll upgrade them at no extra charge.\" Marco knew that the suite was usually saved for important guests and cost three times as much as a standard room. \"Marco, you'll explain the situation,\" she added. \"Julian will be right beside you.\"",
+     "zh": "Moreau 經理不到兩分鐘就趕到櫃檯。她聽 Julian 說明，透過玻璃門瞄了一眼那輛休旅車，幾乎立刻就做了決定。「燈塔套房，」她說，「兩間臥室、一間客廳，整棟樓景觀最好的房間。我們免費幫他們升等。」Marco 知道那間套房通常保留給重要的客人，價錢是標準房的三倍。「Marco，你來向客人說明情況，」她又說，「Julian 會在你旁邊。」"
+    },
+    {
+     "en": "Marco's mouth went dry. But when the Whitfields came through the door, he remembered what Julian had taught him: tell the truth first, offer a solution second, and never blame another department. \"Good evening, and welcome to the Saltwind,\" he began. \"Mr. Whitfield, I need to apologize. Because of an error in our booking system, the two connecting rooms you reserved are not available tonight. I'm very sorry for the inconvenience. However, we would like to offer you our Lighthouse Suite instead, with two bedrooms and a private balcony, at no additional cost.\"",
+     "zh": "Marco 的嘴巴一下子乾了。不過，當 Whitfield 一家走進門時，他想起 Julian 教過他的話：先說實話，再提出解決辦法，而且絕對不要怪罪別的部門。「晚安，歡迎光臨海風飯店，」他開口說，「Whitfield 先生，我必須向您致歉。由於我們訂房系統出了錯，您預訂的兩間連通房今晚無法提供。造成您的不便，我們非常抱歉。不過，我們想改為您安排燈塔套房，有兩間臥室和一個私人陽台，不需要額外付費。」"
+    },
+    {
+     "en": "Mr. Whitfield's tired face went from confused to surprised. His mother, the woman in the yellow hat, laughed out loud. \"A suite? For my birthday week? Young man, that is the nicest apology I have ever heard.\" Her granddaughter Hazel, who was twelve, was already asking whether the balcony faced the lighthouse. It did.",
+     "zh": "Whitfield 先生疲憊的臉從困惑變成驚訝。他的母親，就是戴黃帽子的那位女士，大聲笑了出來。「套房？在我生日這一週？年輕人，這是我聽過最好聽的道歉了。」她十二歲的孫女 Hazel 已經在問陽台是不是正對著燈塔。答案是：是的。"
+    },
+    {
+     "en": "The next morning, Ms. Moreau asked Marco to write a short letter to leave in the suite. She corrected two of his sentences, and then he printed it on the hotel's cream-colored paper. \"Dear Mr. Whitfield and family, Thank you again for your understanding last night. As a further apology for the inconvenience, we are pleased to offer you complimentary breakfast at the Tide Table restaurant for the rest of your stay, as well as a voucher for one free night, which may be used at any time within the next twelve months. We have also arranged for Mrs. Whitfield's birthday cake to be delivered to the suite at 7:00 p.m. this evening. We sincerely appreciate your patience and hope you enjoy your stay. Sincerely, Linda Moreau, Front Office Manager\"",
+     "zh": "隔天早上，Moreau 經理請 Marco 寫一封簡短的信放在套房裡。她改了他兩個句子，然後他用飯店的米白色信紙印了出來。「親愛的 Whitfield 先生與家人：再次感謝您昨晚的體諒。為了進一步表達我們對造成不便的歉意，您住宿期間可在潮汐餐桌餐廳免費享用早餐，另外致贈一張免費住宿一晚的住宿券，可在未來十二個月內任何時候使用。我們也已安排今晚七點把 Whitfield 女士的生日蛋糕送到套房。由衷感謝您的耐心，祝您住宿愉快。客務部經理 Linda Moreau 敬上」"
+    },
+    {
+     "en": "When Marco returned to the desk, Julian was grinning. \"You did well,\" he said. \"Most trainees freeze the first time.\" Marco took out his notebook and wrote: Truth first. Solution second. Don't blame the computer, even when it's the computer's fault. That afternoon, Bianca Ferreira, the events manager, stopped by the desk with a thick folder. The water conference would begin in two days, and she wanted Marco to help prepare the welcome packets. She was halfway through explaining the seating plan when her radio crackled. A housekeeper's voice came through, high and worried: \"Bianca, you need to come to the ballroom right now. There's water coming through the ceiling.\"",
+     "zh": "Marco 回到櫃檯時，Julian 正咧著嘴笑。「你做得很好，」他說，「大部分新人第一次都會僵住。」Marco 拿出筆記本寫下：先說實話，再給解決辦法。不要怪電腦，就算真的是電腦的錯。那天下午，活動經理 Bianca Ferreira 抱著一個厚厚的資料夾來到櫃檯。水資源研討會兩天後就要開始，她想請 Marco 幫忙準備迎賓資料袋。她才講到座位安排講到一半，無線電就沙沙作響。一位房務人員的聲音傳來，又尖又緊張：「Bianca，妳得馬上來宴會廳。天花板在漏水！」"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "additional": "額外的",
+    "afternoon": "下午",
+    "again": "再一次",
+    "almost": "幾乎",
+    "already": "已經",
+    "another": "另一個",
+    "any": "任何",
+    "apologize": "道歉",
+    "apology": "道歉",
+    "appreciate": "感激；欣賞",
+    "arranged": "安排（過去式）",
+    "asked": "問；請求",
+    "asking": "問",
+    "available": "可使用的；有空的",
+    "balcony": "陽台",
+    "ballroom": "宴會廳",
+    "because": "因為",
+    "bedrooms": "臥室（複數）",
+    "began": "開始（begin 的過去式）",
+    "begin": "開始",
+    "beside": "在…旁邊",
+    "best": "最好的",
+    "birthday": "生日",
+    "blame": "責怪",
+    "booking": "訂房；預約",
+    "breakfast": "早餐",
+    "building": "建築物",
+    "cake": "蛋糕",
+    "came": "來（過去式）",
+    "ceiling": "天花板",
+    "charge": "費用",
+    "colored": "…顏色的",
+    "come": "來",
+    "coming": "來；快到了",
+    "complimentary": "免費招待的",
+    "computer": "電腦",
+    "conference": "會議",
+    "confused": "困惑的",
+    "connecting": "相通的（connecting rooms 連通房）",
+    "corrected": "改正（過去式）",
+    "cost": "花費（過去式）",
+    "crackled": "發出劈啪聲（過去式）",
+    "cream": "奶油色；米白色",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "decision": "決定",
+    "delivered": "送達（過去式分詞）",
+    "department": "部門",
+    "desk": "櫃檯（front desk 飯店櫃檯）",
+    "door": "門",
+    "doors": "門",
+    "dry": "弄乾；乾的",
+    "enjoy": "享受",
+    "error": "錯誤",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "events": "活動（複數）",
+    "ever": "曾經",
+    "explain": "解釋",
+    "explaining": "解釋",
+    "extra": "額外的",
+    "face": "臉",
+    "faced": "面對；朝向（過去式）",
+    "family": "家人；家庭",
+    "fault": "過錯",
+    "first": "第一",
+    "folder": "資料夾",
+    "free": "免費的；空閒的",
+    "freeze": "（緊張得）僵住",
+    "front": "前面（front desk 櫃檯；front office 客務部）",
+    "further": "進一步的",
+    "glanced": "瞄了一眼（過去式）",
+    "glass": "玻璃",
+    "good": "好的",
+    "granddaughter": "孫女",
+    "grinning": "咧嘴笑",
+    "guests": "客人；房客（複數）",
+    "halfway": "到一半",
+    "hat": "帽子",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "help": "幫忙",
+    "high": "高的；（聲音）尖的",
+    "hope": "希望",
+    "hotel": "飯店",
+    "housekeeper's": "房務人員的",
+    "however": "然而；不過",
+    "immediately": "立刻",
+    "important": "重要的",
+    "inconvenience": "不便",
+    "instead": "作為替代",
+    "knew": "知道；會（know 的過去式）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "leave": "留下；離開",
+    "less": "更少的",
+    "letter": "信",
+    "lighthouse": "燈塔",
+    "like": "喜歡；像",
+    "listened": "聽（過去式）",
+    "living": "生活的（living room 客廳）",
+    "loud": "大聲的",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "man": "男人",
+    "manager": "經理",
+    "minivan": "休旅車",
+    "minutes": "分鐘",
+    "months": "月（複數）",
+    "morning": "早上",
+    "most": "大部分",
+    "mother": "母親",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "mrs": "太太；女士（Mrs.）",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "need": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "nicest": "最好的；最棒的",
+    "night": "晚上",
+    "notebook": "筆記本",
+    "now": "現在",
+    "offer": "提議；提供",
+    "office": "辦公室",
+    "one": "一；一個",
+    "p": "（p.m. 下午）",
+    "packets": "資料袋；小包（複數）",
+    "paper": "紙；考卷",
+    "patience": "耐心",
+    "plan": "安排；計畫圖",
+    "pleased": "高興的",
+    "prepare": "準備",
+    "printed": "印好的",
+    "private": "私人的",
+    "radio": "無線電對講機",
+    "reached": "到達（過去式）",
+    "remembered": "想起；記得",
+    "reserved": "預訂（過去式）",
+    "rest": "其餘的部分",
+    "restaurant": "餐廳",
+    "returned": "回到（過去式）",
+    "right": "對的；就（right beside 就在旁邊；right now 馬上）",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "said": "說（say 的過去式）",
+    "saved": "保留（過去式分詞）",
+    "seating": "座位（安排）",
+    "second": "第二；一秒",
+    "sentences": "句子（複數）",
+    "short": "短的",
+    "sincerely": "真誠地；（書信結尾）敬上",
+    "situation": "情況",
+    "solution": "解決辦法",
+    "sorry": "抱歉",
+    "standard": "標準的",
+    "stay": "住宿；停留",
+    "stopped": "停止了",
+    "suite": "套房",
+    "surprised": "驚訝的",
+    "system": "系統",
+    "table": "桌子",
+    "taught": "教了（teach 的過去式）",
+    "tell": "說；告訴",
+    "thank": "謝謝",
+    "thick": "厚的",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "times": "倍；次",
+    "tired": "累的",
+    "tonight": "今晚",
+    "took": "拿；花（時間）；負責",
+    "trainees": "受訓人員；新人（複數）",
+    "truth": "真相；事實",
+    "twelve": "十二",
+    "two": "二",
+    "understanding": "體諒；諒解",
+    "upgrade": "升等",
+    "used": "使用",
+    "usually": "通常",
+    "view": "景色",
+    "voice": "聲音",
+    "voucher": "住宿券；兌換券",
+    "wanted": "想要（過去式）",
+    "water": "水",
+    "we'll": "我們會（we will）",
+    "week": "星期",
+    "welcome": "歡迎（的）",
+    "well": "好地（as well as 以及）",
+    "went": "去（go 的過去式）",
+    "whether": "是否",
+    "will": "將會",
+    "within": "在…之內",
+    "woman": "女士",
+    "worried": "擔心的",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）",
+    "yellow": "黃色的",
+    "you'll": "你將會（you will）",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"complimentary\" mean in the letter?",
+     "options": [
+      "免費招待的",
+      "豐盛的",
+      "額外收費的",
+      "有禮貌的"
+     ],
+     "answer": 0,
+     "explain": "complimentary breakfast = 免費招待的早餐。飯店、商店說 complimentary，通常就是「免費贈送」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "voucher",
+      "voter",
+      "vulture",
+      "vouch"
+     ],
+     "answer": 0,
+     "explain": "voucher /ˈvaʊtʃɚ/ 是「兌換券；住宿券」。",
+     "speak": "voucher"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Because the rooms were not ready, the hotel ____ the guests to a suite.",
+     "options": [
+      "upgraded",
+      "blamed",
+      "apologized",
+      "printed"
+     ],
+     "answer": 0,
+     "explain": "upgrade someone to a suite = 把客人升等到套房。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the hotel offer the Whitfields in the letter?",
+     "options": [
+      "Free breakfast and a voucher for one free night",
+      "A full refund and a taxi",
+      "A discount on the conference",
+      "Two new connecting rooms"
+     ],
+     "answer": 0,
+     "explain": "信中寫 complimentary breakfast ... as well as a voucher for one free night。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Julian's advice, what should Marco do first?",
+     "options": [
+      "Tell the truth",
+      "Offer a discount",
+      "Call the manager",
+      "Blame the system"
+     ],
+     "answer": 0,
+     "explain": "tell the truth first, offer a solution second。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mrs. Whitfield laugh?",
+     "options": [
+      "She was happily surprised to get a suite for her birthday week.",
+      "She thought Marco was joking.",
+      "She did not believe the hotel was full.",
+      "She wanted to go to another hotel."
+     ],
+     "answer": 0,
+     "explain": "她說 that is the nicest apology I have ever heard，可見她是開心的驚喜。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Most trainees freeze the first time.\" Here, \"freeze\" most likely means...",
+     "options": [
+      "become too nervous to move or speak",
+      "feel very cold",
+      "stop the computer",
+      "put food in a freezer"
+     ],
+     "answer": 0,
+     "explain": "freeze 原意是「結冰」，這裡指緊張到僵住、說不出話。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What problem does the housekeeper report at the end?",
+     "options": [
+      "Water is coming through the ballroom ceiling.",
+      "The suite is not clean.",
+      "The birthday cake is missing.",
+      "The radio is broken."
+     ],
+     "answer": 0,
+     "explain": "There's water coming through the ceiling."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "How Marco handles the overbooking with an apology and an upgrade",
+      "How Hazel plans a birthday party",
+      "How Bianca designs the ballroom",
+      "How to fix a booking system"
+     ],
+     "answer": 0,
+     "explain": "這課講 Marco 誠實道歉並提供套房升等，化解超賣問題。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "A Room for 150",
+   "zhTitle": "容得下一百五十人的會場",
+   "words": [
+    {
+     "en": "venue",
+     "pos": "n.",
+     "ipa": "/ˈvenjuː/",
+     "zh": "（活動）場地；會場",
+     "exEn": "The venue for the concert has changed.",
+     "exZh": "演唱會的場地改了。"
+    },
+    {
+     "en": "rental",
+     "pos": "n.",
+     "ipa": "/ˈrentəl/",
+     "zh": "租借；租用",
+     "exEn": "The rental fee includes chairs and tables.",
+     "exZh": "租借費包含桌椅。"
+    },
+    {
+     "en": "client",
+     "pos": "n.",
+     "ipa": "/ˈklaɪənt/",
+     "zh": "客戶",
+     "exEn": "She has a meeting with a new client.",
+     "exZh": "她要跟新客戶開會。"
+    },
+    {
+     "en": "attendee",
+     "pos": "n.",
+     "ipa": "/əˌtenˈdiː/",
+     "zh": "出席者；與會者",
+     "exEn": "Each attendee will receive a name tag.",
+     "exZh": "每位與會者都會拿到名牌。",
+     "forms": "attendees"
+    },
+    {
+     "en": "setup",
+     "pos": "n.",
+     "ipa": "/ˈsetʌp/",
+     "zh": "布置；配置",
+     "exEn": "The room setup takes about an hour.",
+     "exZh": "場地布置大約要一個小時。"
+    },
+    {
+     "en": "refreshments",
+     "pos": "n.",
+     "ipa": "/rɪˈfreʃmənts/",
+     "zh": "茶點；點心飲料",
+     "exEn": "Refreshments will be served after the talk.",
+     "exZh": "演講結束後會提供茶點。"
+    },
+    {
+     "en": "deposit",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːzɪt/",
+     "zh": "訂金；押金",
+     "exEn": "We paid a deposit to hold the room.",
+     "exZh": "我們付了訂金保留場地。"
+    },
+    {
+     "en": "alternative",
+     "pos": "adj.",
+     "ipa": "/ɑːlˈtɝːnətɪv/",
+     "zh": "替代的；另外可選的",
+     "exEn": "We need an alternative plan in case it rains.",
+     "exZh": "我們需要一個下雨時的替代方案。"
+    },
+    {
+     "en": "capacity",
+     "pos": "n.",
+     "ipa": "/kəˈpæsəti/",
+     "zh": "容量；可容納人數",
+     "exEn": "The hall has a capacity of 300 people.",
+     "exZh": "這個大廳可容納三百人。"
+    },
+    {
+     "en": "regret",
+     "pos": "v.",
+     "ipa": "/rɪˈɡret/",
+     "zh": "（正式）遺憾；後悔",
+     "exEn": "We regret to say that the event is canceled.",
+     "exZh": "我們很遺憾地宣布活動取消。"
+    },
+    {
+     "en": "partition",
+     "pos": "n.",
+     "ipa": "/pɑːrˈtɪʃən/",
+     "zh": "隔間；隔板",
+     "exEn": "A partition divides the office into two areas.",
+     "exZh": "一道隔板把辦公室分成兩區。"
+    },
+    {
+     "en": "relocate",
+     "pos": "v.",
+     "ipa": "/ˌriːˈloʊkeɪt/",
+     "zh": "搬遷；移動到別處",
+     "exEn": "The office will relocate to the third floor.",
+     "exZh": "辦公室將搬到三樓。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If the venue becomes unavailable, the hotel will provide an alternative space of similar capacity or return the full deposit.",
+     "zh": "如場地無法使用，飯店將提供容納人數相近的替代場地，或全額退還訂金。",
+     "breakdown": [
+      [
+       "If the venue becomes unavailable",
+       "如果場地變得無法使用"
+      ],
+      [
+       "the hotel will provide",
+       "飯店將會提供"
+      ],
+      [
+       "an alternative space",
+       "一個替代空間"
+      ],
+      [
+       "of similar capacity",
+       "容納人數相近的"
+      ],
+      [
+       "or return the full deposit",
+       "或退還全部訂金"
+      ]
+     ]
+    },
+    {
+     "en": "We regret to inform you that...",
+     "zh": "我們很遺憾地通知您……",
+     "breakdown": [
+      [
+       "We regret",
+       "我們遺憾"
+      ],
+      [
+       "to inform you",
+       "通知您"
+      ],
+      [
+       "that...",
+       "……（後面接壞消息）"
+      ]
+     ]
+    },
+    {
+     "en": "Those two rooms used to be one big room.",
+     "zh": "這兩間以前是同一間大廳。",
+     "breakdown": [
+      [
+       "Those two rooms",
+       "那兩間房"
+      ],
+      [
+       "used to be",
+       "以前是"
+      ],
+      [
+       "one big room",
+       "一間大房間"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "By the time Marco and Bianca reached the ballroom, two housekeepers were placing buckets under a dark spot in the ceiling. A pipe in the floor above had burst, and water was dripping onto the stage and the carpet. The maintenance team shut off the water within ten minutes, but the damage was done. The ceiling would have to be opened, dried, and repaired. \"At least a week,\" said the head of maintenance. \"Maybe two.\" The conference was less than two days away.",
+     "zh": "Marco 和 Bianca 趕到宴會廳時，兩位房務人員正在天花板一塊深色的水漬下面擺水桶。原來樓上地板裡的一根水管爆了，水一直滴到舞台和地毯上。維修團隊十分鐘內就把水關掉，可是損害已經造成。天花板得打開、烘乾，再修理。「至少要一個星期，」維修主管說，「搞不好兩個星期。」而研討會不到兩天就要開始了。"
+    },
+    {
+     "en": "Back in her office, Bianca pulled out the file for the event and handed Marco a one-page summary. \"Read it,\" she said. \"We need to know exactly what we promised.\" The page said: \"VENUE RENTAL AGREEMENT (SUMMARY). Client: Blue Harbor Institute (contact: Dr. Teresa Lin). Event: Pacific Coast Water Conference. Dates: June 19 and 20, 8:30 a.m. to 5:30 p.m. Venue: Grand Ballroom. Expected attendees: 150. Setup: theater-style seating, a stage, two projectors, and four microphones. Refreshments: coffee breaks at 10:30 a.m. and 3:00 p.m. Deposit: 30 percent, paid on April 2. Changes: If the venue becomes unavailable, the hotel will provide an alternative space of similar capacity or return the full deposit.\"",
+     "zh": "回到辦公室，Bianca 拿出這場活動的檔案，遞給 Marco 一頁摘要。「讀一下，」她說，「我們得清楚知道自己答應了什麼。」上面寫著：「場地租借合約（摘要）。客戶：藍港研究所（聯絡人：Teresa Lin 博士）。活動：太平洋沿岸水資源研討會。日期：六月十九日與二十日，上午八點半至下午五點半。場地：大宴會廳。預計出席人數：一百五十人。場地布置：劇院式座位、舞台、兩台投影機和四支麥克風。茶點：上午十點半與下午三點茶歇。訂金：百分之三十，已於四月二日付清。變更：如場地無法使用，飯店將提供容納人數相近的替代場地，或全額退還訂金。」"
+    },
+    {
+     "en": "\"Similar capacity,\" Bianca repeated, tapping the page. \"That's our problem.\" The Garden Pavilion could hold 160 people, but a large family reunion had already booked it for Friday. The Harbor Room seated 80, and the Dune Room seated 60. Neither was large enough. Bianca had already started an email to Dr. Lin, and Marco could see the first line: \"We regret to inform you that...\"",
+     "zh": "「容納人數相近，」Bianca 敲著那張紙重複了一遍，「問題就在這裡。」花園涼亭可以容納一百六十人，可是星期五已經被一場大型家族聚會訂走了。海港廳坐得下八十人，沙丘廳坐得下六十人，兩間都不夠大。Bianca 已經開始寫信給 Lin 博士，Marco 看得到第一行：「我們很遺憾地通知您……」"
+    },
+    {
+     "en": "Then Marco remembered something from his first week. Julian had shown him around the second floor, and in the hallway between the Harbor Room and the Dune Room, he had pointed to a tall gray wall. \"That's a movable partition,\" he had said. \"Those two rooms used to be one big room. Nobody's opened it in years.\" Marco told Bianca. She stared at him for a second, then grabbed her keys. The partition was stiff and dusty, and it took three people to slide it open. Behind it, however, was a single long room with a row of windows facing the sea. Bianca measured it twice. With theater-style seating, it could hold 150 people, plus a small stage at the far end. The projectors could be moved from the ballroom, and the coffee breaks could be served in the hallway.",
+     "zh": "這時 Marco 想起第一週的一件事。Julian 曾帶他參觀二樓，在海港廳和沙丘廳之間的走廊，Julian 指著一面高高的灰色牆壁說：「那是活動隔間牆。這兩間以前是同一間大廳，已經好多年沒人打開過了。」Marco 把這件事告訴 Bianca。她盯著他看了一秒，接著抓起鑰匙就走。隔間牆又卡又滿是灰塵，三個人一起推才把它滑開。不過，牆後面是一整間長長的大廳，一整排窗戶面對著大海。Bianca 量了兩次。用劇院式座位排法，可以坐一百五十人，最裡面還放得下一個小舞台。投影機可以從宴會廳搬過來，茶點則可以在走廊供應。"
+    },
+    {
+     "en": "Dr. Lin came to see the room the next morning. She walked slowly from one end to the other, looked out at the boats in the harbor, and nodded. \"Honestly, I prefer this to a ballroom with no windows,\" she said. \"Our attendees will love it.\" Bianca sent the client a revised agreement within an hour, and Marco spent the afternoon helping the team relocate chairs, tables, and equipment. At 10:45 that night, as Marco was finishing his shift, his phone buzzed with an alert from the national weather service. A tropical storm in the Pacific had suddenly changed direction. It was now expected to reach the coast on Friday afternoon.",
+     "zh": "隔天早上，Lin 博士來看場地。她從這頭慢慢走到那頭，望向港口裡的船，點了點頭。「老實說，比起沒有窗戶的宴會廳，我更喜歡這裡，」她說，「我們的與會者一定會很喜歡。」Bianca 一個小時內就把修訂後的合約寄給客戶，Marco 則花了整個下午幫團隊搬移椅子、桌子和設備。那天晚上十點四十五分，Marco 快要下班時，手機震動了一下，是國家氣象單位發出的警報。太平洋上一個熱帶風暴突然轉向，現在預計星期五下午就會抵達海岸。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "afternoon": "下午",
+    "agreement": "合約；協議",
+    "alert": "警報；警示",
+    "already": "已經",
+    "alternative": "替代的",
+    "around": "在…周圍；到處",
+    "attendees": "與會者（複數）",
+    "away": "（時間上）還有…才到",
+    "back": "回到（原處）",
+    "ballroom": "宴會廳",
+    "becomes": "變得",
+    "behind": "在…後面",
+    "between": "在…之間",
+    "big": "大的",
+    "blue": "藍色的",
+    "boats": "船（複數）",
+    "booked": "預訂（過去式）",
+    "breaks": "休息時間（coffee breaks 茶歇）",
+    "buckets": "水桶（複數）",
+    "burst": "爆裂（過去分詞）",
+    "buzzed": "嗡嗡震動（過去式）",
+    "came": "來（過去式）",
+    "capacity": "可容納人數",
+    "carpet": "地毯",
+    "ceiling": "天花板",
+    "chairs": "椅子（複數）",
+    "changed": "改變（過去式）",
+    "changes": "改變",
+    "client": "客戶",
+    "coast": "海岸",
+    "coffee": "咖啡（coffee table 茶几）",
+    "conference": "會議",
+    "contact": "聯絡人",
+    "damage": "損害",
+    "dark": "暗的；深色的",
+    "dates": "日期（複數）",
+    "days": "天（複數）",
+    "deposit": "訂金",
+    "direction": "方向",
+    "done": "完成了",
+    "dried": "弄乾（過去分詞）",
+    "dripping": "滴落",
+    "dusty": "滿是灰塵的",
+    "email": "電子郵件",
+    "end": "盡頭；一端",
+    "enough": "足夠的",
+    "equipment": "設備",
+    "event": "活動",
+    "exactly": "完全地；正好",
+    "expected": "預計的；預期",
+    "facing": "面對；朝向",
+    "family": "家人；家庭",
+    "far": "遠的（far end 最裡面那一端）",
+    "file": "檔案；資料夾",
+    "finishing": "完成；結束",
+    "first": "第一",
+    "floor": "樓層；地板",
+    "four": "四",
+    "friday": "星期五",
+    "full": "滿的",
+    "garden": "花園",
+    "grabbed": "抓起（過去式）",
+    "grand": "大的；豪華的",
+    "gray": "灰色的",
+    "hallway": "走廊",
+    "handed": "遞給（過去式）",
+    "harbor": "港口",
+    "have": "有",
+    "head": "主管；負責人",
+    "helping": "幫忙",
+    "hold": "容納",
+    "honestly": "老實說",
+    "hotel": "飯店",
+    "hour": "小時",
+    "housekeepers": "房務人員（複數）",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "inform": "通知",
+    "institute": "研究所；機構",
+    "keys": "鑰匙（複數）",
+    "know": "認識；知道",
+    "large": "大的",
+    "least": "至少（at least）",
+    "less": "更少的",
+    "line": "一行（字）；隊伍；線路",
+    "long": "長的；很久",
+    "looked": "看了",
+    "love": "愛；超喜歡",
+    "m": "（p.m. 下午）",
+    "maintenance": "維修；保養",
+    "maybe": "也許",
+    "measured": "測量（過去式）",
+    "microphones": "麥克風（複數）",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "movable": "可移動的",
+    "moved": "移動了",
+    "national": "國家的",
+    "need": "需要",
+    "neither": "兩者都不",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody's": "沒有人已經（nobody has 的縮寫）",
+    "nodded": "點頭",
+    "now": "現在",
+    "office": "辦公室",
+    "one": "一；一個",
+    "onto": "到…上面",
+    "open": "打開",
+    "opened": "打開了",
+    "other": "其他的",
+    "p": "（p.m. 下午）",
+    "page": "頁",
+    "paid": "付錢（過去式）",
+    "partition": "隔間牆",
+    "people": "人們",
+    "percent": "百分之…",
+    "phone": "電話；手機",
+    "pipe": "水管",
+    "placing": "放置",
+    "plus": "加上；另外還有",
+    "pointed": "指著（過去式）",
+    "prefer": "比較喜歡",
+    "problem": "問題",
+    "projectors": "投影機（複數）",
+    "promised": "承諾（過去式）",
+    "provide": "提供",
+    "pulled": "拿出（過去式）",
+    "reach": "達到；抵達",
+    "reached": "到達（過去式）",
+    "read": "讀",
+    "refreshments": "茶點",
+    "regret": "（正式）遺憾",
+    "relocate": "搬移",
+    "remembered": "想起；記得",
+    "rental": "租借",
+    "repaired": "修理（過去分詞）",
+    "repeated": "重複（過去式）",
+    "return": "歸還",
+    "reunion": "團聚；聚會",
+    "revised": "修訂過的",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "row": "一排",
+    "said": "說（say 的過去式）",
+    "sea": "海",
+    "seated": "可容納…人就座（過去式）",
+    "seating": "座位（安排）",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "served": "供應（過去分詞）",
+    "service": "服務；（政府）單位",
+    "setup": "布置；配置",
+    "shift": "輪班；班",
+    "shown": "顯示；讓…看到（過去分詞）",
+    "shut": "關閉（過去式）",
+    "similar": "相似的",
+    "single": "單一的；not a single 一個也沒有",
+    "slide": "滑動",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "something": "某個東西",
+    "space": "空間",
+    "spent": "花（時間）（過去式）",
+    "spot": "斑點；一塊地方",
+    "stage": "舞台",
+    "stared": "盯著看（過去式）",
+    "started": "開始",
+    "stiff": "僵硬的；卡卡的",
+    "storm": "暴風雨",
+    "style": "式；風格",
+    "suddenly": "突然",
+    "summary": "摘要",
+    "tables": "桌子（複數）",
+    "tall": "高的",
+    "tapping": "輕敲",
+    "team": "團隊",
+    "ten": "十",
+    "theater": "劇院（theater-style 劇院式）",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "tropical": "熱帶的",
+    "twice": "兩次",
+    "two": "二",
+    "unavailable": "無法使用的",
+    "under": "在…下面",
+    "used": "使用",
+    "venue": "場地",
+    "walked": "走",
+    "wall": "牆",
+    "water": "水",
+    "weather": "天氣",
+    "week": "星期",
+    "will": "將會",
+    "windows": "窗戶（複數）",
+    "within": "在…之內",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"venue\" mean?",
+     "options": [
+      "場地；會場",
+      "訂金",
+      "客戶",
+      "茶點"
+     ],
+     "answer": 0,
+     "explain": "venue = 舉辦活動的場地。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "partition",
+      "participation",
+      "position",
+      "petition"
+     ],
+     "answer": 0,
+     "explain": "partition /pɑːrˈtɪʃən/ 是「隔間牆；隔板」。",
+     "speak": "partition"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The new room has a ____ of 150 people, so it is large enough for the conference.",
+     "options": [
+      "capacity",
+      "deposit",
+      "client",
+      "rental"
+     ],
+     "answer": 0,
+     "explain": "a capacity of 150 people = 可容納一百五十人。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the agreement summary, what must the hotel do if the venue becomes unavailable?",
+     "options": [
+      "Provide a similar-sized space or return the deposit",
+      "Cancel the conference",
+      "Pay the client double",
+      "Move the event to another hotel"
+     ],
+     "answer": 0,
+     "explain": "合約寫 provide an alternative space of similar capacity or return the full deposit。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why couldn't the conference use the Garden Pavilion?",
+     "options": [
+      "A family reunion had already booked it.",
+      "It was too small.",
+      "Its roof was leaking.",
+      "It had no projectors."
+     ],
+     "answer": 0,
+     "explain": "a large family reunion had already booked it for Friday."
+    },
+    {
+     "type": "infer",
+     "prompt": "What was Bianca probably going to tell Dr. Lin in her email?",
+     "options": [
+      "That the hotel could not provide the promised venue",
+      "That the conference would be free",
+      "That more attendees could come",
+      "That lunch would be served outside"
+     ],
+     "answer": 0,
+     "explain": "We regret to inform you that... 是正式壞消息的開頭，她原本要通知對方場地出問題。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The partition was stiff and dusty.\" Here, \"stiff\" most likely means...",
+     "options": [
+      "hard to move",
+      "very clean",
+      "very light",
+      "brightly colored"
+     ],
+     "answer": 0,
+     "explain": "需要三個人才推得開，可見 stiff 是「卡卡的、不好移動」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Dr. Lin think of the new room?",
+     "options": [
+      "She liked it more than the ballroom because of the windows.",
+      "She thought it was too small.",
+      "She asked for a discount.",
+      "She wanted to see the ballroom first."
+     ],
+     "answer": 0,
+     "explain": "I prefer this to a ballroom with no windows."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Finding a new venue for the conference after the ballroom is damaged",
+      "Repairing the ballroom ceiling",
+      "Planning a family reunion",
+      "Writing a weather report"
+     ],
+     "answer": 0,
+     "explain": "這課的重點是宴會廳漏水後，Marco 想起隔間牆，幫研討會找到新場地。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Grounded",
+   "zhTitle": "困在海邊的週末",
+   "words": [
+    {
+     "en": "regional",
+     "pos": "adj.",
+     "ipa": "/ˈriːdʒənəl/",
+     "zh": "地區的；區域性的",
+     "exEn": "He works at the regional office.",
+     "exZh": "他在地區辦公室上班。"
+    },
+    {
+     "en": "cancel",
+     "pos": "v.",
+     "ipa": "/ˈkænsəl/",
+     "zh": "取消",
+     "exEn": "The game was canceled because of rain.",
+     "exZh": "比賽因為下雨取消了。",
+     "forms": "canceled"
+    },
+    {
+     "en": "extend",
+     "pos": "v.",
+     "ipa": "/ɪkˈstend/",
+     "zh": "延長",
+     "exEn": "Can I extend my stay for two nights?",
+     "exZh": "我可以續住兩晚嗎？"
+    },
+    {
+     "en": "suspend",
+     "pos": "v.",
+     "ipa": "/səˈspend/",
+     "zh": "暫停",
+     "exEn": "Train service was suspended during the storm.",
+     "exZh": "暴風雨期間火車暫停行駛。",
+     "forms": "suspended"
+    },
+    {
+     "en": "shuttle",
+     "pos": "n.",
+     "ipa": "/ˈʃʌtəl/",
+     "zh": "接駁車",
+     "exEn": "A free shuttle runs between the hotel and the station.",
+     "exZh": "飯店和車站之間有免費接駁車。"
+    },
+    {
+     "en": "cooperation",
+     "pos": "n.",
+     "ipa": "/koʊˌɑːpəˈreɪʃən/",
+     "zh": "合作；配合",
+     "exEn": "Thank you for your cooperation.",
+     "exZh": "感謝您的配合。"
+    },
+    {
+     "en": "obvious",
+     "pos": "adj.",
+     "ipa": "/ˈɑːbviəs/",
+     "zh": "明顯的",
+     "exEn": "The answer was obvious to everyone.",
+     "exZh": "答案對大家來說都很明顯。"
+    },
+    {
+     "en": "stranded",
+     "pos": "adj.",
+     "ipa": "/ˈstrændɪd/",
+     "zh": "被困住的；滯留的",
+     "exEn": "Hundreds of travelers were stranded at the airport.",
+     "exZh": "好幾百名旅客滯留在機場。"
+    },
+    {
+     "en": "itinerary",
+     "pos": "n.",
+     "ipa": "/aɪˈtɪnəreri/",
+     "zh": "行程表",
+     "exEn": "Please check the itinerary before the trip.",
+     "exZh": "出發前請確認行程表。"
+    },
+    {
+     "en": "depart",
+     "pos": "v.",
+     "ipa": "/dɪˈpɑːrt/",
+     "zh": "出發；離開",
+     "exEn": "The bus departs at 8 a.m.",
+     "exZh": "巴士早上八點出發。"
+    },
+    {
+     "en": "refund",
+     "pos": "n.",
+     "ipa": "/ˈriːfʌnd/",
+     "zh": "退款",
+     "exEn": "I asked for a refund for the broken toy.",
+     "exZh": "我要求那個壞掉的玩具退款。"
+    },
+    {
+     "en": "demonstration",
+     "pos": "n.",
+     "ipa": "/ˌdemənˈstreɪʃən/",
+     "zh": "示範；展示",
+     "exEn": "The chef gave a cooking demonstration.",
+     "exZh": "主廚做了一場烹飪示範。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Guests whose flights have been canceled may extend their stay at a special rate of 50 percent off.",
+     "zh": "航班被取消的房客可以用五折的特別房價續住。",
+     "breakdown": [
+      [
+       "Guests whose flights have been canceled",
+       "航班被取消的房客"
+      ],
+      [
+       "may extend their stay",
+       "可以延長住宿"
+      ],
+      [
+       "at a special rate",
+       "以特別價格"
+      ],
+      [
+       "of 50 percent off",
+       "打五折"
+      ]
+     ]
+    },
+    {
+     "en": "The airport shuttle has been suspended.",
+     "zh": "機場接駁車暫停服務。",
+     "breakdown": [
+      [
+       "The airport shuttle",
+       "機場接駁車"
+      ],
+      [
+       "has been suspended",
+       "已經被暫停"
+      ]
+     ]
+    },
+    {
+     "en": "Most of the guests who were coming were flying in on the same canceled flights.",
+     "zh": "大部分要來的客人，搭的正是那些被取消的班機。",
+     "breakdown": [
+      [
+       "Most of the guests",
+       "大部分的客人"
+      ],
+      [
+       "who were coming",
+       "要來的（那些）"
+      ],
+      [
+       "were flying in",
+       "原本要搭機前來"
+      ],
+      [
+       "on the same canceled flights",
+       "搭同樣那些被取消的班機"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The first day of the conference went smoothly. Dr. Lin's opening talk began on time, and several attendees took photos of the view through the long windows. By Friday morning, however, the sky over Coral Bay had turned dark gray, and the wind was pushing the waves high onto the beach. At 9:15 a.m., the regional airport announced that all flights for the rest of Friday and Saturday morning were canceled.",
+     "zh": "研討會第一天很順利。Lin 博士的開幕演講準時開始，好幾位與會者還拍下了長窗外的景色。然而到了星期五早上，珊瑚灣的天空已經變成深灰色，風把海浪推得高高地打上沙灘。上午九點十五分，地區機場宣布，星期五剩下的時間和星期六上午的所有班機全部取消。"
+    },
+    {
+     "en": "Soon, the front desk phone was ringing nonstop. Ms. Moreau called a short meeting behind the desk, and twenty minutes later, a notice was placed in every room and in the lobby. \"IMPORTANT NOTICE TO ALL GUESTS. Due to Tropical Storm Mara, all flights from the regional airport have been canceled until at least noon on Saturday. Guests whose flights have been canceled may extend their stay at a special rate of 50 percent off. For your safety, the pool, the beach, and the outdoor terrace are closed until further notice. The airport shuttle has been suspended. The Tide Table restaurant will remain open with longer hours. We thank you for your patience and cooperation.\"",
+     "zh": "很快地，櫃檯的電話就響個不停。Moreau 經理在櫃檯後面開了個簡短的會，二十分鐘後，每間客房和大廳都放了一張公告。「重要公告：致全體房客。因熱帶風暴瑪拉來襲，地區機場所有航班取消，至少到星期六中午。航班被取消的房客可以用五折的特別房價續住。為了您的安全，游泳池、海灘和戶外露台暫停開放，直到另行通知。機場接駁車暫停服務。潮汐餐桌餐廳將照常營業並延長營業時間。感謝您的耐心與配合。」"
+    },
+    {
+     "en": "There was one obvious problem. The hotel was full, so if forty guests who were supposed to check out decided to stay, where would they sleep? Marco studied the arrivals list for Friday and Saturday and noticed something. Most of the guests who were coming were flying in on the same canceled flights. \"They can't get here,\" he told Julian. \"So their rooms will be empty.\" Julian called each one to confirm. By noon, almost every stranded guest had a room.",
+     "zh": "有一個明擺著的問題。飯店已經客滿，如果原本要退房的四十位客人決定留下來，他們要睡哪裡？Marco 仔細看了星期五和星期六的到客名單，發現了一件事：大部分要來的客人，搭的正是那些被取消的班機。「他們到不了這裡，」他對 Julian 說，「所以他們的房間會空出來。」Julian 一一打電話確認。到了中午，幾乎每一位被困住的客人都有房間住了。"
+    },
+    {
+     "en": "The conference had its own problem. On Saturday, the attendees had planned to join a tour. Bianca showed Marco the original itinerary: \"9:00 a.m. Depart hotel by bus. 10:00 a.m. Boat tour to Pelican Island to see seabirds. 12:30 p.m. Seafood lunch at the harbor. 3:00 p.m. Return to hotel.\" The boat company had already canceled, and every attendee would receive a full refund. But 150 people trapped indoors for a whole day needed something to do. Bianca and Marco wrote a new schedule: a talk by the director of the Coral Bay Lighthouse Museum, a cooking demonstration by the Tide Table's head chef, and a film about ocean wildlife in the afternoon.",
+     "zh": "研討會也有自己的問題。星期六，與會者原本要參加一趟旅遊。Bianca 給 Marco 看原本的行程表：「上午九點：搭巴士從飯店出發。上午十點：搭船遊鵜鶘島看海鳥。中午十二點半：在港口享用海鮮午餐。下午三點：返回飯店。」船公司已經取消了，每位與會者都會拿到全額退款。可是一百五十個人一整天被困在室內，總得找點事做。Bianca 和 Marco 一起寫了一份新的時間表：珊瑚灣燈塔博物館館長的演講、潮汐餐桌主廚的烹飪示範，下午再放一部關於海洋生物的影片。"
+    },
+    {
+     "en": "The children were the hardest to keep busy. Marco carried a box of board games from the staff room to the lobby. Then Mr. Albert Gaines, a retired math teacher staying in Room 214, took a small wooden chess set out of his bag and began teaching three children how to play. By evening, a line of kids was waiting for a turn. \"Patience,\" he told one boy who kept moving too fast. \"In chess and in storms, patience wins.\" The storm passed during Saturday night. On Sunday the sky was clear, and the first flight was scheduled to depart at 6:10 a.m. Mr. Gaines checked out at five, shook Marco's hand, and hurried to the shuttle. At ten o'clock, a housekeeper came down to the front desk holding something. It was a small wooden box with a chessboard painted on the lid. \"Room 214,\" she said. \"It was under the bed.\"",
+     "zh": "最難讓他們有事做的是小孩。Marco 從員工休息室搬了一箱桌遊到大廳。後來，住在 214 號房的退休數學老師 Albert Gaines 先生，從包包裡拿出一副小小的木製西洋棋，開始教三個孩子下棋。到了傍晚，已經有一排小朋友在等著輪到自己。「要有耐心，」他對一個一直下得太快的男孩說，「下棋和遇到暴風雨都一樣，有耐心的人會贏。」暴風雨在星期六晚上過去了。星期天天空晴朗，第一班飛機預定早上六點十分起飛。Gaines 先生五點退房，跟 Marco 握了握手，就匆匆趕去搭接駁車。十點鐘，一位房務人員拿著一樣東西來到櫃檯。那是一個小木盒，盒蓋上畫著棋盤。「214 號房，」她說，「在床底下找到的。」"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "airport": "機場",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "announced": "宣布（過去式）",
+    "arrivals": "抵達的客人（複數）",
+    "attendee": "與會者",
+    "attendees": "與會者（複數）",
+    "bag": "書包；袋子",
+    "beach": "海灘",
+    "bed": "床",
+    "began": "開始（begin 的過去式）",
+    "behind": "在…後面",
+    "board": "棋盤（board games 桌遊）",
+    "boat": "船",
+    "box": "盒子",
+    "boy": "男孩",
+    "bus": "公車",
+    "busy": "忙碌的",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "canceled": "取消（過去式）",
+    "carried": "搬；攜帶（過去式）",
+    "check": "檢查；辦理（check out 退房）",
+    "checked": "辦理（入住／退房）；檢查（過去式）",
+    "chef": "主廚",
+    "chess": "西洋棋",
+    "chessboard": "棋盤",
+    "children": "孩子們",
+    "clear": "晴朗的；清楚的",
+    "closed": "閉上；關上",
+    "coming": "來；快到了",
+    "company": "公司",
+    "conference": "會議",
+    "confirm": "確認",
+    "cooking": "烹飪",
+    "cooperation": "配合；合作",
+    "dark": "暗的；深色的",
+    "day": "天",
+    "decided": "決定（過去式）",
+    "demonstration": "示範",
+    "depart": "出發；離開",
+    "desk": "櫃檯（front desk 飯店櫃檯）",
+    "director": "館長；主任",
+    "down": "向下",
+    "due": "由於（due to）",
+    "during": "在…期間",
+    "each": "每一個",
+    "empty": "空的",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "extend": "延長",
+    "fast": "快的；很快地",
+    "film": "影片",
+    "first": "第一",
+    "five": "五",
+    "flight": "班機",
+    "flights": "班機（複數）",
+    "flying": "搭飛機",
+    "forty": "四十",
+    "friday": "星期五",
+    "front": "前面（front desk 櫃檯；front office 客務部）",
+    "full": "滿的",
+    "further": "進一步的",
+    "games": "遊戲",
+    "get": "得到",
+    "gray": "灰色的",
+    "guest": "客人；房客",
+    "guests": "客人；房客（複數）",
+    "hand": "手",
+    "harbor": "港口",
+    "hardest": "最難的",
+    "has": "有",
+    "have": "有",
+    "head": "首席的（head chef 主廚）",
+    "here": "這裡",
+    "high": "高的；（聲音）尖的",
+    "holding": "拿著；舉著",
+    "hotel": "飯店",
+    "hours": "小時（複數）",
+    "housekeeper": "房務人員",
+    "however": "然而；不過",
+    "hurried": "匆忙趕去（過去式）",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "indoors": "在室內",
+    "island": "島",
+    "itinerary": "行程表",
+    "join": "參加",
+    "keep": "一直（keep + V-ing）；保留",
+    "kept": "一直（keep + V-ing）",
+    "kids": "小孩（複數）",
+    "later": "之後",
+    "least": "至少（at least）",
+    "lid": "蓋子",
+    "lighthouse": "燈塔",
+    "line": "一排；隊伍",
+    "list": "名單",
+    "lobby": "大廳",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "math": "數學",
+    "meeting": "會議",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "most": "大部分",
+    "moving": "在動",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "museum": "博物館",
+    "needed": "需要",
+    "new": "新的",
+    "night": "晚上",
+    "nonstop": "不停地",
+    "noon": "中午",
+    "notice": "公告；通知",
+    "noticed": "注意到（過去式）",
+    "o'clock": "點鐘",
+    "obvious": "顯而易見的",
+    "ocean": "海洋",
+    "one": "一；一個",
+    "onto": "到…上面",
+    "open": "打開",
+    "opening": "開幕的",
+    "original": "原本的",
+    "outdoor": "戶外的",
+    "own": "自己的",
+    "p": "（p.m. 下午）",
+    "painted": "畫上的",
+    "passed": "過去了（過去式）",
+    "patience": "耐心",
+    "people": "人們",
+    "percent": "百分之…",
+    "phone": "電話；手機",
+    "photos": "照片（複數）",
+    "placed": "放置（過去分詞）",
+    "planned": "計畫（過去式）",
+    "play": "玩；下（棋）",
+    "pool": "游泳池",
+    "problem": "問題",
+    "pushing": "推",
+    "rate": "價格；房價",
+    "receive": "收到",
+    "refund": "退款",
+    "regional": "地區的",
+    "remain": "保持；仍然",
+    "rest": "其餘部分",
+    "restaurant": "餐廳",
+    "retired": "退休的",
+    "return": "歸還",
+    "ringing": "（電話）響",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "safety": "安全",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "schedule": "時間表；班表",
+    "scheduled": "預定的",
+    "seabirds": "海鳥（複數）",
+    "seafood": "海鮮",
+    "see": "看見",
+    "set": "一副；一套",
+    "several": "好幾個",
+    "shook": "握（手）（shake 的過去式）",
+    "short": "短的",
+    "showed": "給…看",
+    "shuttle": "接駁車",
+    "sky": "天空",
+    "sleep": "睡覺",
+    "small": "小的",
+    "smoothly": "順利地",
+    "something": "某個東西",
+    "soon": "很快",
+    "special": "特別的",
+    "staff": "員工",
+    "stay": "住；待",
+    "staying": "住宿",
+    "storm": "暴風雨",
+    "storms": "暴風雨（複數）",
+    "stranded": "被困住的；滯留的",
+    "studied": "學習（過去式）",
+    "sunday": "星期天",
+    "supposed": "應該的；原本要（be supposed to）",
+    "suspended": "暫停（過去分詞）",
+    "table": "桌子",
+    "talk": "演講；說話",
+    "teacher": "老師",
+    "teaching": "教",
+    "ten": "十",
+    "terrace": "露台",
+    "thank": "謝謝",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "tour": "旅遊；導覽",
+    "trapped": "被困住的",
+    "tropical": "熱帶的",
+    "turn": "輪到的機會",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "under": "在…下面",
+    "until": "直到",
+    "view": "景色",
+    "waiting": "等待",
+    "waves": "海浪",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "wildlife": "野生動物",
+    "will": "將會",
+    "wind": "風",
+    "windows": "窗戶（複數）",
+    "wins": "贏",
+    "wooden": "木製的",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"itinerary\" mean?",
+     "options": [
+      "行程表",
+      "退款",
+      "接駁車",
+      "示範"
+     ],
+     "answer": 0,
+     "explain": "itinerary = 旅遊或出差的行程表。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "suspended",
+      "suspected",
+      "expended",
+      "suspender"
+     ],
+     "answer": 0,
+     "explain": "suspended /səˈspendɪd/ = 暫停的。The airport shuttle has been suspended.",
+     "speak": "suspended"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Because their flights were canceled, many guests decided to ____ their stay for one more night.",
+     "options": [
+      "extend",
+      "depart",
+      "cancel",
+      "refund"
+     ],
+     "answer": 0,
+     "explain": "extend their stay = 延長住宿、續住。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the notice, what can guests with canceled flights do?",
+     "options": [
+      "Stay longer at half price",
+      "Take the airport shuttle",
+      "Use the outdoor terrace",
+      "Get a free flight"
+     ],
+     "answer": 0,
+     "explain": "may extend their stay at a special rate of 50 percent off."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Marco solve the room problem?",
+     "options": [
+      "He realized the arriving guests could not come, so their rooms would be free.",
+      "He moved guests to the ballroom.",
+      "He asked guests to share rooms.",
+      "He sent guests to the airport."
+     ],
+     "answer": 0,
+     "explain": "Marco 發現要來的客人搭的是被取消的班機，所以他們的房間會空出來。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did every attendee receive a refund?",
+     "options": [
+      "The boat company canceled the tour.",
+      "The conference ended early.",
+      "The lunch was not good.",
+      "The bus broke down."
+     ],
+     "answer": 0,
+     "explain": "The boat company had already canceled, and every attendee would receive a full refund."
+    },
+    {
+     "type": "infer",
+     "prompt": "What can we guess about Mr. Gaines?",
+     "options": [
+      "He enjoys teaching young people.",
+      "He does not like children.",
+      "He works at the hotel.",
+      "He was afraid of the storm."
+     ],
+     "answer": 0,
+     "explain": "他是退休老師，主動教孩子下棋還很有耐心，可見他喜歡教年輕人。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Guests who were stranded\" most likely means guests who...",
+     "options": [
+      "could not leave because of the storm",
+      "had lost their keys",
+      "were too tired to walk",
+      "were checking in early"
+     ],
+     "answer": 0,
+     "explain": "因為班機取消走不了，stranded = 被困住的、滯留的。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "How the hotel and its guests deal with a tropical storm",
+      "How to plan a boat tour",
+      "How Mr. Gaines became a teacher",
+      "How the airport works"
+     ],
+     "answer": 0,
+     "explain": "這課講熱帶風暴導致航班取消，飯店怎麼安排滯留的客人和活動。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Box from Room 214",
+   "zhTitle": "214 號房的木盒",
+   "words": [
+    {
+     "en": "carve",
+     "pos": "v.",
+     "ipa": "/kɑːrv/",
+     "zh": "雕刻",
+     "exEn": "He carved his name into the table.",
+     "exZh": "他把自己的名字刻在桌子上。",
+     "forms": "carved"
+    },
+    {
+     "en": "procedure",
+     "pos": "n.",
+     "ipa": "/prəˈsiːdʒɚ/",
+     "zh": "程序；流程",
+     "exEn": "Please follow the safety procedure.",
+     "exZh": "請遵守安全流程。"
+    },
+    {
+     "en": "log",
+     "pos": "n.",
+     "ipa": "/lɑːɡ/",
+     "zh": "登記簿；紀錄",
+     "exEn": "Write the time in the visitor log.",
+     "exZh": "把時間寫在訪客登記簿上。"
+    },
+    {
+     "en": "description",
+     "pos": "n.",
+     "ipa": "/dɪˈskrɪpʃən/",
+     "zh": "描述；說明",
+     "exEn": "Can you give me a description of the bag?",
+     "exZh": "你能描述一下那個包包嗎？"
+    },
+    {
+     "en": "valuable",
+     "pos": "adj.",
+     "ipa": "/ˈvæljuəbəl/",
+     "zh": "貴重的；有價值的",
+     "exEn": "Do not leave valuable items in your car.",
+     "exZh": "不要把貴重物品留在車上。"
+    },
+    {
+     "en": "identify",
+     "pos": "v.",
+     "ipa": "/aɪˈdentɪfaɪ/",
+     "zh": "確認（身分）；辨認",
+     "exEn": "The police identified the owner of the car.",
+     "exZh": "警方確認了車主是誰。",
+     "forms": "identified"
+    },
+    {
+     "en": "verify",
+     "pos": "v.",
+     "ipa": "/ˈverɪfaɪ/",
+     "zh": "核對；查證",
+     "exEn": "Please verify your email address.",
+     "exZh": "請驗證您的電子郵件地址。"
+    },
+    {
+     "en": "courier",
+     "pos": "n.",
+     "ipa": "/ˈkʊriɚ/",
+     "zh": "快遞（公司、人員）",
+     "exEn": "The documents were sent by courier.",
+     "exZh": "文件用快遞寄出了。"
+    },
+    {
+     "en": "expense",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/",
+     "zh": "費用；花費",
+     "exEn": "Travel expenses will be paid by the company.",
+     "exZh": "差旅費由公司支付。"
+    },
+    {
+     "en": "unclaimed",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈkleɪmd/",
+     "zh": "無人認領的",
+     "exEn": "Unclaimed bags will be given to charity.",
+     "exZh": "無人認領的包包會捐給慈善機構。"
+    },
+    {
+     "en": "relieved",
+     "pos": "adj.",
+     "ipa": "/rɪˈliːvd/",
+     "zh": "鬆了一口氣的",
+     "exEn": "I was relieved to find my phone.",
+     "exZh": "找到手機讓我鬆了一口氣。"
+    },
+    {
+     "en": "waive",
+     "pos": "v.",
+     "ipa": "/weɪv/",
+     "zh": "免除（費用、規定）",
+     "exEn": "The bank agreed to waive the fee.",
+     "exZh": "銀行同意免收這筆手續費。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If the owner can be identified, contact the guest within 24 hours.",
+     "zh": "若能確認失主身分，須在二十四小時內聯絡該房客。",
+     "breakdown": [
+      [
+       "If the owner can be identified",
+       "如果能確認失主是誰"
+      ],
+      [
+       "contact the guest",
+       "聯絡房客"
+      ],
+      [
+       "within 24 hours",
+       "在二十四小時內"
+      ]
+     ]
+    },
+    {
+     "en": "Items may be shipped by courier at the guest's expense.",
+     "zh": "物品可透過快遞寄送，費用由房客負擔。",
+     "breakdown": [
+      [
+       "Items may be shipped",
+       "物品可以被寄送"
+      ],
+      [
+       "by courier",
+       "用快遞"
+      ],
+      [
+       "at the guest's expense",
+       "費用由房客負擔"
+      ]
+     ]
+    },
+    {
+     "en": "I cannot tell you how relieved I am.",
+     "zh": "我真不知道該怎麼形容我有多麼鬆了一口氣。",
+     "breakdown": [
+      [
+       "I cannot tell you",
+       "我無法告訴你"
+      ],
+      [
+       "how relieved I am",
+       "我有多麼放心"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Marco opened the box carefully. Inside, each wooden piece sat in its own small space, and someone had carved a message on the inside of the lid: \"To Mr. Gaines, with thanks for thirty years of Friday afternoons. From the Riverside Middle School Chess Club.\" Under the message were more than twenty names, some neat and some clearly carved by young hands. \"This isn't just a game,\" Marco said quietly. \"It's thirty years.\"",
+     "zh": "Marco 小心地打開盒子。裡面，每顆木製棋子都放在自己的小格子裡，盒蓋內側刻著一段話：「給 Gaines 老師，感謝三十年來的每個星期五下午。河畔中學西洋棋社敬贈。」話的下面刻了二十多個名字，有的工整，有的一看就是小孩子的手刻的。「這不只是一副棋，」Marco 輕聲說，「這是三十年。」"
+    },
+    {
+     "en": "Julian showed him the hotel's lost-and-found procedure, which was posted on the inside of a cabinet door. \"LOST AND FOUND PROCEDURE. 1. Record every item in the lost-and-found log with the date, time, location, and a brief description. 2. Store valuable items, such as jewelry, electronics, and cash, in the office safe. 3. If the owner can be identified, contact the guest within 24 hours. 4. Before returning an item, verify the owner's identity. 5. Items may be shipped by courier at the guest's expense. 6. Unclaimed items will be kept for 90 days.\"",
+     "zh": "Julian 給他看飯店的失物招領流程，貼在一個櫃子門的內側。「失物招領處理流程。一、每件物品都要登記在失物登記簿上，註明日期、時間、地點和簡短描述。二、貴重物品，例如珠寶、電子產品和現金，要存放在辦公室的保險箱。三、若能確認失主身分，須在二十四小時內聯絡該房客。四、歸還物品前，須核對失主身分。五、物品可透過快遞寄送，費用由房客負擔。六、無人認領的物品將保留九十天。」"
+    },
+    {
+     "en": "Marco filled in the log and called the number in Mr. Gaines's guest profile. It went straight to voicemail. Of course, Marco thought. He's probably on a plane. So he wrote an email instead. \"Dear Mr. Gaines, I hope you had a safe flight home. Our housekeeping team found a wooden chess set in Room 214 after you checked out this morning. The inside of the lid has a message from a school chess club. If this belongs to you, please reply to confirm your shipping address, and we will send it to you. Kind regards, Marco Reyes, Front Desk\" The reply arrived at 4:12 p.m., sent from an airport between flights. \"Dear Marco, I cannot tell you how relieved I am. I realized the set was missing as soon as I landed, and I have felt sick about it ever since. My students gave it to me when I retired. Please send it to the address below. Of course, I will pay the shipping cost.\"",
+     "zh": "Marco 填好登記簿，撥了 Gaines 先生房客資料裡的電話號碼，結果直接轉進語音信箱。當然了，Marco 心想，他大概還在飛機上。於是他改寫了一封電子郵件。「親愛的 Gaines 先生：希望您一路平安到家。您今天早上退房後，我們的房務團隊在 214 號房發現一副木製西洋棋，盒蓋內側刻有一間學校西洋棋社的留言。如果這是您的物品，請回信確認您的寄送地址，我們會寄還給您。敬祝安好，櫃檯 Marco Reyes 敬上」回信在下午四點十二分寄到，是他在機場轉機時寄的。「親愛的 Marco：我真不知道該怎麼形容我有多麼鬆了一口氣。飛機一降落我就發現棋不見了，從那時起心裡一直很難受。那是我退休時學生們送給我的。請寄到下面的地址。運費當然由我來付。」"
+    },
+    {
+     "en": "Marco took the email to Ms. Moreau. Step five of the procedure said that the guest should pay, but she read Mr. Gaines's message twice and shook her head. \"We'll waive the fee,\" she said. \"He spent a whole stormy day keeping other guests' children happy. That's worth a lot more than the shipping.\" Marco wrapped the box carefully. One of the kids from the lobby, a nine-year-old named Tobias, had drawn a picture of a chess knight standing bravely in the rain, and Marco slipped it inside with a short thank-you note. The courier picked up the package that evening, and Marco sent Mr. Gaines the tracking number.",
+     "zh": "Marco 把這封信拿給 Moreau 經理看。流程第五條寫著應該由房客付費，但她把 Gaines 先生的信讀了兩遍，然後搖搖頭。「運費我們免收，」她說，「他花了一整個暴風雨天，讓其他房客的孩子開開心心。這比運費值錢多了。」Marco 把盒子仔細包好。大廳裡的一個孩子——九歲的 Tobias——畫了一隻在雨中勇敢站著的西洋棋騎士，Marco 把這張畫連同一張簡短的感謝卡一起放進去。快遞當天傍晚就把包裹取走了，Marco 也把追蹤號碼寄給 Gaines 先生。"
+    },
+    {
+     "en": "He was still smiling about it on Monday afternoon when Ms. Moreau called him into her office. Without a word, she turned her computer screen toward him. On a popular travel review website, under the Saltwind Hotel's name, was a new review with a single star. Its title was written in capital letters: \"WORST STORM EXPERIENCE EVER.\"",
+     "zh": "到了星期一下午，他想到這件事還在微笑，這時 Moreau 經理把他叫進辦公室。她一句話也沒說，就把電腦螢幕轉向他。在一個很熱門的旅遊評論網站上，海風飯店的名字底下出現了一則新評論，只有一顆星。標題全是大寫字母：「史上最糟的暴風雨經驗。」"
+    }
+   ],
+   "gloss": {
+    "address": "地址",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "afternoons": "下午（複數）",
+    "airport": "機場",
+    "arrived": "抵達",
+    "before": "在…之前",
+    "belongs": "屬於",
+    "below": "在…下面",
+    "between": "在…之間",
+    "box": "盒子",
+    "bravely": "勇敢地",
+    "brief": "簡短的",
+    "cabinet": "櫃子",
+    "called": "叫做；名為",
+    "cannot": "不能",
+    "capital": "大寫的",
+    "carefully": "小心地",
+    "carved": "雕刻（過去式）",
+    "cash": "現金",
+    "checked": "辦理（入住／退房）；檢查（過去式）",
+    "chess": "西洋棋",
+    "children": "孩子們",
+    "clearly": "明顯地",
+    "club": "社團",
+    "computer": "電腦",
+    "confirm": "確認",
+    "contact": "聯絡",
+    "cost": "費用",
+    "courier": "快遞",
+    "course": "（of course 當然）",
+    "date": "日期",
+    "day": "天",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "description": "說明；描述",
+    "desk": "櫃檯（front desk 飯店櫃檯）",
+    "door": "門",
+    "drawn": "畫（過去分詞）",
+    "each": "每一個",
+    "electronics": "電子產品",
+    "email": "電子郵件",
+    "evening": "傍晚；晚上",
+    "ever": "曾經",
+    "every": "每一個",
+    "expense": "費用；開支",
+    "experience": "經驗",
+    "fee": "費用",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "填寫（過去式）",
+    "five": "五",
+    "flight": "班機",
+    "flights": "班機（複數）",
+    "found": "找到的（lost-and-found 失物招領）",
+    "friday": "星期五",
+    "front": "前面（front desk 櫃檯；front office 客務部）",
+    "game": "比賽；一盤棋；遊戲",
+    "gave": "給（過去式）",
+    "guest": "客人；房客",
+    "guest's": "房客的",
+    "guests'": "房客們的",
+    "hands": "手（複數）",
+    "happy": "開心的",
+    "has": "有",
+    "have": "有",
+    "head": "頭",
+    "home": "家",
+    "hope": "希望",
+    "hotel": "飯店",
+    "hours": "小時（複數）",
+    "housekeeping": "房務（部門）",
+    "identified": "找出（過去式）",
+    "identity": "身分",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "instead": "作為替代",
+    "item": "物品",
+    "items": "物品（複數）",
+    "jewelry": "珠寶",
+    "keeping": "使保持",
+    "kept": "保存；持續（keep 的過去式）",
+    "kids": "小孩（複數）",
+    "kind": "親切的（Kind regards 敬祝安好）",
+    "knight": "（西洋棋的）騎士",
+    "landed": "降落（過去式）",
+    "letters": "字母",
+    "lid": "蓋子",
+    "lobby": "大廳",
+    "location": "地點",
+    "log": "登記簿",
+    "lost": "遺失的",
+    "lot": "很多（a lot of）",
+    "m": "（p.m. 下午）",
+    "message": "訊息",
+    "middle": "中間",
+    "missing": "不見的；遺失的",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "named": "名叫",
+    "names": "名字（複數）",
+    "neat": "工整的",
+    "new": "新的",
+    "nine": "九",
+    "note": "短箋；字條",
+    "number": "號碼",
+    "office": "辦公室",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "other": "其他的",
+    "own": "自己的",
+    "owner": "物主；失主",
+    "owner's": "物主的",
+    "p": "（p.m. 下午）",
+    "package": "包裹",
+    "pay": "付錢",
+    "picked": "拿起；取件（pick up）",
+    "picture": "照片；圖片",
+    "piece": "（棋）子",
+    "plane": "飛機",
+    "please": "請；拜託",
+    "popular": "受歡迎的",
+    "posted": "貼出（過去分詞）",
+    "probably": "大概",
+    "procedure": "流程；程序",
+    "profile": "資料；檔案",
+    "quietly": "輕聲地",
+    "rain": "雨",
+    "read": "讀",
+    "realized": "發現；意識到（過去式）",
+    "record": "登記；記錄",
+    "regards": "問候（Kind regards 敬祝安好）",
+    "relieved": "鬆了一口氣的",
+    "reply": "回覆",
+    "retired": "退休（過去式）",
+    "returning": "歸還",
+    "review": "評論",
+    "riverside": "河畔",
+    "room": "房間",
+    "safe": "保險箱；平安的",
+    "said": "說（say 的過去式）",
+    "sat": "放著；坐落（sit 的過去式）",
+    "school": "學校",
+    "screen": "螢幕",
+    "send": "傳送",
+    "sent": "傳送（send 的過去式）",
+    "set": "一副；一套",
+    "shipped": "寄送（過去分詞）",
+    "shipping": "寄送；運費",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "should": "應該",
+    "showed": "給…看",
+    "sick": "難受的；不舒服的",
+    "since": "自從",
+    "single": "單一的",
+    "slipped": "悄悄放進（過去式）",
+    "small": "小的",
+    "smiling": "微笑",
+    "some": "一些",
+    "someone": "某人",
+    "soon": "很快",
+    "space": "空間；地盤",
+    "spent": "花（時間）",
+    "standing": "站著",
+    "star": "星星；星級",
+    "step": "步驟",
+    "still": "還是；仍然",
+    "store": "存放",
+    "storm": "暴風雨",
+    "stormy": "暴風雨的",
+    "straight": "直接地",
+    "students": "學生們",
+    "such": "像是（such as）",
+    "team": "團隊",
+    "tell": "說；告訴",
+    "thank": "謝謝",
+    "thanks": "謝謝",
+    "thirty": "三十",
+    "thought": "想（think 的過去式）",
+    "time": "時間；次",
+    "title": "標題",
+    "took": "拿；花（時間）；負責",
+    "toward": "朝向",
+    "tracking": "追蹤",
+    "travel": "旅遊",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "twice": "兩次",
+    "unclaimed": "無人認領的",
+    "under": "在…下面",
+    "valuable": "有價值的",
+    "verify": "核對；查證",
+    "voicemail": "語音信箱",
+    "waive": "免除（費用）",
+    "we'll": "我們會（we will）",
+    "website": "網站",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "will": "將會",
+    "within": "在…之內",
+    "without": "沒有；不帶",
+    "wooden": "木製的",
+    "word": "字",
+    "worst": "最糟的",
+    "worth": "值得…的",
+    "wrapped": "包好（過去式）",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "years": "年；歲",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"waive the fee\" mean?",
+     "options": [
+      "免收費用",
+      "提高費用",
+      "分期付款",
+      "退還訂金"
+     ],
+     "answer": 0,
+     "explain": "waive = 免除。We'll waive the fee = 我們不收這筆費用。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "courier",
+      "curious",
+      "career",
+      "carrier"
+     ],
+     "answer": 0,
+     "explain": "courier /ˈkʊriɚ/ 是「快遞」。",
+     "speak": "courier"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Before returning an item, the staff must ____ the owner's identity.",
+     "options": [
+      "verify",
+      "waive",
+      "carve",
+      "log"
+     ],
+     "answer": 0,
+     "explain": "verify the owner's identity = 核對失主身分。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the procedure, where should valuable items be stored?",
+     "options": [
+      "In the office safe",
+      "In the guest's room",
+      "At the courier company",
+      "In the lobby"
+     ],
+     "answer": 0,
+     "explain": "Store valuable items ... in the office safe."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Marco send an email instead of talking on the phone?",
+     "options": [
+      "Mr. Gaines's phone went straight to voicemail.",
+      "The hotel phone was broken.",
+      "He did not have a phone number.",
+      "Ms. Moreau told him not to call."
+     ],
+     "answer": 0,
+     "explain": "It went straight to voicemail. 他猜對方在飛機上，所以改寫信。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who paid for the shipping in the end?",
+     "options": [
+      "The hotel",
+      "Mr. Gaines",
+      "Tobias's family",
+      "The courier company"
+     ],
+     "answer": 0,
+     "explain": "Ms. Moreau said, \"We'll waive the fee.\" 飯店免收運費。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ms. Moreau decide not to follow step five of the procedure?",
+     "options": [
+      "She wanted to thank Mr. Gaines for helping during the storm.",
+      "She forgot to read the procedure.",
+      "Shipping was free that week.",
+      "Mr. Gaines asked for a discount."
+     ],
+     "answer": 0,
+     "explain": "她說他在暴風雨那天讓其他孩子很開心，這比運費值得多，所以是想回報他。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Its title was written in capital letters.\" \"Capital letters\" are probably...",
+     "options": [
+      "letters like A, B, and C",
+      "letters sent to a city",
+      "very small letters",
+      "letters written by hand"
+     ],
+     "answer": 0,
+     "explain": "capital letters = 大寫字母。整個標題用大寫，表示對方很生氣。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Returning a meaningful lost item to its owner",
+      "How to play chess",
+      "How to write a hotel review",
+      "Why Mr. Gaines retired"
+     ],
+     "answer": 0,
+     "explain": "這課主要講飯店如何依流程處理失物，並把那副有紀念意義的棋寄還給 Gaines 先生。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Employee of the Month",
+   "zhTitle": "本月最佳員工",
+   "words": [
+    {
+     "en": "disorganized",
+     "pos": "adj.",
+     "ipa": "/dɪsˈɔːrɡənaɪzd/",
+     "zh": "混亂的；缺乏組織的",
+     "exEn": "The meeting was disorganized and too long.",
+     "exZh": "那場會議亂七八糟又太長。"
+    },
+    {
+     "en": "reaction",
+     "pos": "n.",
+     "ipa": "/riˈækʃən/",
+     "zh": "反應",
+     "exEn": "What was your first reaction to the news?",
+     "exZh": "你聽到消息的第一個反應是什麼？"
+    },
+    {
+     "en": "defend",
+     "pos": "v.",
+     "ipa": "/dɪˈfend/",
+     "zh": "辯護；捍衛",
+     "exEn": "She defended her idea at the meeting.",
+     "exZh": "她在會議上為自己的想法辯護。"
+    },
+    {
+     "en": "overloaded",
+     "pos": "adj.",
+     "ipa": "/ˌoʊvɚˈloʊdɪd/",
+     "zh": "超出負荷的",
+     "exEn": "The website was overloaded with visitors.",
+     "exZh": "網站因為訪客太多而超出負荷。"
+    },
+    {
+     "en": "maintenance",
+     "pos": "n.",
+     "ipa": "/ˈmeɪntənəns/",
+     "zh": "維修；保養",
+     "exEn": "The elevator is closed for maintenance.",
+     "exZh": "電梯維修中暫停使用。"
+    },
+    {
+     "en": "acknowledge",
+     "pos": "v.",
+     "ipa": "/əkˈnɑːlɪdʒ/",
+     "zh": "承認；認可",
+     "exEn": "He acknowledged his mistake.",
+     "exZh": "他承認了自己的錯誤。"
+    },
+    {
+     "en": "draft",
+     "pos": "n.",
+     "ipa": "/dræft/",
+     "zh": "草稿",
+     "exEn": "I finished the first draft of my essay.",
+     "exZh": "我完成了作文的初稿。"
+    },
+    {
+     "en": "feedback",
+     "pos": "n.",
+     "ipa": "/ˈfiːdbæk/",
+     "zh": "意見回饋",
+     "exEn": "Thank you for your helpful feedback.",
+     "exZh": "謝謝你有幫助的意見。"
+    },
+    {
+     "en": "priority",
+     "pos": "n.",
+     "ipa": "/praɪˈɔːrəti/",
+     "zh": "優先（事項）",
+     "exEn": "Safety is our top priority.",
+     "exZh": "安全是我們的第一優先。"
+    },
+    {
+     "en": "nominate",
+     "pos": "v.",
+     "ipa": "/ˈnɑːmɪneɪt/",
+     "zh": "提名",
+     "exEn": "She was nominated for the award.",
+     "exZh": "她被提名角逐這個獎。",
+     "forms": "nominated"
+    },
+    {
+     "en": "colleague",
+     "pos": "n.",
+     "ipa": "/ˈkɑːliːɡ/",
+     "zh": "同事",
+     "exEn": "I had lunch with a colleague today.",
+     "exZh": "我今天和一位同事吃午餐。",
+     "forms": "colleagues"
+    },
+    {
+     "en": "certificate",
+     "pos": "n.",
+     "ipa": "/sɚˈtɪfɪkət/",
+     "zh": "證書；獎狀",
+     "exEn": "Every student received a certificate.",
+     "exZh": "每位學生都拿到一張證書。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We acknowledge the problem, we apologize, and we explain what we're changing.",
+     "zh": "我們承認問題、道歉，再說明我們正在改進什麼。",
+     "breakdown": [
+      [
+       "We acknowledge the problem",
+       "我們承認問題"
+      ],
+      [
+       "we apologize",
+       "我們道歉"
+      ],
+      [
+       "and we explain",
+       "然後我們說明"
+      ],
+      [
+       "what we're changing",
+       "我們正在改變的事"
+      ]
+     ]
+    },
+    {
+     "en": "This is not the level of service we aim to provide.",
+     "zh": "這不是我們希望提供的服務水準。",
+     "breakdown": [
+      [
+       "This is not",
+       "這不是"
+      ],
+      [
+       "the level of service",
+       "服務的水準"
+      ],
+      [
+       "we aim to provide",
+       "我們力求提供的"
+      ]
+     ]
+    },
+    {
+     "en": "This month's Employee of the Month was nominated by three guests and two colleagues.",
+     "zh": "本月最佳員工由三位房客和兩位同事提名。",
+     "breakdown": [
+      [
+       "This month's Employee of the Month",
+       "本月的最佳員工"
+      ],
+      [
+       "was nominated by",
+       "由…提名"
+      ],
+      [
+       "three guests and two colleagues",
+       "三位房客和兩位同事"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Marco read the review twice. It was from a guest named Gregory P., who had stayed during the storm. \"When my flight was canceled, I waited forty minutes to speak to someone at the front desk. Nobody answered the phone in my room for over an hour. My air conditioner stopped working on Friday night and was not fixed until Sunday. The staff were friendly, but the hotel was completely disorganized. I will not be coming back.\"",
+     "zh": "Marco 把評論讀了兩遍。寫評論的是一位叫 Gregory P. 的房客，暴風雨期間住在飯店。「我的班機被取消時，我等了四十分鐘才跟櫃檯的人說上話。我在房間裡打電話，超過一個小時都沒人接。我房間的冷氣星期五晚上壞了，一直到星期天才修好。員工很友善，但整間飯店完全亂成一團。我不會再來了。」"
+    },
+    {
+     "en": "Marco's first reaction was to defend the hotel. \"It was a tropical storm,\" he said. \"Everyone was working as fast as they could.\" Ms. Moreau nodded. \"That's true. But is anything he says wrong?\" Marco checked the records. The phone lines had been overloaded for most of Friday. The air conditioner request had been logged at 9:40 p.m., but the maintenance team had been busy with a broken window and a flooded storage room, and the request had been forgotten until Sunday morning. \"No,\" he admitted. \"It's all true.\"",
+     "zh": "Marco 的第一個反應是想替飯店辯護。「那是熱帶風暴耶，」他說，「大家都已經用最快的速度在做事了。」Moreau 經理點點頭。「沒錯。可是他說的有哪一點是錯的嗎？」Marco 查了紀錄。星期五大半天電話線路都塞爆了。冷氣的報修是晚上九點四十分登記的，但維修團隊當時正忙著處理一扇破掉的窗戶和一間淹水的儲藏室，那筆報修就一直被遺忘到星期天早上。「沒有，」他承認，「全都是真的。」"
+    },
+    {
+     "en": "\"Then we don't argue,\" she said. \"We acknowledge the problem, we apologize, and we explain what we're changing. You write the first draft.\" It took Marco three drafts. The final response, which Ms. Moreau approved after changing just one word, said: \"Dear Gregory, Thank you for your honest feedback, and we sincerely apologize for your experience during Tropical Storm Mara. You are right that our phone lines were overloaded and that your maintenance request was not handled quickly enough. This is not the level of service we aim to provide. Since your stay, we have added an emergency phone line and created a priority list so that no request is missed. We would also like to refund one night of your stay. We hope you will give us another chance.\"",
+     "zh": "「那我們就不爭辯，」她說，「我們承認問題、道歉，再說明我們正在改進什麼。初稿你來寫。」Marco 寫了三版。最後的回覆只被 Moreau 經理改了一個字就核准了，內容是：「親愛的 Gregory：感謝您誠實的意見回饋，對於您在熱帶風暴瑪拉期間的經歷，我們誠摯地致歉。您說得沒錯，我們的電話線路當時超出負荷，您的維修需求也沒有被及時處理。這不是我們希望提供的服務水準。在您入住之後，我們已增設一條緊急電話專線，並建立優先處理清單，確保不會再漏掉任何需求。我們也想退還您一晚的住宿費用。希望您願意再給我們一次機會。」"
+    },
+    {
+     "en": "Two days later, Gregory P. changed his review to three stars. At the bottom, he added a new line: \"The hotel responded honestly and fixed the problem. I respect that.\" At the end of the month, the whole staff gathered in the Harbor Room, which was now permanently one large room, for the monthly meeting. Ms. Moreau held up a sheet of paper and read: \"This month's Employee of the Month was nominated by three guests and two colleagues. The guests were Mrs. Eleanor Whitfield, Dr. Teresa Lin, and Mr. Albert Gaines. One colleague wrote that he 'found a room that nobody remembered we had.' The other wrote that he 'never blames the computer, even when he should.' Please join me in congratulating Marco Reyes.\"",
+     "zh": "兩天後，Gregory P. 把評論改成三顆星，還在最下面加了一行：「飯店誠實回應，也解決了問題。我很欣賞這一點。」月底，全體員工聚集在海港廳開每月例會——那裡現在已經永久變成一間大廳了。Moreau 經理舉起一張紙念道：「本月最佳員工由三位房客和兩位同事提名。三位房客是 Eleanor Whitfield 女士、Teresa Lin 博士，以及 Albert Gaines 先生。一位同事寫說，他『找到了一間大家都忘記我們有的房間』。另一位寫說，他『從不怪電腦，就算該怪的時候也不怪』。請和我一起恭喜 Marco Reyes。」"
+    },
+    {
+     "en": "Everyone applauded. Marco received a certificate, a gift card for the Tide Table, and a reserved parking space next to the main entrance, which made everyone laugh, because Marco rode a bicycle to work. Afterward, Julian handed him a new notebook. \"You'll need this,\" he said. \"A new trainee starts next week, and you're going to help train her.\" Marco opened the notebook to the first page and wrote: Truth first. Solution second. Patience always.",
+     "zh": "大家都鼓掌了。Marco 拿到一張獎狀、一張潮汐餐桌的禮物卡，還有一個大門旁邊的專屬停車位——這讓大家都笑了，因為 Marco 是騎腳踏車上班的。會後，Julian 遞給他一本新的筆記本。「你會用得到，」他說，「下週有一位新的儲備人員要來，你要幫忙帶她。」Marco 翻開筆記本的第一頁，寫下：先說實話。再給解決辦法。永遠保持耐心。"
+    }
+   ],
+   "gloss": {
+    "acknowledge": "承認",
+    "added": "補充；加上",
+    "admitted": "承認（過去式）",
+    "after": "在…之後",
+    "afterward": "之後",
+    "aim": "力求；目標是",
+    "air": "空氣（air conditioner 冷氣機）",
+    "all": "全部",
+    "always": "總是；永遠",
+    "another": "另一個",
+    "answered": "接（電話）（過去式）",
+    "anything": "任何事物",
+    "apologize": "道歉",
+    "applauded": "鼓掌（過去式）",
+    "approved": "核准（過去式）",
+    "argue": "爭辯",
+    "back": "回來（come back）",
+    "because": "因為",
+    "bicycle": "腳踏車",
+    "blames": "責怪（第三人稱）",
+    "bottom": "底部",
+    "broken": "破掉的",
+    "busy": "忙碌的",
+    "canceled": "取消（過去分詞）",
+    "card": "卡片",
+    "certificate": "獎狀；證書",
+    "chance": "機會",
+    "changed": "改變（過去式）",
+    "changing": "改變",
+    "checked": "辦理（入住／退房）；檢查（過去式）",
+    "colleague": "同事",
+    "colleagues": "同事（複數）",
+    "coming": "來；快到了",
+    "completely": "完全地",
+    "computer": "電腦",
+    "conditioner": "調節器（air conditioner 冷氣機）",
+    "congratulating": "恭喜",
+    "created": "建立（過去式）",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "defend": "辯護",
+    "desk": "櫃檯（front desk 飯店櫃檯）",
+    "disorganized": "混亂的；缺乏組織的",
+    "draft": "草稿；起草",
+    "drafts": "草稿（複數）",
+    "during": "在…期間",
+    "emergency": "緊急的",
+    "employee": "員工",
+    "end": "結尾",
+    "enough": "足夠的",
+    "entrance": "大門；入口",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "experience": "經歷",
+    "explain": "解釋",
+    "fast": "快的；很快地",
+    "feedback": "回饋意見",
+    "final": "最後的",
+    "first": "第一",
+    "fixed": "修好（過去分詞）",
+    "flight": "班機",
+    "flooded": "淹水的",
+    "forgotten": "忘記（過去分詞）",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "friday": "星期五",
+    "friendly": "友善的",
+    "front": "前面（front desk 櫃檯；front office 客務部）",
+    "gathered": "聚集（過去式）",
+    "gift": "禮物",
+    "give": "給",
+    "going": "去；進行",
+    "guest": "客人；房客",
+    "guests": "客人；房客（複數）",
+    "handed": "遞給（過去式）",
+    "handled": "處理（過去分詞）",
+    "have": "有",
+    "held": "舉起（hold 的過去式）",
+    "help": "幫忙",
+    "honest": "誠實的",
+    "honestly": "誠實地",
+    "hope": "希望",
+    "hotel": "飯店",
+    "hour": "小時",
+    "join": "加入；一起",
+    "large": "大的",
+    "later": "之後",
+    "laugh": "笑",
+    "level": "水準；程度",
+    "like": "喜歡；像",
+    "line": "一行（字）；隊伍；線路",
+    "lines": "（電話）線路（複數）",
+    "list": "名單",
+    "logged": "登記（過去分詞）",
+    "m": "（p.m. 下午）",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "maintenance": "維修",
+    "meeting": "會議",
+    "minutes": "分鐘",
+    "missed": "漏掉（過去分詞）",
+    "month": "月",
+    "monthly": "每月的",
+    "morning": "早上",
+    "most": "大部分",
+    "mr": "先生（稱呼）",
+    "mrs": "太太；女士（Mrs.）",
+    "ms": "女士（稱呼）",
+    "named": "名叫",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "nominated": "提名（過去分詞）",
+    "notebook": "筆記本",
+    "now": "現在",
+    "one": "一；一個",
+    "opened": "打開了",
+    "other": "其他的",
+    "overloaded": "超出負荷的",
+    "p": "（p.m. 下午）",
+    "page": "頁",
+    "paper": "紙；考卷",
+    "parking": "停車",
+    "patience": "耐心",
+    "permanently": "永久地",
+    "phone": "電話；手機",
+    "please": "請；拜託",
+    "priority": "優先事項",
+    "problem": "問題",
+    "provide": "提供",
+    "quickly": "快速地",
+    "reaction": "反應",
+    "read": "讀",
+    "received": "收到（過去式）",
+    "records": "紀錄（複數）",
+    "refund": "退款",
+    "remembered": "想起；記得",
+    "request": "要求；需求",
+    "reserved": "保留的；專屬的",
+    "respect": "尊重；欣賞",
+    "responded": "回應（過去式）",
+    "response": "回應；回覆",
+    "review": "評論",
+    "right": "對的；就（right beside 就在旁邊；right now 馬上）",
+    "rode": "騎（ride 的過去式）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "second": "第二；一秒",
+    "service": "服務；customer service 客服",
+    "sheet": "一張（紙）",
+    "should": "應該",
+    "since": "自從",
+    "sincerely": "誠摯地",
+    "solution": "解決辦法",
+    "someone": "某人",
+    "space": "位子；空間（parking space 停車位）",
+    "speak": "說話",
+    "staff": "員工",
+    "stars": "星星；星級（複數）",
+    "starts": "開始",
+    "stay": "住；待",
+    "stayed": "住宿（過去式）",
+    "stopped": "停止了",
+    "storage": "儲藏",
+    "storm": "暴風雨",
+    "sunday": "星期天",
+    "table": "桌子",
+    "team": "團隊",
+    "thank": "謝謝",
+    "three": "三",
+    "took": "拿；花（時間）；負責",
+    "train": "訓練；帶（新人）",
+    "trainee": "受訓人員；儲備人員",
+    "tropical": "熱帶的",
+    "true": "真實的",
+    "truth": "實話；真相",
+    "twice": "兩次",
+    "two": "二",
+    "until": "直到",
+    "waited": "等待（過去式）",
+    "week": "星期",
+    "whole": "整個",
+    "will": "將會",
+    "window": "窗戶",
+    "word": "字",
+    "work": "工作；作品",
+    "working": "運作",
+    "write": "寫",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"colleague\" mean?",
+     "options": [
+      "同事",
+      "客戶",
+      "房客",
+      "主管"
+     ],
+     "answer": 0,
+     "explain": "colleague = 一起工作的同事。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "acknowledge",
+      "knowledge",
+      "arrange",
+      "advantage"
+     ],
+     "answer": 0,
+     "explain": "acknowledge /əkˈnɑːlɪdʒ/ = 承認。",
+     "speak": "acknowledge"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Thank you for your honest ____. It helps us improve our service.",
+     "options": [
+      "feedback",
+      "certificate",
+      "priority",
+      "draft"
+     ],
+     "answer": 0,
+     "explain": "honest feedback = 誠實的意見回饋。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was one of Gregory P.'s complaints?",
+     "options": [
+      "His air conditioner was not fixed for two days.",
+      "His room had no view.",
+      "The breakfast was too expensive.",
+      "He lost his chess set."
+     ],
+     "answer": 0,
+     "explain": "My air conditioner stopped working on Friday night and was not fixed until Sunday."
+    },
+    {
+     "type": "reading",
+     "prompt": "What has the hotel changed since Gregory's stay?",
+     "options": [
+      "It added an emergency phone line and a priority list.",
+      "It closed the restaurant.",
+      "It hired a new manager.",
+      "It stopped taking reservations."
+     ],
+     "answer": 0,
+     "explain": "we have added an emergency phone line and created a priority list。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did everyone laugh about Marco's prize?",
+     "options": [
+      "He got a parking space, but he does not drive to work.",
+      "He got two certificates by mistake.",
+      "The gift card was for another hotel.",
+      "Julian forgot his name."
+     ],
+     "answer": 0,
+     "explain": "他拿到停車位，可是他騎腳踏車上班，用不到，所以大家笑了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"We acknowledge the problem.\" Here, \"acknowledge\" most likely means...",
+     "options": [
+      "admit that something is true",
+      "forget about it",
+      "argue against it",
+      "hide it from guests"
+     ],
+     "answer": 0,
+     "explain": "Moreau 經理說不要爭辯，要承認問題，所以 acknowledge = 承認。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who nominated Marco for Employee of the Month?",
+     "options": [
+      "Three guests and two colleagues",
+      "Only Ms. Moreau",
+      "Gregory P.",
+      "The hotel owner"
+     ],
+     "answer": 0,
+     "explain": "was nominated by three guests and two colleagues."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Marco learns to answer a bad review honestly and is named Employee of the Month.",
+      "Marco quits his job at the hotel.",
+      "A guest writes a five-star review about the storm.",
+      "Julian becomes the new manager."
+     ],
+     "answer": 0,
+     "explain": "這課講 Marco 學會誠實回覆負評，最後獲選為本月最佳員工。"
+    }
+   ]
+  }
+ ]
+}

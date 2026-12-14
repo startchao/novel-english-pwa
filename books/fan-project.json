@@ -1,0 +1,3034 @@
+{
+ "id": "fan-project",
+ "level": 4,
+ "title": "The Fan Project",
+ "titleZh": "應援企劃",
+ "author": "原創分級故事",
+ "levelNote": "L4・高一・英檢中級・每課約 450–500 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#9b59b6",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "台灣高一女生 Wen 和美國、韓國、巴西的網友，都是 K-pop 團體 LUMINA 的粉絲。為了成員的生日，她們決定不買廣告看板，而是用粉絲的名義替偏鄉學校募書。沒想到接下來要面對跨時區會議、英文企劃書，還有一則說她們是詐騙的貼文……",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Billboard or Books?",
+   "zhTitle": "看板還是書？",
+   "words": [
+    {
+     "en": "billboard",
+     "pos": "n.",
+     "ipa": "/ˈbɪlbɔːrd/",
+     "zh": "廣告看板",
+     "exEn": "There is a huge billboard next to the highway.",
+     "exZh": "公路旁邊有一個巨大的廣告看板。"
+    },
+    {
+     "en": "fandom",
+     "pos": "n.",
+     "ipa": "/ˈfændəm/",
+     "zh": "粉絲圈；粉絲群體",
+     "exEn": "The fandom raised money for a local animal shelter.",
+     "exZh": "粉絲們為當地的動物收容所募款。"
+    },
+    {
+     "en": "interview",
+     "pos": "n.",
+     "ipa": "/ˈɪntɚvjuː/",
+     "zh": "訪談；面試",
+     "exEn": "The singer gave an interview after the concert.",
+     "exZh": "那位歌手在演唱會後接受了訪問。"
+    },
+    {
+     "en": "enthusiastic",
+     "pos": "adj.",
+     "ipa": "/ɪnˌθuːziˈæstɪk/",
+     "zh": "熱情的；熱衷的",
+     "exEn": "The students were enthusiastic about the class trip.",
+     "exZh": "學生們對校外教學充滿熱情。"
+    },
+    {
+     "en": "donate",
+     "pos": "v.",
+     "ipa": "/ˈdoʊneɪt/",
+     "zh": "捐贈；捐款",
+     "exEn": "We donated our old clothes to a charity.",
+     "exZh": "我們把舊衣服捐給了慈善機構。"
+    },
+    {
+     "en": "rural",
+     "pos": "adj.",
+     "ipa": "/ˈrʊrəl/",
+     "zh": "鄉村的；偏鄉的",
+     "exEn": "Many young people leave rural areas to work in cities.",
+     "exZh": "很多年輕人離開鄉下到城市工作。"
+    },
+    {
+     "en": "suggestion",
+     "pos": "n.",
+     "ipa": "/səɡˈdʒɛstʃən/",
+     "zh": "建議",
+     "exEn": "Thank you for your helpful suggestion.",
+     "exZh": "謝謝你有幫助的建議。"
+    },
+    {
+     "en": "impact",
+     "pos": "n.",
+     "ipa": "/ˈɪmpækt/",
+     "zh": "影響；衝擊",
+     "exEn": "Small habits can have a big impact on your life.",
+     "exZh": "小習慣可能對你的人生有很大的影響。"
+    },
+    {
+     "en": "hesitate",
+     "pos": "v.",
+     "ipa": "/ˈhɛzəteɪt/",
+     "zh": "猶豫",
+     "exEn": "If you need help, don't hesitate to ask.",
+     "exZh": "如果你需要幫忙，不要猶豫，儘管問。"
+    },
+    {
+     "en": "convince",
+     "pos": "v.",
+     "ipa": "/kənˈvɪns/",
+     "zh": "說服；使相信",
+     "exEn": "She convinced her parents to let her keep the cat.",
+     "exZh": "她說服爸媽讓她養那隻貓。"
+    },
+    {
+     "en": "campaign",
+     "pos": "n.",
+     "ipa": "/kæmˈpeɪn/",
+     "zh": "（有目的的）活動；宣傳活動",
+     "exEn": "Our school started a campaign to use less plastic.",
+     "exZh": "我們學校發起了一個減少使用塑膠的活動。"
+    },
+    {
+     "en": "responsibility",
+     "pos": "n.",
+     "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+     "zh": "責任",
+     "exEn": "Taking care of a pet is a big responsibility.",
+     "exZh": "照顧寵物是很大的責任。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Although they had never met in person, Wen considered them her closest friends online.",
+     "zh": "雖然她們從來沒見過面，Wen 還是把她們當成自己在網路上最好的朋友。",
+     "breakdown": [
+      [
+       "Although they had never met in person",
+       "雖然她們從沒當面見過"
+      ],
+      [
+       "considered them...",
+       "把她們視為……"
+      ],
+      [
+       "her closest friends online",
+       "她在網路上最親近的朋友"
+      ]
+     ]
+    },
+    {
+     "en": "A billboard disappears after a week. A library stays for years.",
+     "zh": "看板一個星期後就消失了，圖書館卻能留好多年。",
+     "breakdown": [
+      [
+       "disappears after a week",
+       "一週後消失"
+      ],
+      [
+       "stays for years",
+       "留存好幾年"
+      ]
+     ]
+    },
+    {
+     "en": "Writing, however, was a different story.",
+     "zh": "但寫作就是另一回事了。",
+     "breakdown": [
+      [
+       "however",
+       "然而（轉折詞，可放句中）"
+      ],
+      [
+       "a different story",
+       "另一回事；情況完全不同"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every March, fans of LUMINA, a five-member K-pop group that had debuted three years earlier, found new ways to celebrate the birthday of Sera, the group's main vocalist. Some fans rented coffee shops and filled them with her photos. Others bought billboards in subway stations, where her smiling face would appear for a week. For Wen, a sixteen-year-old first-year student at a senior high school in Taipei, these birthday events were part of what made the fandom feel like a big, noisy family that stretched across the world.",
+     "zh": "每年三月，LUMINA 的粉絲都會想出新方法，來慶祝主唱 Sera 的生日。LUMINA 是一個三年前出道的五人 K-pop 團體。有些粉絲包下咖啡店，把店裡貼滿她的照片；有些人則在捷運站買廣告看板，讓她的笑臉在那裡出現一整個星期。對住在台北、十六歲、讀高一的 Wen 來說，這些生日活動正是讓粉絲圈感覺像一個橫跨全世界、熱熱鬧鬧的大家庭的原因之一。"
+    },
+    {
+     "en": "Wen's own corner of that family was a group chat called Sera's Desk. It had started a year earlier, when four fans who had met on a fan forum began translating Sera's interviews together. Brooke lived in Portland, Oregon, and was the most enthusiastic of them, always typing in capital letters. Jiwoo, who lived in Busan, checked every translation because Korean was her first language. Bia, a quiet girl from Curitiba, Brazil, rarely spoke, but when she did, everyone listened. Although they had never met in person, Wen considered them her closest friends online.",
+     "zh": "Wen 在這個大家庭裡的小角落，是一個叫「Sera 的書桌」的群組。它是一年前開始的，當時四個在粉絲論壇上認識的粉絲，開始一起翻譯 Sera 的訪談。Brooke 住在美國奧勒岡州的波特蘭，是四個人裡最熱情的，打字永遠都用大寫。住在釜山的 Jiwoo 負責檢查每一篇翻譯，因為韓文是她的母語。來自巴西庫里奇巴的 Bia 是個安靜的女生，很少說話，但她一開口，大家都會認真聽。雖然她們從來沒見過面，Wen 還是把她們當成自己在網路上最好的朋友。"
+    },
+    {
+     "en": "One evening in January, Brooke sent a link followed by a long line of exclamation points. \"Look! We can rent a digital billboard at a big train station in Seoul for Sera's birthday week!\" Jiwoo checked the price and replied with a sad face. Even if all four of them saved their allowance for a whole year, they would only be able to pay for about two days. Wen stared at the number on her screen, and then she remembered an interview they had translated together the spring before.",
+     "zh": "一月的某個晚上，Brooke 傳來一個連結，後面跟著一長串驚嘆號。「你們看！我們可以在首爾一個大車站租電子看板，在 Sera 生日那週播！」Jiwoo 查了價錢，回了一個哭臉。就算她們四個人把一整年的零用錢都存起來，也只付得起大約兩天。Wen 盯著螢幕上的數字，接著想起了她們前一年春天一起翻譯過的一篇訪談。"
+    },
+    {
+     "en": "In that interview, Sera had talked about the small library in her grandmother's village, where she had spent every summer as a child. \"We didn't have much money,\" she had said, \"but the library had books, and books took me everywhere.\" Wen typed slowly, choosing every word. \"What if, instead of a billboard, we donate books to a rural school in Sera's name? A billboard disappears after a week. A library stays for years.\" After she pressed send, nobody responded for almost a minute, and Wen began to regret her suggestion.",
+     "zh": "在那篇訪談裡，Sera 聊到她奶奶住的村子裡有一間小圖書館，她小時候每個暑假都待在那裡。「我們家沒什麼錢，」她說，「可是圖書館有書，而書帶我去了任何地方。」Wen 慢慢打字，每個字都仔細挑。「如果我們不買看板，改用 Sera 的名義，捐書給偏鄉的學校呢？看板一個星期後就消失了，圖書館卻能留好多年。」按下送出後，將近一分鐘都沒有人回應，Wen 開始後悔自己提了這個建議。"
+    },
+    {
+     "en": "Then the messages came all at once. \"WEN. YES.\" \"This is exactly what Sera would want.\" Even Bia wrote, \"The impact would be much bigger.\" Only Jiwoo hesitated. \"I love it,\" she wrote, \"but who will trust four teenagers with their money? We need to convince people that this is a real campaign, not just a cute idea.\" Brooke agreed, adding that someone had to take responsibility for writing a proper plan. Then she tagged Wen. \"It was your idea, so you should lead it.\" Wen looked at her screen, her heart beating fast. Her English was good for reading. Writing, however, was a different story.",
+     "zh": "接著訊息一口氣湧進來。「WEN，贊成！」「這完全就是 Sera 會想要的。」連 Bia 都寫：「這樣影響會大得多。」只有 Jiwoo 猶豫了。「我很喜歡，」她寫，「可是誰會把錢交給四個青少年？我們得說服大家，這是一個真正的活動，不只是一個可愛的點子。」Brooke 同意，還補充說一定要有人負責寫一份像樣的企劃。然後她標記了 Wen。「這是你的點子，所以應該由你來帶。」Wen 看著螢幕，心跳得飛快。她的英文閱讀還不錯，但寫作就是另一回事了。"
+    }
+   ],
+   "gloss": {
+    "able": "能夠的",
+    "across": "橫越；穿過",
+    "adding": "補充說；加上",
+    "after": "在…之後",
+    "agreed": "同意",
+    "all": "全部",
+    "allowance": "零用錢",
+    "almost": "幾乎",
+    "although": "雖然",
+    "always": "總是；永遠",
+    "appear": "出現",
+    "beating": "跳動",
+    "because": "因為",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "bia": "Bia（人名）",
+    "big": "大的",
+    "bigger": "更大的",
+    "billboard": "廣告看板",
+    "billboards": "廣告看板（複數）",
+    "birthday": "生日",
+    "books": "書",
+    "bought": "買（buy 的過去式）",
+    "brazil": "巴西",
+    "brooke": "Brooke（人名）",
+    "busan": "釜山（韓國城市）",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "campaign": "（有目的的）活動",
+    "capital": "大寫的（capital letters 大寫字母）",
+    "celebrate": "慶祝",
+    "chat": "聊天（group chat 群組聊天室）",
+    "checked": "檢查（過去式）",
+    "child": "小孩（as a child 小時候）",
+    "choosing": "挑選",
+    "closest": "最親近的",
+    "coffee": "咖啡（coffee shops 咖啡店）",
+    "considered": "認為；把……視為",
+    "convince": "說服",
+    "corner": "角落",
+    "curitiba": "庫里奇巴（巴西城市）",
+    "cute": "可愛的",
+    "days": "天（複數）",
+    "debuted": "出道（過去式）",
+    "desk": "書桌",
+    "different": "不一樣的",
+    "digital": "數位的；電子的",
+    "disappears": "消失",
+    "donate": "捐贈",
+    "earlier": "較早的",
+    "english": "英文",
+    "enthusiastic": "熱情的；熱衷的",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "events": "活動（複數）",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everywhere": "到處",
+    "exactly": "完全地；正好",
+    "exclamation": "驚嘆（exclamation point 驚嘆號）",
+    "face": "臉",
+    "family": "家庭；大家庭",
+    "fan": "粉絲（fan forum 粉絲論壇）",
+    "fandom": "粉絲圈；粉絲群體",
+    "fans": "粉絲",
+    "fast": "快的；很快地",
+    "feel": "覺得",
+    "filled": "充滿；擠滿",
+    "first": "第一",
+    "five": "五",
+    "followed": "跟隨（followed by... 後面跟著……）",
+    "forum": "論壇",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friends": "朋友們",
+    "girl": "女孩",
+    "good": "好的",
+    "grandmother's": "外婆的",
+    "group": "團體；一群",
+    "group's": "團體的",
+    "have": "有",
+    "heart": "心",
+    "hesitated": "猶豫（過去式）",
+    "high": "高的（high school 高中）",
+    "however": "然而；不過",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "impact": "影響",
+    "instead": "反而；代替",
+    "interview": "訪談；面試",
+    "interviews": "訪談（複數）",
+    "january": "一月",
+    "jiwoo": "Jiwoo（人名）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "korea": "韓國",
+    "korean": "韓文；韓國的",
+    "language": "語言",
+    "lead": "帶領；領導",
+    "letters": "字母（capital letters 大寫字母）",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "line": "一排；一長串",
+    "link": "連結",
+    "listened": "聽（過去式）",
+    "lived": "住",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "love": "愛；超喜歡",
+    "lumina": "LUMINA（虛構的 K-pop 團體）",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "march": "三月",
+    "member": "成員（five-member 五人的）",
+    "messages": "訊息",
+    "met": "碰面（meet 的過去式）",
+    "minute": "分鐘",
+    "money": "錢",
+    "most": "大部分",
+    "much": "很多",
+    "name": "名字",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "nobody": "沒有人",
+    "noisy": "吵鬧的；熱熱鬧鬧的",
+    "number": "數字",
+    "old": "舊的；老的",
+    "once": "一次（all at once 一口氣、同時）",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "oregon": "奧勒岡州（美國的一州）",
+    "others": "其他人",
+    "own": "自己的",
+    "part": "部分；一段",
+    "pay": "付錢",
+    "people": "人們",
+    "person": "人",
+    "photos": "照片",
+    "plan": "計畫",
+    "points": "點（exclamation points 驚嘆號）",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "portland": "波特蘭（美國奧勒岡州的城市）",
+    "pressed": "按下（過去式）",
+    "price": "價錢",
+    "proper": "像樣的；正式的",
+    "quiet": "安靜的",
+    "rarely": "很少",
+    "reading": "閱讀",
+    "real": "真的",
+    "regret": "後悔",
+    "remembered": "想起；記得",
+    "rent": "租（rent a billboard 租看板）",
+    "rented": "租；包下（過去式）",
+    "replied": "回答（過去式）",
+    "responded": "回覆（過去式）",
+    "responsibility": "責任",
+    "rural": "鄉村的；偏鄉的",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "saved": "存（錢）（過去式）",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "send": "傳送",
+    "senior": "高級的（senior high school 高中）",
+    "sent": "傳送（send 的過去式）",
+    "seoul": "首爾",
+    "sera": "Sera（虛構團體 LUMINA 的成員）",
+    "sera's": "Sera 的",
+    "shops": "店（coffee shops 咖啡店）",
+    "should": "應該",
+    "sixteen": "十六",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiling": "微笑",
+    "some": "一些",
+    "someone": "某人",
+    "spent": "花（時間）",
+    "spoke": "說話（speak 的過去式）",
+    "spring": "春天",
+    "stared": "盯著看（過去式）",
+    "started": "開始",
+    "station": "車站",
+    "stations": "站（複數；subway stations 捷運站）",
+    "stays": "留下；待著",
+    "story": "故事（a different story 另一回事）",
+    "stretched": "延伸；橫跨（過去式）",
+    "student": "學生",
+    "subway": "地鐵；捷運",
+    "suggestion": "建議",
+    "summer": "夏天；暑假",
+    "tagged": "標記（過去式；在貼文中 tag 某人）",
+    "taipei": "台北",
+    "take": "承擔（take responsibility for 負起……的責任）",
+    "talked": "講話",
+    "teenagers": "青少年（複數）",
+    "three": "三",
+    "together": "一起",
+    "took": "帶（took me everywhere 帶我去各地）",
+    "train": "火車（train station 火車站）",
+    "translated": "翻譯（過去式）",
+    "translating": "翻譯",
+    "translation": "翻譯",
+    "trust": "信任",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "typing": "打字",
+    "village": "村莊",
+    "vocalist": "主唱；歌手",
+    "want": "想要",
+    "ways": "方法（複數）",
+    "week": "星期",
+    "wen": "Wen（人名，主角）",
+    "wen's": "Wen 的",
+    "whole": "整個",
+    "will": "將會",
+    "word": "字",
+    "world": "世界",
+    "writing": "寫",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"rural\" mean?",
+     "options": [
+      "鄉村的；偏鄉的",
+      "都市的",
+      "古老的",
+      "私立的"
+     ],
+     "answer": 0,
+     "explain": "rural 是「鄉村的、偏鄉的」。Wen 提議捐書給 a rural school（偏鄉學校）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "campaign",
+      "champion",
+      "complain",
+      "company"
+     ],
+     "answer": 0,
+     "explain": "campaign /kæmˈpeɪn/ 是「（有目的的）活動」，最後的 g 不發音。",
+     "speak": "campaign"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Brooke agreed, adding that someone had to take ____ for writing a proper plan.",
+     "options": [
+      "responsibility",
+      "suggestion",
+      "impact",
+      "interview"
+     ],
+     "answer": 0,
+     "explain": "take responsibility for... 是「負起……的責任」。其他三個字都不能和 take ... for 這樣搭配。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the four friends first meet?",
+     "options": [
+      "On a fan forum",
+      "At a LUMINA concert",
+      "At a high school in Taipei",
+      "On a trip to Seoul"
+     ],
+     "answer": 0,
+     "explain": "第二段說 four fans who had met on a fan forum，她們是在粉絲論壇上認識的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the friends give up the billboard idea?",
+     "options": [
+      "It cost far more than they could pay.",
+      "Sera didn't like billboards.",
+      "The train station was closed.",
+      "Jiwoo's parents said no."
+     ],
+     "answer": 0,
+     "explain": "就算存一整年的零用錢，也只付得起大約兩天，所以太貴了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Wen begin to regret her suggestion?",
+     "options": [
+      "Nobody answers for almost a minute, so she worries they dislike it.",
+      "She thinks books are boring.",
+      "She knows Sera never reads.",
+      "She forgot to save her allowance."
+     ],
+     "answer": 0,
+     "explain": "按下送出後將近一分鐘沒人回應，她擔心大家不喜歡這個點子，所以開始後悔。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Only Jiwoo hesitated.\" Here, \"hesitated\" means...",
+     "options": [
+      "paused because she was not sure",
+      "agreed right away",
+      "laughed loudly",
+      "left the group chat"
+     ],
+     "answer": 0,
+     "explain": "Jiwoo 說「我很喜歡，但是……」，表示她有疑慮、停下來想，hesitate 就是「猶豫」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does the last paragraph suggest about Wen?",
+     "options": [
+      "She is nervous about writing a plan in English.",
+      "She does not like reading in English.",
+      "She thinks her English writing is perfect.",
+      "She wants Brooke to lead instead."
+     ],
+     "answer": 0,
+     "explain": "她讀英文還不錯，但 Writing, however, was a different story，表示她對用英文寫作沒信心。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Four online friends change their birthday plan from a billboard to a book donation, and Wen is asked to lead it.",
+      "Wen buys a billboard in Seoul for Sera.",
+      "Wen meets her online friends in person for the first time.",
+      "Sera visits a library in her grandmother's village."
+     ],
+     "answer": 0,
+     "explain": "本課重點是：看板太貴，Wen 提議改成捐書，大家贊成，並要她來帶領。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Four Time Zones",
+   "zhTitle": "四個時區",
+   "words": [
+    {
+     "en": "coordinate",
+     "pos": "v.",
+     "ipa": "/koʊˈɔːrdəneɪt/",
+     "zh": "協調",
+     "exEn": "The teacher coordinated the school trip with the bus company.",
+     "exZh": "老師和遊覽車公司協調校外教學的事。"
+    },
+    {
+     "en": "time zone",
+     "pos": "phr.",
+     "ipa": "/ˈtaɪm zoʊn/",
+     "zh": "時區",
+     "exEn": "Taiwan and the Philippines are in the same time zone.",
+     "exZh": "台灣和菲律賓在同一個時區。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskɛdʒuːl/",
+     "zh": "時間表；行程",
+     "exEn": "My schedule is really full this week.",
+     "exZh": "我這星期的行程排得很滿。"
+    },
+    {
+     "en": "agenda",
+     "pos": "n.",
+     "ipa": "/əˈdʒɛndə/",
+     "zh": "議程",
+     "exEn": "The first item on the agenda is the class trip.",
+     "exZh": "議程的第一項是校外教學。"
+    },
+    {
+     "en": "volunteer",
+     "pos": "n.",
+     "ipa": "/ˌvɑːlənˈtɪr/",
+     "zh": "志工",
+     "exEn": "She works as a volunteer at the city library.",
+     "exZh": "她在市立圖書館當志工。"
+    },
+    {
+     "en": "assign",
+     "pos": "v.",
+     "ipa": "/əˈsaɪn/",
+     "zh": "分配；指派",
+     "exEn": "The coach assigned each player a position.",
+     "exZh": "教練替每個球員分配了位置。"
+    },
+    {
+     "en": "translate",
+     "pos": "v.",
+     "ipa": "/trænsˈleɪt/",
+     "zh": "翻譯",
+     "exEn": "Can you translate this sentence into English?",
+     "exZh": "你可以把這個句子翻成英文嗎？"
+    },
+    {
+     "en": "principal",
+     "pos": "n.",
+     "ipa": "/ˈprɪnsəpəl/",
+     "zh": "校長",
+     "exEn": "The principal gave a speech at graduation.",
+     "exZh": "校長在畢業典禮上致詞。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdɛdlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the report is Friday.",
+     "exZh": "報告的截止期限是星期五。"
+    },
+    {
+     "en": "contribute",
+     "pos": "v.",
+     "ipa": "/kənˈtrɪbjuːt/",
+     "zh": "貢獻；出力",
+     "exEn": "Everyone contributed ideas to the project.",
+     "exZh": "每個人都為這個專題貢獻了點子。"
+    },
+    {
+     "en": "efficient",
+     "pos": "adj.",
+     "ipa": "/ɪˈfɪʃənt/",
+     "zh": "有效率的",
+     "exEn": "This new app makes studying more efficient.",
+     "exZh": "這個新 app 讓讀書更有效率。"
+    },
+    {
+     "en": "exhausted",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪd/",
+     "zh": "筋疲力盡的",
+     "exEn": "After the race, I was completely exhausted.",
+     "exZh": "比賽結束後，我累壞了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "No matter which hour they chose, someone in some time zone would be tired.",
+     "zh": "不管選哪個時間，總會有某個時區的人很累。",
+     "breakdown": [
+      [
+       "No matter which hour they chose",
+       "不管她們選哪個時間"
+      ],
+      [
+       "someone in some time zone",
+       "某個時區的某個人"
+      ],
+      [
+       "would be tired",
+       "會很累"
+      ]
+     ]
+    },
+    {
+     "en": "Realizing that nobody else was going to take control, Wen cleared her throat.",
+     "zh": "Wen 意識到沒有其他人會出來主持，於是清了清喉嚨。",
+     "breakdown": [
+      [
+       "Realizing that...",
+       "意識到……（分詞構句，主詞是 Wen）"
+      ],
+      [
+       "take control",
+       "掌控局面；出來主持"
+      ],
+      [
+       "cleared her throat",
+       "清了清喉嚨"
+      ]
+     ]
+    },
+    {
+     "en": "Everyone contributes, and nobody disappears",
+     "zh": "每個人都要出力，誰都不能消失。",
+     "breakdown": [
+      [
+       "Everyone contributes",
+       "每個人都要出力"
+      ],
+      [
+       "nobody disappears",
+       "沒有人可以消失（不能人間蒸發）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Finding a time for the first video meeting turned out to be the first real challenge, since coordinating four people in four different time zones was harder than it sounded. Taipei is one hour behind Seoul, but in winter it is sixteen hours ahead of Portland and eleven hours ahead of Curitiba. Wen made a schedule on a piece of paper, drawing four clocks side by side. If they met at nine on Saturday morning in Taipei, it would be ten in Busan, five on Friday afternoon in Portland, and ten on Friday night in Curitiba. No matter which hour they chose, someone in some time zone would be tired.",
+     "zh": "要找到第一次視訊會議的時間，結果成了第一個真正的挑戰，因為要協調四個人、四個不同的時區，比聽起來難多了。台北比首爾晚一個小時，但冬天時，台北比波特蘭早十六個小時，比庫里奇巴早十一個小時。Wen 在一張紙上排時間表，並排畫了四個時鐘。如果她們約在台北的星期六早上九點，釜山就是十點，波特蘭是星期五下午五點，庫里奇巴則是星期五晚上十點。不管選哪個時間，總會有某個時區的人很累。"
+    },
+    {
+     "en": "Wen prepared an agenda the night before, listing four topics: goals, tasks, money, and deadlines. Even so, the meeting started badly. Brooke's camera wouldn't turn on, Jiwoo's little brother kept walking behind her, and Bia, who had just finished dinner, was eating fruit and apologizing at the same time. For the first ten minutes, everyone talked at once. Realizing that nobody else was going to take control, Wen cleared her throat. \"Okay,\" she said, her voice shaking a little. \"Let's start with the first topic on the agenda.\"",
+     "zh": "Wen 前一天晚上就準備好議程，列了四個主題：目標、分工、金錢和截止日期。即使如此，會議一開始還是很糟。Brooke 的鏡頭打不開，Jiwoo 的弟弟一直在她後面走來走去，而剛吃完晚餐的 Bia 一邊吃水果一邊道歉。前十分鐘，大家同時搶著說話。Wen 意識到沒有其他人會出來主持，於是清了清喉嚨。「好，」她說，聲音有點發抖，「我們從議程的第一個主題開始。」"
+    },
+    {
+     "en": "To her surprise, it worked. Speaking slowly and checking her notes, Wen guided them through each point. They agreed that the goal would be three hundred books for a small elementary school in the mountains of Taitung, which Wen's homeroom teacher, Ms. Kuo, had once visited as a volunteer. Then they assigned tasks based on what each person did best. Brooke, who was good at design, would make the posters. Jiwoo would translate everything into Korean and contact fan clubs in Korea. Bia, who loved numbers, would keep track of the money.",
+     "zh": "出乎她意料，這招有效。Wen 說得很慢，一邊看筆記，一邊帶大家討論每一個重點。她們決定目標是募三百本書，送給台東山區的一所小學。Wen 的班導郭老師以前曾經以志工的身分去過那裡。接著她們依照每個人最擅長的事分配工作。擅長設計的 Brooke 負責做海報；Jiwoo 把所有內容翻成韓文，並聯絡韓國的粉絲團；喜歡數字的 Bia 負責記錄金錢。"
+    },
+    {
+     "en": "That left the most difficult job: writing the proposal and contacting the school. \"You should do it,\" Bia said. \"You're the only one who can talk to the principal in Mandarin.\" Wen knew she was right. Still, the thought of writing a long document in English made her stomach hurt. Before the meeting ended, they set a deadline of two weeks for the proposal. \"Everyone contributes, and nobody disappears,\" Brooke said, and that became their first official rule. The meeting had taken almost two hours, but it had been surprisingly efficient.",
+     "zh": "剩下最難的工作：寫企劃書，還有聯絡學校。「應該由你來，」Bia 說，「只有你能用中文跟校長講話。」Wen 知道她說得對。可是一想到要用英文寫一份很長的文件，她的胃就開始痛。會議結束前，她們把企劃書的截止期限訂在兩週後。「每個人都要出力，誰都不能消失。」Brooke 說，這就成了她們的第一條正式規定。這場會議花了將近兩個小時，卻出奇地有效率。"
+    },
+    {
+     "en": "Exhausted but excited, Wen went to Ms. Kuo's office on Monday morning. Her teacher listened carefully, nodding, and then picked up her phone to call Principal Lai. The two adults talked for a long time, laughing about something Wen couldn't hear. When Ms. Kuo finally put down the phone, her expression was hard to read. \"The principal loves the idea,\" she said. \"But she wants to send you a wish list first.\" That evening, the list arrived by email. Wen opened it, scrolled down, and kept scrolling. It was much longer than she had expected.",
+     "zh": "星期一早上，Wen 雖然累壞了卻很興奮，跑去郭老師的辦公室。老師一邊仔細聽一邊點頭，接著拿起手機打給賴校長。兩個大人聊了很久，還為了某件 Wen 聽不到的事笑了起來。郭老師終於放下電話時，表情讓人猜不透。「校長很喜歡這個點子，」她說，「不過她想先寄一份願望清單給你們。」那天晚上，清單用 email 寄來了。Wen 打開它，往下滑，一直滑、一直滑。清單比她預期的長太多了。"
+    }
+   ],
+   "gloss": {
+    "adults": "大人（複數）",
+    "afternoon": "下午",
+    "agenda": "議程",
+    "agreed": "同意",
+    "ahead": "在前面（ahead of 比……早）",
+    "almost": "幾乎",
+    "apologizing": "道歉",
+    "arrived": "抵達",
+    "assigned": "被指派（過去分詞）",
+    "badly": "糟糕地",
+    "based": "以…為基礎",
+    "became": "變成（過去式）",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "best": "最好的",
+    "bia": "Bia（人名）",
+    "books": "書",
+    "brooke": "Brooke（人名）",
+    "brooke's": "Brooke 的",
+    "brother": "弟弟；兄弟",
+    "busan": "釜山（韓國城市）",
+    "call": "叫；打電話",
+    "camera": "鏡頭；相機",
+    "carefully": "小心地",
+    "challenge": "挑戰",
+    "chat": "聊天",
+    "checking": "查看",
+    "chose": "選擇（choose 的過去式）",
+    "cleared": "清（clear one's throat 清喉嚨）",
+    "clocks": "時鐘（複數）",
+    "clubs": "社團（fan clubs 粉絲團）",
+    "contact": "聯絡",
+    "contacting": "聯絡",
+    "contributes": "出力；貢獻",
+    "control": "控制",
+    "coordinating": "協調",
+    "couldn't": "不能（could not）",
+    "curitiba": "庫里奇巴（巴西城市）",
+    "deadline": "截止期限",
+    "deadlines": "截止期限（複數）",
+    "design": "設計",
+    "different": "不一樣的",
+    "difficult": "困難的",
+    "dinner": "晚餐",
+    "disappears": "消失；不見人影",
+    "document": "文件",
+    "down": "向下",
+    "drawing": "畫",
+    "each": "每一個",
+    "eating": "吃",
+    "efficient": "有效率的",
+    "elementary": "初級的（elementary school 小學）",
+    "eleven": "十一",
+    "else": "其他",
+    "email": "電子郵件",
+    "ended": "結束",
+    "english": "英文",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "excited": "興奮的",
+    "exhausted": "筋疲力盡的",
+    "expected": "預期（過去完成式）",
+    "expression": "表情",
+    "fan": "粉絲（fan clubs 粉絲團）",
+    "finally": "最後",
+    "finding": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "four": "四",
+    "friday": "星期五",
+    "fruit": "水果",
+    "goal": "目標",
+    "goals": "目標（複數）",
+    "going": "將要（be going to 將會）",
+    "good": "好的",
+    "guided": "引導；帶領（過去式）",
+    "hard": "難以（hard to read 難以看透）",
+    "harder": "更難的",
+    "hear": "聽到",
+    "homeroom": "導師班（homeroom teacher 班導師）",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "hundred": "百",
+    "hurt": "痛；受傷",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "jiwoo": "Jiwoo（人名）",
+    "jiwoo's": "Jiwoo 的",
+    "job": "工作",
+    "k": "K（K-pop 韓國流行音樂）",
+    "keep": "持續（keep track of 記錄、掌握）",
+    "kept": "一直（keep + V-ing 一直做……）",
+    "knew": "知道；會（know 的過去式）",
+    "korea": "韓國",
+    "korean": "韓文；韓國的",
+    "kuo": "郭（姓氏；Ms. Kuo 郭老師）",
+    "kuo's": "郭老師的",
+    "lai": "賴（姓氏；Principal Lai 賴校長）",
+    "laughing": "在笑",
+    "left": "剩下（過去式）",
+    "list": "名單",
+    "listened": "聽（過去式）",
+    "listing": "列出",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "loved": "愛；很喜歡",
+    "loves": "很愛",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "mandarin": "中文（華語）",
+    "matter": "要緊（no matter which... 不管哪一個……）",
+    "meeting": "會議",
+    "met": "碰面（meet 的過去式）",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "money": "錢",
+    "morning": "早上",
+    "most": "大部分",
+    "mountains": "山；山區（複數）",
+    "ms": "女士；老師（Ms. Kuo 郭老師）",
+    "much": "很多",
+    "night": "晚上",
+    "nine": "九",
+    "nobody": "沒有人",
+    "nodding": "點頭",
+    "notes": "筆記（複數）",
+    "numbers": "數字",
+    "office": "辦公室",
+    "official": "正式的",
+    "okay": "好的",
+    "once": "曾經；一次（at once 同時）",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "paper": "紙；考卷",
+    "people": "人們",
+    "person": "人",
+    "phone": "手機",
+    "picked": "拿起（pick up 拿起）",
+    "piece": "一塊",
+    "point": "重點",
+    "portland": "波特蘭（美國奧勒岡州的城市）",
+    "posters": "海報（複數）",
+    "prepared": "準備（過去式）",
+    "principal": "校長",
+    "proposal": "企劃書；提案",
+    "put": "放",
+    "read": "讀",
+    "real": "真的",
+    "right": "右邊；對的",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "schedule": "時間表",
+    "school": "學校",
+    "scrolled": "滑動（過去式）",
+    "scrolling": "（往下）滑螢幕",
+    "send": "傳送",
+    "seoul": "首爾",
+    "set": "訂下（set a deadline 訂截止期限）",
+    "shaking": "發抖",
+    "should": "應該",
+    "side": "旁邊（side by side 並排）",
+    "since": "因為；既然",
+    "sixteen": "十六",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "some": "一些",
+    "someone": "某人",
+    "something": "某個東西",
+    "sounded": "聽起來",
+    "speaking": "說話",
+    "start": "開始",
+    "started": "開始",
+    "still": "還是；仍然",
+    "stomach": "胃",
+    "surprise": "驚喜；意外",
+    "surprisingly": "出人意料地",
+    "taipei": "台北",
+    "taitung": "台東",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "taken": "花（時間）（take 的過去分詞）",
+    "talk": "說話",
+    "talked": "講話",
+    "tasks": "任務（複數）",
+    "teacher": "老師",
+    "ten": "十",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "throat": "喉嚨",
+    "through": "穿過",
+    "time": "時間；次",
+    "tired": "累的",
+    "topic": "題目",
+    "topics": "主題",
+    "track": "追蹤（keep track of 記錄、掌握）",
+    "translate": "翻譯",
+    "turn": "打開（turn on 開啟）",
+    "turned": "結果是（turn out 結果變成）",
+    "two": "二",
+    "video": "影片",
+    "visited": "拜訪；造訪（過去式）",
+    "voice": "聲音",
+    "volunteer": "當志工；志工",
+    "walking": "走路",
+    "wants": "想要",
+    "weeks": "星期（複數）",
+    "wen": "Wen（人名，主角）",
+    "wen's": "Wen 的",
+    "went": "去（go 的過去式）",
+    "winter": "冬天；冬季",
+    "wish": "願望（wish list 願望清單）",
+    "worked": "奏效；成功（過去式）",
+    "wouldn't": "不會（would not）",
+    "writing": "寫",
+    "zone": "區域（time zone 時區）",
+    "zones": "區域（time zones 時區）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"agenda\" mean?",
+     "options": [
+      "議程",
+      "截止期限",
+      "志工",
+      "校長"
+     ],
+     "answer": 0,
+     "explain": "agenda 是「議程」，也就是會議要討論的主題清單。Wen 前一晚列好了四個主題。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "deadline",
+      "headline",
+      "decline",
+      "landline"
+     ],
+     "answer": 0,
+     "explain": "deadline /ˈdɛdlaɪn/ 是「截止期限」。headline 是新聞標題，decline 是拒絕、下降，landline 是市內電話。",
+     "speak": "deadline"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Everyone ____, and nobody disappears,\" Brooke said.",
+     "options": [
+      "contributes",
+      "assigns",
+      "coordinates",
+      "translates"
+     ],
+     "answer": 0,
+     "explain": "Everyone contributes 是「每個人都要出力」，這是她們的第一條規定。"
+    },
+    {
+     "type": "reading",
+     "prompt": "If it is 9 a.m. on Saturday in Taipei, what time is it in Curitiba?",
+     "options": [
+      "10 p.m. on Friday",
+      "10 a.m. on Saturday",
+      "5 p.m. on Friday",
+      "9 p.m. on Saturday"
+     ],
+     "answer": 0,
+     "explain": "第一段說台北星期六早上九點時，庫里奇巴是 ten on Friday night，星期五晚上十點。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What job did Bia get?",
+     "options": [
+      "Keeping track of the money",
+      "Making the posters",
+      "Translating into Korean",
+      "Calling the principal"
+     ],
+     "answer": 0,
+     "explain": "Bia, who loved numbers, would keep track of the money. 喜歡數字的 Bia 負責記錄金錢。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the others want Wen to write the proposal and contact the school?",
+     "options": [
+      "She was the only one who could talk to the principal in Mandarin.",
+      "She was the oldest in the group.",
+      "She was the best at design.",
+      "Ms. Kuo chose her."
+     ],
+     "answer": 0,
+     "explain": "Bia 說：You're the only one who can talk to the principal in Mandarin."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Wen decide to take control of the meeting?",
+     "options": [
+      "Everyone was talking at once, and nobody else was going to lead.",
+      "Brooke asked her to be the host.",
+      "She wanted to show off her English.",
+      "Her teacher told her to."
+     ],
+     "answer": 0,
+     "explain": "前十分鐘大家同時講話，Wen 意識到沒有別人會出來主持，所以她自己站出來。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her expression was hard to read.\" Here, \"hard to read\" means...",
+     "options": [
+      "it was difficult to tell what she was feeling",
+      "it was written in very small letters",
+      "it was too dark to see",
+      "she was very angry"
+     ],
+     "answer": 0,
+     "explain": "expression 是臉上的表情，hard to read 在這裡是「看不出她在想什麼」，不是指文字難讀。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Wen leads the first online meeting, the team divides the work, and the school replies.",
+      "The four friends fly to Taitung together.",
+      "Brooke and Jiwoo argue about posters.",
+      "Ms. Kuo writes the proposal for Wen."
+     ],
+     "answer": 0,
+     "explain": "本課重點：跨時區開會、Wen 主持並分工，最後學校寄來願望清單。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Proposal",
+   "zhTitle": "企劃書",
+   "words": [
+    {
+     "en": "proposal",
+     "pos": "n.",
+     "ipa": "/prəˈpoʊzəl/",
+     "zh": "企劃書；提案",
+     "exEn": "Our proposal for a new school club was accepted.",
+     "exZh": "我們成立新社團的提案通過了。"
+    },
+    {
+     "en": "draft",
+     "pos": "n.",
+     "ipa": "/dræft/",
+     "zh": "草稿",
+     "exEn": "I wrote three drafts before my final essay.",
+     "exZh": "我寫了三份草稿才完成作文的定稿。"
+    },
+    {
+     "en": "feedback",
+     "pos": "n.",
+     "ipa": "/ˈfiːdbæk/",
+     "zh": "回饋意見",
+     "exEn": "The teacher gave us useful feedback on our speeches.",
+     "exZh": "老師對我們的演講給了很有用的回饋。"
+    },
+    {
+     "en": "purpose",
+     "pos": "n.",
+     "ipa": "/ˈpɝːpəs/",
+     "zh": "目的",
+     "exEn": "What is the purpose of this meeting?",
+     "exZh": "這場會議的目的是什麼？"
+    },
+    {
+     "en": "revise",
+     "pos": "v.",
+     "ipa": "/rɪˈvaɪz/",
+     "zh": "修改；修訂",
+     "exEn": "Please revise your essay and hand it in again.",
+     "exZh": "請修改你的作文再交一次。"
+    },
+    {
+     "en": "concise",
+     "pos": "adj.",
+     "ipa": "/kənˈsaɪs/",
+     "zh": "簡潔的",
+     "exEn": "Keep your answer short and concise.",
+     "exZh": "你的回答要簡短扼要。"
+    },
+    {
+     "en": "estimate",
+     "pos": "v.",
+     "ipa": "/ˈɛstəmeɪt/",
+     "zh": "估計",
+     "exEn": "We estimated that the trip would take three hours.",
+     "exZh": "我們估計這趟路要花三個小時。"
+    },
+    {
+     "en": "treasurer",
+     "pos": "n.",
+     "ipa": "/ˈtrɛʒərɚ/",
+     "zh": "財務負責人；會計",
+     "exEn": "As class treasurer, she collects money for events.",
+     "exZh": "身為班上的總務，她負責收活動的錢。"
+    },
+    {
+     "en": "receipt",
+     "pos": "n.",
+     "ipa": "/rɪˈsiːt/",
+     "zh": "收據",
+     "exEn": "Keep the receipt in case you want to return the shoes.",
+     "exZh": "把收據留著，以防你想退這雙鞋。"
+    },
+    {
+     "en": "transparent",
+     "pos": "adj.",
+     "ipa": "/trænsˈpærənt/",
+     "zh": "透明的；公開的",
+     "exEn": "The club keeps its spending transparent.",
+     "exZh": "這個社團的花費都公開透明。"
+    },
+    {
+     "en": "approve",
+     "pos": "v.",
+     "ipa": "/əˈpruːv/",
+     "zh": "批准；同意",
+     "exEn": "The principal approved our plan for the school fair.",
+     "exZh": "校長批准了我們園遊會的計畫。"
+    },
+    {
+     "en": "launch",
+     "pos": "v.",
+     "ipa": "/lɔːntʃ/",
+     "zh": "推出；發起",
+     "exEn": "The city will launch a new bike-sharing service next month.",
+     "exZh": "這個城市下個月會推出新的共享單車服務。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Instead of feeling discouraged, the group decided to raise their goal.",
+     "zh": "她們沒有因此灰心，反而決定提高目標。",
+     "breakdown": [
+      [
+       "Instead of feeling discouraged",
+       "不但沒有灰心（instead of + V-ing）"
+      ],
+      [
+       "raise their goal",
+       "提高她們的目標"
+      ]
+     ]
+    },
+    {
+     "en": "A stranger who reads this will understand your feelings",
+     "zh": "陌生人讀了這份會懂你的感受。",
+     "breakdown": [
+      [
+       "A stranger who reads this",
+       "讀這份東西的陌生人（who 引導關係子句）"
+      ],
+      [
+       "will understand your feelings",
+       "會懂你的感受"
+      ]
+     ]
+    },
+    {
+     "en": "Transparent means nothing is hidden.",
+     "zh": "透明的意思，就是什麼都不藏。",
+     "breakdown": [
+      [
+       "Transparent means...",
+       "「透明」的意思是……"
+      ],
+      [
+       "nothing is hidden",
+       "沒有任何東西被隱藏"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The wish list contained four hundred and twenty books, along with a note asking for two new bookshelves, because the old ones in the school library were broken. Some titles were picture books for first graders, while others were science books for older students. Instead of feeling discouraged, the group decided to raise their goal. However, a bigger goal meant they needed more money, and more money meant more people had to trust them. Everything, Wen realized, depended on the proposal she still hadn't started.",
+     "zh": "願望清單上有四百二十本書，還附了一張紙條，說需要兩個新書架，因為學校圖書館的舊書架壞了。有些是給一年級小朋友的繪本，有些則是給高年級學生的科學書。她們沒有因此灰心，反而決定提高目標。不過，目標變大代表需要更多錢，而更多錢代表要有更多人信任她們。Wen 發現，一切都取決於那份她還沒動筆的企劃書。"
+    },
+    {
+     "en": "Her first draft was a disaster. It was two pages long, full of exclamation points, and it explained how much she loved Sera before it explained anything about the books. Jiwoo's feedback was polite but honest. \"A stranger who reads this will understand your feelings,\" she wrote, \"but not your plan. Start with the purpose. Who are the books for, how much will they cost, and where will the money go?\" Reading the comment, Wen felt embarrassed at first. After a while, though, she had to accept that Jiwoo was right.",
+     "zh": "她的第一份草稿簡直是場災難。它有兩頁長，滿滿都是驚嘆號，而且在說明任何跟書有關的事之前，先寫了一大段她有多愛 Sera。Jiwoo 的回饋很有禮貌，但也很誠實。「陌生人讀了這份會懂你的感受，」她寫，「但看不懂你的計畫。先從目的開始寫：這些書是給誰的？要花多少錢？錢會用在哪裡？」讀到這段留言，Wen 一開始覺得很丟臉。不過過了一會兒，她不得不接受 Jiwoo 說得對。"
+    },
+    {
+     "en": "Over the next week, Wen revised the proposal five times. She learned to write short, concise sentences and to put the most important information first. With Bia's help, she estimated the total cost, including the shelves and shipping, at about NT$90,000. She divided the document into clear sections: purpose, goal, budget, timeline, and contact. Each time she sent a new version, the comments became shorter, until one night Jiwoo simply wrote, \"This is clear. I would donate.\" Wen read that line again and again.",
+     "zh": "接下來一週，Wen 把企劃書修改了五次。她學會寫簡短、簡潔的句子，並把最重要的資訊放在最前面。在 Bia 的幫忙下，她估計總花費（包括書架和運費）大約是新台幣九萬元。她把文件分成清楚的幾個部分：目的、目標、預算、時程和聯絡方式。她每寄出一個新版本，留言就變得更短，直到有一天晚上，Jiwoo 只寫了一句：「這很清楚。我會捐。」Wen 把那句話讀了一遍又一遍。"
+    },
+    {
+     "en": "There was one more problem. None of them was old enough to open a bank account for the campaign, and Ms. Kuo had said clearly that teachers shouldn't handle fan money. In the end, Wen's mom, who worked as an office manager, agreed to act as treasurer, but only under strict rules. The money would go into a separate account that she opened just for the campaign. Every donation would be recorded in a public spreadsheet, and every receipt would be posted online. \"If people can see everything,\" her mom said, \"they have no reason to doubt you. Transparent means nothing is hidden.\"",
+     "zh": "還有一個問題。她們沒有人到了可以替活動開銀行帳戶的年紀，而郭老師也說得很清楚，老師不應該經手粉絲的錢。最後，在公司當辦公室經理的 Wen 媽媽答應擔任財務負責人，但有嚴格的規定：錢會匯進一個她專門為這次活動開的獨立帳戶；每一筆捐款都會記在公開的試算表上，每一張收據都會貼到網路上。「只要大家什麼都看得到，」媽媽說，「就沒有理由懷疑你們。透明的意思，就是什麼都不藏。」"
+    },
+    {
+     "en": "After Principal Lai approved the final version, they launched the campaign on a Friday night. Brooke's poster, which showed a drawing of Sera reading under a tree, was shared hundreds of times within an hour. By Saturday morning, forty-three people had donated, and Bia updated the spreadsheet every few hours, adding each amount to a neat green column. Wen went to bed smiling. When she woke up on Sunday, however, her phone was full of notifications, and none of them were happy. Someone had posted a message in capital letters: \"THE LUMINA BOOK DRIVE IS A SCAM.\"",
+     "zh": "賴校長批准最後的版本後，她們在一個星期五晚上推出了活動。Brooke 做的海報畫的是 Sera 在樹下看書，一個小時內就被分享了好幾百次。到了星期六早上，已經有四十三個人捐款，Bia 每隔幾個小時就更新一次試算表，把每一筆金額加進整整齊齊的綠色欄位裡。Wen 笑著上床睡覺。然而，星期天醒來時，她的手機塞滿了通知，而且沒有一則是開心的。有人用全大寫發了一則貼文：「LUMINA 募書活動是詐騙。」"
+    }
+   ],
+   "gloss": {
+    "accept": "接受",
+    "account": "帳戶（bank account 銀行帳戶）",
+    "act": "擔任（act as 擔任……）",
+    "adding": "加上",
+    "after": "在…之後",
+    "again": "再一次",
+    "agreed": "同意",
+    "along": "一起；along with 連同",
+    "amount": "金額",
+    "anything": "任何事物",
+    "approved": "批准（過去式）",
+    "asking": "問",
+    "bank": "銀行",
+    "became": "變成（過去式）",
+    "because": "因為",
+    "bed": "床",
+    "before": "在…之前",
+    "bia": "Bia（人名）",
+    "bia's": "Bia 的",
+    "bigger": "更大的",
+    "book": "書",
+    "books": "書",
+    "bookshelves": "書架（複數）",
+    "broken": "壞掉的",
+    "brooke": "Brooke（人名）",
+    "brooke's": "Brooke 的",
+    "budget": "預算",
+    "campaign": "（有目的的）活動",
+    "capital": "大寫的（capital letters 大寫字母）",
+    "clear": "清楚的",
+    "clearly": "清楚地",
+    "column": "（表格的）欄",
+    "comment": "評論；評語",
+    "comments": "留言（複數）",
+    "concise": "簡潔的",
+    "contact": "聯絡",
+    "contained": "包含（過去式）",
+    "cost": "要花（多少錢）",
+    "decided": "決定",
+    "depended": "取決（depend on 取決於）",
+    "disaster": "災難；一團糟",
+    "discouraged": "灰心的；氣餒的",
+    "divided": "分成（divide A into B 把 A 分成 B）",
+    "document": "文件",
+    "donate": "捐贈",
+    "donated": "捐贈",
+    "donation": "捐款",
+    "doubt": "懷疑",
+    "draft": "草稿；起草",
+    "drawing": "圖畫",
+    "drive": "募集活動（book drive 募書活動）",
+    "each": "每一個",
+    "embarrassed": "尷尬的",
+    "end": "最後（in the end 最後）",
+    "enough": "足夠的",
+    "estimated": "估計（過去式）",
+    "every": "每一個",
+    "everything": "每件事",
+    "exclamation": "驚嘆（exclamation point 驚嘆號）",
+    "explained": "解釋",
+    "fan": "粉絲",
+    "feedback": "回饋意見",
+    "feeling": "感覺",
+    "feelings": "感受",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "final": "最後的",
+    "first": "第一",
+    "five": "五",
+    "forty": "四十",
+    "four": "四",
+    "friday": "星期五",
+    "full": "滿的",
+    "go": "去；用到（where will the money go 錢會用到哪裡）",
+    "goal": "目標",
+    "graders": "年級生（first graders 一年級學生）",
+    "green": "綠色的",
+    "group": "團體；一群",
+    "hadn't": "還沒有（had not）",
+    "handle": "經手；處理",
+    "happy": "開心的",
+    "have": "有",
+    "help": "幫忙",
+    "hidden": "被藏起來的（hide 的過去分詞）",
+    "honest": "誠實的",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "however": "然而；不過",
+    "hundred": "百",
+    "hundreds": "好幾百",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "including": "包括",
+    "information": "資訊",
+    "instead": "反而；代替",
+    "jiwoo": "Jiwoo（人名）",
+    "jiwoo's": "Jiwoo 的",
+    "k": "K（K-pop 韓國流行音樂）",
+    "kuo": "郭（姓氏；Ms. Kuo 郭老師）",
+    "lai": "賴（姓氏；Principal Lai 賴校長）",
+    "launched": "推出；發起（過去式）",
+    "learned": "學會了",
+    "letters": "字母",
+    "library": "圖書館",
+    "line": "一行；一句",
+    "list": "名單",
+    "long": "長的；很久",
+    "loved": "愛；很喜歡",
+    "lumina": "LUMINA（虛構的 K-pop 團體）",
+    "manager": "經理",
+    "means": "意思是",
+    "meant": "代表；意味著（過去式）",
+    "message": "訊息",
+    "mom": "媽媽",
+    "money": "錢",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "ms": "女士；老師（Ms. Kuo 郭老師）",
+    "much": "很多",
+    "neat": "整齊的",
+    "needed": "需要",
+    "new": "新的",
+    "next": "接下來的",
+    "night": "晚上",
+    "none": "沒有一個",
+    "note": "紙條；筆記",
+    "nothing": "沒有東西",
+    "notifications": "通知（複數）",
+    "nt": "新台幣（NT$）",
+    "office": "辦公室（office manager 辦公室經理）",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "online": "網路上",
+    "only": "只有",
+    "open": "開（帳戶）",
+    "opened": "開（帳戶）（過去式）",
+    "others": "其他人",
+    "pages": "頁（複數）",
+    "people": "人們",
+    "phone": "手機",
+    "picture": "照片；圖片",
+    "plan": "計畫",
+    "points": "點（exclamation points 驚嘆號）",
+    "polite": "有禮貌的",
+    "posted": "發布（過去式）",
+    "poster": "海報",
+    "principal": "校長",
+    "problem": "問題",
+    "proposal": "企劃書；提案",
+    "public": "公開的",
+    "purpose": "目的；on purpose 故意地",
+    "put": "放",
+    "raise": "提高",
+    "read": "讀",
+    "reading": "閱讀",
+    "reads": "讀",
+    "realized": "發現；意識到",
+    "reason": "原因",
+    "receipt": "收據",
+    "recorded": "記錄（被動）",
+    "revised": "修改（過去式）",
+    "right": "右邊；對的",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "school": "學校",
+    "science": "科學",
+    "sections": "部分（複數）",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "sentences": "句子（複數）",
+    "separate": "獨立的；分開的",
+    "sera": "Sera（虛構團體 LUMINA 的成員）",
+    "shared": "分享（過去式）",
+    "shelves": "書架（shelf 的複數）",
+    "shipping": "運費；運送",
+    "short": "短的",
+    "shorter": "較短的",
+    "shouldn't": "不應該（should not）",
+    "showed": "畫著；顯示（過去式）",
+    "simply": "只是",
+    "smiling": "微笑",
+    "some": "一些",
+    "someone": "某人",
+    "spreadsheet": "試算表",
+    "start": "開始",
+    "started": "開始",
+    "still": "還是；仍然",
+    "stranger": "陌生人",
+    "strict": "嚴格的",
+    "students": "學生們",
+    "sunday": "星期日",
+    "teachers": "老師們",
+    "though": "雖然（even though 即使）",
+    "three": "三",
+    "time": "時間；次",
+    "timeline": "時程",
+    "times": "次",
+    "titles": "書；書名（複數）",
+    "total": "總額",
+    "transparent": "透明的；坦誠的",
+    "treasurer": "財務負責人",
+    "tree": "樹",
+    "trust": "信任",
+    "twenty": "二十",
+    "two": "二",
+    "under": "在…下面",
+    "understand": "懂",
+    "until": "直到",
+    "updated": "更新（過去式）",
+    "version": "版本",
+    "week": "星期",
+    "wen": "Wen（人名，主角）",
+    "wen's": "Wen 的",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "wish": "希望；許願",
+    "within": "在…之內",
+    "woke": "醒來（wake 的過去式）",
+    "worked": "工作（worked as 擔任……的工作）",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"receipt\" mean?",
+     "options": [
+      "收據",
+      "預算",
+      "草稿",
+      "回饋"
+     ],
+     "answer": 0,
+     "explain": "receipt 是「收據」。媽媽規定每一張收據都要貼到網路上。注意 p 不發音。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "draft",
+      "drift",
+      "graft",
+      "drag"
+     ],
+     "answer": 0,
+     "explain": "draft /dræft/ 是「草稿」。Wen 的第一份草稿寫得很糟。",
+     "speak": "draft"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She learned to write short, ____ sentences and to put the most important information first.",
+     "options": [
+      "concise",
+      "suspicious",
+      "exhausted",
+      "rural"
+     ],
+     "answer": 0,
+     "explain": "concise 是「簡潔的」，和 short 意思相近，用來形容句子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the group raise their goal?",
+     "options": [
+      "The wish list had 420 books and also asked for two bookshelves.",
+      "Sera asked them to.",
+      "They already had too much money.",
+      "Ms. Kuo said 300 books were too few."
+     ],
+     "answer": 0,
+     "explain": "第一段說清單上有 420 本書，還需要兩個新書架，所以目標提高了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was wrong with Wen's first draft?",
+     "options": [
+      "It talked about her love for Sera before it explained the plan.",
+      "It was only three sentences long.",
+      "It was written in Korean.",
+      "It had no title."
+     ],
+     "answer": 0,
+     "explain": "第二段說它先寫了她有多愛 Sera，才講到書的事，陌生人看不懂計畫。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who agreed to act as treasurer?",
+     "options": [
+      "Wen's mom",
+      "Ms. Kuo",
+      "Bia",
+      "Principal Lai"
+     ],
+     "answer": 0,
+     "explain": "Wen's mom, who worked as an office manager, agreed to act as treasurer."
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Jiwoo's comment \"This is clear. I would donate.\" show?",
+     "options": [
+      "Wen's proposal had become much better.",
+      "Jiwoo had no money to give.",
+      "Jiwoo did not read the proposal.",
+      "Wen had to start all over again."
+     ],
+     "answer": 0,
+     "explain": "從一開始的長篇批評到只回一句「很清楚，我會捐」，表示企劃書已經改得很好了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Her first draft was a disaster.\" Here, \"disaster\" means...",
+     "options": [
+      "something that went very badly",
+      "a natural event like an earthquake",
+      "a beautiful piece of writing",
+      "a short thank-you note"
+     ],
+     "answer": 0,
+     "explain": "disaster 原本是「災難」，在這裡指那份草稿寫得一團糟。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Wen learns to write a clear proposal and the campaign begins, but then a scam rumor appears.",
+      "Wen gives up on the proposal and asks Brooke to write it.",
+      "The school sends back all the books.",
+      "Wen opens a bank account by herself."
+     ],
+     "answer": 0,
+     "explain": "本課重點：改寫企劃書、訂下透明的帳目規則、活動上線，最後出現詐騙指控。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Rumor",
+   "zhTitle": "謠言",
+   "words": [
+    {
+     "en": "anonymous",
+     "pos": "adj.",
+     "ipa": "/əˈnɑːnəməs/",
+     "zh": "匿名的",
+     "exEn": "An anonymous reader left a kind comment.",
+     "exZh": "一位匿名讀者留下了友善的留言。"
+    },
+    {
+     "en": "rumor",
+     "pos": "n.",
+     "ipa": "/ˈruːmɚ/",
+     "zh": "謠言",
+     "exEn": "Don't believe every rumor you hear online.",
+     "exZh": "不要相信你在網路上聽到的每個謠言。"
+    },
+    {
+     "en": "suspicious",
+     "pos": "adj.",
+     "ipa": "/səˈspɪʃəs/",
+     "zh": "懷疑的；可疑的",
+     "exEn": "The guard felt suspicious of the man's story.",
+     "exZh": "警衛對那個男人的說法起了疑心。"
+    },
+    {
+     "en": "refund",
+     "pos": "n.",
+     "ipa": "/ˈriːfʌnd/",
+     "zh": "退款",
+     "exEn": "I asked the store for a refund.",
+     "exZh": "我向店家要求退款。"
+    },
+    {
+     "en": "accuse",
+     "pos": "v.",
+     "ipa": "/əˈkjuːz/",
+     "zh": "指控；指責",
+     "exEn": "He accused his brother of eating his snacks.",
+     "exZh": "他指責弟弟吃了他的零食。"
+    },
+    {
+     "en": "defensive",
+     "pos": "adj.",
+     "ipa": "/dɪˈfɛnsɪv/",
+     "zh": "防衛心強的；急著辯解的",
+     "exEn": "She gets defensive when people point out her mistakes.",
+     "exZh": "別人指出她的錯時，她就會急著辯解。"
+    },
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ipa": "/ˈɛvədəns/",
+     "zh": "證據",
+     "exEn": "There is no evidence that he cheated on the test.",
+     "exZh": "沒有證據顯示他考試作弊。"
+    },
+    {
+     "en": "verify",
+     "pos": "v.",
+     "ipa": "/ˈvɛrəfaɪ/",
+     "zh": "核實；查證",
+     "exEn": "Always verify a story before you share it.",
+     "exZh": "分享一則消息前，一定要先查證。"
+    },
+    {
+     "en": "statement",
+     "pos": "n.",
+     "ipa": "/ˈsteɪtmənt/",
+     "zh": "聲明",
+     "exEn": "The school made a statement about the new rule.",
+     "exZh": "學校針對新規定發表了聲明。"
+    },
+    {
+     "en": "scam",
+     "pos": "n.",
+     "ipa": "/skæm/",
+     "zh": "詐騙",
+     "exEn": "That message asking for your password is a scam.",
+     "exZh": "那則要你提供密碼的訊息是詐騙。"
+    },
+    {
+     "en": "publish",
+     "pos": "v.",
+     "ipa": "/ˈpʌblɪʃ/",
+     "zh": "公布；發表",
+     "exEn": "The test results will be published online.",
+     "exZh": "考試結果會公布在網路上。"
+    },
+    {
+     "en": "reputation",
+     "pos": "n.",
+     "ipa": "/ˌrɛpjəˈteɪʃən/",
+     "zh": "名聲；信譽",
+     "exEn": "The restaurant has a good reputation.",
+     "exZh": "那家餐廳的名聲很好。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If you sound defensive, people will think you're hiding something.",
+     "zh": "如果你聽起來在急著辯解，大家會以為你在隱瞞什麼。",
+     "breakdown": [
+      [
+       "If you sound defensive",
+       "如果你聽起來很防衛"
+      ],
+      [
+       "you're hiding something",
+       "你在隱瞞某件事"
+      ]
+     ]
+    },
+    {
+     "en": "Instead of arguing, the four of them collected evidence.",
+     "zh": "她們四個人沒有跟人吵，而是開始收集證據。",
+     "breakdown": [
+      [
+       "Instead of arguing",
+       "不去爭吵，而是……"
+      ],
+      [
+       "collected evidence",
+       "收集證據"
+      ]
+     ]
+    },
+    {
+     "en": "Speaking English in front of strangers was the one thing she had always avoided.",
+     "zh": "在陌生人面前說英文，正是她一直以來都在逃避的事。",
+     "breakdown": [
+      [
+       "Speaking English in front of strangers",
+       "在陌生人面前說英文（動名詞當主詞）"
+      ],
+      [
+       "the one thing she had always avoided",
+       "她一直逃避的那件事"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The post had been written by an anonymous account with no profile picture and only a few followers. Still, the rumor spread quickly. It claimed that the organizers were \"random kids\" who would keep the money for themselves, and it pointed out that nobody had ever heard of the school in Taitung. Within hours, the comments under Brooke's poster had changed completely. Some fans asked suspicious questions, while others demanded a refund. One person even accused Wen, by name, of using Sera's birthday to make money.",
+     "zh": "那則貼文是一個匿名帳號寫的，沒有大頭貼，追蹤者也只有幾個。儘管如此，謠言還是很快就傳開了。貼文說主辦人是「隨便哪來的小孩」，會把錢留給自己，還指出從來沒有人聽過台東那所學校。幾個小時內，Brooke 海報底下的留言風向完全變了。有些粉絲提出懷疑的問題，有些人則要求退款。甚至有一個人直接點名 Wen，指控她利用 Sera 的生日來賺錢。"
+    },
+    {
+     "en": "Wen's first reaction was anger. Sitting on her bed, she typed a long reply that began with \"How dare you\" and ended with three angry emojis. Fortunately, she sent it to the group chat first. Bia answered within a minute, even though it was late at night in Brazil. \"Please don't post that,\" she wrote. \"If you sound defensive, people will think you're hiding something. Facts, not feelings.\" Wen deleted the message, feeling both embarrassed and thankful. Bia rarely gave advice, but when she did, it was usually right.",
+     "zh": "Wen 的第一個反應是生氣。她坐在床上，打了一段很長的回覆，開頭是「你怎麼敢」，結尾是三個生氣的表情符號。幸好，她先把它傳到群組裡。雖然巴西那時已經是深夜，Bia 還是在一分鐘內就回覆了。「拜託不要貼那個，」她寫，「如果你聽起來在急著辯解，大家會以為你在隱瞞什麼。講事實，不要講情緒。」Wen 把訊息刪掉，覺得既丟臉又感謝。Bia 很少給建議，但她一給，通常都是對的。"
+    },
+    {
+     "en": "Instead of arguing, the four of them collected evidence. Ms. Kuo asked Principal Lai to write a short letter, which confirmed that the school existed and that it really needed the books. Wen's mom took a screenshot of the bank account, covering the private numbers, so that people could verify the balance themselves. Bia checked the spreadsheet line by line, and Jiwoo translated everything into Korean. Brooke, meanwhile, collected the most common questions from the comments so that they could answer each one clearly. By evening, they had a folder full of documents that any careful reader could check.",
+     "zh": "她們四個人沒有跟人吵，而是開始收集證據。郭老師請賴校長寫了一封簡短的信，證明這所學校確實存在，而且真的需要這些書。Wen 的媽媽把銀行帳戶截圖，遮住私人的號碼，讓大家可以自己查證帳戶餘額。Bia 一行一行地檢查試算表，Jiwoo 則把所有內容翻成韓文。同時，Brooke 從留言中整理出最常見的問題，好讓她們能一個一個清楚回答。到了傍晚，她們已經有一整個資料夾的文件，任何仔細的讀者都可以去核對。"
+    },
+    {
+     "en": "The last step was the statement, and everyone agreed that Wen should write it. This time, she didn't start with her feelings. \"We understand why some of you are worried,\" she wrote. \"Online scams are real, and protecting yourself is smart. That is why we are publishing every receipt, every donation, and a letter from the school's principal. If you still want a refund, we will return your money, no questions asked.\" Reading it aloud to her mom, Wen noticed that her voice sounded calm, even though her hands were cold.",
+     "zh": "最後一步是發聲明，大家都同意應該由 Wen 來寫。這一次，她沒有從自己的感受開始寫。「我們理解為什麼有些人會擔心，」她寫，「網路詐騙是真的存在，保護自己是聰明的做法。所以我們會公布每一張收據、每一筆捐款，以及學校校長寫的一封信。如果你還是想退款，我們會把錢還給你，不會多問。」她把聲明唸給媽媽聽時，發現自己的聲音聽起來很冷靜，雖然她的雙手冰冰冷冷的。"
+    },
+    {
+     "en": "The statement worked better than they had hoped. Several fans who had asked for refunds changed their minds, and a few even donated more. By Monday, the campaign's reputation had mostly recovered. Then, late that night, a private message arrived from the anonymous account. Wen's heart beat faster as she opened it. \"Documents can be faked,\" it said. \"If you're real, show your faces and explain everything live. Then I'll believe you.\" Wen read the message twice. Speaking English in front of strangers was the one thing she had always avoided.",
+     "zh": "這份聲明的效果比她們期待的還好。好幾個原本要求退款的粉絲改變了主意，有幾個人甚至又多捐了一些。到了星期一，活動的信譽大致恢復了。然後，那天深夜，那個匿名帳號傳來一則私訊。Wen 打開時心跳加快。「文件是可以造假的，」訊息寫著，「如果你們是真的，就露臉、開直播把一切解釋清楚。那我就相信你們。」Wen 把訊息讀了兩遍。在陌生人面前說英文，正是她一直以來都在逃避的事。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號；帳戶（bank account 銀行帳戶）",
+    "accused": "指控（過去式）",
+    "advice": "建議",
+    "agreed": "同意",
+    "aloud": "出聲地（read aloud 唸出來）",
+    "always": "總是；永遠",
+    "anger": "怒氣；生氣",
+    "angry": "生氣的",
+    "anonymous": "匿名的",
+    "answer": "答案；回答",
+    "answered": "回答；回覆",
+    "any": "任何",
+    "arguing": "爭論",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "avoided": "避開；逃避（過去完成式）",
+    "balance": "（帳戶）餘額",
+    "bank": "銀行",
+    "beat": "跳（心跳）（過去式）",
+    "bed": "床",
+    "began": "開始（begin 的過去式）",
+    "believe": "相信",
+    "better": "更好的；比較",
+    "bia": "Bia（人名）",
+    "birthday": "生日",
+    "books": "書",
+    "both": "兩個都",
+    "brazil": "巴西",
+    "brooke": "Brooke（人名）",
+    "brooke's": "Brooke 的",
+    "calm": "冷靜的",
+    "campaign's": "活動的",
+    "careful": "小心的",
+    "changed": "改變（過去式）",
+    "chat": "聊天",
+    "check": "核對；檢查",
+    "checked": "檢查",
+    "claimed": "聲稱（過去式）",
+    "clearly": "清楚地",
+    "cold": "冰冷的",
+    "collected": "收集（過去式）",
+    "comments": "留言（複數）",
+    "common": "常見的",
+    "completely": "完全地",
+    "confirmed": "確認；證實（過去式）",
+    "covering": "遮住",
+    "dare": "敢（How dare you 你怎麼敢）",
+    "defensive": "防衛的；急著辯解的",
+    "deleted": "刪除（過去式）",
+    "demanded": "要求（過去式）",
+    "documents": "文件（複數）",
+    "donated": "捐贈",
+    "donation": "捐款",
+    "each": "每一個",
+    "embarrassed": "尷尬的",
+    "emojis": "表情符號（複數）",
+    "ended": "結束",
+    "english": "英文",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "evidence": "證據",
+    "existed": "存在（過去式）",
+    "explain": "解釋",
+    "faces": "臉；表情（複數）",
+    "faked": "偽造（被動：be faked 被造假）",
+    "fans": "粉絲",
+    "faster": "更快",
+    "feeling": "感覺",
+    "feelings": "感受",
+    "few": "一些；少數",
+    "first": "第一",
+    "folder": "資料夾",
+    "followers": "追蹤者",
+    "four": "四",
+    "front": "前面",
+    "full": "滿的",
+    "gave": "給（過去式）",
+    "group": "團體；一群",
+    "hands": "手（複數）",
+    "heard": "聽說（hear 的過去式）",
+    "heart": "心",
+    "hiding": "隱瞞；藏",
+    "hoped": "希望（過去式）",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "jiwoo": "Jiwoo（人名）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "keep": "留著（keep the money 把錢留著）",
+    "kids": "小孩（複數）",
+    "korea": "韓國",
+    "korean": "韓文；韓國的",
+    "kuo": "郭（姓氏；Ms. Kuo 郭老師）",
+    "lai": "賴（姓氏；Principal Lai 賴校長）",
+    "last": "最後的",
+    "late": "晚的",
+    "letter": "信",
+    "line": "一行（line by line 一行一行地）",
+    "live": "直播；現場（explain everything live 開直播解釋）",
+    "long": "長的；很久",
+    "make": "做；製作",
+    "meanwhile": "同時；另一方面",
+    "message": "訊息",
+    "minds": "想法（change one's mind 改變主意）",
+    "minute": "分鐘",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "money": "錢",
+    "more": "更多",
+    "most": "大部分",
+    "mostly": "大部分",
+    "ms": "女士；老師（Ms. Kuo 郭老師）",
+    "name": "名字",
+    "needed": "需要",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "noticed": "注意到",
+    "numbers": "數字",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opened": "打開了",
+    "organizers": "主辦單位（複數）",
+    "others": "其他人",
+    "people": "人們",
+    "person": "人",
+    "picture": "照片；圖片",
+    "please": "請；拜託",
+    "pointed": "指出（point out 指出）",
+    "post": "貼文；發文",
+    "poster": "海報",
+    "principal": "校長",
+    "private": "私人的",
+    "profile": "個人檔案",
+    "protecting": "保護",
+    "publishing": "公布",
+    "questions": "問題（複數）",
+    "quickly": "很快地",
+    "random": "隨便的；不知道從哪來的",
+    "rarely": "很少",
+    "reaction": "反應",
+    "read": "讀",
+    "reader": "讀者",
+    "reading": "閱讀",
+    "real": "真的",
+    "really": "真的",
+    "receipt": "收據",
+    "recovered": "恢復（過去完成式）",
+    "refund": "退款",
+    "refunds": "退款（複數）",
+    "reply": "回覆",
+    "reputation": "聲譽",
+    "return": "歸還",
+    "right": "右邊；對的",
+    "rumor": "謠言",
+    "said": "說（say 的過去式）",
+    "scams": "詐騙（複數）",
+    "school": "學校",
+    "school's": "學校的",
+    "screenshot": "截圖",
+    "sent": "傳送（send 的過去式）",
+    "sera": "Sera（虛構團體 LUMINA 的成員）",
+    "sera's": "Sera 的",
+    "several": "幾個",
+    "short": "短的",
+    "should": "應該",
+    "show": "露出（show your faces 露臉）",
+    "sitting": "坐",
+    "smart": "聰明的",
+    "some": "一些",
+    "something": "某個東西",
+    "sound": "聽起來（sound defensive 聽起來很防衛）",
+    "sounded": "聽起來",
+    "speaking": "說（英文）",
+    "spread": "傳開（過去式）",
+    "spreadsheet": "試算表",
+    "start": "開始",
+    "statement": "聲明",
+    "step": "步驟",
+    "still": "還是；仍然",
+    "strangers": "陌生人",
+    "suspicious": "可疑的；起疑的",
+    "taitung": "台東",
+    "thankful": "感謝的",
+    "themselves": "他們自己",
+    "thing": "事情；東西",
+    "think": "想；思考",
+    "though": "雖然（even though 即使）",
+    "three": "三",
+    "time": "時間；次",
+    "took": "拍（took a screenshot 截圖）",
+    "translated": "翻譯（過去式）",
+    "twice": "兩次",
+    "typed": "打字（過去式）",
+    "under": "在…下面",
+    "understand": "懂",
+    "using": "使用",
+    "usually": "通常",
+    "verify": "查證；核實",
+    "voice": "聲音",
+    "want": "想要",
+    "wen": "Wen（人名，主角）",
+    "wen's": "Wen 的",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "within": "在…之內",
+    "worked": "奏效；有效（過去式）",
+    "worried": "擔心的",
+    "write": "寫",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"anonymous\" mean?",
+     "options": [
+      "匿名的",
+      "有名的",
+      "生氣的",
+      "透明的"
+     ],
+     "answer": 0,
+     "explain": "anonymous 是「匿名的」，也就是不知道是誰。那個帳號沒有大頭貼、也只有幾個追蹤者。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rumor",
+      "humor",
+      "rumble",
+      "ruler"
+     ],
+     "answer": 0,
+     "explain": "rumor /ˈruːmɚ/ 是「謠言」。humor 是幽默，rumble 是隆隆聲，ruler 是尺。",
+     "speak": "rumor"
+    },
+    {
+     "type": "cloze",
+     "prompt": "If you sound ____, people will think you're hiding something.",
+     "options": [
+      "defensive",
+      "anonymous",
+      "transparent",
+      "efficient"
+     ],
+     "answer": 0,
+     "explain": "defensive 是「急著辯解的、防衛心強的」。Bia 提醒 Wen 不要用生氣的語氣回覆。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the anonymous post claim?",
+     "options": [
+      "The organizers would keep the money for themselves.",
+      "The school already had too many books.",
+      "Sera was against the project.",
+      "Brooke's poster was copied."
+     ],
+     "answer": 0,
+     "explain": "第一段：It claimed that the organizers were \"random kids\" who would keep the money for themselves."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which of these was NOT part of the evidence they collected?",
+     "options": [
+      "A video message from Sera",
+      "A letter from the school's principal",
+      "A screenshot of the bank account",
+      "A spreadsheet checked line by line"
+     ],
+     "answer": 0,
+     "explain": "證據包括校長的信、銀行帳戶截圖、檢查過的試算表，沒有 Sera 的影片。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Bia tell Wen not to post her first reply?",
+     "options": [
+      "An angry reply could make people trust them even less.",
+      "Bia wanted to write it herself.",
+      "The reply was in the wrong language.",
+      "Bia thought the rumor was true."
+     ],
+     "answer": 0,
+     "explain": "Bia 說聽起來太防衛，大家會以為她們在隱瞞什麼，所以生氣的回覆反而會讓人更不信任。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"By Monday, the campaign's reputation had mostly recovered.\" Here, \"recovered\" means...",
+     "options": [
+      "returned to a good condition",
+      "been lost forever",
+      "been kept secret",
+      "become more expensive"
+     ],
+     "answer": 0,
+     "explain": "前一句說很多人改變主意、還多捐錢，所以 recovered 是「恢復」到原本好的狀態。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the anonymous account ask for at the end?",
+     "options": [
+      "A live video in which they explain everything",
+      "A full refund",
+      "A letter written in Korean",
+      "A free copy of every book"
+     ],
+     "answer": 0,
+     "explain": "If you're real, show your faces and explain everything live. 對方要求她們開直播說明。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "When a scam rumor spreads, the team answers calmly with evidence and an honest statement.",
+      "Wen finds out who wrote the rumor and reports the account.",
+      "The campaign is canceled because of the rumor.",
+      "Bia and Wen stop being friends."
+     ],
+     "answer": 0,
+     "explain": "本課重點：面對詐騙謠言，她們不吵架，而是收集證據、冷靜發聲明。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Live",
+   "zhTitle": "直播",
+   "words": [
+    {
+     "en": "livestream",
+     "pos": "n.",
+     "ipa": "/ˈlaɪvstriːm/",
+     "zh": "直播",
+     "exEn": "Thousands of fans watched the livestream.",
+     "exZh": "好幾千名粉絲看了那場直播。"
+    },
+    {
+     "en": "script",
+     "pos": "n.",
+     "ipa": "/skrɪpt/",
+     "zh": "講稿；腳本",
+     "exEn": "The actors read the script together.",
+     "exZh": "演員們一起讀劇本。"
+    },
+    {
+     "en": "rehearse",
+     "pos": "v.",
+     "ipa": "/rɪˈhɝːs/",
+     "zh": "排練；預演",
+     "exEn": "We rehearsed the play every afternoon.",
+     "exZh": "我們每天下午排練那齣戲。"
+    },
+    {
+     "en": "pronounce",
+     "pos": "v.",
+     "ipa": "/prəˈnaʊns/",
+     "zh": "發音",
+     "exEn": "How do you pronounce this word?",
+     "exZh": "這個字要怎麼發音？"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɔːdiəns/",
+     "zh": "觀眾；聽眾",
+     "exEn": "The audience clapped loudly at the end.",
+     "exZh": "最後觀眾大聲鼓掌。"
+    },
+    {
+     "en": "technical",
+     "pos": "adj.",
+     "ipa": "/ˈtɛknɪkəl/",
+     "zh": "技術上的",
+     "exEn": "The game was delayed because of a technical problem.",
+     "exZh": "比賽因為技術問題延後了。"
+    },
+    {
+     "en": "connection",
+     "pos": "n.",
+     "ipa": "/kəˈnɛkʃən/",
+     "zh": "連線；連接",
+     "exEn": "The internet connection here is very slow.",
+     "exZh": "這裡的網路連線很慢。"
+    },
+    {
+     "en": "panic",
+     "pos": "n.",
+     "ipa": "/ˈpænɪk/",
+     "zh": "恐慌；驚慌",
+     "exEn": "She felt a moment of panic when she lost her phone.",
+     "exZh": "她弄丟手機時，一時之間很驚慌。"
+    },
+    {
+     "en": "improvise",
+     "pos": "v.",
+     "ipa": "/ˈɪmprəvaɪz/",
+     "zh": "即興發揮",
+     "exEn": "When the music stopped, the dancers had to improvise.",
+     "exZh": "音樂停下來時，舞者只好即興發揮。"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "He admitted that he had made a mistake.",
+     "exZh": "他承認自己犯了錯。"
+    },
+    {
+     "en": "gradually",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/",
+     "zh": "逐漸地",
+     "exEn": "The weather gradually got warmer.",
+     "exZh": "天氣漸漸變暖了。"
+    },
+    {
+     "en": "sincere",
+     "pos": "adj.",
+     "ipa": "/sɪnˈsɪr/",
+     "zh": "真誠的",
+     "exEn": "Her apology was short but sincere.",
+     "exZh": "她的道歉很短，但很真誠。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Looking down at her script, she realized that it had been written for a conversation that was no longer happening.",
+     "zh": "她低頭看講稿，發現這份稿是為了一段已經不會發生的對話寫的。",
+     "breakdown": [
+      [
+       "Looking down at her script",
+       "低頭看著她的講稿（分詞構句）"
+      ],
+      [
+       "it had been written for...",
+       "它是為了……而寫的（過去完成被動）"
+      ],
+      [
+       "a conversation that was no longer happening",
+       "一段已經不再進行的對話（關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "There was no choice but to improvise.",
+     "zh": "她別無選擇，只能即興發揮。",
+     "breakdown": [
+      [
+       "no choice but to + V",
+       "除了……之外別無選擇"
+      ],
+      [
+       "improvise",
+       "即興發揮"
+      ]
+     ]
+    },
+    {
+     "en": "Gradually, she stopped thinking about her grammar and started thinking about the students in Taitung who were waiting for their books.",
+     "zh": "漸漸地，她不再想著文法，而是開始想著台東那些正在等書的學生。",
+     "breakdown": [
+      [
+       "stopped thinking about...",
+       "不再想……（stop + V-ing）"
+      ],
+      [
+       "started thinking about...",
+       "開始想……"
+      ],
+      [
+       "who were waiting for their books",
+       "正在等他們的書的（關係子句）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "After a long discussion, the group agreed to hold a livestream on Saturday morning, Taipei time, which would be Friday night for Brooke and Bia. Brooke would host it, since she was the most comfortable on camera, and each of the others would speak for a few minutes. Wen's part was the most important: explaining where the money was going. She wrote a script, practiced it in front of the mirror, and rehearsed it twice with Jiwoo over video call. Some words, like \"transparency,\" were hard to pronounce, so she wrote little marks above them to remind herself where the stress went.",
+     "zh": "討論了很久之後，大家同意在台北時間星期六早上開直播，對 Brooke 和 Bia 來說就是星期五晚上。Brooke 負責主持，因為她面對鏡頭最自在，其他人每個人各講幾分鐘。Wen 的部分最重要：說明錢會用在哪裡。她寫了一份講稿，對著鏡子練習，還跟 Jiwoo 用視訊彩排了兩次。有些字像 transparency（透明）很難發音，所以她在字的上面做了小記號，提醒自己重音在哪裡。"
+    },
+    {
+     "en": "On Saturday morning, Wen sat at her desk with her script, a glass of water, and her mom, who was quietly sitting outside the camera's view for support. When the stream began, more than two thousand people were watching, including, as Jiwoo pointed out, the anonymous account. Brooke opened the show with her usual energy, and the audience filled the chat with hearts. Wen's part was supposed to come right after the introduction. Everything was going smoothly. Then, just as Brooke was introducing Wen, her image froze in the middle of a word.",
+     "zh": "星期六早上，Wen 坐在書桌前，身邊有講稿、一杯水，還有媽媽。媽媽安靜地坐在鏡頭拍不到的地方給她打氣。直播一開始，就有兩千多人在看，Jiwoo 還指出，那個匿名帳號也在裡面。Brooke 用她一貫的活力開場，觀眾在聊天室裡灑滿愛心。Wen 的部分應該緊接在介紹之後。一切都很順利。然後，就在 Brooke 介紹 Wen 的時候，她的畫面在講到一半的地方定格了。"
+    },
+    {
+     "en": "\"Technical problems,\" Jiwoo typed in their private chat. \"Brooke's connection is gone.\" For a few seconds, which felt like a few minutes, nobody on screen said anything. Wen felt panic rising in her chest. Her hands, which had been steady a moment earlier, were suddenly wet. She was now, without planning it, the host of a livestream with two thousand people watching. Looking down at her script, she realized that it had been written for a conversation that was no longer happening. There was no choice but to improvise.",
+     "zh": "「技術問題，」Jiwoo 在她們的私人群組打字，「Brooke 斷線了。」有好幾秒鐘（感覺卻像好幾分鐘），畫面上沒有人說話。Wen 感覺恐慌從胸口湧上來。她的手剛剛還很穩，現在突然全是汗。她現在莫名其妙成了一場有兩千人在看的直播的主持人。她低頭看講稿，發現這份稿是為了一段已經不會發生的對話寫的。她別無選擇，只能即興發揮。"
+    },
+    {
+     "en": "\"Hi, everyone. I'm Wen,\" she said, putting the script aside. \"I'm sixteen, and I'm from Taiwan. My English isn't perfect, so please be patient with me.\" Then she simply told them the truth. She shared the spreadsheet on her screen and explained each column. She held up the principal's letter and translated it line by line. She even admitted that her first draft of the proposal had been terrible. Gradually, she stopped thinking about her grammar and started thinking about the students in Taitung who were waiting for their books.",
+     "zh": "「大家好，我是 Wen，」她說，一邊把講稿放到一旁。「我十六歲，來自台灣。我的英文不完美，所以請對我有耐心一點。」接著她就把實話說出來。她把試算表分享到螢幕上，一欄一欄地解釋。她舉起校長的信，一行一行地翻譯。她甚至承認，自己企劃書的第一份草稿寫得很糟。漸漸地，她不再想著文法，而是開始想著台東那些正在等書的學生。"
+    },
+    {
+     "en": "By the time Brooke's connection came back, the chat had changed. \"She's so sincere,\" someone wrote. \"This is the most honest fan project I've ever seen,\" wrote another. When the stream ended, the total had jumped by almost NT$20,000, and a short message from the anonymous account appeared: \"I was wrong. I'm sorry.\" Wen lay on her bed, laughing and shaking at the same time. An hour later, however, Bia sent a message that made her sit up again. \"Wen,\" it said, \"the numbers in the spreadsheet don't match the bank account.\"",
+     "zh": "等到 Brooke 重新連上線時，聊天室的氣氛已經不一樣了。「她好真誠。」有人寫。「這是我看過最誠實的粉絲企劃。」另一個人寫。直播結束時，總金額一下子多了將近新台幣兩萬元，那個匿名帳號也傳來一則簡短的訊息：「是我錯了，對不起。」Wen 躺在床上，又笑又發抖。然而，一個小時後，Bia 傳來的一則訊息讓她又坐了起來。「Wen，」訊息寫著，「試算表上的數字和銀行帳戶對不起來。」"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "account": "帳號；帳戶（bank account 銀行帳戶）",
+    "admitted": "承認",
+    "after": "在…之後",
+    "again": "再一次",
+    "agreed": "同意",
+    "almost": "幾乎",
+    "anonymous": "匿名的",
+    "another": "另一個",
+    "anything": "任何事物",
+    "appeared": "出現（過去式）",
+    "aside": "到一旁（put... aside 把……放到一邊）",
+    "audience": "觀眾",
+    "back": "回來（came back 恢復連線）",
+    "bank": "銀行",
+    "bed": "床",
+    "began": "開始（begin 的過去式）",
+    "bia": "Bia（人名）",
+    "books": "書",
+    "brooke": "Brooke（人名）",
+    "brooke's": "Brooke 的",
+    "call": "通話（video call 視訊通話）",
+    "came": "來（過去式）",
+    "camera": "鏡頭；相機",
+    "changed": "改變（過去式）",
+    "chat": "聊天室；群組",
+    "chest": "胸口",
+    "choice": "選擇",
+    "column": "（表格的）欄",
+    "come": "來",
+    "comfortable": "舒適的",
+    "connection": "連線",
+    "conversation": "對話",
+    "desk": "書桌",
+    "discussion": "討論",
+    "down": "向下",
+    "draft": "草稿；起草",
+    "each": "每一個",
+    "earlier": "較早的",
+    "ended": "結束",
+    "energy": "能量；活力",
+    "english": "英文",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "explained": "解釋",
+    "explaining": "解釋",
+    "fan": "粉絲（fan project 粉絲企劃）",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "filled": "充滿；擠滿",
+    "first": "第一",
+    "friday": "星期五",
+    "front": "前面",
+    "froze": "僵住（freeze 的過去式）",
+    "glass": "玻璃杯",
+    "going": "去；進行",
+    "gone": "不見了；斷了",
+    "gradually": "逐漸地",
+    "grammar": "文法",
+    "group": "團體；一群",
+    "hands": "手（複數）",
+    "happening": "發生",
+    "hard": "困難的；用力地",
+    "hearts": "愛心（複數）",
+    "held": "舉起（hold up 舉起）",
+    "herself": "她自己",
+    "hi": "嗨",
+    "hold": "拿；握",
+    "honest": "誠實的",
+    "host": "主持人；主持",
+    "hour": "小時",
+    "however": "然而；不過",
+    "image": "影像",
+    "important": "重要的",
+    "improvise": "即興發揮",
+    "including": "包括",
+    "introducing": "介紹",
+    "introduction": "引言；介紹",
+    "jiwoo": "Jiwoo（人名）",
+    "jumped": "暴增；跳升（過去式）",
+    "later": "之後",
+    "laughing": "在笑",
+    "lay": "躺（lie 的過去式）",
+    "letter": "信",
+    "like": "喜歡；像",
+    "line": "一行（line by line 一行一行地）",
+    "little": "一點；小的",
+    "livestream": "直播",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "looking": "看",
+    "made": "做（過去式）",
+    "marks": "記號（複數）",
+    "match": "相符；對得上",
+    "message": "訊息",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "mirror": "鏡子",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "money": "錢",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "now": "現在",
+    "nt": "新台幣（NT$）",
+    "numbers": "數字",
+    "opened": "打開了",
+    "others": "其他人",
+    "outside": "在…外面",
+    "panic": "驚慌；恐慌",
+    "part": "負責的部分",
+    "patient": "有耐心的",
+    "people": "人們",
+    "perfect": "完美的",
+    "planning": "事先計畫",
+    "please": "請；拜託",
+    "pointed": "指出（point out 指出）",
+    "practiced": "練習了",
+    "principal": "校長",
+    "private": "私人的",
+    "problems": "題目；問題（複數）",
+    "project": "企劃",
+    "pronounce": "發音",
+    "proposal": "企劃書；提案",
+    "putting": "放",
+    "quietly": "小聲地",
+    "realized": "發現；意識到",
+    "rehearsed": "排練",
+    "remind": "提醒",
+    "right": "就在；緊接著（right after 緊接在……之後）",
+    "rising": "上升；湧上來",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "saturday": "星期六",
+    "screen": "螢幕；銀幕",
+    "script": "講稿；腳本",
+    "seconds": "秒",
+    "seen": "看過（see 的過去分詞）",
+    "sent": "傳送（send 的過去式）",
+    "shaking": "發抖",
+    "shared": "分享（過去式）",
+    "short": "短的",
+    "show": "節目；直播",
+    "simply": "只是",
+    "since": "因為；既然",
+    "sincere": "真誠的",
+    "sit": "坐",
+    "sitting": "坐",
+    "sixteen": "十六",
+    "smoothly": "順利地",
+    "some": "一些",
+    "someone": "某人",
+    "sorry": "抱歉",
+    "speak": "說話",
+    "spreadsheet": "試算表",
+    "started": "開始",
+    "steady": "穩定的",
+    "stopped": "停止了",
+    "stream": "直播（livestream 的簡稱）",
+    "stress": "重音",
+    "students": "學生們",
+    "suddenly": "突然",
+    "support": "支持；打氣",
+    "supposed": "應該（be supposed to）",
+    "taipei": "台北",
+    "taitung": "台東",
+    "taiwan": "台灣",
+    "technical": "技術的",
+    "terrible": "很糟的",
+    "thinking": "想；思考",
+    "thousand": "一千",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "total": "總額",
+    "translated": "翻譯（過去式）",
+    "transparency": "透明；公開透明",
+    "truth": "真相；事實",
+    "twice": "兩次",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "usual": "平常的",
+    "video": "影片",
+    "view": "視線範圍（outside the camera's view 鏡頭拍不到的地方）",
+    "waiting": "等待",
+    "watching": "看",
+    "water": "水",
+    "wen": "Wen（人名，主角）",
+    "wen's": "Wen 的",
+    "went": "去（go 的過去式）",
+    "wet": "濕的",
+    "without": "沒有；不帶",
+    "word": "字",
+    "words": "話；字",
+    "written": "寫（過去分詞）",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"improvise\" mean?",
+     "options": [
+      "即興發揮",
+      "排練",
+      "發音",
+      "承認"
+     ],
+     "answer": 0,
+     "explain": "improvise 是「即興發揮」，沒有事先準備就上場。Wen 的講稿用不上了，只好即興說話。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "script",
+      "strict",
+      "scrape",
+      "strip"
+     ],
+     "answer": 0,
+     "explain": "script /skrɪpt/ 是「講稿、腳本」。strict 是嚴格的，scrape 是刮，strip 是條、帶。",
+     "speak": "script"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She wrote a script, practiced it in front of the mirror, and ____ it twice with Jiwoo over video call.",
+     "options": [
+      "rehearsed",
+      "pronounced",
+      "admitted",
+      "interrupted"
+     ],
+     "answer": 0,
+     "explain": "rehearse 是「排練」。她和 Jiwoo 用視訊排練了兩次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Wen suddenly become the host of the livestream?",
+     "options": [
+      "Brooke's internet connection was lost.",
+      "Brooke felt sick and left.",
+      "The audience voted for Wen.",
+      "Jiwoo asked to switch roles."
+     ],
+     "answer": 0,
+     "explain": "Jiwoo 說 Brooke's connection is gone，Brooke 斷線了，Wen 只好接手。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Wen do with the principal's letter?",
+     "options": [
+      "She held it up and translated it line by line.",
+      "She read it aloud in Korean.",
+      "She kept it hidden.",
+      "She emailed it to the anonymous account."
+     ],
+     "answer": 0,
+     "explain": "She held up the principal's letter and translated it line by line."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the chat become so positive?",
+     "options": [
+      "Wen spoke honestly and openly, even with imperfect English.",
+      "Wen's English was perfect.",
+      "Sera joined the livestream.",
+      "Brooke gave away free gifts."
+     ],
+     "answer": 0,
+     "explain": "大家說 She's so sincere、最誠實的粉絲企劃，表示是 Wen 的真誠打動了觀眾。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"...she wrote little marks above them to remind herself where the stress went.\" Here, \"stress\" means...",
+     "options": [
+      "the part of a word that is said more strongly",
+      "a feeling of worry",
+      "a kind of punctuation mark",
+      "the last letter of a word"
+     ],
+     "answer": 0,
+     "explain": "前面說這些字很難發音，所以 stress 在這裡是「重音」，不是「壓力」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What problem appears at the end of the lesson?",
+     "options": [
+      "The spreadsheet numbers don't match the bank account.",
+      "The livestream video was deleted.",
+      "Brooke never came back online.",
+      "The anonymous account posted another rumor."
+     ],
+     "answer": 0,
+     "explain": "Bia 說：the numbers in the spreadsheet don't match the bank account."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "During a livestream, Wen has to speak without her script, and her honesty wins people's trust.",
+      "Brooke gives a perfect speech while Wen watches.",
+      "Wen refuses to join the livestream.",
+      "The team decides to stop the campaign."
+     ],
+     "answer": 0,
+     "explain": "本課重點：直播時 Brooke 斷線，Wen 放下講稿真誠說話，贏得大家的信任。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Sera's Shelves",
+   "zhTitle": "Sera 的書架",
+   "words": [
+    {
+     "en": "error",
+     "pos": "n.",
+     "ipa": "/ˈɛrɚ/",
+     "zh": "錯誤",
+     "exEn": "There is an error in the second line of your code.",
+     "exZh": "你程式的第二行有一個錯誤。"
+    },
+    {
+     "en": "correction",
+     "pos": "n.",
+     "ipa": "/kəˈrɛkʃən/",
+     "zh": "更正；修正",
+     "exEn": "The newspaper printed a correction the next day.",
+     "exZh": "報紙隔天刊出了更正。"
+    },
+    {
+     "en": "duplicate",
+     "pos": "n.",
+     "ipa": "/ˈduːplɪkət/",
+     "zh": "重複的項目；副本",
+     "exEn": "Delete the duplicate so the list is correct.",
+     "exZh": "把重複的那一筆刪掉，名單才會正確。"
+    },
+    {
+     "en": "honesty",
+     "pos": "n.",
+     "ipa": "/ˈɑːnəsti/",
+     "zh": "誠實",
+     "exEn": "Honesty is important in any friendship.",
+     "exZh": "在任何友誼裡，誠實都很重要。"
+    },
+    {
+     "en": "exceed",
+     "pos": "v.",
+     "ipa": "/ɪkˈsiːd/",
+     "zh": "超過",
+     "exEn": "The cost of the trip exceeded our budget.",
+     "exZh": "這趟旅行的花費超過了我們的預算。"
+    },
+    {
+     "en": "shelf",
+     "pos": "n.",
+     "ipa": "/ʃɛlf/",
+     "zh": "架子；書架（複數 shelves）",
+     "exEn": "Please put the book back on the shelf.",
+     "exZh": "請把書放回架子上。",
+     "forms": "shelves"
+    },
+    {
+     "en": "deliver",
+     "pos": "v.",
+     "ipa": "/dɪˈlɪvɚ/",
+     "zh": "運送；遞送",
+     "exEn": "The package was delivered this morning.",
+     "exZh": "包裹今天早上送到了。"
+    },
+    {
+     "en": "reflect",
+     "pos": "v.",
+     "ipa": "/rɪˈflɛkt/",
+     "zh": "回想；反思",
+     "exEn": "Take a moment to reflect on what you learned today.",
+     "exZh": "花點時間回想你今天學到了什麼。"
+    },
+    {
+     "en": "confidence",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnfədəns/",
+     "zh": "自信；信心",
+     "exEn": "Practice gives you confidence.",
+     "exZh": "練習能給你自信。"
+    },
+    {
+     "en": "progress",
+     "pos": "n.",
+     "ipa": "/ˈprɑːɡrɛs/",
+     "zh": "進步；進展",
+     "exEn": "You've made great progress this year.",
+     "exZh": "你今年進步很多。"
+    },
+    {
+     "en": "leadership",
+     "pos": "n.",
+     "ipa": "/ˈliːdɚʃɪp/",
+     "zh": "領導；領導力",
+     "exEn": "The team captain showed strong leadership.",
+     "exZh": "隊長展現了很強的領導力。"
+    },
+    {
+     "en": "grateful",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtfəl/",
+     "zh": "感激的",
+     "exEn": "I'm grateful for all your help.",
+     "exZh": "我很感謝你所有的幫忙。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If we hide it, we become exactly what that rumor said we were.",
+     "zh": "如果我們把它藏起來，我們就真的變成那個謠言說的那種人了。",
+     "breakdown": [
+      [
+       "If we hide it",
+       "如果我們把它藏起來"
+      ],
+      [
+       "exactly what that rumor said we were",
+       "正是那個謠言說我們是的樣子（what 引導名詞子句）"
+      ]
+     ]
+    },
+    {
+     "en": "The students, most of whom had never heard of LUMINA, cared much more about the books than about K-pop.",
+     "zh": "那些學生大多沒聽過 LUMINA，比起 K-pop，他們更在乎的是書。",
+     "breakdown": [
+      [
+       "most of whom had never heard of LUMINA",
+       "其中大多數人沒聽過 LUMINA（most of whom 補充說明）"
+      ],
+      [
+       "cared much more about A than about B",
+       "在乎 A 遠多過在乎 B"
+      ]
+     ]
+    },
+    {
+     "en": "Honesty is the best birthday gift.",
+     "zh": "誠實是最好的生日禮物。",
+     "breakdown": [
+      [
+       "Honesty",
+       "誠實"
+      ],
+      [
+       "the best birthday gift",
+       "最好的生日禮物"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For one terrible hour, Wen imagined the worst. Then Bia found the problem. A donation of NT$1,000 from a fan in Kaohsiung had been entered twice, once by Bia and once by Wen's mom, who had been helping during the livestream. It was a simple error, but it meant that the spreadsheet showed more money than the account actually had. \"We have to post a correction right now,\" Wen said, surprising herself. \"If we hide it, we become exactly what that rumor said we were.\"",
+     "zh": "有整整一個小時，Wen 一直往最壞的方向想。後來 Bia 找到了問題：一位高雄粉絲捐的一千元被輸入了兩次，一次是 Bia 輸入的，一次是直播時在幫忙的 Wen 媽媽輸入的。這只是個簡單的錯誤，但代表試算表上顯示的錢比帳戶裡實際的還多。「我們現在就要發更正，」Wen 說，連她自己都嚇了一跳。「如果我們把它藏起來，我們就真的變成那個謠言說的那種人了。」"
+    },
+    {
+     "en": "So that night, she wrote a short announcement explaining that one donation had been recorded as a duplicate, that the mistake had been fixed, and that the new total was NT$1,000 lower. She expected angry comments. To her surprise, the replies were kind. \"Thank you for telling us,\" one fan wrote. \"This is why we trust you.\" Jiwoo sent her a screenshot from a Korean fan site, where someone had translated the announcement and added a comment of their own: \"Honesty is the best birthday gift.\"",
+     "zh": "於是那天晚上，她寫了一則簡短的公告，說明有一筆捐款被重複記錄、錯誤已經修正，新的總額少了一千元。她以為會收到很多生氣的留言。沒想到，大家的回覆都很友善。「謝謝你們告訴我們，」一位粉絲寫，「這就是我們信任你們的原因。」Jiwoo 傳給她一張韓國粉絲網站的截圖，有人在上面翻譯了這則公告，還加上自己的留言：「誠實是最好的生日禮物。」"
+    },
+    {
+     "en": "Two weeks later, the campaign closed. The final total exceeded their goal by almost a third, which meant they could buy all four hundred and twenty books, both shelves, and a soft reading carpet for the youngest students. On a cool morning in March, Wen, her mom, and Ms. Kuo took a train down the east coast to Taitung, where Principal Lai met them at the station. The boxes of books, which had been delivered a few days earlier, were waiting in the school library, and inside each book was a small sticker: \"From Sparks around the world, for Sera.\"",
+     "zh": "兩週後，活動結束了。最後的總額比目標多了將近三分之一，這表示她們可以買下全部四百二十本書、兩個書架，還能再買一塊軟軟的閱讀地墊給最小的學生。三月一個涼爽的早上，Wen、媽媽和郭老師搭火車沿著東海岸南下到台東，賴校長在車站接她們。幾天前就送達的一箱箱書，已經在學校圖書館等著，每一本書裡都貼了一張小貼紙：「來自世界各地的 Sparks，獻給 Sera。」"
+    },
+    {
+     "en": "The students, most of whom had never heard of LUMINA, cared much more about the books than about K-pop. A boy in second grade hugged a book about dinosaurs and refused to put it down. Watching them, Wen started a video call so that Brooke, Jiwoo, and Bia could see the new shelves. It was evening in Portland and almost midnight in Curitiba, but all three of them joined, waving and crying a little. \"We did this,\" Brooke said. \"Four strangers who just like the same songs.\"",
+     "zh": "那些學生大多沒聽過 LUMINA，比起 K-pop，他們更在乎的是書。一個二年級的男生抱著一本恐龍書，怎麼樣都不肯放下。Wen 看著他們，打了一通視訊電話，讓 Brooke、Jiwoo 和 Bia 也能看到新書架。那時波特蘭是傍晚，庫里奇巴已經快半夜了，但三個人都上線了，一邊揮手一邊有點想哭。「這是我們做到的，」Brooke 說，「四個只是喜歡同樣歌曲的陌生人。」"
+    },
+    {
+     "en": "That evening, on the train back to Taipei, Wen reflected on everything that had happened since January. She had written a proposal, a public statement, and an honest correction, all in English. She had led meetings across four time zones with growing confidence and spoken to two thousand strangers without a script. Her English teacher had noticed her progress too, writing \"Clear and powerful!\" on her last essay. More importantly, Wen had learned something about leadership: it wasn't about having every answer, but about telling the truth, being grateful for help, and not disappearing when things got hard. Sera's birthday was in three days, and for once, Wen thought, the fans had given her a gift that would last.",
+     "zh": "那天傍晚，在回台北的火車上，Wen 回想從一月以來發生的每一件事。她用英文寫了一份企劃書、一份公開聲明，還有一則誠實的更正。她越來越有自信地主持了橫跨四個時區的會議，也在沒有講稿的情況下對兩千個陌生人說話。她的英文老師也注意到她的進步，在她最近一篇作文上寫著：「清楚又有力！」更重要的是，Wen 學到了一些關於領導的事：領導不是擁有所有答案，而是說實話、感謝別人的幫忙，並且在事情變難的時候不消失。再過三天就是 Sera 的生日了。Wen 想，這一次，粉絲們送給她的是一份能長久留下來的禮物。"
+    }
+   ],
+   "gloss": {
+    "account": "帳戶",
+    "across": "橫越；穿過",
+    "actually": "其實；真的",
+    "added": "補充；加上",
+    "all": "全部",
+    "almost": "幾乎",
+    "angry": "生氣的",
+    "announcement": "公告",
+    "answer": "答案；回答",
+    "around": "周圍（around the world 全世界）",
+    "back": "回去（back to Taipei 回台北）",
+    "become": "變成",
+    "best": "最好的",
+    "bia": "Bia（人名）",
+    "birthday": "生日",
+    "book": "書",
+    "books": "書",
+    "both": "兩個都",
+    "boxes": "箱子",
+    "boy": "男孩",
+    "brooke": "Brooke（人名）",
+    "buy": "買",
+    "call": "通話（video call 視訊通話）",
+    "campaign": "（有目的的）活動",
+    "cared": "在乎",
+    "carpet": "地毯；地墊",
+    "clear": "清楚的",
+    "closed": "結束（過去式）",
+    "coast": "海岸",
+    "comment": "評論；評語",
+    "comments": "留言（複數）",
+    "confidence": "自信",
+    "cool": "涼爽的",
+    "correction": "更正",
+    "crying": "哭",
+    "curitiba": "庫里奇巴（巴西城市）",
+    "days": "天（複數）",
+    "delivered": "送達（過去分詞）",
+    "dinosaurs": "恐龍（複數）",
+    "disappearing": "消失",
+    "donation": "捐款",
+    "down": "沿著……南下（down the east coast 沿東海岸南下）",
+    "duplicate": "重複的項目",
+    "during": "在…期間",
+    "each": "每一個",
+    "earlier": "較早的",
+    "east": "東邊的",
+    "english": "英文",
+    "entered": "輸入（過去分詞）",
+    "error": "錯誤",
+    "essay": "作文",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "exceeded": "超過（過去式）",
+    "expected": "期望；應該",
+    "explaining": "解釋",
+    "fan": "粉絲（fan site 粉絲網站）",
+    "fans": "粉絲",
+    "few": "一些；少數",
+    "final": "最後的",
+    "fixed": "修好（過去式）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "gift": "禮物",
+    "given": "給（give 的過去分詞）",
+    "goal": "目標",
+    "got": "變得（got hard 變難）",
+    "grade": "年級",
+    "grateful": "感激的",
+    "growing": "越來越多的；增長中的",
+    "happened": "發生",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "help": "幫忙",
+    "helping": "幫忙",
+    "herself": "她自己",
+    "hide": "躲藏；藏",
+    "honest": "誠實的",
+    "honesty": "誠實",
+    "hour": "小時",
+    "hugged": "擁抱（過去式）",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "imagined": "想像",
+    "importantly": "重要地（more importantly 更重要的是）",
+    "inside": "在裡面",
+    "january": "一月",
+    "jiwoo": "Jiwoo（人名）",
+    "joined": "加入",
+    "k": "K（K-pop 韓國流行音樂）",
+    "kaohsiung": "高雄",
+    "kind": "友善的",
+    "korea": "韓國",
+    "korean": "韓文；韓國的",
+    "kuo": "郭（姓氏；Ms. Kuo 郭老師）",
+    "lai": "賴（姓氏；Principal Lai 賴校長）",
+    "last": "最後的",
+    "later": "之後",
+    "leadership": "領導；領導力",
+    "learned": "學會了",
+    "led": "帶領（lead 的過去式）",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "livestream": "直播",
+    "lower": "更低的；更少的",
+    "lumina": "LUMINA（虛構的 K-pop 團體）",
+    "march": "三月",
+    "meant": "代表；意味著（過去式）",
+    "meetings": "會議（複數）",
+    "met": "碰面（meet 的過去式）",
+    "midnight": "半夜",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "money": "錢",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "ms": "女士；老師（Ms. Kuo 郭老師）",
+    "much": "很多",
+    "never": "從來沒有",
+    "new": "新的",
+    "night": "晚上",
+    "noticed": "注意到",
+    "now": "現在",
+    "nt": "新台幣（NT$）",
+    "once": "一次（once by A and once by B 一次是 A、一次是 B）",
+    "one": "一；一個",
+    "own": "自己的",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "portland": "波特蘭（美國奧勒岡州的城市）",
+    "post": "發布（post a correction 發布更正）",
+    "powerful": "有力的",
+    "principal": "校長",
+    "problem": "問題",
+    "progress": "進步",
+    "proposal": "企劃書；提案",
+    "public": "公開的",
+    "put": "放",
+    "reading": "閱讀",
+    "recorded": "記錄（被動）",
+    "reflected": "反思；回想",
+    "refused": "拒絕（過去式）",
+    "replies": "回覆（複數）",
+    "right": "馬上（right now 現在馬上）",
+    "rumor": "謠言",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "school": "學校",
+    "screenshot": "截圖",
+    "script": "講稿",
+    "second": "第二的（second grade 二年級）",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "sera": "Sera（虛構團體 LUMINA 的成員）",
+    "sera's": "Sera 的",
+    "shelves": "書架（shelf 的複數）",
+    "short": "短的",
+    "showed": "顯示（過去式）",
+    "simple": "簡單的",
+    "since": "自從",
+    "site": "網站",
+    "small": "小的",
+    "soft": "輕柔的",
+    "someone": "某人",
+    "something": "某個東西",
+    "songs": "歌（複數）",
+    "sparks": "Sparks（LUMINA 的粉絲名稱）",
+    "spoken": "說話（speak 的過去分詞）",
+    "spreadsheet": "試算表",
+    "started": "開始",
+    "statement": "聲明",
+    "station": "車站",
+    "sticker": "貼紙",
+    "strangers": "陌生人",
+    "students": "學生們",
+    "surprise": "驚喜；意外",
+    "surprising": "使驚訝（surprising herself 連自己都嚇一跳）",
+    "taipei": "台北",
+    "taitung": "台東",
+    "teacher": "老師",
+    "telling": "說",
+    "terrible": "很糟的",
+    "thank": "謝謝",
+    "things": "事情",
+    "third": "三分之一（a third）",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "three": "三",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "total": "總數",
+    "train": "火車",
+    "translated": "翻譯（過去式）",
+    "trust": "信任",
+    "truth": "真相；事實",
+    "twenty": "二十",
+    "twice": "兩次",
+    "two": "二",
+    "video": "影片",
+    "waiting": "等待",
+    "watching": "看",
+    "waving": "揮手",
+    "weeks": "星期（複數）",
+    "wen": "Wen（人名，主角）",
+    "wen's": "Wen 的",
+    "without": "沒有；不帶",
+    "world": "世界",
+    "worst": "最壞的情況（imagine the worst 往最壞的地方想）",
+    "writing": "寫",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "youngest": "最年輕的",
+    "zones": "區域（time zones 時區）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"exceed\" mean?",
+     "options": [
+      "超過",
+      "減少",
+      "運送",
+      "回想"
+     ],
+     "answer": 0,
+     "explain": "exceed 是「超過」。最後的總額比目標多了將近三分之一。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "deliver",
+      "develop",
+      "discover",
+      "delicate"
+     ],
+     "answer": 0,
+     "explain": "deliver /dɪˈlɪvɚ/ 是「運送、遞送」。書在幾天前就送到學校了。",
+     "speak": "deliver"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"We have to post a ____ right now,\" Wen said, surprising herself.",
+     "options": [
+      "correction",
+      "leadership",
+      "confidence",
+      "progress"
+     ],
+     "answer": 0,
+     "explain": "post a correction 是「發布更正」。發現帳目錯誤後，Wen 決定馬上公開更正。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What caused the numbers not to match?",
+     "options": [
+      "One NT$1,000 donation was entered twice.",
+      "Someone took money from the account.",
+      "Bia forgot to add the livestream donations.",
+      "The bank made a mistake."
+     ],
+     "answer": 0,
+     "explain": "一位高雄粉絲的一千元被 Bia 和 Wen 的媽媽各輸入了一次，重複記錄了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did most fans react to the correction?",
+     "options": [
+      "They were kind and thanked the team for telling them.",
+      "They asked for refunds.",
+      "They called it a scam again.",
+      "Nobody noticed it."
+     ],
+     "answer": 0,
+     "explain": "回覆都很友善，例如 Thank you for telling us. This is why we trust you."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Wen think hiding the error would be wrong?",
+     "options": [
+      "It would make them dishonest, just like the rumor had claimed.",
+      "The error was too small to matter.",
+      "Her mom told her to hide it.",
+      "The principal would be angry about the shelves."
+     ],
+     "answer": 0,
+     "explain": "Wen 說如果藏起來，她們就真的變成謠言說的那種人，也就是不誠實的人。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The final total exceeded their goal by almost a third.\" Here, \"a third\" means about...",
+     "options": [
+      "one of three equal parts",
+      "the third person who donated",
+      "the third day of the campaign",
+      "three extra books"
+     ],
+     "answer": 0,
+     "explain": "a third 是「三分之一」，表示總額比目標多了將近三分之一。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Wen mean by \"a gift that would last\"?",
+     "options": [
+      "The books will help students for many years, unlike a billboard.",
+      "The stickers will never come off.",
+      "Sera will keep the books at home.",
+      "The birthday party will last three days."
+     ],
+     "answer": 0,
+     "explain": "呼應第一課：看板一週就消失，圖書館卻能留很多年，所以這份禮物能長久留下來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "The team corrects a mistake honestly, the books reach the school, and Wen sees how much she has grown.",
+      "The campaign fails because of a mistake in the spreadsheet.",
+      "Wen meets Sera at the school in Taitung.",
+      "Brooke flies to Taiwan to deliver the books."
+     ],
+     "answer": 0,
+     "explain": "本課重點：誠實更正錯誤、把書送到台東，Wen 回想自己在寫作和領導上的成長。"
+    }
+   ]
+  }
+ ]
+}

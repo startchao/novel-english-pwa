@@ -218,44 +218,142 @@
    "file": "books/book-trailers.json"
   },
   {
-   "id": "trainee",
+   "id": "twist-tales",
    "level": 4,
    "order": 1,
+   "stars": 1,
+   "file": "books/twist-tales.json"
+  },
+  {
+   "id": "trainee",
+   "level": 4,
+   "order": 2,
    "stars": 1,
    "file": "books/trainee.json"
   },
   {
+   "id": "first-job",
+   "level": 4,
+   "order": 3,
+   "stars": 1,
+   "file": "books/first-job.json"
+  },
+  {
+   "id": "smart-skills",
+   "level": 4,
+   "order": 4,
+   "stars": 2,
+   "file": "books/smart-skills.json"
+  },
+  {
+   "id": "rookie-reporter",
+   "level": 4,
+   "order": 5,
+   "stars": 2,
+   "file": "books/rookie-reporter.json"
+  },
+  {
    "id": "ai-science-fair",
    "level": 4,
-   "order": 2,
+   "order": 6,
    "stars": 2,
    "file": "books/ai-science-fair.json"
   },
   {
+   "id": "fan-project",
+   "level": 4,
+   "order": 7,
+   "stars": 2,
+   "file": "books/fan-project.json"
+  },
+  {
+   "id": "culture-corner",
+   "level": 4,
+   "order": 8,
+   "stars": 3,
+   "file": "books/culture-corner.json"
+  },
+  {
+   "id": "how-things-work",
+   "level": 4,
+   "order": 9,
+   "stars": 3,
+   "file": "books/how-things-work.json"
+  },
+  {
    "id": "two-sides",
    "level": 4,
-   "order": 3,
+   "order": 10,
    "stars": 3,
    "file": "books/two-sides.json"
   },
   {
-   "id": "office-quick-reads",
+   "id": "workplace-notices",
    "level": 5,
    "order": 1,
+   "stars": 1,
+   "file": "books/workplace-notices.json"
+  },
+  {
+   "id": "office-quick-reads",
+   "level": 5,
+   "order": 2,
    "stars": 1,
    "file": "books/office-quick-reads.json"
   },
   {
+   "id": "travel-english",
+   "level": 5,
+   "order": 3,
+   "stars": 1,
+   "file": "books/travel-english.json"
+  },
+  {
+   "id": "hotel-front-desk",
+   "level": 5,
+   "order": 4,
+   "stars": 2,
+   "file": "books/hotel-front-desk.json"
+  },
+  {
+   "id": "startup-summer",
+   "level": 5,
+   "order": 5,
+   "stars": 2,
+   "file": "books/startup-summer.json"
+  },
+  {
+   "id": "trade-show",
+   "level": 5,
+   "order": 6,
+   "stars": 2,
+   "file": "books/trade-show.json"
+  },
+  {
+   "id": "career-talks",
+   "level": 5,
+   "order": 7,
+   "stars": 2,
+   "file": "books/career-talks.json"
+  },
+  {
    "id": "intern-brightwave",
    "level": 5,
-   "order": 2,
+   "order": 8,
    "stars": 2,
    "file": "books/intern-brightwave.json"
   },
   {
+   "id": "business-news",
+   "level": 5,
+   "order": 9,
+   "stars": 3,
+   "file": "books/business-news.json"
+  },
+  {
    "id": "everyday-science",
    "level": 5,
-   "order": 3,
+   "order": 10,
    "stars": 3,
    "file": "books/everyday-science.json"
   }

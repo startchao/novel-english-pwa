@@ -1,0 +1,3726 @@
+{
+ "id": "workplace-notices",
+ "kind": "shorts",
+ "level": 5,
+ "title": "Workplace Notices",
+ "titleZh": "職場公告與信件",
+ "author": "原創短文",
+ "levelNote": "L5・高二以上・多益閱讀風格・每篇約 220–270 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#4a6fa5",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "辦公室搬遷、停車場整修、新人訓練、密碼重設、徵才廣告、客戶感謝信、員工旅遊投票、供應商報價……十二份公司裡真的會收到的文件，最後還有多益最愛考的「雙文件」題。先看懂職場英文，再練多益題型。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Notice: Our Office Is Moving",
+   "zhTitle": "公告：辦公室要搬家了",
+   "topic": "職場",
+   "words": [
+    {
+     "en": "relocate",
+     "pos": "v.",
+     "ipa": "/ˌriːˈloʊkeɪt/",
+     "zh": "搬遷；遷移",
+     "exEn": "The bank plans to relocate its main branch next year.",
+     "exZh": "這家銀行打算明年把總行搬到別處。"
+    },
+    {
+     "en": "premises",
+     "pos": "n.",
+     "ipa": "/ˈpremɪsɪz/",
+     "zh": "（公司的）場所；營業處所",
+     "exEn": "Smoking is not allowed anywhere on the premises.",
+     "exZh": "本場所內任何地方都禁止吸菸。"
+    },
+    {
+     "en": "belongings",
+     "pos": "n.",
+     "ipa": "/bɪˈlɔːŋɪŋz/",
+     "zh": "個人物品；隨身東西",
+     "exEn": "Please take all your belongings when you leave the train.",
+     "exZh": "下車時請帶走所有隨身物品。"
+    },
+    {
+     "en": "vacate",
+     "pos": "v.",
+     "ipa": "/ˈveɪkeɪt/",
+     "zh": "搬出；騰出（房間、場所）",
+     "exEn": "Guests must vacate their rooms by 11:00 A.M.",
+     "exZh": "房客必須在上午十一點前退房。"
+    },
+    {
+     "en": "adjacent",
+     "pos": "adj.",
+     "ipa": "/əˈdʒeɪsənt/",
+     "zh": "相鄰的；緊鄰的",
+     "exEn": "The library is adjacent to the school gym.",
+     "exZh": "圖書館就在學校體育館隔壁。"
+    },
+    {
+     "en": "appreciate",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃieɪt/",
+     "zh": "感謝；感激",
+     "exEn": "We appreciate your quick reply.",
+     "exZh": "感謝您迅速回覆。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Pellham Design Group is pleased to announce that we will relocate to a larger office at the end of next month.",
+     "zh": "Pellham 設計集團很高興宣布，我們將在下個月底搬到一間更大的辦公室。",
+     "breakdown": [
+      [
+       "is pleased to announce that",
+       "很高興宣布"
+      ],
+      [
+       "relocate to",
+       "搬遷到"
+      ],
+      [
+       "at the end of next month",
+       "在下個月底"
+      ]
+     ]
+    },
+    {
+     "en": "Please pack your personal belongings and any files you need by 5:00 P.M. on Friday, April 24.",
+     "zh": "請在四月二十四日星期五下午五點前，打包好你的個人物品和需要的文件。",
+     "breakdown": [
+      [
+       "pack your personal belongings",
+       "打包你的個人物品"
+      ],
+      [
+       "by 5:00 P.M.",
+       "在下午五點以前"
+      ]
+     ]
+    },
+    {
+     "en": "We appreciate your help in making this move go smoothly.",
+     "zh": "感謝大家幫忙，讓這次搬遷順利進行。",
+     "breakdown": [
+      [
+       "We appreciate your help in",
+       "感謝你們在…方面的幫忙"
+      ],
+      [
+       "make ... go smoothly",
+       "讓…順利進行"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Notice to all staff of Pellham Design Group",
+     "zh": "致 Pellham 設計集團全體同仁"
+    },
+    {
+     "en": "Pellham Design Group is pleased to announce that we will relocate to a larger office at the end of next month. After six years at 85 Market Street, our team has simply grown too big for the current space. Our new premises are on the fourth floor of the Linden Building at 210 Garden Road, just two blocks from Central Station. The new space also has a bigger kitchen and three meeting rooms.",
+     "zh": "Pellham 設計集團很高興宣布，我們將在下個月底搬到一間更大的辦公室。我們在市場街 85 號待了六年，團隊已經大到現在的空間容納不下了。新的辦公地點位於花園路 210 號林登大樓四樓，離中央車站只有兩個街口。新辦公室也有比較大的茶水間和三間會議室。"
+    },
+    {
+     "en": "The move will take place over the weekend of April 25 and 26. Moving boxes and labels will be delivered to each team on Monday, April 20. Please pack your personal belongings and any files you need by 5:00 P.M. on Friday, April 24. Write your name and new desk number on every box. Computers will be packed by the moving company, so please do not try to move them yourself.",
+     "zh": "搬家時間是四月二十五、二十六日那個週末。搬家用的紙箱和標籤會在四月二十日星期一送到各組。請在四月二十四日星期五下午五點前，打包好你的個人物品和需要的文件。每一個箱子上都要寫上你的名字和新的座位號碼。電腦會由搬家公司打包，所以請不要自己搬。"
+    },
+    {
+     "en": "On Monday, April 27, all staff are asked to work from home so that our IT team can set up the computers in the new space. Anything left behind in the old office will be removed that day, as we must vacate it by Tuesday, April 28. The new office will open at 8:30 A.M. on Tuesday, and new access cards will be handed out at the front desk.",
+     "zh": "四月二十七日星期一，請全體同仁在家上班，讓資訊組可以在新辦公室安裝電腦。舊辦公室裡留下的東西會在當天清走，因為我們必須在四月二十八日星期二前把舊辦公室騰空。新辦公室會在星期二上午八點半開始使用，新的門禁卡會在櫃台發放。"
+    },
+    {
+     "en": "The parking lot adjacent to the Linden Building is free for staff. If you have any questions about the move, please contact Irene Kowalski, Office Manager, at extension 214. We appreciate your help in making this move go smoothly.",
+     "zh": "林登大樓旁邊的停車場，同仁可以免費使用。如果對這次搬遷有任何問題，請撥分機 214 聯絡辦公室經理 Irene Kowalski。感謝大家幫忙，讓這次搬遷順利進行。"
+    }
+   ],
+   "gloss": {
+    "access": "門禁；進出",
+    "adjacent": "緊鄰的",
+    "after": "在…之後",
+    "all": "全部",
+    "announce": "宣布",
+    "any": "任何",
+    "anything": "任何事物",
+    "appreciate": "感激；欣賞",
+    "april": "四月",
+    "asked": "問；請求",
+    "behind": "在…後面",
+    "belongings": "個人物品",
+    "big": "大的",
+    "bigger": "更大的",
+    "blocks": "街區（複數）",
+    "box": "盒子",
+    "boxes": "箱子",
+    "building": "大樓",
+    "cards": "卡（access card 門禁卡）",
+    "central": "中央的",
+    "company": "公司",
+    "computers": "電腦",
+    "contact": "聯絡",
+    "current": "目前的",
+    "day": "天",
+    "delivered": "送達（過去分詞）",
+    "design": "設計",
+    "desk": "辦公桌；櫃台（front desk）",
+    "each": "每一個",
+    "end": "結尾",
+    "every": "每一個",
+    "extension": "分機",
+    "files": "文件；檔案",
+    "floor": "樓層",
+    "fourth": "第四",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "front": "前面",
+    "garden": "花園",
+    "go": "進行（go smoothly 順利進行）",
+    "group": "團體；一群",
+    "grown": "變大；成長（過去分詞）",
+    "handed": "發放（hand out 的過去分詞）",
+    "has": "有",
+    "have": "有",
+    "help": "幫忙",
+    "home": "家",
+    "if": "如果（what if 萬一）",
+    "kitchen": "廚房",
+    "labels": "標籤",
+    "larger": "較大的",
+    "left": "留下（left behind 被留下）",
+    "lot": "停車場（parking lot）",
+    "m": "（p.m. 下午）",
+    "making": "製作",
+    "manager": "經理",
+    "market": "市場",
+    "meeting": "會議",
+    "monday": "星期一",
+    "month": "月",
+    "move": "搬家；搬動",
+    "moving": "搬家（的）",
+    "must": "必須",
+    "name": "名字",
+    "need": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "notice": "公告；通知",
+    "number": "號碼",
+    "office": "辦公室",
+    "old": "舊的；老的",
+    "open": "開放；啟用",
+    "p": "（p.m. 下午）",
+    "pack": "打包",
+    "packed": "打包（過去分詞）",
+    "parking": "停車",
+    "personal": "個人的",
+    "place": "舉行（take place）",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "premises": "營業場所；辦公地點",
+    "questions": "問題（複數）",
+    "relocate": "搬遷",
+    "removed": "清走；移走（過去分詞）",
+    "road": "路",
+    "rooms": "房間；會議室（複數）",
+    "set": "安裝（set up）",
+    "simply": "只是",
+    "six": "六",
+    "smoothly": "順利地",
+    "space": "空間",
+    "staff": "員工",
+    "station": "車站",
+    "street": "街道",
+    "take": "（take place 舉行）",
+    "team": "團隊；組",
+    "three": "三",
+    "try": "試",
+    "tuesday": "星期二",
+    "two": "二",
+    "vacate": "搬出；騰出",
+    "weekend": "週末",
+    "will": "將會",
+    "work": "工作；作品",
+    "write": "寫",
+    "years": "年；歲",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the notice?",
+     "options": [
+      "To invite staff to a party at a new building",
+      "To tell staff about a move to a new office",
+      "To ask staff to choose their new desks",
+      "To announce that the company is hiring designers"
+     ],
+     "answer": 1,
+     "explain": "公告一開頭就說「we will relocate to a larger office」，後面都在說明搬家的時間和注意事項，所以目的是通知員工辦公室要搬遷。"
+    },
+    {
+     "type": "reading",
+     "prompt": "By when should employees finish packing their boxes?",
+     "options": [
+      "Friday, April 24",
+      "Monday, April 20",
+      "Saturday, April 25",
+      "Tuesday, April 28"
+     ],
+     "answer": 0,
+     "explain": "第三段說「pack your personal belongings ... by 5:00 P.M. on Friday, April 24」，所以要在四月二十四日星期五前打包好。四月二十日是紙箱送來的日子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What are employees asked NOT to do?",
+     "options": [
+      "Write their names on the boxes",
+      "Work from home on April 27",
+      "Use the parking lot next to the building",
+      "Pack their own computers"
+     ],
+     "answer": 3,
+     "explain": "第三段說電腦由搬家公司打包，「please do not try to move them yourself」，所以員工不要自己打包電腦。其他三項都是公告允許或要求的事。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"vacate\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "clean",
+      "rent",
+      "leave",
+      "decorate"
+     ],
+     "answer": 2,
+     "explain": "「we must vacate it by Tuesday」前面提到舊辦公室剩下的東西當天都會被清走，意思是必須在星期二前「搬出、離開」舊辦公室，最接近 leave。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Pellham Design Group?",
+     "options": [
+      "It is moving to a different city.",
+      "It has more employees now than it did in the past.",
+      "It will share its new office with another company.",
+      "It has been on Market Street for over ten years."
+     ],
+     "answer": 1,
+     "explain": "第二段說「our team has simply grown too big for the current space」，團隊變大到空間不夠用，可以推知員工比以前多。他們在市場街只待了六年，不是十年以上。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will most likely happen on Monday, April 27?",
+     "options": [
+      "Computers will be set up in the new office.",
+      "Employees will receive their moving boxes.",
+      "Staff will start working in the new office.",
+      "Access cards will be given out at the front desk."
+     ],
+     "answer": 0,
+     "explain": "第四段說四月二十七日大家在家上班，「so that our IT team can set up the computers in the new space」，所以那天資訊組會在新辦公室裝電腦。新辦公室和門禁卡都是星期二才開始。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Notice: Parking Garage Repairs",
+   "zhTitle": "通知：停車場整修",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "resurface",
+     "pos": "v.",
+     "ipa": "/ˌriːˈsɝːfɪs/",
+     "zh": "重鋪（路面、地面）",
+     "exEn": "The city will resurface the main road this summer.",
+     "exZh": "市政府今年夏天會重鋪那條主要道路。"
+    },
+    {
+     "en": "closure",
+     "pos": "n.",
+     "ipa": "/ˈkloʊʒɚ/",
+     "zh": "關閉；封閉",
+     "exEn": "The bridge closure caused long delays.",
+     "exZh": "那座橋封閉，造成嚴重的延誤。"
+    },
+    {
+     "en": "designate",
+     "pos": "v.",
+     "ipa": "/ˈdezɪɡneɪt/",
+     "zh": "指定；劃定",
+     "exEn": "This area is designated for bicycles only.",
+     "exZh": "這一區被劃定為自行車專用。"
+    },
+    {
+     "en": "alternative",
+     "pos": "adj.",
+     "ipa": "/ɔːlˈtɝːnətɪv/",
+     "zh": "替代的；另一個可選的",
+     "exEn": "Please take an alternative route during the parade.",
+     "exZh": "遊行期間請改走其他路線。"
+    },
+    {
+     "en": "permit",
+     "pos": "n.",
+     "ipa": "/ˈpɝːmɪt/",
+     "zh": "許可證；通行證",
+     "exEn": "You need a permit to park on this street.",
+     "exZh": "在這條街停車需要停車證。"
+    },
+    {
+     "en": "signage",
+     "pos": "n.",
+     "ipa": "/ˈsaɪnɪdʒ/",
+     "zh": "（統稱）標示牌；指標",
+     "exEn": "Clear signage helps visitors find the exit.",
+     "exZh": "清楚的標示能幫訪客找到出口。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The work is needed because the surface has become worn and slippery after many years of use.",
+     "zh": "之所以需要施工，是因為地面用了很多年，已經磨損而且變得很滑。",
+     "breakdown": [
+      [
+       "The work is needed because",
+       "需要施工的原因是"
+      ],
+      [
+       "has become worn and slippery",
+       "已經變得磨損又滑"
+      ]
+     ]
+    },
+    {
+     "en": "During each closure, drivers can still park on the level that remains open.",
+     "zh": "每一層封閉期間，駕駛人仍然可以停在仍開放的那一層。",
+     "breakdown": [
+      [
+       "During each closure",
+       "在每次封閉期間"
+      ],
+      [
+       "the level that remains open",
+       "仍保持開放的那一層"
+      ]
+     ]
+    },
+    {
+     "en": "A free shuttle bus will run between the lot and the main entrance of Building A every 15 minutes from 7:30 to 10:00 A.M. and from 4:30 to 7:00 P.M.",
+     "zh": "會有免費接駁車在早上七點半到十點、傍晚四點半到七點之間，每十五分鐘一班，往返停車場和 A 棟大門。",
+     "breakdown": [
+      [
+       "run between A and B",
+       "往返於 A 和 B 之間"
+      ],
+      [
+       "every 15 minutes",
+       "每十五分鐘一班"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Wrenford Business Park: Notice to All Tenants and Visitors",
+     "zh": "Wrenford 商業園區：致全體承租戶與訪客的通知"
+    },
+    {
+     "en": "Starting on Monday, June 9, the underground parking garage beneath Buildings A and B will be closed in stages so that workers can resurface the floors and repaint the parking lines. The work is needed because the surface has become worn and slippery after many years of use. The garage has two levels, and each level will be closed for about one week.",
+     "zh": "從六月九日星期一開始，A、B 兩棟大樓下方的地下停車場將分階段封閉，讓工人重鋪地面、重新畫停車格線。之所以需要施工，是因為地面用了很多年，已經磨損而且變得很滑。停車場共有兩層，每一層大約封閉一週。"
+    },
+    {
+     "en": "Level 1, the upper level, will be closed from June 9 to June 15. Level 2 will be closed from June 16 to June 22. During each closure, drivers can still park on the level that remains open. However, because the garage will have only half of its usual spaces, it will probably be full by 8:45 A.M. on weekdays.",
+     "zh": "第一層（上層）會在六月九日到六月十五日封閉。第二層則是六月十六日到六月二十二日封閉。每一層封閉期間，駕駛人仍然可以停在仍開放的那一層。不過，因為停車場只剩平常一半的車位，平日早上八點四十五分左右很可能就會停滿。"
+    },
+    {
+     "en": "If you cannot find a space, please use the outdoor lot on Copley Road, which has been designated as an alternative parking area for these two weeks. A free shuttle bus will run between the lot and the main entrance of Building A every 15 minutes from 7:30 to 10:00 A.M. and from 4:30 to 7:00 P.M. Drivers who park there do not need to show a parking permit.",
+     "zh": "如果找不到車位，請使用 Copley 路上的戶外停車場，這兩週它被指定為替代停車區。會有免費接駁車在早上七點半到十點、傍晚四點半到七點之間，每十五分鐘一班，往返停車場和 A 棟大門。停在那裡的駕駛人不需要出示停車證。"
+    },
+    {
+     "en": "Temporary signage will be posted at every entrance to guide drivers. We also encourage tenants to share rides or take the bus when possible. We are sorry for any trouble this may cause. For questions, please call the Facilities Office at 555-0182.",
+     "zh": "每個入口都會設置臨時指示牌，引導駕駛人。我們也鼓勵承租戶盡可能共乘或搭公車。造成不便，敬請見諒。如有疑問，請撥 555-0182 聯絡設施管理室。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "all": "全部",
+    "alternative": "替代的",
+    "any": "任何",
+    "area": "區域",
+    "b": "B（代號）",
+    "because": "因為",
+    "become": "變成",
+    "beneath": "在…下方",
+    "between": "在…之間",
+    "building": "大樓",
+    "buildings": "大樓（複數）",
+    "bus": "公車",
+    "business": "商業（business park 商業園區）",
+    "call": "叫；打電話",
+    "cannot": "不能",
+    "cause": "造成",
+    "closed": "關閉",
+    "closure": "封閉",
+    "designated": "被指定的",
+    "drivers": "駕駛（複數）",
+    "during": "在…期間",
+    "each": "每一個",
+    "encourage": "鼓勵",
+    "entrance": "入口",
+    "every": "每一個",
+    "facilities": "設施（複數）",
+    "find": "找到",
+    "floors": "地面；地板（複數）",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "garage": "車庫",
+    "guide": "引導",
+    "half": "一半",
+    "has": "有",
+    "have": "有",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "june": "六月",
+    "level": "（樓）層",
+    "levels": "樓層（複數）",
+    "lines": "（停車格）線",
+    "lot": "停車場（parking lot）",
+    "m": "（p.m. 下午）",
+    "main": "主要的",
+    "many": "很多",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "need": "需要",
+    "needed": "需要",
+    "notice": "通知；公告",
+    "office": "辦公室",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "outdoor": "戶外的",
+    "p": "（p.m. 下午）",
+    "park": "停車",
+    "parking": "停車（parking garage 停車場）",
+    "permit": "許可證；停車證",
+    "please": "請；拜託",
+    "possible": "可能的",
+    "posted": "張貼（過去分詞）",
+    "probably": "大概",
+    "questions": "問題（複數）",
+    "remains": "保持；仍然是",
+    "repaint": "重新漆；重畫",
+    "resurface": "重鋪地面",
+    "rides": "搭便車；乘車（share rides 共乘）",
+    "road": "路",
+    "run": "行駛",
+    "share": "共用（share rides 共乘）",
+    "show": "出示",
+    "shuttle": "接駁車",
+    "signage": "標示牌；指示牌",
+    "slippery": "滑的",
+    "sorry": "抱歉",
+    "space": "車位",
+    "spaces": "車位（複數）",
+    "stages": "階段（in stages 分階段）",
+    "starting": "開始",
+    "still": "還是；仍然",
+    "surface": "表面；地面",
+    "take": "搭（公車）",
+    "temporary": "暫時的",
+    "tenants": "承租戶",
+    "trouble": "麻煩；不便",
+    "two": "二",
+    "underground": "地下的",
+    "upper": "上面的",
+    "use": "使用",
+    "usual": "平常的",
+    "visitors": "訪客（複數）",
+    "week": "星期",
+    "weekdays": "平日",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "work": "工程；施工",
+    "workers": "工人",
+    "worn": "磨損的",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the notice?",
+     "options": [
+      "To announce a new parking fee for visitors",
+      "To ask tenants to move their offices to Building A",
+      "To explain how parking will be affected by repair work",
+      "To report an accident in the parking garage"
+     ],
+     "answer": 2,
+     "explain": "通知說明停車場要分層封閉整修，以及這段期間要怎麼停車、搭接駁車，所以目的是說明施工對停車的影響。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is the work being done?",
+     "options": [
+      "The parking lines were painted in the wrong place.",
+      "The garage floor has become unsafe to walk or drive on.",
+      "More parking spaces are being added.",
+      "The garage lights are not working."
+     ],
+     "answer": 1,
+     "explain": "第二段說「the surface has become worn and slippery」，地面磨損又滑，不安全，所以要重鋪。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When will Level 2 be closed?",
+     "options": [
+      "From June 16 to June 22",
+      "From June 9 to June 15",
+      "From June 9 to June 22",
+      "Only on weekends in June"
+     ],
+     "answer": 0,
+     "explain": "第三段寫「Level 2 will be closed from June 16 to June 22」。六月九日到十五日封閉的是第一層。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"designated\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "cleaned",
+      "crowded",
+      "rented",
+      "selected"
+     ],
+     "answer": 3,
+     "explain": "Copley 路的停車場「has been designated as an alternative parking area」，是被「指定、選定」為替代停車區，最接近 selected。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about a driver who arrives at 9:30 A.M. on a weekday?",
+     "options": [
+      "The driver will need to show a parking permit.",
+      "The driver can park on either level of the garage.",
+      "The driver will probably need to park on Copley Road.",
+      "The driver will have to wait for the 4:30 P.M. shuttle."
+     ],
+     "answer": 2,
+     "explain": "第三段說平日早上八點四十五分停車場就可能停滿，九點半才到的人很可能找不到位子，就要改停 Copley 路的戶外停車場。那裡不需要停車證。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is indicated about the shuttle bus?",
+     "options": [
+      "It stops at both Building A and Building B.",
+      "It does not run in the middle of the day.",
+      "It runs every half hour.",
+      "Drivers must pay to ride it."
+     ],
+     "answer": 1,
+     "explain": "接駁車只在早上七點半到十點、傍晚四點半到七點行駛，中午時段沒有車。它每十五分鐘一班、免費，只寫到開往 A 棟大門。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Memo: Booking a Meeting Room",
+   "zhTitle": "備忘錄：會議室預約規定",
+   "topic": "職場",
+   "words": [
+    {
+     "en": "policy",
+     "pos": "n.",
+     "ipa": "/ˈpɑːləsi/",
+     "zh": "政策；規定",
+     "exEn": "Our store has a strict return policy.",
+     "exZh": "我們店的退貨規定很嚴格。"
+    },
+    {
+     "en": "take effect",
+     "pos": "phr.",
+     "ipa": "/teɪk ɪˈfekt/",
+     "zh": "生效；開始實施",
+     "exEn": "The new rule will take effect next month.",
+     "exZh": "新規定下個月開始實施。"
+    },
+    {
+     "en": "in advance",
+     "pos": "phr.",
+     "ipa": "/ɪn ədˈvæns/",
+     "zh": "事先；提前",
+     "exEn": "Please buy your tickets in advance.",
+     "exZh": "請提前買票。"
+    },
+    {
+     "en": "extend",
+     "pos": "v.",
+     "ipa": "/ɪkˈstend/",
+     "zh": "延長",
+     "exEn": "The shop extended its hours during the holidays.",
+     "exZh": "這家店在假期延長了營業時間。"
+    },
+    {
+     "en": "release",
+     "pos": "v.",
+     "ipa": "/rɪˈliːs/",
+     "zh": "釋出；開放（給別人用）",
+     "exEn": "The hotel will release unpaid rooms at 6:00 P.M.",
+     "exZh": "飯店會在晚上六點釋出沒付款的房間。"
+    },
+    {
+     "en": "courtesy",
+     "pos": "n.",
+     "ipa": "/ˈkɝːtəsi/",
+     "zh": "禮貌；體貼",
+     "exEn": "As a courtesy, please turn off your phone during the show.",
+     "exZh": "基於禮貌，表演期間請關手機。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We looked into the problem and found that rooms are often booked but never used.",
+     "zh": "我們調查了這個問題，發現會議室常常被預約了，卻根本沒人使用。",
+     "breakdown": [
+      [
+       "look into",
+       "調查；研究"
+      ],
+      [
+       "are often booked but never used",
+       "常被預約卻沒使用"
+      ]
+     ]
+    },
+    {
+     "en": "To make sure our rooms are shared fairly, the following policy will take effect on Monday, September 15.",
+     "zh": "為了確保會議室能公平地共用，以下規定將從九月十五日星期一起實施。",
+     "breakdown": [
+      [
+       "To make sure",
+       "為了確保"
+      ],
+      [
+       "the following policy",
+       "以下的規定"
+      ],
+      [
+       "will take effect",
+       "將生效"
+      ]
+     ]
+    },
+    {
+     "en": "Finally, as a courtesy to the next group, please leave the room clean, erase the whiteboard, and turn off the screen when you are done.",
+     "zh": "最後，為了體貼下一組人，用完後請把會議室保持乾淨、擦掉白板，並關掉螢幕。",
+     "breakdown": [
+      [
+       "as a courtesy to",
+       "出於對…的禮貌"
+      ],
+      [
+       "leave the room clean",
+       "讓房間保持乾淨"
+      ],
+      [
+       "when you are done",
+       "當你用完時"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "MEMO. To: All employees. From: Gordon Pike, Administration, Northcove Insurance. Date: September 2. Subject: Meeting room booking policy",
+     "zh": "備忘錄。收件人：全體員工。寄件人：Northcove 保險公司行政部 Gordon Pike。日期：九月二日。主旨：會議室預約規定"
+    },
+    {
+     "en": "Over the past few months, many of you have told us that it is hard to find a free meeting room. We looked into the problem and found that rooms are often booked but never used. In some cases, a team reserves a room for a whole afternoon and then meets for only twenty minutes. To make sure our rooms are shared fairly, the following policy will take effect on Monday, September 15.",
+     "zh": "過去幾個月，很多同仁告訴我們很難找到空的會議室。我們調查了這個問題，發現會議室常常被預約了，卻根本沒人使用。有時候，一個小組預約了整個下午，結果只開了二十分鐘的會。為了確保會議室能公平地共用，以下規定將從九月十五日星期一起實施。"
+    },
+    {
+     "en": "First, rooms must be booked through the online calendar at least one hour in advance. Bookings made by email or by phone will no longer be accepted. Second, a single booking may not be longer than two hours. If your meeting needs more time, you may extend it only if no one else has booked the room after you.",
+     "zh": "第一，會議室必須透過線上行事曆，至少提前一小時預約。用電子郵件或電話預約將不再受理。第二，單次預約不能超過兩小時。如果會議需要更多時間，只有在你之後沒有別人預約時，才可以延長。"
+    },
+    {
+     "en": "Third, if no one checks in on the tablet outside the room within fifteen minutes of the start time, the system will automatically release the room so that others can use it. Finally, as a courtesy to the next group, please leave the room clean, erase the whiteboard, and turn off the screen when you are done.",
+     "zh": "第三，如果在開始時間後十五分鐘內，沒有人在會議室門外的平板上報到，系統就會自動釋出這間會議室，讓其他人使用。最後，為了體貼下一組人，用完後請把會議室保持乾淨、擦掉白板，並關掉螢幕。"
+    },
+    {
+     "en": "The large conference room on the tenth floor is not included in this policy, because it is mainly used for client meetings. To book it, please contact my assistant, Teresa Vance, directly. Thank you for your cooperation.",
+     "zh": "十樓的大會議室不適用這項規定，因為它主要是用來和客戶開會的。要預約那間會議室，請直接聯絡我的助理 Teresa Vance。謝謝大家的配合。"
+    }
+   ],
+   "gloss": {
+    "accepted": "接受；受理（過去分詞）",
+    "administration": "行政部",
+    "advance": "提前（in advance 事先）",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "assistant": "助理",
+    "automatically": "自動地",
+    "because": "因為",
+    "book": "預約",
+    "booked": "預約（過去分詞）",
+    "booking": "預約",
+    "bookings": "預約（複數）",
+    "calendar": "行事曆",
+    "cases": "情況；案例（複數）",
+    "checks": "報到（check in）",
+    "clean": "乾淨的",
+    "client": "客戶",
+    "conference": "會議",
+    "contact": "聯絡",
+    "cooperation": "合作；配合",
+    "courtesy": "禮貌；體貼",
+    "date": "日期",
+    "directly": "直接地",
+    "done": "完成了",
+    "effect": "效果（take effect 生效）",
+    "else": "其他",
+    "email": "電子郵件",
+    "employees": "員工（複數）",
+    "erase": "擦掉",
+    "extend": "延長",
+    "fairly": "公平地",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "floor": "樓層",
+    "following": "以下的",
+    "found": "找到（過去式）",
+    "free": "空著的；沒人用的",
+    "group": "團體；一群",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "included": "包括（過去式）",
+    "insurance": "保險",
+    "large": "大的",
+    "least": "至少（at least）",
+    "leave": "離開",
+    "longer": "更久的",
+    "looked": "查看（look into 調查）",
+    "made": "做（過去式）",
+    "mainly": "主要地",
+    "make": "做；製作",
+    "many": "很多",
+    "meeting": "會議",
+    "meetings": "會議（複數）",
+    "meets": "開會",
+    "memo": "備忘錄",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "months": "月（複數）",
+    "more": "更多",
+    "must": "必須",
+    "needs": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "often": "常常",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "others": "其他人",
+    "outside": "在…外面",
+    "past": "過去的",
+    "phone": "電話",
+    "please": "請；拜託",
+    "policy": "規定；政策",
+    "problem": "問題",
+    "release": "釋出；開放給別人用",
+    "reserves": "預約；預訂",
+    "room": "房間",
+    "rooms": "房間；會議室（複數）",
+    "screen": "螢幕；銀幕",
+    "second": "第二",
+    "september": "九月",
+    "shared": "分享（過去式）",
+    "single": "單次的；單一的",
+    "some": "一些",
+    "start": "開始",
+    "subject": "主旨",
+    "sure": "確定的（make sure 確保）",
+    "system": "系統",
+    "tablet": "平板電腦",
+    "take": "（take effect 生效）",
+    "team": "團隊；小組",
+    "tenth": "第十的",
+    "thank": "謝謝",
+    "third": "第三",
+    "through": "穿過",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "turn": "關掉（turn off）",
+    "twenty": "二十",
+    "two": "二",
+    "use": "使用",
+    "used": "使用",
+    "whiteboard": "白板",
+    "whole": "整個",
+    "will": "將會",
+    "within": "在…之內"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the memo?",
+     "options": [
+      "To announce that new meeting rooms will be built",
+      "To ask employees to hold shorter meetings with clients",
+      "To explain how to use a new online calendar program",
+      "To introduce new rules for using meeting rooms"
+     ],
+     "answer": 3,
+     "explain": "備忘錄先說明會議室不夠用的問題，接著列出九月十五日起實施的預約規定，所以目的是介紹會議室使用的新規定。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What problem does Mr. Pike describe?",
+     "options": [
+      "Meeting rooms are too small for most teams.",
+      "The tablets outside the rooms are broken.",
+      "Rooms are reserved but often not used.",
+      "Clients have complained about the conference room."
+     ],
+     "answer": 2,
+     "explain": "第二段說「rooms are often booked but never used」，例如預約整個下午卻只開二十分鐘的會。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How should employees book a regular meeting room after September 15?",
+     "options": [
+      "By sending an email to Ms. Vance",
+      "By using the online calendar",
+      "By calling the Administration office",
+      "By writing their names on the whiteboard"
+     ],
+     "answer": 1,
+     "explain": "第三段說「rooms must be booked through the online calendar」，而且用 email 或電話預約不再受理。找 Ms. Vance 是預約十樓大會議室的方法。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"release\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "make available",
+      "lock up",
+      "clean",
+      "repair"
+     ],
+     "answer": 0,
+     "explain": "系統會「release the room so that others can use it」，就是把房間「釋出、開放」給別人用，最接近 make available。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will most likely happen if a team arrives twenty minutes after its booking starts?",
+     "options": [
+      "The team will be charged a fee.",
+      "The booking will be extended by twenty minutes.",
+      "Mr. Pike will send the team a warning.",
+      "Another group may already be using the room."
+     ],
+     "answer": 3,
+     "explain": "第四段說開始後十五分鐘內沒人報到，系統就會自動釋出房間給別人。晚到二十分鐘的小組，房間可能已經被別人用了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the conference room on the tenth floor?",
+     "options": [
+      "It is the smallest room in the building.",
+      "It will be closed after September 15.",
+      "It cannot be booked through the online calendar.",
+      "It is only used by the Administration team."
+     ],
+     "answer": 2,
+     "explain": "最後一段說十樓大會議室不適用新規定，要預約得「contact my assistant, Teresa Vance, directly」，可以推知它不是用線上行事曆預約的。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Schedule: Welcome Week for New Employees",
+   "zhTitle": "日程表：新進員工訓練週",
+   "topic": "職場",
+   "words": [
+    {
+     "en": "onboarding",
+     "pos": "n.",
+     "ipa": "/ˈɑːnbɔːrdɪŋ/",
+     "zh": "新人到職培訓",
+     "exEn": "The onboarding program lasts two weeks.",
+     "exZh": "新人到職培訓為期兩週。"
+    },
+    {
+     "en": "mandatory",
+     "pos": "adj.",
+     "ipa": "/ˈmændətɔːri/",
+     "zh": "強制的；必須參加的",
+     "exEn": "Safety training is mandatory for all workers.",
+     "exZh": "所有員工都必須參加安全訓練。"
+    },
+    {
+     "en": "overview",
+     "pos": "n.",
+     "ipa": "/ˈoʊvɚvjuː/",
+     "zh": "概述；概況介紹",
+     "exEn": "The first chapter gives an overview of the topic.",
+     "exZh": "第一章對這個主題做了概略介紹。"
+    },
+    {
+     "en": "introductory",
+     "pos": "adj.",
+     "ipa": "/ˌɪntrəˈdʌktəri/",
+     "zh": "入門的；介紹性的",
+     "exEn": "She is taking an introductory course in coding.",
+     "exZh": "她正在上一門程式設計入門課。"
+    },
+    {
+     "en": "mentor",
+     "pos": "n.",
+     "ipa": "/ˈmentɔːr/",
+     "zh": "指導者；導師",
+     "exEn": "My mentor helped me during my first year at work.",
+     "exZh": "我工作第一年，指導我的前輩幫了我很多。"
+    },
+    {
+     "en": "familiarize",
+     "pos": "v.",
+     "ipa": "/fəˈmɪliəraɪz/",
+     "zh": "使熟悉",
+     "exEn": "Take some time to familiarize yourself with the map.",
+     "exZh": "花點時間熟悉一下地圖。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "All sessions are mandatory unless noted otherwise.",
+     "zh": "除非另有註明，否則所有活動都必須參加。",
+     "breakdown": [
+      [
+       "are mandatory",
+       "是必須參加的"
+      ],
+      [
+       "unless noted otherwise",
+       "除非另有註明"
+      ]
+     ]
+    },
+    {
+     "en": "Each new employee will be paired with a mentor, an experienced coworker who will answer your questions during your first three months.",
+     "zh": "每位新進員工都會配一位指導前輩，也就是一位有經驗的同事，在你剛到職的三個月裡回答你的問題。",
+     "breakdown": [
+      [
+       "be paired with",
+       "和…配成一組"
+      ],
+      [
+       "an experienced coworker",
+       "一位有經驗的同事"
+      ]
+     ]
+    },
+    {
+     "en": "We hope this week will help you familiarize yourself with the way we work.",
+     "zh": "我們希望這一週能幫助你熟悉我們的工作方式。",
+     "breakdown": [
+      [
+       "familiarize yourself with",
+       "讓自己熟悉…"
+      ],
+      [
+       "the way we work",
+       "我們的工作方式"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Sablewood Foods: Welcome Week Schedule for New Employees. Prepared by Beatrice Lau, Human Resources. Welcome to Sablewood Foods! The following onboarding program will help you get to know our company, our products, and your coworkers. All sessions are mandatory unless noted otherwise. Please bring a photo ID on your first day.",
+     "zh": "Sablewood 食品：新進員工歡迎週日程表。人資部劉 Beatrice 製作。歡迎加入 Sablewood 食品！以下的新人培訓課程會幫助你認識我們的公司、產品和同事。除非另有註明，否則所有活動都必須參加。第一天請攜帶有照片的身分證件。"
+    },
+    {
+     "en": "Day 1, Monday. 9:00 A.M.: Welcome breakfast in the staff lounge, second floor. 10:00 A.M.: Company overview with our CEO, Mr. Arthur Leung. 1:00 P.M.: Building tour and safety briefing. 3:00 P.M.: Pick up your laptop and employee badge from the IT Department.",
+     "zh": "第一天，星期一。上午 9:00：在二樓員工休息室吃歡迎早餐。上午 10:00：由執行長梁 Arthur 先生介紹公司概況。下午 1:00：參觀大樓及安全說明。下午 3:00：到資訊部領取筆電和員工識別證。"
+    },
+    {
+     "en": "Day 2, Tuesday. 9:30 A.M.: Introductory workshop on our ordering and delivery system. 1:30 P.M.: Tour of the test kitchen, where our new recipes are developed. Please wear comfortable shoes and tie back long hair. This tour is optional for office staff.",
+     "zh": "第二天，星期二。上午 9:30：訂單與配送系統入門工作坊。下午 1:30：參觀研發新食譜的測試廚房。請穿舒適的鞋子，長髮請綁起來。辦公室人員可以自由選擇是否參加這個參觀行程。"
+    },
+    {
+     "en": "Day 3, Wednesday. Spend the day with your department. In the morning, your manager will meet with you to discuss your goals for the first month. Each new employee will be paired with a mentor, an experienced coworker who will answer your questions during your first three months. 4:00 P.M.: Short feedback survey about Welcome Week.",
+     "zh": "第三天，星期三。整天和你的部門一起工作。早上，你的主管會和你見面，討論你第一個月的目標。每位新進員工都會配一位指導前輩，也就是一位有經驗的同事，在你剛到職的三個月裡回答你的問題。下午 4:00：填寫一份關於歡迎週的簡短意見調查。"
+    },
+    {
+     "en": "Note: Lunch will be provided on Monday and Tuesday. If you have any food allergies, please tell Human Resources by this Friday. We hope this week will help you familiarize yourself with the way we work.",
+     "zh": "備註：星期一和星期二會提供午餐。如果你有任何食物過敏，請在這個星期五前告知人資部。我們希望這一週能幫助你熟悉我們的工作方式。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "allergies": "過敏（複數）",
+    "answer": "答案；回答",
+    "any": "任何",
+    "back": "向後（tie back 綁起來）",
+    "badge": "識別證",
+    "breakfast": "早餐",
+    "briefing": "簡報；說明會",
+    "bring": "帶來",
+    "building": "大樓",
+    "ceo": "執行長",
+    "comfortable": "舒適的",
+    "company": "公司",
+    "coworker": "同事",
+    "coworkers": "同事（複數）",
+    "day": "天",
+    "delivery": "配送",
+    "department": "部門",
+    "developed": "研發（過去分詞）",
+    "discuss": "討論",
+    "during": "在…期間",
+    "each": "每一個",
+    "employee": "員工",
+    "employees": "員工（複數）",
+    "experienced": "有經驗的",
+    "familiarize": "使熟悉",
+    "feedback": "回饋意見",
+    "first": "第一",
+    "floor": "樓層",
+    "following": "以下的",
+    "food": "食物",
+    "foods": "食品",
+    "friday": "星期五",
+    "get": "得到",
+    "goals": "目標（複數）",
+    "hair": "頭髮",
+    "have": "有",
+    "help": "幫忙",
+    "hope": "希望",
+    "human": "（Human Resources 人資部）",
+    "id": "身分證件（photo ID 附照片的證件）",
+    "if": "如果（what if 萬一）",
+    "introductory": "入門的",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "laptop": "筆電",
+    "long": "長的；很久",
+    "lounge": "休息室",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "manager": "經理",
+    "mandatory": "必須參加的；強制的",
+    "meet": "和…見面",
+    "mentor": "指導者；前輩",
+    "monday": "星期一",
+    "month": "月",
+    "months": "月（複數）",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "new": "新的",
+    "note": "備註",
+    "noted": "註明（過去分詞）",
+    "office": "辦公室",
+    "onboarding": "新人到職培訓",
+    "optional": "可選擇的；非必要的",
+    "ordering": "訂購",
+    "otherwise": "另外；以別的方式（unless noted otherwise 除非另有註明）",
+    "overview": "概況介紹",
+    "p": "（p.m. 下午）",
+    "paired": "配對（過去分詞）",
+    "photo": "照片",
+    "pick": "領取（pick up）",
+    "please": "請；拜託",
+    "prepared": "製作；準備（過去分詞）",
+    "products": "產品（複數）",
+    "program": "計畫；課程",
+    "provided": "提供（過去分詞）",
+    "questions": "問題（複數）",
+    "recipes": "食譜（複數）",
+    "resources": "資源；Human Resources 人力資源部",
+    "safety": "安全",
+    "schedule": "日程表",
+    "second": "第二；一秒",
+    "sessions": "（一場場的）活動；課程",
+    "shoes": "鞋子",
+    "short": "短的",
+    "spend": "度過（時間）",
+    "staff": "員工",
+    "survey": "調查",
+    "system": "系統",
+    "tell": "說；告訴",
+    "test": "測試（test kitchen 測試廚房）",
+    "three": "三",
+    "tie": "綁（tie back 把頭髮綁起來）",
+    "tour": "參觀；導覽",
+    "tuesday": "星期二",
+    "unless": "除非",
+    "way": "方式",
+    "wear": "穿著",
+    "wednesday": "星期三",
+    "week": "星期",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "will": "將會",
+    "work": "工作；作品",
+    "workshop": "工作坊",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the schedule?",
+     "options": [
+      "To show new employees what will happen during their first week",
+      "To invite customers to taste new recipes",
+      "To explain how to order food for the staff lounge",
+      "To announce that the company has a new CEO"
+     ],
+     "answer": 0,
+     "explain": "這是一份給新進員工的「Welcome Week Schedule」，列出第一週每天的活動，所以目的是讓新人知道第一週的安排。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When will new employees receive their laptops?",
+     "options": [
+      "On Monday morning",
+      "On Tuesday morning",
+      "On Wednesday afternoon",
+      "On Monday afternoon"
+     ],
+     "answer": 3,
+     "explain": "第一天下午 3:00 寫著「Pick up your laptop and employee badge from the IT Department」，所以是星期一下午。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What should new employees do by Friday?",
+     "options": [
+      "Fill out a feedback survey",
+      "Choose a mentor from their department",
+      "Tell Human Resources about any food allergies",
+      "Sign up for the test kitchen tour"
+     ],
+     "answer": 2,
+     "explain": "備註說「If you have any food allergies, please tell Human Resources by this Friday」。意見調查是星期三下午填，指導前輩是公司配對的。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"mandatory\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "difficult",
+      "required",
+      "popular",
+      "free"
+     ],
+     "answer": 1,
+     "explain": "「All sessions are mandatory unless noted otherwise」，後面又說參觀廚房對辦公室人員是「optional（可選擇的）」，可見 mandatory 是相反的「必須的」，最接近 required。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the test kitchen tour?",
+     "options": [
+      "Not every new employee has to attend it.",
+      "It is the first activity of Welcome Week.",
+      "Lunch will not be provided on that day.",
+      "It is led by the company's CEO."
+     ],
+     "answer": 0,
+     "explain": "星期二的說明寫「This tour is optional for office staff」，辦公室人員可以不參加，所以不是每位新人都必須去。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will a mentor most likely do?",
+     "options": [
+      "Give the company overview on Monday",
+      "Hand out laptops and badges",
+      "Prepare lunch for new employees",
+      "Help a new employee with questions for several months"
+     ],
+     "answer": 3,
+     "explain": "第三天的說明說指導前輩是「an experienced coworker who will answer your questions during your first three months」，所以會在幾個月內幫新人解答問題。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "IT Notice: System Upgrade and New Passwords",
+   "zhTitle": "資訊部通知：系統更新與密碼重設",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "upgrade",
+     "pos": "v.",
+     "ipa": "/ʌpˈɡreɪd/",
+     "zh": "升級",
+     "exEn": "We need to upgrade the software before the meeting.",
+     "exZh": "我們得在會議前把軟體升級。"
+    },
+    {
+     "en": "downtime",
+     "pos": "n.",
+     "ipa": "/ˈdaʊntaɪm/",
+     "zh": "（系統、機器的）停機時間",
+     "exEn": "The website will have two hours of downtime tonight.",
+     "exZh": "網站今晚會停機兩小時。"
+    },
+    {
+     "en": "unavailable",
+     "pos": "adj.",
+     "ipa": "/ˌʌnəˈveɪləbəl/",
+     "zh": "無法使用的；不在的",
+     "exEn": "The manager is unavailable until Friday.",
+     "exZh": "經理到星期五前都不在。"
+    },
+    {
+     "en": "expire",
+     "pos": "v.",
+     "ipa": "/ɪkˈspaɪɚ/",
+     "zh": "過期；失效",
+     "exEn": "My library card expires at the end of the year.",
+     "exZh": "我的借書證年底到期。"
+    },
+    {
+     "en": "prompt",
+     "pos": "v.",
+     "ipa": "/prɑːmpt/",
+     "zh": "提示；要求（某人做某事）",
+     "exEn": "The app will prompt you to update it.",
+     "exZh": "這個 app 會提示你更新。"
+    },
+    {
+     "en": "verify",
+     "pos": "v.",
+     "ipa": "/ˈverɪfaɪ/",
+     "zh": "核對；驗證",
+     "exEn": "Please verify your email address before you log in.",
+     "exZh": "登入前請先驗證你的電子郵件地址。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "During this downtime, you will not be able to send or receive email, and shared folders will be unavailable.",
+     "zh": "在停機期間，你將無法收發電子郵件，共用資料夾也無法使用。",
+     "breakdown": [
+      [
+       "During this downtime",
+       "在這段停機時間"
+      ],
+      [
+       "will be unavailable",
+       "將無法使用"
+      ]
+     ]
+    },
+    {
+     "en": "After the upgrade, all passwords will expire, so everyone will need to create a new one.",
+     "zh": "升級後，所有密碼都會失效，所以每個人都要設定新密碼。",
+     "breakdown": [
+      [
+       "all passwords will expire",
+       "所有密碼都會失效"
+      ],
+      [
+       "create a new one",
+       "設一個新的"
+      ]
+     ]
+    },
+    {
+     "en": "When you log in on Monday morning, the system will prompt you to choose a new password.",
+     "zh": "星期一早上登入時，系統會提示你設定新密碼。",
+     "breakdown": [
+      [
+       "log in",
+       "登入"
+      ],
+      [
+       "prompt you to",
+       "提示你去…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "From: IT Help Desk, Copperline Media. To: All staff. Subject: Email system upgrade this weekend. Action required",
+     "zh": "寄件人：Copperline 媒體公司資訊服務台。收件人：全體同仁。主旨：本週末電子郵件系統升級，需要您採取行動"
+    },
+    {
+     "en": "To improve security and speed, we will upgrade our email and file-sharing system this Saturday, October 18, from 10:00 P.M. to 4:00 A.M. on Sunday. During this downtime, you will not be able to send or receive email, and shared folders will be unavailable. Messages sent to you from outside the company during this period will not be lost; they will arrive once the system is back online.",
+     "zh": "為了提升安全性和速度，我們將在這個星期六，十月十八日晚上十點到星期日凌晨四點，升級電子郵件和檔案共用系統。在停機期間，你將無法收發電子郵件，共用資料夾也無法使用。這段時間裡公司外部寄給你的信件不會遺失，系統恢復上線後就會送達。"
+    },
+    {
+     "en": "After the upgrade, all passwords will expire, so everyone will need to create a new one. When you log in on Monday morning, the system will prompt you to choose a new password. Your new password must be at least twelve characters long and include a number and a symbol. It cannot be the same as any of your last three passwords.",
+     "zh": "升級後，所有密碼都會失效，所以每個人都要設定新密碼。星期一早上登入時，系統會提示你設定新密碼。新密碼至少要十二個字元，而且要包含一個數字和一個符號。新密碼不能和你最近三次用過的密碼相同。"
+    },
+    {
+     "en": "You will also be asked to verify your identity with a code sent to your work phone, so please have the phone with you, fully charged, on Monday. If you use a laptop at home, please connect it to the office network at least once before Friday so that it can receive the latest security settings.",
+     "zh": "系統也會要求你用寄到公務手機的驗證碼確認身分，所以星期一請把充飽電的手機帶在身上。如果你在家使用筆電，請在星期五前至少連上公司網路一次，讓筆電能取得最新的安全設定。"
+    },
+    {
+     "en": "For your safety, our team will never ask for your password by email or phone. If you receive such a message, do not reply; forward it to the Help Desk instead. If you have trouble logging in, call Trevor Mendez at extension 330.",
+     "zh": "為了你的安全，我們的團隊絕對不會用電子郵件或電話向你索取密碼。如果你收到這樣的訊息，請不要回覆，而是轉寄給服務台。如果登入時遇到問題，請撥分機 330 給 Trevor Mendez。"
+    }
+   ],
+   "gloss": {
+    "able": "能夠的",
+    "action": "行動；處理",
+    "after": "在…之後",
+    "all": "全部",
+    "any": "任何",
+    "arrive": "抵達",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "back": "回到（back online 恢復上線）",
+    "before": "在…之前",
+    "call": "叫；打電話",
+    "cannot": "不能",
+    "characters": "字元",
+    "charged": "充好電的",
+    "choose": "選擇",
+    "code": "驗證碼",
+    "company": "公司",
+    "connect": "連線",
+    "create": "創造；創作",
+    "desk": "服務台（help desk）",
+    "downtime": "停機時間",
+    "during": "在…期間",
+    "email": "電子郵件",
+    "everyone": "每個人",
+    "expire": "失效；過期",
+    "extension": "分機",
+    "file": "檔案",
+    "folders": "資料夾",
+    "forward": "轉寄",
+    "friday": "星期五",
+    "fully": "完全地",
+    "have": "有",
+    "help": "幫忙",
+    "home": "家",
+    "identity": "身分",
+    "if": "如果（what if 萬一）",
+    "improve": "改善；進步",
+    "include": "包括；接納",
+    "instead": "反而；代替",
+    "laptop": "筆電",
+    "last": "最近的（last three 最近三個）",
+    "latest": "最新的",
+    "least": "至少（at least）",
+    "log": "登入（log in）",
+    "logging": "登入（logging in）",
+    "long": "長的；很久",
+    "lost": "遺失（過去分詞）",
+    "m": "（p.m. 下午）",
+    "media": "媒體",
+    "message": "訊息",
+    "messages": "訊息",
+    "monday": "星期一",
+    "morning": "早上",
+    "must": "必須",
+    "need": "需要",
+    "network": "網路",
+    "never": "從來沒有",
+    "new": "新的",
+    "number": "號碼",
+    "october": "十月",
+    "office": "辦公室",
+    "once": "一旦；一次",
+    "one": "一；一個",
+    "online": "上線的（back online 恢復上線）",
+    "outside": "在…外面",
+    "p": "（p.m. 下午）",
+    "password": "密碼",
+    "passwords": "密碼（複數）",
+    "period": "期間",
+    "phone": "手機",
+    "please": "請；拜託",
+    "prompt": "提示；要求",
+    "receive": "收到",
+    "reply": "回覆",
+    "required": "需要的；必須的",
+    "safety": "安全",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "security": "安全",
+    "send": "傳送",
+    "sent": "傳送（send 的過去式）",
+    "settings": "設定",
+    "shared": "共用的",
+    "sharing": "共用",
+    "speed": "速度",
+    "staff": "員工",
+    "subject": "主旨",
+    "such": "像是（such as）",
+    "sunday": "星期天",
+    "symbol": "符號",
+    "system": "系統",
+    "team": "團隊",
+    "three": "三",
+    "trouble": "困難；問題",
+    "twelve": "十二",
+    "unavailable": "無法使用的",
+    "upgrade": "升級",
+    "use": "使用",
+    "verify": "驗證；核對",
+    "weekend": "週末",
+    "will": "將會",
+    "work": "工作；作品"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the email?",
+     "options": [
+      "To announce that the company will buy new laptops",
+      "To tell staff about a system upgrade and what they need to do",
+      "To ask staff to work over the weekend",
+      "To report that some emails were lost"
+     ],
+     "answer": 1,
+     "explain": "信中說明週末系統要升級，以及升級後要重設密碼、驗證身分等等，所以目的是通知系統升級和員工要做的事。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will happen to emails sent from outside the company during the upgrade?",
+     "options": [
+      "They will be delivered after the system is working again.",
+      "They will be sent back to the people who wrote them.",
+      "They will be deleted automatically.",
+      "They will be forwarded to the Help Desk."
+     ],
+     "answer": 0,
+     "explain": "第二段說外部寄來的信「will not be lost; they will arrive once the system is back online」，系統恢復後就會收到。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is a requirement for the new password?",
+     "options": [
+      "It must be changed every three months.",
+      "It must be sent to Mr. Mendez.",
+      "It must be shorter than twelve characters.",
+      "It must contain a number and a symbol."
+     ],
+     "answer": 3,
+     "explain": "第三段說新密碼「must be at least twelve characters long and include a number and a symbol」，要有數字和符號，而且至少十二個字元。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"prompt\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "allow",
+      "remember",
+      "ask",
+      "hurry"
+     ],
+     "answer": 2,
+     "explain": "「the system will prompt you to choose a new password」是系統會「提示、要求」你設定新密碼，最接近 ask。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why should employees bring their work phones on Monday?",
+     "options": [
+      "To call the Help Desk about the upgrade",
+      "To receive a code that proves who they are",
+      "To download the latest security settings",
+      "To read the emails that arrived on Sunday"
+     ],
+     "answer": 1,
+     "explain": "第四段說會要求「verify your identity with a code sent to your work phone」，手機是用來收驗證碼確認身分的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about laptops used at home?",
+     "options": [
+      "They may not have the newest security settings.",
+      "They cannot be used after the upgrade.",
+      "They will be collected by the IT team.",
+      "They do not need new passwords."
+     ],
+     "answer": 0,
+     "explain": "第四段請在家用筆電的人在星期五前連上公司網路一次，「so that it can receive the latest security settings」，可見這些筆電可能還沒有最新的安全設定。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Invitation: A Lunchtime Talk on Healthy Habits",
+   "zhTitle": "邀請函：午間健康生活講座",
+   "topic": "健康",
+   "words": [
+    {
+     "en": "wellness",
+     "pos": "n.",
+     "ipa": "/ˈwelnəs/",
+     "zh": "健康；身心安好",
+     "exEn": "The gym offers a wellness program for seniors.",
+     "exZh": "這間健身房為長輩開設了健康課程。"
+    },
+    {
+     "en": "seminar",
+     "pos": "n.",
+     "ipa": "/ˈsemɪnɑːr/",
+     "zh": "講座；研討會",
+     "exEn": "I attended a seminar on online marketing.",
+     "exZh": "我參加了一場網路行銷講座。"
+    },
+    {
+     "en": "posture",
+     "pos": "n.",
+     "ipa": "/ˈpɑːstʃɚ/",
+     "zh": "姿勢；體態",
+     "exEn": "Good posture is important when you use a computer.",
+     "exZh": "用電腦時保持良好姿勢很重要。"
+    },
+    {
+     "en": "nutrition",
+     "pos": "n.",
+     "ipa": "/nuːˈtrɪʃən/",
+     "zh": "營養",
+     "exEn": "The class teaches kids about basic nutrition.",
+     "exZh": "這堂課教孩子基本的營養知識。"
+    },
+    {
+     "en": "refreshments",
+     "pos": "n.",
+     "ipa": "/rɪˈfreʃmənts/",
+     "zh": "茶點；點心飲料",
+     "exEn": "Refreshments will be served after the meeting.",
+     "exZh": "會後會提供茶點。"
+    },
+    {
+     "en": "limited",
+     "pos": "adj.",
+     "ipa": "/ˈlɪmɪtɪd/",
+     "zh": "有限的",
+     "exEn": "Space on the bus is limited, so come early.",
+     "exZh": "巴士座位有限，請早點來。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Our Wellness Committee is happy to invite all employees to a free seminar on simple habits that can make the workday more comfortable.",
+     "zh": "我們的健康促進委員會很高興邀請全體員工，參加一場免費講座，主題是能讓上班日更舒服的簡單習慣。",
+     "breakdown": [
+      [
+       "invite A to B",
+       "邀請 A 參加 B"
+      ],
+      [
+       "a free seminar on",
+       "一場關於…的免費講座"
+      ]
+     ]
+    },
+    {
+     "en": "Seating is limited to 40 people, so please sign up on the company website by November 7.",
+     "zh": "座位只有四十個，所以請在十一月七日前上公司網站報名。",
+     "breakdown": [
+      [
+       "is limited to",
+       "限定在…"
+      ],
+      [
+       "sign up",
+       "報名"
+      ]
+     ]
+    },
+    {
+     "en": "Staff who cannot attend in person can watch a live stream of the talk from their desks.",
+     "zh": "無法親自出席的同仁，可以在座位上觀看講座直播。",
+     "breakdown": [
+      [
+       "in person",
+       "親自"
+      ],
+      [
+       "a live stream of",
+       "…的直播"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Halcyon Telecom Wellness Program. You're invited to \"Small Changes, Better Days,\" a lunchtime seminar.",
+     "zh": "Halcyon 電信健康促進計畫。誠摯邀請您參加午間講座「小改變，好日子」。"
+    },
+    {
+     "en": "Do you often feel tired by the middle of the afternoon? Does your back hurt after a long day at your desk? Our Wellness Committee is happy to invite all employees to a free seminar on simple habits that can make the workday more comfortable.",
+     "zh": "你常常到了下午就覺得很累嗎？在辦公桌前坐了一整天，背會痛嗎？我們的健康促進委員會很高興邀請全體員工，參加一場免費講座，主題是能讓上班日更舒服的簡單習慣。"
+    },
+    {
+     "en": "The talk will be given by Ms. Vera Lindqvist, a fitness trainer who has worked with offices across Taiwan for more than ten years. She will cover three topics: how to set up your chair and screen for better posture, easy stretches you can do at your desk in under five minutes, and the basics of nutrition, such as drinking enough water and choosing balanced snacks. Please note that this talk offers general information about healthy living. Anyone with a specific health concern should speak with a doctor.",
+     "zh": "講者是 Vera Lindqvist 女士，她是一位健身教練，十多年來和台灣各地的辦公室合作。她會講三個主題：怎麼調整椅子和螢幕，讓姿勢更好；五分鐘內就能在座位上做完的簡單伸展；以及基本的營養觀念，例如喝足夠的水、選擇均衡的點心。請注意，這場講座提供的是健康生活的一般資訊。有特定健康問題的人，應該去請教醫生。"
+    },
+    {
+     "en": "Date: Wednesday, November 12. Time: 12:15 to 1:15 P.M. Place: Training Room 2, sixth floor. Light refreshments, including fruit and sandwiches, will be served. Seating is limited to 40 people, so please sign up on the company website by November 7. Staff who cannot attend in person can watch a live stream of the talk from their desks. Everyone who attends will receive a free water bottle. Questions? Contact Simon Achebe in Human Resources.",
+     "zh": "日期：十一月十二日星期三。時間：中午 12:15 到 1:15。地點：六樓第二訓練教室。現場會提供水果和三明治等輕食茶點。座位只有四十個，所以請在十一月七日前上公司網站報名。無法親自出席的同仁，可以在座位上觀看講座直播。每位出席者都會獲得一個免費水壺。有問題嗎？請聯絡人資部的 Simon Achebe。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "anyone": "任何人",
+    "attend": "出席；參加",
+    "attends": "出席；參加",
+    "back": "背",
+    "balanced": "均衡的",
+    "basics": "基本知識",
+    "better": "更好的；比較",
+    "bottle": "瓶子",
+    "cannot": "不能",
+    "chair": "椅子",
+    "changes": "改變",
+    "choosing": "選擇",
+    "comfortable": "舒適的",
+    "committee": "委員會",
+    "company": "公司",
+    "concern": "擔心的問題",
+    "contact": "聯絡",
+    "cover": "講到；涵蓋",
+    "date": "舞伴；約會對象；日期",
+    "day": "天",
+    "days": "天（複數）",
+    "desk": "辦公桌",
+    "desks": "辦公桌（複數）",
+    "doctor": "醫生",
+    "drinking": "喝",
+    "easy": "簡單的",
+    "employees": "員工（複數）",
+    "enough": "足夠的",
+    "everyone": "每個人",
+    "feel": "覺得",
+    "fitness": "健身",
+    "five": "五",
+    "floor": "樓層",
+    "free": "免費的；空閒的",
+    "fruit": "水果",
+    "general": "一般的",
+    "given": "（演講）由…主講",
+    "habits": "習慣（複數）",
+    "happy": "開心的",
+    "has": "有",
+    "health": "健康",
+    "healthy": "健康的",
+    "human": "人類（的）",
+    "hurt": "痛；受傷",
+    "including": "包括",
+    "information": "資訊",
+    "invite": "邀請",
+    "invited": "受邀的",
+    "light": "清淡的（light refreshments 輕食茶點）",
+    "limited": "有限的",
+    "live": "現場直播的",
+    "living": "生活",
+    "long": "長的；很久",
+    "lunchtime": "午餐時間的",
+    "m": "（p.m. 下午）",
+    "make": "做；製作",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "note": "注意（please note）",
+    "november": "十一月",
+    "nutrition": "營養",
+    "offers": "提供",
+    "offices": "辦公室（複數）",
+    "often": "常常",
+    "p": "（p.m. 下午）",
+    "people": "人們",
+    "person": "人（in person 親自）",
+    "place": "地點",
+    "please": "請；拜託",
+    "posture": "姿勢",
+    "program": "計畫；課程",
+    "questions": "問題（複數）",
+    "receive": "收到",
+    "refreshments": "茶點",
+    "resources": "資源；Human Resources 人力資源部",
+    "room": "房間",
+    "sandwiches": "三明治（複數）",
+    "screen": "螢幕；銀幕",
+    "seating": "座位",
+    "seminar": "講座",
+    "served": "供應（過去分詞）",
+    "set": "調整；設置（set up）",
+    "should": "應該",
+    "sign": "報名（sign up）",
+    "simple": "簡單的",
+    "sixth": "第六",
+    "small": "小的",
+    "snacks": "零食",
+    "speak": "說話",
+    "specific": "特定的",
+    "staff": "員工",
+    "stream": "串流（live stream 直播）",
+    "stretches": "伸展動作",
+    "such": "像是（such as）",
+    "taiwan": "台灣",
+    "talk": "說話",
+    "telecom": "電信",
+    "ten": "十",
+    "three": "三",
+    "time": "時間；次",
+    "tired": "累的",
+    "topics": "主題",
+    "trainer": "教練",
+    "training": "訓練（training room 訓練教室）",
+    "under": "在…下面",
+    "watch": "看",
+    "water": "水",
+    "website": "網站",
+    "wednesday": "星期三",
+    "wellness": "健康；身心安好",
+    "will": "將會",
+    "workday": "工作日；上班日",
+    "worked": "工作",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the notice?",
+     "options": [
+      "To announce the opening of a new company gym",
+      "To ask employees to see a doctor every year",
+      "To invite employees to a talk about healthy habits at work",
+      "To advertise a new line of healthy snacks"
+     ],
+     "answer": 2,
+     "explain": "通知一開始就「invite all employees to a free seminar on simple habits」，邀請員工參加一場談上班健康習慣的講座。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which topic will NOT be covered in the seminar?",
+     "options": [
+      "How to sit with better posture",
+      "How to sleep better at night",
+      "Stretches that can be done at a desk",
+      "Drinking enough water"
+     ],
+     "answer": 1,
+     "explain": "第三段列出的三個主題是：姿勢、座位上的伸展、基本營養（喝水和點心）。睡眠完全沒提到。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why should employees sign up early?",
+     "options": [
+      "There are only 40 seats.",
+      "The first 40 people will get free sandwiches.",
+      "The talk may be moved to another date.",
+      "Ms. Lindqvist needs to know their health problems."
+     ],
+     "answer": 0,
+     "explain": "第四段說「Seating is limited to 40 people, so please sign up ... by November 7」，因為座位有限，所以要早點報名。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"specific\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "common",
+      "minor",
+      "sudden",
+      "particular"
+     ],
+     "answer": 3,
+     "explain": "「a specific health concern」是指「某個特定的、具體的」健康問題，最接近 particular。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the seminar?",
+     "options": [
+      "It will last for the whole afternoon.",
+      "It is only for employees who work at a desk.",
+      "Employees can follow it without going to Training Room 2.",
+      "Employees must pay for the refreshments."
+     ],
+     "answer": 2,
+     "explain": "第四段說無法親自出席的人「can watch a live stream of the talk from their desks」，所以不去第二訓練教室也能看。講座只有一小時、免費。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will people at the seminar most likely do?",
+     "options": [
+      "Have their eyes checked",
+      "Try some easy stretches",
+      "Buy new office chairs",
+      "Fill out a medical form"
+     ],
+     "answer": 1,
+     "explain": "講者會教「easy stretches you can do at your desk in under five minutes」，所以參加的人最可能跟著做簡單的伸展。講座不提供醫療檢查。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Job Posting: Graphic Designer",
+   "zhTitle": "徵才廣告：平面設計師",
+   "topic": "徵才",
+   "words": [
+    {
+     "en": "seek",
+     "pos": "v.",
+     "ipa": "/siːk/",
+     "zh": "尋找；徵求",
+     "exEn": "The museum is seeking volunteers for the summer.",
+     "exZh": "博物館正在徵求暑期志工。"
+    },
+    {
+     "en": "relevant",
+     "pos": "adj.",
+     "ipa": "/ˈreləvənt/",
+     "zh": "相關的",
+     "exEn": "Please include only relevant information in your report.",
+     "exZh": "報告裡請只寫相關的資訊。"
+    },
+    {
+     "en": "proficient",
+     "pos": "adj.",
+     "ipa": "/prəˈfɪʃənt/",
+     "zh": "熟練的；精通的",
+     "exEn": "She is proficient in three languages.",
+     "exZh": "她精通三種語言。"
+    },
+    {
+     "en": "overseas",
+     "pos": "adj.",
+     "ipa": "/ˌoʊvɚˈsiːz/",
+     "zh": "海外的；國外的",
+     "exEn": "The company has many overseas customers.",
+     "exZh": "這家公司有很多海外客戶。"
+    },
+    {
+     "en": "competitive",
+     "pos": "adj.",
+     "ipa": "/kəmˈpetətɪv/",
+     "zh": "（價格、薪資）有競爭力的",
+     "exEn": "The shop sells laptops at competitive prices.",
+     "exZh": "這家店的筆電價格很有競爭力。"
+    },
+    {
+     "en": "portfolio",
+     "pos": "n.",
+     "ipa": "/pɔːrtˈfoʊlioʊ/",
+     "zh": "作品集",
+     "exEn": "He showed his portfolio at the job interview.",
+     "exZh": "他在面試時展示了自己的作品集。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Juniper Lane Toys is seeking a creative and careful Graphic Designer to join our marketing team in Taichung.",
+     "zh": "Juniper Lane 玩具公司正在徵求一位有創意又細心的平面設計師，加入我們在台中的行銷團隊。",
+     "breakdown": [
+      [
+       "is seeking",
+       "正在徵求"
+      ],
+      [
+       "join our marketing team",
+       "加入我們的行銷團隊"
+      ]
+     ]
+    },
+    {
+     "en": "As we prepare to launch a new line of learning games next spring, we need a designer who can help our products stand out on store shelves.",
+     "zh": "我們準備在明年春天推出一系列新的學習遊戲，所以需要一位能讓產品在店內貨架上脫穎而出的設計師。",
+     "breakdown": [
+      [
+       "As we prepare to",
+       "由於我們正準備…"
+      ],
+      [
+       "a new line of",
+       "一系列新的…"
+      ],
+      [
+       "stand out",
+       "引人注目；脫穎而出"
+      ]
+     ]
+    },
+    {
+     "en": "Applications without a portfolio will not be considered.",
+     "zh": "沒有附作品集的應徵資料將不予考慮。",
+     "breakdown": [
+      [
+       "Applications without",
+       "沒有…的應徵資料"
+      ],
+      [
+       "will not be considered",
+       "將不被考慮"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Juniper Lane Toys is seeking a creative and careful Graphic Designer to join our marketing team in Taichung. Founded in 2009, Juniper Lane makes wooden puzzles and board games for children and sells them in more than 300 stores across Asia. As we prepare to launch a new line of learning games next spring, we need a designer who can help our products stand out on store shelves.",
+     "zh": "Juniper Lane 玩具公司正在徵求一位有創意又細心的平面設計師，加入我們在台中的行銷團隊。Juniper Lane 創立於 2009 年，生產兒童木製拼圖和桌遊，在亞洲超過三百家店面販售。我們準備在明年春天推出一系列新的學習遊戲，所以需要一位能讓產品在店內貨架上脫穎而出的設計師。"
+    },
+    {
+     "en": "Responsibilities: Design packaging, product labels, and store displays. Create images for our website and social media pages. Work closely with our product and sales teams to meet tight deadlines. Help set up our booth at two toy fairs each year.",
+     "zh": "工作內容：設計產品包裝、商品標籤和店內陳列。為我們的網站和社群媒體頁面製作圖像。與產品團隊和業務團隊密切合作，在緊湊的期限內完成工作。每年協助布置兩場玩具展的攤位。"
+    },
+    {
+     "en": "Requirements: A degree in graphic design or a related field. At least two years of relevant work experience, preferably in packaging or consumer products. Proficient in common design software. Good communication skills in Mandarin. Basic English is a plus, as we work with several overseas clients.",
+     "zh": "應徵條件：平面設計或相關科系學位。至少兩年相關工作經驗，有包裝或消費性產品經驗者尤佳。能熟練使用常見的設計軟體。具備良好的中文溝通能力。會基本英文者加分，因為我們和好幾家海外客戶合作。"
+    },
+    {
+     "en": "We offer a competitive salary, a yearly bonus, and a hybrid schedule, with three days in the office and two days working from home. Employees also receive a 30 percent discount on all Juniper Lane products. To apply, please send your resume and a portfolio of five to ten recent projects through the Careers page of our website by March 14. Applications without a portfolio will not be considered. Only candidates chosen for an interview will be contacted.",
+     "zh": "我們提供有競爭力的薪資、年終獎金，以及混合辦公制度：三天進辦公室、兩天在家工作。員工購買所有 Juniper Lane 產品還可享七折優惠。有意應徵者，請在三月十四日前透過我們網站的「徵才」頁面，寄出履歷和一份包含五到十件近期作品的作品集。沒有附作品集的應徵資料將不予考慮。只有獲選面試的應徵者會收到通知。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "all": "全部",
+    "applications": "應徵資料（複數）",
+    "apply": "應徵",
+    "asia": "亞洲",
+    "basic": "基本的",
+    "board": "桌遊（board games）",
+    "bonus": "獎金",
+    "booth": "攤位",
+    "candidates": "應徵者",
+    "careers": "職涯；徵才（網頁名稱）",
+    "careful": "細心的",
+    "children": "孩子們",
+    "chosen": "選擇（過去分詞）",
+    "clients": "客戶（複數）",
+    "closely": "密切地",
+    "common": "常見的",
+    "communication": "溝通",
+    "competitive": "有競爭力的",
+    "considered": "考慮（過去分詞）",
+    "consumer": "消費者的",
+    "contacted": "聯絡（過去式）",
+    "create": "創造；創作",
+    "creative": "有創意的",
+    "days": "天（複數）",
+    "deadlines": "截止期限",
+    "degree": "學位",
+    "design": "設計",
+    "designer": "設計師",
+    "discount": "折扣",
+    "displays": "陳列；展示（複數）",
+    "each": "每一個",
+    "employees": "員工（複數）",
+    "english": "英文",
+    "experience": "經驗；經歷",
+    "fairs": "展覽會（複數）",
+    "field": "領域",
+    "five": "五",
+    "founded": "創立（過去分詞）",
+    "games": "遊戲",
+    "good": "好的",
+    "graphic": "平面（設計）的",
+    "help": "幫忙",
+    "home": "家",
+    "hybrid": "混合的",
+    "images": "影像（複數）",
+    "interview": "訪談；面試",
+    "join": "參加",
+    "labels": "標籤",
+    "launch": "推出",
+    "learning": "學習（的）",
+    "least": "至少（at least）",
+    "line": "（產品）系列",
+    "makes": "製造；生產",
+    "mandarin": "中文；華語",
+    "march": "三月",
+    "marketing": "行銷",
+    "media": "媒體；social media 社群媒體",
+    "meet": "趕上（期限）",
+    "more": "更多",
+    "need": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "offer": "提議；提供",
+    "office": "辦公室",
+    "only": "只有",
+    "overseas": "海外的",
+    "packaging": "包裝",
+    "page": "頁",
+    "pages": "頁（複數）",
+    "percent": "百分之…",
+    "please": "請；拜託",
+    "plus": "加分條件；優點",
+    "portfolio": "作品集",
+    "preferably": "最好是",
+    "prepare": "準備",
+    "product": "產品",
+    "products": "產品（複數）",
+    "proficient": "熟練的",
+    "projects": "專案；作品（複數）",
+    "puzzles": "拼圖（複數）",
+    "receive": "收到",
+    "recent": "最近的",
+    "related": "相關的",
+    "relevant": "相關的",
+    "requirements": "應徵條件；要求",
+    "responsibilities": "工作內容；職責",
+    "resume": "履歷",
+    "salary": "薪水",
+    "sales": "業務部；銷售",
+    "schedule": "（上班）時程",
+    "seeking": "徵求；尋找",
+    "sells": "賣",
+    "send": "傳送",
+    "set": "布置（set up）",
+    "several": "幾個",
+    "shelves": "貨架（複數）",
+    "skills": "能力；技能",
+    "social": "社群的",
+    "software": "軟體",
+    "spring": "春天",
+    "stand": "（stand out 脫穎而出）",
+    "store": "商店",
+    "stores": "商店（複數）",
+    "team": "隊伍",
+    "teams": "團隊（複數）",
+    "ten": "十",
+    "three": "三",
+    "through": "穿過",
+    "tight": "緊湊的",
+    "toy": "玩具",
+    "toys": "玩具（複數）",
+    "two": "二",
+    "website": "網站",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "wooden": "木頭做的",
+    "work": "工作；作品",
+    "working": "工作",
+    "year": "年",
+    "yearly": "每年的",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the advertisement?",
+     "options": [
+      "To announce a new line of learning games",
+      "To ask customers to review some board games",
+      "To invite designers to enter a contest",
+      "To find a person to fill a design position"
+     ],
+     "answer": 3,
+     "explain": "廣告一開頭就說公司「is seeking a ... Graphic Designer」，後面列出工作內容、條件和應徵方式，所以目的是徵求設計師。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is one of the responsibilities of the job?",
+     "options": [
+      "Selling products in stores",
+      "Making wooden puzzles",
+      "Designing packages for products",
+      "Teaching English to coworkers"
+     ],
+     "answer": 2,
+     "explain": "工作內容第一項就是「Design packaging, product labels, and store displays」，也就是設計產品包裝。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What must applicants send with their resume?",
+     "options": [
+      "A letter from a former manager",
+      "Examples of their recent work",
+      "A copy of their university degree",
+      "A list of overseas clients"
+     ],
+     "answer": 1,
+     "explain": "最後一段要求寄「a portfolio of five to ten recent projects」，作品集就是近期作品的範例，而且沒附作品集的不予考慮。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The phrase \"stand out\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "be easily noticed",
+      "be sold cheaply",
+      "be kept safe",
+      "be put away"
+     ],
+     "answer": 0,
+     "explain": "公司希望設計師能讓產品在貨架上「stand out」，也就是「引人注意、脫穎而出」，最接近 be easily noticed。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is the company most likely hiring now?",
+     "options": [
+      "Its current designer is moving overseas.",
+      "It is opening its first store in Asia.",
+      "It has just moved to Taichung.",
+      "It will soon release new products."
+     ],
+     "answer": 3,
+     "explain": "第一段說「As we prepare to launch a new line of learning games next spring, we need a designer」，可見是因為快要推出新產品才需要設計師。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Juniper Lane Toys?",
+     "options": [
+      "It was founded more than twenty years ago.",
+      "All of its employees work from home.",
+      "It does business with companies outside Taiwan.",
+      "It sells mostly video games."
+     ],
+     "answer": 2,
+     "explain": "廣告說產品在亞洲三百多家店販售，而且「we work with several overseas clients」，可以推知它和台灣以外的公司做生意。公司 2009 年創立，也不是做電玩。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Letter: Thank You from a Client",
+   "zhTitle": "信件：客戶的感謝信",
+   "topic": "商務",
+   "words": [
+    {
+     "en": "gratitude",
+     "pos": "n.",
+     "ipa": "/ˈɡrætətuːd/",
+     "zh": "感激；謝意",
+     "exEn": "She wrote a card to show her gratitude.",
+     "exZh": "她寫了一張卡片表達謝意。"
+    },
+    {
+     "en": "outstanding",
+     "pos": "adj.",
+     "ipa": "/aʊtˈstændɪŋ/",
+     "zh": "傑出的；出色的",
+     "exEn": "The hotel is known for its outstanding service.",
+     "exZh": "這家飯店以一流的服務聞名。"
+    },
+    {
+     "en": "overnight",
+     "pos": "adv.",
+     "ipa": "/ˌoʊvɚˈnaɪt/",
+     "zh": "一夜之間；連夜",
+     "exEn": "The workers fixed the road overnight.",
+     "exZh": "工人連夜把路修好了。"
+    },
+    {
+     "en": "exceed",
+     "pos": "v.",
+     "ipa": "/ɪkˈsiːd/",
+     "zh": "超過；超出",
+     "exEn": "Sales this year exceeded our goal.",
+     "exZh": "今年的銷售額超過了我們的目標。"
+    },
+    {
+     "en": "expectation",
+     "pos": "n.",
+     "ipa": "/ˌekspekˈteɪʃən/",
+     "zh": "期望；預期",
+     "exEn": "The movie did not meet my expectations.",
+     "exZh": "這部電影沒有達到我的期望。"
+    },
+    {
+     "en": "partnership",
+     "pos": "n.",
+     "ipa": "/ˈpɑːrtnɚʃɪp/",
+     "zh": "合作關係；夥伴關係",
+     "exEn": "The two schools formed a partnership last year.",
+     "exZh": "這兩所學校去年建立了合作關係。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I am writing to express my gratitude for the outstanding work your team did for us last month.",
+     "zh": "我寫這封信，是要感謝貴團隊上個月為我們完成的出色工作。",
+     "breakdown": [
+      [
+       "express my gratitude for",
+       "表達我對…的感謝"
+      ],
+      [
+       "the outstanding work",
+       "出色的工作"
+      ]
+     ]
+    },
+    {
+     "en": "The error was ours, not yours, yet your staff agreed to print 2,000 new copies overnight.",
+     "zh": "錯誤是我們造成的，不是你們，但貴公司的員工仍答應連夜重印兩千份。",
+     "breakdown": [
+      [
+       "The error was ours, not yours",
+       "錯在我們，不在你們"
+      ],
+      [
+       "yet",
+       "但是；然而"
+      ],
+      [
+       "overnight",
+       "連夜"
+      ]
+     ]
+    },
+    {
+     "en": "Your service truly exceeded our expectations.",
+     "zh": "貴公司的服務真的超出了我們的期望。",
+     "breakdown": [
+      [
+       "exceed one's expectations",
+       "超出某人的期望"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Glenhaven Events, 18 Rowan Street, Tainan. May 6. Mr. Desmond Kerr, Customer Service Manager, Redfern Printing.",
+     "zh": "Glenhaven 活動公司，台南市 Rowan 街 18 號。五月六日。Redfern 印刷公司客服經理 Desmond Kerr 先生。"
+    },
+    {
+     "en": "Dear Mr. Kerr, I am writing to express my gratitude for the outstanding work your team did for us last month. As you know, Glenhaven Events organized the Southern Food Fair at the end of April, and Redfern Printing produced all of our posters, signs, and visitor guides.",
+     "zh": "親愛的 Kerr 先生：我寫這封信，是要感謝貴團隊上個月為我們完成的出色工作。如您所知，Glenhaven 活動公司在四月底舉辦了南部美食展，所有的海報、指示牌和參觀手冊都是由 Redfern 印刷公司製作的。"
+    },
+    {
+     "en": "Two days before the fair, we discovered a serious mistake in the visitor guide: the map showed the wrong locations for nearly half of the food stands. The error was ours, not yours, yet your staff agreed to print 2,000 new copies overnight. Ms. Olga Petrov from your design team even stayed late to help us correct the map. Thanks to her, the new guides were delivered at 7:00 A.M. on the first day, an hour before the gates opened.",
+     "zh": "美食展開始前兩天，我們發現參觀手冊裡有一個嚴重錯誤：地圖上將近一半攤位的位置都標錯了。錯誤是我們造成的，不是你們，但貴公司的員工仍答應連夜重印兩千份。貴公司設計團隊的 Olga Petrov 女士甚至留下來加班，幫我們修正地圖。多虧了她，新的手冊在第一天早上七點就送到了，比開門時間早了一個小時。"
+    },
+    {
+     "en": "The fair attracted more than 15,000 visitors, far more than we had expected, and many of them told us how easy the guide was to use. Your service truly exceeded our expectations.",
+     "zh": "這次美食展吸引了超過一萬五千名參觀者，遠遠超過我們的預期，很多人還跟我們說手冊非常好用。貴公司的服務真的超出了我們的期望。"
+    },
+    {
+     "en": "We have worked with several printers over the years, but none has been as reliable as Redfern. We are already planning a winter market for December, and we would be happy to continue our partnership. I will call you next week to discuss the details. Please share this letter with Ms. Petrov and the rest of your team. Sincerely, Harriet Quinn, Owner, Glenhaven Events",
+     "zh": "這些年來我們和好幾家印刷廠合作過，但沒有一家像 Redfern 這麼可靠。我們已經在規劃十二月的冬季市集，很希望能繼續和貴公司合作。我下週會打電話給您討論細節。請把這封信也轉給 Petrov 女士和貴團隊的其他成員。Glenhaven 活動公司負責人 Harriet Quinn 敬上"
+    }
+   ],
+   "gloss": {
+    "agreed": "同意",
+    "all": "全部",
+    "already": "已經",
+    "april": "四月",
+    "attracted": "吸引",
+    "before": "在…之前",
+    "call": "叫；打電話",
+    "continue": "繼續",
+    "copies": "份（複數）",
+    "correct": "正確的",
+    "customer": "顧客",
+    "day": "天",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "december": "十二月",
+    "delivered": "送達（過去分詞）",
+    "design": "設計",
+    "details": "細節",
+    "discovered": "發現",
+    "discuss": "討論",
+    "easy": "簡單的",
+    "end": "結尾",
+    "error": "錯誤",
+    "even": "甚至；連",
+    "events": "活動（公司名）",
+    "exceeded": "超出",
+    "expectations": "期望（複數）",
+    "expected": "預期",
+    "express": "表達",
+    "fair": "展覽；博覽會",
+    "far": "遠的",
+    "first": "第一",
+    "food": "食物",
+    "gates": "大門（複數）",
+    "gratitude": "感謝",
+    "guide": "手冊；導覽",
+    "guides": "手冊（複數）",
+    "half": "一半",
+    "happy": "開心的",
+    "has": "有",
+    "have": "有",
+    "help": "幫忙",
+    "hour": "小時",
+    "know": "認識；知道",
+    "last": "最後的",
+    "late": "晚（stay late 留到很晚）",
+    "letter": "信",
+    "locations": "位置（複數）",
+    "m": "（p.m. 下午）",
+    "manager": "經理",
+    "many": "很多",
+    "map": "地圖",
+    "market": "市集",
+    "mistake": "錯誤",
+    "month": "月",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "nearly": "將近",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "none": "沒有一個",
+    "opened": "打開了",
+    "organized": "舉辦",
+    "ours": "我們的",
+    "outstanding": "出色的",
+    "overnight": "連夜",
+    "owner": "負責人；老闆",
+    "partnership": "合作關係",
+    "planning": "計畫",
+    "please": "請；拜託",
+    "posters": "海報（複數）",
+    "print": "印刷",
+    "printers": "印刷廠（複數）",
+    "printing": "印刷",
+    "produced": "生產（過去分詞）",
+    "reliable": "可靠的",
+    "rest": "其餘的（the rest of）",
+    "serious": "嚴重的",
+    "service": "服務；customer service 客服",
+    "several": "幾個",
+    "share": "分享",
+    "showed": "顯示",
+    "signs": "指示牌（複數）",
+    "sincerely": "敬上（信末用語）",
+    "southern": "南部的",
+    "staff": "員工",
+    "stands": "攤位（複數）",
+    "stayed": "留下（stay late 留下加班）",
+    "street": "街道",
+    "team": "團隊",
+    "thanks": "謝謝",
+    "told": "告訴（tell 的過去式）",
+    "truly": "真正地；確實",
+    "two": "二",
+    "use": "使用",
+    "visitor": "參觀者的",
+    "visitors": "參觀者",
+    "week": "星期",
+    "will": "將會",
+    "winter": "冬天；冬季",
+    "work": "工作；作品",
+    "worked": "工作",
+    "writing": "寫",
+    "wrong": "錯的；不對勁",
+    "years": "年；歲",
+    "yet": "然而；但是",
+    "yours": "你們的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "Why did Ms. Quinn write the letter?",
+     "options": [
+      "To thank a company for its help with an event",
+      "To complain about a mistake in a visitor guide",
+      "To ask for a discount on a printing order",
+      "To invite Mr. Kerr to a food fair"
+     ],
+     "answer": 0,
+     "explain": "信一開頭就說「I am writing to express my gratitude」，感謝 Redfern 印刷公司在美食展上的幫忙，所以是感謝信。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What problem happened before the fair?",
+     "options": [
+      "The posters were delivered to the wrong place.",
+      "Not enough food stands signed up.",
+      "The printing company lost the design files.",
+      "A map in the visitor guide had many errors."
+     ],
+     "answer": 3,
+     "explain": "第三段說「the map showed the wrong locations for nearly half of the food stands」，手冊地圖上將近一半攤位位置都錯了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the letter, who caused the mistake?",
+     "options": [
+      "Redfern Printing",
+      "Ms. Petrov",
+      "Glenhaven Events",
+      "The food stand owners"
+     ],
+     "answer": 2,
+     "explain": "第三段寫「The error was ours, not yours」，ours 指的是寫信的 Glenhaven 活動公司。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"attracted\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "paid",
+      "drew",
+      "named",
+      "refused"
+     ],
+     "answer": 1,
+     "explain": "「The fair attracted more than 15,000 visitors」是說美食展「吸引」了很多人來，最接近 drew（吸引、招來）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Glenhaven Events?",
+     "options": [
+      "It would like to work with Redfern Printing again.",
+      "It plans to hire Ms. Petrov.",
+      "It has never worked with other printers.",
+      "It will hold another food fair next April."
+     ],
+     "answer": 0,
+     "explain": "最後一段說正在規劃十二月的冬季市集，「we would be happy to continue our partnership」，表示想再和 Redfern 合作。信上說他們跟好幾家印刷廠合作過。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will Ms. Quinn most likely do next week?",
+     "options": [
+      "Visit the Redfern Printing factory",
+      "Print more visitor guides",
+      "Send a survey to the visitors of the fair",
+      "Talk with Mr. Kerr about a new project"
+     ],
+     "answer": 3,
+     "explain": "最後一段說「I will call you next week to discuss the details」，指的是冬季市集的合作細節，所以她下週最可能和 Kerr 先生談新的案子。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Email: Vote for This Year's Company Trip",
+   "zhTitle": "電子郵件：年度員工旅遊投票",
+   "topic": "旅遊",
+   "words": [
+    {
+     "en": "annual",
+     "pos": "adj.",
+     "ipa": "/ˈænjuəl/",
+     "zh": "一年一度的；每年的",
+     "exEn": "The school holds an annual sports day in May.",
+     "exZh": "學校每年五月舉辦一次運動會。"
+    },
+    {
+     "en": "destination",
+     "pos": "n.",
+     "ipa": "/ˌdestɪˈneɪʃən/",
+     "zh": "目的地",
+     "exEn": "Kyoto is a popular destination for tourists.",
+     "exZh": "京都是很受歡迎的觀光地點。"
+    },
+    {
+     "en": "cast",
+     "pos": "v.",
+     "ipa": "/kæst/",
+     "zh": "投（票）",
+     "exEn": "Over 500 students cast their votes for class leader.",
+     "exZh": "超過五百名學生投票選班長。"
+    },
+    {
+     "en": "majority",
+     "pos": "n.",
+     "ipa": "/məˈdʒɔːrəti/",
+     "zh": "多數；過半數",
+     "exEn": "The majority of the class wanted a pizza party.",
+     "exZh": "班上大多數人想辦披薩派對。"
+    },
+    {
+     "en": "finalize",
+     "pos": "v.",
+     "ipa": "/ˈfaɪnəlaɪz/",
+     "zh": "定案；最後確定",
+     "exEn": "We will finalize the plan next week.",
+     "exZh": "我們下週會把計畫定案。"
+    },
+    {
+     "en": "preference",
+     "pos": "n.",
+     "ipa": "/ˈprefərəns/",
+     "zh": "偏好；喜好",
+     "exEn": "Do you have a preference for window or aisle seats?",
+     "exZh": "你比較喜歡靠窗還是靠走道的座位？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "This year, the Social Committee has narrowed down the many suggestions we received to three destinations.",
+     "zh": "今年，聯誼委員會把收到的許多建議，縮小到三個地點。",
+     "breakdown": [
+      [
+       "narrow down A to B",
+       "把 A 縮小範圍到 B"
+      ],
+      [
+       "the many suggestions we received",
+       "我們收到的許多建議"
+      ]
+     ]
+    },
+    {
+     "en": "The destination that receives the majority of votes will be announced at the staff meeting on September 15.",
+     "zh": "得到過半數票的地點，會在九月十五日的員工會議上公布。",
+     "breakdown": [
+      [
+       "that receives the majority of votes",
+       "得到過半數票的"
+      ],
+      [
+       "will be announced",
+       "將會被公布"
+      ]
+     ]
+    },
+    {
+     "en": "If no option gets more than half of the votes, we will hold a second round between the top two choices.",
+     "zh": "如果沒有任何選項得票超過一半，我們會在前兩名之間進行第二輪投票。",
+     "breakdown": [
+      [
+       "more than half of",
+       "超過一半的"
+      ],
+      [
+       "hold a second round",
+       "舉行第二輪"
+      ],
+      [
+       "the top two choices",
+       "前兩名的選項"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: All staff. From: Yvonne Tan, Social Committee, Ardent Software. Subject: Help us choose this year's company trip!",
+     "zh": "收件人：全體同仁。寄件人：Ardent 軟體公司聯誼委員會陳 Yvonne。主旨：幫我們選出今年的員工旅遊地點！"
+    },
+    {
+     "en": "It's that time of year again! Our annual company trip will take place on Friday, October 24, and Saturday, October 25. This year, the Social Committee has narrowed down the many suggestions we received to three destinations. Please read the descriptions below and cast your vote by Friday, September 12.",
+     "zh": "又到了每年這個時候！我們一年一度的員工旅遊將在十月二十四日星期五和十月二十五日星期六舉行。今年，聯誼委員會把收到的許多建議，縮小到三個地點。請閱讀下面的介紹，並在九月十二日星期五前投下你的一票。"
+    },
+    {
+     "en": "Option A, Hualien: Take the train down the east coast, walk the trails of Taroko Gorge, and spend the night at a hotel near the ocean. This trip includes about four hours of walking, so it is best for people who enjoy being active. Option B, Sun Moon Lake: Enjoy a boat ride, ride bicycles along the lake, and visit a tea farm. We will travel by private bus from our Taipei office, about four hours each way. Option C, Yilan: A shorter trip with a cooking class, a hot spring visit, and a free afternoon. Since Yilan is only about an hour away by bus, staff may return home on Friday night if they wish.",
+     "zh": "選項 A，花蓮：搭火車沿著東海岸南下，走太魯閣峽谷的步道，晚上住在靠海的飯店。這個行程大約要走四個小時的路，最適合喜歡活動身體的人。選項 B，日月潭：搭船遊湖、沿著湖邊騎腳踏車，並參觀一座茶園。我們會從台北辦公室搭包車前往，單程大約四小時。選項 C，宜蘭：比較短的行程，包括烹飪課、泡溫泉和一個自由活動的下午。因為搭巴士到宜蘭只要大約一小時，想回家的同仁星期五晚上可以先回家。"
+    },
+    {
+     "en": "The destination that receives the majority of votes will be announced at the staff meeting on September 15. If no option gets more than half of the votes, we will hold a second round between the top two choices. Family members are welcome to join for an extra fee, which we will finalize once the destination is chosen. To vote, click the link below. You may also tell us about any preferences you have, such as food needs or room arrangements.",
+     "zh": "得到過半數票的地點，會在九月十五日的員工會議上公布。如果沒有任何選項得票超過一半，我們會在前兩名之間進行第二輪投票。歡迎家人一起參加，但需另外付費，費用會在地點選定後確定。要投票，請點選下方連結。你也可以告訴我們你的任何偏好，例如飲食需求或房間安排。"
+    }
+   ],
+   "gloss": {
+    "active": "愛活動的",
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "along": "沿著",
+    "announced": "宣布（過去式）",
+    "annual": "一年一度的",
+    "any": "任何",
+    "arrangements": "安排",
+    "away": "遠（an hour away 一小時路程）",
+    "b": "B（代號）",
+    "below": "在…下面",
+    "best": "最好的",
+    "between": "在…之間",
+    "bicycles": "腳踏車（複數）",
+    "boat": "船",
+    "bus": "公車",
+    "c": "C（選項代號）",
+    "cast": "投（票）",
+    "choices": "選擇",
+    "choose": "選擇",
+    "chosen": "選定（過去分詞）",
+    "class": "課（cooking class 烹飪課）",
+    "click": "點擊",
+    "coast": "海岸",
+    "committee": "委員會",
+    "company": "公司",
+    "cooking": "烹飪",
+    "descriptions": "說明；介紹（複數）",
+    "destination": "目的地",
+    "destinations": "目的地（複數）",
+    "down": "沿著…往下；（narrow down 縮小範圍）",
+    "each": "每一個",
+    "east": "東邊的",
+    "enjoy": "享受",
+    "extra": "額外的",
+    "family": "家人",
+    "farm": "農場（tea farm 茶園）",
+    "fee": "費用",
+    "finalize": "定案；確定",
+    "food": "食物",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "gets": "得到",
+    "gorge": "峽谷",
+    "half": "一半",
+    "has": "有",
+    "have": "有",
+    "help": "幫忙",
+    "hold": "舉行",
+    "home": "家",
+    "hot": "熱的（hot spring 溫泉）",
+    "hotel": "飯店",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "includes": "包括",
+    "join": "參加",
+    "lake": "湖",
+    "link": "連結",
+    "majority": "過半數；多數",
+    "many": "很多",
+    "meeting": "會議",
+    "members": "成員",
+    "moon": "（Sun Moon Lake 日月潭）",
+    "more": "更多",
+    "narrowed": "縮小（narrow down 縮小範圍）",
+    "near": "近的",
+    "needs": "需求（複數）",
+    "night": "晚上",
+    "ocean": "海洋",
+    "october": "十月",
+    "office": "辦公室",
+    "once": "一次",
+    "only": "只有",
+    "option": "選項",
+    "people": "人們",
+    "place": "舉行（take place）",
+    "please": "請；拜託",
+    "preferences": "偏好（複數）",
+    "private": "私人的；包租的",
+    "read": "讀",
+    "received": "收到",
+    "receives": "得到",
+    "return": "回（家）",
+    "ride": "搭乘",
+    "room": "房間",
+    "round": "一輪",
+    "saturday": "星期六",
+    "second": "第二；一秒",
+    "september": "九月",
+    "shorter": "較短的",
+    "since": "自從",
+    "social": "聯誼的；社交的",
+    "software": "軟體",
+    "spend": "度過",
+    "spring": "溫泉（hot spring）",
+    "staff": "員工",
+    "subject": "主旨",
+    "such": "像是（such as）",
+    "suggestions": "建議（複數）",
+    "sun": "（Sun Moon Lake 日月潭）",
+    "taipei": "台北",
+    "take": "搭（火車）；（take place 舉行）",
+    "tea": "茶",
+    "tell": "說；告訴",
+    "three": "三",
+    "time": "時候（that time of year 每年這個時候）",
+    "top": "最前面的（top two 前兩名）",
+    "trails": "步道（複數）",
+    "train": "火車",
+    "travel": "前往；移動",
+    "trip": "旅行",
+    "two": "二",
+    "visit": "參觀；造訪",
+    "vote": "投票；一票",
+    "votes": "選票（複數）",
+    "walk": "走（步道）",
+    "walking": "走路",
+    "way": "方式（by the way 對了）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "will": "將會",
+    "wish": "想要；希望",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the email?",
+     "options": [
+      "To announce the results of a vote",
+      "To ask employees to help choose a place for a trip",
+      "To invite employees to a cooking class",
+      "To explain a new rule about time off"
+     ],
+     "answer": 1,
+     "explain": "信中介紹三個旅遊地點，並請大家「cast your vote by Friday, September 12」，目的是請員工投票選出員工旅遊地點。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When will the winning destination be announced?",
+     "options": [
+      "On September 15",
+      "On September 12",
+      "On October 24",
+      "On October 25"
+     ],
+     "answer": 0,
+     "explain": "第三段說得到過半數票的地點「will be announced at the staff meeting on September 15」。九月十二日是投票截止日。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which option would be best for staff who want to sleep at home on Friday night?",
+     "options": [
+      "Option A",
+      "Option B",
+      "None of the options",
+      "Option C"
+     ],
+     "answer": 3,
+     "explain": "選項 C 宜蘭離公司只有大約一小時車程，「staff may return home on Friday night if they wish」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The phrase \"narrowed down\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "explained",
+      "increased",
+      "reduced",
+      "copied"
+     ],
+     "answer": 2,
+     "explain": "委員會把「the many suggestions」縮小到「three destinations」，從很多個變成三個，所以是「減少、縮小範圍」，最接近 reduced。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What can be inferred about Option A?",
+     "options": [
+      "It is the shortest of the three trips.",
+      "It may not be a good choice for people who dislike long walks.",
+      "It is the most expensive option.",
+      "It does not include a hotel stay."
+     ],
+     "answer": 1,
+     "explain": "選項 A 要走大約四小時的步道，而且「best for people who enjoy being active」，可以推知不喜歡走長路的人不太適合。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the cost for family members?",
+     "options": [
+      "It has not been decided yet.",
+      "It is the same for all three options.",
+      "It will be paid by the company.",
+      "It was announced at the last staff meeting."
+     ],
+     "answer": 0,
+     "explain": "最後一段說家人參加的額外費用「we will finalize once the destination is chosen」，要等地點選定才會確定，所以現在還沒決定。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Memo: A New Way to Claim Expenses",
+   "zhTitle": "備忘錄：報帳流程變更",
+   "topic": "財務",
+   "words": [
+    {
+     "en": "procedure",
+     "pos": "n.",
+     "ipa": "/prəˈsiːdʒɚ/",
+     "zh": "程序；手續",
+     "exEn": "Please follow the safety procedure during a fire drill.",
+     "exZh": "消防演習時請遵守安全程序。"
+    },
+    {
+     "en": "process",
+     "pos": "v.",
+     "ipa": "/ˈprɑːses/",
+     "zh": "處理（文件、申請等）",
+     "exEn": "It takes two days to process your order.",
+     "exZh": "處理您的訂單需要兩天。"
+    },
+    {
+     "en": "itemized",
+     "pos": "adj.",
+     "ipa": "/ˈaɪtəmaɪzd/",
+     "zh": "逐項列出的；有明細的",
+     "exEn": "Ask the store for an itemized bill.",
+     "exZh": "跟店家要一張有明細的帳單。"
+    },
+    {
+     "en": "eligible",
+     "pos": "adj.",
+     "ipa": "/ˈelɪdʒəbəl/",
+     "zh": "有資格的；符合條件的",
+     "exEn": "Students under 18 are eligible for a free ticket.",
+     "exZh": "十八歲以下的學生可以免費入場。"
+    },
+    {
+     "en": "retain",
+     "pos": "v.",
+     "ipa": "/rɪˈteɪn/",
+     "zh": "保留；保存",
+     "exEn": "Please retain this letter for your records.",
+     "exZh": "請保留這封信，以備日後查閱。"
+    },
+    {
+     "en": "auditor",
+     "pos": "n.",
+     "ipa": "/ˈɔːdɪtɚ/",
+     "zh": "查帳員；稽核人員",
+     "exEn": "The auditors checked the company's accounts.",
+     "exZh": "稽核人員檢查了公司的帳目。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Under the current system, claims usually take about three weeks to process.",
+     "zh": "在現行制度下，報帳申請通常要大約三週才會處理完。",
+     "breakdown": [
+      [
+       "Under the current system",
+       "在現行制度下"
+      ],
+      [
+       "take about three weeks to process",
+       "要花大約三週處理"
+      ]
+     ]
+    },
+    {
+     "en": "Receipts must be itemized, showing each product or service and its price.",
+     "zh": "收據必須有明細，列出每一項商品或服務及其價格。",
+     "breakdown": [
+      [
+       "must be itemized",
+       "必須逐項列出"
+      ],
+      [
+       "showing ...",
+       "（分詞構句）顯示出…"
+      ]
+     ]
+    },
+    {
+     "en": "Although the system is digital, please retain your original paper receipts for six months, as our auditors may ask to see them.",
+     "zh": "雖然這套系統是數位的，但請把紙本收據正本保留六個月，因為稽核人員可能會要求查看。",
+     "breakdown": [
+      [
+       "Although",
+       "雖然"
+      ],
+      [
+       "retain your original paper receipts",
+       "保留紙本收據正本"
+      ],
+      [
+       "as",
+       "因為"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "MEMO. To: All staff, Kestrel Engineering. From: Malcolm Shaw, Finance Department. Date: January 5. Subject: New procedure for expense claims",
+     "zh": "備忘錄。收件人：Kestrel 工程公司全體同仁。寄件人：財務部 Malcolm Shaw。日期：一月五日。主旨：報帳的新程序"
+    },
+    {
+     "en": "Beginning February 1, all expense claims must be submitted through the new Expenses page on our company website instead of on paper forms. The change is part of our effort to reduce paperwork and pay employees back more quickly. Under the current system, claims usually take about three weeks to process. With the new page, we expect most payments to be made within seven working days.",
+     "zh": "從二月一日起，所有報帳申請都必須透過公司網站上新的「報帳」頁面提交，不再使用紙本表單。這項改變是我們減少紙上作業、加快付款給員工的努力之一。在現行制度下，報帳申請通常要大約三週才會處理完。改用新頁面後，我們預計大部分款項能在七個工作天內付清。"
+    },
+    {
+     "en": "To make a claim, simply take a clear photo of each receipt, upload it to the Expenses page, and add a short note explaining the purpose of the expense. Receipts must be itemized, showing each product or service and its price. Credit card slips that show only a total amount will not be accepted.",
+     "zh": "要申請報帳，只要把每張收據拍一張清楚的照片，上傳到「報帳」頁面，再加上一段簡短說明，解釋這筆費用的用途。收據必須有明細，列出每一項商品或服務及其價格。只顯示總金額的信用卡簽單將不被受理。"
+    },
+    {
+     "en": "Please note that some rules have not changed. Claims must still be made within 30 days of the purchase, and meals are eligible for repayment only when you are traveling for work or meeting with clients. Your manager must also approve each claim before it reaches the Finance Department.",
+     "zh": "請注意，有些規定沒有改變。報帳仍然必須在消費後三十天內提出，而且只有在出差或和客戶開會時，餐費才可以報帳。每一筆申請也仍然要先經過你的主管核准，才會送到財務部。"
+    },
+    {
+     "en": "Although the system is digital, please retain your original paper receipts for six months, as our auditors may ask to see them. Paper forms will be accepted until January 31 only. Training sessions on the new system will be held on January 20 and 22, and a sign-up sheet is posted outside my office.",
+     "zh": "雖然這套系統是數位的，但請把紙本收據正本保留六個月，因為稽核人員可能會要求查看。紙本表單只受理到一月三十一日。新系統的教學課程會在一月二十日和二十二日舉行，報名表貼在我的辦公室門外。"
+    }
+   ],
+   "gloss": {
+    "accepted": "被接受；錄取",
+    "add": "加入",
+    "all": "全部",
+    "although": "雖然",
+    "amount": "金額",
+    "approve": "核准",
+    "ask": "問；要求",
+    "auditors": "稽核人員；查帳員",
+    "back": "回來（pay back 付還）",
+    "before": "在…之前",
+    "beginning": "從…開始（beginning February 1 從二月一日起）",
+    "card": "卡（credit card 信用卡）",
+    "change": "改變",
+    "changed": "改變（過去式）",
+    "claim": "申請報帳",
+    "claims": "報帳申請（複數）",
+    "clear": "清楚的",
+    "clients": "客戶（複數）",
+    "company": "公司",
+    "credit": "信用（credit card 信用卡）",
+    "current": "目前的；現行的",
+    "date": "日期",
+    "days": "天（複數）",
+    "department": "部門",
+    "digital": "數位的",
+    "each": "每一個",
+    "effort": "努力",
+    "eligible": "有資格的；可以（報帳）的",
+    "employees": "員工（複數）",
+    "engineering": "工程",
+    "expect": "預計",
+    "expense": "費用；開支",
+    "expenses": "費用；報帳（頁面名稱）",
+    "explaining": "解釋",
+    "february": "二月",
+    "finance": "財務",
+    "forms": "表單（複數）",
+    "have": "有",
+    "held": "舉行（過去分詞）",
+    "instead": "反而；代替",
+    "itemized": "有明細的；逐項列出的",
+    "january": "一月",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "manager": "經理",
+    "meals": "餐（複數）",
+    "meeting": "會議",
+    "memo": "備忘錄",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "must": "必須",
+    "new": "新的",
+    "note": "說明；短箋",
+    "office": "辦公室",
+    "only": "只有",
+    "original": "原本的；正本的",
+    "outside": "在…外面",
+    "page": "頁",
+    "paper": "紙本的",
+    "paperwork": "書面作業；文書工作",
+    "part": "一部分",
+    "pay": "付錢",
+    "payments": "款項（複數）",
+    "photo": "照片",
+    "please": "請；拜託",
+    "posted": "張貼（過去分詞）",
+    "price": "價格",
+    "procedure": "程序；手續",
+    "process": "處理",
+    "product": "產品",
+    "purchase": "購買；消費",
+    "purpose": "目的；on purpose 故意地",
+    "quickly": "很快地",
+    "reaches": "送到；到達",
+    "receipt": "收據",
+    "receipts": "收據（複數）",
+    "reduce": "減少",
+    "repayment": "償還；報帳",
+    "retain": "保留",
+    "rules": "規則",
+    "see": "看見",
+    "service": "服務",
+    "sessions": "課程（training session 教學課）",
+    "seven": "七",
+    "sheet": "（一張）表單",
+    "short": "短的",
+    "show": "顯示",
+    "showing": "顯示；列出",
+    "sign": "報名（sign-up sheet 報名表）",
+    "simply": "只是",
+    "six": "六",
+    "slips": "單據；簽單（複數）",
+    "some": "一些",
+    "staff": "員工",
+    "still": "還是；仍然",
+    "subject": "主旨",
+    "submitted": "投件；提交（過去式）",
+    "system": "系統",
+    "take": "拍（照片）；花（時間）",
+    "three": "三",
+    "through": "穿過",
+    "total": "總計的",
+    "training": "訓練",
+    "traveling": "出差；旅行",
+    "under": "在…之下（under the current system 在現行制度下）",
+    "until": "直到",
+    "upload": "上傳",
+    "usually": "通常",
+    "website": "網站",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "within": "在…之內",
+    "work": "工作；作品",
+    "working": "工作的（working days 工作天）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the memo?",
+     "options": [
+      "To announce a cut in travel spending",
+      "To ask employees to take fewer client meetings",
+      "To explain a new way of submitting expense claims",
+      "To introduce a new manager in the Finance Department"
+     ],
+     "answer": 2,
+     "explain": "備忘錄說明從二月一日起報帳要改用網站上的「報帳」頁面，以及新的上傳方式，所以目的是說明新的報帳方式。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is one reason for the change?",
+     "options": [
+      "To hire more auditors",
+      "To pay employees back faster",
+      "To stop paying for meals",
+      "To make managers approve fewer claims"
+     ],
+     "answer": 1,
+     "explain": "第二段說這項改變是為了「reduce paperwork and pay employees back more quickly」，從大約三週縮短到七個工作天內。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which document will NOT be accepted with a claim?",
+     "options": [
+      "A card slip that shows only the total amount",
+      "A clear photo of an itemized receipt",
+      "A receipt from a business lunch with a client",
+      "A receipt from a work trip"
+     ],
+     "answer": 0,
+     "explain": "第三段說「Credit card slips that show only a total amount will not be accepted」，只有總金額的簽單不受理。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"retain\" in paragraph 5 is closest in meaning to",
+     "options": [
+      "sign",
+      "throw away",
+      "copy",
+      "keep"
+     ],
+     "answer": 3,
+     "explain": "「retain your original paper receipts for six months, as our auditors may ask to see them」，因為稽核人員可能要看，所以要「保留」六個月，最接近 keep。"
+    },
+    {
+     "type": "infer",
+     "prompt": "An employee eats lunch alone near the office on a normal workday. What is suggested about the cost of the meal?",
+     "options": [
+      "It will be paid within seven working days.",
+      "It must be approved by Mr. Shaw.",
+      "It cannot be claimed as an expense.",
+      "It can be claimed if the receipt is itemized."
+     ],
+     "answer": 2,
+     "explain": "第四段說餐費只有在「traveling for work or meeting with clients」時才能報帳。平常上班自己吃午餐兩者都不是，所以不能報帳。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will most likely happen to a paper claim form that arrives on February 3?",
+     "options": [
+      "It will be processed in three weeks.",
+      "It will not be accepted.",
+      "It will be sent to the auditors.",
+      "It will be paid within seven days."
+     ],
+     "answer": 1,
+     "explain": "第五段說「Paper forms will be accepted until January 31 only」，二月三日才送到的紙本表單已經超過期限，所以不會被受理。"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Email: A Supplier Replies with a Price Quote",
+   "zhTitle": "電子郵件：供應商的報價回覆",
+   "topic": "商務",
+   "words": [
+    {
+     "en": "quotation",
+     "pos": "n.",
+     "ipa": "/kwoʊˈteɪʃən/",
+     "zh": "報價；報價單",
+     "exEn": "We asked three companies for a quotation.",
+     "exZh": "我們請三家公司提供報價。"
+    },
+    {
+     "en": "bulk",
+     "pos": "n.",
+     "ipa": "/bʌlk/",
+     "zh": "大量；大批（in bulk 大量地）",
+     "exEn": "Buying rice in bulk is cheaper.",
+     "exZh": "大量買米比較便宜。"
+    },
+    {
+     "en": "negotiate",
+     "pos": "v.",
+     "ipa": "/nɪˈɡoʊʃieɪt/",
+     "zh": "協商；談判",
+     "exEn": "They negotiated a lower rent with the owner.",
+     "exZh": "他們和屋主談到比較低的房租。"
+    },
+    {
+     "en": "terms",
+     "pos": "n.",
+     "ipa": "/tɝːmz/",
+     "zh": "（合約、交易的）條件",
+     "exEn": "Please read the terms before you sign.",
+     "exZh": "簽名前請先看清楚條件。"
+    },
+    {
+     "en": "expedite",
+     "pos": "v.",
+     "ipa": "/ˈekspədaɪt/",
+     "zh": "加快；加速處理",
+     "exEn": "Can you expedite the delivery of my order?",
+     "exZh": "可以加快我訂單的出貨嗎？"
+    },
+    {
+     "en": "invoice",
+     "pos": "n.",
+     "ipa": "/ˈɪnvɔɪs/",
+     "zh": "發票；請款單",
+     "exEn": "The invoice shows the total amount due.",
+     "exZh": "請款單上寫著應付的總金額。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "As requested, I have attached a quotation for 20,000 coffee bags in the 250-gram size, printed with your logo in two colors.",
+     "zh": "依照您的要求，我已附上兩萬個 250 公克裝咖啡袋的報價單，袋子上會以雙色印上貴公司的商標。",
+     "breakdown": [
+      [
+       "As requested",
+       "依照（您的）要求"
+      ],
+      [
+       "a quotation for",
+       "…的報價單"
+      ],
+      [
+       "printed with your logo",
+       "印有您的商標"
+      ]
+     ]
+    },
+    {
+     "en": "If you would like to discuss these terms further, I would be glad to negotiate a price based on a yearly contract.",
+     "zh": "如果您想進一步討論這些條件，我很樂意依照一年期合約來商談價格。",
+     "breakdown": [
+      [
+       "discuss these terms further",
+       "進一步討論這些條件"
+      ],
+      [
+       "based on",
+       "以…為基礎"
+      ]
+     ]
+    },
+    {
+     "en": "We can expedite production to two weeks for an additional charge of 8 percent.",
+     "zh": "我們可以把生產時間加快到兩週，但要另外加收百分之八的費用。",
+     "breakdown": [
+      [
+       "expedite production to two weeks",
+       "把生產加快到兩週"
+      ],
+      [
+       "for an additional charge of",
+       "加收…的費用"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: Ingrid Sato, Purchasing Manager, Harrowgate Coffee Roasters. From: Lionel Grant, Sales Manager, Granfield Packaging. Date: July 8. Subject: RE: Price for coffee bags",
+     "zh": "收件人：Harrowgate 咖啡烘焙坊採購經理 Ingrid Sato。寄件人：Granfield 包裝公司業務經理 Lionel Grant。日期：七月八日。主旨：回覆：咖啡袋價格"
+    },
+    {
+     "en": "Dear Ms. Sato, Thank you for your email of July 3 and for your interest in Granfield Packaging. As requested, I have attached a quotation for 20,000 coffee bags in the 250-gram size, printed with your logo in two colors. The price is NT$4.20 per bag, which includes delivery to your roasting plant in Taoyuan.",
+     "zh": "親愛的 Sato 女士：感謝您七月三日的來信，以及對 Granfield 包裝公司的關注。依照您的要求，我已附上兩萬個 250 公克裝咖啡袋的報價單，袋子上會以雙色印上貴公司的商標。每個袋子的價格是新台幣 4.2 元，含運送到貴公司桃園烘焙廠的運費。"
+    },
+    {
+     "en": "You mentioned that you may need as many as 50,000 bags later this year. For bulk orders of 40,000 bags or more, we can offer a lower price of NT$3.60 per bag. If you would like to discuss these terms further, I would be glad to negotiate a price based on a yearly contract.",
+     "zh": "您提到今年稍晚可能需要多達五萬個袋子。若是四萬個以上的大量訂單，我們可以提供每個新台幣 3.6 元的較低價格。如果您想進一步討論這些條件，我很樂意依照一年期合約來商談價格。"
+    },
+    {
+     "en": "Our usual production time is three weeks from the day we receive your final design. I understand that you hope to have the bags by August 10 for the opening of your new store. To meet that date, we would need your approved design by July 18. We can expedite production to two weeks for an additional charge of 8 percent.",
+     "zh": "我們一般的生產時間，是從收到您的最終設計稿那天起算三週。我了解您希望在八月十日前拿到袋子，趕上新門市開幕。要趕上那個日期，我們需要在七月十八日前收到您確認過的設計稿。我們可以把生產時間加快到兩週，但要另外加收百分之八的費用。"
+    },
+    {
+     "en": "Please note that this quotation is valid for 30 days. An invoice will be sent once the order is confirmed, and payment is due within 45 days. I have also mailed you samples of our three paper colors, and they should arrive tomorrow. I look forward to hearing from you. Best regards, Lionel Grant",
+     "zh": "請注意，這份報價的有效期限是三十天。訂單確認後我們會寄出請款單，貨款須在四十五天內付清。我也已經把我們三種紙張顏色的樣品寄給您，明天應該就會送到。期待您的回音。敬祝 順心，Lionel Grant"
+    }
+   ],
+   "gloss": {
+    "additional": "額外的",
+    "approved": "確認過的；核准的",
+    "arrive": "抵達",
+    "attached": "附上（過去式）",
+    "august": "八月",
+    "bag": "袋子",
+    "bags": "袋子",
+    "based": "以…為基礎",
+    "best": "最好的",
+    "bulk": "大量的（訂單）",
+    "charge": "費用",
+    "coffee": "咖啡",
+    "colors": "顏色",
+    "confirmed": "確認（過去分詞）",
+    "contract": "合約",
+    "date": "日期",
+    "day": "天",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "delivery": "配送",
+    "design": "設計",
+    "discuss": "討論",
+    "due": "應付的；到期的",
+    "email": "電子郵件",
+    "expedite": "加快",
+    "final": "最後的",
+    "forward": "期待（look forward to）",
+    "further": "進一步的",
+    "glad": "樂意的",
+    "gram": "公克",
+    "have": "有",
+    "hearing": "收到（look forward to hearing from you 期待回音）",
+    "hope": "希望",
+    "if": "如果（what if 萬一）",
+    "includes": "包含",
+    "interest": "興趣；關注",
+    "invoice": "請款單；發票",
+    "july": "七月",
+    "later": "之後",
+    "like": "想要（would like）",
+    "logo": "商標",
+    "look": "（look forward to 期待）",
+    "lower": "較低的",
+    "mailed": "郵寄",
+    "manager": "經理",
+    "many": "很多",
+    "meet": "趕上（日期）",
+    "mentioned": "提到",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "need": "需要",
+    "negotiate": "協商；談（價格）",
+    "new": "新的",
+    "note": "注意（please note）",
+    "nt": "新台幣（NT$）",
+    "offer": "提議；提供",
+    "once": "一次",
+    "opening": "開幕",
+    "order": "順序；訂單",
+    "orders": "訂單（複數）",
+    "packaging": "包裝",
+    "paper": "紙張",
+    "payment": "付款；貨款",
+    "per": "每",
+    "percent": "百分之…",
+    "plant": "工廠",
+    "please": "請；拜託",
+    "price": "價格",
+    "printed": "印好的",
+    "production": "生產",
+    "purchasing": "採購",
+    "quotation": "報價單",
+    "re": "回覆（email 主旨用）",
+    "receive": "收到",
+    "regards": "問候（Best regards 敬祝順心）",
+    "requested": "要求（過去分詞）",
+    "roasters": "烘焙坊（咖啡烘豆商）",
+    "roasting": "烘焙（咖啡豆）",
+    "sales": "業務部；銷售",
+    "samples": "樣品（複數）",
+    "sent": "傳送（send 的過去式）",
+    "should": "應該",
+    "size": "大小",
+    "store": "門市；商店",
+    "subject": "主旨",
+    "terms": "條件",
+    "thank": "謝謝",
+    "three": "三",
+    "time": "時間",
+    "tomorrow": "明天",
+    "two": "二",
+    "understand": "懂",
+    "usual": "平常的",
+    "valid": "有效的",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "within": "在…之內",
+    "year": "年",
+    "yearly": "一年期的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "Why did Mr. Grant write the email?",
+     "options": [
+      "To ask Ms. Sato to pay an invoice",
+      "To announce a new line of paper colors",
+      "To apologize for a late delivery",
+      "To answer a customer's question about prices"
+     ],
+     "answer": 3,
+     "explain": "信一開頭感謝對方七月三日的來信，接著附上報價單、說明大量訂購的價格，所以是回覆客戶詢價。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much would each bag cost in an order of 45,000 bags?",
+     "options": [
+      "NT$4.20",
+      "NT$4.54",
+      "NT$3.60",
+      "NT$3.00"
+     ],
+     "answer": 2,
+     "explain": "第三段說四萬個以上的大量訂單「we can offer a lower price of NT$3.60 per bag」，四萬五千個符合條件，所以每個 3.6 元。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Ms. Sato want the bags by August 10?",
+     "options": [
+      "Her company is moving to Taoyuan.",
+      "Her company is opening a new store.",
+      "The price will go up after that date.",
+      "She is going on a business trip."
+     ],
+     "answer": 1,
+     "explain": "第四段說「you hope to have the bags by August 10 for the opening of your new store」，是為了新門市開幕。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"expedite\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "speed up",
+      "slow down",
+      "pay for",
+      "check"
+     ],
+     "answer": 0,
+     "explain": "「expedite production to two weeks」是把三週的生產時間縮短到兩週，也就是「加快」，最接近 speed up。"
+    },
+    {
+     "type": "infer",
+     "prompt": "If Ms. Sato sends her final design on July 25 and still wants the bags by August 10, what will most likely happen?",
+     "options": [
+      "She will receive a lower price.",
+      "She will get the bags in three weeks.",
+      "Her quotation will no longer be valid.",
+      "She will have to pay an extra charge."
+     ],
+     "answer": 3,
+     "explain": "一般要三週，七月二十五日送稿會超過八月十日。要趕上就得用加快的兩週生產，而那要「an additional charge of 8 percent」，所以她得多付費用。報價三十天內有效，到七月二十五日還沒過期。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Ms. Sato's company?",
+     "options": [
+      "It has already paid for the 20,000 bags.",
+      "It makes paper bags for other companies.",
+      "It may order many more bags in the future.",
+      "It has chosen a paper color for the bags."
+     ],
+     "answer": 2,
+     "explain": "第三段說「you may need as many as 50,000 bags later this year」，可以推知她的公司之後可能會訂更多袋子。紙張顏色的樣品明天才寄到，還沒選。"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Email and Timetable: A Visit to the Factory",
+   "zhTitle": "電子郵件＋時刻表：工廠參訪",
+   "topic": "行程",
+   "words": [
+    {
+     "en": "distributor",
+     "pos": "n.",
+     "ipa": "/dɪˈstrɪbjətɚ/",
+     "zh": "經銷商",
+     "exEn": "The company has distributors in ten countries.",
+     "exZh": "這家公司在十個國家都有經銷商。"
+    },
+    {
+     "en": "punctual",
+     "pos": "adj.",
+     "ipa": "/ˈpʌŋktʃuəl/",
+     "zh": "準時的；守時的",
+     "exEn": "Our teacher is always punctual.",
+     "exZh": "我們老師總是很準時。"
+    },
+    {
+     "en": "venue",
+     "pos": "n.",
+     "ipa": "/ˈvenjuː/",
+     "zh": "（活動的）場地；會場",
+     "exEn": "The venue for the concert has 2,000 seats.",
+     "exZh": "演唱會場地有兩千個座位。"
+    },
+    {
+     "en": "tentative",
+     "pos": "adj.",
+     "ipa": "/ˈtentətɪv/",
+     "zh": "暫定的；試探性的",
+     "exEn": "We made a tentative plan to meet on Sunday.",
+     "exZh": "我們暫定星期天見面。"
+    },
+    {
+     "en": "coordinate",
+     "pos": "v.",
+     "ipa": "/koʊˈɔːrdɪneɪt/",
+     "zh": "協調；安排",
+     "exEn": "She coordinates the school's volunteer program.",
+     "exZh": "她負責協調學校的志工計畫。"
+    },
+    {
+     "en": "registration",
+     "pos": "n.",
+     "ipa": "/ˌredʒɪˈstreɪʃən/",
+     "zh": "登記；報名",
+     "exEn": "Registration for the race closes on Friday.",
+     "exZh": "賽跑的報名星期五截止。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Please be punctual, as the shuttle cannot wait for late passengers.",
+     "zh": "請務必準時，因為接駁車無法等候遲到的乘客。",
+     "breakdown": [
+      [
+       "be punctual",
+       "要準時"
+      ],
+      [
+       "as",
+       "因為"
+      ],
+      [
+       "late passengers",
+       "遲到的乘客"
+      ]
+     ]
+    },
+    {
+     "en": "Please note that the tour schedule is still tentative; I will confirm the final version by November 10.",
+     "zh": "請注意，參訪行程目前仍是暫定的；我會在十一月十日前確認最終版本。",
+     "breakdown": [
+      [
+       "is still tentative",
+       "仍是暫定的"
+      ],
+      [
+       "confirm the final version",
+       "確認最終版本"
+      ]
+     ]
+    },
+    {
+     "en": "If you would like, I would also be happy to coordinate your transportation from the airport.",
+     "zh": "如果您需要，我也很樂意為您安排從機場出發的交通。",
+     "breakdown": [
+      [
+       "If you would like",
+       "如果您願意／需要"
+      ],
+      [
+       "coordinate your transportation",
+       "安排您的交通"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Email. To: Hugo Bauer. From: Celia Ward, Event Coordinator, Vexley Electronics. Date: November 3. Subject: Your visit to our Hsinchu factory",
+     "zh": "電子郵件。收件人：Hugo Bauer。寄件人：Vexley 電子公司活動專員 Celia Ward。日期：十一月三日。主旨：您參訪我們新竹工廠的行程"
+    },
+    {
+     "en": "Dear Mr. Bauer, We are delighted that you will join our tour for overseas distributors on Thursday, November 13. The day will begin with a short welcome talk at 9:30 A.M. in the Visitor Center, followed by a tour of our new production lines. Lunch will be served at noon, and the program will finish at 4:00 P.M.",
+     "zh": "親愛的 Bauer 先生：我們很高興您將參加十一月十三日星期四的海外經銷商參訪行程。當天會先在上午 9:30 於訪客中心進行簡短的歡迎致詞，接著參觀我們的新生產線。中午會提供午餐，活動在下午 4:00 結束。"
+    },
+    {
+     "en": "Since you are staying at the Riverstone Hotel, the easiest way to reach us is our free shuttle, shown in the timetable below. Please be punctual, as the shuttle cannot wait for late passengers. I also suggest arriving at the Visitor Center at least 15 minutes before the welcome talk so that you have time to pick up your visitor badge. Because our venue is a working factory, cameras are not allowed on the production floor.",
+     "zh": "由於您住在 Riverstone 飯店，到我們這裡最方便的方式是搭乘免費接駁車，時刻表如下。請務必準時，因為接駁車無法等候遲到的乘客。我也建議您在歡迎致詞前至少十五分鐘抵達訪客中心，才有時間領取訪客證。因為我們的場地是運作中的工廠，所以生產區內禁止攜帶相機。"
+    },
+    {
+     "en": "Please note that the tour schedule is still tentative; I will confirm the final version by November 10. If you would like, I would also be happy to coordinate your transportation from the airport. Best regards, Celia Ward",
+     "zh": "請注意，參訪行程目前仍是暫定的；我會在十一月十日前確認最終版本。如果您需要，我也很樂意為您安排從機場出發的交通。敬祝 順心，Celia Ward"
+    },
+    {
+     "en": "Timetable. Vexley Electronics Visitor Shuttle, weekdays only. Morning: leaves Hsinchu Station at 8:00, 8:40, and 9:20; leaves the Riverstone Hotel at 8:20, 9:00, and 9:40; arrives at the Vexley Visitor Center at 8:45, 9:25, and 10:05. Afternoon: leaves the Visitor Center at 3:30, 4:30, and 5:30, stopping at the Riverstone Hotel before ending at Hsinchu Station. Registration with the event coordinator is required to ride.",
+     "zh": "時刻表。Vexley 電子公司訪客接駁車，僅限平日行駛。上午：8:00、8:40、9:20 從新竹車站發車；8:20、9:00、9:40 從 Riverstone 飯店發車；8:45、9:25、10:05 抵達 Vexley 訪客中心。下午：3:30、4:30、5:30 從訪客中心發車，先停靠 Riverstone 飯店，最後到新竹車站。搭乘前須先向活動專員登記。"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "airport": "機場",
+    "allowed": "允許（過去分詞）",
+    "arrives": "抵達",
+    "arriving": "抵達",
+    "badge": "證件；名牌",
+    "because": "因為",
+    "before": "在…之前",
+    "begin": "開始",
+    "below": "在…下面",
+    "best": "最好的",
+    "cameras": "相機（複數）",
+    "cannot": "不能",
+    "center": "中心",
+    "confirm": "確認",
+    "coordinate": "協調；安排",
+    "coordinator": "專員；協調人",
+    "date": "日期",
+    "day": "天",
+    "dear": "親愛的",
+    "delighted": "很高興的",
+    "distributors": "經銷商（複數）",
+    "easiest": "最簡單的",
+    "electronics": "電子（公司）",
+    "email": "電子郵件",
+    "ending": "結束；終點在",
+    "event": "活動",
+    "factory": "工廠",
+    "final": "最後的",
+    "finish": "完成",
+    "floor": "（工廠的）作業區（production floor 生產區）",
+    "followed": "接著（followed by 接著是）",
+    "free": "免費的；空閒的",
+    "happy": "開心的",
+    "have": "有",
+    "hotel": "飯店",
+    "if": "如果（what if 萬一）",
+    "join": "參加",
+    "late": "晚的",
+    "least": "至少（at least）",
+    "leaves": "出發；離開",
+    "like": "想要（would like）",
+    "lines": "（生產）線",
+    "lunch": "午餐",
+    "m": "（p.m. 下午）",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "new": "新的",
+    "noon": "中午",
+    "note": "注意（please note）",
+    "november": "十一月",
+    "only": "只有",
+    "overseas": "海外的",
+    "p": "（p.m. 下午）",
+    "passengers": "乘客（複數）",
+    "pick": "領取（pick up）",
+    "please": "請；拜託",
+    "production": "生產",
+    "program": "活動流程",
+    "punctual": "準時的",
+    "reach": "到達",
+    "regards": "問候；Best regards 敬祝順心",
+    "registration": "登記；報名",
+    "required": "必須的",
+    "ride": "搭乘",
+    "schedule": "行程表",
+    "served": "供應（過去分詞）",
+    "short": "短的",
+    "shown": "顯示；讓…看到（過去分詞）",
+    "shuttle": "接駁車",
+    "since": "自從",
+    "station": "車站",
+    "staying": "住宿",
+    "still": "還是；仍然",
+    "stopping": "停靠",
+    "subject": "主旨",
+    "suggest": "推薦；建議",
+    "talk": "致詞；演講",
+    "tentative": "暫定的",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "timetable": "時刻表",
+    "tour": "參觀行程",
+    "transportation": "交通",
+    "venue": "場地；會場",
+    "version": "版本",
+    "visit": "參訪",
+    "visitor": "訪客的",
+    "wait": "等",
+    "way": "方式（by the way 對了）",
+    "weekdays": "平日",
+    "welcome": "歡迎的（welcome talk 歡迎致詞）",
+    "will": "將會",
+    "working": "運作中的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the email?",
+     "options": [
+      "To give a visitor information about a factory tour",
+      "To invite a distributor to sign a new contract",
+      "To announce the opening of a new hotel",
+      "To ask a visitor to give a welcome talk"
+     ],
+     "answer": 0,
+     "explain": "信中說明參訪當天的流程、交通方式和注意事項，目的是提供 Bauer 先生工廠參訪的相關資訊。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What are visitors asked not to do?",
+     "options": [
+      "Eat lunch in the Visitor Center",
+      "Take a taxi to the factory",
+      "Arrive before 9:00 A.M.",
+      "Bring cameras onto the production floor"
+     ],
+     "answer": 3,
+     "explain": "第三段說「cameras are not allowed on the production floor」，生產區內禁止攜帶相機。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Which shuttle should Mr. Bauer most likely take in the morning?",
+     "options": [
+      "The one that leaves the hotel at 9:00",
+      "The one that leaves the hotel at 9:40",
+      "The one that leaves the hotel at 8:20",
+      "The one that leaves Hsinchu Station at 9:20"
+     ],
+     "answer": 2,
+     "explain": "要結合兩份文件：信上建議在 9:30 致詞前至少十五分鐘，也就是 9:15 前到訪客中心。時刻表上從飯店 8:20 出發的車 8:45 到，9:00 那班 9:25 才到，太晚了，所以要搭 8:20 那班。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is the earliest time Mr. Bauer can most likely leave the Visitor Center after the program?",
+     "options": [
+      "3:30 P.M.",
+      "4:30 P.M.",
+      "4:00 P.M.",
+      "5:30 P.M."
+     ],
+     "answer": 1,
+     "explain": "信上說活動下午 4:00 結束，時刻表上下午的車是 3:30、4:30、5:30。3:30 時活動還沒結束，所以最早能搭的是 4:30 那班。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"tentative\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "not yet final",
+      "very long",
+      "well known",
+      "already paid for"
+     ],
+     "answer": 0,
+     "explain": "「the tour schedule is still tentative; I will confirm the final version by November 10」，行程還要等之後才確認最終版，所以 tentative 是「暫定的、還沒確定的」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is indicated about the shuttle?",
+     "options": [
+      "It runs every day of the week.",
+      "It goes directly to the airport.",
+      "It stops at the hotel only in the morning.",
+      "People must register before riding it."
+     ],
+     "answer": 3,
+     "explain": "時刻表最後寫「Registration with the event coordinator is required to ride」，搭車前要先登記。接駁車只有平日行駛，下午也會停飯店，沒有到機場。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3199 @@
+{
+ "id": "career-talks",
+ "kind": "shorts",
+ "level": 5,
+ "title": "Career Talks",
+ "titleZh": "職業訪談",
+ "author": "原創短文",
+ "levelNote": "L5・高二以上・多益閱讀風格・每篇約 220–270 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#556b2f",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "校刊「職業訪談」專欄：影片剪輯師、主廚、偶像練習生的舞蹈老師、遊戲設計師、職業棋士、獸醫、工程師、建築師、口譯員和機師，聊一天的工作、怎麼入行、最難和最有成就感的事。邊讀英文，邊想想自己未來想做什麼。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Behind the Cut: A Video Editor",
+   "zhTitle": "剪接的背後：影片剪輯師",
+   "topic": "影音",
+   "words": [
+    {
+     "en": "footage",
+     "pos": "n.",
+     "ipa": "/ˈfʊtɪdʒ/",
+     "zh": "（拍攝的）影片素材",
+     "exEn": "The news showed footage of the storm.",
+     "exZh": "新聞播出了暴風雨的影片畫面。"
+    },
+    {
+     "en": "revise",
+     "pos": "v.",
+     "ipa": "/rɪˈvaɪz/",
+     "zh": "修改；修訂",
+     "exEn": "Please revise your essay before Monday.",
+     "exZh": "請在星期一前修改你的作文。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedˌlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the report is Friday.",
+     "exZh": "報告的截止日是星期五。"
+    },
+    {
+     "en": "freelance",
+     "pos": "adv.",
+     "ipa": "/ˈfriːˌlæns/",
+     "zh": "以自由接案的方式",
+     "exEn": "She works freelance as a designer.",
+     "exZh": "她以自由接案的方式當設計師。"
+    },
+    {
+     "en": "portfolio",
+     "pos": "n.",
+     "ipa": "/pɔːrtˈfoʊlioʊ/",
+     "zh": "作品集",
+     "exEn": "Bring your portfolio to the interview.",
+     "exZh": "面試時請帶著你的作品集。"
+    },
+    {
+     "en": "transition",
+     "pos": "n.",
+     "ipa": "/trænˈzɪʃən/",
+     "zh": "轉場；過渡",
+     "exEn": "The transition between the two scenes was smooth.",
+     "exZh": "兩個場景之間的轉場很流暢。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Sometimes there are five hours of video, and I need to turn it into a ten-minute episode.",
+     "zh": "有時候素材有五個小時，而我要把它變成一集十分鐘的節目。",
+     "breakdown": [
+      [
+       "five hours of video",
+       "五個小時的影片"
+      ],
+      [
+       "turn it into",
+       "把它變成"
+      ],
+      [
+       "a ten-minute episode",
+       "一集十分鐘的節目"
+      ]
+     ]
+    },
+    {
+     "en": "A show might go online on Friday night, so I cannot be late, even if my computer crashes.",
+     "zh": "節目可能星期五晚上就要上線，所以就算電腦當機，我也不能遲交。",
+     "breakdown": [
+      [
+       "go online",
+       "上線"
+      ],
+      [
+       "even if",
+       "就算；即使"
+      ],
+      [
+       "my computer crashes",
+       "我的電腦當機"
+      ]
+     ]
+    },
+    {
+     "en": "Smooth transitions are hard to see, but they are everywhere.",
+     "zh": "流暢的轉場很難被看出來，但它們無所不在。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "This month, our Career Talks column visited Corey Huang, a video editor who works on travel shows and online videos. Many students watch videos every day, but few think about the person who puts them together. We asked Corey what the job is really like.",
+     "zh": "這個月，我們的「職業訪談」專欄拜訪了黃 Corey，一位替旅遊節目和網路影片做剪輯的影片剪輯師。很多同學每天都在看影片，但很少人會想到把影片組合起來的那個人。我們請 Corey 聊聊這份工作的真實樣貌。"
+    },
+    {
+     "en": "Q: What does a normal day look like? A: I usually start at ten in the morning. First, I watch all the footage from the camera team. Sometimes there are five hours of video, and I need to turn it into a ten-minute episode. I choose the best moments, add music, and fix the colors and sound. In the afternoon, I send a first version to the director and wait for comments. Then I revise it, sometimes three or four times.",
+     "zh": "問：一般的一天是什麼樣子？答：我通常早上十點開工。首先，我會看完攝影團隊拍回來的所有素材。有時候素材有五個小時，而我要把它變成一集十分鐘的節目。我挑出最好的片段、加上音樂，再調整顏色和聲音。下午我把第一版寄給導演，等導演給意見。然後我會修改，有時候要改三、四次。"
+    },
+    {
+     "en": "Q: What is the hardest part? A: Deadlines. A show might go online on Friday night, so I cannot be late, even if my computer crashes. The best part is when viewers leave comments saying a video made them laugh or cry. Then I know my small decisions worked.",
+     "zh": "問：最難的是什麼？答：截止期限。節目可能星期五晚上就要上線，所以就算電腦當機，我也不能遲交。最棒的是觀眾留言說某支影片讓他們笑了或哭了。那時我就知道，我做的那些小決定是對的。"
+    },
+    {
+     "en": "Q: How did you get started? A: I began by editing my friends' skateboard videos in high school. Later, I studied film at university and worked freelance for two years. I built a portfolio of my best work and showed it to companies. Q: Any advice for students? A: Watch your favorite videos with the sound off and notice every cut. Then try to copy them. Smooth transitions are hard to see, but they are everywhere.",
+     "zh": "問：你是怎麼入行的？答：我高中時開始幫朋友剪滑板影片。後來我在大學念電影，又當了兩年的自由接案者。我把最好的作品整理成作品集，拿去給公司看。問：有什麼建議要給同學嗎？答：把你最喜歡的影片關掉聲音來看，注意每一個剪接點。然後試著模仿。流暢的轉場很難被看出來，但它們無所不在。"
+    }
+   ],
+   "gloss": {
+    "add": "加入",
+    "advice": "建議",
+    "afternoon": "下午",
+    "all": "全部",
+    "any": "任何",
+    "asked": "問；請求",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "built": "建造（過去式）",
+    "camera": "攝影機",
+    "cannot": "不能",
+    "choose": "選擇",
+    "colors": "顏色",
+    "column": "（報紙的）專欄",
+    "comments": "留言（複數）",
+    "companies": "公司（複數）",
+    "computer": "電腦",
+    "copy": "抄；複製",
+    "crashes": "當機",
+    "cry": "哭",
+    "cut": "剪接；剪接點",
+    "day": "天",
+    "decisions": "決定（複數）",
+    "director": "導演",
+    "editing": "剪輯",
+    "editor": "剪輯師；編輯",
+    "episode": "（節目的）一集",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everywhere": "到處",
+    "favorite": "最喜歡的",
+    "few": "一些；少數",
+    "film": "電影（學科）",
+    "first": "第一",
+    "five": "五",
+    "fix": "修正；調整",
+    "footage": "影片素材",
+    "four": "四",
+    "freelance": "自由接案地",
+    "friday": "星期五",
+    "friends'": "朋友們的",
+    "get": "得到",
+    "go": "去；圍棋（Go）",
+    "hard": "困難的；用力地",
+    "hardest": "最難的",
+    "high": "高的（high school 高中）",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "job": "工作",
+    "know": "認識；知道",
+    "late": "晚的",
+    "later": "之後",
+    "laugh": "笑",
+    "leave": "留下（留言）",
+    "like": "喜歡；像",
+    "look": "看起來",
+    "made": "做（過去式）",
+    "many": "很多",
+    "minute": "分鐘",
+    "moments": "時刻",
+    "month": "月",
+    "morning": "早上",
+    "music": "音樂",
+    "need": "需要",
+    "night": "晚上",
+    "normal": "正常的",
+    "notice": "注意到",
+    "online": "網路上",
+    "part": "部分；一段",
+    "person": "人",
+    "portfolio": "作品集",
+    "puts": "放（puts together 組合起來）",
+    "really": "真的",
+    "revise": "修改",
+    "saying": "說",
+    "school": "學校",
+    "see": "看見",
+    "send": "傳送",
+    "show": "節目",
+    "showed": "給…看",
+    "shows": "節目（複數）",
+    "skateboard": "滑板",
+    "small": "小的",
+    "sometimes": "有時候",
+    "sound": "聲音",
+    "start": "開始",
+    "started": "開始",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "talks": "訪談；談話",
+    "team": "團隊",
+    "ten": "十",
+    "think": "想；思考",
+    "three": "三",
+    "times": "次",
+    "together": "一起",
+    "transitions": "轉場（複數）",
+    "travel": "旅遊",
+    "try": "試",
+    "turn": "輪到的機會；轉動；變成",
+    "two": "二",
+    "university": "大學",
+    "usually": "通常",
+    "version": "版本",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "viewers": "觀眾（複數）",
+    "visited": "拜訪（過去式）",
+    "wait": "等",
+    "watch": "看",
+    "work": "工作；作品",
+    "worked": "工作；有效、行得通（過去式）",
+    "works": "工作",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the interview mainly about?",
+     "options": [
+      "How to become a famous travel show host",
+      "What a video editor's work is like",
+      "Why students should stop watching videos",
+      "How cameras record sound and color"
+     ],
+     "answer": 1,
+     "explain": "整篇訪談在介紹 Corey 這位影片剪輯師一天做什麼、最難和最棒的事、怎麼入行，所以主旨是剪輯師的工作樣貌。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Corey do right after he starts work in the morning?",
+     "options": [
+      "He sends a first version to the director.",
+      "He records new footage with the camera team.",
+      "He watches all the footage from the camera team.",
+      "He reads comments from viewers."
+     ],
+     "answer": 2,
+     "explain": "第二段說「First, I watch all the footage from the camera team」，開工後第一件事是看完所有素材。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Corey, what is the hardest part of his job?",
+     "options": [
+      "Meeting deadlines",
+      "Choosing music",
+      "Talking to viewers",
+      "Learning new software"
+     ],
+     "answer": 0,
+     "explain": "被問到最難的部分時，他直接回答「Deadlines」，也就是截止期限。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 2, the word \"revise\" is closest in meaning to",
+     "options": [
+      "delete",
+      "change and improve",
+      "watch again for fun",
+      "send to a friend"
+     ],
+     "answer": 1,
+     "explain": "他把第一版寄給導演、等待意見後「revise it」，意思是根據意見修改、改善影片，最接近 change and improve。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What can be inferred about Corey's portfolio?",
+     "options": [
+      "It only had videos made by his friends.",
+      "It helped him show companies what he could do.",
+      "He made it after he got a full-time job.",
+      "It was required to enter university."
+     ],
+     "answer": 1,
+     "explain": "他說把最好的作品做成作品集「showed it to companies」，可以推知作品集是用來向公司展示自己的能力。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Before becoming a full-time editor, Corey worked ______ for two years.",
+     "options": [
+      "freelance",
+      "deadline",
+      "footage",
+      "portfolio"
+     ],
+     "answer": 0,
+     "explain": "原文「worked freelance for two years」，freelance 當副詞表示「以自由接案的方式」工作，其他三個都是名詞，放不進這個位置。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Heat and Timing: A Restaurant Chef",
+   "zhTitle": "火候與時機：餐廳主廚",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "ingredient",
+     "pos": "n.",
+     "ipa": "/ɪnˈɡriːdiənt/",
+     "zh": "（烹飪的）材料；食材",
+     "exEn": "Eggs are the main ingredient in this cake.",
+     "exZh": "蛋是這個蛋糕的主要材料。"
+    },
+    {
+     "en": "supervise",
+     "pos": "v.",
+     "ipa": "/ˈsuːpɚvaɪz/",
+     "zh": "監督；管理",
+     "exEn": "Two teachers will supervise the field trip.",
+     "exZh": "兩位老師會負責督導這次校外教學。"
+    },
+    {
+     "en": "efficient",
+     "pos": "adj.",
+     "ipa": "/ɪˈfɪʃənt/",
+     "zh": "有效率的",
+     "exEn": "An efficient worker plans ahead.",
+     "exZh": "有效率的人會事先規劃。"
+    },
+    {
+     "en": "consistent",
+     "pos": "adj.",
+     "ipa": "/kənˈsɪstənt/",
+     "zh": "一致的；穩定的",
+     "exEn": "Her grades have been consistent all year.",
+     "exZh": "她的成績整年都很穩定。"
+    },
+    {
+     "en": "apprentice",
+     "pos": "n.",
+     "ipa": "/əˈprentɪs/",
+     "zh": "學徒",
+     "exEn": "He worked as an apprentice to a famous baker.",
+     "exZh": "他曾在一位有名的麵包師傅底下當學徒。"
+    },
+    {
+     "en": "criticism",
+     "pos": "n.",
+     "ipa": "/ˈkrɪtɪsɪzəm/",
+     "zh": "批評；指教",
+     "exEn": "Good criticism helps you improve.",
+     "exZh": "好的批評能幫助你進步。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Fresh ingredients are the heart of good food, so if the fish does not look right, I send it back.",
+     "zh": "新鮮的食材是好料理的核心，所以如果魚看起來不對，我就退回去。",
+     "breakdown": [
+      [
+       "the heart of",
+       "……的核心"
+      ],
+      [
+       "does not look right",
+       "看起來不對勁"
+      ],
+      [
+       "send it back",
+       "把它退回去"
+      ]
+     ]
+    },
+    {
+     "en": "Many people think it is only about taste, but being efficient matters just as much.",
+     "zh": "很多人以為只跟味覺有關，但有效率也同樣重要。",
+     "breakdown": [
+      [
+       "it is only about",
+       "只跟……有關"
+      ],
+      [
+       "being efficient",
+       "有效率（這件事）"
+      ],
+      [
+       "matters just as much",
+       "同樣重要"
+      ]
+     ]
+    },
+    {
+     "en": "The hardest part was learning to accept criticism, because the head chef checked every plate.",
+     "zh": "最難的是學會接受批評，因為主廚會檢查每一盤菜。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Chef Pei-ling Chou runs the kitchen at Ginger Lane, a busy restaurant in Tainan that serves modern Taiwanese food. When our reporters arrived at three in the afternoon, her team was already cutting vegetables for dinner. She talked to us while tasting a pot of soup.",
+     "zh": "周佩玲主廚掌管「薑巷」的廚房，那是台南一家生意很好、賣現代台灣料理的餐廳。我們的記者下午三點抵達時，她的團隊已經在切晚餐要用的蔬菜了。她一邊試喝一鍋湯，一邊和我們聊天。"
+    },
+    {
+     "en": "Q: What does your day look like? A: I arrive around noon and check every delivery. Fresh ingredients are the heart of good food, so if the fish does not look right, I send it back. Then I plan the specials and supervise the cooks as they prepare sauces and side dishes. From six to ten at night, we serve more than a hundred guests. It is loud, hot, and very fast.",
+     "zh": "問：你的一天是什麼樣子？答：我大約中午到，檢查每一批送來的貨。新鮮的食材是好料理的核心，所以如果魚看起來不對，我就退回去。接著我規劃今日特餐，並監督廚師們準備醬汁和配菜。晚上六點到十點，我們要服務一百多位客人。那時候又吵、又熱、又非常快。"
+    },
+    {
+     "en": "Q: What skills does a chef need? A: Many people think it is only about taste, but being efficient matters just as much. You must keep your station clean and know exactly what to do next. Every dish also has to be consistent. A customer who orders our beef noodles today expects them to taste the same next month.",
+     "zh": "問：主廚需要什麼能力？答：很多人以為只跟味覺有關，但有效率也同樣重要。你必須讓自己的工作檯保持乾淨，而且清楚知道下一步要做什麼。每道菜的味道也必須穩定一致。今天點我們牛肉麵的客人，會期待下個月吃到一樣的味道。"
+    },
+    {
+     "en": "Q: How did you start? A: After high school, I became an apprentice in a hotel kitchen. For the first year, I mostly washed dishes and peeled onions. The hardest part was learning to accept criticism, because the head chef checked every plate. Now I understand that she was teaching me. Q: Any advice? A: Cook at home, and cook for other people. Their faces will tell you more than any recipe.",
+     "zh": "問：你是怎麼開始的？答：高中畢業後，我到一家飯店的廚房當學徒。第一年我大多在洗碗和剝洋蔥。最難的是學會接受批評，因為主廚會檢查每一盤菜。現在我明白她是在教我。問：有什麼建議嗎？答：在家做菜，而且做給別人吃。他們的表情能告訴你的，比任何食譜都多。"
+    }
+   ],
+   "gloss": {
+    "accept": "接受；錄取",
+    "advice": "建議",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "already": "已經",
+    "any": "任何",
+    "apprentice": "學徒",
+    "around": "在…周圍；到處",
+    "arrive": "抵達",
+    "arrived": "抵達",
+    "back": "回去（send back 退回）",
+    "became": "變成（過去式）",
+    "because": "因為",
+    "beef": "牛肉",
+    "busy": "忙碌的",
+    "check": "檢查",
+    "checked": "檢查",
+    "chef": "主廚；廚師",
+    "clean": "乾淨的",
+    "consistent": "一致的；固定的",
+    "cook": "廚師；烹煮",
+    "cooks": "廚師（複數）",
+    "criticism": "批評",
+    "customer": "顧客",
+    "cutting": "切",
+    "day": "天",
+    "delivery": "送來的貨",
+    "dinner": "晚餐",
+    "dish": "一道菜；盤子",
+    "dishes": "碗盤",
+    "efficient": "有效率的",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "expects": "期待；預期",
+    "faces": "臉；表情（複數）",
+    "fast": "快的；很快地",
+    "first": "第一",
+    "fish": "魚",
+    "food": "食物",
+    "fresh": "新鮮的",
+    "good": "好的",
+    "guests": "客人（複數）",
+    "hardest": "最難的",
+    "has": "有",
+    "head": "首席的；head chef 主廚",
+    "heart": "核心；心臟",
+    "high": "高的（high school 高中）",
+    "home": "家",
+    "hot": "熱的",
+    "hotel": "飯店",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "ingredients": "材料",
+    "keep": "一直（keep + V-ing）；保留",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "learning": "正在學",
+    "like": "喜歡；像",
+    "ling": "（人名的一部分）",
+    "look": "看起來",
+    "loud": "大聲的",
+    "many": "很多",
+    "matters": "重要",
+    "modern": "現代的",
+    "month": "月",
+    "more": "更多",
+    "mostly": "大部分",
+    "much": "很多",
+    "must": "必須",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noodles": "麵（複數）",
+    "noon": "中午",
+    "now": "現在",
+    "onions": "洋蔥；green onions 蔥",
+    "only": "只有",
+    "orders": "點（餐）",
+    "other": "其他的",
+    "part": "部分；一段",
+    "peeled": "剝皮（過去式）",
+    "people": "人們",
+    "plan": "計畫",
+    "plate": "一盤（菜）",
+    "pot": "一鍋",
+    "prepare": "準備",
+    "recipe": "食譜",
+    "reporters": "記者（複數）",
+    "restaurant": "餐廳",
+    "right": "對勁的；對的",
+    "runs": "經營；掌管",
+    "same": "一樣的",
+    "sauces": "醬汁（複數）",
+    "school": "學校",
+    "send": "傳送",
+    "serve": "服務；供應（餐點）",
+    "serves": "供應（餐點）",
+    "side": "旁邊的；side dish 配菜",
+    "six": "六",
+    "skills": "能力；技能（複數）",
+    "soup": "湯",
+    "specials": "今日特餐",
+    "start": "開始",
+    "station": "（廚房裡的）工作檯",
+    "supervise": "監督；督導",
+    "talked": "講話",
+    "taste": "嚐",
+    "tasting": "品嚐；試味道",
+    "teaching": "教",
+    "team": "團隊",
+    "tell": "說；告訴",
+    "ten": "十",
+    "think": "想；思考",
+    "three": "三",
+    "today": "今天",
+    "understand": "懂",
+    "vegetables": "蔬菜（複數）",
+    "washed": "洗",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the article?",
+     "options": [
+      "To review the food at Ginger Lane",
+      "To describe the work of a restaurant chef",
+      "To teach readers how to cook beef noodles",
+      "To explain how hotels train their staff"
+     ],
+     "answer": 1,
+     "explain": "文章以訪談形式介紹周主廚的一天、需要的能力和入行過程，目的是介紹餐廳主廚這份工作，而不是評論食物或教做菜。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Chef Chou do when the fish does not look fresh?",
+     "options": [
+      "She cooks it for the staff.",
+      "She sends it back.",
+      "She changes the specials.",
+      "She asks the customers first."
+     ],
+     "answer": 1,
+     "explain": "第二段說「if the fish does not look right, I send it back」，不新鮮就退貨。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Besides taste, what does Chef Chou say matters just as much for a chef?",
+     "options": [
+      "Being efficient",
+      "Speaking to customers",
+      "Buying cheap ingredients",
+      "Decorating the dining room"
+     ],
+     "answer": 0,
+     "explain": "她說很多人以為只跟味覺有關，「but being efficient matters just as much」，和味覺同樣重要的是效率。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"consistent\" is closest in meaning to",
+     "options": [
+      "the same every time",
+      "very expensive",
+      "new and surprising",
+      "quick to make"
+     ],
+     "answer": 0,
+     "explain": "下一句說今天點牛肉麵的客人期待下個月味道「the same」，所以 consistent 是每次都一樣、穩定的意思。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Chef Chou now think about the head chef who criticized her?",
+     "options": [
+      "The head chef was unfair to her.",
+      "The head chef did not like her cooking.",
+      "The criticism was a way of teaching her.",
+      "She should have worked somewhere else."
+     ],
+     "answer": 2,
+     "explain": "她說「Now I understand that she was teaching me」，可推知她現在認為那些批評是在教她。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Chef Chou mostly do during her first year as an apprentice?",
+     "options": [
+      "Planned the specials",
+      "Tasted soups for guests",
+      "Washed dishes and peeled onions",
+      "Checked deliveries"
+     ],
+     "answer": 2,
+     "explain": "最後一段說「For the first year, I mostly washed dishes and peeled onions」。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Counting Eights: A Dance Teacher for Future Idols",
+   "zhTitle": "數著八拍：偶像練習生的舞蹈老師",
+   "topic": "K-pop",
+   "words": [
+    {
+     "en": "trainee",
+     "pos": "n.",
+     "ipa": "/treɪˈniː/",
+     "zh": "受訓者；練習生",
+     "exEn": "Each trainee gets a name tag on the first day.",
+     "exZh": "每位受訓者第一天都會拿到名牌。"
+    },
+    {
+     "en": "choreography",
+     "pos": "n.",
+     "ipa": "/ˌkɔːriˈɑːɡrəfi/",
+     "zh": "編舞；舞步設計",
+     "exEn": "The choreography for this song is very fast.",
+     "exZh": "這首歌的編舞非常快。"
+    },
+    {
+     "en": "stamina",
+     "pos": "n.",
+     "ipa": "/ˈstæmənə/",
+     "zh": "體力；耐力",
+     "exEn": "Running every morning builds stamina.",
+     "exZh": "每天早上跑步可以培養耐力。"
+    },
+    {
+     "en": "audition",
+     "pos": "n.",
+     "ipa": "/ɔːˈdɪʃən/",
+     "zh": "試鏡；甄選",
+     "exEn": "She sang a ballad at the audition.",
+     "exZh": "她在甄選時唱了一首抒情歌。"
+    },
+    {
+     "en": "demonstrate",
+     "pos": "v.",
+     "ipa": "/ˈdemənstreɪt/",
+     "zh": "示範；展示",
+     "exEn": "The coach demonstrated the correct way to jump.",
+     "exZh": "教練示範了正確的跳法。"
+    },
+    {
+     "en": "discipline",
+     "pos": "n.",
+     "ipa": "/ˈdɪsəplɪn/",
+     "zh": "自律；紀律",
+     "exEn": "Learning an instrument takes discipline.",
+     "exZh": "學樂器需要自律。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I teach trainees, the young people who are preparing to debut.",
+     "zh": "我教練習生，也就是正在準備出道的年輕人。",
+     "breakdown": [
+      [
+       "trainees, the young people who...",
+       "練習生，也就是……的年輕人（同位語說明）"
+      ],
+      [
+       "are preparing to debut",
+       "正在準備出道"
+      ]
+     ]
+    },
+    {
+     "en": "Building stamina is important, because a performer must dance and sing through a whole show.",
+     "zh": "培養體力很重要，因為表演者必須又唱又跳撐完整場演出。",
+     "breakdown": [
+      [
+       "Building stamina",
+       "培養體力（動名詞當主詞）"
+      ],
+      [
+       "through a whole show",
+       "撐完整場演出"
+      ]
+     ]
+    },
+    {
+     "en": "Discipline beats talent.",
+     "zh": "自律勝過天分。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "For many K-pop fans, becoming an idol is a dream. But behind every stage, there are teachers who help young performers grow. We video-called Moon Seo-ah, a dance teacher at Starhaven Entertainment, a talent agency in Seoul.",
+     "zh": "對很多 K-pop 粉絲來說，成為偶像是一個夢想。但每一座舞台背後，都有幫助年輕表演者成長的老師。我們和文書雅進行了視訊通話，她是首爾一家經紀公司「星港娛樂」的舞蹈老師。"
+    },
+    {
+     "en": "Q: What do you do every day? A: I teach trainees, the young people who are preparing to debut. Most of them are teenagers, so they go to school first and come to the studio in the late afternoon. We warm up, practice basic movements, and then work on the choreography for a new song. I also record their practice and give each person notes. Building stamina is important, because a performer must dance and sing through a whole show.",
+     "zh": "問：你每天做些什麼？答：我教練習生，也就是正在準備出道的年輕人。他們大多是青少年，所以會先去上學，傍晚才來練習室。我們先暖身、練基本動作，然後練新歌的編舞。我也會把他們的練習錄下來，給每個人回饋筆記。培養體力很重要，因為表演者必須又唱又跳撐完整場演出。"
+    },
+    {
+     "en": "Q: What is the most difficult part? A: Not every trainee will debut, and some of them feel discouraged. I remind them that hard work is never wasted, even if they choose a different path later. The best moment is when a shy student suddenly performs with confidence. I almost cry every time.",
+     "zh": "問：最困難的部分是什麼？答：不是每個練習生都能出道，有些人會很灰心。我會提醒他們，努力永遠不會白費，就算他們以後選擇了不同的路也一樣。最棒的時刻是一個害羞的學生突然很有自信地表演。我每次都差點哭出來。"
+    },
+    {
+     "en": "Q: How did you get this job? A: I started dancing in middle school and later studied dance at university. I taught at a small studio for years before I passed an audition to become a teacher here. Teaching is different from dancing, because you have to demonstrate each move slowly and explain why it works. Q: Any advice for students? A: Discipline beats talent. Practice a little every day, get enough sleep, and take care of your body. A healthy dancer can dance for a long time.",
+     "zh": "問：你是怎麼得到這份工作的？答：我國中開始跳舞，後來在大學主修舞蹈。我在一間小舞蹈教室教了好幾年，才通過甄選來這裡當老師。教舞和跳舞不一樣，因為你必須放慢速度示範每個動作，還要解釋它為什麼行得通。問：有什麼建議要給同學嗎？答：自律勝過天分。每天練一點、睡飽，並且照顧好自己的身體。健康的舞者才能跳得長久。"
+    }
+   ],
+   "gloss": {
+    "advice": "建議",
+    "afternoon": "下午",
+    "agency": "經紀公司",
+    "ah": "（人名的一部分）",
+    "almost": "幾乎",
+    "any": "任何",
+    "audition": "甄選",
+    "basic": "基本的",
+    "beats": "勝過",
+    "because": "因為",
+    "become": "變成",
+    "becoming": "成為",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "best": "最好的",
+    "body": "身體",
+    "building": "培養；建立",
+    "called": "打電話（video-called 視訊通話）",
+    "care": "照顧（take care of）",
+    "choose": "選擇",
+    "choreography": "編舞",
+    "come": "來",
+    "confidence": "自信",
+    "cry": "哭",
+    "dance": "舞蹈；跳舞",
+    "dancer": "舞者",
+    "dancing": "跳舞",
+    "day": "天",
+    "debut": "出道",
+    "demonstrate": "示範",
+    "different": "不一樣的",
+    "difficult": "困難的",
+    "discouraged": "灰心的；氣餒的",
+    "dream": "夢想；夢",
+    "each": "每一個",
+    "enough": "足夠的",
+    "entertainment": "娛樂",
+    "even": "甚至；連",
+    "every": "每一個",
+    "explain": "解釋",
+    "fans": "粉絲",
+    "feel": "覺得",
+    "first": "第一",
+    "get": "得到",
+    "give": "給",
+    "go": "去；圍棋（Go）",
+    "grow": "成長",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "healthy": "健康的",
+    "help": "幫忙",
+    "here": "這裡",
+    "idol": "偶像",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "job": "工作",
+    "k": "K（K-pop 韓國流行音樂）",
+    "late": "晚的",
+    "later": "之後",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "many": "很多",
+    "middle": "middle school 國中",
+    "moment": "時刻",
+    "moon": "文（韓國姓氏）",
+    "most": "大部分",
+    "move": "移動",
+    "movements": "動作（複數）",
+    "must": "必須",
+    "never": "從來沒有",
+    "new": "新的",
+    "notes": "（給對方的）回饋筆記",
+    "part": "部分；一段",
+    "passed": "通過（考試、甄選）",
+    "path": "道路；人生方向",
+    "people": "人們",
+    "performer": "表演者",
+    "performers": "表演者（複數）",
+    "performs": "表演",
+    "person": "人",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "practice": "練習",
+    "preparing": "準備",
+    "record": "錄下",
+    "remind": "提醒",
+    "school": "學校",
+    "show": "演出；表演",
+    "shy": "害羞的",
+    "sing": "唱歌",
+    "sleep": "睡覺",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "some": "一些",
+    "song": "歌",
+    "stage": "舞台",
+    "stamina": "體力；耐力",
+    "started": "開始",
+    "student": "學生",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "studio": "練習室；舞蹈教室",
+    "suddenly": "突然",
+    "take": "take care of 照顧",
+    "talent": "天分；（演藝）人才",
+    "taught": "教了（teach 的過去式）",
+    "teach": "教",
+    "teacher": "老師",
+    "teachers": "老師們",
+    "teaching": "教",
+    "teenagers": "青少年（複數）",
+    "through": "從頭到尾；撐完",
+    "time": "時間；次",
+    "trainee": "練習生",
+    "trainees": "練習生（複數）",
+    "university": "大學",
+    "video": "視訊；影片",
+    "warm": "warm up 暖身",
+    "wasted": "白費的；浪費的",
+    "whole": "整個",
+    "will": "將會",
+    "work": "工作；作品",
+    "works": "行得通；有效",
+    "years": "年；歲",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main topic of the interview?",
+     "options": [
+      "How a K-pop group wrote its first song",
+      "The life of a dance teacher at a talent agency",
+      "Why teenagers should not become idols",
+      "How to pass an audition in Seoul"
+     ],
+     "answer": 1,
+     "explain": "整篇訪談在介紹文書雅老師在經紀公司教練習生的日常、困難、入行方式和建議，所以主題是經紀公司舞蹈老師的工作。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why do most trainees come to the studio in the late afternoon?",
+     "options": [
+      "They sleep late in the morning.",
+      "They go to school first.",
+      "The studio is closed until then.",
+      "They have singing lessons first."
+     ],
+     "answer": 1,
+     "explain": "第二段說「Most of them are teenagers, so they go to school first」，所以傍晚才來。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ms. Moon say she does with the trainees' practice?",
+     "options": [
+      "She posts it online for fans.",
+      "She records it and gives each person notes.",
+      "She sends it to other agencies.",
+      "She lets the trainees choose the songs."
+     ],
+     "answer": 1,
+     "explain": "原文「I also record their practice and give each person notes」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"discouraged\" is closest in meaning to",
+     "options": [
+      "excited",
+      "confused",
+      "less hopeful",
+      "very busy"
+     ],
+     "answer": 2,
+     "explain": "前面說不是每個人都能出道，所以有些人會「discouraged」，接著老師要提醒他們努力不會白費，可見是失去信心、比較沒希望的感覺。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ms. Moon say teaching is different from dancing?",
+     "options": [
+      "Teachers do not need to dance well.",
+      "Teachers must break moves down and explain them.",
+      "Teachers only work with famous idols.",
+      "Teachers perform on stage more often."
+     ],
+     "answer": 1,
+     "explain": "她說老師要「demonstrate each move slowly and explain why it works」，也就是要把動作拆開來慢慢示範並解釋，這是自己跳舞時不需要做的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which of the following is NOT part of Ms. Moon's advice?",
+     "options": [
+      "Practice a little every day",
+      "Get enough sleep",
+      "Take care of your body",
+      "Watch many music videos"
+     ],
+     "answer": 3,
+     "explain": "她的建議是每天練一點、睡飽、照顧身體；完全沒有提到看很多音樂錄影帶。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Making Fun Work: A Game Designer",
+   "zhTitle": "讓好玩成真：遊戲設計師",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "mechanic",
+     "pos": "n.",
+     "ipa": "/məˈkænɪk/",
+     "zh": "（遊戲的）機制；技工",
+     "exEn": "Jumping is the main mechanic in this game.",
+     "exZh": "跳躍是這款遊戲的主要機制。"
+    },
+    {
+     "en": "prototype",
+     "pos": "n.",
+     "ipa": "/ˈproʊtətaɪp/",
+     "zh": "原型；試作品",
+     "exEn": "The team built a prototype of the new phone.",
+     "exZh": "團隊做了新手機的原型。"
+    },
+    {
+     "en": "analyze",
+     "pos": "v.",
+     "ipa": "/ˈænəlaɪz/",
+     "zh": "分析",
+     "exEn": "Scientists analyze data to find patterns.",
+     "exZh": "科學家分析資料來找出規律。"
+    },
+    {
+     "en": "frustrating",
+     "pos": "adj.",
+     "ipa": "/ˈfrʌstreɪtɪŋ/",
+     "zh": "令人挫折的",
+     "exEn": "Losing the same level ten times is frustrating.",
+     "exZh": "同一關輸十次真讓人挫折。"
+    },
+    {
+     "en": "adjust",
+     "pos": "v.",
+     "ipa": "/əˈdʒʌst/",
+     "zh": "調整",
+     "exEn": "You can adjust the volume here.",
+     "exZh": "你可以在這裡調整音量。"
+    },
+    {
+     "en": "specialize",
+     "pos": "v.",
+     "ipa": "/ˈspeʃəlaɪz/",
+     "zh": "專攻；專門從事",
+     "exEn": "This doctor specializes in children's health.",
+     "exZh": "這位醫生專攻兒童健康。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Before the artists and programmers spend months on an idea, I build a simple prototype, sometimes with nothing but paper cards.",
+     "zh": "在美術和程式人員花好幾個月做一個點子之前，我會先做一個簡單的原型，有時候只用紙卡而已。",
+     "breakdown": [
+      [
+       "spend months on an idea",
+       "在一個點子上花好幾個月"
+      ],
+      [
+       "with nothing but",
+       "只用……；除了……什麼都沒有"
+      ]
+     ]
+    },
+    {
+     "en": "If it is not fun on paper, it will not be fun on a screen.",
+     "zh": "如果它在紙上不好玩，放到螢幕上也不會好玩。"
+    },
+    {
+     "en": "Make tiny games and finish them, because a finished small game teaches you more than an unfinished big one.",
+     "zh": "做小小的遊戲，而且要做完，因為一個完成的小遊戲教你的，比一個沒做完的大遊戲還多。",
+     "breakdown": [
+      [
+       "a finished small game",
+       "一個完成的小遊戲"
+      ],
+      [
+       "teaches you more than",
+       "教你的比……多"
+      ],
+      [
+       "an unfinished big one",
+       "一個沒做完的大遊戲（one 代替 game）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Do you play games on your phone or tablet? Somebody had to decide how every level works. Iris Tsai is a game designer at Lanternfox Games, a small studio in Taipei that makes puzzle games for mobile devices. She told us that designing games is very different from playing them.",
+     "zh": "你會用手機或平板玩遊戲嗎？每一關怎麼運作，都是有人決定的。蔡 Iris 是台北一家小工作室「燈狐遊戲」的遊戲設計師，這家工作室專做行動裝置上的益智遊戲。她告訴我們，設計遊戲和玩遊戲是非常不一樣的事。"
+    },
+    {
+     "en": "Q: What do you actually do? A: I design the rules, which we call mechanics, and the levels that use them. For example, in our latest game, players rotate tiles to guide a lost cat home. Before the artists and programmers spend months on an idea, I build a simple prototype, sometimes with nothing but paper cards. If it is not fun on paper, it will not be fun on a screen.",
+     "zh": "問：你實際上在做什麼？答：我設計規則，我們稱為「機制」，還有運用這些機制的關卡。例如在我們最新的遊戲裡，玩家要轉動磁磚，引導一隻迷路的貓回家。在美術和程式人員花好幾個月做一個點子之前，我會先做一個簡單的原型，有時候只用紙卡而已。如果它在紙上不好玩，放到螢幕上也不會好玩。"
+    },
+    {
+     "en": "Q: What is challenging about the job? A: Testing. We watch real players try each level, and we analyze where they give up. Sometimes a level I love is frustrating for everyone else, so I have to adjust it or throw it away. That hurts, but players always know how a game feels. The best feeling is seeing a stranger on the MRT smiling at a puzzle I made.",
+     "zh": "問：這份工作有什麼挑戰？答：測試。我們會看真正的玩家試玩每一關，並分析他們在哪裡放棄。有時候我很喜歡的關卡，其他人玩起來卻很挫折，我就得調整它，或乾脆丟掉。那很痛，但玩家永遠知道一款遊戲玩起來的感覺如何。最棒的感覺是在捷運上看到陌生人對著我做的謎題微笑。"
+    },
+    {
+     "en": "Q: How can students prepare? A: Designers come from many backgrounds, such as computer science, art, or even psychology. I studied math and made small games as a hobby. Make tiny games and finish them, because a finished small game teaches you more than an unfinished big one. Later, you can specialize in levels, stories, or systems. Also, play many kinds of games, including board games, and ask yourself why each one is fun.",
+     "zh": "問：同學可以怎麼準備？答：設計師的背景很多元，例如資訊工程、美術，甚至心理學。我念的是數學，並把做小遊戲當成嗜好。做小小的遊戲，而且要做完，因為一個完成的小遊戲教你的，比一個沒做完的大遊戲還多。之後你可以專攻關卡、故事或系統。另外，要玩很多種遊戲，包括桌遊，然後問自己每一款為什麼好玩。"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "adjust": "調整",
+    "always": "總是；永遠",
+    "analyze": "分析",
+    "art": "美術",
+    "artists": "美術人員；藝術家（複數）",
+    "ask": "問；要求",
+    "away": "離開；遠離",
+    "backgrounds": "（學經歷）背景（複數）",
+    "because": "因為",
+    "before": "在…之前",
+    "best": "最好的",
+    "big": "大的",
+    "board": "board games 桌遊",
+    "build": "建立",
+    "call": "稱為",
+    "cards": "卡片；business cards 名片",
+    "cat": "貓",
+    "challenging": "有挑戰性的",
+    "come": "來",
+    "computer": "電腦",
+    "decide": "決定",
+    "design": "設計",
+    "designer": "設計師",
+    "designers": "設計師（複數）",
+    "designing": "設計",
+    "devices": "裝置（複數）",
+    "different": "不一樣的",
+    "each": "每一個",
+    "else": "其他",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "example": "例子",
+    "feeling": "感覺",
+    "feels": "感覺起來",
+    "finish": "完成",
+    "finished": "完成了",
+    "frustrating": "令人挫折的",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "give": "給",
+    "guide": "引導",
+    "have": "有",
+    "hobby": "嗜好",
+    "home": "家",
+    "hurts": "痛",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "including": "包括",
+    "job": "工作",
+    "kinds": "種類（複數）",
+    "know": "認識；知道",
+    "later": "之後",
+    "latest": "最新的",
+    "level": "（遊戲的）關卡",
+    "levels": "（遊戲的）關卡（複數）",
+    "lost": "迷路的",
+    "love": "愛；超喜歡",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "makes": "做",
+    "many": "很多",
+    "math": "數學",
+    "mechanics": "（遊戲的）機制",
+    "mobile": "行動的；mobile device 行動裝置",
+    "months": "月（複數）",
+    "more": "更多",
+    "mrt": "捷運",
+    "nothing": "沒有東西",
+    "one": "一；一個",
+    "paper": "紙；考卷",
+    "phone": "手機",
+    "play": "玩；下（棋）",
+    "players": "玩家（複數）",
+    "playing": "玩；下（棋）",
+    "prepare": "準備",
+    "programmers": "程式設計師（複數）",
+    "prototype": "原型；試作品",
+    "psychology": "心理學",
+    "puzzle": "益智遊戲；謎題",
+    "real": "真的",
+    "rotate": "轉動",
+    "rules": "規則",
+    "science": "科學（computer science 資訊工程）",
+    "screen": "螢幕；銀幕",
+    "seeing": "看見",
+    "simple": "簡單的",
+    "small": "小的",
+    "smiling": "微笑",
+    "somebody": "某人",
+    "sometimes": "有時候",
+    "specialize": "專攻",
+    "spend": "花（時間）",
+    "stories": "故事",
+    "stranger": "陌生人",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "studio": "工作室",
+    "such": "像是（such as）",
+    "systems": "系統（複數）",
+    "tablet": "平板電腦",
+    "taipei": "台北",
+    "teaches": "教",
+    "testing": "測試",
+    "throw": "丟",
+    "tiles": "磁磚；圖塊（複數）",
+    "tiny": "很小的",
+    "told": "告訴（tell 的過去式）",
+    "try": "試",
+    "unfinished": "未完成的",
+    "use": "使用",
+    "watch": "看",
+    "will": "將會",
+    "works": "運作",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the interview mainly about?",
+     "options": [
+      "The history of puzzle games in Taiwan",
+      "What a game designer does and how to prepare for the job",
+      "Why paper games are better than mobile games",
+      "How to sell games to players on the MRT"
+     ],
+     "answer": 1,
+     "explain": "訪談介紹 Iris 設計機制和關卡、做原型、測試，以及給學生的準備建議，主旨是遊戲設計師的工作與準備方式。"
+    },
+    {
+     "type": "reading",
+     "prompt": "In Lanternfox's latest game, what do players do?",
+     "options": [
+      "Draw cards to build a city",
+      "Rotate tiles to guide a cat home",
+      "Race cats against each other",
+      "Answer math questions to win"
+     ],
+     "answer": 1,
+     "explain": "第二段說「players rotate tiles to guide a lost cat home」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Iris build a prototype first?",
+     "options": [
+      "To check whether an idea is fun before spending months on it",
+      "Because the company has no programmers",
+      "To sell paper versions of the game",
+      "Because players prefer paper cards"
+     ],
+     "answer": 0,
+     "explain": "她說在大家花好幾個月之前先做原型，「If it is not fun on paper, it will not be fun on a screen」，目的是先確認點子好不好玩。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"adjust\" is closest in meaning to",
+     "options": [
+      "copy",
+      "change a little",
+      "sell",
+      "explain"
+     ],
+     "answer": 1,
+     "explain": "關卡讓別人挫折時，她要「adjust it or throw it away」，相對於整個丟掉，adjust 就是稍微修改。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What can be inferred about testing at Lanternfox?",
+     "options": [
+      "Iris's opinion is always final.",
+      "Players' reactions can change Iris's design.",
+      "Only employees test the games.",
+      "Testing happens after the game is sold."
+     ],
+     "answer": 1,
+     "explain": "她說自己喜歡的關卡若讓大家挫折，就得調整或丟掉，因為「players always know how a game feels」，可見玩家的反應會改變她的設計。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Iris suggest about playing board games?",
+     "options": [
+      "Students should avoid them.",
+      "They are only useful for artists.",
+      "Students should play them and ask why they are fun.",
+      "They are easier to design than mobile games."
+     ],
+     "answer": 2,
+     "explain": "最後她建議「play many kinds of games, including board games, and ask yourself why each one is fun」。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "One Stone at a Time: A Professional Go Player",
+   "zhTitle": "一步一子：職業圍棋棋士",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "opponent",
+     "pos": "n.",
+     "ipa": "/əˈpoʊnənt/",
+     "zh": "對手",
+     "exEn": "She shook hands with her opponent after the match.",
+     "exZh": "比賽後她和對手握了手。"
+    },
+    {
+     "en": "review",
+     "pos": "v.",
+     "ipa": "/rɪˈvjuː/",
+     "zh": "複習；檢討（覆盤）",
+     "exEn": "Let's review the mistakes in today's test.",
+     "exZh": "我們來檢討今天考試的錯誤吧。"
+    },
+    {
+     "en": "concentration",
+     "pos": "n.",
+     "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+     "zh": "專注力",
+     "exEn": "Loud music breaks my concentration.",
+     "exZh": "大聲的音樂會打斷我的專注。"
+    },
+    {
+     "en": "qualify",
+     "pos": "v.",
+     "ipa": "/ˈkwɑːləfaɪ/",
+     "zh": "取得資格",
+     "exEn": "Our team qualified for the final round.",
+     "exZh": "我們隊取得了決賽的資格。"
+    },
+    {
+     "en": "setback",
+     "pos": "n.",
+     "ipa": "/ˈsetbæk/",
+     "zh": "挫折；挫敗",
+     "exEn": "The injury was a setback, but he came back stronger.",
+     "exZh": "受傷是一次挫折，但他回來後變得更強。"
+    },
+    {
+     "en": "intuition",
+     "pos": "n.",
+     "ipa": "/ˌɪntuˈɪʃən/",
+     "zh": "直覺",
+     "exEn": "My intuition told me the answer was B.",
+     "exZh": "我的直覺告訴我答案是 B。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each player tries to surround more territory than the opponent.",
+     "zh": "雙方都想比對手圍出更多的地盤。",
+     "breakdown": [
+      [
+       "tries to surround",
+       "試著圍住"
+      ],
+      [
+       "more territory than",
+       "比……更多的地盤"
+      ]
+     ]
+    },
+    {
+     "en": "In Taiwan, young players must win a difficult tournament to qualify as professionals.",
+     "zh": "在台灣，年輕棋手必須在一個很難的比賽中勝出，才能取得職業資格。",
+     "breakdown": [
+      [
+       "must win a difficult tournament",
+       "必須在困難的比賽中勝出"
+      ],
+      [
+       "to qualify as professionals",
+       "以取得職業棋士的資格"
+      ]
+     ]
+    },
+    {
+     "en": "Strong players combine calculation with intuition, and intuition comes from thousands of games played carefully.",
+     "zh": "強的棋手會把計算和直覺結合起來，而直覺來自上千盤認真下過的棋。",
+     "breakdown": [
+      [
+       "combine A with B",
+       "把 A 和 B 結合"
+      ],
+      [
+       "comes from",
+       "來自"
+      ],
+      [
+       "games played carefully",
+       "認真下過的棋（過去分詞修飾）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Our school's Go club was excited to meet Lai Po-han, a 23-year-old professional Go player. Go is an ancient board game played with black and white stones on a grid of nineteen by nineteen lines. Each player tries to surround more territory than the opponent.",
+     "zh": "我們學校的圍棋社很興奮能見到賴柏翰，一位二十三歲的職業圍棋棋士。圍棋是一種古老的棋盤遊戲，用黑白棋子下在縱橫各十九條線的棋盤上。雙方都想比對手圍出更多的地盤。"
+    },
+    {
+     "en": "Q: What is a normal day like for a professional? A: People imagine I play games all day, but most of my time is spent studying. In the morning, I solve Go problems, which are small puzzles taken from real positions. In the afternoon, I review my recent games, especially the ones I lost. I also study with AI programs, which can show moves no human would think of. Tournament games can last many hours, so I go running in the evening to keep my concentration strong.",
+     "zh": "問：職業棋士的一天通常是什麼樣子？答：大家以為我整天都在下棋，但我大部分的時間都在念書研究。早上我會做死活題，也就是從實戰局面取出來的小謎題。下午我會覆盤最近的對局，特別是輸掉的那些。我也會用 AI 程式研究，它能下出人類想不到的棋。比賽的對局可能長達好幾個小時，所以我晚上會去跑步，讓專注力保持在好狀態。"
+    },
+    {
+     "en": "Q: How did you become a professional? A: I started at seven in a Go class near my home. In Taiwan, young players must win a difficult tournament to qualify as professionals. I failed three times. Each setback was painful, but I wrote down what went wrong and kept training. When I finally passed at sixteen, I cried in the hallway.",
+     "zh": "問：你是怎麼成為職業棋士的？答：我七歲在家附近的圍棋班開始學。在台灣，年輕棋手必須在一個很難的比賽中勝出，才能取得職業資格。我失敗了三次。每次挫折都很痛苦，但我把哪裡出錯寫下來，繼續練習。十六歲終於通過時，我在走廊上哭了。"
+    },
+    {
+     "en": "Q: What is hardest, and what is best? A: The hardest part is losing in public. The best part is a game in which both players create something beautiful together. Q: Any advice for students? A: Do not just memorize moves. Ask why a move is good. Strong players combine calculation with intuition, and intuition comes from thousands of games played carefully. That is true for school subjects, too.",
+     "zh": "問：最難和最棒的是什麼？答：最難的是在大家面前輸棋。最棒的是一盤雙方一起創造出美麗作品的棋。問：有什麼建議要給同學嗎？答：不要只背棋步。要問一步棋為什麼好。強的棋手會把計算和直覺結合起來，而直覺來自上千盤認真下過的棋。學校的科目也是一樣。"
+    }
+   ],
+   "gloss": {
+    "advice": "建議",
+    "afternoon": "下午",
+    "ai": "人工智慧（AI）",
+    "all": "全部",
+    "ancient": "古老的",
+    "any": "任何",
+    "ask": "問；要求",
+    "beautiful": "美麗的",
+    "become": "變成",
+    "best": "最好的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "both": "兩個都",
+    "calculation": "計算",
+    "carefully": "小心地",
+    "class": "班級",
+    "club": "社團",
+    "combine": "結合",
+    "comes": "來",
+    "concentration": "專注力",
+    "create": "創造；創作",
+    "cried": "哭了",
+    "day": "天",
+    "difficult": "困難的",
+    "down": "下來（write down 寫下）",
+    "each": "每一個",
+    "especially": "尤其",
+    "evening": "傍晚；晚上",
+    "excited": "興奮的",
+    "failed": "失敗了",
+    "finally": "最後",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "grid": "格子；方格棋盤",
+    "hallway": "走廊",
+    "han": "（人名的一部分）",
+    "hardest": "最難的",
+    "home": "家",
+    "hours": "小時（複數）",
+    "human": "人類（的）",
+    "imagine": "想像",
+    "intuition": "直覺",
+    "keep": "一直（keep + V-ing）；保留",
+    "kept": "持續（keep 的過去式）",
+    "last": "最後的",
+    "like": "喜歡；像",
+    "lines": "線（複數）",
+    "losing": "輸；落後",
+    "lost": "輸了（lose 的過去式）",
+    "many": "很多",
+    "meet": "認識；碰面",
+    "memorize": "背；記住",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "move": "一步棋",
+    "moves": "棋步（複數）",
+    "must": "必須",
+    "near": "近的",
+    "nineteen": "十九",
+    "normal": "正常的",
+    "old": "舊的；老的",
+    "ones": "（指前面提到的）那些",
+    "opponent": "對手",
+    "painful": "痛苦的",
+    "part": "部分；一段",
+    "passed": "通過（考試）",
+    "people": "人們",
+    "play": "玩；下（棋）",
+    "played": "下（棋）（過去分詞）",
+    "player": "棋手",
+    "players": "棋手（複數）",
+    "positions": "局面（複數）",
+    "problems": "（圍棋的）題目；問題",
+    "professional": "職業的；職業選手",
+    "professionals": "職業人士（複數）",
+    "programs": "程式（複數）",
+    "public": "公開（in public 在大家面前）",
+    "puzzles": "謎題（複數）",
+    "qualify": "取得資格",
+    "real": "真的",
+    "recent": "最近的",
+    "review": "檢討；覆盤",
+    "running": "跑",
+    "school": "學校",
+    "school's": "學校的",
+    "setback": "挫折",
+    "seven": "七",
+    "show": "表演給…看",
+    "sixteen": "十六",
+    "small": "小的",
+    "solve": "解決；解開",
+    "something": "某個東西",
+    "spent": "花（時間）",
+    "started": "開始",
+    "stones": "棋子（複數）",
+    "strong": "強的；保持好狀態的",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "studying": "研究；讀書",
+    "subjects": "科目（複數）",
+    "surround": "包圍",
+    "taiwan": "台灣",
+    "taken": "取出（take 的過去分詞）",
+    "territory": "地盤；領域",
+    "think": "想；思考",
+    "thousands": "數千",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "together": "一起",
+    "tournament": "比賽；錦標賽",
+    "training": "訓練",
+    "tries": "嘗試",
+    "true": "適用的；真實的",
+    "went": "去（go 的過去式）",
+    "white": "白色的",
+    "win": "贏",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the interview?",
+     "options": [
+      "Go is easier to learn than chess.",
+      "Being a professional Go player takes steady study and the ability to learn from losses.",
+      "AI programs have replaced human Go players.",
+      "Professional players only need natural talent."
+     ],
+     "answer": 1,
+     "explain": "柏翰說他大部分時間在研究、覆盤輸掉的棋、失敗三次仍繼續練習，主旨是成為職業棋士需要持續研究並從失敗中學習。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Po-han usually do in the afternoon?",
+     "options": [
+      "He teaches a Go class.",
+      "He reviews his recent games.",
+      "He goes running.",
+      "He plays in tournaments."
+     ],
+     "answer": 1,
+     "explain": "第二段說「In the afternoon, I review my recent games, especially the ones I lost」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many times did Po-han fail before he became a professional?",
+     "options": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Sixteen times"
+     ],
+     "answer": 2,
+     "explain": "原文「I failed three times」；十六是他通過時的年齡，不是失敗次數。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"setback\" is closest in meaning to",
+     "options": [
+      "a failure that slows your progress",
+      "a prize for young players",
+      "a special kind of Go stone",
+      "a long break from training"
+     ],
+     "answer": 0,
+     "explain": "上下文是他失敗了三次，「Each setback was painful」，所以 setback 指讓人進度受阻的失敗、挫折。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Po-han go running in the evening?",
+     "options": [
+      "He wants to become a runner.",
+      "Long games require him to stay focused for hours.",
+      "His coach does not allow him to study at night.",
+      "Running helps him memorize moves."
+     ],
+     "answer": 1,
+     "explain": "他說「Tournament games can last many hours, so I go running ... to keep my concentration strong」，可推知是因為長時間的對局需要長時間專注。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Po-han suggest students do with their school subjects?",
+     "options": [
+      "Memorize as many facts as possible",
+      "Understand why answers are correct, not just memorize them",
+      "Study with AI programs only",
+      "Spend less time on calculation"
+     ],
+     "answer": 1,
+     "explain": "他建議不要只背棋步，要問為什麼好，並說「That is true for school subjects, too」，所以讀書也要理解原因，不只死背。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Patients with Paws: A Veterinarian",
+   "zhTitle": "有腳掌的病人：獸醫師",
+   "topic": "動物",
+   "words": [
+    {
+     "en": "diagnose",
+     "pos": "v.",
+     "ipa": "/ˌdaɪəɡˈnoʊs/",
+     "zh": "診斷",
+     "exEn": "The doctor diagnosed the problem quickly.",
+     "exZh": "醫生很快就診斷出問題。"
+    },
+    {
+     "en": "symptom",
+     "pos": "n.",
+     "ipa": "/ˈsɪmptəm/",
+     "zh": "症狀",
+     "exEn": "A high fever is a common symptom of the flu.",
+     "exZh": "發高燒是流感常見的症狀。"
+    },
+    {
+     "en": "surgery",
+     "pos": "n.",
+     "ipa": "/ˈsɝːdʒɚi/",
+     "zh": "手術",
+     "exEn": "My cat needed surgery on her leg.",
+     "exZh": "我的貓腿部需要動手術。"
+    },
+    {
+     "en": "reassure",
+     "pos": "v.",
+     "ipa": "/ˌriːəˈʃʊr/",
+     "zh": "安撫；使放心",
+     "exEn": "The nurse reassured the nervous child.",
+     "exZh": "護理師安撫了緊張的孩子。"
+    },
+    {
+     "en": "license",
+     "pos": "n.",
+     "ipa": "/ˈlaɪsəns/",
+     "zh": "執照；許可證",
+     "exEn": "You need a license to drive a car.",
+     "exZh": "開車需要駕照。"
+    },
+    {
+     "en": "compassion",
+     "pos": "n.",
+     "ipa": "/kəmˈpæʃən/",
+     "zh": "同情心；憐憫",
+     "exEn": "She treats every patient with compassion.",
+     "exZh": "她用同理心對待每一位病人。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Because animals cannot tell me how they feel, I have to diagnose problems by examining them and asking owners careful questions.",
+     "zh": "因為動物沒辦法告訴我牠們哪裡不舒服，我必須靠檢查牠們、仔細詢問飼主來診斷問題。",
+     "breakdown": [
+      [
+       "how they feel",
+       "牠們感覺如何"
+      ],
+      [
+       "by examining them",
+       "藉由檢查牠們"
+      ],
+      [
+       "asking owners careful questions",
+       "仔細詢問飼主問題"
+      ]
+     ]
+    },
+    {
+     "en": "The most rewarding moment is when a dog that arrived unable to walk leaves the clinic wagging its tail.",
+     "zh": "最有成就感的時刻，是一隻來的時候站不起來的狗，離開醫院時搖著尾巴。",
+     "breakdown": [
+      [
+       "The most rewarding moment",
+       "最有成就感的時刻"
+      ],
+      [
+       "a dog that arrived unable to walk",
+       "一隻來時不能走路的狗（關係子句）"
+      ],
+      [
+       "wagging its tail",
+       "搖著尾巴（分詞）"
+      ]
+     ]
+    },
+    {
+     "en": "You also need compassion for people, since every animal comes with a worried human.",
+     "zh": "你也需要對人有同理心，因為每隻動物都帶著一個擔心的人類。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dr. Harriet Lo is a veterinarian at Willow Bridge Animal Clinic in Taichung. Her patients are mostly dogs and cats, but she has also treated rabbits, turtles, and once a very angry parrot. We met her during a quiet lunch break, which she said is rare.",
+     "zh": "羅 Harriet 醫師是台中「柳橋動物醫院」的獸醫師。她的病人大多是狗和貓，但她也治療過兔子、烏龜，還有一次是一隻非常生氣的鸚鵡。我們在她一段安靜的午休時間見到她，她說這種時候很少見。"
+    },
+    {
+     "en": "Q: Could you describe a typical day? A: Mornings are for checkups and vaccines. Because animals cannot tell me how they feel, I have to diagnose problems by examining them and asking owners careful questions. A symptom like not eating can mean many different things, so we often need blood tests or X-rays. In the afternoon, I usually perform surgery, from simple procedures to more complicated operations.",
+     "zh": "問：可以描述一下典型的一天嗎？答：早上是健康檢查和打疫苗。因為動物沒辦法告訴我牠們哪裡不舒服，我必須靠檢查牠們、仔細詢問飼主來診斷問題。像不吃東西這樣的症狀，可能代表很多不同的狀況，所以我們常常需要做血液檢查或照 X 光。下午我通常會做手術，從簡單的處置到比較複雜的手術都有。"
+    },
+    {
+     "en": "Q: What makes this job hard? A: It is emotionally demanding. Some animals are very sick, and their families are scared. Part of my job is to explain the choices honestly and reassure owners while they decide. The most rewarding moment is when a dog that arrived unable to walk leaves the clinic wagging its tail. Its owners often bring us snacks, and our whole team celebrates.",
+     "zh": "問：這份工作難在哪裡？答：它在情緒上很耗心力。有些動物病得很重，牠們的家人很害怕。我的工作有一部分是誠實地說明各種選擇，並在飼主做決定時安撫他們。最有成就感的時刻，是一隻來的時候站不起來的狗，離開醫院時搖著尾巴。牠的主人常常會帶點心給我們，整個團隊都會一起慶祝。"
+    },
+    {
+     "en": "Q: How does someone become a vet? A: You need to study veterinary medicine at university for several years and then pass a national exam to get a license. The science classes are demanding, so biology and chemistry in high school really matter. Q: Any advice for students? A: Loving animals is a good start, but it is not enough. You also need compassion for people, since every animal comes with a worried human. Try volunteering at an animal shelter to see if the work suits you.",
+     "zh": "問：要怎麼成為獸醫？答：你需要在大學念好幾年的獸醫學，然後通過國家考試取得執照。科學課程很吃重，所以高中的生物和化學真的很重要。問：有什麼建議要給同學嗎？答：喜歡動物是好的開始，但還不夠。你也需要對人有同理心，因為每隻動物都帶著一個擔心的人類。可以試著到動物收容所當志工，看看這份工作適不適合你。"
+    }
+   ],
+   "gloss": {
+    "advice": "建議",
+    "afternoon": "下午",
+    "angry": "生氣的",
+    "animal": "動物",
+    "animals": "動物（複數）",
+    "any": "任何",
+    "arrived": "抵達",
+    "asking": "問",
+    "because": "因為",
+    "become": "變成",
+    "biology": "生物",
+    "blood": "血液",
+    "break": "休息時間",
+    "bring": "帶來",
+    "cannot": "不能",
+    "careful": "小心的",
+    "cats": "貓",
+    "celebrates": "慶祝",
+    "checkups": "健康檢查（複數）",
+    "chemistry": "化學",
+    "choices": "選擇",
+    "classes": "課（複數）",
+    "clinic": "診所；動物醫院",
+    "comes": "來",
+    "compassion": "同情心；同理心",
+    "complicated": "複雜的",
+    "day": "天",
+    "decide": "決定",
+    "demanding": "費力的；要求高的",
+    "describe": "描述",
+    "diagnose": "診斷",
+    "different": "不一樣的",
+    "dog": "狗",
+    "dogs": "狗（複數）",
+    "during": "在…期間",
+    "eating": "吃",
+    "emotionally": "情緒上地",
+    "enough": "足夠的",
+    "every": "每一個",
+    "exam": "考試",
+    "examining": "檢查",
+    "explain": "解釋",
+    "families": "家庭",
+    "feel": "覺得",
+    "get": "得到",
+    "good": "好的",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "high": "高的（high school 高中）",
+    "honestly": "誠實地",
+    "human": "人類",
+    "if": "如果（what if 萬一）",
+    "job": "工作",
+    "leaves": "離開",
+    "license": "執照；駕照",
+    "like": "喜歡；像",
+    "lunch": "午餐",
+    "makes": "使得",
+    "many": "很多",
+    "matter": "重要",
+    "mean": "意味著；代表",
+    "medicine": "醫學",
+    "met": "碰面（meet 的過去式）",
+    "moment": "一下子",
+    "more": "更多",
+    "most": "大部分",
+    "mostly": "大部分",
+    "national": "國家的；national ID card 國民身分證",
+    "need": "需要",
+    "often": "常常",
+    "once": "一次",
+    "operations": "手術（複數）",
+    "owners": "飼主；主人（複數）",
+    "parrot": "鸚鵡",
+    "part": "部分；一段",
+    "pass": "通過（考試）",
+    "patients": "病人（複數）",
+    "people": "人們",
+    "perform": "施行（手術）",
+    "problems": "題目；問題（複數）",
+    "procedures": "（醫療）處置；程序（複數）",
+    "questions": "問題（複數）",
+    "quiet": "安靜的",
+    "rabbits": "兔子（複數）",
+    "rare": "難得的；少見的",
+    "rays": "射線（X-rays X 光）",
+    "really": "真的",
+    "reassure": "安撫；使放心",
+    "rewarding": "有成就感的",
+    "said": "說（say 的過去式）",
+    "scared": "害怕的",
+    "school": "學校",
+    "science": "自然科學",
+    "see": "看見",
+    "several": "幾個",
+    "shelter": "收容所",
+    "sick": "想吐的；生病的",
+    "simple": "簡單的",
+    "since": "因為",
+    "snacks": "零食",
+    "some": "一些",
+    "someone": "某人",
+    "start": "開始",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "suits": "適合",
+    "surgery": "手術",
+    "symptom": "症狀",
+    "tail": "尾巴",
+    "team": "團隊",
+    "tell": "說；告訴",
+    "tests": "檢驗；檢查（複數）",
+    "things": "事情",
+    "treated": "治療（過去分詞）",
+    "try": "試",
+    "turtles": "烏龜（複數）",
+    "typical": "典型的",
+    "unable": "不能的",
+    "university": "大學",
+    "usually": "通常",
+    "vaccines": "疫苗（複數）",
+    "vet": "獸醫",
+    "veterinarian": "獸醫師",
+    "veterinary": "獸醫的",
+    "volunteering": "當志工",
+    "wagging": "搖動（尾巴）",
+    "walk": "走路",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "work": "工作；作品",
+    "worried": "擔心的",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "How to choose a healthy pet",
+      "The daily work and challenges of a veterinarian",
+      "Why parrots are difficult animals",
+      "The history of an animal clinic in Taichung"
+     ],
+     "answer": 1,
+     "explain": "文章介紹羅醫師的一天、工作的難處與成就感，以及如何成為獸醫，所以主旨是獸醫師的日常與挑戰。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Dr. Lo usually do in the afternoon?",
+     "options": [
+      "Gives vaccines",
+      "Performs surgery",
+      "Visits animal shelters",
+      "Teaches at a university"
+     ],
+     "answer": 1,
+     "explain": "第二段說「In the afternoon, I usually perform surgery」；打疫苗是在早上。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does Dr. Lo often need blood tests or X-rays?",
+     "options": [
+      "Owners always ask for them.",
+      "One symptom can have many different causes.",
+      "The clinic is required to use them on every animal.",
+      "Animals do not like to be examined."
+     ],
+     "answer": 1,
+     "explain": "她說「A symptom like not eating can mean many different things, so we often need blood tests or X-rays」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"reassure\" is closest in meaning to",
+     "options": [
+      "make someone feel less worried",
+      "make someone pay",
+      "make someone leave",
+      "make someone angry"
+     ],
+     "answer": 0,
+     "explain": "前面說家人很害怕，她要在他們做決定時「reassure」他們，也就是讓他們安心、不那麼擔心。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Dr. Lo say that loving animals is \"not enough\"?",
+     "options": [
+      "Vets rarely work with animals.",
+      "Vets also need to deal kindly with worried owners.",
+      "Vets must also love science fiction.",
+      "Animals do not need love."
+     ],
+     "answer": 1,
+     "explain": "她接著說「You also need compassion for people, since every animal comes with a worried human」，可見獸醫也要能體貼地面對擔心的飼主。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "After studying veterinary medicine, a person must pass a national exam to get a ______.",
+     "options": [
+      "symptom",
+      "surgery",
+      "license",
+      "clinic"
+     ],
+     "answer": 2,
+     "explain": "原文「pass a national exam to get a license」，考試通過後取得的是執照 license。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Bugs and Breakthroughs: A Software Engineer",
+   "zhTitle": "臭蟲與突破：軟體工程師",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "requirement",
+     "pos": "n.",
+     "ipa": "/rɪˈkwaɪrmənt/",
+     "zh": "需求；必要條件",
+     "exEn": "Speaking English is a requirement for this job.",
+     "exZh": "會說英文是這份工作的必要條件。"
+    },
+    {
+     "en": "debug",
+     "pos": "v.",
+     "ipa": "/diːˈbʌɡ/",
+     "zh": "除錯（找出並修正程式錯誤）",
+     "exEn": "It took me an hour to debug my code.",
+     "exZh": "我花了一個小時替程式除錯。"
+    },
+    {
+     "en": "deploy",
+     "pos": "v.",
+     "ipa": "/dɪˈplɔɪ/",
+     "zh": "部署（讓軟體上線）",
+     "exEn": "The new version will be deployed tonight.",
+     "exZh": "新版本今晚會部署上線。"
+    },
+    {
+     "en": "maintain",
+     "pos": "v.",
+     "ipa": "/meɪnˈteɪn/",
+     "zh": "維護；保持",
+     "exEn": "The city maintains the parks and roads.",
+     "exZh": "市政府負責維護公園和道路。"
+    },
+    {
+     "en": "logical",
+     "pos": "adj.",
+     "ipa": "/ˈlɑːdʒɪkəl/",
+     "zh": "合乎邏輯的；邏輯的",
+     "exEn": "Give me a logical reason for your answer.",
+     "exZh": "給我一個合乎邏輯的理由來說明你的答案。"
+    },
+    {
+     "en": "collaborate",
+     "pos": "v.",
+     "ipa": "/kəˈlæbəreɪt/",
+     "zh": "合作；協作",
+     "exEn": "The two schools collaborated on a science project.",
+     "exZh": "兩所學校合作進行了一個科學專題。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A surprising amount of time goes into debugging, which means finding and fixing mistakes.",
+     "zh": "除錯，也就是找出並修正錯誤，佔了出乎意料多的時間。",
+     "breakdown": [
+      [
+       "A surprising amount of time",
+       "出乎意料多的時間"
+      ],
+      [
+       "goes into",
+       "花在……上"
+      ],
+      [
+       "which means",
+       "意思是（補充說明）"
+      ]
+     ]
+    },
+    {
+     "en": "Finally, after other engineers review my work, we deploy it so that real users can see it.",
+     "zh": "最後，等其他工程師審查完我的程式，我們就把它部署上線，讓真正的使用者看得到。",
+     "breakdown": [
+      [
+       "after other engineers review my work",
+       "在其他工程師審查我的作品之後"
+      ],
+      [
+       "so that",
+       "以便；好讓"
+      ]
+     ]
+    },
+    {
+     "en": "Math helps, but logical thinking matters more: breaking a big problem into small steps.",
+     "zh": "數學有幫助，但邏輯思考更重要：把一個大問題拆成一個個小步驟。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ming-hao Lee is a software engineer at Cobaltpath, a company in Hsinchu that builds apps for bus and train passengers. If you have ever checked when the next bus will arrive, you have used the kind of software he writes. We asked him to explain a job that many students are curious about but few can describe.",
+     "zh": "李明浩是新竹 Cobaltpath 公司的軟體工程師，這家公司替公車和火車乘客開發 App。如果你曾經查過下一班公車什麼時候到站，你就用過他寫的這類軟體。我們請他解釋一份很多學生好奇、卻很少人說得清楚的工作。"
+    },
+    {
+     "en": "Q: What does a software engineer really do? A: Writing code is only part of it. Each morning, my team has a short meeting to discuss progress and problems. Then I read the requirements for a new feature, such as showing crowded buses in red. I design a solution, write the code, and test it. A surprising amount of time goes into debugging, which means finding and fixing mistakes. Finally, after other engineers review my work, we deploy it so that real users can see it.",
+     "zh": "問：軟體工程師到底在做什麼？答：寫程式只是其中一部分。每天早上，我的團隊會開一個簡短的會議，討論進度和遇到的問題。然後我會閱讀新功能的需求，例如把擁擠的公車顯示成紅色。我設計解決方法、寫程式碼，然後測試。除錯，也就是找出並修正錯誤，佔了出乎意料多的時間。最後，等其他工程師審查完我的程式，我們就把它部署上線，讓真正的使用者看得到。"
+    },
+    {
+     "en": "Q: What is hard about it? A: Bugs that appear only sometimes. Once, our app showed the wrong arrival time only when it rained, and it took two weeks to find the cause. Maintaining old code written by other people is also challenging. Still, nothing beats hearing that thousands of passengers rely on something I built.",
+     "zh": "問：這份工作難在哪裡？答：只在某些時候才出現的錯誤。有一次，我們的 App 只在下雨時顯示錯誤的到站時間，結果花了兩個星期才找到原因。維護別人寫的舊程式碼也很有挑戰性。不過，沒有什麼比聽到上千名乘客依賴我做出來的東西更棒了。"
+    },
+    {
+     "en": "Q: How did you start, and what should students do? A: I studied computer science, but some of my colleagues learned through online courses and personal projects. Companies care most about what you can build. Math helps, but logical thinking matters more: breaking a big problem into small steps. Also, learn to write clearly. Engineers collaborate constantly, and a clear message can save a team hours of confusion.",
+     "zh": "問：你是怎麼開始的？同學應該做些什麼？答：我念的是資訊工程，但我有些同事是靠線上課程和個人專案自學的。公司最在乎的是你能做出什麼。數學有幫助，但邏輯思考更重要：把一個大問題拆成一個個小步驟。另外，要學會把話寫清楚。工程師經常需要合作，一則清楚的訊息可以幫團隊省下好幾個小時的混亂。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "amount": "數量；差距",
+    "app": "應用程式；App",
+    "appear": "出現",
+    "apps": "應用程式（複數）",
+    "arrival": "抵達；到站",
+    "arrive": "抵達",
+    "asked": "問；請求",
+    "beats": "勝過；比……更好",
+    "big": "大的",
+    "breaking": "把……拆開",
+    "bugs": "（程式的）錯誤；臭蟲",
+    "build": "做出；開發",
+    "builds": "開發；打造",
+    "built": "做出；打造（過去式）",
+    "bus": "公車",
+    "buses": "公車（複數）",
+    "care": "在乎",
+    "cause": "原因",
+    "challenging": "有挑戰性的",
+    "checked": "檢查",
+    "clear": "清楚的",
+    "clearly": "清楚地",
+    "code": "程式碼",
+    "collaborate": "合作",
+    "colleagues": "同事（複數）",
+    "companies": "公司（複數）",
+    "company": "公司",
+    "computer": "電腦",
+    "confusion": "混亂；困惑",
+    "constantly": "不斷地；經常",
+    "courses": "課程（複數）",
+    "crowded": "擁擠的",
+    "curious": "好奇的",
+    "debugging": "除錯",
+    "deploy": "部署（讓軟體上線）",
+    "describe": "描述",
+    "design": "設計",
+    "discuss": "討論",
+    "each": "每一個",
+    "engineer": "工程師",
+    "engineers": "工程師（複數）",
+    "ever": "曾經",
+    "explain": "解釋",
+    "feature": "（軟體的）功能",
+    "few": "一些；少數",
+    "finally": "最後",
+    "find": "找到",
+    "finding": "找到",
+    "fixing": "修理",
+    "goes": "goes into（時間）花在",
+    "hao": "（人名的一部分）",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "hearing": "聽到",
+    "helps": "幫忙",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "job": "工作",
+    "kind": "種類",
+    "learn": "學習",
+    "learned": "學會了",
+    "logical": "邏輯的",
+    "maintaining": "維護",
+    "many": "很多",
+    "math": "數學",
+    "matters": "重要",
+    "means": "意思是",
+    "meeting": "會議",
+    "message": "訊息",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nothing": "沒有東西",
+    "old": "舊的；老的",
+    "once": "一次",
+    "online": "網路上",
+    "only": "只有",
+    "other": "其他的",
+    "part": "部分；一段",
+    "passengers": "乘客（複數）",
+    "people": "人們",
+    "personal": "個人的",
+    "problem": "問題",
+    "problems": "題目；問題（複數）",
+    "progress": "進度",
+    "projects": "專案（複數）",
+    "rained": "下雨了",
+    "read": "讀",
+    "real": "真的",
+    "really": "真的",
+    "red": "紅色的",
+    "rely": "依賴（rely on）",
+    "requirements": "需求（複數）",
+    "review": "審查；檢查",
+    "save": "節省",
+    "science": "自然科學",
+    "see": "看見",
+    "short": "短的",
+    "should": "應該",
+    "showed": "給…看",
+    "showing": "顯示",
+    "small": "小的",
+    "software": "軟體",
+    "solution": "解決方法",
+    "some": "一些",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "start": "開始",
+    "steps": "步驟（複數）",
+    "still": "還是；仍然",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "such": "像是（such as）",
+    "surprising": "令人驚訝的",
+    "team": "團隊",
+    "test": "考試；測試",
+    "thinking": "想；思考",
+    "thousands": "數千",
+    "through": "穿過",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "train": "火車",
+    "two": "二",
+    "used": "使用",
+    "users": "使用者（複數）",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "work": "工作；作品",
+    "write": "寫",
+    "writes": "寫",
+    "writing": "寫",
+    "written": "寫（過去分詞）",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the interview?",
+     "options": [
+      "To advertise Cobaltpath's new bus app",
+      "To explain what a software engineer's job involves",
+      "To compare different programming languages",
+      "To show that math is not useful for engineers"
+     ],
+     "answer": 1,
+     "explain": "訪談說明軟體工程師每天開會、讀需求、寫程式、除錯、部署，以及難處和入行建議，目的在解釋這份工作的內容。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is an example of a new feature mentioned in the interview?",
+     "options": [
+      "Selling train tickets online",
+      "Showing crowded buses in red",
+      "Playing music on the bus",
+      "Translating the app into English"
+     ],
+     "answer": 1,
+     "explain": "第二段舉例「such as showing crowded buses in red」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did it take to find the cause of the rainy-day bug?",
+     "options": [
+      "Two hours",
+      "Two days",
+      "Two weeks",
+      "Two months"
+     ],
+     "answer": 2,
+     "explain": "原文「it took two weeks to find the cause」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 2, the word \"deploy\" is closest in meaning to",
+     "options": [
+      "delete from the computer",
+      "release for people to use",
+      "write for the first time",
+      "print on paper"
+     ],
+     "answer": 1,
+     "explain": "部署之後「real users can see it」，所以 deploy 是把程式發布、讓大家可以使用。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Ming-hao suggest about getting a software job?",
+     "options": [
+      "Only computer science graduates are hired.",
+      "What you can build may matter more than your major.",
+      "Online courses are a waste of time.",
+      "Companies mostly test math skills."
+     ],
+     "answer": 1,
+     "explain": "他說有些同事靠線上課程和個人專案學習，並說「Companies care most about what you can build」，可推知能做出東西比主修科系更重要。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ming-hao tell students to learn to write clearly?",
+     "options": [
+      "Engineers often write novels.",
+      "Engineers work with others all the time.",
+      "Code must be written by hand.",
+      "Clear writing makes apps run faster."
+     ],
+     "answer": 1,
+     "explain": "他說「Engineers collaborate constantly, and a clear message can save a team hours of confusion」，因為工程師一直在跟別人合作。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "From Sketch to Street: An Architect",
+   "zhTitle": "從草圖到街頭：建築師",
+   "topic": "建築",
+   "words": [
+    {
+     "en": "sketch",
+     "pos": "n.",
+     "ipa": "/sketʃ/",
+     "zh": "草圖；素描",
+     "exEn": "He made a quick sketch of the park.",
+     "exZh": "他很快畫了一張公園的草圖。"
+    },
+    {
+     "en": "client",
+     "pos": "n.",
+     "ipa": "/ˈklaɪənt/",
+     "zh": "客戶；委託人",
+     "exEn": "The lawyer met her client at ten.",
+     "exZh": "律師十點和她的委託人見面。"
+    },
+    {
+     "en": "structure",
+     "pos": "n.",
+     "ipa": "/ˈstrʌktʃɚ/",
+     "zh": "結構；建築物",
+     "exEn": "The old bridge is a strong structure.",
+     "exZh": "這座舊橋的結構很堅固。"
+    },
+    {
+     "en": "regulation",
+     "pos": "n.",
+     "ipa": "/ˌreɡjəˈleɪʃən/",
+     "zh": "規定；法規",
+     "exEn": "Safety regulations protect workers.",
+     "exZh": "安全法規保護工人。"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "We need to plan the trip on a small budget.",
+     "exZh": "我們得用很少的預算規劃這趟旅行。"
+    },
+    {
+     "en": "sustainable",
+     "pos": "adj.",
+     "ipa": "/səˈsteɪnəbəl/",
+     "zh": "永續的；可持續的",
+     "exEn": "The town is looking for sustainable energy.",
+     "exZh": "這個鎮正在尋找永續的能源。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He recently finished a community library near the harbor, so we asked him how a building goes from a sketch to a real place.",
+     "zh": "他最近剛完成港邊的一座社區圖書館，所以我們請他談談一棟建築是怎麼從草圖變成真實的地方。",
+     "breakdown": [
+      [
+       "recently finished",
+       "最近完成了"
+      ],
+      [
+       "how a building goes from A to B",
+       "一棟建築如何從 A 變成 B"
+      ]
+     ]
+    },
+    {
+     "en": "We often have to find a cheaper solution that keeps the original feeling.",
+     "zh": "我們常常必須找出比較便宜、但保留原本感覺的解決方法。",
+     "breakdown": [
+      [
+       "a cheaper solution",
+       "比較便宜的解決方法"
+      ],
+      [
+       "that keeps the original feeling",
+       "保留原本感覺的（關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "Good architecture starts with observing people, not buildings.",
+     "zh": "好的建築是從觀察人開始，而不是從觀察建築開始。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every school, library, and apartment building began as an idea on paper. Gabriel Su is an architect at Northlight Design, a firm in Kaohsiung known for public buildings. He recently finished a community library near the harbor, so we asked him how a building goes from a sketch to a real place.",
+     "zh": "每一所學校、每一座圖書館和每一棟公寓大樓，一開始都只是紙上的點子。蘇 Gabriel 是高雄「北光設計」的建築師，這家事務所以公共建築聞名。他最近剛完成港邊的一座社區圖書館，所以我們請他談談一棟建築是怎麼從草圖變成真實的地方。"
+    },
+    {
+     "en": "Q: What does an architect do each day? A: Much less drawing than people expect. I meet clients to understand what they need: how many people will use the space, and what they can afford. Then my team creates designs on the computer. We also work closely with engineers, who check that the structure is safe, and we must follow many regulations about fire safety, wheelchair access, and height. A large project can take several years.",
+     "zh": "問：建築師每天在做什麼？答：畫圖的時間比大家想的少得多。我會和客戶見面，了解他們需要什麼：有多少人會使用這個空間，還有他們負擔得起多少錢。然後我的團隊在電腦上做出設計。我們也和工程師密切合作，他們負責確認結構安全；我們還必須遵守許多關於消防安全、輪椅通行和高度的法規。一個大型專案可能要花好幾年。"
+    },
+    {
+     "en": "Q: What is the hardest part? A: Balancing dreams and budgets. A client may want a glass roof, but the money runs out. We often have to find a cheaper solution that keeps the original feeling. Designing sustainable buildings is another challenge, because we want them to use less energy for cooling during Taiwan's hot summers. The best moment is visiting after opening day and seeing children reading in a corner I drew years ago.",
+     "zh": "問：最難的部分是什麼？答：在夢想和預算之間取得平衡。客戶可能想要玻璃屋頂，但錢不夠了。我們常常必須找出比較便宜、但保留原本感覺的解決方法。設計永續建築是另一個挑戰，因為我們希望建築在台灣炎熱的夏天能少用一點冷氣的能源。最棒的時刻是開幕後再去看看，發現孩子們在我好幾年前畫的角落裡看書。"
+    },
+    {
+     "en": "Q: How does someone become an architect? A: Usually you study architecture at university, gain practical experience at a firm, and pass a professional exam before you can sign drawings yourself. Q: Any advice for students? A: Sketch everyday places, like your classroom, and ask why people move through them the way they do. Good architecture starts with observing people, not buildings.",
+     "zh": "問：要怎麼成為建築師？答：通常你要在大學念建築，到事務所累積實務經驗，並通過專業考試，之後才能自己在圖上簽名。問：有什麼建議要給高中生嗎？答：把日常的地方畫下來，像是你的教室，然後問問人們為什麼會那樣在裡面移動。好的建築是從觀察人開始，而不是從觀察建築開始。"
+    }
+   ],
+   "gloss": {
+    "access": "通行；使用的權利",
+    "advice": "建議",
+    "afford": "負擔得起",
+    "after": "在…之後",
+    "ago": "…以前",
+    "another": "另一個",
+    "any": "任何",
+    "apartment": "公寓",
+    "architect": "建築師",
+    "architecture": "建築（學）",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "balancing": "平衡",
+    "because": "因為",
+    "become": "變成",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "budgets": "預算（複數）",
+    "building": "建造；蓋房子的",
+    "buildings": "建築物（複數）",
+    "challenge": "挑戰",
+    "cheaper": "比較便宜的",
+    "check": "檢查",
+    "children": "孩子們",
+    "classroom": "教室",
+    "client": "客戶",
+    "clients": "客戶（複數）",
+    "closely": "密切地",
+    "community": "社區",
+    "computer": "電腦",
+    "cooling": "降溫；冷氣",
+    "corner": "角落",
+    "creates": "創造；造成",
+    "day": "天",
+    "design": "設計",
+    "designing": "設計",
+    "designs": "設計（複數）",
+    "drawing": "畫圖",
+    "drawings": "設計圖（複數）",
+    "dreams": "夢想（複數）",
+    "drew": "畫（過去式）",
+    "during": "在…期間",
+    "each": "每一個",
+    "energy": "能源",
+    "engineers": "工程師（複數）",
+    "every": "每一個",
+    "everyday": "日常的",
+    "exam": "考試",
+    "expect": "預期；以為",
+    "experience": "經驗；經歷",
+    "feeling": "感覺",
+    "find": "找到",
+    "finished": "完成了",
+    "fire": "火；fire safety 消防安全",
+    "firm": "（專業）事務所；公司",
+    "follow": "跟著",
+    "gain": "獲得；累積",
+    "glass": "玻璃",
+    "goes": "去；通往",
+    "good": "好的",
+    "harbor": "港口",
+    "hardest": "最難的",
+    "have": "有",
+    "height": "高度",
+    "hot": "熱的",
+    "idea": "點子",
+    "keeps": "保留",
+    "known": "有名的（known for 以……聞名）",
+    "large": "大的",
+    "less": "更少的",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "many": "很多",
+    "meet": "認識；碰面",
+    "moment": "一下子",
+    "money": "錢",
+    "move": "移動",
+    "much": "很多",
+    "must": "必須",
+    "near": "近的",
+    "need": "需要",
+    "observing": "觀察",
+    "often": "常常",
+    "opening": "開幕",
+    "original": "原本的",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "pass": "通過（考試）",
+    "people": "人們",
+    "place": "名次；地方",
+    "places": "地方（複數）",
+    "practical": "實務的；實際的",
+    "professional": "專業的",
+    "project": "專案；工程",
+    "public": "公共的",
+    "reading": "閱讀",
+    "real": "真的",
+    "recently": "最近",
+    "regulations": "法規",
+    "roof": "屋頂",
+    "runs": "runs out 用完",
+    "safe": "安全的；保住的",
+    "safety": "安全",
+    "school": "學校",
+    "seeing": "看見",
+    "several": "幾個",
+    "sign": "簽名",
+    "sketch": "草圖；畫草圖",
+    "solution": "解決辦法",
+    "someone": "某人",
+    "space": "空間",
+    "starts": "開始",
+    "structure": "結構",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "summers": "夏天（複數）",
+    "sustainable": "永續的",
+    "taiwan": "台灣",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "team": "團隊",
+    "through": "穿過",
+    "understand": "懂",
+    "university": "大學",
+    "use": "使用",
+    "usually": "通常",
+    "visiting": "拜訪；去看",
+    "want": "想要",
+    "way": "方式（by the way 對了）",
+    "wheelchair": "輪椅",
+    "will": "將會",
+    "work": "工作；作品",
+    "years": "年；歲",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main topic of the article?",
+     "options": [
+      "The history of libraries in Kaohsiung",
+      "How an architect turns ideas into real buildings",
+      "Why glass roofs are too expensive",
+      "How to draw a classroom"
+     ],
+     "answer": 1,
+     "explain": "文章介紹建築師如何與客戶、工程師合作、遵守法規、平衡預算，把點子變成真正的建築，這是主題。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Gabriel, what do engineers check?",
+     "options": [
+      "That the client can pay",
+      "That the structure is safe",
+      "That the design looks beautiful",
+      "That the children like the library"
+     ],
+     "answer": 1,
+     "explain": "第二段說工程師「check that the structure is safe」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which of the following is NOT mentioned as a kind of regulation?",
+     "options": [
+      "Fire safety",
+      "Wheelchair access",
+      "Height",
+      "Paint color"
+     ],
+     "answer": 3,
+     "explain": "文中提到的法規包括消防安全、輪椅通行和高度，沒有提到油漆顏色。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"sustainable\" is closest in meaning to",
+     "options": [
+      "tall and modern",
+      "good for the environment over a long time",
+      "very expensive",
+      "quick to build"
+     ],
+     "answer": 1,
+     "explain": "後面說明是要讓建築「use less energy for cooling」，少用能源、對環境友善，所以 sustainable 是可長久、對環境好的意思。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Gabriel suggest about an architect's daily work?",
+     "options": [
+      "Most of the day is spent drawing alone.",
+      "It involves a lot of meeting and working with other people.",
+      "Architects rarely use computers.",
+      "Architects do not need to think about money."
+     ],
+     "answer": 1,
+     "explain": "他說畫圖比大家想的少，要和客戶見面、和工程師密切合作，可推知這份工作有很多與人溝通合作的部分。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Gabriel enjoy visiting a building after it opens?",
+     "options": [
+      "He can check whether the client paid.",
+      "He can see people using the space he designed.",
+      "He wants to find mistakes made by engineers.",
+      "He likes to read books in the library."
+     ],
+     "answer": 1,
+     "explain": "他說最棒的時刻是看到孩子在他多年前畫的角落裡看書，也就是看到人們真正使用他設計的空間。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Between Two Languages: A Conference Interpreter",
+   "zhTitle": "兩種語言之間：會議口譯員",
+   "topic": "語言",
+   "words": [
+    {
+     "en": "simultaneous",
+     "pos": "adj.",
+     "ipa": "/ˌsaɪməlˈteɪniəs/",
+     "zh": "同時的；同步的",
+     "exEn": "The two events were simultaneous.",
+     "exZh": "這兩件事是同時發生的。"
+    },
+    {
+     "en": "terminology",
+     "pos": "n.",
+     "ipa": "/ˌtɝːməˈnɑːlədʒi/",
+     "zh": "（專業）術語",
+     "exEn": "Medical terminology can be hard to learn.",
+     "exZh": "醫學術語可能很難學。"
+    },
+    {
+     "en": "accurate",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/",
+     "zh": "準確的；精確的",
+     "exEn": "Make sure your answers are accurate.",
+     "exZh": "確認你的答案是準確的。"
+    },
+    {
+     "en": "confidential",
+     "pos": "adj.",
+     "ipa": "/ˌkɑːnfəˈdenʃəl/",
+     "zh": "機密的；需保密的",
+     "exEn": "This report is confidential, so do not share it.",
+     "exZh": "這份報告是機密，請不要分享出去。"
+    },
+    {
+     "en": "delegation",
+     "pos": "n.",
+     "ipa": "/ˌdeləˈɡeɪʃən/",
+     "zh": "代表團",
+     "exEn": "A delegation from Japan visited our school.",
+     "exZh": "一個日本代表團參觀了我們學校。"
+    },
+    {
+     "en": "convey",
+     "pos": "v.",
+     "ipa": "/kənˈveɪ/",
+     "zh": "傳達；表達",
+     "exEn": "Her smile conveyed how happy she was.",
+     "exZh": "她的笑容傳達出她有多開心。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Because it demands so much focus, interpreters usually work in pairs and take turns about every half hour.",
+     "zh": "因為這需要極度專注，口譯員通常兩人一組，大約每半小時輪替一次。",
+     "breakdown": [
+      [
+       "demands so much focus",
+       "需要非常多的專注力"
+      ],
+      [
+       "work in pairs",
+       "兩人一組工作"
+      ],
+      [
+       "take turns",
+       "輪流"
+      ]
+     ]
+    },
+    {
+     "en": "If I translate a key term incorrectly, an entire discussion can go in the wrong direction.",
+     "zh": "如果我把一個關鍵術語翻錯，整個討論就可能往錯誤的方向走。",
+     "breakdown": [
+      [
+       "a key term",
+       "一個關鍵術語"
+      ],
+      [
+       "incorrectly",
+       "錯誤地"
+      ],
+      [
+       "go in the wrong direction",
+       "往錯誤的方向走"
+      ]
+     ]
+    },
+    {
+     "en": "You cannot convey an idea you do not understand.",
+     "zh": "你沒辦法傳達一個你自己都不懂的概念。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "When leaders from different countries meet, someone has to make sure they understand each other. Vanessa Kuo is a conference interpreter who works between Mandarin and English. Her clients include technology companies, universities, and international organizations that hold meetings in Taipei.",
+     "zh": "當不同國家的領袖見面時，總得有人確保他們聽懂彼此。郭 Vanessa 是一位會議口譯員，在中文和英文之間工作。她的客戶包括科技公司、大學，以及在台北舉辦會議的國際組織。"
+    },
+    {
+     "en": "Q: What kinds of interpreting do you do? A: Two main kinds. In consecutive interpreting, the speaker pauses every few sentences, and I repeat the message in the other language, often from notes. Simultaneous interpreting is more intense. I sit in a soundproof booth and speak at almost the same time as the speaker, while listeners hear me through headsets. Because it demands so much focus, interpreters usually work in pairs and take turns about every half hour.",
+     "zh": "問：你做哪幾種口譯？答：主要有兩種。逐步口譯時，講者每說幾句就停下來，我再用另一種語言把訊息說一遍，常常是看著筆記。同步口譯更緊繃。我坐在隔音的口譯廂裡，幾乎和講者同時說話，聽眾則透過耳機聽我的聲音。因為這需要極度專注，口譯員通常兩人一組，大約每半小時輪替一次。"
+    },
+    {
+     "en": "Q: How do you prepare? A: Preparation is half the job. Before a conference on medical devices, for example, I spend days building a list of terminology in both languages. If I translate a key term incorrectly, an entire discussion can go in the wrong direction. Being accurate is more important than sounding impressive. I also keep everything I hear confidential, since some meetings involve business plans that are not yet public.",
+     "zh": "問：你怎麼準備？答：準備就是工作的一半。例如在一場醫療器材研討會之前，我會花好幾天建立兩種語言的專業術語表。如果我把一個關鍵術語翻錯，整個討論就可能往錯誤的方向走。準確比聽起來厲害更重要。我也會對我聽到的一切保密，因為有些會議涉及尚未公開的商業計畫。"
+    },
+    {
+     "en": "Q: What is most rewarding, and what should students know? A: The best moments come when a delegation laughs at a joke I have just interpreted, because it means the humor survived the journey between languages. My advice is to read widely in both languages, not just English. You cannot convey an idea you do not understand. Many interpreters also complete a graduate program in interpreting, where they practice under real pressure.",
+     "zh": "問：最有成就感的是什麼？同學應該知道什麼？答：最棒的時刻是一個代表團聽到我剛譯出來的笑話而笑了，因為那表示幽默在兩種語言之間的旅程中存活下來了。我的建議是兩種語言都要廣泛閱讀，不只是英文。你沒辦法傳達一個你自己都不懂的概念。很多口譯員也會念口譯研究所，在那裡他們在真實的壓力下練習。"
+    }
+   ],
+   "gloss": {
+    "accurate": "準確的",
+    "advice": "建議",
+    "almost": "幾乎",
+    "because": "因為",
+    "before": "在…之前",
+    "best": "最好的",
+    "between": "在…之間",
+    "booth": "（口譯）隔間；攤位",
+    "both": "兩個都",
+    "building": "建立",
+    "business": "生意",
+    "cannot": "不能",
+    "clients": "客戶（複數）",
+    "come": "來",
+    "companies": "公司（複數）",
+    "complete": "完成",
+    "conference": "（大型）會議；研討會",
+    "confidential": "機密的；需保密的",
+    "consecutive": "連續的；consecutive interpreting 逐步口譯",
+    "convey": "傳達",
+    "countries": "國家",
+    "days": "天（複數）",
+    "delegation": "代表團",
+    "demands": "需要；要求",
+    "devices": "器材；裝置（複數）",
+    "different": "不一樣的",
+    "direction": "方向",
+    "discussion": "討論",
+    "each": "每一個",
+    "english": "英文",
+    "entire": "整個的",
+    "every": "每一個",
+    "everything": "每件事",
+    "example": "例子",
+    "few": "一些；少數",
+    "focus": "專注",
+    "go": "走；進行",
+    "graduate": "研究所的",
+    "half": "一半",
+    "has": "有",
+    "have": "有",
+    "headsets": "耳機（複數）",
+    "hear": "聽到",
+    "hold": "舉辦",
+    "hour": "小時",
+    "humor": "幽默",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "impressive": "令人印象深刻的",
+    "include": "包括；接納",
+    "incorrectly": "錯誤地",
+    "intense": "緊繃的；強烈的",
+    "international": "國際的",
+    "interpreted": "口譯（過去分詞）",
+    "interpreter": "口譯員",
+    "interpreters": "口譯員（複數）",
+    "interpreting": "口譯",
+    "involve": "涉及；包含",
+    "job": "工作",
+    "joke": "玩笑",
+    "journey": "旅程",
+    "keep": "一直（keep + V-ing）；保留",
+    "key": "關鍵的",
+    "kinds": "種類（複數）",
+    "know": "認識；知道",
+    "language": "語言",
+    "languages": "語言（複數）",
+    "laughs": "笑",
+    "leaders": "領袖；領導人（複數）",
+    "list": "清單",
+    "listeners": "聽眾（複數）",
+    "main": "主要的",
+    "make": "做；製作",
+    "many": "很多",
+    "means": "意思是",
+    "medical": "醫療的",
+    "meet": "認識；碰面",
+    "meetings": "會議（複數）",
+    "message": "訊息",
+    "moments": "時刻",
+    "more": "更多",
+    "most": "大部分",
+    "much": "很多",
+    "notes": "筆記",
+    "often": "常常",
+    "organizations": "組織（複數）",
+    "other": "其他的",
+    "pairs": "一組兩人；一對（複數）",
+    "pauses": "停頓",
+    "plans": "計畫（複數）",
+    "practice": "練習",
+    "preparation": "準備",
+    "prepare": "準備",
+    "pressure": "壓力",
+    "program": "課程；學程",
+    "public": "公共的",
+    "read": "讀",
+    "real": "真的",
+    "repeat": "重複",
+    "rewarding": "有成就感的",
+    "same": "一樣的",
+    "sentences": "句子（複數）",
+    "should": "應該",
+    "since": "因為",
+    "sit": "坐",
+    "some": "一些",
+    "someone": "某人",
+    "sounding": "聽起來…的",
+    "soundproof": "隔音的",
+    "speak": "說話",
+    "speaker": "講者",
+    "spend": "花（時間）",
+    "students": "學生們",
+    "sure": "確定的（make sure 確保）",
+    "survived": "存活下來",
+    "taipei": "台北",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "technology": "技術；科技",
+    "term": "術語；用語",
+    "terminology": "專業術語",
+    "through": "穿過",
+    "time": "時間；次",
+    "translate": "翻譯",
+    "turns": "輪流（take turns）；轉動",
+    "two": "二",
+    "under": "在…下面",
+    "understand": "懂",
+    "universities": "大學（複數）",
+    "usually": "通常",
+    "while": "而；當…的時候",
+    "widely": "廣泛地",
+    "work": "工作；作品",
+    "works": "工作",
+    "wrong": "錯的；不對勁",
+    "yet": "尚（not yet 尚未）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the interview mainly about?",
+     "options": [
+      "How to learn Mandarin quickly",
+      "The work and preparation of a conference interpreter",
+      "Why international meetings are held in Taipei",
+      "The differences between English and Mandarin grammar"
+     ],
+     "answer": 1,
+     "explain": "訪談說明 Vanessa 做的兩種口譯、如何準備、成就感，以及給學生的建議，主旨是會議口譯員的工作和準備。"
+    },
+    {
+     "type": "reading",
+     "prompt": "In consecutive interpreting, what does the speaker do?",
+     "options": [
+      "Speaks without stopping",
+      "Pauses every few sentences",
+      "Reads from the interpreter's notes",
+      "Wears a headset"
+     ],
+     "answer": 1,
+     "explain": "第二段說「In consecutive interpreting, the speaker pauses every few sentences」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why do simultaneous interpreters usually work in pairs?",
+     "options": [
+      "The work requires a great deal of focus.",
+      "One person speaks Mandarin and the other speaks English.",
+      "The booths are too large for one person.",
+      "Clients pay less for two interpreters."
+     ],
+     "answer": 0,
+     "explain": "原文「Because it demands so much focus, interpreters usually work in pairs and take turns」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"confidential\" is closest in meaning to",
+     "options": [
+      "exciting",
+      "private",
+      "boring",
+      "famous"
+     ],
+     "answer": 1,
+     "explain": "後面說明有些會議涉及「not yet public」的商業計畫，所以 confidential 是要保密、不公開的意思，最接近 private。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Vanessa mean when she says the humor \"survived the journey between languages\"?",
+     "options": [
+      "The joke was funny even after it was interpreted.",
+      "The delegation traveled a long way.",
+      "She did not interpret the joke.",
+      "The joke was told in both languages at once."
+     ],
+     "answer": 0,
+     "explain": "代表團聽了她譯出的笑話而笑，表示笑點在翻譯之後仍然成立，也就是笑話翻譯後依然好笑。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Vanessa says being ______ is more important than sounding impressive.",
+     "options": [
+      "accurate",
+      "confidential",
+      "simultaneous",
+      "consecutive"
+     ],
+     "answer": 0,
+     "explain": "原文「Being accurate is more important than sounding impressive」，強調翻譯要準確。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Above the Clouds: An Airline Pilot",
+   "zhTitle": "在雲層之上：航空公司機師",
+   "topic": "航空",
+   "words": [
+    {
+     "en": "crew",
+     "pos": "n.",
+     "ipa": "/kruː/",
+     "zh": "（飛機、船上的）全體工作人員；機組員",
+     "exEn": "The crew welcomed us on board.",
+     "exZh": "機組員歡迎我們登機。"
+    },
+    {
+     "en": "procedure",
+     "pos": "n.",
+     "ipa": "/prəˈsiːdʒɚ/",
+     "zh": "程序；步驟",
+     "exEn": "Follow the safety procedure during a fire drill.",
+     "exZh": "消防演習時要遵守安全程序。"
+    },
+    {
+     "en": "turbulence",
+     "pos": "n.",
+     "ipa": "/ˈtɝːbjələns/",
+     "zh": "亂流",
+     "exEn": "Please fasten your seat belt during turbulence.",
+     "exZh": "遇到亂流時請繫好安全帶。"
+    },
+    {
+     "en": "responsibility",
+     "pos": "n.",
+     "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+     "zh": "責任",
+     "exEn": "Taking care of a pet is a big responsibility.",
+     "exZh": "照顧寵物是很大的責任。"
+    },
+    {
+     "en": "simulator",
+     "pos": "n.",
+     "ipa": "/ˈsɪmjəleɪtɚ/",
+     "zh": "模擬器；模擬機",
+     "exEn": "Students practice driving in a simulator first.",
+     "exZh": "學生先在模擬器裡練習開車。"
+    },
+    {
+     "en": "precise",
+     "pos": "adj.",
+     "ipa": "/prɪˈsaɪs/",
+     "zh": "精確的；一絲不苟的",
+     "exEn": "We need precise measurements for this recipe.",
+     "exZh": "這道食譜需要精確的測量。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Although he spends his working life above the clouds, he insists that the job is mostly about careful preparation on the ground.",
+     "zh": "雖然他的工作生涯都在雲層之上度過，他卻堅持這份工作主要在於地面上的仔細準備。",
+     "breakdown": [
+      [
+       "Although",
+       "雖然"
+      ],
+      [
+       "his working life",
+       "他的工作生涯"
+      ],
+      [
+       "insists that",
+       "堅持認為……"
+      ],
+      [
+       "is mostly about",
+       "主要是關於"
+      ]
+     ]
+    },
+    {
+     "en": "Every step follows a standard procedure, because even experienced pilots can forget something when they are tired.",
+     "zh": "每一個步驟都照著標準程序，因為就算是經驗豐富的機師，累的時候也可能忘了某件事。",
+     "breakdown": [
+      [
+       "follows a standard procedure",
+       "照著標準程序"
+      ],
+      [
+       "even experienced pilots",
+       "就連經驗豐富的機師"
+      ]
+     ]
+    },
+    {
+     "en": "In aviation, being precise and calm matters more than being brilliant.",
+     "zh": "在航空業，精確和冷靜比聰明絕頂更重要。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Captain Adrian Hsu has been flying passenger jets for fifteen years. He is now a captain at Jadewing Airlines, where he flies routes between Taiwan and cities across Asia. Although he spends his working life above the clouds, he insists that the job is mostly about careful preparation on the ground.",
+     "zh": "許 Adrian 機長駕駛客機已經十五年了。他現在是「玉翼航空」的機長，飛台灣和亞洲各城市之間的航線。雖然他的工作生涯都在雲層之上度過，他卻堅持這份工作主要在於地面上的仔細準備。"
+    },
+    {
+     "en": "Q: What happens before a flight? A: About an hour before departure, the crew meets for a briefing. The other pilot and I review the weather, the fuel, and any problems with the aircraft. Then we walk around the plane to inspect it and go through detailed checklists in the cockpit. Every step follows a standard procedure, because even experienced pilots can forget something when they are tired. During the flight, we take turns flying the plane and communicating with air traffic control.",
+     "zh": "問：飛行前會發生什麼事？答：起飛前大約一小時，機組員會集合做簡報。我和另一位機師會檢視天氣、燃油和飛機的任何問題。接著我們繞著飛機走一圈檢查，再到駕駛艙逐項完成詳細的檢查表。每一個步驟都照著標準程序，因為就算是經驗豐富的機師，累的時候也可能忘了某件事。飛行時，我們輪流駕駛飛機和跟航管人員通話。"
+    },
+    {
+     "en": "Q: What is the most challenging part? A: Situations that change quickly, such as storms near an airport. Turbulence is usually uncomfortable rather than dangerous, but we still try to avoid it so passengers can relax. The responsibility never goes away, because a full cabin of passengers is trusting us. The reward is a smooth landing at sunrise, when the whole city is glowing below.",
+     "zh": "問：最有挑戰性的是什麼？答：變化很快的狀況，例如機場附近的暴風雨。亂流通常只是讓人不舒服，而不是危險，但我們還是會盡量避開，讓乘客可以放鬆。責任永遠不會消失，因為整個客艙的乘客都信任著我們。回報則是在日出時平穩地降落，整座城市在下方閃閃發光。"
+    },
+    {
+     "en": "Q: How does someone become a pilot? A: There are different paths, but all of them include flight school, many hours of training, and strict exams. Pilots must also pass regular medical checks, and we regularly practice emergencies in a simulator. Q: Any advice for students? A: Study English and physics. Most importantly, build good habits now. In aviation, being precise and calm matters more than being brilliant.",
+     "zh": "問：要怎麼成為機師？答：途徑有很多種，但都包括飛行學校、很多小時的訓練和嚴格的考試。機師也必須定期通過體檢，我們也會定期在模擬機裡練習緊急狀況。問：有什麼建議要給同學嗎？答：好好念英文和物理。最重要的是，現在就養成好習慣。在航空業，精確和冷靜比聰明絕頂更重要。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "across": "橫越；穿過",
+    "advice": "建議",
+    "air": "空中",
+    "aircraft": "飛機；航空器",
+    "airport": "機場",
+    "all": "全部",
+    "although": "雖然",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "aviation": "航空（業）",
+    "avoid": "避開；避免",
+    "away": "離開；遠離",
+    "because": "因為",
+    "become": "變成",
+    "before": "在…之前",
+    "below": "在…下面",
+    "between": "在…之間",
+    "briefing": "（行前）簡報",
+    "brilliant": "聰明絕頂的；傑出的",
+    "build": "養成",
+    "cabin": "客艙",
+    "calm": "冷靜的",
+    "captain": "機長",
+    "careful": "小心的",
+    "challenging": "有挑戰性的",
+    "change": "改變",
+    "checklists": "檢查表（複數）",
+    "checks": "檢查（medical checks 體檢）",
+    "cities": "城市",
+    "city": "城市",
+    "clouds": "雲",
+    "cockpit": "駕駛艙",
+    "communicating": "溝通；通話",
+    "control": "管制",
+    "crew": "機組員",
+    "dangerous": "危險的",
+    "departure": "起飛；出發",
+    "detailed": "詳細的",
+    "different": "不一樣的",
+    "during": "在…期間",
+    "emergencies": "緊急狀況（複數）",
+    "english": "英文",
+    "even": "甚至；連",
+    "every": "每一個",
+    "exams": "考試（複數）",
+    "experienced": "經驗豐富的",
+    "fifteen": "十五",
+    "flies": "駕駛（飛機）；飛",
+    "flight": "班機",
+    "flying": "駕駛（飛機）；飛行",
+    "follows": "遵照；依循",
+    "forget": "忘記",
+    "fuel": "燃油",
+    "full": "滿的",
+    "glowing": "發光",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "good": "好的",
+    "ground": "地面",
+    "habits": "習慣（複數）",
+    "happens": "發生",
+    "has": "有",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "importantly": "重要的是",
+    "include": "包括；接納",
+    "insists": "堅持",
+    "inspect": "檢查",
+    "jets": "噴射機（複數）",
+    "job": "工作",
+    "landing": "降落",
+    "life": "生活；人生",
+    "many": "很多",
+    "matters": "重要",
+    "medical": "醫療的；medical check 體檢",
+    "meets": "集合；開會",
+    "more": "更多",
+    "most": "大部分",
+    "mostly": "大部分",
+    "must": "必須",
+    "near": "近的",
+    "never": "從來沒有",
+    "now": "現在",
+    "other": "其他的",
+    "part": "部分；一段",
+    "pass": "通過（檢查、考試）",
+    "passenger": "乘客的",
+    "passengers": "乘客（複數）",
+    "paths": "途徑；道路（複數）",
+    "physics": "物理",
+    "pilot": "機師；飛行員",
+    "pilots": "機師（複數）",
+    "plane": "飛機",
+    "practice": "練習",
+    "precise": "精確的",
+    "preparation": "準備",
+    "problems": "問題（複數）",
+    "procedure": "程序",
+    "quickly": "很快地",
+    "rather": "rather than 而不是",
+    "regular": "定期的",
+    "regularly": "定期地",
+    "relax": "放鬆",
+    "responsibility": "責任",
+    "review": "檢查；確認",
+    "reward": "回報；獎勵",
+    "routes": "航線（複數）",
+    "school": "學校",
+    "simulator": "模擬機",
+    "situations": "狀況（複數）",
+    "smooth": "平穩的",
+    "someone": "某人",
+    "something": "某個東西",
+    "spends": "度過（時間）",
+    "standard": "標準的",
+    "step": "步驟",
+    "still": "還是；仍然",
+    "storms": "暴風雨（複數）",
+    "strict": "嚴格的",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "such": "像是（such as）",
+    "sunrise": "日出",
+    "taiwan": "台灣",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "through": "穿過",
+    "tired": "累的",
+    "traffic": "交通；air traffic control 航空交通管制",
+    "training": "訓練",
+    "trusting": "信任",
+    "try": "試",
+    "turns": "輪流（take turns）；轉動",
+    "uncomfortable": "不舒服的",
+    "usually": "通常",
+    "walk": "走路",
+    "weather": "天氣",
+    "whole": "整個",
+    "working": "工作的（working life 工作生涯）",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main point Captain Hsu makes about his job?",
+     "options": [
+      "Flying is mostly about natural talent.",
+      "Careful preparation and following procedures are at the heart of the job.",
+      "Pilots spend very little time with their crew.",
+      "Turbulence is the most dangerous part of flying."
+     ],
+     "answer": 1,
+     "explain": "他開頭就說工作「mostly about careful preparation on the ground」，並強調簡報、檢查表、標準程序和精確冷靜，所以重點是仔細準備、遵守程序。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the crew do about an hour before departure?",
+     "options": [
+      "Board the passengers",
+      "Meet for a briefing",
+      "Practice in a simulator",
+      "Talk to air traffic control"
+     ],
+     "answer": 1,
+     "explain": "第二段說「About an hour before departure, the crew meets for a briefing」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Captain Hsu, why do pilots follow standard procedures?",
+     "options": [
+      "Even experienced pilots can forget things when tired.",
+      "Passengers ask to see the checklists.",
+      "The aircraft cannot start without them.",
+      "New pilots do not know how to fly."
+     ],
+     "answer": 0,
+     "explain": "原文「because even experienced pilots can forget something when they are tired」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, the word \"turbulence\" most likely refers to",
+     "options": [
+      "rough, uneven movement of air",
+      "a delay at the airport",
+      "a problem with the engine",
+      "a type of cloud at sunrise"
+     ],
+     "answer": 0,
+     "explain": "文中說它「usually uncomfortable rather than dangerous」，而且機師會盡量避開讓乘客放鬆，可知是讓飛機顛簸的不穩定氣流。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What can be inferred about the two pilots during a flight?",
+     "options": [
+      "Only the captain flies the plane.",
+      "They share the work of flying and communicating.",
+      "They never speak to air traffic control.",
+      "One pilot sleeps for most of the flight."
+     ],
+     "answer": 1,
+     "explain": "他說「we take turns flying the plane and communicating with air traffic control」，可知兩位機師分擔駕駛和通話的工作。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How do pilots practice emergencies, according to the article?",
+     "options": [
+      "By flying in storms on purpose",
+      "By watching videos",
+      "In a simulator",
+      "During passenger flights"
+     ],
+     "answer": 2,
+     "explain": "最後一段說「we regularly practice emergencies in a simulator」。"
+    }
+   ]
+  }
+ ]
+}

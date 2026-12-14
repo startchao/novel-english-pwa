@@ -1,0 +1,3011 @@
+{
+ "id": "first-job",
+ "level": 4,
+ "title": "The Summer Scoop",
+ "titleZh": "第一份暑期打工",
+ "author": "原創分級故事",
+ "levelNote": "L4・高一・英檢中級・每課約 450–500 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#c97c2c",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "16 歲的 Jordan 想存錢買一台二手筆電，在海邊小鎮的冰淇淋店找到人生第一份暑期打工。排班、收銀、難搞的客人、算錯的找零、忘了關的冷凍櫃……他能撐過這個夏天嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Help Wanted",
+   "zhTitle": "徵人啟事",
+   "words": [
+    {
+     "en": "earn",
+     "pos": "v.",
+     "ipa": "/ɝːn/",
+     "zh": "賺（錢）；掙得",
+     "exEn": "She earns money by walking her neighbors' dogs.",
+     "exZh": "她靠幫鄰居遛狗賺錢。"
+    },
+    {
+     "en": "souvenir",
+     "pos": "n.",
+     "ipa": "/ˌsuːvəˈnɪr/",
+     "zh": "紀念品",
+     "exEn": "I bought a small souvenir for my grandma.",
+     "exZh": "我買了一個小紀念品給奶奶。"
+    },
+    {
+     "en": "hire",
+     "pos": "v.",
+     "ipa": "/haɪr/",
+     "zh": "僱用",
+     "exEn": "The bakery hired two new workers this week.",
+     "exZh": "那家麵包店這週僱了兩個新員工。"
+    },
+    {
+     "en": "application",
+     "pos": "n.",
+     "ipa": "/ˌæplɪˈkeɪʃən/",
+     "zh": "應徵表；申請（書）",
+     "exEn": "Please fill out this application and sign it.",
+     "exZh": "請填好這份申請表並簽名。"
+    },
+    {
+     "en": "experience",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪriəns/",
+     "zh": "（工作）經驗",
+     "exEn": "She has three years of experience in sales.",
+     "exZh": "她有三年的銷售經驗。"
+    },
+    {
+     "en": "interview",
+     "pos": "n.",
+     "ipa": "/ˈɪntɚvjuː/",
+     "zh": "面試",
+     "exEn": "My job interview is at ten tomorrow morning.",
+     "exZh": "我的工作面試在明天早上十點。"
+    },
+    {
+     "en": "honesty",
+     "pos": "n.",
+     "ipa": "/ˈɑːnəsti/",
+     "zh": "誠實",
+     "exEn": "Honesty is important in any job.",
+     "exZh": "誠實在任何工作中都很重要。"
+    },
+    {
+     "en": "available",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbəl/",
+     "zh": "有空的；可以（上班）的",
+     "exEn": "Are you available on Friday night?",
+     "exZh": "你星期五晚上有空嗎？"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "He admitted that he had forgotten the meeting.",
+     "exZh": "他承認自己忘了那場會議。"
+    },
+    {
+     "en": "responsible",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɑːnsəbəl/",
+     "zh": "負責任的；可靠的",
+     "exEn": "Lena is a responsible student who never misses a deadline.",
+     "exZh": "Lena 是個負責任的學生，從不錯過截止日期。"
+    },
+    {
+     "en": "wage",
+     "pos": "n.",
+     "ipa": "/weɪdʒ/",
+     "zh": "工資；薪資（多指時薪）",
+     "exEn": "The wage for this job is fifteen dollars an hour.",
+     "exZh": "這份工作的時薪是十五美元。"
+    },
+    {
+     "en": "impression",
+     "pos": "n.",
+     "ipa": "/ɪmˈpreʃən/",
+     "zh": "印象",
+     "exEn": "Try to make a good impression on your first day.",
+     "exZh": "第一天要努力留下好印象。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Finding one turned out to be harder than he expected.",
+     "zh": "沒想到找工作比他想像的難。",
+     "breakdown": [
+      [
+       "Finding one",
+       "找一份（工作）"
+      ],
+      [
+       "turned out to be",
+       "結果是；原來是"
+      ],
+      [
+       "harder than he expected",
+       "比他預期的難"
+      ]
+     ]
+    },
+    {
+     "en": "She asked why he wanted the job, and Jordan, deciding that honesty was his best choice, told her about the laptop.",
+     "zh": "她問他為什麼想要這份工作，Jordan 決定誠實是最好的選擇，就把筆電的事告訴了她。",
+     "breakdown": [
+      [
+       "She asked why he wanted the job",
+       "她問他為什麼想要這份工作"
+      ],
+      [
+       "deciding that honesty was his best choice",
+       "（分詞構句）決定誠實是最好的選擇"
+      ],
+      [
+       "told her about the laptop",
+       "告訴她筆電的事"
+      ]
+     ]
+    },
+    {
+     "en": "Only after he hung up did Jordan look at the calendar.",
+     "zh": "直到掛上電話，Jordan 才看了一眼月曆。",
+     "breakdown": [
+      [
+       "Only after he hung up",
+       "直到掛掉電話之後（才）"
+      ],
+      [
+       "did Jordan look",
+       "（倒裝）Jordan 才看"
+      ],
+      [
+       "at the calendar",
+       "月曆"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Jordan Pike had been saving for a laptop since spring, but after three months, his savings jar held exactly forty-two dollars and a button. The family computer, which he shared with his mom and his little sister, Bella, was so slow that it took five minutes just to open a document. Whenever he tried to edit a video for his art class, the screen froze. \"You're sixteen now,\" his mom had said. \"If you really want something, maybe it's time to earn it.\" So when school ended in June, Jordan made a decision: he would find his first summer job.",
+     "zh": "Jordan Pike 從春天就開始存錢買筆電，但三個月過去，他的存錢罐裡剛好只有四十二塊美金和一顆鈕扣。家裡那台電腦是他和媽媽、妹妹 Bella 共用的，慢到光是打開一個文件就要五分鐘。每次他想幫美術課剪影片，畫面就當掉。「你現在十六歲了，」媽媽曾經說，「如果你真的想要什麼東西，也許該自己賺了。」所以六月一放暑假，Jordan 就下定決心：他要找到人生第一份暑期打工。"
+    },
+    {
+     "en": "Finding one turned out to be harder than he expected. Linden Beach was a small town on the coast, and every summer it filled with tourists who came for the sand, the boardwalk, and the ice cream. Unfortunately, most of the shops along the boardwalk had already hired their summer workers. After being turned down by a souvenir shop and a pizza place, Jordan was about to give up when he noticed a handwritten sign in the window of the Salty Gull Creamery: HELP WANTED. ASK INSIDE.",
+     "zh": "沒想到找工作比他想像的難。Linden Beach 是海邊的一個小鎮，每年夏天都擠滿了來玩沙、逛海濱木棧道、吃冰淇淋的觀光客。可惜的是，木棧道上大部分的店都已經找好暑期工讀生了。被一家紀念品店和一家披薩店拒絕之後，Jordan 正打算放棄，卻發現「鹹海鷗冰淇淋店」的窗戶上貼著一張手寫的告示：徵人，請洽店內。"
+    },
+    {
+     "en": "The owner, Mrs. Castillo, was a short woman with gray hair and reading glasses, which she pushed up onto her head whenever she looked at someone. She handed him an application form and pointed at a small table in the corner. Jordan filled it out carefully, although he had to leave the \"Work Experience\" section almost empty. Then, to his surprise, she sat down across from him. \"Got ten minutes?\" she asked. \"Let's do the interview now.\" Jordan felt his heart start to beat faster.",
+     "zh": "老闆 Castillo 太太個子矮矮的，一頭灰髮，戴著老花眼鏡，每次要看人的時候就把眼鏡推到頭頂上。她遞給他一張應徵表，指了指角落的一張小桌子。Jordan 仔細地填好表格，不過「工作經驗」那一欄他只能幾乎空著。接著，出乎他意料，她在他對面坐了下來。「有十分鐘嗎？」她問，「我們現在就面試吧。」Jordan 感覺自己的心跳開始加快。"
+    },
+    {
+     "en": "She asked why he wanted the job, and Jordan, deciding that honesty was his best choice, told her about the laptop. She asked about his schedule, and he said he was available any day except Sunday mornings, when he took care of Bella while his mom worked. Then she asked the question he had been afraid of. \"You don't have any experience. Why should I hire you instead of someone who does?\" Jordan thought for a moment. \"I've never had a job,\" he admitted. \"But I'm responsible. I'm never late for school, and when I make a mistake, I try to fix it. I also learn fast.\"",
+     "zh": "她問他為什麼想要這份工作，Jordan 決定誠實是最好的選擇，就把筆電的事告訴了她。她問他的時間，他說除了星期天早上以外，哪一天都可以，因為星期天早上媽媽要上班，他得照顧 Bella。接著，她問了那個他一直害怕的問題：「你沒有任何經驗。我為什麼要僱用你，而不是一個有經驗的人？」Jordan 想了一下。「我從來沒工作過，」他承認，「但我很負責任。我上學從不遲到，犯了錯也會想辦法彌補。而且我學得很快。」"
+    },
+    {
+     "en": "Mrs. Castillo wrote something on his application, but she didn't smile, and she didn't say a word about the wage. \"Thanks for coming in,\" she said. \"I'll call you.\" Walking home along the beach, Jordan replayed every answer in his head, wondering which ones had sounded the most foolish. He was sure he hadn't made a good impression. The next morning, however, while he was still eating cereal, his phone rang. \"This is Mrs. Castillo from the Salty Gull,\" a voice said. \"Can you start on Saturday? Wear comfortable shoes.\" Only after he hung up did Jordan look at the calendar. Saturday was the Fourth of July, the busiest day of the whole year.",
+     "zh": "Castillo 太太在他的應徵表上寫了些什麼，但她沒有笑，也完全沒提到薪水。「謝謝你來，」她說，「我再打電話給你。」沿著海灘走回家的路上，Jordan 在腦中一遍遍重播自己的每個回答，想著哪幾句聽起來最蠢。他很確定自己沒有留下好印象。然而，隔天早上他還在吃早餐穀片時，手機響了。「我是鹹海鷗的 Castillo 太太，」電話那頭說，「你星期六可以開始上班嗎？穿雙好走的鞋子。」直到掛上電話，Jordan 才看了一眼月曆。星期六是七月四日國慶日，全年最忙的一天。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "admitted": "承認",
+    "afraid": "害怕的",
+    "after": "在…之後",
+    "almost": "幾乎",
+    "along": "沿著",
+    "already": "已經",
+    "although": "雖然",
+    "answer": "答案；回答",
+    "any": "任何",
+    "application": "申請；申請書",
+    "art": "美術",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "available": "有空的；可用的",
+    "beach": "海灘",
+    "beat": "（心臟）跳動",
+    "best": "最好的",
+    "boardwalk": "海濱木棧道",
+    "busiest": "最忙的",
+    "button": "鈕扣；按鈕",
+    "calendar": "行事曆",
+    "call": "叫；打電話",
+    "came": "來（過去式）",
+    "care": "照顧（take care of）",
+    "carefully": "小心地",
+    "cereal": "早餐穀片",
+    "choice": "選擇",
+    "class": "班級",
+    "coast": "海岸",
+    "comfortable": "舒適的",
+    "coming": "來（coming in 來這裡）",
+    "computer": "電腦",
+    "corner": "角落",
+    "cream": "奶油（ice cream 冰淇淋）",
+    "creamery": "冰淇淋店；乳品店",
+    "day": "天",
+    "deciding": "決定（分詞構句）",
+    "decision": "決定",
+    "document": "文件",
+    "dollars": "美元",
+    "down": "向下",
+    "earn": "賺（錢）",
+    "eating": "吃",
+    "edit": "剪輯；編輯",
+    "empty": "空的",
+    "ended": "結束",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "except": "除了",
+    "expected": "預期；想像（過去式）",
+    "experience": "經驗；經歷",
+    "family": "家庭（host family 寄宿家庭）",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "擠滿（fill with）；填寫（fill out）",
+    "find": "找到",
+    "finding": "找到",
+    "first": "第一",
+    "five": "五",
+    "fix": "修理",
+    "foolish": "愚蠢的",
+    "form": "表格",
+    "forty": "四十",
+    "fourth": "第四",
+    "froze": "（電腦）當掉（freeze 的過去式）",
+    "give": "給",
+    "glasses": "眼鏡",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "gray": "灰色的",
+    "gull": "海鷗",
+    "hadn't": "還沒有（had not）",
+    "hair": "頭髮",
+    "handed": "遞給（過去式）",
+    "handwritten": "手寫的",
+    "harder": "更難的",
+    "have": "有",
+    "head": "頭",
+    "heart": "心",
+    "held": "裝著（hold 的過去式）",
+    "help": "幫忙（HELP WANTED 徵人）",
+    "hire": "僱用",
+    "hired": "僱用（過去式）",
+    "home": "家",
+    "honesty": "誠實",
+    "however": "然而；不過",
+    "hung": "掛（hung up 掛電話；hang 的過去式）",
+    "ice": "冰",
+    "if": "如果（what if 萬一）",
+    "impression": "印象",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "interview": "訪談；面試",
+    "jar": "罐子（savings jar 存錢罐；tip jar 小費罐）",
+    "job": "工作",
+    "july": "七月",
+    "june": "六月",
+    "laptop": "筆電",
+    "late": "晚的",
+    "learn": "學習",
+    "leave": "離開",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "months": "月（複數）",
+    "morning": "早上",
+    "mornings": "早上（複數；Sunday mornings 每週日早上）",
+    "most": "大部分",
+    "mrs": "太太；女士（Mrs.）",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "noticed": "注意到",
+    "now": "現在",
+    "one": "一；一個",
+    "ones": "（指前面說的）那些（回答）",
+    "only": "只有",
+    "onto": "到…上面",
+    "open": "打開",
+    "owner": "老闆；擁有者",
+    "phone": "手機",
+    "pizza": "披薩",
+    "place": "店；地方",
+    "pointed": "指（過去式）",
+    "pushed": "推",
+    "question": "題目；問題",
+    "rang": "響（過去式）",
+    "reading": "閱讀",
+    "really": "真的",
+    "replayed": "重播；在腦中重想（過去式）",
+    "responsible": "負責任的",
+    "said": "說（say 的過去式）",
+    "salty": "鹹的（店名 Salty Gull 鹹海鷗）",
+    "sand": "沙子；沙灘",
+    "sat": "坐（sit 的過去式）",
+    "saturday": "星期六",
+    "saving": "存錢",
+    "savings": "存款；積蓄",
+    "say": "說",
+    "schedule": "時間安排；可以上班的時間",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "section": "欄位；區塊",
+    "shared": "分享（過去式）",
+    "shoes": "鞋子",
+    "shop": "店",
+    "shops": "商店（複數）",
+    "short": "矮的",
+    "should": "應該",
+    "sign": "告示；牌子",
+    "since": "自從",
+    "sister": "姊妹",
+    "sixteen": "十六",
+    "slow": "慢的",
+    "small": "小的",
+    "smile": "微笑",
+    "someone": "某人",
+    "something": "某個東西",
+    "sounded": "聽起來",
+    "souvenir": "紀念品",
+    "spring": "春天",
+    "start": "開始",
+    "still": "還是；仍然",
+    "summer": "夏天；暑假",
+    "sunday": "星期天",
+    "sure": "確定的",
+    "surprise": "驚喜；意外",
+    "table": "桌子",
+    "ten": "十",
+    "thanks": "謝謝",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "照顧（took care of）；花（時間）",
+    "tourists": "觀光客",
+    "town": "城鎮",
+    "tried": "試過",
+    "try": "試",
+    "turned": "結果是（turned out）；拒絕（turned down）",
+    "two": "二",
+    "unfortunately": "可惜的是",
+    "video": "影片",
+    "voice": "聲音",
+    "wage": "工資",
+    "walking": "走路",
+    "want": "想要",
+    "wanted": "想要（過去式）；徵求（HELP WANTED 徵人）",
+    "wear": "穿著",
+    "whenever": "每當",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "window": "窗戶",
+    "woman": "女士",
+    "wondering": "想著；納悶",
+    "word": "一個字；一句話",
+    "work": "工作；作品",
+    "worked": "工作",
+    "workers": "工人",
+    "wrote": "寫（write 的過去式）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"wage\" mean?",
+     "options": [
+      "印象",
+      "工資；時薪",
+      "紀念品",
+      "應徵表"
+     ],
+     "answer": 1,
+     "explain": "wage = 工資，常指時薪。Castillo 太太面試時完全沒提到 wage（薪水）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "interval",
+      "internal",
+      "interview",
+      "intervene"
+     ],
+     "answer": 2,
+     "explain": "interview 是「面試」：Let's do the interview now.",
+     "speak": "interview"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Walking home, Jordan was sure he hadn't made a good ____.",
+     "options": [
+      "application",
+      "experience",
+      "souvenir",
+      "impression"
+     ],
+     "answer": 3,
+     "explain": "make a good impression = 留下好印象。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Jordan want a summer job?",
+     "options": [
+      "To save money for a laptop",
+      "To buy a new phone",
+      "To help his mom pay the rent",
+      "To travel with his friends"
+     ],
+     "answer": 0,
+     "explain": "家裡電腦太慢，他存錢想買筆電，媽媽說「該自己賺了」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When was Jordan NOT available to work?",
+     "options": [
+      "On Saturday afternoons",
+      "On Sunday mornings",
+      "On weekday evenings",
+      "In July"
+     ],
+     "answer": 1,
+     "explain": "他說除了 Sunday mornings 以外都可以，因為那時要照顧妹妹 Bella。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mrs. Castillo tell Jordan to wear comfortable shoes?",
+     "options": [
+      "The shop wanted him to walk on the beach.",
+      "Comfortable shoes were part of a contest.",
+      "He would be on his feet all day on a very busy day.",
+      "His old shoes were too small for him."
+     ],
+     "answer": 2,
+     "explain": "第一天就是七月四日，全年最忙的一天，要站一整天，所以要穿好走的鞋。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"After being turned down by a souvenir shop and a pizza place, Jordan was about to give up.\" Here, \"turned down\" means...",
+     "options": [
+      "hired",
+      "made quieter",
+      "visited",
+      "rejected"
+     ],
+     "answer": 3,
+     "explain": "被拒絕才會想放棄，所以 turned down 在這裡是「拒絕」。（turn down 也有「調小聲」的意思，但不合這裡。）"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Jordan looks for his first job and has an interview.",
+      "Jordan buys a laptop at a repair shop.",
+      "Mrs. Castillo opens a new ice cream shop.",
+      "Jordan and Bella spend a day at the beach."
+     ],
+     "answer": 0,
+     "explain": "這課講 Jordan 為了買筆電找暑期工作，在冰淇淋店面試，最後接到通知。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"admit\" mean?",
+     "options": [
+      "僱用",
+      "承認",
+      "賺錢",
+      "拒絕"
+     ],
+     "answer": 1,
+     "explain": "admit = 承認。\"I've never had a job,\" he admitted. 他承認自己沒工作過。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "First Shift",
+   "zhTitle": "第一次上班",
+   "words": [
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskedʒuːl/",
+     "zh": "排班表；時間表",
+     "exEn": "The new work schedule is posted every Monday.",
+     "exZh": "新的排班表每週一公布。"
+    },
+    {
+     "en": "shift",
+     "pos": "n.",
+     "ipa": "/ʃɪft/",
+     "zh": "（輪）班",
+     "exEn": "My shift starts at four and ends at nine.",
+     "exZh": "我的班四點開始、九點結束。"
+    },
+    {
+     "en": "cover",
+     "pos": "v.",
+     "ipa": "/ˈkʌvɚ/",
+     "zh": "代（某人的）班",
+     "exEn": "Can you cover my shift on Sunday?",
+     "exZh": "你星期天可以幫我代班嗎？"
+    },
+    {
+     "en": "trainer",
+     "pos": "n.",
+     "ipa": "/ˈtreɪnɚ/",
+     "zh": "訓練員；帶新人的人",
+     "exEn": "My trainer showed me how to use the machine.",
+     "exZh": "帶我的人教我怎麼用那台機器。"
+    },
+    {
+     "en": "properly",
+     "pos": "adv.",
+     "ipa": "/ˈprɑːpɚli/",
+     "zh": "正確地；好好地",
+     "exEn": "Make sure the door is properly closed.",
+     "exZh": "確認門有確實關好。"
+    },
+    {
+     "en": "customer",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmɚ/",
+     "zh": "顧客；客人",
+     "exEn": "The customer asked for a bigger bag.",
+     "exZh": "那位客人要求換大一點的袋子。"
+    },
+    {
+     "en": "stretch",
+     "pos": "v.",
+     "ipa": "/stretʃ/",
+     "zh": "延伸；排到",
+     "exEn": "The traffic stretched for two miles.",
+     "exZh": "車陣綿延了兩英里。"
+    },
+    {
+     "en": "register",
+     "pos": "n.",
+     "ipa": "/ˈredʒɪstɚ/",
+     "zh": "收銀機；收銀台",
+     "exEn": "Please pay at the register by the door.",
+     "exZh": "請到門邊的收銀台付款。"
+    },
+    {
+     "en": "ache",
+     "pos": "v.",
+     "ipa": "/eɪk/",
+     "zh": "痠痛",
+     "exEn": "My legs ached after the long hike.",
+     "exZh": "走完那段長路，我的腿好痠。"
+    },
+    {
+     "en": "distracted",
+     "pos": "adj.",
+     "ipa": "/dɪˈstræktɪd/",
+     "zh": "分心的",
+     "exEn": "I get distracted when my phone is on the desk.",
+     "exZh": "手機放在桌上時，我就容易分心。"
+    },
+    {
+     "en": "flavor",
+     "pos": "n.",
+     "ipa": "/ˈfleɪvɚ/",
+     "zh": "口味",
+     "exEn": "What's your favorite ice cream flavor?",
+     "exZh": "你最喜歡哪種冰淇淋口味？"
+    },
+    {
+     "en": "receipt",
+     "pos": "n.",
+     "ipa": "/rɪˈsiːt/",
+     "zh": "收據",
+     "exEn": "Keep the receipt in case you need to return it.",
+     "exZh": "把收據留著，以防需要退貨。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "If you can't work a shift, find someone to cover it.",
+     "zh": "如果你不能上某一班，就要找人幫你代班。",
+     "breakdown": [
+      [
+       "If you can't work a shift",
+       "如果你不能上某一班"
+      ],
+      [
+       "find someone",
+       "找一個人"
+      ],
+      [
+       "to cover it",
+       "幫你代那一班"
+      ]
+     ]
+    },
+    {
+     "en": "Simple, however, did not mean easy.",
+     "zh": "然而，簡單不代表容易。",
+     "breakdown": [
+      [
+       "Simple",
+       "簡單"
+      ],
+      [
+       "however",
+       "（轉折）然而"
+      ],
+      [
+       "did not mean easy",
+       "不代表容易"
+      ]
+     ]
+    },
+    {
+     "en": "Scooping ice cream was one thing. Handling other people's money was something else entirely.",
+     "zh": "挖冰淇淋是一回事，經手別人的錢完全是另一回事。",
+     "breakdown": [
+      [
+       "A was one thing",
+       "A 是一回事"
+      ],
+      [
+       "Handling other people's money",
+       "經手別人的錢"
+      ],
+      [
+       "something else entirely",
+       "完全是另一回事"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday morning, Jordan arrived twenty minutes early, which turned out to be a smart idea. Mrs. Castillo gave him a green apron, a name tag, and a quick tour of the shop. In the back room, next to the big freezer where extra tubs of ice cream were stored, a schedule was taped to the wall. It showed who was working each shift for the next two weeks. Jordan found his name in four boxes: two afternoon shifts, one evening shift, and today's, the longest one, from eleven to seven. \"Check this every week,\" Mrs. Castillo said. \"If you can't work a shift, find someone to cover it. Don't just disappear.\"",
+     "zh": "星期六早上，Jordan 提早二十分鐘到，結果證明這是個聰明的決定。Castillo 太太給了他一件綠色圍裙、一個名牌，帶他快速參觀了一下店裡。後面的房間裡，在存放備用冰淇淋桶的大冷凍櫃旁邊，牆上貼著一張排班表，寫著接下來兩週每一班由誰上班。Jordan 在四個格子裡找到自己的名字：兩個下午班、一個晚班，還有今天這個最長的班，從十一點到七點。「每個星期都要看這張表，」Castillo 太太說，「如果你不能上某一班，就要找人幫你代班。不要人就這樣消失。」"
+    },
+    {
+     "en": "His trainer was Delia, a seventeen-year-old who had worked at the Salty Gull for two summers and moved so quickly behind the counter that she seemed to have extra arms. She showed him how to clock in on the tablet, how to wash his hands properly, and, most importantly, how to scoop. \"Don't push down,\" she said, pulling the scoop across the ice cream in one smooth line. \"Roll it. If you push, your wrist will hurt by the end of the day.\" Jordan's first scoop looked like a sad, flat rock. His fifth looked a little better. By his tenth, Delia nodded.",
+     "zh": "負責帶他的是 Delia，一個十七歲的女生，已經在鹹海鷗做了兩個夏天，在櫃檯後面動作快到像是多長了幾隻手。她教他怎麼用平板打卡、怎麼正確洗手，還有最重要的：怎麼挖冰淇淋。「不要往下壓，」她說，一邊把挖勺順順地劃過冰淇淋，「用滾的。如果你用壓的，下班前手腕就會痛。」Jordan 挖的第一球看起來像一顆可憐的扁石頭，第五球好了一點，到第十球時，Delia 點了點頭。"
+    },
+    {
+     "en": "At noon, the doors opened, and the customers came in waves. Families who had spent the morning on the beach arrived sandy and sunburned, holding sticky children by the hand. Soon the line stretched out the door and down the boardwalk. Jordan's job was simple: take the order, make the cone, and pass it to Delia, who was working the register. Simple, however, did not mean easy. Within an hour, his right arm ached, his apron was covered in chocolate, and he had already dropped two cones on the floor.",
+     "zh": "中午一開門，客人就一波一波湧進來。在海灘玩了一早上的一家家人，滿身沙子、曬得紅通通地走進來，手裡牽著黏答答的小孩。很快地，排隊的人龍就從門口一路排到木棧道上。Jordan 的工作很簡單：接單、做甜筒，然後交給在收銀台的 Delia。然而，簡單不代表容易。不到一個小時，他的右手臂就痠痛起來，圍裙上沾滿了巧克力，而且已經掉了兩支甜筒在地上。"
+    },
+    {
+     "en": "Then he made his first real mistake. A little girl ordered mint chip, and Jordan, distracted by the noise, handed her a cone of pistachio instead. Both flavors were green, after all. The girl stared at it, and her lip started to shake. Before Jordan could panic, Reggie, a college student who made the waffle cones in the kitchen, leaned over the counter with a fresh mint chip cone. \"Special delivery,\" he announced in a deep, serious voice, as if he were a waiter at a fancy restaurant. The girl giggled, her mom smiled, and the crisis was over.",
+     "zh": "接著，他犯了第一個真正的錯。一個小女孩點了薄荷巧克力碎片，Jordan 被吵雜聲分了心，結果給了她一支開心果口味。畢竟兩種口味都是綠色的。小女孩盯著那支甜筒，嘴唇開始發抖。Jordan 還來不及慌張，在廚房做鬆餅甜筒的大學生 Reggie 就拿著一支剛做好的薄荷巧克力碎片甜筒，從櫃檯探出身來。「專人送達，」他用低沉又嚴肅的聲音宣布，好像高級餐廳的服務生一樣。小女孩咯咯笑了，她媽媽也笑了，危機就這樣解除了。"
+    },
+    {
+     "en": "By seven o'clock, Jordan's feet hurt so much that he could barely feel them. Still, as he clocked out, he felt proud. He had survived the busiest day of the year. Mrs. Castillo, who had been watching from the back, stopped him at the door. \"Not bad for a first day,\" she said. \"Delia leaves for a family trip on Tuesday, so I'm moving you to the register. You'll handle the cash and the receipts.\" Jordan swallowed hard. Scooping ice cream was one thing. Handling other people's money was something else entirely.",
+     "zh": "到了七點，Jordan 的腳痛到幾乎沒感覺了。儘管如此，打卡下班時，他還是覺得很驕傲。他撐過了一年中最忙的一天。一直在後面看著的 Castillo 太太在門口叫住他。「第一天來說還不錯，」她說，「Delia 星期二要跟家人去旅行，所以我要把你調到收銀台。現金和收據都交給你處理。」Jordan 用力吞了一下口水。挖冰淇淋是一回事，經手別人的錢完全是另一回事。"
+    }
+   ],
+   "gloss": {
+    "ached": "痠痛（過去式）",
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "already": "已經",
+    "announced": "宣布（過去式）",
+    "apron": "圍裙",
+    "arm": "手臂",
+    "arms": "手臂",
+    "arrived": "抵達",
+    "back": "後面",
+    "bad": "壞的；不好的",
+    "barely": "幾乎不；勉強",
+    "beach": "海灘",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "better": "更好的；比較",
+    "big": "大的",
+    "boardwalk": "海濱木棧道",
+    "both": "兩個都",
+    "boxes": "（表格的）格子",
+    "busiest": "最忙的",
+    "came": "來（過去式）",
+    "cash": "現金",
+    "check": "查看",
+    "children": "小孩（複數）",
+    "chip": "碎片（mint chip 薄荷巧克力碎片）",
+    "chocolate": "巧克力",
+    "clock": "打卡（clock in 上班打卡）",
+    "clocked": "打卡（clocked out 下班打卡）",
+    "college": "大學",
+    "cone": "甜筒",
+    "cones": "甜筒（複數）",
+    "counter": "櫃檯",
+    "cover": "代（某人的）班",
+    "covered": "沾滿；覆蓋",
+    "cream": "奶油（ice cream 冰淇淋）",
+    "crisis": "危機",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "deep": "深的",
+    "delivery": "配送",
+    "disappear": "消失",
+    "distracted": "分心的",
+    "door": "門",
+    "doors": "門",
+    "down": "向下",
+    "dropped": "掉落（過去式）",
+    "each": "每一個",
+    "early": "提早；早",
+    "easy": "簡單的",
+    "eleven": "十一",
+    "else": "其他",
+    "end": "結尾",
+    "entirely": "完全地",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "extra": "額外的",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "fancy": "高級的；花俏的",
+    "feel": "覺得",
+    "feet": "腳",
+    "felt": "覺得（feel 的過去式）",
+    "fifth": "第五",
+    "find": "找到",
+    "first": "第一",
+    "flat": "扁平的",
+    "flavors": "口味（複數）",
+    "floor": "地板",
+    "found": "找到（過去式）",
+    "four": "四",
+    "freezer": "冷凍櫃",
+    "fresh": "新鮮的",
+    "gave": "給（過去式）",
+    "giggled": "咯咯笑（過去式）",
+    "girl": "女孩",
+    "green": "綠色的",
+    "gull": "海鷗",
+    "hand": "手",
+    "handed": "遞給（過去式）",
+    "handle": "處理",
+    "handling": "處理",
+    "hands": "手（複數）",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "holding": "拿著；舉著",
+    "hour": "小時",
+    "however": "然而；不過",
+    "hurt": "痛；受傷",
+    "ice": "冰",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "importantly": "重要地",
+    "instead": "反而；代替",
+    "job": "工作",
+    "kitchen": "廚房",
+    "leaned": "靠過去",
+    "leaves": "出發；離開",
+    "like": "喜歡；像",
+    "line": "排隊的人龍",
+    "lip": "嘴唇",
+    "little": "一點；小的",
+    "longest": "最長的",
+    "looked": "看了",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "mean": "代表；意思是",
+    "mint": "薄荷",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "money": "錢",
+    "morning": "早上",
+    "most": "大部分",
+    "moved": "動作；移動（過去式）",
+    "moving": "在動",
+    "mrs": "太太；女士（Mrs.）",
+    "much": "很多",
+    "name": "名字",
+    "next": "旁邊；下一個",
+    "nodded": "點頭",
+    "noise": "吵鬧聲",
+    "noon": "中午",
+    "o'clock": "點鐘",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "order": "點餐；訂單",
+    "ordered": "點（餐）（過去式）",
+    "other": "其他的",
+    "panic": "驚慌；恐慌",
+    "pass": "遞給",
+    "people's": "人們的",
+    "pistachio": "開心果（口味）",
+    "properly": "正確地；好好地",
+    "proud": "以…為榮",
+    "pulling": "拉",
+    "push": "推",
+    "quick": "快速的",
+    "quickly": "很快地",
+    "real": "真的",
+    "receipts": "收據（複數）",
+    "register": "收銀機；收銀台",
+    "restaurant": "餐廳",
+    "right": "右邊；對的",
+    "rock": "石頭",
+    "roll": "滾動",
+    "room": "房間",
+    "sad": "難過的",
+    "said": "說（say 的過去式）",
+    "salty": "鹹的（店名 Salty Gull 鹹海鷗）",
+    "sandy": "沾滿沙的",
+    "saturday": "星期六",
+    "schedule": "排班表；時間安排",
+    "scoop": "挖勺；挖（冰淇淋）",
+    "scooping": "挖（冰淇淋）",
+    "seemed": "似乎",
+    "serious": "嚴肅的",
+    "seven": "七",
+    "seventeen": "十七",
+    "shake": "發抖",
+    "shift": "輪班；班",
+    "shifts": "班（複數）",
+    "shop": "店",
+    "showed": "給…看",
+    "simple": "簡單的",
+    "smart": "聰明的",
+    "smiled": "微笑",
+    "smooth": "順暢的",
+    "someone": "某人",
+    "something": "某個東西",
+    "soon": "很快",
+    "special": "特別的",
+    "spent": "花（時間）",
+    "stared": "盯著看（過去式）",
+    "started": "開始",
+    "sticky": "黏黏的",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "stored": "儲存（過去式）",
+    "stretched": "延伸；排到（過去式）",
+    "student": "學生",
+    "summers": "夏天（複數）",
+    "sunburned": "曬傷的；曬紅的",
+    "survived": "撐過；存活（過去式）",
+    "swallowed": "吞（口水）（過去式）",
+    "tablet": "平板電腦",
+    "tag": "標籤；name tag 名牌",
+    "take": "接（單）；拿",
+    "taped": "貼上（過去式）",
+    "tenth": "第十的",
+    "thing": "事情（A was one thing A 是一回事）",
+    "today's": "今天",
+    "tour": "參觀；導覽",
+    "trainer": "訓練員；帶新人的人",
+    "trip": "出門；旅程",
+    "tubs": "（冰淇淋的）大桶（複數）",
+    "tuesday": "星期二",
+    "turned": "轉；變成",
+    "twenty": "二十",
+    "two": "二",
+    "voice": "聲音",
+    "waffle": "鬆餅（waffle cone 鬆餅甜筒）",
+    "waiter": "服務生",
+    "wall": "牆",
+    "wash": "洗",
+    "watching": "看",
+    "waves": "一波一波（in waves）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "within": "在…之內",
+    "work": "工作；作品",
+    "worked": "工作",
+    "working": "負責（working the register 負責收銀）",
+    "wrist": "手腕",
+    "year": "年",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "In \"find someone to cover it (a shift),\" what does \"cover\" mean?",
+     "options": [
+      "蓋住",
+      "封面",
+      "代班",
+      "翻唱"
+     ],
+     "answer": 2,
+     "explain": "cover a shift = 幫人代班。cover 有很多意思，在職場排班時是「代班」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "recipe",
+      "receive",
+      "recent",
+      "receipt"
+     ],
+     "answer": 3,
+     "explain": "receipt /rɪˈsiːt/ 是「收據」，p 不發音。",
+     "speak": "receipt"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Jordan was ____ by the noise, so he gave the girl the wrong flavor.",
+     "options": [
+      "distracted",
+      "available",
+      "responsible",
+      "stretched"
+     ],
+     "answer": 0,
+     "explain": "distracted by the noise = 被吵雜聲分心。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where was the schedule?",
+     "options": [
+      "On the front door of the shop",
+      "On the wall in the back room, next to the freezer",
+      "On Jordan's phone",
+      "Under the register"
+     ],
+     "answer": 1,
+     "explain": "a schedule was taped to the wall，在後面房間的大冷凍櫃旁。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Jordan's job during the lunch rush?",
+     "options": [
+      "Working the register",
+      "Making waffle cones in the kitchen",
+      "Taking orders and making cones",
+      "Cleaning the tables outside"
+     ],
+     "answer": 2,
+     "explain": "take the order, make the cone, and pass it to Delia。收銀是 Delia 負責。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Jordan mix up mint chip and pistachio?",
+     "options": [
+      "He had never tasted mint chip before.",
+      "The girl changed her order twice.",
+      "Reggie gave him the wrong tub.",
+      "Both flavors are green, and the shop was noisy."
+     ],
+     "answer": 3,
+     "explain": "他被吵雜聲分心，而且 Both flavors were green, after all."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"At noon, the doors opened, and the customers came in waves.\" This means the customers...",
+     "options": [
+      "arrived in big groups, one after another",
+      "waved at Jordan",
+      "came from the ocean",
+      "came in very slowly"
+     ],
+     "answer": 0,
+     "explain": "in waves = 一波接一波，表示客人一群一群地湧進來。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Delia teaches Jordan how to swim.",
+      "Jordan gets through a busy first day and learns the basics.",
+      "Jordan quits after one difficult day.",
+      "Reggie opens his own waffle cone shop."
+     ],
+     "answer": 1,
+     "explain": "這課講 Jordan 第一天上班：看排班表、學挖冰淇淋、遇到人潮和小失誤，最後撐過去。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Jordan probably feel about moving to the register?",
+     "options": [
+      "Bored",
+      "Angry",
+      "Nervous",
+      "Sleepy"
+     ],
+     "answer": 2,
+     "explain": "Jordan swallowed hard（用力吞口水），覺得經手別人的錢是另一回事，表示他很緊張。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Customer Is Always Right?",
+   "zhTitle": "顧客永遠是對的？",
+   "words": [
+    {
+     "en": "calculate",
+     "pos": "v.",
+     "ipa": "/ˈkælkjəleɪt/",
+     "zh": "計算",
+     "exEn": "The app calculates how much you spend each month.",
+     "exZh": "這個 app 會計算你每個月花多少錢。"
+    },
+    {
+     "en": "automatically",
+     "pos": "adv.",
+     "ipa": "/ˌɔːtəˈmætɪkli/",
+     "zh": "自動地",
+     "exEn": "The lights turn off automatically at midnight.",
+     "exZh": "燈會在午夜自動關掉。"
+    },
+    {
+     "en": "challenge",
+     "pos": "n.",
+     "ipa": "/ˈtʃælɪndʒ/",
+     "zh": "挑戰；難題",
+     "exEn": "Learning a new language is a big challenge.",
+     "exZh": "學一種新語言是很大的挑戰。"
+    },
+    {
+     "en": "sample",
+     "pos": "n.",
+     "ipa": "/ˈsæmpəl/",
+     "zh": "試吃品；樣品",
+     "exEn": "The store gave out free samples of cheese.",
+     "exZh": "那家店發送免費的起司試吃。"
+    },
+    {
+     "en": "restless",
+     "pos": "adj.",
+     "ipa": "/ˈrestləs/",
+     "zh": "不耐煩的；坐立不安的",
+     "exEn": "The kids grew restless during the long speech.",
+     "exZh": "演講太長，孩子們開始坐立不安。"
+    },
+    {
+     "en": "ridiculous",
+     "pos": "adj.",
+     "ipa": "/rɪˈdɪkjələs/",
+     "zh": "荒謬的；離譜的",
+     "exEn": "Twenty dollars for a sandwich? That's ridiculous!",
+     "exZh": "一個三明治要二十塊？太離譜了！"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "He apologized for being late.",
+     "exZh": "他為遲到道歉。"
+    },
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑːrɡjuː/",
+     "zh": "爭辯；吵架",
+     "exEn": "My brother and I argue about the TV every night.",
+     "exZh": "我和哥哥每晚都為了電視吵架。"
+    },
+    {
+     "en": "relax",
+     "pos": "v.",
+     "ipa": "/rɪˈlæks/",
+     "zh": "放鬆",
+     "exEn": "Take a deep breath and relax.",
+     "exZh": "深呼吸，放輕鬆。"
+    },
+    {
+     "en": "annoyed",
+     "pos": "adj.",
+     "ipa": "/əˈnɔɪd/",
+     "zh": "惱怒的；煩躁的",
+     "exEn": "She was annoyed because the bus was late again.",
+     "exZh": "公車又遲到了，她很煩。"
+    },
+    {
+     "en": "cashier",
+     "pos": "n.",
+     "ipa": "/kæˈʃɪr/",
+     "zh": "收銀員",
+     "exEn": "The cashier gave me the wrong change.",
+     "exZh": "收銀員找錯錢給我。"
+    },
+    {
+     "en": "frown",
+     "pos": "v.",
+     "ipa": "/fraʊn/",
+     "zh": "皺眉",
+     "exEn": "The teacher frowned when she saw my messy homework.",
+     "exZh": "老師看到我亂七八糟的作業時皺起眉頭。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Instead, he remembered what Mrs. Castillo had told him on his first day",
+     "zh": "他沒有那麼做，而是想起第一天 Castillo 太太跟他說的話",
+     "breakdown": [
+      [
+       "Instead",
+       "（轉折）反而；改為"
+      ],
+      [
+       "he remembered",
+       "他想起"
+      ],
+      [
+       "what Mrs. Castillo had told him",
+       "Castillo 太太（之前）告訴他的話"
+      ]
+     ]
+    },
+    {
+     "en": "Watching her go, Jordan realized that she hadn't really been angry at him.",
+     "zh": "看著她離開，Jordan 才明白她其實不是在氣他。",
+     "breakdown": [
+      [
+       "Watching her go",
+       "（分詞構句）看著她離開"
+      ],
+      [
+       "Jordan realized that",
+       "Jordan 意識到"
+      ],
+      [
+       "she hadn't really been angry at him",
+       "她其實不是在氣他"
+      ]
+     ]
+    },
+    {
+     "en": "No matter how many times he counted, the answer stayed the same.",
+     "zh": "不管他數幾次，答案都一樣。",
+     "breakdown": [
+      [
+       "No matter how many times",
+       "不管多少次"
+      ],
+      [
+       "he counted",
+       "他數"
+      ],
+      [
+       "the answer stayed the same",
+       "答案都一樣"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The register turned out to be friendlier than Jordan had feared. It was a touch screen with a picture for every item, and it calculated the change automatically. All he had to do was press the right buttons, take the money, and ask, \"Would you like your receipt?\" Most people said no, so the little slips of paper piled up in a cup next to the screen. By Wednesday, he could ring up an order in less than ten seconds. The machine, it seemed, was easy. The people were another story.",
+     "zh": "收銀機比 Jordan 原本擔心的好用多了。它是一個觸控螢幕，每樣商品都有一張圖片，還會自動算出要找多少錢。他只需要按對按鈕、收錢，然後問：「請問需要收據嗎？」大部分的人都說不用，所以那些小紙條就在螢幕旁的杯子裡越堆越高。到了星期三，他已經能在十秒內結完一筆帳。看來機器很簡單，人就是另一回事了。"
+    },
+    {
+     "en": "The first challenge arrived on Wednesday afternoon, in the form of a man in a bright yellow shirt. He asked to taste the coconut. Then the coffee. Then the peanut butter, the cherry, and the cookie dough. Each time, Jordan handed him a tiny pink spoon and smiled, while the line behind the man grew longer and the other customers grew restless. After his eleventh sample, the man said, \"You know what? I'll just have vanilla.\" Reggie, who had been counting from the kitchen, had to turn around so that nobody could see him laughing.",
+     "zh": "第一個挑戰在星期三下午出現，是一位穿著亮黃色上衣的男士。他要求試吃椰子口味，接著是咖啡，然後是花生醬、櫻桃和餅乾麵團。每一次，Jordan 都遞給他一根粉紅色的小湯匙，臉上保持微笑，而他身後的隊伍越排越長，其他客人也越來越不耐煩。試吃到第十一種之後，那位男士說：「你知道嗎？我還是點香草好了。」一直在廚房默默數著的 Reggie 只好轉過身去，免得被人看到他在笑。"
+    },
+    {
+     "en": "The second challenge was harder. On Thursday evening, a woman marched up to the counter holding a cone that was melting down her wrist. \"I waited twenty minutes for this,\" she said loudly, \"and it's already half melted. This place is ridiculous.\" For a moment, Jordan felt his face turn hot. He wanted to point out that it was ninety degrees outside and that she had been standing in the sun. Instead, he remembered what Mrs. Castillo had told him on his first day: \"Listen first. Apologize. Then solve the problem.\"",
+     "zh": "第二個挑戰比較難。星期四傍晚，一位女士大步走到櫃檯前，手上拿著一支融化到流到手腕上的甜筒。「我為了這個等了二十分鐘，」她大聲說，「結果已經融掉一半了。這家店真是太離譜了。」有那麼一下子，Jordan 覺得臉發燙。他很想指出外面可是華氏九十度，而且她剛剛一直站在太陽底下。但他沒有這麼做，而是想起第一天 Castillo 太太跟他說的話：「先聽，再道歉，然後解決問題。」"
+    },
+    {
+     "en": "So he took a deep breath. \"I'm really sorry about that,\" he said. \"The wait was long tonight, and the heat doesn't help. Can I get you a fresh one in a cup, so it won't melt as fast?\" The woman blinked, clearly surprised that he hadn't argued. Her shoulders relaxed. \"That would be nice,\" she said, and before she left, she even dropped a dollar into the tip jar. Watching her go, Jordan realized that she hadn't really been angry at him. She had been hot, tired, and annoyed, and he had simply been the nearest person.",
+     "zh": "於是他深吸一口氣。「真的很抱歉，」他說，「今晚等比較久，天氣又這麼熱。我幫您換一份新的、裝在杯子裡好嗎？這樣就不會融得那麼快。」那位女士眨了眨眼，顯然很意外他沒有跟她爭辯。她的肩膀放鬆了下來。「那樣很好，」她說，離開前甚至還在小費罐裡放了一塊錢。看著她離開，Jordan 才明白她其實不是在氣他。她只是又熱、又累、又煩，而他剛好是離她最近的那個人。"
+    },
+    {
+     "en": "At closing time, he counted the money in the register drawer, which was part of every cashier's job. He counted the twenties, the tens, the fives, and the ones, and he wrote the total on the closing sheet. Then he frowned and counted everything again. According to the register's report, there should have been $412.50 in the drawer. There was only $382.50. No matter how many times he counted, the answer stayed the same. The drawer was exactly thirty dollars short.",
+     "zh": "打烊時，他清點收銀機抽屜裡的錢，這是每個收銀員的工作之一。他數了二十元、十元、五元和一元的鈔票，把總數寫在打烊表上。接著他皺起眉頭，又全部重數一遍。根據收銀機的報表，抽屜裡應該要有 412.50 元，可是只有 382.50 元。不管他數幾次，答案都一樣。抽屜裡剛好少了三十塊錢。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "already": "已經",
+    "angry": "生氣的",
+    "annoyed": "惱怒的；煩躁的",
+    "another": "另一個",
+    "answer": "答案；回答",
+    "apologize": "道歉",
+    "argued": "主張；爭論（過去式）",
+    "around": "在…周圍；到處",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "automatically": "自動地",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "blinked": "眨眼（過去式）",
+    "breath": "呼吸",
+    "bright": "明亮的",
+    "butter": "奶油（peanut butter 花生醬）",
+    "buttons": "按鈕（複數）",
+    "calculated": "計算",
+    "cashier's": "收銀員的",
+    "challenge": "挑戰",
+    "change": "找的零錢",
+    "cherry": "櫻桃",
+    "clearly": "顯然",
+    "closing": "打烊（的）",
+    "coconut": "椰子",
+    "coffee": "咖啡（coffee table 茶几）",
+    "cone": "甜筒",
+    "cookie": "餅乾",
+    "counted": "數（過去式）",
+    "counter": "櫃檯",
+    "counting": "計算",
+    "cup": "獎盃；杯子",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "deep": "深的",
+    "degrees": "度（溫度）",
+    "dollar": "一美元",
+    "dollars": "美元",
+    "dough": "麵團（cookie dough 餅乾麵團）",
+    "down": "向下",
+    "drawer": "（收銀機的）抽屜",
+    "dropped": "掉落（過去式）",
+    "each": "每一個",
+    "easy": "簡單的",
+    "eleventh": "第十一",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "face": "臉",
+    "fast": "快的；很快地",
+    "feared": "害怕；擔心（過去式）",
+    "felt": "覺得（feel 的過去式）",
+    "first": "第一",
+    "fives": "五元鈔票（複數）",
+    "form": "形式（in the form of 以…的樣子）",
+    "fresh": "新鮮的",
+    "friendlier": "更友善的；更好用的",
+    "frowned": "皺眉",
+    "get": "得到",
+    "go": "離開（watching her go 看著她離開）",
+    "grew": "變得（grow 的過去式）",
+    "hadn't": "還沒有（had not）",
+    "half": "一半",
+    "handed": "遞給（過去式）",
+    "harder": "更難的",
+    "have": "有",
+    "heat": "炎熱；熱度",
+    "help": "幫忙",
+    "holding": "拿著；舉著",
+    "hot": "熱的",
+    "instead": "反而；代替",
+    "item": "品項",
+    "jar": "罐子（savings jar 存錢罐；tip jar 小費罐）",
+    "job": "工作",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "laughing": "在笑",
+    "left": "離開（leave 的過去式）",
+    "less": "更少的",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "listen": "聽",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "loudly": "大聲地",
+    "machine": "機器",
+    "man": "男人",
+    "many": "很多",
+    "marched": "大步走（過去式）",
+    "matter": "（no matter 不管）",
+    "melt": "熔化",
+    "melted": "熔化",
+    "melting": "融化中",
+    "minutes": "分鐘",
+    "moment": "一下子",
+    "money": "錢",
+    "most": "大部分",
+    "mrs": "太太；女士（Mrs.）",
+    "nearest": "最近的",
+    "next": "旁邊；下一個",
+    "nice": "好的；友善的",
+    "ninety": "九十",
+    "nobody": "沒有人",
+    "one": "一；一個",
+    "ones": "一元鈔票（複數）",
+    "only": "只有",
+    "order": "順序；訂單",
+    "other": "其他的",
+    "outside": "在…外面",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "peanut": "花生",
+    "people": "人們",
+    "person": "人",
+    "picture": "照片；圖片",
+    "piled": "堆積（過去式）",
+    "pink": "粉紅色的",
+    "place": "店；地方",
+    "point": "指出（point out）",
+    "press": "按",
+    "problem": "問題",
+    "realized": "發現；意識到",
+    "really": "真的",
+    "receipt": "收據",
+    "register": "收銀機；收銀台",
+    "register's": "收銀機的",
+    "relaxed": "放鬆（過去式）",
+    "remembered": "想起；記得",
+    "report": "報表",
+    "restless": "不耐煩的；坐立不安的",
+    "ridiculous": "荒謬的；離譜的",
+    "right": "右邊；對的",
+    "ring": "結帳（ring up）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sample": "試吃品",
+    "screen": "螢幕；銀幕",
+    "second": "第二；一秒",
+    "seconds": "秒",
+    "see": "看見",
+    "seemed": "似乎",
+    "sheet": "一張（紙）",
+    "shirt": "襯衫；上衣",
+    "short": "短少的",
+    "should": "應該",
+    "shoulders": "肩膀（複數）",
+    "simply": "只是",
+    "slips": "小紙條（複數）",
+    "smiled": "微笑",
+    "solve": "解決；解開",
+    "sorry": "抱歉",
+    "spoon": "湯匙",
+    "standing": "站著",
+    "stayed": "保持；停留",
+    "story": "故事（another story 另一回事）",
+    "sun": "太陽",
+    "surprised": "驚訝的",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "taste": "嚐",
+    "ten": "十",
+    "tens": "十元鈔票（複數）",
+    "thirty": "三十",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "times": "次",
+    "tiny": "很小的",
+    "tip": "小費",
+    "tired": "累的",
+    "told": "告訴（tell 的過去式）",
+    "tonight": "今晚",
+    "took": "拿；花（時間）；負責",
+    "total": "總數",
+    "touch": "碰觸",
+    "turn": "變得；轉身（turn around）",
+    "turned": "結果是（turned out）",
+    "twenties": "二十元鈔票（複數）",
+    "twenty": "二十",
+    "vanilla": "香草（口味）",
+    "wait": "等",
+    "waited": "等待",
+    "wanted": "想要（過去式）",
+    "watching": "看",
+    "wednesday": "星期三",
+    "while": "而；當…的時候",
+    "woman": "女士",
+    "wrist": "手腕",
+    "wrote": "寫（write 的過去式）",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"ridiculous\" mean?",
+     "options": [
+      "不耐煩的",
+      "自動的",
+      "惱怒的",
+      "荒謬的；離譜的"
+     ],
+     "answer": 3,
+     "explain": "ridiculous = 荒謬的、離譜的。那位女士說 This place is ridiculous."
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "cashier",
+      "cashew",
+      "cashmere",
+      "crusher"
+     ],
+     "answer": 0,
+     "explain": "cashier /kæˈʃɪr/ 是「收銀員」。",
+     "speak": "cashier"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mrs. Castillo's advice: \"Listen first. ____. Then solve the problem.\"",
+     "options": [
+      "Argue",
+      "Apologize",
+      "Calculate",
+      "Frown"
+     ],
+     "answer": 1,
+     "explain": "先聽、再道歉（apologize）、然後解決問題。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the man in the yellow shirt finally order?",
+     "options": [
+      "Coconut",
+      "Cookie dough",
+      "Vanilla",
+      "Nothing at all"
+     ],
+     "answer": 2,
+     "explain": "試吃了十一種之後，他說 I'll just have vanilla."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Jordan offer the angry woman?",
+     "options": [
+      "All of her money back",
+      "A free T-shirt from the shop",
+      "A seat inside the office",
+      "A fresh ice cream in a cup"
+     ],
+     "answer": 3,
+     "explain": "Can I get you a fresh one in a cup, so it won't melt as fast?"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the woman drop a dollar into the tip jar?",
+     "options": [
+      "She was pleased with the way Jordan treated her.",
+      "She paid too much by mistake.",
+      "Mrs. Castillo asked her to do it.",
+      "She wanted to try another sample."
+     ],
+     "answer": 0,
+     "explain": "Jordan 沒跟她吵、還主動幫她換，她肩膀放鬆、說 That would be nice，所以給小費表示滿意。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The line behind the man grew longer and the other customers grew restless.\" Here, \"restless\" probably means...",
+     "options": [
+      "very sleepy",
+      "impatient and unable to stay still",
+      "happy and calm",
+      "quiet and polite"
+     ],
+     "answer": 1,
+     "explain": "隊伍越來越長，大家等得不耐煩，所以 restless 是「不耐煩、坐立不安」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Jordan learns how to make waffle cones.",
+      "A customer steals money from the tip jar.",
+      "Jordan handles difficult customers but finds a problem at closing.",
+      "Jordan gets a raise from Mrs. Castillo."
+     ],
+     "answer": 2,
+     "explain": "這課講 Jordan 在收銀台應付難搞的客人，最後打烊時發現少了錢。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much money was missing from the drawer?",
+     "options": [
+      "$412.50",
+      "$382.50",
+      "$11",
+      "$30"
+     ],
+     "answer": 3,
+     "explain": "應該有 412.50 元，卻只有 382.50 元，少了 30 元。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Thirty Dollars Short",
+   "zhTitle": "少了三十塊",
+   "words": [
+    {
+     "en": "slip",
+     "pos": "v.",
+     "ipa": "/slɪp/",
+     "zh": "偷偷放進；悄悄塞",
+     "exEn": "She slipped a note into my bag.",
+     "exZh": "她悄悄把一張紙條塞進我的包包。"
+    },
+    {
+     "en": "figure out",
+     "pos": "phr.",
+     "ipa": "/ˈfɪɡjɚ aʊt/",
+     "zh": "弄清楚；想出",
+     "exEn": "I can't figure out how this game works.",
+     "exZh": "我搞不懂這個遊戲怎麼玩。"
+    },
+    {
+     "en": "scroll",
+     "pos": "v.",
+     "ipa": "/skroʊl/",
+     "zh": "（在螢幕上）捲動；滑",
+     "exEn": "He scrolled through his photos to find the picture.",
+     "exZh": "他滑過一張張照片找那張圖。"
+    },
+    {
+     "en": "cash",
+     "pos": "n.",
+     "ipa": "/kæʃ/",
+     "zh": "現金",
+     "exEn": "Do you want to pay by card or in cash?",
+     "exZh": "你要刷卡還是付現金？"
+    },
+    {
+     "en": "pause",
+     "pos": "n.",
+     "ipa": "/pɔːz/",
+     "zh": "停頓；沉默片刻",
+     "exEn": "After a short pause, she answered the question.",
+     "exZh": "停頓了一下之後，她回答了問題。"
+    },
+    {
+     "en": "trust",
+     "pos": "v.",
+     "ipa": "/trʌst/",
+     "zh": "信任",
+     "exEn": "You can trust him with your secret.",
+     "exZh": "你可以放心把秘密告訴他。"
+    },
+    {
+     "en": "pretend",
+     "pos": "v.",
+     "ipa": "/prɪˈtend/",
+     "zh": "假裝",
+     "exEn": "The kids pretended to be pirates.",
+     "exZh": "孩子們假裝自己是海盜。"
+    },
+    {
+     "en": "palm",
+     "pos": "n.",
+     "ipa": "/pɑːm/",
+     "zh": "手掌；手心",
+     "exEn": "She held the tiny shell in her palm.",
+     "exZh": "她把那個小貝殼放在手心。"
+    },
+    {
+     "en": "paycheck",
+     "pos": "n.",
+     "ipa": "/ˈpeɪtʃek/",
+     "zh": "薪水；薪資支票",
+     "exEn": "He saves part of every paycheck.",
+     "exZh": "他每次領薪水都會存一部分。"
+    },
+    {
+     "en": "tax",
+     "pos": "n.",
+     "ipa": "/tæks/",
+     "zh": "稅",
+     "exEn": "The price does not include tax.",
+     "exZh": "這個價錢不含稅。"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "We made a budget for our class trip.",
+     "exZh": "我們為班遊做了一份預算。"
+    },
+    {
+     "en": "rarely",
+     "pos": "adv.",
+     "ipa": "/ˈrerli/",
+     "zh": "很少；難得",
+     "exEn": "It rarely snows in Taipei.",
+     "exZh": "台北很少下雪。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Hiding a mistake, he decided, would be a second mistake, and probably a worse one.",
+     "zh": "他認為，把錯誤藏起來會是第二個錯誤，而且可能更糟。",
+     "breakdown": [
+      [
+       "Hiding a mistake",
+       "（動名詞當主詞）把錯誤藏起來"
+      ],
+      [
+       "he decided",
+       "（插入語）他認為"
+      ],
+      [
+       "a worse one",
+       "更糟的一個（錯誤）"
+      ]
+     ]
+    },
+    {
+     "en": "Scrolling through the day's orders on the screen, he found something strange.",
+     "zh": "他在螢幕上往下滑今天的訂單，發現了一件奇怪的事。",
+     "breakdown": [
+      [
+       "Scrolling through the day's orders",
+       "（分詞構句）滑過今天的訂單"
+      ],
+      [
+       "on the screen",
+       "在螢幕上"
+      ],
+      [
+       "he found something strange",
+       "他發現一件奇怪的事"
+      ]
+     ]
+    },
+    {
+     "en": "If everything went according to plan, he would have enough by the middle of August.",
+     "zh": "如果一切照計畫進行，他到八月中就能存夠錢。",
+     "breakdown": [
+      [
+       "If everything went",
+       "如果一切進行"
+      ],
+      [
+       "according to plan",
+       "照計畫"
+      ],
+      [
+       "by the middle of August",
+       "在八月中之前"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Jordan's first thought was to fix the problem quietly. He had forty-two dollars at home in his savings jar. He could bring thirty of them tomorrow, slip the money into the drawer, and nobody would ever know. Delia was away, Reggie had already gone home, and Mrs. Castillo was in the back office, talking on the phone. For a long minute, Jordan stood there, staring at the bills on the counter. Then he shook his head. Hiding a mistake, he decided, would be a second mistake, and probably a worse one.",
+     "zh": "Jordan 的第一個念頭是悄悄把問題解決掉。他家裡的存錢罐有四十二塊。他可以明天帶三十塊來，偷偷塞進抽屜，誰也不會知道。Delia 不在，Reggie 已經回家了，Castillo 太太在後面的辦公室講電話。有好長一分鐘，Jordan 站在那裡，盯著櫃檯上的鈔票。然後他搖了搖頭。他認為，把錯誤藏起來會是第二個錯誤，而且可能更糟。"
+    },
+    {
+     "en": "Instead, he tried to figure out what had happened. Scrolling through the day's orders on the screen, he found something strange. At 6:42, a man had bought three small cones for $8.75 and paid in cash. Next to the payment, the screen said $50.00, and the change said $41.25. Jordan closed his eyes and pictured the moment. The man had handed him a bill while asking about parking, and Jordan, busy answering, had typed fifty without looking carefully. But the bill had been a twenty. It was still sitting in the drawer.",
+     "zh": "於是，他試著弄清楚到底發生了什麼事。他在螢幕上往下滑今天的訂單，發現了一件奇怪的事。六點四十二分，有位男士買了三支小甜筒，共 8.75 元，付現金。付款金額那一欄寫著 50.00 元，找零是 41.25 元。Jordan 閉上眼睛，回想當時的情景。那位男士一邊問停車的事，一邊把鈔票遞給他，而 Jordan 忙著回答，沒仔細看就輸入了五十。可是那張鈔票其實是二十元，現在還躺在抽屜裡。"
+    },
+    {
+     "en": "He knocked on the office door. Mrs. Castillo listened while he explained, her face showing nothing. When he finished, there was a long pause. \"Thank you for telling me,\" she said at last. \"Last summer, a boy who worked here came up short twice and never said a word. I had to let him go, not because of the money, but because I couldn't trust him anymore.\" Jordan nodded slowly, realizing how close he had come to making the same choice. \"Should I pay it back?\" he asked. \"No,\" she said. \"But you're going to learn the rule.\"",
+     "zh": "他敲了敲辦公室的門。Castillo 太太聽他解釋，臉上看不出任何表情。他說完之後，沉默了好一陣子。「謝謝你告訴我，」她終於開口，「去年夏天，有個在這裡工作的男生帳短少了兩次，卻一個字也沒說。我只好請他走，不是因為錢，而是因為我再也沒辦法信任他了。」Jordan 慢慢點頭，這才發現自己剛才差一點就做了一樣的選擇。「我需要賠嗎？」他問。「不用，」她說，「但你要學會這條規則。」"
+    },
+    {
+     "en": "The rule was simple. Whenever a customer paid in cash, Jordan should leave the bill on top of the register, not inside the drawer, until the change was in the customer's hand. Then he should count the change back out loud, starting from the price. \"Eight seventy-five,\" Mrs. Castillo said, pretending to be a customer, \"out of twenty.\" Jordan placed coins and bills in her palm one at a time: \"Nine, ten, and ten makes twenty.\" It felt a little silly, but from that night on, he never forgot to do it.",
+     "zh": "這條規則很簡單。每次客人付現金，Jordan 要先把鈔票放在收銀機上面，而不是放進抽屜，直到零錢交到客人手上為止。然後他要從價錢開始，大聲把找的錢數出來。「八塊七毛五，」Castillo 太太假裝自己是客人，「付二十。」Jordan 一次一張、一枚地把硬幣和鈔票放到她手心：「九塊、十塊，再加十塊，剛好二十。」感覺有點蠢，但從那天晚上起，他再也沒忘記這麼做。"
+    },
+    {
+     "en": "On Friday, Jordan received his first paycheck, which brought another surprise. He had worked thirty-two hours at thirteen dollars an hour, which should have been $416, but the check said $384. \"Taxes,\" his mom explained, pointing at the pay stub. \"Welcome to the working world.\" That night, they sat at the kitchen table and made a budget. From every paycheck, he would put $250 into savings and keep the rest for lunches, his phone bill, and a little fun. The used laptop he wanted, which a repair shop on Main Street was selling, cost $600. If everything went according to plan, he would have enough by the middle of August. Of course, things rarely go exactly according to plan.",
+     "zh": "星期五，Jordan 領到了第一份薪水，也帶來另一個驚訝。他以時薪十三元工作了三十二個小時，應該是 416 元，但支票上寫的是 384 元。「是稅，」媽媽指著薪資單解釋，「歡迎來到上班族的世界。」那天晚上，他們坐在廚房餐桌前做了一份預算。每次領薪水，他要存 250 元，剩下的留給午餐、手機費和一點娛樂。他想要的那台二手筆電，在大街上一家維修店賣 600 元。如果一切照計畫進行，他到八月中就能存夠錢。當然，事情很少完全照計畫走。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "already": "已經",
+    "another": "另一個",
+    "answering": "回答",
+    "anymore": "不再",
+    "asked": "問；請求",
+    "asking": "問",
+    "august": "八月",
+    "away": "離開；遠離",
+    "back": "後面",
+    "because": "因為",
+    "bill": "鈔票",
+    "bills": "鈔票（複數）",
+    "bought": "買（buy 的過去式）",
+    "boy": "男孩",
+    "bring": "帶來",
+    "brought": "帶來（bring 的過去式）",
+    "budget": "預算",
+    "busy": "忙碌的",
+    "came": "（came up short 帳短少）",
+    "carefully": "小心地",
+    "cash": "現金",
+    "change": "找的零錢",
+    "check": "（薪資）支票",
+    "choice": "選擇",
+    "close": "近的；接近的",
+    "closed": "閉上；關上",
+    "coins": "硬幣（複數）",
+    "come": "來",
+    "cones": "甜筒（複數）",
+    "cost": "花費（過去式）",
+    "couldn't": "不能（could not）",
+    "count": "數；拍子",
+    "counter": "櫃檯",
+    "course": "（of course 當然）",
+    "customer": "顧客",
+    "customer's": "顧客的",
+    "day's": "天",
+    "decided": "決定",
+    "dollars": "美元",
+    "door": "門",
+    "drawer": "（收銀機的）抽屜",
+    "eight": "八",
+    "enough": "足夠的",
+    "ever": "曾經",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "explained": "解釋",
+    "eyes": "眼睛",
+    "face": "臉",
+    "felt": "覺得（feel 的過去式）",
+    "fifty": "五十",
+    "figure": "弄清楚（figure out）",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "fix": "修理",
+    "forgot": "忘記了（forget 的過去式）",
+    "forty": "四十",
+    "found": "找到（過去式）",
+    "friday": "星期五",
+    "fun": "樂趣（have fun 玩得開心）",
+    "go": "離開（let him go 請他走、解僱）",
+    "going": "去；進行",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "hand": "手",
+    "handed": "遞給（過去式）",
+    "happened": "發生",
+    "have": "有",
+    "head": "頭",
+    "here": "這裡",
+    "hiding": "躲藏",
+    "home": "家",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "jar": "罐子（savings jar 存錢罐；tip jar 小費罐）",
+    "keep": "一直（keep + V-ing）；保留",
+    "kitchen": "廚房",
+    "knocked": "敲（門）",
+    "know": "認識；知道",
+    "laptop": "筆電",
+    "last": "最後的",
+    "learn": "學習",
+    "leave": "放著；留下",
+    "let": "讓（let him go 解僱他）",
+    "listened": "聽（過去式）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looking": "看",
+    "loud": "大聲的",
+    "lunches": "午餐（複數）",
+    "made": "做（過去式）",
+    "main": "主要的（Main Street 大街）",
+    "makes": "等於；做",
+    "making": "製作",
+    "man": "男人",
+    "middle": "中間",
+    "minute": "分鐘",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "money": "錢",
+    "mrs": "太太；女士（Mrs.）",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "nothing": "沒有東西",
+    "office": "辦公室",
+    "one": "一；一個",
+    "orders": "訂單（複數）",
+    "paid": "付錢（過去式）",
+    "palm": "手掌；手心",
+    "parking": "停車",
+    "pause": "停頓；沉默片刻",
+    "pay": "付錢",
+    "paycheck": "薪水；薪資支票",
+    "payment": "付款（金額）",
+    "phone": "手機",
+    "pictured": "在腦中想像；回想（過去式）",
+    "placed": "放（過去式）",
+    "plan": "計畫",
+    "pointing": "指著",
+    "pretending": "假裝",
+    "price": "價錢",
+    "probably": "大概",
+    "problem": "問題",
+    "put": "放",
+    "quietly": "小聲地",
+    "rarely": "很少；難得",
+    "realizing": "意識到",
+    "received": "收到",
+    "register": "收銀機；收銀台",
+    "repair": "維修",
+    "rest": "其餘的（the rest）",
+    "rule": "規則",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "savings": "存款；積蓄",
+    "screen": "螢幕；銀幕",
+    "scrolling": "（在螢幕上）滑動",
+    "second": "第二；一秒",
+    "selling": "銷售",
+    "seventy": "七十",
+    "shook": "搖（shake 的過去式）",
+    "shop": "店",
+    "short": "短少的（come up short）",
+    "should": "應該",
+    "showing": "顯示；露出",
+    "silly": "傻氣的",
+    "simple": "簡單的",
+    "sitting": "坐",
+    "slip": "偷偷塞進",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "something": "某個東西",
+    "staring": "盯著看",
+    "starting": "開始",
+    "still": "還是；仍然",
+    "stood": "站（stand 的過去式）",
+    "strange": "奇怪的",
+    "street": "街道",
+    "stub": "存根（pay stub 薪資單）",
+    "summer": "夏天；暑假",
+    "surprise": "驚喜；意外",
+    "table": "桌子",
+    "talking": "說話",
+    "taxes": "稅（複數）",
+    "telling": "說",
+    "ten": "十",
+    "thank": "謝謝",
+    "things": "事情",
+    "thirteen": "十三",
+    "thirty": "三十",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "tomorrow": "明天",
+    "top": "上面；頂端",
+    "tried": "試過",
+    "trust": "信任",
+    "twenty": "二十",
+    "twice": "兩次",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "until": "直到",
+    "used": "二手的",
+    "wanted": "想要（過去式）",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "went": "去（go 的過去式）",
+    "whenever": "每當",
+    "while": "而；當…的時候",
+    "without": "沒有；不帶",
+    "word": "字",
+    "worked": "工作",
+    "working": "工作的（the working world 上班族的世界）",
+    "world": "世界",
+    "worse": "更糟"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"budget\" mean?",
+     "options": [
+      "預算",
+      "薪水",
+      "稅",
+      "收據"
+     ],
+     "answer": 0,
+     "explain": "budget = 預算。Jordan 和媽媽 made a budget，決定每次存多少、花多少。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pose",
+      "pause",
+      "pass",
+      "phase"
+     ],
+     "answer": 1,
+     "explain": "pause /pɔːz/ 是「停頓」：there was a long pause.",
+     "speak": "pause"
+    },
+    {
+     "type": "cloze",
+     "prompt": "From every ____, Jordan would put $250 into savings.",
+     "options": [
+      "palm",
+      "pause",
+      "paycheck",
+      "receipt"
+     ],
+     "answer": 2,
+     "explain": "paycheck = 薪水。每次領薪水就存 250 元。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What really happened to the thirty dollars?",
+     "options": [
+      "A customer took it from the tip jar.",
+      "Reggie took it home by mistake.",
+      "The register broke and lost the money.",
+      "Jordan typed $50 when the man paid with $20, so he gave too much change."
+     ],
+     "answer": 3,
+     "explain": "客人付 20 元，Jordan 卻輸入 50 元，收銀機算出找 41.25 元，多找了 30 元。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was Jordan's first paycheck less than $416?",
+     "options": [
+      "Some of the money went to taxes.",
+      "Mrs. Castillo took out $30 for his mistake.",
+      "He worked fewer hours than he thought.",
+      "He spent some of it on lunch."
+     ],
+     "answer": 0,
+     "explain": "媽媽指著薪資單說 Taxes，差額是稅。Castillo 太太說不用賠那三十元。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mrs. Castillo thank Jordan?",
+     "options": [
+      "He found some extra money in the drawer.",
+      "He told her the truth instead of hiding the mistake.",
+      "He worked an extra shift for her.",
+      "He fixed the broken register."
+     ],
+     "answer": 1,
+     "explain": "她說去年有人短少卻不說，她無法信任他；Jordan 主動說實話，所以她謝謝他。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He could bring thirty of them tomorrow, slip the money into the drawer, and nobody would ever know.\" Here, \"slip\" means...",
+     "options": [
+      "fall on a wet floor",
+      "write down carefully",
+      "put in quietly and secretly",
+      "take out quickly"
+     ],
+     "answer": 2,
+     "explain": "「沒有人會知道」，表示是偷偷放進去，所以 slip 在這裡是「悄悄塞進」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Jordan loses his job because of the missing money.",
+      "Jordan finally buys his laptop.",
+      "Mrs. Castillo teaches Jordan how to pay taxes.",
+      "Jordan admits a cash mistake, learns a rule, and makes a budget."
+     ],
+     "answer": 3,
+     "explain": "這課講 Jordan 誠實面對找錯錢的事、學會找零規則，並和媽媽做預算。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Under the new rule, where should a customer's bill stay until the change is given?",
+     "options": [
+      "On top of the register",
+      "Inside the drawer",
+      "In the tip jar",
+      "In Jordan's pocket"
+     ],
+     "answer": 0,
+     "explain": "leave the bill on top of the register, not inside the drawer, until the change was in the customer's hand."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Open Freezer",
+   "zhTitle": "沒關的冷凍櫃",
+   "words": [
+    {
+     "en": "employee",
+     "pos": "n.",
+     "ipa": "/ɪmˈplɔɪiː/",
+     "zh": "員工",
+     "exEn": "The company has about fifty employees.",
+     "exZh": "這家公司大約有五十名員工。"
+    },
+    {
+     "en": "recognize",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/",
+     "zh": "認出",
+     "exEn": "I didn't recognize you with short hair!",
+     "exZh": "你剪短頭髮，我差點認不出來！"
+    },
+    {
+     "en": "regular",
+     "pos": "adj.",
+     "ipa": "/ˈreɡjəlɚ/",
+     "zh": "常來的；固定的",
+     "exEn": "He is a regular customer at the bakery.",
+     "exZh": "他是那家麵包店的常客。"
+    },
+    {
+     "en": "retired",
+     "pos": "adj.",
+     "ipa": "/rɪˈtaɪrd/",
+     "zh": "退休的",
+     "exEn": "My retired grandpa walks in the park every morning.",
+     "exZh": "我退休的爺爺每天早上都去公園散步。"
+    },
+    {
+     "en": "involve",
+     "pos": "v.",
+     "ipa": "/ɪnˈvɑːlv/",
+     "zh": "包含；需要（做）",
+     "exEn": "The job involves a lot of reading.",
+     "exZh": "這份工作需要大量閱讀。"
+    },
+    {
+     "en": "restock",
+     "pos": "v.",
+     "ipa": "/riːˈstɑːk/",
+     "zh": "補貨",
+     "exEn": "We restock the shelves every night.",
+     "exZh": "我們每天晚上補貨上架。"
+    },
+    {
+     "en": "display",
+     "pos": "n.",
+     "ipa": "/dɪˈspleɪ/",
+     "zh": "陳列；展示",
+     "exEn": "The new phones are on display near the door.",
+     "exZh": "新手機陳列在門口附近。"
+    },
+    {
+     "en": "buzz",
+     "pos": "v.",
+     "ipa": "/bʌz/",
+     "zh": "（手機）震動；嗡嗡響",
+     "exEn": "My phone buzzed during class.",
+     "exZh": "上課時我的手機震動了。"
+    },
+    {
+     "en": "partly",
+     "pos": "adv.",
+     "ipa": "/ˈpɑːrtli/",
+     "zh": "部分地",
+     "exEn": "The road was partly closed because of the rain.",
+     "exZh": "因為下雨，那條路部分封閉。"
+    },
+    {
+     "en": "immediately",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/",
+     "zh": "立刻",
+     "exEn": "Call me immediately if you need help.",
+     "exZh": "需要幫忙就立刻打給我。"
+    },
+    {
+     "en": "ruin",
+     "pos": "v.",
+     "ipa": "/ˈruːɪn/",
+     "zh": "毀掉；破壞",
+     "exEn": "The rain ruined our picnic.",
+     "exZh": "那場雨毀了我們的野餐。"
+    },
+    {
+     "en": "checklist",
+     "pos": "n.",
+     "ipa": "/ˈtʃeklɪst/",
+     "zh": "檢查表；清單",
+     "exEn": "Use a checklist so you don't forget anything.",
+     "exZh": "用一張檢查表，才不會忘東忘西。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Her voice was calm, but it was the kind of calm that made his stomach drop.",
+     "zh": "她的聲音很平靜，但那種平靜讓他的心一沉。",
+     "breakdown": [
+      [
+       "Her voice was calm",
+       "她的聲音很平靜"
+      ],
+      [
+       "the kind of calm",
+       "那種平靜"
+      ],
+      [
+       "that made his stomach drop",
+       "（關係子句）讓他心一沉的"
+      ]
+     ]
+    },
+    {
+     "en": "Because they had partly melted, they couldn't safely be frozen again and sold.",
+     "zh": "因為它們已經部分融化，不能安全地再冷凍拿來賣。",
+     "breakdown": [
+      [
+       "Because they had partly melted",
+       "因為它們已經部分融化"
+      ],
+      [
+       "couldn't safely be frozen again",
+       "不能安全地再冷凍"
+      ],
+      [
+       "and sold",
+       "然後賣出"
+      ]
+     ]
+    },
+    {
+     "en": "Write me a closing checklist that nobody could possibly forget, and have it on the wall by Friday.",
+     "zh": "幫我寫一張任何人都不可能忘記的打烊檢查表，星期五前貼到牆上。",
+     "breakdown": [
+      [
+       "a closing checklist",
+       "一張打烊檢查表"
+      ],
+      [
+       "that nobody could possibly forget",
+       "（關係子句）任何人都不可能忘記的"
+      ],
+      [
+       "by Friday",
+       "星期五之前"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "By the beginning of August, Jordan felt like a real employee. He knew the schedule by heart, he could make a waffle cone without breaking it, and he hadn't come up short at the register since that night in July. He had even started recognizing the regular customers, like the retired teacher who ordered butter pecan every afternoon at three and the twins who always argued about sprinkles. His savings account had grown to $542, and he checked it so often that his mom joked he was going to wear out the app.",
+     "zh": "到了八月初，Jordan 覺得自己已經是個真正的員工了。他把排班表背得滾瓜爛熟，做鬆餅甜筒不會弄破，而且自從七月那晚之後，收銀機就再也沒短少過。他甚至開始認得那些常客，像是每天下午三點都來點奶油胡桃口味的退休老師，還有總是為了彩色糖粒吵架的雙胞胎。他的存款已經增加到 542 元，他看帳戶看得太頻繁，媽媽開玩笑說那個 app 都快被他用壞了。"
+    },
+    {
+     "en": "One Tuesday, he worked the closing shift with Reggie. Closing involved a long list of tasks: wiping the counters, washing the scoops, mopping the floor, and restocking the display case with full tubs from the big freezer in the back. Jordan was lifting out the last tub of strawberry when his phone buzzed. It was his mom, asking whether he could pick up Bella from a friend's house on his way home. He answered her while carrying the tub to the front, and by the time he finished, Reggie was already turning off the lights. \"Ready?\" Reggie asked. Jordan grabbed his bag, and they locked up.",
+     "zh": "某個星期二，他和 Reggie 一起上打烊班。打烊要做的事情一長串：擦櫃檯、洗挖勺、拖地，還要從後面的大冷凍櫃拿整桶的冰淇淋補到展示櫃裡。Jordan 正要拿出最後一桶草莓口味時，手機震動了。是媽媽傳來的，問他回家路上能不能順便去朋友家接 Bella。他一邊把那桶冰淇淋搬到前面，一邊回覆她，等他回完，Reggie 已經在關燈了。「好了嗎？」Reggie 問。Jordan 抓起包包，兩人鎖門離開。"
+    },
+    {
+     "en": "The next morning, Mrs. Castillo called him before eight. Her voice was calm, but it was the kind of calm that made his stomach drop. \"The back freezer was open all night,\" she said. \"Can you come in?\" When Jordan arrived, she was standing beside the freezer, whose heavy lid was still leaning against the wall. Inside, a dozen tubs of ice cream had turned soft and shiny. Because they had partly melted, they couldn't safely be frozen again and sold. Every one of them would have to be thrown away.",
+     "zh": "隔天早上不到八點，Castillo 太太就打電話給他。她的聲音很平靜，但那種平靜讓他的心一沉。「後面的冷凍櫃整晚都開著，」她說，「你可以過來一趟嗎？」Jordan 到的時候，她站在冷凍櫃旁邊，厚重的櫃蓋還靠在牆上。櫃子裡，十幾桶冰淇淋都變得又軟又亮。因為它們已經部分融化，不能安全地再冷凍拿來賣，每一桶都得丟掉。"
+    },
+    {
+     "en": "Jordan knew immediately what had happened. He had opened the freezer for the strawberry, and then his phone had buzzed. \"It was me,\" he said, before she could even ask. \"I forgot to close it. I'm really sorry.\" Mrs. Castillo was quiet for a moment, looking down at the ruined tubs. \"That's about four hundred dollars of ice cream,\" she said. Jordan's mind went straight to his savings account. \"I can pay for it,\" he offered, his voice shaking a little. \"I have the money.\" It was almost everything he had saved.",
+     "zh": "Jordan 立刻就知道發生了什麼事。他為了拿草莓口味打開冷凍櫃，接著手機就震動了。「是我，」她還沒開口問，他就說了，「我忘了關。真的很對不起。」Castillo 太太沉默了一下，低頭看著那些毀掉的冰淇淋桶。「這大概是四百塊的冰淇淋，」她說。Jordan 腦中立刻想到他的存款。「我可以賠，」他主動說，聲音有點發抖，「我有錢。」那幾乎是他存下的全部。"
+    },
+    {
+     "en": "Mrs. Castillo shook her head. \"Mistakes are part of running a business, and I'm not taking your laptop money,\" she said. \"But I want something else from you. Write me a closing checklist that nobody could possibly forget, and have it on the wall by Friday.\" Jordan spent two evenings on it, testing every step in his head. When he taped the finished list beside the freezer, Delia, who was back from her trip by then, read it and whistled. \"This is way better than the old one,\" she said. A week later, however, Mrs. Castillo asked Jordan to come to her office after his shift. \"Close the door,\" she said. \"We need to talk about the rest of the summer.\"",
+     "zh": "Castillo 太太搖搖頭。「犯錯本來就是做生意的一部分，我不會拿你買筆電的錢，」她說，「但我要你做另一件事。幫我寫一張打烊檢查表，要讓任何人都不可能忘記，星期五前貼到牆上。」Jordan 花了兩個晚上寫，在腦中把每個步驟都演練一遍。他把完成的清單貼在冷凍櫃旁邊時，那時已經旅行回來的 Delia 讀完吹了聲口哨。「這比舊的那張好太多了，」她說。然而一個星期後，Castillo 太太叫 Jordan 下班後到她辦公室一趟。「把門關上，」她說，「我們得談談接下來這個暑假的事。」"
+    }
+   ],
+   "gloss": {
+    "account": "帳戶（savings account 存款帳戶）",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "against": "靠著（leaning against）",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "always": "總是；永遠",
+    "answered": "回答；回覆",
+    "app": "應用程式；App",
+    "argued": "主張；爭論（過去式）",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "asking": "問",
+    "august": "八月",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bag": "書包；袋子",
+    "because": "因為",
+    "before": "在…之前",
+    "beginning": "開頭",
+    "beside": "在…旁邊",
+    "better": "更好的；比較",
+    "big": "大的",
+    "breaking": "弄破",
+    "business": "生意",
+    "butter": "奶油（peanut butter 花生醬）",
+    "buzzed": "（手機）震動（過去式）",
+    "called": "叫做；名為",
+    "calm": "平靜（的）",
+    "carrying": "搬；拿著",
+    "case": "櫃子（display case 展示櫃）",
+    "checked": "檢查",
+    "checklist": "檢查表；清單",
+    "close": "關上",
+    "closing": "打烊（的）",
+    "come": "來（come in 過來）",
+    "cone": "甜筒",
+    "couldn't": "不能（could not）",
+    "counters": "櫃檯（複數）",
+    "cream": "奶油（ice cream 冰淇淋）",
+    "customers": "顧客（複數）",
+    "display": "陳列；展示",
+    "dollars": "美元",
+    "door": "門",
+    "down": "向下",
+    "dozen": "一打；十幾個",
+    "drop": "下沉（stomach drop 心一沉）",
+    "eight": "八",
+    "else": "其他",
+    "employee": "員工",
+    "even": "甚至；連",
+    "evenings": "傍晚；晚上",
+    "every": "每一個",
+    "everything": "每件事",
+    "felt": "覺得（feel 的過去式）",
+    "finished": "完成了",
+    "floor": "地板",
+    "forget": "忘記",
+    "forgot": "忘記了（forget 的過去式）",
+    "four": "四",
+    "freezer": "冷凍櫃",
+    "friday": "星期五",
+    "friend's": "朋友",
+    "front": "前面",
+    "frozen": "冷凍（freeze 的過去分詞）",
+    "full": "滿的",
+    "going": "去；進行",
+    "grabbed": "抓住（過去式）",
+    "grown": "長大（過去分詞）",
+    "hadn't": "還沒有（had not）",
+    "happened": "發生",
+    "have": "有",
+    "head": "頭",
+    "heart": "心（by heart 背得很熟）",
+    "heavy": "重的",
+    "home": "家",
+    "house": "房子",
+    "however": "然而；不過",
+    "hundred": "百",
+    "ice": "冰",
+    "immediately": "立刻",
+    "inside": "在裡面",
+    "involved": "包含；需要（過去式）",
+    "joked": "開玩笑",
+    "july": "七月",
+    "kind": "種類（the kind of 那種）",
+    "knew": "知道；會（know 的過去式）",
+    "laptop": "筆電",
+    "last": "最後的",
+    "later": "之後",
+    "leaning": "靠著",
+    "lid": "蓋子",
+    "lifting": "抬起；拿起",
+    "lights": "燈光",
+    "like": "喜歡；像",
+    "list": "名單",
+    "little": "一點；小的",
+    "locked": "鎖上（locked up 鎖門）（過去式）",
+    "long": "長的；很久",
+    "looking": "看",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "melted": "熔化",
+    "mind": "腦袋；心思",
+    "mistakes": "錯誤",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "money": "錢",
+    "mopping": "拖地",
+    "morning": "早上",
+    "mrs": "太太；女士（Mrs.）",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "offered": "提議；主動要",
+    "office": "辦公室",
+    "often": "常常",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "open": "打開",
+    "opened": "打開了",
+    "ordered": "點（餐）（過去式）",
+    "part": "部分；一段",
+    "partly": "部分地",
+    "pay": "付錢",
+    "pecan": "胡桃（butter pecan 奶油胡桃口味）",
+    "phone": "手機",
+    "pick": "挑選（pick up 接人）",
+    "possibly": "（不）可能（nobody could possibly forget 誰都不可能忘）",
+    "quiet": "安靜的",
+    "read": "讀",
+    "ready": "準備好的",
+    "real": "真的",
+    "really": "真的",
+    "recognizing": "認出",
+    "register": "收銀機；收銀台",
+    "regular": "常來的（regular customer 常客）",
+    "rest": "其餘的（the rest of）",
+    "restocking": "補貨",
+    "retired": "退休的",
+    "ruined": "毀掉（過去式）",
+    "running": "經營（running a business）",
+    "safely": "安全地",
+    "said": "說（say 的過去式）",
+    "saved": "存（錢）（過去式）",
+    "savings": "存款；積蓄",
+    "schedule": "排班表；時間安排",
+    "scoops": "挖勺（複數）",
+    "shaking": "發抖",
+    "shift": "輪班；班",
+    "shiny": "閃亮的",
+    "shook": "搖（shake 的過去式）",
+    "short": "短少的（come up short）",
+    "since": "自從",
+    "soft": "軟的",
+    "sold": "賣（過去式）",
+    "something": "某個東西",
+    "sorry": "抱歉",
+    "spent": "花（時間）",
+    "sprinkles": "彩色糖粒",
+    "standing": "站著",
+    "started": "開始",
+    "step": "步驟",
+    "still": "還是；仍然",
+    "stomach": "胃",
+    "straight": "直接地",
+    "strawberry": "草莓",
+    "summer": "夏天；暑假",
+    "taking": "拿走",
+    "talk": "說話",
+    "taped": "貼上（過去式）",
+    "tasks": "任務（複數）",
+    "teacher": "老師",
+    "testing": "測試",
+    "three": "三",
+    "thrown": "丟（thrown away 丟掉）",
+    "time": "時間；次",
+    "trip": "出門；旅程",
+    "tub": "（冰淇淋的）大桶",
+    "tubs": "（冰淇淋的）大桶（複數）",
+    "tuesday": "星期二",
+    "turned": "轉；變成",
+    "turning": "關（燈）（turning off）",
+    "twins": "雙胞胎",
+    "two": "二",
+    "voice": "聲音",
+    "waffle": "鬆餅（waffle cone 鬆餅甜筒）",
+    "wall": "牆",
+    "want": "想要",
+    "washing": "洗",
+    "way": "（口語 way better 好太多）",
+    "wear": "磨損（wear out 用壞）",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "whether": "是否",
+    "while": "而；當…的時候",
+    "whistled": "吹口哨（過去式）",
+    "wiping": "擦拭",
+    "without": "沒有；不帶",
+    "worked": "工作",
+    "write": "寫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"restock\" mean?",
+     "options": [
+      "退休",
+      "補貨",
+      "毀掉",
+      "震動"
+     ],
+     "answer": 1,
+     "explain": "restock = 補貨。打烊時要 restock the display case，從冷凍櫃拿冰淇淋補到展示櫃。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rain",
+      "run",
+      "ruin",
+      "rung"
+     ],
+     "answer": 2,
+     "explain": "ruin /ˈruːɪn/ 是「毀掉」：the ruined tubs 被毀掉的冰淇淋桶。",
+     "speak": "ruin"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Mrs. Castillo asked Jordan to write a closing ____ that nobody could forget.",
+     "options": [
+      "display",
+      "employee",
+      "regular",
+      "checklist"
+     ],
+     "answer": 3,
+     "explain": "closing checklist = 打烊檢查表。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What distracted Jordan while he was closing?",
+     "options": [
+      "A message from his mom about picking up Bella",
+      "A customer knocking on the door",
+      "Reggie's loud music in the kitchen",
+      "A strange noise from the freezer"
+     ],
+     "answer": 0,
+     "explain": "他拿最後一桶草莓時手機震動，是媽媽問他能不能順路去接 Bella。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did all the ice cream in the back freezer have to be thrown away?",
+     "options": [
+      "It was the wrong flavor.",
+      "It had partly melted and couldn't safely be frozen again.",
+      "Someone had eaten some of it.",
+      "It was more than a year old."
+     ],
+     "answer": 1,
+     "explain": "Because they had partly melted, they couldn't safely be frozen again and sold."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Jordan say \"It was me\" before Mrs. Castillo even asked?",
+     "options": [
+      "He wanted to protect Reggie from trouble.",
+      "He didn't understand what had happened.",
+      "He had learned that telling the truth right away is best.",
+      "He hoped to get a raise."
+     ],
+     "answer": 2,
+     "explain": "上次找錯錢的事讓他學到：犯錯要馬上誠實說出來。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"It was the kind of calm that made his stomach drop.\" Here, \"his stomach drop\" shows that he suddenly felt...",
+     "options": [
+      "hungry",
+      "sleepy",
+      "excited",
+      "worried"
+     ],
+     "answer": 3,
+     "explain": "stomach drop（心一沉）是形容突然很擔心、有不好的預感。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Jordan's mistake with the freezer costs the shop, and he takes responsibility.",
+      "Jordan buys a new freezer for the shop.",
+      "Delia loses her job at the shop.",
+      "Bella visits Jordan at the shop."
+     ],
+     "answer": 0,
+     "explain": "這課講 Jordan 忘了關冷凍櫃造成損失，他馬上承認，並寫出新的打烊檢查表。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Delia feel about Jordan's new checklist?",
+     "options": [
+      "Confused",
+      "Impressed",
+      "Angry",
+      "Bored"
+     ],
+     "answer": 1,
+     "explain": "她吹了聲口哨，還說 This is way better than the old one，表示很佩服。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Trainer",
+   "zhTitle": "帶新人",
+   "words": [
+    {
+     "en": "prepare",
+     "pos": "v.",
+     "ipa": "/prɪˈper/",
+     "zh": "準備；做好心理準備",
+     "exEn": "Prepare yourself. The test will be hard.",
+     "exZh": "做好心理準備，這次考試會很難。"
+    },
+    {
+     "en": "niece",
+     "pos": "n.",
+     "ipa": "/niːs/",
+     "zh": "姪女；外甥女",
+     "exEn": "My niece is learning to ride a bike.",
+     "exZh": "我姪女正在學騎腳踏車。"
+    },
+    {
+     "en": "truth",
+     "pos": "n.",
+     "ipa": "/truːθ/",
+     "zh": "實話；真相",
+     "exEn": "Please tell me the truth.",
+     "exZh": "請跟我說實話。"
+    },
+    {
+     "en": "afterthought",
+     "pos": "n.",
+     "ipa": "/ˈæftɚθɔːt/",
+     "zh": "事後才想到的事；順便一提",
+     "exEn": "He added the joke as an afterthought.",
+     "exZh": "那個笑話是他後來順便加上的。"
+    },
+    {
+     "en": "terrified",
+     "pos": "adj.",
+     "ipa": "/ˈterəfaɪd/",
+     "zh": "非常害怕的",
+     "exEn": "My little brother is terrified of big dogs.",
+     "exZh": "我弟弟超怕大狗。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說；低語",
+     "exEn": "She whispered the answer to her friend.",
+     "exZh": "她小聲把答案告訴朋友。"
+    },
+    {
+     "en": "rather than",
+     "pos": "phr.",
+     "ipa": "/ˈræðɚ ðæn/",
+     "zh": "而不是",
+     "exEn": "I walked rather than took the bus.",
+     "exZh": "我是用走的，而不是搭公車。"
+    },
+    {
+     "en": "grin",
+     "pos": "v.",
+     "ipa": "/ɡrɪn/",
+     "zh": "咧嘴笑",
+     "exEn": "He grinned when he saw his test score.",
+     "exZh": "他看到考試分數時咧嘴笑了。"
+    },
+    {
+     "en": "smoothly",
+     "pos": "adv.",
+     "ipa": "/ˈsmuːðli/",
+     "zh": "順利地；流暢地",
+     "exEn": "The meeting went smoothly.",
+     "exZh": "會議進行得很順利。"
+    },
+    {
+     "en": "applaud",
+     "pos": "v.",
+     "ipa": "/əˈplɔːd/",
+     "zh": "鼓掌",
+     "exEn": "Everyone applauded at the end of the show.",
+     "exZh": "表演結束時大家都鼓掌了。"
+    },
+    {
+     "en": "capital",
+     "pos": "adj.",
+     "ipa": "/ˈkæpɪtəl/",
+     "zh": "大寫的",
+     "exEn": "Write your name in capital letters.",
+     "exZh": "用大寫字母寫你的名字。"
+    },
+    {
+     "en": "guide",
+     "pos": "n.",
+     "ipa": "/ɡaɪd/",
+     "zh": "指南；手冊",
+     "exEn": "The guide explains how to use the app.",
+     "exZh": "這本手冊說明怎麼使用這個 app。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "You made two big ones this summer, and both times you told me the truth and fixed what you could.",
+     "zh": "你這個暑假犯了兩個大錯，兩次你都跟我說實話，也盡力補救了。",
+     "breakdown": [
+      [
+       "You made two big ones",
+       "你犯了兩個大的（錯）"
+      ],
+      [
+       "both times",
+       "兩次都"
+      ],
+      [
+       "fixed what you could",
+       "能補救的都補救了"
+      ]
+     ]
+    },
+    {
+     "en": "Rather than giving her a long list of rules, he started with the things that had gone wrong for him.",
+     "zh": "他沒有丟給她一長串規則，而是從自己出過錯的地方開始教。",
+     "breakdown": [
+      [
+       "Rather than giving her...",
+       "與其給她……；而不是給她……"
+      ],
+      [
+       "he started with",
+       "他從……開始"
+      ],
+      [
+       "the things that had gone wrong for him",
+       "（關係子句）他曾經出錯的事"
+      ]
+     ]
+    },
+    {
+     "en": "When you make a mistake, say so right away.",
+     "zh": "犯了錯，就馬上說出來。",
+     "breakdown": [
+      [
+       "When you make a mistake",
+       "當你犯錯時"
+      ],
+      [
+       "say so",
+       "就說出來"
+      ],
+      [
+       "right away",
+       "馬上"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Jordan sat down slowly, preparing himself for the worst. Maybe the freezer had been one mistake too many. Instead, Mrs. Castillo slid a piece of paper across the desk. It was next week's schedule, and next to a new name, Paige, someone had written \"Training: Jordan.\" \"My niece is starting on Monday,\" Mrs. Castillo explained. \"She's fifteen, she's nervous, and she's never had a job. I want you to train her.\" Jordan stared at the paper. \"Me?\" he said. \"Why not Delia? She's much better at this than I am.\"",
+     "zh": "Jordan 慢慢坐下，做好最壞的心理準備。也許冷凍櫃那件事就是壓垮駱駝的最後一根稻草。沒想到，Castillo 太太把一張紙從桌上推了過來。那是下週的排班表，在一個新名字 Paige 旁邊，有人寫著「訓練：Jordan」。「我姪女星期一開始上班，」Castillo 太太解釋，「她十五歲，很緊張，從來沒工作過。我要你來帶她。」Jordan 盯著那張紙。「我？」他說，「為什麼不是 Delia？她比我厲害多了。」"
+    },
+    {
+     "en": "\"Delia is great at the job,\" Mrs. Castillo said. \"But she almost never makes mistakes, so she doesn't remember how it feels. You made two big ones this summer, and both times you told me the truth and fixed what you could. That's exactly what I want Paige to learn.\" Then, almost as an afterthought, she added that his wage would go up by fifty cents an hour. Jordan walked home that evening feeling about two inches taller.",
+     "zh": "「Delia 工作做得很好，」Castillo 太太說，「但她幾乎從不犯錯，所以她不記得犯錯是什麼感覺。你這個暑假犯了兩個大錯，兩次你都跟我說實話，也盡力補救了。這正是我希望 Paige 學到的。」接著，她像是順便想到似的補了一句，說他的時薪會調高五毛錢。那天晚上，Jordan 走回家時，覺得自己好像長高了五公分。"
+    },
+    {
+     "en": "Paige turned out to be quiet and terrified of the register. On her first day, she whispered every order as if she were telling a secret. Jordan remembered that feeling well. Rather than giving her a long list of rules, he started with the things that had gone wrong for him. He showed her how to roll the scoop instead of pushing it, how to leave the customer's bill on top of the register, and how to count change back out loud. When a man in a yellow shirt asked for his fourth sample, Jordan caught Paige's eye and grinned. \"Don't worry,\" he whispered. \"He'll end up ordering vanilla.\" And, of course, he did.",
+     "zh": "Paige 果然很安靜，而且很怕收銀機。上班第一天，她每次報單都小聲得像在說悄悄話。Jordan 很記得那種感覺。他沒有丟給她一長串規則，而是從自己出過錯的地方開始教。他教她挖冰淇淋要用滾的、不要用壓的，客人的鈔票要先放在收銀機上面，還有找錢要大聲數出來。當一位穿黃色上衣的男士要求試吃第四種口味時，Jordan 和 Paige 對看一眼，咧嘴一笑。「別擔心，」他小聲說，「他最後會點香草。」當然，那位男士真的點了香草。"
+    },
+    {
+     "en": "By the end of the week, Paige was ringing up orders on her own, and on Saturday, she calmed down an upset customer so smoothly that Reggie applauded from the kitchen. That evening, Jordan watched her follow the closing checklist step by step until she reached the last line, which he had written in capital letters: CHECK THE FREEZER LID. TWICE. She checked it twice. Then she turned around and laughed. \"Was this one because of you?\" she asked. \"It's a long story,\" Jordan said, smiling.",
+     "zh": "到了週末，Paige 已經能自己結帳了。星期六，她把一位不高興的客人安撫得服服貼貼，讓 Reggie 在廚房裡為她鼓掌。那天晚上，Jordan 看著她照著打烊檢查表一步一步做，直到最後一行，那一行是他用大寫字母寫的：檢查冷凍櫃蓋子，檢查兩次。她檢查了兩次，然後轉過身來笑了。「這一條是因為你吧？」她問。「說來話長，」Jordan 笑著說。"
+    },
+    {
+     "en": "On the last Saturday of August, Jordan walked into the repair shop on Main Street and paid for the laptop with money he had earned himself. Even after paying, he still had a few hundred dollars left over, which he decided to keep saving for whatever came next. That night, he opened the laptop for the first time. Mrs. Castillo had asked him to write a training guide for new employees before school started, and she had already told him that his job would be waiting for him next summer. Smiling, Jordan opened a blank document and typed the first rule: When you make a mistake, say so right away. Then he kept typing.",
+     "zh": "八月的最後一個星期六，Jordan 走進大街上那家維修店，用自己賺的錢買下了那台筆電。付完錢之後，他還剩下幾百塊，他決定繼續存起來，留給下一個目標。那天晚上，他第一次打開這台筆電。Castillo 太太請他在開學前幫新員工寫一份訓練手冊，而且她已經跟他說，明年夏天這份工作還會等著他。Jordan 笑著打開一個空白文件，打下第一條規則：犯了錯，就馬上說出來。然後，他繼續打下去。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "added": "補充；加上",
+    "after": "在…之後",
+    "afterthought": "事後才想到的事；順便一提",
+    "almost": "幾乎",
+    "already": "已經",
+    "applauded": "鼓掌（過去式）",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "august": "八月",
+    "away": "離開；遠離",
+    "back": "後面",
+    "because": "因為",
+    "before": "在…之前",
+    "better": "更好的；比較",
+    "big": "大的",
+    "bill": "鈔票",
+    "blank": "空白的",
+    "both": "兩個都",
+    "calmed": "安撫（calmed down）（過去式）",
+    "came": "來（過去式）",
+    "capital": "大寫的",
+    "caught": "對上（caught someone's eye 對上眼神）（catch 的過去式）",
+    "cents": "分（美金一分）",
+    "change": "找的零錢",
+    "check": "檢查",
+    "checked": "檢查",
+    "checklist": "檢查表；清單",
+    "closing": "打烊（的）",
+    "count": "數；拍子",
+    "course": "（of course 當然）",
+    "customer": "顧客",
+    "customer's": "顧客的",
+    "day": "天",
+    "decided": "決定",
+    "desk": "書桌",
+    "document": "文件",
+    "dollars": "美元",
+    "down": "向下",
+    "earned": "賺",
+    "employees": "員工（複數）",
+    "end": "最後（end up 最後會…）",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "explained": "解釋",
+    "eye": "眼睛；目光",
+    "feeling": "感覺",
+    "feels": "覺得",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "fifty": "五十",
+    "first": "第一",
+    "fixed": "修好（過去式）",
+    "follow": "跟著",
+    "fourth": "第四",
+    "freezer": "冷凍櫃",
+    "giving": "給",
+    "go": "上升（go up）",
+    "gone": "出（錯）（gone wrong）",
+    "great": "很棒的",
+    "grinned": "咧嘴笑",
+    "guide": "指南；手冊",
+    "he'll": "他會（he will）",
+    "himself": "他自己",
+    "home": "家",
+    "hour": "小時",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "inches": "英寸（複數；一英寸約 2.5 公分）",
+    "instead": "反而；代替",
+    "job": "工作",
+    "keep": "一直（keep + V-ing）；保留",
+    "kept": "保存；持續（keep 的過去式）",
+    "kitchen": "廚房",
+    "laptop": "筆電",
+    "last": "最後的",
+    "laughed": "笑了",
+    "learn": "學習",
+    "leave": "離開",
+    "left": "剩下；左邊；離開",
+    "letters": "字母",
+    "lid": "蓋子",
+    "line": "一行",
+    "list": "名單",
+    "long": "長的；很久",
+    "loud": "大聲的",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "make": "做；製作",
+    "makes": "做",
+    "man": "男人",
+    "many": "很多",
+    "maybe": "也許",
+    "mistake": "錯誤",
+    "mistakes": "錯誤",
+    "monday": "星期一",
+    "money": "錢",
+    "mrs": "太太；女士（Mrs.）",
+    "much": "很多",
+    "name": "名字",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "niece": "姪女；外甥女",
+    "night": "晚上",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "opened": "打開了",
+    "order": "順序；訂單",
+    "ordering": "點（餐）",
+    "orders": "訂單（複數）",
+    "own": "自己的",
+    "paid": "付錢（過去式）",
+    "paper": "紙；考卷",
+    "paying": "付錢",
+    "piece": "一塊",
+    "preparing": "準備",
+    "pushing": "推",
+    "quiet": "安靜的",
+    "rather": "（rather than 而不是）",
+    "reached": "到達（過去式）",
+    "register": "收銀機；收銀台",
+    "remember": "記得",
+    "remembered": "想起；記得",
+    "repair": "維修",
+    "right": "馬上（right away）",
+    "ringing": "結帳（ringing up）",
+    "roll": "滾動",
+    "rule": "規則",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "sample": "試吃品",
+    "sat": "坐（sit 的過去式）",
+    "saturday": "星期六",
+    "saving": "存錢",
+    "say": "說",
+    "schedule": "排班表；時間安排",
+    "school": "學校",
+    "scoop": "挖勺；挖（冰淇淋）",
+    "secret": "祕密",
+    "shirt": "襯衫；上衣",
+    "shop": "店",
+    "showed": "給…看",
+    "slid": "（把東西）推過去（slide 的過去式）",
+    "slowly": "慢慢地",
+    "smiling": "微笑",
+    "smoothly": "順利地；流暢地",
+    "someone": "某人",
+    "stared": "盯著看（過去式）",
+    "started": "開始",
+    "starting": "開始",
+    "step": "步驟（step by step 一步一步）",
+    "still": "還是；仍然",
+    "story": "故事",
+    "street": "街道",
+    "summer": "夏天；暑假",
+    "taller": "更高的",
+    "telling": "說",
+    "terrified": "非常害怕的",
+    "things": "事情",
+    "time": "時間；次",
+    "times": "次",
+    "told": "告訴（tell 的過去式）",
+    "top": "上面；頂端",
+    "train": "訓練",
+    "training": "訓練",
+    "truth": "真相；事實",
+    "turned": "結果是（turned out）；轉身（turned around）",
+    "twice": "兩次",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "typing": "打字",
+    "until": "直到",
+    "upset": "難過的；心煩的",
+    "vanilla": "香草（口味）",
+    "wage": "工資；時薪",
+    "waiting": "等待",
+    "walked": "走",
+    "want": "想要",
+    "watched": "看著",
+    "week": "星期",
+    "week's": "星期",
+    "well": "好地；嗯",
+    "whatever": "不管什麼",
+    "whispered": "小聲說",
+    "worry": "擔心",
+    "worst": "最壞的（情況）",
+    "write": "寫",
+    "written": "寫（過去分詞）",
+    "wrong": "錯的；不對勁",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"terrified\" mean?",
+     "options": [
+      "非常興奮的",
+      "非常疲倦的",
+      "非常害怕的",
+      "非常生氣的"
+     ],
+     "answer": 2,
+     "explain": "terrified = 非常害怕的。Paige 很怕收銀機，連報單都小聲得像說悄悄話。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "nice",
+      "piece",
+      "pierce",
+      "niece"
+     ],
+     "answer": 3,
+     "explain": "niece /niːs/ 是「姪女、外甥女」：My niece is starting on Monday.",
+     "speak": "niece"
+    },
+    {
+     "type": "cloze",
+     "prompt": "____ than giving her a long list of rules, he started with the things that had gone wrong for him.",
+     "options": [
+      "Rather",
+      "Better",
+      "Faster",
+      "Other"
+     ],
+     "answer": 0,
+     "explain": "rather than = 而不是。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Mrs. Castillo choose Jordan to train Paige?",
+     "options": [
+      "He had worked at the shop the longest.",
+      "He had made mistakes, told the truth, and fixed them.",
+      "Delia was away on a family trip.",
+      "Paige asked to work with him."
+     ],
+     "answer": 1,
+     "explain": "她說 Delia 幾乎不犯錯，不記得犯錯的感覺；Jordan 犯過錯、說實話、也補救了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the last line of the closing checklist?",
+     "options": [
+      "Count the money twice.",
+      "Turn off all the lights.",
+      "Check the freezer lid twice.",
+      "Lock the back door."
+     ],
+     "answer": 2,
+     "explain": "最後一行用大寫寫著 CHECK THE FREEZER LID. TWICE."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Jordan say \"It's a long story\" to Paige?",
+     "options": [
+      "He forgot why he had written it.",
+      "He didn't want to talk to Paige.",
+      "The story was too sad to tell.",
+      "That rule came from his own mistake with the freezer."
+     ],
+     "answer": 3,
+     "explain": "那條規則是因為他上次忘了關冷凍櫃才加的，所以他笑著說「說來話長」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Then, almost as an afterthought, she added that his wage would go up.\" Here, \"as an afterthought\" means she said it...",
+     "options": [
+      "casually, as if it were not very important",
+      "very angrily",
+      "after weeks of planning",
+      "in capital letters"
+     ],
+     "answer": 0,
+     "explain": "afterthought 是「順便想到的事」，她像順口一提似的說要幫他加薪。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Jordan quits his job to get ready for school.",
+      "Jordan trains a new worker and reaches his laptop goal.",
+      "Paige makes the same freezer mistake.",
+      "Mrs. Castillo sells the ice cream shop."
+     ],
+     "answer": 1,
+     "explain": "這課講 Jordan 被信任去帶新人 Paige，最後用自己賺的錢買到筆電。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the first rule in Jordan's training guide?",
+     "options": [
+      "Always smile at every customer.",
+      "Never give anyone free samples.",
+      "When you make a mistake, say so right away.",
+      "Count the money in the drawer twice."
+     ],
+     "answer": 2,
+     "explain": "他打下的第一條規則是 When you make a mistake, say so right away."
+    }
+   ]
+  }
+ ]
+}

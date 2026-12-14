@@ -1,0 +1,3754 @@
+{
+ "id": "smart-skills",
+ "kind": "shorts",
+ "level": 4,
+ "title": "Smart Skills",
+ "titleZh": "高中生必備技能",
+ "author": "原創短文",
+ "levelNote": "L4・高一・英檢中級・每篇約 270–300 字、7 個生字",
+ "passLine": 0.8,
+ "accent": "#d1495b",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "學長姊親身分享的十個實用技能：番茄鐘讀書法、康乃爾筆記、零用錢預算、寫 email 給老師、上台不緊張、辨認假消息、面試準備……每篇從一個小故事開始，讀完就能馬上用。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Ten Pages a Day",
+   "zhTitle": "一天十頁就好",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "realistic",
+     "pos": "adj.",
+     "ipa": "/ˌriːəˈlɪstɪk/",
+     "zh": "實際可行的；務實的",
+     "exEn": "Running every day for a week is a realistic goal.",
+     "exZh": "連續一週每天跑步是個做得到的目標。"
+    },
+    {
+     "en": "attach",
+     "pos": "v.",
+     "ipa": "/əˈtætʃ/",
+     "zh": "把…附在；把…連結在",
+     "exEn": "Try to attach a new word to a picture in your mind.",
+     "exZh": "試著把新單字和你腦中的一個畫面連結起來。"
+    },
+    {
+     "en": "habit",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/",
+     "zh": "習慣",
+     "exEn": "Making my bed every morning is a good habit.",
+     "exZh": "每天早上整理床鋪是個好習慣。"
+    },
+    {
+     "en": "genre",
+     "pos": "n.",
+     "ipa": "/ˈʒɑːnrə/",
+     "zh": "（作品的）類型",
+     "exEn": "Science fiction is my favorite movie genre.",
+     "exZh": "科幻是我最喜歡的電影類型。"
+    },
+    {
+     "en": "track",
+     "pos": "v.",
+     "ipa": "/træk/",
+     "zh": "記錄；追蹤",
+     "exEn": "My watch can track how many steps I take.",
+     "exZh": "我的手錶可以記錄我走了幾步。"
+    },
+    {
+     "en": "progress",
+     "pos": "n.",
+     "ipa": "/ˈprɑːɡres/",
+     "zh": "進度；進步",
+     "exEn": "The coach was happy with our progress this month.",
+     "exZh": "教練對我們這個月的進步很滿意。"
+    },
+    {
+     "en": "reward",
+     "pos": "n.",
+     "ipa": "/rɪˈwɔːrd/",
+     "zh": "獎勵",
+     "exEn": "As a reward for finishing my homework, I watched a movie.",
+     "exZh": "為了獎勵自己寫完功課，我看了一部電影。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Second, attach the new habit to something you already do every day.",
+     "zh": "第二，把新習慣綁在你每天本來就會做的事情上。",
+     "breakdown": [
+      [
+       "attach A to B",
+       "把 A 連結到 B 上"
+      ],
+      [
+       "the new habit",
+       "新的習慣"
+      ],
+      [
+       "something you already do",
+       "你已經在做的事（省略 that 的關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "Having tried five genres, Tess finally discovered that she loves detective stories.",
+     "zh": "試過五種類型之後，Tess 終於發現自己超愛偵探故事。",
+     "breakdown": [
+      [
+       "Having tried…",
+       "在試過…之後（完成式分詞構句）"
+      ],
+      [
+       "finally discovered that…",
+       "終於發現…"
+      ],
+      [
+       "detective stories",
+       "偵探故事"
+      ]
+     ]
+    },
+    {
+     "en": "The secret, she says, is not reading a lot on some days but reading a little every single day.",
+     "zh": "她說，祕訣不是某幾天讀很多，而是每一天都讀一點點。",
+     "breakdown": [
+      [
+       "not A but B",
+       "不是 A 而是 B"
+      ],
+      [
+       "on some days",
+       "某些日子"
+      ],
+      [
+       "every single day",
+       "每一天（強調）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Last year, Tess made a promise to herself: she would read one novel a month. By March, she had finished exactly zero. The problem wasn't that she disliked reading. Whenever she picked up a book, she felt she needed a free afternoon, which, as any high school student knows, almost never happens. Sound familiar? If so, here are a few tricks that helped Tess, and they might help you too.",
+     "zh": "去年，Tess 給自己一個承諾：每個月讀完一本小說。到了三月，她讀完的數量剛好是零。問題不在於她討厭閱讀，而是每次拿起書，她都覺得自己需要一整個空閒的下午——任何高中生都知道，這種下午幾乎不存在。聽起來很熟悉嗎？如果是的話，下面有幾個幫了 Tess 的小技巧，說不定也幫得到你。"
+    },
+    {
+     "en": "First, start with a goal that is realistic. Instead of \"a novel a month,\" Tess decided to read just ten pages a day. Ten pages take about fifteen minutes, so even on busy days, she had no excuse. Second, attach the new habit to something you already do every day. Tess reads right after dinner, before she touches her phone. Because the two activities are linked, she rarely forgets.",
+     "zh": "第一，從一個實際做得到的目標開始。Tess 不再訂「一個月一本小說」，而是決定一天只讀十頁。十頁大約只要十五分鐘，所以就算再忙，她也沒有藉口。第二，把新習慣綁在你每天本來就會做的事情上。Tess 都是吃完晚餐、還沒碰手機之前就開始讀。因為這兩件事連在一起，她很少忘記。"
+    },
+    {
+     "en": "Third, choose books you actually want to read. Reading is supposed to be enjoyable, not a punishment. If a book bores you after fifty pages, it's okay to put it down and try a different genre, such as mystery, science fiction, or even comics. Having tried five genres, Tess finally discovered that she loves detective stories.",
+     "zh": "第三，選你真正想讀的書。閱讀應該是享受，不是懲罰。如果一本書讀了五十頁還是讓你覺得無聊，放下它、換個類型試試看完全沒關係，像是推理、科幻，甚至漫畫都可以。試過五種類型之後，Tess 終於發現自己超愛偵探故事。"
+    },
+    {
+     "en": "Finally, track your progress. Tess keeps a simple chart on her desk, adding a check mark each day she reads. Seeing a long line of checks is a small reward in itself, and she doesn't want to break the chain. Six months later, she has finished eight books, far more than her old plan ever produced. The secret, she says, is not reading a lot on some days but reading a little every single day.",
+     "zh": "最後，記錄你的進度。Tess 在書桌上放了一張簡單的表，每讀一天就打一個勾。看到一長排的勾勾本身就是個小獎勵，而且她也不想讓這條紀錄中斷。六個月後，她已經讀完八本書，比她原本的計畫成果多太多了。她說，祕訣不是某幾天讀很多，而是每一天都讀一點點。"
+    }
+   ],
+   "gloss": {
+    "activities": "活動",
+    "actually": "其實；真的",
+    "adding": "加上；打上（勾）",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "almost": "幾乎",
+    "already": "已經",
+    "any": "任何",
+    "attach": "把…連結在；把…附在",
+    "because": "因為",
+    "before": "在…之前",
+    "book": "書",
+    "books": "書",
+    "bores": "使…覺得無聊",
+    "break": "休息（lunch break 午休）",
+    "busy": "忙碌的",
+    "chain": "一連串；鏈子（break the chain 中斷連續紀錄）",
+    "chart": "圖表",
+    "check": "勾（check mark 打勾記號）",
+    "checks": "勾勾（✓）",
+    "choose": "選擇",
+    "comics": "漫畫（複數）",
+    "day": "天",
+    "days": "天（複數）",
+    "decided": "決定",
+    "desk": "書桌",
+    "detective": "偵探",
+    "different": "不一樣的",
+    "dinner": "晚餐",
+    "discovered": "發現",
+    "disliked": "不喜歡（過去式）",
+    "down": "向下",
+    "each": "每一個",
+    "eight": "八",
+    "enjoyable": "令人享受的；有趣的",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "excuse": "藉口",
+    "familiar": "熟悉的",
+    "far": "遠遠地（far more 多得多）",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "fiction": "小說；虛構作品（science fiction 科幻）",
+    "fifteen": "十五",
+    "fifty": "五十",
+    "finally": "最後",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "forgets": "忘記",
+    "free": "空閒的",
+    "genre": "類型",
+    "genres": "類型（複數）",
+    "goal": "目標",
+    "habit": "習慣",
+    "happens": "發生",
+    "has": "有",
+    "help": "幫忙",
+    "helped": "幫忙",
+    "here": "這裡",
+    "herself": "她自己",
+    "high": "高的（high school 高中）",
+    "if": "如果（if so 如果是這樣的話）",
+    "instead": "反而；代替",
+    "itself": "本身",
+    "keeps": "放著；保持",
+    "knows": "知道",
+    "last": "最後的",
+    "later": "之後",
+    "line": "一排；一條線",
+    "linked": "連結",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "loves": "很愛",
+    "made": "做（過去式）",
+    "march": "三月",
+    "mark": "記號（check mark 勾）",
+    "minutes": "分鐘",
+    "month": "月",
+    "months": "月（複數）",
+    "more": "更多",
+    "mystery": "推理；懸疑",
+    "needed": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "novel": "小說",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "pages": "頁（複數）",
+    "phone": "手機",
+    "picked": "拿起（pick up）",
+    "plan": "計畫",
+    "problem": "問題",
+    "produced": "產生；帶來（成果）",
+    "progress": "進步",
+    "promise": "答應",
+    "punishment": "懲罰",
+    "put": "放",
+    "rarely": "很少",
+    "read": "讀",
+    "reading": "閱讀",
+    "reads": "讀",
+    "realistic": "務實的",
+    "reward": "獎勵；報酬",
+    "right": "右邊；對的",
+    "says": "說",
+    "school": "學校",
+    "science": "科學（science fiction 科幻）",
+    "second": "第二；一秒",
+    "secret": "祕密",
+    "seeing": "看見",
+    "simple": "簡單的",
+    "single": "單一的；not a single 一個也沒有",
+    "six": "六",
+    "small": "小的",
+    "some": "一些",
+    "something": "某個東西",
+    "sound": "聽起來（Sound familiar? 聽起來很熟悉嗎？）",
+    "start": "開始",
+    "stories": "故事",
+    "student": "學生",
+    "such": "像是（such as）",
+    "supposed": "應該（be supposed to）",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "ten": "十",
+    "third": "第三",
+    "touches": "碰；摸",
+    "track": "記錄；追蹤",
+    "tricks": "訣竅；小技巧",
+    "tried": "試過",
+    "try": "試",
+    "two": "二",
+    "want": "想要",
+    "whenever": "每當",
+    "year": "年",
+    "zero": "零"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "Simple ways to build a daily reading habit",
+      "Why detective stories are the best genre",
+      "How to finish a novel in one week",
+      "Why high school students have no free time"
+     ],
+     "answer": 0,
+     "explain": "整篇用 Tess 的例子介紹四個養成每天閱讀習慣的方法。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many pages did Tess decide to read each day?",
+     "options": [
+      "Ten",
+      "Fifteen",
+      "Fifty",
+      "Eight"
+     ],
+     "answer": 0,
+     "explain": "第二段：Tess decided to read just ten pages a day。15 是分鐘數，8 是半年讀完的書。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When does Tess usually read?",
+     "options": [
+      "Right after dinner, before she touches her phone",
+      "Early in the morning, before school",
+      "During lunch break at school",
+      "Late at night, after using her phone"
+     ],
+     "answer": 0,
+     "explain": "第二段：Tess reads right after dinner, before she touches her phone."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Tess's first plan most likely fail?",
+     "options": [
+      "She thought she needed long free afternoons, which she rarely had.",
+      "She did not like reading at all.",
+      "She could not find any books at home.",
+      "Her parents did not let her read novels."
+     ],
+     "answer": 0,
+     "explain": "第一段說她每次都覺得需要一整個空閒下午，而高中生幾乎沒有，所以計畫失敗。文中也明說問題不是她討厭閱讀。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 4, \"she doesn't want to break the chain\" most likely means she doesn't want to ___.",
+     "options": [
+      "stop her line of reading days",
+      "damage a metal chain",
+      "leave her reading club",
+      "change the chart on her desk"
+     ],
+     "answer": 0,
+     "explain": "前一句說她看著一長排的勾勾很開心，所以 break the chain 指「讓連續的紀錄中斷」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"genre\" mean?",
+     "options": [
+      "（作品的）類型",
+      "進度",
+      "獎勵",
+      "習慣"
+     ],
+     "answer": 0,
+     "explain": "genre = 類型，例如推理、科幻、漫畫。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Tess keeps a simple chart on her desk to ___ her progress.",
+     "options": [
+      "track",
+      "attach",
+      "bore",
+      "borrow"
+     ],
+     "answer": 0,
+     "explain": "用表格「記錄」進度，track your progress = 追蹤、記錄進度。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "habit",
+      "rabbit",
+      "habitat",
+      "hobby"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 habit（習慣）。rabbit 是兔子，habitat 是棲息地，hobby 是嗜好。",
+     "speak": "habit"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Tomato Timer",
+   "zhTitle": "番茄鐘讀書法",
+   "topic": "讀書",
+   "words": [
+    {
+     "en": "technique",
+     "pos": "n.",
+     "ipa": "/tekˈniːk/",
+     "zh": "技巧；方法",
+     "exEn": "My piano teacher showed me a new technique for fast songs.",
+     "exZh": "我的鋼琴老師教我彈快歌的新技巧。"
+    },
+    {
+     "en": "task",
+     "pos": "n.",
+     "ipa": "/tæsk/",
+     "zh": "工作；任務",
+     "exEn": "Cleaning my room is the task I hate most.",
+     "exZh": "打掃房間是我最討厭的工作。"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "不理會；忽視",
+     "exEn": "I tried to ignore the noise from the street.",
+     "exZh": "我試著不去理會街上的噪音。"
+    },
+    {
+     "en": "distraction",
+     "pos": "n.",
+     "ipa": "/dɪˈstrækʃən/",
+     "zh": "讓人分心的事物",
+     "exEn": "A messy desk can be a big distraction.",
+     "exZh": "亂糟糟的書桌可能很讓人分心。"
+    },
+    {
+     "en": "estimate",
+     "pos": "n.",
+     "ipa": "/ˈestɪmət/",
+     "zh": "估計",
+     "exEn": "My estimate was wrong; the trip took two hours, not one.",
+     "exZh": "我估錯了，這趟路花了兩小時，不是一小時。"
+    },
+    {
+     "en": "accurate",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/",
+     "zh": "準確的",
+     "exEn": "Is this clock accurate, or is it five minutes fast?",
+     "exZh": "這個時鐘準嗎？還是快了五分鐘？"
+    },
+    {
+     "en": "stressful",
+     "pos": "adj.",
+     "ipa": "/ˈstresfəl/",
+     "zh": "有壓力的",
+     "exEn": "Moving to a new school can be stressful.",
+     "exZh": "轉到新學校可能會很有壓力。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "His older cousin, who had just started college, finally showed him a method that changed the way he studied: the Pomodoro Technique.",
+     "zh": "他剛上大學的表哥終於教了他一個改變他讀書方式的方法：番茄鐘工作法。",
+     "breakdown": [
+      [
+       "His older cousin, who…",
+       "他的表哥，（他）…（非限定關係子句補充說明）"
+      ],
+      [
+       "a method that changed…",
+       "一個改變了…的方法（that 關係子句）"
+      ],
+      [
+       "the way he studied",
+       "他讀書的方式"
+      ]
+     ]
+    },
+    {
+     "en": "For another, knowing that a break is coming makes it easier to ignore distractions.",
+     "zh": "另一方面，知道休息時間快到了，就比較容易不去理會讓人分心的事。",
+     "breakdown": [
+      [
+       "For one thing…, for another…",
+       "一方面…，另一方面…"
+      ],
+      [
+       "knowing that…",
+       "知道…（動名詞當主詞）"
+      ],
+      [
+       "makes it easier to…",
+       "讓…變得比較容易"
+      ]
+     ]
+    },
+    {
+     "en": "Over time, his estimates have become more accurate, and planning his week has become less stressful.",
+     "zh": "時間久了，他的估計越來越準，規劃一週的行程也沒那麼有壓力了。",
+     "breakdown": [
+      [
+       "Over time",
+       "隨著時間過去"
+      ],
+      [
+       "have become more accurate",
+       "已經變得更準確（現在完成式）"
+      ],
+      [
+       "less stressful",
+       "比較沒有壓力"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Caleb, a tenth grader, used to sit at his desk for three hours every night and still feel that he had done almost nothing. He would read a page, check a message, watch a short video, and then return to the same page, wondering where the time had gone. His older cousin, who had just started college, finally showed him a method that changed the way he studied: the Pomodoro Technique.",
+     "zh": "高一的 Caleb 以前每天晚上在書桌前坐三個小時，卻還是覺得自己幾乎什麼都沒做。他會讀一頁、看一則訊息、看一支短影片，然後又回到同一頁，納悶時間都跑去哪了。他剛上大學的表哥終於教了他一個改變他讀書方式的方法：番茄鐘工作法。"
+    },
+    {
+     "en": "The idea is simple. Pomodoro means \"tomato\" in Italian, and the method was named after a kitchen timer shaped like a tomato. You set a timer for 25 minutes and work on one task only. When the timer rings, you take a five-minute break. Each round is called a pomodoro, and after four rounds, you take a longer break of 15 to 30 minutes. During a pomodoro, your phone stays in another room, silent.",
+     "zh": "概念很簡單。Pomodoro 在義大利文裡是「番茄」的意思，這個方法是以一個番茄形狀的廚房計時器命名的。你把計時器設定 25 分鐘，只做一件工作。計時器響了，就休息五分鐘。每一輪叫做一個「番茄鐘」，做完四輪之後，就休息比較久，大約 15 到 30 分鐘。番茄鐘進行時，手機要放在另一個房間，而且調成靜音。"
+    },
+    {
+     "en": "Why does it work? For one thing, 25 minutes feels short enough that starting is not scary. For another, knowing that a break is coming makes it easier to ignore distractions. Instead of checking a message right away, Caleb writes it down on a sticky note and deals with it during his next break.",
+     "zh": "為什麼這方法有用？一方面，25 分鐘感覺夠短，開始做就不那麼可怕。另一方面，知道休息時間快到了，就比較容易不去理會讓人分心的事。Caleb 不再馬上去看訊息，而是先把它寫在便利貼上，等下一次休息時再處理。"
+    },
+    {
+     "en": "The method also helps with time management. Before he begins, Caleb makes a list of tasks and guesses how many pomodoros each one needs. Math homework might take two, while reviewing vocabulary takes one. At the end of the night, he compares his guesses with what really happened. Over time, his estimates have become more accurate, and planning his week has become less stressful. \"I study fewer hours now,\" he says, \"but I actually get more done.\"",
+     "zh": "這個方法對時間管理也有幫助。開始之前，Caleb 會列出要做的工作，並猜每一項需要幾個番茄鐘。數學作業可能要兩個，複習單字只要一個。晚上結束時，他會把自己的猜測和實際狀況做比較。時間久了，他的估計越來越準，規劃一週的行程也沒那麼有壓力了。他說：「我現在讀書的時數變少了，但其實完成的事更多。」"
+    }
+   ],
+   "gloss": {
+    "accurate": "準確的",
+    "actually": "其實；真的",
+    "after": "在…之後",
+    "almost": "幾乎",
+    "another": "另一個",
+    "away": "離開；遠離",
+    "become": "變成",
+    "before": "在…之前",
+    "begins": "開始",
+    "break": "休息（lunch break 午休）",
+    "called": "叫做；名為",
+    "changed": "改變（過去式）",
+    "check": "檢查",
+    "checking": "查看",
+    "college": "大學",
+    "coming": "來；快到了",
+    "compares": "比較",
+    "cousin": "表（堂）兄弟姊妹",
+    "deals": "處理（deal with）",
+    "desk": "書桌",
+    "distractions": "讓人分心的事物",
+    "done": "完成（get more done 完成更多事）",
+    "down": "向下",
+    "during": "在…期間",
+    "each": "每一個",
+    "easier": "比較容易的",
+    "end": "結尾",
+    "enough": "足夠的",
+    "estimates": "估計值（複數）",
+    "every": "每一個",
+    "feel": "覺得",
+    "feels": "覺得",
+    "fewer": "比較少的（可數）",
+    "finally": "最後",
+    "five": "五",
+    "four": "四",
+    "get": "得到",
+    "gone": "（時間）過去了；不見了",
+    "grader": "年級生（seventh grader 七年級生）",
+    "guesses": "猜；猜測",
+    "happened": "發生",
+    "has": "有",
+    "have": "有",
+    "helps": "幫忙",
+    "homework": "功課",
+    "hours": "小時（複數）",
+    "idea": "點子",
+    "ignore": "忽視",
+    "instead": "反而；代替",
+    "italian": "義大利文",
+    "kitchen": "廚房",
+    "knowing": "知道",
+    "less": "更少的",
+    "like": "喜歡；像",
+    "list": "清單",
+    "longer": "更久的",
+    "makes": "做",
+    "management": "管理",
+    "many": "很多",
+    "math": "數學",
+    "means": "意思是",
+    "message": "訊息",
+    "method": "方法",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "more": "更多",
+    "named": "以…命名（named after）",
+    "needs": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "note": "便條（sticky note 便利貼）",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "page": "頁",
+    "phone": "手機",
+    "planning": "計畫",
+    "pomodoro": "番茄鐘（義大利文的番茄）",
+    "pomodoros": "番茄鐘（複數）",
+    "read": "讀",
+    "really": "真的",
+    "return": "回到",
+    "reviewing": "複習",
+    "right": "右邊；對的",
+    "rings": "（鐘）響",
+    "room": "房間",
+    "round": "一輪",
+    "rounds": "輪（複數）",
+    "same": "一樣的",
+    "says": "說",
+    "scary": "可怕的",
+    "set": "設定",
+    "shaped": "形狀像…的",
+    "short": "短的",
+    "showed": "教；給…看",
+    "silent": "安靜的；沉默的",
+    "simple": "簡單的",
+    "sit": "坐",
+    "started": "開始",
+    "starting": "開始",
+    "stays": "留下；待著",
+    "sticky": "黏的（sticky note 便利貼）",
+    "still": "還是；仍然",
+    "stressful": "有壓力的",
+    "studied": "學習（過去式）",
+    "study": "讀書；學習",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "takes": "拿；花（時間）",
+    "task": "任務",
+    "tasks": "任務（複數）",
+    "technique": "技巧；方法",
+    "tenth": "第十的",
+    "thing": "（for one thing 一方面）",
+    "three": "三",
+    "time": "時間；次",
+    "timer": "計時器",
+    "tomato": "番茄",
+    "two": "二",
+    "used": "使用",
+    "video": "影片",
+    "vocabulary": "單字；字彙",
+    "watch": "看",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "while": "而；當…的時候",
+    "wondering": "納悶；想知道",
+    "work": "工作；作品",
+    "writes": "寫"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Working in short, focused rounds can help you study and plan better.",
+      "Students should study at least three hours every night.",
+      "Kitchen timers are useful for cooking Italian food.",
+      "Phones are the most important tool for studying."
+     ],
+     "answer": 0,
+     "explain": "文章介紹番茄鐘：短時間專心＋休息，也能幫助時間管理。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long is one pomodoro?",
+     "options": [
+      "25 minutes",
+      "5 minutes",
+      "15 minutes",
+      "30 minutes"
+     ],
+     "answer": 0,
+     "explain": "第二段：You set a timer for 25 minutes。5 分鐘是短休息，15–30 分鐘是長休息。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Caleb do when he wants to check a message during a pomodoro?",
+     "options": [
+      "He writes it on a sticky note and deals with it during his break.",
+      "He checks it quickly and goes back to work.",
+      "He turns off the timer and starts again.",
+      "He asks his cousin to answer it for him."
+     ],
+     "answer": 0,
+     "explain": "第三段：Caleb writes it down on a sticky note and deals with it during his next break."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Caleb compare his guesses with what really happened?",
+     "options": [
+      "To learn how long his tasks actually take",
+      "To prove that his cousin was wrong",
+      "To finish his homework more slowly",
+      "To win a game against his classmates"
+     ],
+     "answer": 0,
+     "explain": "比較猜測和實際狀況，是為了讓自己越估越準，更會規劃時間。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"wondering where the time had gone\" suggests that Caleb ___.",
+     "options": [
+      "didn't know how he had used his time",
+      "had lost his watch",
+      "was waiting for a friend",
+      "wanted to go somewhere else"
+     ],
+     "answer": 0,
+     "explain": "他東看西看，回到同一頁時納悶「時間跑去哪了」，表示他不清楚時間怎麼溜走的。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"accurate\" mean?",
+     "options": [
+      "準確的",
+      "有壓力的",
+      "可怕的",
+      "安靜的"
+     ],
+     "answer": 0,
+     "explain": "accurate = 準確的，例如估計越來越準。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "During a pomodoro, you work on one ___ only, such as math homework.",
+     "options": [
+      "task",
+      "timer",
+      "tomato",
+      "estimate"
+     ],
+     "answer": 0,
+     "explain": "番茄鐘期間只做一件「工作」，task。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "ignore",
+      "ignite",
+      "inform",
+      "injure"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 ignore（不理會）。ignite 是點燃，inform 是通知，injure 是使受傷。",
+     "speak": "ignore"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Notes That Actually Help",
+   "zhTitle": "真的有用的筆記",
+   "topic": "讀書",
+   "words": [
+    {
+     "en": "method",
+     "pos": "n.",
+     "ipa": "/ˈmeθəd/",
+     "zh": "方法",
+     "exEn": "This is the easiest method to cook rice.",
+     "exZh": "這是煮飯最簡單的方法。"
+    },
+    {
+     "en": "introduce",
+     "pos": "v.",
+     "ipa": "/ˌɪntrəˈduːs/",
+     "zh": "介紹；引見",
+     "exEn": "My sister introduced me to a great podcast about space.",
+     "exZh": "我姊姊介紹我一個很棒的太空主題 podcast。"
+    },
+    {
+     "en": "column",
+     "pos": "n.",
+     "ipa": "/ˈkɑːləm/",
+     "zh": "（表格、頁面的）欄",
+     "exEn": "Write your name in the first column.",
+     "exZh": "把你的名字寫在第一欄。"
+    },
+    {
+     "en": "phrase",
+     "pos": "n.",
+     "ipa": "/freɪz/",
+     "zh": "片語；詞組",
+     "exEn": "\"Thank you so much\" is a useful phrase.",
+     "exZh": "「非常謝謝你」是很實用的說法。"
+    },
+    {
+     "en": "summarize",
+     "pos": "v.",
+     "ipa": "/ˈsʌməraɪz/",
+     "zh": "總結；摘要",
+     "exEn": "Can you summarize the movie in one sentence?",
+     "exZh": "你可以用一句話總結這部電影嗎？"
+    },
+    {
+     "en": "review",
+     "pos": "v.",
+     "ipa": "/rɪˈvjuː/",
+     "zh": "複習",
+     "exEn": "I review my notes for ten minutes before bed.",
+     "exZh": "我睡前會花十分鐘複習筆記。"
+    },
+    {
+     "en": "effective",
+     "pos": "adj.",
+     "ipa": "/ɪˈfektɪv/",
+     "zh": "有效的",
+     "exEn": "Walking is an effective way to clear your mind.",
+     "exZh": "散步是讓頭腦清醒的有效方法。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "What she needed was not more notes, but better ones.",
+     "zh": "她需要的不是更多筆記，而是更好的筆記。",
+     "breakdown": [
+      [
+       "What she needed",
+       "她所需要的（what 名詞子句當主詞）"
+      ],
+      [
+       "not A, but B",
+       "不是 A，而是 B"
+      ],
+      [
+       "better ones",
+       "更好的（ones 代替 notes）"
+      ]
+     ]
+    },
+    {
+     "en": "To use it, draw a line down your page, leaving a narrow column on the left and a wide one on the right.",
+     "zh": "使用方式是：在紙上畫一條直線，左邊留一欄窄的，右邊留一欄寬的。",
+     "breakdown": [
+      [
+       "To use it",
+       "要使用它（不定詞表目的）"
+      ],
+      [
+       "draw a line down your page",
+       "在頁面上往下畫一條線"
+      ],
+      [
+       "leaving…",
+       "留下…（分詞構句，表結果）"
+      ]
+     ]
+    },
+    {
+     "en": "This kind of self-testing, as Iris discovered, is far more effective than reading the same pages again and again.",
+     "zh": "Iris 發現，這種自我測驗比把同樣幾頁讀了又讀有效得多。",
+     "breakdown": [
+      [
+       "self-testing",
+       "自我測驗"
+      ],
+      [
+       "as Iris discovered",
+       "正如 Iris 發現的（插入語）"
+      ],
+      [
+       "far more effective than…",
+       "比…有效得多"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Iris used to copy everything her history teacher said, filling page after page with tiny handwriting. Yet when exams came, her notes were almost useless. They were so long and messy that reviewing them felt like reading the textbook all over again. What she needed was not more notes, but better ones.",
+     "zh": "Iris 以前會把歷史老師說的每一句話都抄下來，用很小的字寫滿一頁又一頁。可是考試一到，她的筆記幾乎派不上用場。筆記又長又亂，複習起來就像把課本重新讀一遍。她需要的不是更多筆記，而是更好的筆記。"
+    },
+    {
+     "en": "That was when a senior on her volleyball team introduced her to Cornell notes, a method first developed at a university in the United States. To use it, draw a line down your page, leaving a narrow column on the left and a wide one on the right. Save a few lines at the bottom as well. During class, write the main points in the right column, using short phrases rather than full sentences.",
+     "zh": "就在那時，排球隊的一位學姊向她介紹了康乃爾筆記法，這是最早在美國一所大學發展出來的方法。使用方式是：在紙上畫一條直線，左邊留一欄窄的，右邊留一欄寬的，底下也留幾行空白。上課時，把重點寫在右邊那欄，用簡短的詞組，而不是完整的句子。"
+    },
+    {
+     "en": "The real magic happens after class. Within a day, go back and write questions or key words in the left column. For example, next to notes about a war, you might write, \"Why did it start?\" Then, at the bottom of the page, summarize the whole lesson in two or three sentences. Doing this forces you to think about what you heard instead of simply copying it.",
+     "zh": "真正的魔法發生在下課之後。一天之內，回頭在左邊那欄寫下問題或關鍵字。例如，在一段關於某場戰爭的筆記旁邊，你可以寫「它為什麼開始？」接著，在頁面底部用兩三句話總結整堂課。這樣做會逼你去思考聽到的內容，而不是只是照抄。"
+    },
+    {
+     "en": "When it is time to review, cover the right column with a piece of paper. Look only at the questions on the left and try to answer them out loud. If you get stuck, take a quick look at your notes. This kind of self-testing, as Iris discovered, is far more effective than reading the same pages again and again. Her history scores rose, but more importantly, studying for tests stopped feeling like a mountain she had to climb.",
+     "zh": "要複習的時候，用一張紙把右邊那欄蓋住，只看左邊的問題，試著大聲回答出來。卡住了，再快速瞄一下筆記。Iris 發現，這種自我測驗比把同樣幾頁讀了又讀有效得多。她的歷史成績進步了，但更重要的是，準備考試不再像是一座非爬不可的大山。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "answer": "答案；回答",
+    "back": "回（go back 回去）",
+    "better": "更好的；比較",
+    "bottom": "底部",
+    "came": "來（過去式）",
+    "class": "班級",
+    "climb": "爬",
+    "column": "欄",
+    "copy": "抄寫",
+    "copying": "抄襲；模仿",
+    "cornell": "康乃爾（Cornell notes 康乃爾筆記法）",
+    "cover": "蓋住",
+    "day": "天",
+    "developed": "發展出來（過去分詞）",
+    "discovered": "發現",
+    "doing": "做",
+    "down": "向下",
+    "draw": "畫",
+    "during": "在…期間",
+    "effective": "有效的",
+    "everything": "每件事",
+    "example": "例子",
+    "exams": "考試（複數）",
+    "far": "遠遠地（far more 多得多）",
+    "feeling": "感覺",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "filling": "填滿",
+    "first": "第一",
+    "forces": "迫使；逼",
+    "full": "完整的",
+    "get": "得到",
+    "go": "回去（go back）",
+    "handwriting": "字跡；手寫的字",
+    "happens": "發生",
+    "heard": "聽說（hear 的過去式）",
+    "history": "歷史",
+    "if": "如果（what if 萬一）",
+    "importantly": "重要地",
+    "instead": "反而；代替",
+    "introduced": "介紹（過去式）",
+    "key": "關鍵的",
+    "kind": "種類",
+    "leaving": "留下",
+    "left": "剩下；左邊；離開",
+    "lesson": "教訓；課",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "lines": "行（紙上的線）",
+    "long": "長的；很久",
+    "look": "看起來",
+    "loud": "大聲的（out loud 出聲地）",
+    "magic": "魔法；神奇之處",
+    "main": "主要的",
+    "messy": "亂七八糟的",
+    "method": "方法",
+    "more": "更多",
+    "mountain": "山",
+    "narrow": "窄的",
+    "needed": "需要",
+    "next": "旁邊；下一個",
+    "notes": "筆記",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "only": "只有",
+    "page": "頁",
+    "pages": "頁（複數）",
+    "paper": "紙；考卷",
+    "phrases": "詞組；片語",
+    "piece": "一塊",
+    "points": "重點",
+    "questions": "問題（複數）",
+    "quick": "快速的",
+    "rather": "（rather than 而不是）；反而",
+    "reading": "閱讀",
+    "real": "真的",
+    "review": "複習",
+    "reviewing": "複習",
+    "right": "右邊；對的",
+    "rose": "上升（rise 的過去式）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "save": "留下；保留",
+    "scores": "成績；分數",
+    "self": "自己",
+    "senior": "學長；學姊",
+    "sentences": "句子（複數）",
+    "short": "短的",
+    "simply": "只是",
+    "start": "開始",
+    "states": "（United States 美國）",
+    "stopped": "停止了",
+    "stuck": "卡住的",
+    "studying": "研究；讀書",
+    "summarize": "總結；摘要",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "teacher": "老師",
+    "team": "隊伍",
+    "testing": "測驗（self-testing 自我測驗）",
+    "tests": "考試",
+    "textbook": "課本",
+    "think": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "try": "試",
+    "two": "二",
+    "united": "聯合的（United States 美國）",
+    "university": "大學",
+    "use": "使用",
+    "used": "使用",
+    "useless": "沒用的",
+    "using": "使用",
+    "volleyball": "排球",
+    "war": "戰爭",
+    "well": "好地；嗯",
+    "whole": "整個",
+    "wide": "寬的",
+    "within": "在…之內",
+    "words": "話；字",
+    "write": "寫",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How Cornell notes can make note-taking and reviewing more useful",
+      "Why history is the hardest school subject",
+      "How to join a school volleyball team",
+      "Why students should copy everything a teacher says"
+     ],
+     "answer": 0,
+     "explain": "文章介紹康乃爾筆記的做法和用它來複習的好處。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What goes in the wide right column during class?",
+     "options": [
+      "The main points, written as short phrases",
+      "Questions and key words",
+      "A summary of the whole lesson",
+      "Drawings of the teacher"
+     ],
+     "answer": 0,
+     "explain": "第二段：上課時把重點用簡短詞組寫在右邊。問題和關鍵字是下課後寫在左邊。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What should you write at the bottom of the page?",
+     "options": [
+      "A summary of the lesson in two or three sentences",
+      "The date and the teacher's name",
+      "Your test scores",
+      "A list of new vocabulary"
+     ],
+     "answer": 0,
+     "explain": "第三段：at the bottom of the page, summarize the whole lesson in two or three sentences."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why were Iris's old notes almost useless?",
+     "options": [
+      "She wrote down everything without thinking about it.",
+      "She never went to history class.",
+      "Her teacher spoke too quietly.",
+      "She lost her notebook before the exam."
+     ],
+     "answer": 0,
+     "explain": "她以前把老師的話全部照抄，筆記又長又亂，複習時沒有幫助。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"If you get stuck, take a quick look at your notes.\" Here, \"get stuck\" most likely means ___.",
+     "options": [
+      "can't think of the answer",
+      "are glued to a chair",
+      "feel very sleepy",
+      "finish too quickly"
+     ],
+     "answer": 0,
+     "explain": "在自己回答問題時「卡住了、想不出答案」，才去看筆記。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"summarize\" mean?",
+     "options": [
+      "總結；摘要",
+      "介紹",
+      "複習",
+      "抄寫"
+     ],
+     "answer": 0,
+     "explain": "summarize = 用簡短幾句話說出重點。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "During review, ___ the right column with a piece of paper and answer the questions on the left.",
+     "options": [
+      "cover",
+      "copy",
+      "draw",
+      "fill"
+     ],
+     "answer": 0,
+     "explain": "複習時用紙「蓋住」右欄，cover。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "column",
+      "colony",
+      "collar",
+      "colorful"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 column（欄）。colony 是殖民地，collar 是衣領，colorful 是多彩的。",
+     "speak": "column"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Where Did My Money Go?",
+   "zhTitle": "我的錢跑去哪了？",
+   "topic": "理財",
+   "words": [
+    {
+     "en": "occasional",
+     "pos": "adj.",
+     "ipa": "/əˈkeɪʒənəl/",
+     "zh": "偶爾的",
+     "exEn": "We take an occasional trip to the beach in summer.",
+     "exZh": "夏天我們偶爾會去海邊。"
+    },
+    {
+     "en": "amount",
+     "pos": "n.",
+     "ipa": "/əˈmaʊnt/",
+     "zh": "金額；數量",
+     "exEn": "Write the amount on the receipt.",
+     "exZh": "把金額寫在收據上。"
+    },
+    {
+     "en": "expense",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/",
+     "zh": "開銷；費用",
+     "exEn": "Lunch is my biggest daily expense.",
+     "exZh": "午餐是我每天最大的開銷。"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "Our class has a small budget for the party.",
+     "exZh": "我們班辦派對的預算很少。"
+    },
+    {
+     "en": "category",
+     "pos": "n.",
+     "ipa": "/ˈkætəɡɔːri/",
+     "zh": "類別",
+     "exEn": "Put the books into two categories: fiction and science.",
+     "exZh": "把書分成兩類：小說和科學。"
+    },
+    {
+     "en": "savings",
+     "pos": "n.",
+     "ipa": "/ˈseɪvɪŋz/",
+     "zh": "存款；儲蓄",
+     "exEn": "He used his savings to buy a new bike.",
+     "exZh": "他用存款買了一台新腳踏車。"
+    },
+    {
+     "en": "adjust",
+     "pos": "v.",
+     "ipa": "/əˈdʒʌst/",
+     "zh": "調整",
+     "exEn": "You can adjust the chair to make it higher.",
+     "exZh": "你可以把椅子調高一點。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Drinks and snacks, which she had thought were tiny expenses, added up to almost half of her monthly pocket money.",
+     "zh": "她原本以為是小開銷的飲料和零食，加起來竟然占了她每個月零用錢的將近一半。",
+     "breakdown": [
+      [
+       "Drinks and snacks, which…",
+       "飲料和零食，（它們）…（非限定關係子句）"
+      ],
+      [
+       "she had thought were tiny expenses",
+       "她原本以為是小開銷（過去完成式）"
+      ],
+      [
+       "added up to…",
+       "加起來總共…"
+      ]
+     ]
+    },
+    {
+     "en": "Rather than giving up, though, she adjusted her budget, moving a little money from wants to needs.",
+     "zh": "不過她沒有放棄，而是調整預算，從「想要」挪一點錢到「需要」。",
+     "breakdown": [
+      [
+       "Rather than giving up",
+       "與其放棄；沒有放棄而是…"
+      ],
+      [
+       "adjusted her budget",
+       "調整了她的預算"
+      ],
+      [
+       "moving…",
+       "把…挪到…（分詞構句，補充說明做法）"
+      ]
+     ]
+    },
+    {
+     "en": "\"It's about deciding what really matters to you.\"",
+     "zh": "「而是決定什麼對你真正重要。」",
+     "breakdown": [
+      [
+       "It's about…",
+       "重點在於…"
+      ],
+      [
+       "deciding what…",
+       "決定什麼…（what 名詞子句）"
+      ],
+      [
+       "matters to you",
+       "對你來說重要"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every month, Nadia's parents gave her NT$2,000 in pocket money, and every month, it disappeared by the third week. She never bought anything expensive, just bubble tea, snacks, a few stickers, and an occasional item in a phone game. Yet somehow, she was always borrowing money from her older brother before the month ended. Annoyed but curious, she decided to find out where all of her money was really going.",
+     "zh": "每個月，Nadia 的爸媽給她兩千元零用錢，而每個月到了第三週，錢就不見了。她從來沒買過什麼貴的東西，只有珍奶、零食、幾張貼紙，偶爾買個手機遊戲裡的道具。可是不知道為什麼，她每個月還沒結束就得跟哥哥借錢。她又煩又好奇，決定查清楚自己的錢到底花去哪裡。"
+    },
+    {
+     "en": "Her first step was to track every dollar for two weeks. Each time she spent money, she wrote down the amount and what it was for in a notes app on her phone. The results surprised her. Drinks and snacks, which she had thought were tiny expenses, added up to almost half of her monthly pocket money.",
+     "zh": "她的第一步是把每一塊錢都記錄兩個星期。每次花錢，她就在手機的記事 app 裡寫下金額和用途。結果讓她嚇一跳：她原本以為是小開銷的飲料和零食，加起來竟然占了她每個月零用錢的將近一半。"
+    },
+    {
+     "en": "Next, she made a simple budget using three categories: needs, wants, and savings. Needs were things she had to pay for, such as bus fares and school supplies. Wants were fun extras, like bubble tea or movie tickets. Savings were for bigger goals, like the new headphones she had been dreaming about. She decided to put 20 percent into savings the moment she received her money, before she had a chance to spend it on something else.",
+     "zh": "接著，她用三個類別做了一份簡單的預算：需要、想要和儲蓄。「需要」是非付不可的東西，例如公車票和文具。「想要」是好玩的額外花費，像珍奶或電影票。「儲蓄」則是為了比較大的目標，例如她夢想已久的新耳機。她決定一拿到錢就先把兩成存起來，趁自己還沒機會把它花在別的東西上之前。"
+    },
+    {
+     "en": "Of course, the plan was not perfect at first. In the first month, she spent too much on snacks during exam week. Rather than giving up, though, she adjusted her budget, moving a little money from wants to needs. Three months later, Nadia had saved enough for the headphones without borrowing a single dollar. \"A budget isn't about saying no to everything,\" she explains. \"It's about deciding what really matters to you.\"",
+     "zh": "當然，一開始計畫並不完美。第一個月，她在考試週花了太多錢買零食。不過她沒有放棄，而是調整預算，從「想要」挪一點錢到「需要」。三個月後，Nadia 存夠了買耳機的錢，而且一塊錢都沒借。她解釋：「預算不是什麼都說不，而是決定什麼對你真正重要。」"
+    }
+   ],
+   "gloss": {
+    "added": "（add up to 加起來共計）",
+    "adjusted": "調整（過去式）",
+    "all": "全部",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "amount": "金額",
+    "annoyed": "煩躁的；不高興的",
+    "anything": "任何事物",
+    "app": "應用程式；App",
+    "before": "在…之前",
+    "bigger": "更大的",
+    "borrowing": "借（錢）",
+    "bought": "買（buy 的過去式）",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "budget": "預算",
+    "bus": "公車",
+    "categories": "類別（複數）",
+    "chance": "機會",
+    "course": "（of course 當然）",
+    "curious": "好奇的",
+    "decided": "決定",
+    "deciding": "決定",
+    "disappeared": "消失（過去式）",
+    "dollar": "元；一塊錢",
+    "down": "向下",
+    "dreaming": "夢想；嚮往",
+    "drinks": "飲料",
+    "during": "在…期間",
+    "each": "每一個",
+    "else": "其他",
+    "ended": "結束",
+    "enough": "足夠的",
+    "every": "每一個",
+    "everything": "每件事",
+    "exam": "考試",
+    "expenses": "費用（複數）",
+    "expensive": "昂貴的",
+    "explains": "解釋",
+    "extras": "額外的東西",
+    "fares": "車資；票價",
+    "few": "一些；少數",
+    "find": "找到",
+    "first": "第一",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "遊戲",
+    "gave": "給（過去式）",
+    "giving": "（giving up 放棄）",
+    "goals": "目標（複數）",
+    "going": "去；進行",
+    "half": "一半",
+    "headphones": "耳機",
+    "item": "（遊戲裡的）道具；品項",
+    "later": "之後",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "made": "做（過去式）",
+    "matters": "重要",
+    "moment": "（the moment… 一…就…）",
+    "money": "錢",
+    "month": "月",
+    "monthly": "每個月的",
+    "months": "月（複數）",
+    "movie": "電影",
+    "moving": "移動；挪",
+    "much": "很多",
+    "needs": "需要的東西",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "notes": "記事（notes app 記事 App）",
+    "nt": "新臺幣（NT$）",
+    "occasional": "偶爾的",
+    "older": "更年長的",
+    "parents": "父母",
+    "pay": "付錢",
+    "percent": "百分之…",
+    "perfect": "完美的",
+    "phone": "手機",
+    "plan": "計畫",
+    "pocket": "口袋",
+    "put": "放",
+    "rather": "（rather than 而不是）；反而",
+    "really": "真的",
+    "received": "收到",
+    "results": "結果（複數）",
+    "saved": "存（錢）（過去式）",
+    "savings": "儲蓄；存款",
+    "saying": "說",
+    "school": "學校",
+    "simple": "簡單的",
+    "single": "單一的；not a single 一個也沒有",
+    "snacks": "零食",
+    "somehow": "不知為何",
+    "something": "某個東西",
+    "spend": "花（錢）",
+    "spent": "花（錢）（spend 的過去式）",
+    "step": "一步；舞步",
+    "stickers": "貼紙",
+    "such": "像是（such as）",
+    "supplies": "用品（school supplies 文具）",
+    "surprised": "驚訝的",
+    "tea": "茶",
+    "things": "事情",
+    "third": "第三",
+    "though": "不過；可是",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "tickets": "票",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "track": "記錄；追蹤",
+    "two": "二",
+    "using": "使用",
+    "wants": "想要的東西",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "without": "沒有；不帶",
+    "wrote": "寫（write 的過去式）",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Tracking spending and making a simple budget helped Nadia control her money.",
+      "Bubble tea is too expensive for high school students.",
+      "Parents should give their children more pocket money.",
+      "Borrowing money from family members is a good idea."
+     ],
+     "answer": 0,
+     "explain": "Nadia 先記帳、再做預算、再調整，最後不用借錢就存到錢。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Nadia discover after tracking her spending for two weeks?",
+     "options": [
+      "Drinks and snacks took almost half of her monthly pocket money.",
+      "She spent most of her money on bus fares.",
+      "Her brother had taken some of her money.",
+      "She was saving more than she thought."
+     ],
+     "answer": 0,
+     "explain": "第二段：Drinks and snacks… added up to almost half of her monthly pocket money."
+    },
+    {
+     "type": "reading",
+     "prompt": "When did Nadia put money into savings?",
+     "options": [
+      "As soon as she received her pocket money",
+      "At the end of each month",
+      "Only during exam week",
+      "Whenever she had money left over"
+     ],
+     "answer": 0,
+     "explain": "第三段：the moment she received her money（一拿到錢就先存）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Nadia save money before spending it?",
+     "options": [
+      "So she would not spend it on other things first",
+      "Because her parents asked her to",
+      "Because the bank paid her to do it",
+      "So she could lend it to her brother"
+     ],
+     "answer": 0,
+     "explain": "文中說 before she had a chance to spend it on something else，先存才不會先花掉。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"Annoyed but curious\" suggests that Nadia felt ___.",
+     "options": [
+      "a little upset but wanted to know the answer",
+      "happy and excited",
+      "tired and sleepy",
+      "afraid of her parents"
+     ],
+     "answer": 0,
+     "explain": "annoyed 是有點煩，curious 是好奇想知道，所以她又煩又想查清楚。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"adjust\" mean?",
+     "options": [
+      "調整",
+      "借錢",
+      "存錢",
+      "消失"
+     ],
+     "answer": 0,
+     "explain": "adjust = 調整，例如把錢從「想要」挪到「需要」。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Needs, wants, and savings were the three ___ in Nadia's budget.",
+     "options": [
+      "categories",
+      "amounts",
+      "stickers",
+      "tickets"
+     ],
+     "answer": 0,
+     "explain": "需要、想要、儲蓄是預算裡的三個「類別」，categories。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "budget",
+      "bucket",
+      "badge",
+      "buggy"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 budget（預算）。bucket 是水桶，badge 是徽章，buggy 是有很多錯誤的。",
+     "speak": "budget"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Dear Ms. Lin: Writing to a Teacher",
+   "zhTitle": "寫一封有禮貌的 email 給老師",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "polite",
+     "pos": "adj.",
+     "ipa": "/pəˈlaɪt/",
+     "zh": "有禮貌的",
+     "exEn": "It's polite to say thank you when someone helps you.",
+     "exZh": "別人幫你時說謝謝是有禮貌的。"
+    },
+    {
+     "en": "structure",
+     "pos": "n.",
+     "ipa": "/ˈstrʌktʃɚ/",
+     "zh": "結構",
+     "exEn": "A good story has a clear structure: a beginning, a middle, and an end.",
+     "exZh": "好故事有清楚的結構：開頭、中間和結尾。"
+    },
+    {
+     "en": "greeting",
+     "pos": "n.",
+     "ipa": "/ˈɡriːtɪŋ/",
+     "zh": "問候；問候語",
+     "exEn": "\"Good morning\" is a common greeting.",
+     "exZh": "「早安」是常見的問候語。"
+    },
+    {
+     "en": "purpose",
+     "pos": "n.",
+     "ipa": "/ˈpɝːpəs/",
+     "zh": "目的",
+     "exEn": "What is the purpose of this meeting?",
+     "exZh": "這次會議的目的是什麼？"
+    },
+    {
+     "en": "absent",
+     "pos": "adj.",
+     "ipa": "/ˈæbsənt/",
+     "zh": "缺席的",
+     "exEn": "Three students were absent because of the flu.",
+     "exZh": "有三個學生因為流感缺席。"
+    },
+    {
+     "en": "specific",
+     "pos": "adj.",
+     "ipa": "/spəˈsɪfɪk/",
+     "zh": "具體的；明確的",
+     "exEn": "Can you give me a specific time, like 3:30?",
+     "exZh": "你可以給我一個明確的時間嗎？例如三點半。"
+    },
+    {
+     "en": "appreciate",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃieɪt/",
+     "zh": "感謝；欣賞",
+     "exEn": "I really appreciate your help with my project.",
+     "exZh": "真的很感謝你幫我做專題。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "In the first sentence, introduce yourself, because teachers who have hundreds of students may not recognize your email address.",
+     "zh": "第一句先自我介紹，因為教了好幾百個學生的老師，不一定認得出你的 email 地址。",
+     "breakdown": [
+      [
+       "introduce yourself",
+       "介紹你自己"
+      ],
+      [
+       "teachers who have…",
+       "有…的老師（who 關係子句）"
+      ],
+      [
+       "may not recognize",
+       "可能認不出"
+      ]
+     ]
+    },
+    {
+     "en": "Phrases such as \"Could you please\" and \"I would appreciate it\" sound respectful without being too formal.",
+     "zh": "像「可以請您…」和「如果您能…我會很感謝」這樣的說法，聽起來很尊重，又不會太正式。",
+     "breakdown": [
+      [
+       "Phrases such as…",
+       "像…這樣的說法"
+      ],
+      [
+       "sound respectful",
+       "聽起來很尊重"
+      ],
+      [
+       "without being too formal",
+       "又不會太正式"
+      ]
+     ]
+    },
+    {
+     "en": "Having received Gavin's improved email, Ms. Lin replied within an hour, adding a note that she appreciated his clear writing.",
+     "zh": "收到 Gavin 改進後的 email，林老師一個小時內就回信了，還特別提到她很欣賞他寫得這麼清楚。",
+     "breakdown": [
+      [
+       "Having received…",
+       "收到…之後（完成式分詞構句）"
+      ],
+      [
+       "within an hour",
+       "一小時之內"
+      ],
+      [
+       "adding a note that…",
+       "還附註說…（分詞構句）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "When Gavin missed two days of school because of a family event in another city, he needed to ask his English teacher for the homework. He quickly typed a message, \"hey whats the hw??\" and pressed send. The reply came the next day, polite but a little cold. That was when Gavin realized that an email to a teacher is not the same as a text to a friend.",
+     "zh": "Gavin 因為要去外縣市參加家族活動，請了兩天假，他得向英文老師問作業。他很快打了一則訊息：「欸 作業是啥??」然後按下傳送。老師隔天才回覆，很有禮貌，但有點冷淡。Gavin 這才發現，寫 email 給老師和傳訊息給朋友是不一樣的。"
+    },
+    {
+     "en": "A good email has a clear structure. Start with a subject line that tells the reader what the message is about, such as \"Homework Request from Class 10B.\" Then begin with a greeting like \"Dear Ms. Lin,\" using the teacher's title and family name. In the first sentence, introduce yourself, because teachers who have hundreds of students may not recognize your email address.",
+     "zh": "一封好的 email 有清楚的結構。先寫一個主旨，告訴對方這封信是關於什麼，例如「10B 班 作業詢問」。接著用問候語開頭，像是「親愛的林老師」，要寫出老師的稱謂和姓氏。第一句先自我介紹，因為教了好幾百個學生的老師，不一定認得出你的 email 地址。"
+    },
+    {
+     "en": "Next, state your purpose briefly and politely. Gavin's second try looked like this: \"I was absent on Monday and Tuesday because of a family event. Could you please tell me what homework I missed? I would like to finish it by Friday.\" Notice that he explained the situation, asked a specific question, and showed that he was responsible. Phrases such as \"Could you please\" and \"I would appreciate it\" sound respectful without being too formal.",
+     "zh": "接下來，簡短又有禮貌地說明你的目的。Gavin 第二次寫的是這樣：「我星期一和星期二因為家族活動缺席。可以請您告訴我漏掉了哪些作業嗎？我希望在星期五前完成。」注意，他說明了狀況、問了一個具體的問題，也表現出自己負責任的態度。像「可以請您…」和「如果您能…我會很感謝」這樣的說法，聽起來很尊重，又不會太正式。"
+    },
+    {
+     "en": "Finally, end with a thank-you and your full name. Before sending, read the whole message once more, checking for spelling mistakes and missing information. Having received Gavin's improved email, Ms. Lin replied within an hour, adding a note that she appreciated his clear writing. The lesson is simple: a few extra minutes of care can make a big difference in how people see you.",
+     "zh": "最後，用一句謝謝和你的全名結尾。寄出之前，把整封信再讀一遍，檢查有沒有拼錯字或漏掉的資訊。收到 Gavin 改進後的 email，林老師一個小時內就回信了，還特別提到她很欣賞他寫得這麼清楚。道理很簡單：多花幾分鐘用心，別人看你的眼光就會大不相同。"
+    }
+   ],
+   "gloss": {
+    "absent": "缺席的",
+    "adding": "附加；補充說",
+    "address": "地址",
+    "another": "另一個",
+    "appreciate": "感激；欣賞",
+    "appreciated": "欣賞；感謝（過去式）",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "b": "B（班級代號）",
+    "because": "因為",
+    "before": "在…之前",
+    "begin": "開始",
+    "big": "大的",
+    "briefly": "簡短地",
+    "came": "來（過去式）",
+    "care": "用心；細心",
+    "checking": "查看",
+    "city": "城市",
+    "class": "班級",
+    "clear": "清楚的",
+    "cold": "冷淡的",
+    "day": "天",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "difference": "不同；差別",
+    "email": "電子郵件",
+    "end": "結尾",
+    "english": "英文",
+    "event": "活動",
+    "explained": "解釋",
+    "extra": "額外的",
+    "family": "家族；家庭（family name 姓氏）",
+    "few": "一些；少數",
+    "finally": "最後",
+    "finish": "完成",
+    "first": "第一",
+    "formal": "正式的",
+    "friday": "星期五",
+    "friend": "朋友",
+    "full": "完整的（full name 全名）",
+    "good": "好的",
+    "greeting": "問候語",
+    "has": "有",
+    "have": "有",
+    "hey": "嘿；欸（打招呼）",
+    "homework": "功課",
+    "hour": "小時",
+    "hundreds": "好幾百",
+    "hw": "作業（homework 的縮寫）",
+    "improved": "進步",
+    "information": "資訊",
+    "introduce": "介紹",
+    "lesson": "教訓；課",
+    "like": "喜歡；像",
+    "lin": "林（姓氏）",
+    "line": "（subject line 主旨欄）",
+    "little": "一點；小的",
+    "looked": "看了",
+    "make": "做；製作",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "missed": "錯過；缺（課、作業）",
+    "missing": "不見的",
+    "mistakes": "錯誤",
+    "monday": "星期一",
+    "more": "更多",
+    "ms": "女士；老師（對女性的稱呼）",
+    "name": "名字",
+    "needed": "需要",
+    "next": "旁邊；下一個",
+    "note": "附註；補充的話",
+    "notice": "注意到",
+    "once": "一次",
+    "people": "人們",
+    "phrases": "詞句（複數）",
+    "please": "請；拜託",
+    "polite": "有禮貌的",
+    "politely": "有禮貌地",
+    "pressed": "按下（過去式）",
+    "purpose": "目的；on purpose 故意地",
+    "question": "題目；問題",
+    "quickly": "很快地",
+    "read": "讀",
+    "reader": "讀者；讀信的人",
+    "realized": "發現；意識到",
+    "received": "收到",
+    "recognize": "認出",
+    "replied": "回答（過去式）",
+    "reply": "回覆",
+    "request": "請求；詢問",
+    "respectful": "尊重人的；有禮的",
+    "responsible": "負責任的",
+    "same": "一樣的",
+    "school": "學校",
+    "second": "第二；一秒",
+    "see": "看見",
+    "send": "傳送",
+    "sending": "寄出",
+    "sentence": "句子",
+    "showed": "給…看",
+    "simple": "簡單的",
+    "situation": "狀況",
+    "sound": "聽起來",
+    "specific": "具體的",
+    "spelling": "拼字",
+    "start": "開始",
+    "state": "說明；陳述",
+    "structure": "結構",
+    "students": "學生們",
+    "subject": "主旨（subject line 主旨欄）",
+    "such": "像是（such as）",
+    "teacher": "老師",
+    "teachers": "老師們",
+    "tell": "說；告訴",
+    "tells": "說",
+    "text": "簡訊；文字訊息",
+    "thank": "謝謝",
+    "title": "稱謂（如 Ms.、Mr.）",
+    "try": "試",
+    "tuesday": "星期二",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "using": "使用",
+    "whats": "啥；什麼是（what's 的隨便寫法）",
+    "whole": "整個",
+    "within": "在…之內",
+    "without": "沒有；不帶",
+    "writing": "寫",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How to write a clear and polite email to a teacher",
+      "Why students should never miss school",
+      "How to send text messages faster",
+      "What homework Gavin missed on Monday"
+     ],
+     "answer": 0,
+     "explain": "文章用 Gavin 的例子說明寫給老師的 email 要有主旨、問候、自我介紹、目的和結尾。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was Gavin absent from school?",
+     "options": [
+      "He went to a family event in another city.",
+      "He was sick with a cold.",
+      "He forgot that school had started.",
+      "He was on a school trip."
+     ],
+     "answer": 0,
+     "explain": "第一段：because of a family event in another city。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the passage, why should you introduce yourself in the first sentence?",
+     "options": [
+      "Teachers with many students may not recognize your email address.",
+      "Teachers like to read long emails.",
+      "It makes the email look more formal.",
+      "It helps you get a better grade."
+     ],
+     "answer": 0,
+     "explain": "第二段：teachers who have hundreds of students may not recognize your email address."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Ms. Lin's first reply \"polite but a little cold\"?",
+     "options": [
+      "Gavin's first message was too casual and unclear.",
+      "Ms. Lin was angry that Gavin had been absent.",
+      "Ms. Lin did not know the answer.",
+      "Ms. Lin was too busy to write more."
+     ],
+     "answer": 0,
+     "explain": "Gavin 第一次只打了 hey whats the hw??，太隨便又不清楚，所以老師回得有點冷淡。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"state your purpose briefly\" most likely means ___.",
+     "options": [
+      "say why you are writing in a few words",
+      "write the name of your country",
+      "explain everything in great detail",
+      "ask your friend to write for you"
+     ],
+     "answer": 0,
+     "explain": "state 在這裡是「說明」，briefly 是「簡短地」，所以是簡短說明你寫信的目的。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"absent\" mean?",
+     "options": [
+      "缺席的",
+      "有禮貌的",
+      "具體的",
+      "正式的"
+     ],
+     "answer": 0,
+     "explain": "absent = 缺席的。Gavin 星期一、二沒去上學。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Dear Ms. Lin\" is an example of a ___ at the beginning of an email.",
+     "options": [
+      "greeting",
+      "subject",
+      "purpose",
+      "mistake"
+     ],
+     "answer": 0,
+     "explain": "Dear Ms. Lin 是信開頭的「問候語」，greeting。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "polite",
+      "police",
+      "pilot",
+      "polish"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 polite（有禮貌的）。police 是警察，pilot 是飛行員，polish 是擦亮。",
+     "speak": "polite"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Teamwork Without Tears",
+   "zhTitle": "小組報告不再崩潰",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "divide",
+     "pos": "v.",
+     "ipa": "/dɪˈvaɪd/",
+     "zh": "分；分配",
+     "exEn": "We divided the pizza into eight pieces.",
+     "exZh": "我們把披薩分成八片。"
+    },
+    {
+     "en": "role",
+     "pos": "n.",
+     "ipa": "/roʊl/",
+     "zh": "角色；職責",
+     "exEn": "My role in the play is a kind old teacher.",
+     "exZh": "我在戲裡的角色是一位親切的老師。"
+    },
+    {
+     "en": "coordinator",
+     "pos": "n.",
+     "ipa": "/koʊˈɔːrdəneɪtɚ/",
+     "zh": "協調人；統籌者",
+     "exEn": "The event coordinator makes sure everything starts on time.",
+     "exZh": "活動統籌負責確認每件事準時開始。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the essay is next Friday.",
+     "exZh": "作文的截止日期是下週五。"
+    },
+    {
+     "en": "misunderstanding",
+     "pos": "n.",
+     "ipa": "/ˌmɪsʌndɚˈstændɪŋ/",
+     "zh": "誤會",
+     "exEn": "Sorry, it was just a misunderstanding.",
+     "exZh": "抱歉，那只是一場誤會。"
+    },
+    {
+     "en": "research",
+     "pos": "n.",
+     "ipa": "/ˈriːsɝːtʃ/",
+     "zh": "研究；查資料",
+     "exEn": "I did some research on sea turtles for my report.",
+     "exZh": "我為了報告查了一些海龜的資料。"
+    },
+    {
+     "en": "confidence",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnfədəns/",
+     "zh": "自信",
+     "exEn": "Practice gave her the confidence to sing in public.",
+     "exZh": "練習讓她有自信在大家面前唱歌。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Last semester, Paige was the student who did almost everything, and she promised herself that it would never happen again.",
+     "zh": "上學期，Paige 就是那個幾乎包辦一切的人，她答應自己絕對不要再發生這種事。",
+     "breakdown": [
+      [
+       "the student who did almost everything",
+       "幾乎什麼都做的那個學生（who 關係子句）"
+      ],
+      [
+       "promised herself that…",
+       "答應自己…"
+      ],
+      [
+       "never happen again",
+       "再也不會發生"
+      ]
+     ]
+    },
+    {
+     "en": "They also agreed on deadlines for each part, setting them several days before the real due date.",
+     "zh": "他們也替每個部分訂好截止日，而且都訂在真正繳交日的好幾天前。",
+     "breakdown": [
+      [
+       "agreed on…",
+       "對…達成共識"
+      ],
+      [
+       "setting them…",
+       "把它們訂在…（分詞構句，補充說明）"
+      ],
+      [
+       "due date",
+       "繳交期限"
+      ]
+     ]
+    },
+    {
+     "en": "However, because the team had planned ahead, the others were able to take over the slides without panicking.",
+     "zh": "不過因為大家事先有規劃，其他人能接手投影片，一點也不慌張。",
+     "breakdown": [
+      [
+       "However",
+       "然而；不過（轉折詞）"
+      ],
+      [
+       "had planned ahead",
+       "事先已經規劃好（過去完成式）"
+      ],
+      [
+       "take over",
+       "接手"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every student has heard the same story, and many have lived it. A group of four is given a project. One person does almost everything, two people help a little, and one person disappears until the day of the presentation. Last semester, Paige was the student who did almost everything, and she promised herself that it would never happen again.",
+     "zh": "每個學生都聽過同樣的故事，而且很多人親身經歷過：四個人一組做報告，一個人幾乎包辦所有事，兩個人幫一點忙，還有一個人消失到上台那天才出現。上學期，Paige 就是那個幾乎包辦一切的人，她答應自己絕對不要再發生這種事。"
+    },
+    {
+     "en": "This time, her group held a short meeting on the very first day. Instead of saying, \"Let's all work on it together,\" which usually means that nobody is in charge of anything, they divided the project into clear roles. One member would do the research, another would write the report, a third would design the slides, and Paige would act as the coordinator, keeping everyone on schedule.",
+     "zh": "這一次，他們這組在第一天就開了一個簡短的會議。他們沒有說「我們大家一起做吧」——這句話通常代表沒有人負責任何事——而是把報告分成清楚的角色。一個人負責查資料，一個人寫報告，第三個人設計投影片，Paige 則擔任協調人，讓每個人都照進度走。"
+    },
+    {
+     "en": "They also agreed on deadlines for each part, setting them several days before the real due date. That way, if someone fell behind, there would still be time to fix the problem. All of their files were kept in one shared online folder, so everyone could see how much progress had been made. To avoid misunderstandings, they wrote their decisions down in the group chat rather than just talking about them.",
+     "zh": "他們也替每個部分訂好截止日，而且都訂在真正繳交日的好幾天前。這樣一來，就算有人進度落後，也還有時間補救。所有檔案都放在同一個線上共用資料夾，每個人都看得到進度到哪裡。為了避免誤會，他們把決定都寫在群組聊天裡，而不只是嘴巴說說。"
+    },
+    {
+     "en": "Not everything went smoothly. Halfway through, the student designing the slides got sick and could not work for three days. However, because the team had planned ahead, the others were able to take over the slides without panicking. When the project was finished, they presented it with confidence, and each member could explain their own part. \"Dividing the work fairly,\" Paige says, \"is a skill that matters even more than the report itself.\"",
+     "zh": "事情並不是都很順利。做到一半，負責投影片的同學生病了，三天沒辦法做。不過因為大家事先有規劃，其他人能接手投影片，一點也不慌張。報告完成後，他們很有自信地上台報告，每個成員都能說明自己負責的部分。Paige 說：「公平地分工，是比報告本身更重要的能力。」"
+    }
+   ],
+   "gloss": {
+    "able": "能夠的",
+    "act": "擔任（act as）",
+    "again": "再一次",
+    "agreed": "同意",
+    "ahead": "事先（plan ahead 事先規劃）",
+    "all": "全部",
+    "almost": "幾乎",
+    "another": "另一個",
+    "anything": "任何事物",
+    "avoid": "避開；避免",
+    "because": "因為",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "charge": "（in charge of 負責）",
+    "chat": "聊天",
+    "clear": "清楚的",
+    "confidence": "自信",
+    "coordinator": "負責人；協調人",
+    "date": "日期（due date 繳交期限）",
+    "day": "天",
+    "days": "天（複數）",
+    "deadlines": "截止期限（複數）",
+    "decisions": "決定（複數）",
+    "design": "設計",
+    "designing": "設計",
+    "disappears": "消失",
+    "divided": "分成（過去式）",
+    "dividing": "分配；劃分",
+    "down": "向下",
+    "due": "到期的（due date 繳交期限）",
+    "each": "每一個",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "explain": "解釋",
+    "fairly": "公平地",
+    "fell": "落後（fell behind；fall 的過去式）",
+    "files": "檔案",
+    "finished": "完成了",
+    "first": "第一",
+    "fix": "補救；解決",
+    "folder": "資料夾",
+    "four": "四",
+    "given": "被給予",
+    "got": "變得（got sick 生病了）",
+    "group": "團體；一群",
+    "halfway": "到一半",
+    "happen": "發生",
+    "has": "有",
+    "have": "有",
+    "heard": "聽說（hear 的過去式）",
+    "held": "舉行（hold 的過去式）",
+    "help": "幫忙",
+    "herself": "她自己",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "itself": "本身",
+    "keeping": "使保持",
+    "kept": "保存；持續（keep 的過去式）",
+    "last": "最後的",
+    "little": "一點；小的",
+    "lived": "親身經歷（過去分詞）",
+    "made": "做（過去式）",
+    "many": "很多",
+    "matters": "重要",
+    "means": "意思是",
+    "meeting": "會議",
+    "member": "成員；組員",
+    "misunderstandings": "誤會（複數）",
+    "more": "更多",
+    "much": "很多",
+    "never": "從來沒有",
+    "nobody": "沒有人",
+    "one": "一；一個",
+    "online": "網路上",
+    "others": "其他人",
+    "own": "自己的",
+    "panicking": "驚慌",
+    "part": "部分；一段",
+    "people": "人們",
+    "person": "人",
+    "planned": "計畫（過去式）",
+    "presentation": "（上台）報告；簡報",
+    "presented": "報告；發表（過去式）",
+    "problem": "問題",
+    "progress": "進步",
+    "project": "專題",
+    "promised": "答應（過去式）",
+    "rather": "（rather than 而不是）；反而",
+    "real": "真的",
+    "report": "報告",
+    "research": "研究；查資料",
+    "roles": "角色；職責（複數）",
+    "same": "一樣的",
+    "saying": "說",
+    "says": "說",
+    "schedule": "進度；時程",
+    "see": "看見",
+    "semester": "學期",
+    "setting": "設定；訂",
+    "several": "幾個",
+    "shared": "分享（過去式）",
+    "short": "短的",
+    "sick": "想吐的；生病的",
+    "skill": "技能；能力",
+    "slides": "投影片（複數）",
+    "smoothly": "順利地",
+    "someone": "某人",
+    "still": "還是；仍然",
+    "story": "故事",
+    "student": "學生",
+    "take": "（take over 接手）",
+    "talking": "說話",
+    "team": "隊伍",
+    "third": "第三",
+    "three": "三",
+    "through": "（halfway through 進行到一半）",
+    "time": "時間；次",
+    "together": "一起",
+    "two": "二",
+    "until": "直到",
+    "usually": "通常",
+    "way": "方式（by the way 對了）",
+    "went": "去（go 的過去式）",
+    "without": "沒有；不帶",
+    "work": "工作；作品",
+    "write": "寫",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How clear roles and planning can make group projects fairer",
+      "Why group projects should be done alone",
+      "How to design beautiful slides",
+      "Why Paige dislikes her classmates"
+     ],
+     "answer": 0,
+     "explain": "文章說 Paige 這組怎麼分角色、訂截止日、共用檔案，讓分工更公平。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Paige's role in the group?",
+     "options": [
+      "Coordinator",
+      "Researcher",
+      "Report writer",
+      "Slide designer"
+     ],
+     "answer": 0,
+     "explain": "第二段：Paige would act as the coordinator, keeping everyone on schedule."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the group set deadlines several days before the real due date?",
+     "options": [
+      "So there would be time to fix problems if someone fell behind",
+      "Because the teacher told them to",
+      "So they could take a vacation",
+      "Because they wanted to finish first in class"
+     ],
+     "answer": 0,
+     "explain": "第三段：if someone fell behind, there would still be time to fix the problem."
+    },
+    {
+     "type": "infer",
+     "prompt": "According to the passage, why is \"Let's all work on it together\" often a bad plan?",
+     "options": [
+      "Nobody knows exactly what they are responsible for.",
+      "Students don't like working with friends.",
+      "It makes the project too short.",
+      "Teachers don't allow it."
+     ],
+     "answer": 0,
+     "explain": "文中說這句話 usually means that nobody is in charge of anything，也就是沒有人知道自己要負責什麼。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, if someone \"fell behind,\" they most likely ___.",
+     "options": [
+      "did not finish their part on time",
+      "fell down in the hallway",
+      "sat at the back of the class",
+      "joined another group"
+     ],
+     "answer": 0,
+     "explain": "和截止日一起出現，fell behind 是「進度落後」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"misunderstanding\" mean?",
+     "options": [
+      "誤會",
+      "截止期限",
+      "自信",
+      "角色"
+     ],
+     "answer": 0,
+     "explain": "misunderstanding = 誤會。他們把決定寫下來，就是為了避免誤會。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "All of their files were kept in one shared online ___, so everyone could see the progress.",
+     "options": [
+      "folder",
+      "deadline",
+      "role",
+      "semester"
+     ],
+     "answer": 0,
+     "explain": "檔案放在共用的「資料夾」，folder。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "divide",
+      "device",
+      "divine",
+      "dive"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 divide（分配）。device 是裝置，divine 是神聖的，dive 是潛水。",
+     "speak": "divide"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Butterflies Before a Presentation",
+   "zhTitle": "上台報告不再發抖",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝːvəs/",
+     "zh": "緊張的",
+     "exEn": "I always get nervous before a big game.",
+     "exZh": "大比賽前我總是很緊張。"
+    },
+    {
+     "en": "rehearse",
+     "pos": "v.",
+     "ipa": "/rɪˈhɝːs/",
+     "zh": "排練；預演",
+     "exEn": "The band rehearsed every evening before the show.",
+     "exZh": "樂團在表演前每天晚上都排練。"
+    },
+    {
+     "en": "awkward",
+     "pos": "adj.",
+     "ipa": "/ˈɑːkwɚd/",
+     "zh": "彆扭的；不順的",
+     "exEn": "There was an awkward silence after his joke.",
+     "exZh": "他講完笑話後，氣氛一陣尷尬的安靜。"
+    },
+    {
+     "en": "memorize",
+     "pos": "v.",
+     "ipa": "/ˈmeməraɪz/",
+     "zh": "背；記住",
+     "exEn": "I memorized twenty new words this week.",
+     "exZh": "我這週背了二十個新單字。"
+    },
+    {
+     "en": "script",
+     "pos": "n.",
+     "ipa": "/skrɪpt/",
+     "zh": "講稿；劇本",
+     "exEn": "The actor read the script three times.",
+     "exZh": "那位演員把劇本讀了三遍。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɑːdiəns/",
+     "zh": "觀眾；聽眾",
+     "exEn": "The audience clapped loudly at the end.",
+     "exZh": "最後觀眾大聲鼓掌。"
+    },
+    {
+     "en": "confident",
+     "pos": "adj.",
+     "ipa": "/ˈkɑːnfədənt/",
+     "zh": "有自信的",
+     "exEn": "After practicing, I felt confident about the test.",
+     "exZh": "練習過後，我對考試很有信心。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Feeling nervous before speaking in public is extremely common, even among adults who give speeches for a living.",
+     "zh": "在大家面前說話之前會緊張，是非常普遍的事，就連以演講為職業的大人也一樣。",
+     "breakdown": [
+      [
+       "Feeling nervous…",
+       "感到緊張（動名詞當主詞）"
+      ],
+      [
+       "in public",
+       "在眾人面前"
+      ],
+      [
+       "adults who give speeches for a living",
+       "以演講謀生的大人（who 關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "Instead, remember the key points and the order they come in, using short notes or your slides as reminders.",
+     "zh": "相反地，記住重點和它們的順序，用簡短的筆記或投影片當提示。",
+     "breakdown": [
+      [
+       "Instead",
+       "相反地；改為（轉折詞）"
+      ],
+      [
+       "the order they come in",
+       "它們出現的順序"
+      ],
+      [
+       "using… as reminders",
+       "用…當作提示（分詞構句）"
+      ]
+     ]
+    },
+    {
+     "en": "Selina still gets butterflies before every presentation, but now she sees them as energy rather than fear.",
+     "zh": "Selina 現在每次報告前還是會心裡七上八下，但她把這種感覺當成能量，而不是恐懼。",
+     "breakdown": [
+      [
+       "get butterflies",
+       "（緊張得）心裡七上八下"
+      ],
+      [
+       "see A as B",
+       "把 A 看成 B"
+      ],
+      [
+       "rather than",
+       "而不是"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The night before her first big presentation, Selina could not stop imagining the worst. What if she forgot her words? What if everyone laughed? By the time she stood in front of the class, her hands were shaking and her voice sounded like someone else's. Feeling nervous before speaking in public is extremely common, even among adults who give speeches for a living. The good news is that there are ways to manage it.",
+     "zh": "第一次大型報告的前一晚，Selina 一直忍不住想像最糟的狀況。萬一忘詞怎麼辦？萬一大家都笑了怎麼辦？等到她站在全班面前時，她的手在發抖，聲音聽起來也不像自己的。在大家面前說話之前會緊張，是非常普遍的事，就連以演講為職業的大人也一樣。好消息是，有方法可以應付它。"
+    },
+    {
+     "en": "The most important step happens long before the presentation: practice out loud. Reading your notes silently is not the same as speaking them. Selina now rehearses at least three times, once alone, once in front of a mirror, and once for a family member who is willing to listen. Each time, she notices which parts feel awkward and changes them.",
+     "zh": "最重要的一步在報告很久之前就開始了：大聲練習。默默看筆記和真的說出來是不一樣的。Selina 現在至少會排練三次：一次自己練，一次對著鏡子，一次講給願意聽的家人聽。每練一次，她就會注意哪些地方講起來卡卡的，然後修改。"
+    },
+    {
+     "en": "Next, don't try to memorize every word. If you lose one word in a memorized script, the whole speech can fall apart. Instead, remember the key points and the order they come in, using short notes or your slides as reminders. Speaking naturally from these points sounds more confident than reciting sentences like a robot.",
+     "zh": "接著，不要試圖把每個字都背下來。如果你在背好的講稿裡忘了一個字，整段演講可能就垮了。相反地，記住重點和它們的順序，用簡短的筆記或投影片當提示。根據這些重點自然地說，聽起來會比像機器人一樣背句子更有自信。"
+    },
+    {
+     "en": "On the day itself, arrive early and check that your slides work. Just before you begin, take a few slow breaths and find two or three friendly faces in the audience. Look at them as you speak, imagining that you are simply talking to a few friends. Remember, too, that the audience is usually on your side. Most of them are not waiting for you to fail; they are hoping to learn something interesting. Selina still gets butterflies before every presentation, but now she sees them as energy rather than fear.",
+     "zh": "報告當天，提早到場，確認投影片可以正常播放。開始前，慢慢做幾次呼吸，然後在觀眾裡找兩三張友善的臉。說話時看著他們，想像你只是在跟幾個朋友聊天。也要記得，觀眾通常是站在你這邊的。他們大多不是在等你出糗，而是希望學到一些有趣的東西。Selina 現在每次報告前還是會心裡七上八下，但她把這種感覺當成能量，而不是恐懼。"
+    }
+   ],
+   "gloss": {
+    "adults": "大人；成年人",
+    "alone": "獨自",
+    "among": "在…之中",
+    "apart": "（fall apart 崩潰；垮掉）",
+    "arrive": "抵達",
+    "audience": "觀眾",
+    "awkward": "彆扭的；不順的",
+    "before": "在…之前",
+    "begin": "開始",
+    "big": "大的",
+    "breaths": "呼吸（複數）",
+    "butterflies": "蝴蝶（get butterflies 緊張得心裡七上八下）",
+    "changes": "修改；改變",
+    "check": "檢查",
+    "class": "班級",
+    "come": "出現（come in 依…順序出現）",
+    "common": "常見的",
+    "confident": "有自信的",
+    "day": "天",
+    "each": "每一個",
+    "early": "提早",
+    "else": "其他",
+    "energy": "能量；活力",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "extremely": "極度地",
+    "faces": "臉；表情（複數）",
+    "fail": "失敗；出糗",
+    "fall": "（fall apart 崩潰；垮掉）",
+    "family": "家庭（host family 寄宿家庭）",
+    "fear": "恐懼",
+    "feel": "覺得",
+    "feeling": "感覺",
+    "few": "一些；少數",
+    "find": "找到",
+    "first": "第一",
+    "forgot": "忘記了（forget 的過去式）",
+    "friendly": "友善的",
+    "friends": "朋友們",
+    "front": "前面",
+    "gets": "有；變得（gets butterflies 會緊張）",
+    "give": "給",
+    "good": "好的",
+    "hands": "手（複數）",
+    "happens": "發生",
+    "hoping": "希望",
+    "if": "如果（what if 萬一）",
+    "imagining": "想像",
+    "important": "重要的",
+    "instead": "反而；代替",
+    "interesting": "有趣的",
+    "itself": "本身",
+    "key": "關鍵的",
+    "laughed": "笑了",
+    "learn": "學習",
+    "least": "至少（at least）",
+    "like": "喜歡；像",
+    "listen": "聽",
+    "living": "（for a living 以…謀生）",
+    "long": "長的；很久",
+    "look": "看起來",
+    "lose": "忘掉；弄丟",
+    "loud": "大聲的",
+    "manage": "應付；處理",
+    "member": "成員；社員",
+    "memorize": "背；記住",
+    "memorized": "背好的",
+    "mirror": "鏡子",
+    "more": "更多",
+    "most": "大部分",
+    "naturally": "自然地",
+    "nervous": "緊張的",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notes": "筆記",
+    "notices": "注意到",
+    "now": "現在",
+    "once": "一次",
+    "one": "一；一個",
+    "order": "順序",
+    "parts": "部分（複數）",
+    "points": "重點",
+    "practice": "練習",
+    "presentation": "（上台）報告；簡報",
+    "public": "（in public 在眾人面前）",
+    "rather": "（rather than 而不是）；反而",
+    "reading": "閱讀",
+    "reciting": "背誦；朗誦",
+    "rehearses": "排練",
+    "remember": "記得",
+    "reminders": "提示；提醒的東西",
+    "robot": "機器人",
+    "same": "一樣的",
+    "script": "講稿",
+    "sees": "看到",
+    "sentences": "句子（複數）",
+    "shaking": "發抖",
+    "short": "短的",
+    "side": "一方（on your side 站在你這邊）",
+    "silently": "默默地；不出聲地",
+    "simply": "只是",
+    "slides": "投影片（複數）",
+    "slow": "慢的",
+    "someone": "某人",
+    "something": "某個東西",
+    "sounded": "聽起來",
+    "sounds": "聽起來",
+    "speak": "說話",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "speech": "演講",
+    "speeches": "演講（複數）",
+    "step": "一步；舞步",
+    "still": "還是；仍然",
+    "stood": "站（stand 的過去式）",
+    "stop": "停止；阻止",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talking": "說話",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "try": "試",
+    "two": "二",
+    "using": "使用",
+    "usually": "通常",
+    "voice": "聲音",
+    "waiting": "等待",
+    "ways": "方法（複數）",
+    "whole": "整個",
+    "willing": "願意的",
+    "word": "字",
+    "words": "話；字",
+    "work": "正常運作",
+    "worst": "最糟的（情況）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "Practical ways to feel less nervous when giving a presentation",
+      "Why adults are better speakers than teenagers",
+      "How to make slides with a computer",
+      "Why Selina doesn't like her class"
+     ],
+     "answer": 0,
+     "explain": "文章介紹大聲練習、不死背、提早到、找友善的臉等方法來應付上台緊張。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many times does Selina now rehearse?",
+     "options": [
+      "At least three times",
+      "Only once",
+      "Exactly two times",
+      "Ten times or more"
+     ],
+     "answer": 0,
+     "explain": "第二段：Selina now rehearses at least three times。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the passage suggest doing just before you begin?",
+     "options": [
+      "Take a few slow breaths and find friendly faces",
+      "Read your whole script one more time",
+      "Change all of your slides",
+      "Leave the room for a few minutes"
+     ],
+     "answer": 0,
+     "explain": "第四段：take a few slow breaths and find two or three friendly faces in the audience."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the writer advise against memorizing every word?",
+     "options": [
+      "Forgetting one word could make the whole speech fall apart.",
+      "Teachers do not allow students to use scripts.",
+      "Memorizing takes less time than practicing.",
+      "The audience wants to hear a robot."
+     ],
+     "answer": 0,
+     "explain": "第三段說，背好的講稿忘了一個字，整段演講可能就垮了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Selina still gets butterflies before every presentation.\" Here, \"gets butterflies\" most likely means she ___.",
+     "options": [
+      "feels nervous and excited",
+      "catches insects",
+      "draws pictures on her slides",
+      "feels very sleepy"
+     ],
+     "answer": 0,
+     "explain": "文章主題是上台緊張，get butterflies 是「緊張得心裡七上八下」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"rehearse\" mean?",
+     "options": [
+      "排練；預演",
+      "背誦",
+      "觀看",
+      "放棄"
+     ],
+     "answer": 0,
+     "explain": "rehearse = 排練。Selina 會先自己練、對鏡子練、講給家人聽。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Most people in the ___ are not waiting for you to fail; they are hoping to learn something.",
+     "options": [
+      "audience",
+      "script",
+      "mirror",
+      "energy"
+     ],
+     "answer": 0,
+     "explain": "在台下聽你報告的是「觀眾」，audience。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "script",
+      "strict",
+      "scrap",
+      "spirit"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 script（講稿）。strict 是嚴格的，scrap 是碎片，spirit 是精神。",
+     "speak": "script"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Locking Your Digital Front Door",
+   "zhTitle": "鎖好你的數位大門",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "account",
+     "pos": "n.",
+     "ipa": "/əˈkaʊnt/",
+     "zh": "帳號；帳戶",
+     "exEn": "I made a new account for the school website.",
+     "exZh": "我為學校網站註冊了一個新帳號。"
+    },
+    {
+     "en": "random",
+     "pos": "adj.",
+     "ipa": "/ˈrændəm/",
+     "zh": "隨機的",
+     "exEn": "The teacher chose a random student to answer.",
+     "exZh": "老師隨機挑一個學生回答。"
+    },
+    {
+     "en": "crack",
+     "pos": "v.",
+     "ipa": "/kræk/",
+     "zh": "破解",
+     "exEn": "It took the detective a week to crack the secret code.",
+     "exZh": "那位偵探花了一週才破解祕密密碼。"
+    },
+    {
+     "en": "verification",
+     "pos": "n.",
+     "ipa": "/ˌverɪfɪˈkeɪʃən/",
+     "zh": "驗證；核實",
+     "exEn": "The app sent me a verification code by text.",
+     "exZh": "那個 App 用簡訊傳給我一組驗證碼。"
+    },
+    {
+     "en": "reveal",
+     "pos": "v.",
+     "ipa": "/rɪˈviːl/",
+     "zh": "透露；揭露",
+     "exEn": "The magician never reveals his secrets.",
+     "exZh": "那位魔術師從不透露他的祕密。"
+    },
+    {
+     "en": "privacy",
+     "pos": "n.",
+     "ipa": "/ˈpraɪvəsi/",
+     "zh": "隱私",
+     "exEn": "Please respect my privacy and knock before you come in.",
+     "exZh": "請尊重我的隱私，進來前先敲門。"
+    },
+    {
+     "en": "suspicious",
+     "pos": "adj.",
+     "ipa": "/səˈspɪʃəs/",
+     "zh": "懷疑的；可疑的",
+     "exEn": "I was suspicious of the email that asked for my password.",
+     "exZh": "我對那封要我密碼的 email 起了疑心。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Someone had broken into his social media account, using a password he had also used for a gaming site that had been hacked months earlier.",
+     "zh": "有人入侵了他的社群帳號，用的是他在某個遊戲網站也用過的密碼，而那個網站幾個月前被駭了。",
+     "breakdown": [
+      [
+       "had broken into",
+       "已經入侵（過去完成式）"
+      ],
+      [
+       "using a password…",
+       "用一組密碼（分詞構句）"
+      ],
+      [
+       "a gaming site that had been hacked",
+       "一個已被駭的遊戲網站（that 關係子句＋被動）"
+      ]
+     ]
+    },
+    {
+     "en": "With this feature, logging in requires not only your password but also a code sent to your phone.",
+     "zh": "有了這個功能，登入時不只要密碼，還需要一組傳到你手機的驗證碼。",
+     "breakdown": [
+      [
+       "logging in",
+       "登入（動名詞當主詞）"
+      ],
+      [
+       "not only A but also B",
+       "不只 A 還有 B"
+      ],
+      [
+       "a code sent to your phone",
+       "傳到你手機的碼（過去分詞修飾）"
+      ]
+     ]
+    },
+    {
+     "en": "Scammers count on people acting before they think.",
+     "zh": "詐騙的人就是靠大家還沒想清楚就先行動。",
+     "breakdown": [
+      [
+       "Scammers",
+       "詐騙者"
+      ],
+      [
+       "count on…",
+       "依賴；指望…"
+      ],
+      [
+       "people acting before they think",
+       "人們還沒想就行動"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "One morning, Hugo woke up to a flood of messages from his friends. \"Why did you send me that weird link?\" they asked. Hugo hadn't sent anything. Someone had broken into his social media account, using a password he had also used for a gaming site that had been hacked months earlier. It took him a week to get his account back, and he learned some lessons the hard way.",
+     "zh": "有天早上，Hugo 一醒來就收到朋友們傳來的一大堆訊息：「你幹嘛傳那個奇怪的連結給我？」Hugo 根本什麼都沒傳。有人入侵了他的社群帳號，用的是他在某個遊戲網站也用過的密碼，而那個網站幾個月前被駭了。他花了一個星期才把帳號拿回來，也用很痛的方式學到了幾個教訓。"
+    },
+    {
+     "en": "Lesson one: use a different password for every important account. If one password is stolen, the others stay safe. Strong passwords are long and hard to guess. Instead of short words like \"hugo123,\" try a passphrase made of several random words, such as \"purple-river-pencil-cloud.\" A phrase like that is easy for you to remember but extremely difficult for a computer program to crack.",
+     "zh": "第一課：每個重要帳號都用不同的密碼。這樣就算有一組密碼被偷，其他帳號還是安全的。強的密碼又長又難猜。與其用「hugo123」這種短字，不如試試由幾個隨機單字組成的密碼片語，例如「purple-river-pencil-cloud」。這樣的組合你自己很好記，電腦程式卻非常難破解。"
+    },
+    {
+     "en": "Lesson two: turn on two-step verification wherever you can. With this feature, logging in requires not only your password but also a code sent to your phone. Even if a stranger learns your password, they still cannot get in without that code. For the same reason, never share a code like this with anyone, even someone claiming to be a friend or a company employee.",
+     "zh": "第二課：只要可以，就開啟兩步驟驗證。有了這個功能，登入時不只要密碼，還需要一組傳到你手機的驗證碼。就算陌生人知道了你的密碼，沒有那組驗證碼還是進不去。也因為這樣，絕對不要把這種驗證碼給任何人，就算對方自稱是你的朋友或某家公司的員工也一樣。"
+    },
+    {
+     "en": "Lesson three: think before you share. Posting your school name, your daily schedule, or photos that show where you live can reveal more than you intend. Check your privacy settings so that only people you actually know can see your posts. Also, be suspicious of messages that try to create panic, such as \"Your account will be closed in one hour!\" Scammers count on people acting before they think. Hugo now treats his passwords the way he treats his house keys: he keeps them private and never lends them out.",
+     "zh": "第三課：分享之前先想一想。貼出你的學校名稱、每天的行程，或是看得出你住哪裡的照片，可能會透露超出你原本打算的資訊。檢查你的隱私設定，讓只有你真正認識的人看得到你的貼文。另外，對那些想製造恐慌的訊息要保持懷疑，像是「你的帳號將在一小時內被關閉！」詐騙的人就是靠大家還沒想清楚就先行動。Hugo 現在對待密碼就像對待家裡的鑰匙：好好收著，絕不借人。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號",
+    "acting": "行動",
+    "actually": "其實；真的",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "asked": "問；請求",
+    "back": "回來（get back 拿回）",
+    "before": "在…之前",
+    "broken": "（break into 闖入；入侵）",
+    "cannot": "不能",
+    "check": "檢查",
+    "claiming": "聲稱；自稱",
+    "closed": "關閉",
+    "cloud": "雲",
+    "code": "驗證碼；代碼",
+    "company": "公司",
+    "computer": "電腦",
+    "count": "（count on 依賴；指望）",
+    "crack": "破解",
+    "create": "製造",
+    "daily": "日常的",
+    "different": "不一樣的",
+    "difficult": "困難的",
+    "digital": "數位的",
+    "earlier": "較早的",
+    "easy": "簡單的",
+    "employee": "員工",
+    "even": "甚至；連",
+    "every": "每一個",
+    "extremely": "極度地",
+    "feature": "功能",
+    "flood": "大量湧入（a flood of 一大堆）",
+    "friend": "朋友",
+    "friends": "朋友們",
+    "front": "前面的（front door 大門）",
+    "gaming": "遊戲的；打電動的",
+    "get": "得到",
+    "guess": "猜測；猜",
+    "hacked": "被駭；被入侵",
+    "hadn't": "還沒有（had not）",
+    "hard": "（the hard way 吃了苦頭才學到）",
+    "hour": "小時",
+    "house": "房子",
+    "hugo": "雨果（名字，這裡是密碼的一部分）",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "instead": "反而；代替",
+    "intend": "打算；有意",
+    "keeps": "持續",
+    "keys": "鑰匙（複數）",
+    "know": "認識；知道",
+    "learned": "學會了",
+    "learns": "學習",
+    "lends": "借出",
+    "lesson": "教訓；課",
+    "lessons": "課程（複數）",
+    "like": "喜歡；像",
+    "link": "連結",
+    "live": "居住",
+    "locking": "鎖上",
+    "logging": "登入（logging in）",
+    "long": "長的；很久",
+    "made": "做（過去式）",
+    "media": "媒體（social media 社群媒體）",
+    "messages": "訊息",
+    "months": "月（複數）",
+    "more": "更多",
+    "morning": "早上",
+    "name": "名字",
+    "never": "從來沒有",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "others": "其他人",
+    "panic": "驚慌；恐慌",
+    "passphrase": "密碼片語（用幾個字組成的密碼）",
+    "password": "密碼",
+    "passwords": "密碼（複數）",
+    "pencil": "鉛筆",
+    "people": "人們",
+    "phone": "手機",
+    "photos": "照片",
+    "phrase": "詞組；說法",
+    "posting": "張貼；發文",
+    "posts": "貼文（複數）",
+    "privacy": "隱私",
+    "private": "私人的；私立的",
+    "program": "程式",
+    "purple": "紫色的",
+    "random": "隨機的",
+    "reason": "原因",
+    "remember": "記得",
+    "requires": "要求；規定",
+    "reveal": "透露；洩露",
+    "river": "河流",
+    "safe": "安全的；保住的",
+    "same": "一樣的",
+    "scammers": "詐騙者",
+    "schedule": "課表",
+    "school": "學校",
+    "see": "看見",
+    "send": "傳送",
+    "sent": "傳送（send 的過去式）",
+    "settings": "設定",
+    "several": "幾個",
+    "share": "分享",
+    "short": "短的",
+    "show": "顯示；看得出",
+    "site": "網站",
+    "social": "社群的",
+    "some": "一些",
+    "someone": "某人",
+    "stay": "住；待",
+    "step": "一步；舞步",
+    "still": "還是；仍然",
+    "stolen": "被偷的（steal 的過去分詞）",
+    "stranger": "陌生人",
+    "strong": "強烈的",
+    "such": "像是（such as）",
+    "suspicious": "可疑的；起疑的",
+    "think": "想；思考",
+    "three": "三",
+    "took": "拿；花（時間）；負責",
+    "treats": "對待",
+    "try": "試",
+    "turn": "（turn on 開啟）",
+    "two": "二",
+    "use": "使用",
+    "used": "使用",
+    "using": "使用",
+    "verification": "驗證",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "weird": "奇怪的",
+    "wherever": "無論在哪裡；只要",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "woke": "醒來（wake 的過去式）",
+    "words": "話；字"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How to protect your accounts and personal information online",
+      "How to play games on a hacked website",
+      "Why social media is bad for students",
+      "How to remember your friends' passwords"
+     ],
+     "answer": 0,
+     "explain": "文章用 Hugo 的經驗說明三個保護帳號和隱私的方法。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did someone get into Hugo's social media account?",
+     "options": [
+      "He had used the same password on a gaming site that was hacked.",
+      "He told a friend his password.",
+      "He left his phone at school.",
+      "He clicked on a link from his teacher."
+     ],
+     "answer": 0,
+     "explain": "第一段：using a password he had also used for a gaming site that had been hacked."
+    },
+    {
+     "type": "reading",
+     "prompt": "What does two-step verification require when you log in?",
+     "options": [
+      "Your password and a code sent to your phone",
+      "Only a long password",
+      "A photo of your face",
+      "Your school name and address"
+     ],
+     "answer": 0,
+     "explain": "第三段：not only your password but also a code sent to your phone."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the writer compare passwords to house keys?",
+     "options": [
+      "Both should be kept private and not shared.",
+      "Both are made of metal.",
+      "Both are easy to lose at school.",
+      "Both need to be changed every day."
+     ],
+     "answer": 0,
+     "explain": "Hugo 像保管鑰匙一樣保管密碼：收好、不借人，表示兩者都該保密。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"a flood of messages\" most likely means ___.",
+     "options": [
+      "a very large number of messages",
+      "messages about bad weather",
+      "messages that got wet",
+      "one short message"
+     ],
+     "answer": 0,
+     "explain": "很多朋友同時傳訊息來問，所以 a flood of 是「大量湧來的」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"suspicious\" mean?",
+     "options": [
+      "懷疑的；可疑的",
+      "隨機的",
+      "安全的",
+      "私人的"
+     ],
+     "answer": 0,
+     "explain": "be suspicious of… = 對…起疑心，例如製造恐慌的訊息。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "A passphrase made of several ___ words is easy to remember but hard to guess.",
+     "options": [
+      "random",
+      "private",
+      "suspicious",
+      "stolen"
+     ],
+     "answer": 0,
+     "explain": "由幾個「隨機」的單字組成，random。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "reveal",
+      "revenge",
+      "rebel",
+      "review"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 reveal（透露）。revenge 是報仇，rebel 是叛逆者，review 是複習。",
+     "speak": "reveal"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Too Shocking to Be True?",
+   "zhTitle": "驚人到不像真的？",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "source",
+     "pos": "n.",
+     "ipa": "/sɔːrs/",
+     "zh": "來源；消息來源",
+     "exEn": "Always check the source of a news story.",
+     "exZh": "一定要查新聞的來源。"
+    },
+    {
+     "en": "official",
+     "pos": "adj.",
+     "ipa": "/əˈfɪʃəl/",
+     "zh": "官方的；正式的",
+     "exEn": "The official website lists the new rules.",
+     "exZh": "官方網站上列出了新規定。"
+    },
+    {
+     "en": "confirm",
+     "pos": "v.",
+     "ipa": "/kənˈfɝːm/",
+     "zh": "證實；確認",
+     "exEn": "Please call to confirm the time of the meeting.",
+     "exZh": "請打電話確認開會時間。"
+    },
+    {
+     "en": "emotion",
+     "pos": "n.",
+     "ipa": "/ɪˈmoʊʃən/",
+     "zh": "情緒；情感",
+     "exEn": "Music can bring out strong emotions.",
+     "exZh": "音樂能引發強烈的情緒。"
+    },
+    {
+     "en": "reliable",
+     "pos": "adj.",
+     "ipa": "/rɪˈlaɪəbəl/",
+     "zh": "可靠的",
+     "exEn": "My old bike is slow but reliable.",
+     "exZh": "我的舊腳踏車很慢，但很可靠。"
+    },
+    {
+     "en": "misleading",
+     "pos": "adj.",
+     "ipa": "/ˌmɪsˈliːdɪŋ/",
+     "zh": "誤導人的",
+     "exEn": "The ad was misleading; the shoes were not really free.",
+     "exZh": "那則廣告很誤導人，鞋子根本不是免費的。"
+    },
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ipa": "/ˈevɪdəns/",
+     "zh": "證據",
+     "exEn": "The police found new evidence at the scene.",
+     "exZh": "警方在現場找到新證據。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "False information spreads quickly because it is often designed to make us feel something strong, such as fear, anger, or excitement.",
+     "zh": "假消息傳得很快，因為它常常被設計成讓我們產生強烈的感受，像是害怕、憤怒或興奮。",
+     "breakdown": [
+      [
+       "spreads quickly",
+       "散播得很快"
+      ],
+      [
+       "is designed to…",
+       "被設計來…（被動語態）"
+      ],
+      [
+       "such as…",
+       "像是…"
+      ]
+     ]
+    },
+    {
+     "en": "If a story is true and important, several reliable sources will usually be covering it.",
+     "zh": "如果一則新聞是真的而且很重要，通常會有好幾個可靠的來源在報導。",
+     "breakdown": [
+      [
+       "If…",
+       "如果…（條件句）"
+      ],
+      [
+       "reliable sources",
+       "可靠的來源"
+      ],
+      [
+       "will be covering it",
+       "會正在報導它（未來進行式）"
+      ]
+     ]
+    },
+    {
+     "en": "Rather, it means treating every surprising claim the way a detective treats a clue: as something to examine, not something to accept without evidence.",
+     "zh": "而是要像偵探看待線索一樣看待每一個驚人的說法：把它當成需要檢驗的東西，而不是沒有證據就直接接受。",
+     "breakdown": [
+      [
+       "Rather",
+       "反而；而是（轉折詞）"
+      ],
+      [
+       "the way a detective treats a clue",
+       "像偵探對待線索的方式"
+      ],
+      [
+       "something to examine",
+       "需要檢驗的東西（不定詞修飾名詞）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "During exam week, a message spread through Rico's class group chat: \"BREAKING: All tests canceled tomorrow because of a typhoon!\" Within minutes, dozens of students had forwarded it, and some stopped studying altogether. Rico, however, noticed something odd. The message included no link and no source, and the weather that evening was perfectly calm. A quick look at the official school website confirmed his doubts: the tests were still on.",
+     "zh": "考試週期間，Rico 班上的群組流傳一則訊息：「快訊：明天因颱風所有考試取消！」短短幾分鐘內，就有幾十個同學轉傳，有些人甚至完全不讀書了。不過 Rico 注意到一件怪事：這則訊息沒有連結、沒有來源，而且那天晚上天氣非常平靜。他很快看了一下學校的官方網站，證實了他的懷疑：考試照常舉行。"
+    },
+    {
+     "en": "False information spreads quickly because it is often designed to make us feel something strong, such as fear, anger, or excitement. When we are caught up in strong emotions, we tend to share first and think later. That is why the first rule is simple: if a post makes you react strongly, pause before you share it.",
+     "zh": "假消息傳得很快，因為它常常被設計成讓我們產生強烈的感受，像是害怕、憤怒或興奮。當我們被強烈的情緒帶著走，往往會先分享、後思考。所以第一條規則很簡單：如果一則貼文讓你反應很激烈，分享之前先停一下。"
+    },
+    {
+     "en": "Next, ask where the information came from. Is the source a trusted news organization, a government agency, or just an account with no name? Then look for other reports. If a story is true and important, several reliable sources will usually be covering it. If you can find it on only one website, be careful. It is also worth checking the date, since old stories are often shared again as if they were new.",
+     "zh": "接著，問問這個資訊是從哪裡來的。來源是值得信任的新聞機構、政府單位，還是一個沒有名字的帳號？然後找找看有沒有其他報導。如果一則新聞是真的而且很重要，通常會有好幾個可靠的來源在報導。如果你只在一個網站上找得到，就要小心了。檢查日期也很值得，因為舊新聞常常被當成新的再傳一次。"
+    },
+    {
+     "en": "Photos and videos deserve a second look as well. A real picture can be used in a misleading way, for example, by attaching a photo from one event to a story about another. Some images are edited or even created entirely by computers. None of this means you should trust nothing. Rather, it means treating every surprising claim the way a detective treats a clue: as something to examine, not something to accept without evidence. As Rico likes to say, \"A few seconds of checking can save you a lot of embarrassment.\"",
+     "zh": "照片和影片也值得再看一眼。一張真實的照片也可能被拿來誤導別人，例如把某個事件的照片配上另一個事件的報導。有些圖片經過修改，甚至完全是電腦做出來的。這些都不代表你什麼都不該相信，而是要像偵探看待線索一樣看待每一個驚人的說法：把它當成需要檢驗的東西，而不是沒有證據就直接接受。就像 Rico 常說的：「花幾秒鐘查證，可以讓你少丟很多臉。」"
+    }
+   ],
+   "gloss": {
+    "accept": "接受；錄取",
+    "account": "帳號",
+    "again": "再一次",
+    "agency": "機構（government agency 政府機關）",
+    "all": "全部",
+    "altogether": "完全地",
+    "anger": "憤怒",
+    "another": "另一個",
+    "ask": "問；要求",
+    "attaching": "附上；配上",
+    "because": "因為",
+    "before": "在…之前",
+    "breaking": "快訊（breaking news）",
+    "calm": "冷靜的",
+    "came": "來（過去式）",
+    "canceled": "取消（過去式）",
+    "careful": "小心的",
+    "caught": "（caught up in 被…捲入）",
+    "chat": "聊天",
+    "checking": "查看",
+    "claim": "說法；聲稱",
+    "class": "班級",
+    "clue": "線索",
+    "computers": "電腦",
+    "confirmed": "確認；證實（過去式）",
+    "covering": "報導",
+    "created": "建立（過去式）",
+    "date": "舞伴；約會對象；日期",
+    "deserve": "值得",
+    "designed": "設計（過去式）",
+    "detective": "偵探",
+    "doubts": "懷疑",
+    "dozens": "幾十個",
+    "during": "在…期間",
+    "edited": "被修改過的",
+    "embarrassment": "丟臉；尷尬",
+    "emotions": "情緒",
+    "entirely": "完全地",
+    "even": "甚至；連",
+    "evening": "晚上",
+    "event": "事件",
+    "every": "每一個",
+    "evidence": "證據",
+    "exam": "考試",
+    "examine": "檢查；檢驗",
+    "example": "例子",
+    "excitement": "興奮",
+    "false": "假的；錯誤的",
+    "fear": "恐懼",
+    "feel": "覺得",
+    "few": "一些；少數",
+    "find": "找到",
+    "first": "第一",
+    "forwarded": "轉寄（過去式）",
+    "government": "政府",
+    "group": "團體；一群",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "images": "影像（複數）",
+    "important": "重要的",
+    "included": "包括（過去式）",
+    "information": "資訊",
+    "later": "之後",
+    "likes": "喜歡",
+    "link": "連結",
+    "look": "看起來",
+    "lot": "很多（a lot of）",
+    "make": "做；製作",
+    "makes": "做",
+    "means": "意思是",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "misleading": "誤導人的",
+    "name": "名字",
+    "new": "新的",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "none": "沒有一個",
+    "nothing": "沒有東西",
+    "noticed": "注意到",
+    "odd": "奇怪的",
+    "official": "官方的",
+    "often": "常常",
+    "old": "舊的；老的",
+    "on": "（still on 照常舉行）",
+    "one": "一；一個",
+    "only": "只有",
+    "organization": "機構；組織",
+    "other": "其他的",
+    "pause": "暫停；停一下",
+    "perfectly": "完美地",
+    "photo": "照片",
+    "photos": "照片",
+    "picture": "照片；圖片",
+    "post": "貼文；發文",
+    "quick": "快速的",
+    "quickly": "很快地",
+    "rather": "（rather than 而不是）；反而",
+    "react": "反應",
+    "real": "真的",
+    "reliable": "可靠的",
+    "reports": "報導",
+    "rule": "規則",
+    "save": "使免於；省下",
+    "say": "說",
+    "school": "學校",
+    "second": "第二次的（a second look 再看一眼）",
+    "seconds": "秒",
+    "several": "幾個",
+    "share": "分享",
+    "shared": "分享（過去式）",
+    "shocking": "令人震驚的",
+    "should": "應該",
+    "simple": "簡單的",
+    "since": "因為",
+    "some": "一些",
+    "something": "某個東西",
+    "source": "來源",
+    "sources": "資料來源",
+    "spread": "散播；流傳（過去式）",
+    "spreads": "散播；流傳",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "stories": "故事",
+    "story": "故事",
+    "strong": "強烈的",
+    "strongly": "強烈地",
+    "students": "學生們",
+    "studying": "研究；讀書",
+    "such": "像是（such as）",
+    "surprising": "令人驚訝的",
+    "tend": "傾向",
+    "tests": "考試",
+    "think": "想；思考",
+    "through": "穿過",
+    "tomorrow": "明天",
+    "treating": "對待；看待",
+    "treats": "對待",
+    "true": "真實的",
+    "trust": "信任",
+    "trusted": "值得信任的",
+    "typhoon": "颱風",
+    "used": "使用",
+    "usually": "通常",
+    "videos": "影片（複數）",
+    "way": "方式（by the way 對了）",
+    "weather": "天氣",
+    "website": "網站",
+    "week": "星期",
+    "well": "好地；嗯",
+    "will": "將會",
+    "within": "在…之內",
+    "without": "沒有；不帶",
+    "worth": "值得"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Before sharing information, we should check whether it is true.",
+      "Typhoons often cause schools to cancel tests.",
+      "We should never trust any news online.",
+      "Photos are always more reliable than words."
+     ],
+     "answer": 0,
+     "explain": "文章教我們分享前先停下來、查來源、找其他報導、看日期、檢查照片。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What made Rico doubt the message about canceled tests?",
+     "options": [
+      "It had no link or source, and the weather was calm.",
+      "It was sent by his teacher.",
+      "It was written in another language.",
+      "It came from the official school website."
+     ],
+     "answer": 0,
+     "explain": "第一段：no link and no source, and the weather that evening was perfectly calm."
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does the writer say we should check the date of a story?",
+     "options": [
+      "Old stories are often shared again as if they were new.",
+      "News is only true on weekdays.",
+      "Dates show who wrote the story.",
+      "Newer stories are always false."
+     ],
+     "answer": 0,
+     "explain": "第三段：old stories are often shared again as if they were new."
+    },
+    {
+     "type": "infer",
+     "prompt": "Which would Rico most likely do before sharing a surprising post?",
+     "options": [
+      "Spend a few seconds checking if it is true",
+      "Forward it to everyone right away",
+      "Delete his group chat",
+      "Ask a stranger online what to do"
+     ],
+     "answer": 0,
+     "explain": "Rico 常說花幾秒鐘查證可以少丟很多臉，所以他會先查證。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"the tests were still on\" means the tests ___.",
+     "options": [
+      "would happen as planned",
+      "were on the teacher's desk",
+      "had been canceled",
+      "were easier than usual"
+     ],
+     "answer": 0,
+     "explain": "官網證實了 Rico 的懷疑——消息是假的，所以考試「照常舉行」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"reliable\" mean?",
+     "options": [
+      "可靠的",
+      "官方的",
+      "誤導人的",
+      "令人驚訝的"
+     ],
+     "answer": 0,
+     "explain": "reliable = 可靠的、值得信任的。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "A real photo can be used in a ___ way when it is attached to a story about a different event.",
+     "options": [
+      "misleading",
+      "reliable",
+      "official",
+      "calm"
+     ],
+     "answer": 0,
+     "explain": "真照片配上別的事件，就是用「誤導人的」方式使用，misleading。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "source",
+      "south",
+      "course",
+      "sorrow"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 source（來源）。south 是南方，course 是課程，sorrow 是悲傷。",
+     "speak": "source"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Ready for the Big Question",
+   "zhTitle": "面試、甄選不再腦袋空白",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "audition",
+     "pos": "v.",
+     "ipa": "/ɔːˈdɪʃən/",
+     "zh": "參加甄選；試鏡",
+     "exEn": "She auditioned for the school choir last week.",
+     "exZh": "她上週參加了學校合唱團的甄選。"
+    },
+    {
+     "en": "value",
+     "pos": "v.",
+     "ipa": "/ˈvæljuː/",
+     "zh": "重視",
+     "exEn": "Our coach values teamwork more than talent.",
+     "exZh": "我們教練重視團隊合作勝過天分。"
+    },
+    {
+     "en": "strength",
+     "pos": "n.",
+     "ipa": "/streŋkθ/",
+     "zh": "優點；長處",
+     "exEn": "Patience is one of his greatest strengths.",
+     "exZh": "耐心是他最大的優點之一。"
+    },
+    {
+     "en": "challenge",
+     "pos": "n.",
+     "ipa": "/ˈtʃælɪndʒ/",
+     "zh": "挑戰；難題",
+     "exEn": "Learning to swim was a big challenge for me.",
+     "exZh": "學游泳對我來說是一大挑戰。"
+    },
+    {
+     "en": "convincing",
+     "pos": "adj.",
+     "ipa": "/kənˈvɪnsɪŋ/",
+     "zh": "有說服力的",
+     "exEn": "He gave a convincing reason for being late.",
+     "exZh": "他對遲到給了一個有說服力的理由。"
+    },
+    {
+     "en": "genuine",
+     "pos": "adj.",
+     "ipa": "/ˈdʒenjuɪn/",
+     "zh": "真誠的；真正的",
+     "exEn": "Her smile was warm and genuine.",
+     "exZh": "她的笑容溫暖又真誠。"
+    },
+    {
+     "en": "preparation",
+     "pos": "n.",
+     "ipa": "/ˌprepəˈreɪʃən/",
+     "zh": "準備",
+     "exEn": "Good preparation makes a big test less scary.",
+     "exZh": "好好準備會讓大考沒那麼可怕。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "This gave her something specific to mention, which showed the interviewers that she had done her homework.",
+     "zh": "這讓她有具體的東西可以提，也讓面試官看出她事先做足了準備。",
+     "breakdown": [
+      [
+       "something specific to mention",
+       "可以提的具體事情"
+      ],
+      [
+       "which showed…",
+       "這一點表現出…（which 指前面整件事）"
+      ],
+      [
+       "had done her homework",
+       "做好了功課；事先準備過"
+      ]
+     ]
+    },
+    {
+     "en": "Stories like this are far more convincing than simply saying, \"I'm hardworking.\"",
+     "zh": "這樣的故事比單純說「我很認真」有說服力多了。",
+     "breakdown": [
+      [
+       "Stories like this",
+       "像這樣的故事"
+      ],
+      [
+       "far more convincing than…",
+       "比…有說服力得多"
+      ],
+      [
+       "simply saying",
+       "只是說"
+      ]
+     ]
+    },
+    {
+     "en": "Having learned how to present herself clearly, she now feels ready for whatever interviews the future brings.",
+     "zh": "學會了怎麼清楚地介紹自己之後，她現在覺得不管未來遇到什麼面試都準備好了。",
+     "breakdown": [
+      [
+       "Having learned…",
+       "學會…之後（完成式分詞構句）"
+      ],
+      [
+       "present herself",
+       "表現自己；介紹自己"
+      ],
+      [
+       "whatever interviews the future brings",
+       "未來帶來的任何面試"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "When Lena signed up to audition for the school broadcasting club, she spent hours practicing her reading voice but almost no time thinking about the interview that came afterward. So when a senior asked, \"Why do you want to join us?\" her mind went blank. She said something vague about liking to talk and left the room certain that she had failed. Fortunately, she got a second chance the following term, and this time she prepared differently.",
+     "zh": "Lena 報名參加學校廣播社的甄選時，花了好幾個小時練習朗讀的聲音，卻幾乎沒花時間想之後的面試。所以當一位學長問「你為什麼想加入我們？」時，她腦袋一片空白，只含糊地說了些自己喜歡講話之類的話，離開時很確定自己失敗了。幸好下學期她又有一次機會，這次她用不同的方法準備。"
+    },
+    {
+     "en": "Her first step was research. Before an interview, whether for a club, a scholarship, or a part-time job, find out what the group does and what it values. Lena listened to recordings of the club's past programs and noticed that they focused on student stories. This gave her something specific to mention, which showed the interviewers that she had done her homework.",
+     "zh": "她的第一步是做功課。面試之前，不管是社團、獎學金還是打工，都要先了解這個團體在做什麼、重視什麼。Lena 聽了社團以前節目的錄音，注意到他們的重點是學生的故事。這讓她有具體的東西可以提，也讓面試官看出她事先做足了準備。"
+    },
+    {
+     "en": "Next, she prepared for common questions. Interviewers often ask why you are interested, what your strengths are, and how you handled a challenge. Rather than memorizing answers, Lena wrote down a few real examples from her life. For instance, she described how she had organized a book sale for charity, explaining what went wrong and what she learned. Stories like this are far more convincing than simply saying, \"I'm hardworking.\"",
+     "zh": "接著，她準備了常見的問題。面試官常會問你為什麼有興趣、你的優點是什麼，以及你怎麼面對一次挑戰。Lena 沒有背答案，而是寫下幾個自己生活中的真實例子。例如，她描述自己怎麼辦了一場慈善二手書義賣，說明哪裡出了問題、她學到了什麼。這樣的故事比單純說「我很認真」有說服力多了。"
+    },
+    {
+     "en": "Finally, she practiced with a friend who played the role of interviewer, asking unexpected questions to keep her on her toes. On the day, Lena arrived early, made eye contact, and spoke at a steady pace. When asked at the end if she had any questions, she asked what new members usually do in their first month, showing genuine interest. She was accepted, but she believes the preparation itself was the real prize. Having learned how to present herself clearly, she now feels ready for whatever interviews the future brings.",
+     "zh": "最後，她找一個朋友扮演面試官陪她練習，問一些意想不到的問題，讓她保持警覺。面試當天，Lena 提早到場，和面試官有眼神接觸，說話速度平穩。最後被問到有沒有問題時，她問新社員第一個月通常做些什麼，表現出真誠的興趣。她錄取了，但她認為準備的過程本身才是真正的收穫。學會了怎麼清楚地介紹自己之後，她現在覺得不管未來遇到什麼面試都準備好了。"
+    }
+   ],
+   "gloss": {
+    "accepted": "被接受；錄取",
+    "afterward": "之後",
+    "almost": "幾乎",
+    "answers": "回答",
+    "any": "任何",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "asking": "問",
+    "audition": "參加甄選",
+    "before": "在…之前",
+    "believes": "相信；認為",
+    "blank": "空白的",
+    "book": "書",
+    "brings": "帶來",
+    "broadcasting": "廣播",
+    "came": "來（過去式）",
+    "certain": "確定的",
+    "challenge": "挑戰",
+    "chance": "機會",
+    "charity": "慈善（for charity 做慈善）",
+    "clearly": "清楚地",
+    "club": "社團",
+    "club's": "社團的",
+    "common": "常見的",
+    "contact": "接觸（eye contact 眼神接觸）",
+    "convincing": "以假亂真的；有說服力的",
+    "day": "天",
+    "described": "描述",
+    "differently": "不同地",
+    "done": "完成了",
+    "down": "向下",
+    "early": "初；早的",
+    "end": "結尾",
+    "examples": "例子（複數）",
+    "explaining": "解釋",
+    "eye": "眼睛（eye contact 眼神接觸）",
+    "failed": "失敗的",
+    "far": "遠遠地（far more 多得多）",
+    "feels": "覺得",
+    "few": "一些；少數",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "focused": "以…為重點（focused on）",
+    "following": "接下來的；下一個",
+    "fortunately": "幸好",
+    "friend": "朋友",
+    "future": "未來",
+    "gave": "給（過去式）",
+    "genuine": "真誠的；真正的",
+    "got": "得到；起來（過去式）",
+    "group": "團體；一群",
+    "handled": "處理；應付（過去式）",
+    "hardworking": "認真的；勤奮的",
+    "herself": "她自己",
+    "homework": "功課（do your homework 事先做功課）",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "instance": "（for instance 例如）",
+    "interest": "興趣",
+    "interested": "有興趣的",
+    "interview": "面試",
+    "interviewer": "面試官",
+    "interviewers": "面試官（複數）",
+    "interviews": "面試（複數）",
+    "itself": "本身",
+    "job": "工作",
+    "join": "參加",
+    "keep": "一直（keep + V-ing）；保留",
+    "learned": "學會了",
+    "left": "剩下；左邊；離開",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "liking": "喜歡",
+    "listened": "聽（過去式）",
+    "made": "做（過去式）",
+    "members": "成員；社員",
+    "memorizing": "背誦",
+    "mention": "提到",
+    "mind": "腦袋；心思",
+    "month": "月",
+    "more": "更多",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "noticed": "注意到",
+    "now": "現在",
+    "often": "常常",
+    "organized": "籌辦；主辦（過去式）",
+    "pace": "速度；步調",
+    "part": "（part-time job 打工）",
+    "past": "過去的",
+    "played": "扮演（過去式）",
+    "practiced": "練習了",
+    "practicing": "練習",
+    "preparation": "準備",
+    "prepared": "準備（過去式）",
+    "present": "介紹；表現（present herself）",
+    "prize": "收穫；獎賞",
+    "programs": "節目",
+    "questions": "問題（複數）",
+    "rather": "（rather than 而不是）；反而",
+    "reading": "閱讀",
+    "ready": "準備好的",
+    "real": "真的",
+    "recordings": "錄音",
+    "research": "研究；查資料",
+    "role": "角色（play the role of 扮演）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sale": "義賣；拍賣（book sale 書籍義賣）",
+    "saying": "說",
+    "scholarship": "獎學金",
+    "school": "學校",
+    "second": "第二；一秒",
+    "senior": "學長；學姊",
+    "showed": "給…看",
+    "showing": "表現出；顯示",
+    "signed": "（signed up 報名）",
+    "simply": "只是",
+    "something": "某個東西",
+    "specific": "具體的",
+    "spent": "花（時間）",
+    "spoke": "說話（speak 的過去式）",
+    "steady": "穩定的",
+    "step": "一步；舞步",
+    "stories": "故事",
+    "strengths": "優點；長處",
+    "student": "學生",
+    "talk": "說話",
+    "term": "學期",
+    "thinking": "想；思考",
+    "time": "時間；次",
+    "toes": "腳趾（on her toes 保持警覺）",
+    "unexpected": "突發的；意外的",
+    "usually": "通常",
+    "vague": "含糊的",
+    "values": "重視",
+    "voice": "聲音",
+    "want": "想要",
+    "went": "變得（went blank 變空白；went wrong 出錯）",
+    "whatever": "不管什麼",
+    "whether": "是否",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How good preparation can help you do well in an interview",
+      "Why broadcasting clubs are better than other clubs",
+      "How to organize a book sale for charity",
+      "Why you should memorize answers for interviews"
+     ],
+     "answer": 0,
+     "explain": "文章說 Lena 怎麼做功課、準備真實例子、和朋友練習，讓面試成功。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Lena learn from listening to the club's past programs?",
+     "options": [
+      "The club focused on student stories.",
+      "The club only accepted seniors.",
+      "The club needed a new music player.",
+      "The club's programs were too long."
+     ],
+     "answer": 0,
+     "explain": "第二段：noticed that they focused on student stories."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which question did Lena ask the interviewers at the end?",
+     "options": [
+      "What new members usually do in their first month",
+      "How many people would be accepted",
+      "When the club meetings ended each day",
+      "Why she had failed the first time"
+     ],
+     "answer": 0,
+     "explain": "第四段：she asked what new members usually do in their first month."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Lena's first interview go badly?",
+     "options": [
+      "She had not prepared for the questions at all.",
+      "She arrived very late.",
+      "The interviewers were unkind.",
+      "She had a cold and couldn't speak."
+     ],
+     "answer": 0,
+     "explain": "第一段說她只練朗讀，幾乎沒準備面試，被問問題時腦袋一片空白。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 4, \"to keep her on her toes\" most likely means to keep her ___.",
+     "options": [
+      "alert and ready for anything",
+      "standing up for a long time",
+      "dancing during the interview",
+      "quiet and calm"
+     ],
+     "answer": 0,
+     "explain": "朋友問意想不到的問題，是為了讓她「保持警覺、隨時應變」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"genuine\" mean?",
+     "options": [
+      "真誠的；真正的",
+      "模糊的",
+      "意外的",
+      "穩定的"
+     ],
+     "answer": 0,
+     "explain": "genuine = 真誠的。她的提問表現出真正的興趣。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Interviewers often ask what your ___ are, so think about what you are good at.",
+     "options": [
+      "strengths",
+      "auditions",
+      "challenges",
+      "recordings"
+     ],
+     "answer": 0,
+     "explain": "「你擅長什麼」就是你的優點，strengths。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "genuine",
+      "genius",
+      "gentle",
+      "general"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 genuine（真誠的）。genius 是天才，gentle 是溫和的，general 是一般的。",
+     "speak": "genuine"
+    }
+   ]
+  }
+ ]
+}

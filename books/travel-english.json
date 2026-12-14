@@ -1,0 +1,3649 @@
+{
+ "id": "travel-english",
+ "kind": "shorts",
+ "level": 5,
+ "title": "Travel English",
+ "titleZh": "旅行英文",
+ "author": "原創短文",
+ "levelNote": "L5・高二以上・多益閱讀風格・每篇約 220–270 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#2a7f62",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "出國旅行會讀到的十二種文件：機票訂位、飯店須知、博物館票價、觀光巴士、餐廳訂位、班機延誤、租車合約、行李遺失、旅行團行程、火車通行證、旅遊保險和意見調查回覆。用多益題型練習，下次出國就看得懂。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Email: Your Skyvale Airways Booking",
+   "zhTitle": "電子郵件：Skyvale 航空訂位確認",
+   "topic": "旅行",
+   "words": [
+    {
+     "en": "reference",
+     "pos": "n.",
+     "ipa": "/ˈrefərəns/",
+     "zh": "參考編號；代號（booking reference 訂位代號）",
+     "exEn": "Please write your order reference on the form.",
+     "exZh": "請把您的訂單編號寫在表格上。"
+    },
+    {
+     "en": "departure",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːrtʃɚ/",
+     "zh": "出發；起飛",
+     "exEn": "Our departure was delayed by heavy snow.",
+     "exZh": "我們因為大雪延後出發。"
+    },
+    {
+     "en": "terminal",
+     "pos": "n.",
+     "ipa": "/ˈtɝːmənəl/",
+     "zh": "（機場的）航廈",
+     "exEn": "International flights leave from Terminal 1.",
+     "exZh": "國際航班從第一航廈出發。"
+    },
+    {
+     "en": "allowance",
+     "pos": "n.",
+     "ipa": "/əˈlaʊəns/",
+     "zh": "限額；容許量",
+     "exEn": "Each student has a printing allowance of 50 pages.",
+     "exZh": "每個學生有 50 頁的列印額度。"
+    },
+    {
+     "en": "carry-on",
+     "pos": "adj.",
+     "ipa": "/ˈkæri ɑːn/",
+     "zh": "可隨身帶上飛機的",
+     "exEn": "My carry-on bag fits under the seat.",
+     "exZh": "我的隨身包放得進座位底下。"
+    },
+    {
+     "en": "boarding",
+     "pos": "n.",
+     "ipa": "/ˈbɔːrdɪŋ/",
+     "zh": "登機；上車",
+     "exEn": "Boarding will start in ten minutes.",
+     "exZh": "十分鐘後開始登機。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Please keep this number, as you will need it to manage your booking online or when you contact our customer service team.",
+     "zh": "請保留這個號碼，因為上網管理訂位或聯絡我們的客服團隊時都會用到。",
+     "breakdown": [
+      [
+       "Please keep this number",
+       "請保留這個號碼"
+      ],
+      [
+       "as you will need it",
+       "因為你會需要它"
+      ],
+      [
+       "to manage your booking online",
+       "上網管理你的訂位"
+      ]
+     ]
+    },
+    {
+     "en": "Additional bags can be added on our website at a lower price than at the airport.",
+     "zh": "加購行李可以在我們的網站上辦理，價格比在機場便宜。",
+     "breakdown": [
+      [
+       "Additional bags",
+       "額外的行李"
+      ],
+      [
+       "can be added",
+       "可以被加購"
+      ],
+      [
+       "at a lower price than at the airport",
+       "價格比在機場低"
+      ]
+     ]
+    },
+    {
+     "en": "Passengers who reach the gate after it closes will not be allowed to board.",
+     "zh": "登機門關閉後才抵達的旅客，將無法登機。",
+     "breakdown": [
+      [
+       "Passengers who reach the gate",
+       "抵達登機門的旅客"
+      ],
+      [
+       "after it closes",
+       "在它關閉之後"
+      ],
+      [
+       "will not be allowed to board",
+       "將不被允許登機"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: Teresa Kim; From: Skyvale Airways Reservations; Date: June 2; Subject: Your booking is confirmed",
+     "zh": "收件人：Teresa Kim；寄件人：Skyvale 航空訂位組；日期：六月二日；主旨：您的訂位已確認"
+    },
+    {
+     "en": "Dear Ms. Kim, Thank you for choosing Skyvale Airways. Your booking is confirmed, and your booking reference is SKV4471. Please keep this number, as you will need it to manage your booking online or when you contact our customer service team. Your flight, SV 218, departs from Taipei (TPE), Terminal 2, on Friday, July 18, at 11:40 P.M. It arrives in Vancouver (YVR) at 7:40 P.M. local time on the same day. You are in seat 34C, an aisle seat in Economy Class.",
+     "zh": "Kim 小姐您好：感謝您選擇 Skyvale 航空。您的訂位已經確認，訂位代號是 SKV4471。請保留這個號碼，因為上網管理訂位或聯絡我們的客服團隊時都會用到。您的班機 SV 218 將於七月十八日星期五晚上十一點四十分，從台北（TPE）第二航廈出發，並於當地時間同一天晚上七點四十分抵達溫哥華（YVR）。您的座位是 34C，經濟艙的靠走道座位。"
+    },
+    {
+     "en": "Your baggage allowance includes one checked bag of up to 23 kilograms and one carry-on bag of up to 7 kilograms. You may also bring one small personal item, such as a handbag or a laptop bag. Additional bags can be added on our website at a lower price than at the airport.",
+     "zh": "您的行李額度包含一件最多 23 公斤的託運行李，以及一件最多 7 公斤的隨身行李。您也可以再帶一件小型個人物品，例如手提包或筆電包。加購行李可以在我們的網站上辦理，價格比在機場便宜。"
+    },
+    {
+     "en": "Online check-in opens 24 hours before departure and closes 90 minutes before. If you check in online, you can change your seat for free and save your boarding pass to your phone. Boarding begins 45 minutes before departure, and the gate closes 20 minutes before the flight leaves. Passengers who reach the gate after it closes will not be allowed to board. Before you leave home, please check the entry requirements for your destination. We look forward to welcoming you on board. Skyvale Airways Reservations",
+     "zh": "線上報到在起飛前 24 小時開放，起飛前 90 分鐘關閉。如果您在線上辦理報到，就可以免費更換座位，並把登機證存在手機裡。登機在起飛前 45 分鐘開始，登機門則在班機起飛前 20 分鐘關閉。登機門關閉後才抵達的旅客，將無法登機。出門前，請先確認目的地的入境規定。我們期待歡迎您登機。Skyvale 航空訂位組 敬上"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "additional": "額外的",
+    "after": "在…之後",
+    "airport": "機場",
+    "airways": "航空公司",
+    "aisle": "走道",
+    "allowance": "限額；額度",
+    "allowed": "允許",
+    "arrives": "抵達",
+    "bag": "包包；行李",
+    "baggage": "行李",
+    "bags": "行李；包包（複數）",
+    "before": "在…之前",
+    "begins": "開始",
+    "board": "登機",
+    "boarding": "登機；boarding pass 登機證",
+    "booking": "預約；預訂",
+    "bring": "帶來",
+    "carry": "帶（carry-on 隨身的）",
+    "change": "改變",
+    "check": "辦理（check in 報到）",
+    "checked": "託運的（checked bag 託運行李）",
+    "choosing": "選擇",
+    "class": "艙等（Economy Class 經濟艙）",
+    "closes": "關閉",
+    "confirmed": "確認；證實（過去式）",
+    "contact": "聯絡",
+    "customer": "顧客",
+    "date": "日期",
+    "day": "天",
+    "dear": "親愛的",
+    "departs": "出發；起飛",
+    "departure": "出發",
+    "destination": "目的地",
+    "economy": "經濟艙（Economy Class）",
+    "entry": "入境",
+    "flight": "班機",
+    "forward": "（look forward to 期待）",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "gate": "登機門",
+    "handbag": "手提包",
+    "home": "家",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "includes": "包含",
+    "item": "物品",
+    "july": "七月",
+    "june": "六月",
+    "keep": "保留",
+    "kilograms": "公斤（複數）",
+    "laptop": "筆電",
+    "leave": "離開",
+    "leaves": "離開；起飛",
+    "local": "當地的",
+    "look": "（look forward to 期待）",
+    "lower": "較低的",
+    "m": "（p.m. 下午）",
+    "manage": "管理",
+    "minutes": "分鐘",
+    "ms": "女士（稱呼）",
+    "need": "需要",
+    "number": "號碼",
+    "one": "一；一個",
+    "online": "網路上",
+    "opens": "開放",
+    "p": "（p.m. 下午）",
+    "pass": "證（boarding pass 登機證）",
+    "passengers": "乘客（複數）",
+    "personal": "個人的",
+    "phone": "手機",
+    "please": "請；拜託",
+    "price": "價格",
+    "reach": "抵達",
+    "reference": "代號；編號（booking reference 訂位代號）",
+    "requirements": "規定；要求（複數）",
+    "reservations": "訂位組；訂位（複數）",
+    "same": "一樣的",
+    "save": "存（到）",
+    "seat": "座位",
+    "service": "服務；customer service 客服",
+    "small": "小的",
+    "subject": "主旨",
+    "such": "像是（such as）",
+    "taipei": "台北",
+    "team": "團隊",
+    "terminal": "航廈",
+    "thank": "謝謝",
+    "time": "時間；次",
+    "vancouver": "溫哥華",
+    "website": "網站",
+    "welcoming": "歡迎",
+    "will": "將會"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the email?",
+     "options": [
+      "To announce a change to a flight schedule",
+      "To confirm the details of a flight booking",
+      "To offer a passenger a seat upgrade",
+      "To ask a passenger to pay for extra baggage"
+     ],
+     "answer": 1,
+     "explain": "信一開頭就說「Your booking is confirmed」，接著列出班機、座位、行李和報到資訊，所以目的是確認訂位的細節。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How heavy can Ms. Kim's carry-on bag be?",
+     "options": [
+      "Up to 23 kilograms",
+      "Up to 20 kilograms",
+      "Up to 7 kilograms",
+      "Up to 45 kilograms"
+     ],
+     "answer": 2,
+     "explain": "第三段說「one carry-on bag of up to 7 kilograms」，隨身行李最多 7 公斤；23 公斤是託運行李。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What can Ms. Kim do if she checks in online?",
+     "options": [
+      "Get a free meal on the plane",
+      "Add one checked bag for free",
+      "Skip the line at the gate",
+      "Choose a different seat at no cost"
+     ],
+     "answer": 3,
+     "explain": "第四段說線上報到的話「you can change your seat for free」，可以免費換座位。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"additional\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "extra",
+      "heavy",
+      "personal",
+      "lost"
+     ],
+     "answer": 0,
+     "explain": "「Additional bags can be added」是說「額外的」行李可以加購，最接近 extra。"
+    },
+    {
+     "type": "infer",
+     "prompt": "By what time must Ms. Kim be at the gate?",
+     "options": [
+      "10:55 P.M.",
+      "11:20 P.M.",
+      "11:40 P.M.",
+      "7:40 P.M."
+     ],
+     "answer": 1,
+     "explain": "班機 11:40 P.M. 起飛，登機門「closes 20 minutes before the flight leaves」，所以最晚要在 11:20 P.M. 到登機門。10:55 是開始登機的時間。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about extra bags?",
+     "options": [
+      "They must weigh less than 7 kilograms.",
+      "They can only be added at the airport.",
+      "They cost less when they are added online.",
+      "They are free for Economy Class passengers."
+     ],
+     "answer": 2,
+     "explain": "信上說加購行李在網站上辦「at a lower price than at the airport」，可以推知上網加購比較便宜。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Guest Information: Harborlight Hotel",
+   "zhTitle": "住房須知：Harborlight 飯店",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "extend",
+     "pos": "v.",
+     "ipa": "/ɪkˈstend/",
+     "zh": "延長",
+     "exEn": "We decided to extend our trip by two days.",
+     "exZh": "我們決定把旅行延長兩天。"
+    },
+    {
+     "en": "availability",
+     "pos": "n.",
+     "ipa": "/əˌveɪləˈbɪləti/",
+     "zh": "（是否）有空位；可取得性",
+     "exEn": "Prices depend on the availability of rooms.",
+     "exZh": "價格要看還有沒有空房。"
+    },
+    {
+     "en": "deposit",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːzɪt/",
+     "zh": "押金；保證金",
+     "exEn": "You will get your deposit back when you return the key.",
+     "exZh": "歸還鑰匙時，押金就會退還給你。"
+    },
+    {
+     "en": "luggage",
+     "pos": "n.",
+     "ipa": "/ˈlʌɡɪdʒ/",
+     "zh": "行李",
+     "exEn": "He put his luggage in the trunk of the car.",
+     "exZh": "他把行李放進車子的後車廂。"
+    },
+    {
+     "en": "valuables",
+     "pos": "n.",
+     "ipa": "/ˈvæljəbəlz/",
+     "zh": "貴重物品",
+     "exEn": "Do not leave your valuables in the car.",
+     "exZh": "不要把貴重物品留在車上。"
+    },
+    {
+     "en": "housekeeping",
+     "pos": "n.",
+     "ipa": "/ˈhaʊsˌkiːpɪŋ/",
+     "zh": "（飯店的）房務部；客房清潔",
+     "exEn": "I called housekeeping to ask for more pillows.",
+     "exZh": "我打電話給房務部要多一點枕頭。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Other guests may check out late for a fee of $30, depending on availability.",
+     "zh": "其他房客則可以付 30 美元延後退房，但要視房間狀況而定。",
+     "breakdown": [
+      [
+       "check out late",
+       "延後退房"
+      ],
+      [
+       "for a fee of $30",
+       "付 30 美元的費用"
+      ],
+      [
+       "depending on availability",
+       "視是否有空檔而定"
+      ]
+     ]
+    },
+    {
+     "en": "It will be returned within five business days after checkout, as long as there are no extra charges.",
+     "zh": "只要沒有額外費用，這筆押金會在退房後五個工作天內退還。",
+     "breakdown": [
+      [
+       "within five business days",
+       "五個工作天內"
+      ],
+      [
+       "as long as",
+       "只要"
+      ],
+      [
+       "extra charges",
+       "額外費用"
+      ]
+     ]
+    },
+    {
+     "en": "If you prefer not to be disturbed, simply hang the green card on your door.",
+     "zh": "如果您不希望被打擾，只要把綠色的牌子掛在門上就可以了。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Harborlight Hotel: Guest Information. Welcome! We hope you enjoy your stay with us. Please take a moment to read the following information about our services.",
+     "zh": "Harborlight 飯店：住房須知。歡迎光臨！希望您在這裡住得愉快。請花一點時間閱讀以下關於本飯店服務的資訊。"
+    },
+    {
+     "en": "Check-in begins at 3:00 P.M., and checkout is at 11:00 A.M. If you would like to extend your stay or leave later than usual, please speak with the front desk. Late checkout until 1:00 P.M. is free for members of our Harbor Club. Other guests may check out late for a fee of $30, depending on availability. When you check in, a deposit of $50 per night will be held on your credit card. It will be returned within five business days after checkout, as long as there are no extra charges.",
+     "zh": "入住時間從下午三點開始，退房時間是上午十一點。如果您想延長住宿，或比平常晚一點離開，請洽櫃台。Harbor Club 會員可以免費延後退房到下午一點。其他房客則可以付 30 美元延後退房，但要視房間狀況而定。辦理入住時，我們會在您的信用卡上預先保留每晚 50 美元的押金。只要沒有額外費用，這筆押金會在退房後五個工作天內退還。"
+    },
+    {
+     "en": "If you arrive before your room is ready or need to leave your bags after checkout, our staff will be happy to store your luggage at no charge. Every room has a safe for passports and other valuables. Please note that the hotel is not responsible for items left outside the safe.",
+     "zh": "如果您抵達時房間還沒準備好，或退房後需要寄放包包，我們的員工很樂意免費幫您保管行李。每個房間都有保險箱，可以放護照和其他貴重物品。請注意，放在保險箱以外的物品，飯店恕不負責。"
+    },
+    {
+     "en": "Housekeeping cleans rooms daily between 9:00 A.M. and 3:00 P.M. If you prefer not to be disturbed, simply hang the green card on your door. Fresh towels are available at any time; just dial 0 from your room phone. Breakfast is served in the Lantern Room on the second floor from 6:30 to 10:00 A.M. Wi-Fi is free throughout the hotel, and the password is printed on your key card holder.",
+     "zh": "房務人員每天上午九點到下午三點之間打掃房間。如果您不希望被打擾，只要把綠色的牌子掛在門上就可以了。隨時都可以索取乾淨的毛巾，只要用房間電話撥 0 就好。早餐在二樓的 Lantern 廳供應，時間是早上六點半到十點。整間飯店都有免費 Wi-Fi，密碼印在您的房卡套上。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "any": "任何",
+    "arrive": "抵達",
+    "availability": "有空位；可供使用",
+    "available": "有空的；可用的",
+    "bags": "袋子",
+    "before": "在…之前",
+    "begins": "開始",
+    "between": "在…之間",
+    "breakfast": "早餐",
+    "business": "工作的（business days 工作天）",
+    "card": "卡（信用卡、房卡）",
+    "charge": "費用（at no charge 免費）",
+    "charges": "費用（複數）",
+    "check": "辦理（check in 入住、check out 退房）",
+    "checkout": "退房",
+    "cleans": "打掃",
+    "club": "俱樂部；會員組織",
+    "credit": "信用（credit card 信用卡）",
+    "daily": "每天",
+    "days": "天（複數）",
+    "depending": "視…而定（depending on）",
+    "deposit": "押金",
+    "desk": "櫃台（front desk）",
+    "dial": "撥（電話號碼）",
+    "disturbed": "被打擾",
+    "door": "門",
+    "enjoy": "享受",
+    "every": "每一個",
+    "extend": "延長",
+    "extra": "額外的",
+    "fee": "費用",
+    "fi": "（Wi-Fi 無線網路）",
+    "five": "五",
+    "floor": "樓層",
+    "following": "以下的",
+    "free": "免費的；空閒的",
+    "fresh": "新鮮的",
+    "front": "前面的（front desk 櫃台）",
+    "green": "綠色的",
+    "guest": "房客；客人",
+    "guests": "房客（複數）",
+    "hang": "掛",
+    "happy": "開心的",
+    "harbor": "港口（Harbor Club 為會員組織名）",
+    "harborlight": "Harborlight（飯店名）",
+    "has": "有",
+    "held": "預先保留（hold 的過去分詞）",
+    "holder": "套；夾（key card holder 房卡套）",
+    "hope": "希望",
+    "hotel": "飯店",
+    "housekeeping": "房務部；客房清潔",
+    "if": "如果（what if 萬一）",
+    "information": "資訊",
+    "items": "物品；項目",
+    "key": "鑰匙（key card 房卡）",
+    "lantern": "燈籠（Lantern Room 為餐廳名）",
+    "late": "晚；遲",
+    "later": "之後",
+    "leave": "離開",
+    "left": "留下；放著（leave 的過去分詞）",
+    "like": "想要（would like）",
+    "long": "（as long as 只要）",
+    "luggage": "行李",
+    "m": "（p.m. 下午）",
+    "members": "成員；社員",
+    "moment": "片刻；一下子",
+    "need": "需要",
+    "night": "晚上",
+    "note": "注意（please note 請注意）",
+    "other": "其他的",
+    "outside": "在…外面",
+    "p": "（p.m. 下午）",
+    "passports": "護照（複數）",
+    "password": "密碼",
+    "per": "每",
+    "phone": "手機",
+    "please": "請；拜託",
+    "prefer": "偏好",
+    "printed": "印好的",
+    "read": "讀",
+    "ready": "準備好的",
+    "responsible": "負責任的",
+    "returned": "退還（過去分詞）",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "safe": "保險箱",
+    "second": "第二",
+    "served": "供應（過去分詞）",
+    "services": "服務（複數）",
+    "simply": "只是",
+    "speak": "說話",
+    "staff": "員工",
+    "stay": "住；待",
+    "store": "保管；存放",
+    "take": "花（時間）",
+    "throughout": "遍及（整間）",
+    "time": "時間；次",
+    "towels": "毛巾",
+    "until": "直到",
+    "usual": "平常的",
+    "valuables": "貴重物品",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "wi": "（Wi-Fi 無線網路）",
+    "will": "將會",
+    "within": "在…之內"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the information?",
+     "options": [
+      "To advertise a new hotel to travelers",
+      "To list job openings at a hotel",
+      "To explain hotel services and rules to guests",
+      "To ask guests to join the Harbor Club"
+     ],
+     "answer": 2,
+     "explain": "開頭說「read the following information about our services」，接著說明入住退房、押金、行李、打掃、早餐等，是給房客的服務與規定說明。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When will the deposit be returned?",
+     "options": [
+      "As soon as the guest checks in",
+      "On the guest's last night",
+      "At the end of the month",
+      "Within five business days after checkout"
+     ],
+     "answer": 3,
+     "explain": "第二段說押金「will be returned within five business days after checkout」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How can guests get fresh towels?",
+     "options": [
+      "By calling from the room phone",
+      "By hanging a card on the door",
+      "By visiting the Lantern Room",
+      "By waiting until 3:00 P.M."
+     ],
+     "answer": 0,
+     "explain": "第四段說要毛巾「just dial 0 from your room phone」，用房間電話撥 0 就可以。掛牌子是「請勿打擾」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"store\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "sell",
+      "keep",
+      "open",
+      "carry"
+     ],
+     "answer": 1,
+     "explain": "「store your luggage at no charge」是免費幫你「保管」行李，最接近 keep。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Harbor Club members?",
+     "options": [
+      "They do not need to pay a deposit.",
+      "They receive free breakfast every day.",
+      "They can leave at 1:00 P.M. without paying extra.",
+      "They can check in before 3:00 P.M."
+     ],
+     "answer": 2,
+     "explain": "文中說延後退房到下午一點「is free for members of our Harbor Club」，所以會員一點才走也不用多付錢。其他選項都沒提到。"
+    },
+    {
+     "type": "infer",
+     "prompt": "A guest checks in for three nights. How much will most likely be held on the guest's credit card?",
+     "options": [
+      "$50",
+      "$30",
+      "$180",
+      "$150"
+     ],
+     "answer": 3,
+     "explain": "押金是「$50 per night」，住三晚就是 50 × 3 = 150 美元。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Web Page: Ironpoint Maritime Museum",
+   "zhTitle": "網頁：Ironpoint 海事博物館導覽與票價",
+   "topic": "文化",
+   "words": [
+    {
+     "en": "admission",
+     "pos": "n.",
+     "ipa": "/ədˈmɪʃən/",
+     "zh": "入場費；入場",
+     "exEn": "Admission to the park is free on Sundays.",
+     "exZh": "星期天公園免費入場。"
+    },
+    {
+     "en": "eligible",
+     "pos": "adj.",
+     "ipa": "/ˈelɪdʒəbəl/",
+     "zh": "有資格的；符合條件的",
+     "exEn": "Students under 18 are eligible for a discount.",
+     "exZh": "未滿 18 歲的學生可以享有折扣。"
+    },
+    {
+     "en": "guided",
+     "pos": "adj.",
+     "ipa": "/ˈɡaɪdɪd/",
+     "zh": "有人導覽的",
+     "exEn": "We took a guided walk through the old town.",
+     "exZh": "我們參加了老城區的導覽散步行程。"
+    },
+    {
+     "en": "entrance",
+     "pos": "n.",
+     "ipa": "/ˈentrəns/",
+     "zh": "入口",
+     "exEn": "Let's meet at the entrance of the zoo.",
+     "exZh": "我們在動物園入口見面吧。"
+    },
+    {
+     "en": "duration",
+     "pos": "n.",
+     "ipa": "/duˈreɪʃən/",
+     "zh": "持續時間；為期",
+     "exEn": "The duration of the flight is about three hours.",
+     "exZh": "這班飛機的飛行時間大約三小時。"
+    },
+    {
+     "en": "exhibit",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪbɪt/",
+     "zh": "展覽品；展覽",
+     "exEn": "The dinosaur exhibit is very popular with kids.",
+     "exZh": "恐龍展很受小朋友歡迎。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Visitors aged 65 and over are eligible for the student price.",
+     "zh": "65 歲以上的參觀者可以享有學生票價。",
+     "breakdown": [
+      [
+       "Visitors aged 65 and over",
+       "65 歲以上的參觀者"
+      ],
+      [
+       "are eligible for",
+       "有資格享有"
+      ]
+     ]
+    },
+    {
+     "en": "Groups are limited to 20 people, and places are given out at the ticket desk on a first-come, first-served basis.",
+     "zh": "每團限 20 人，名額在售票處依先到先得的方式發放。",
+     "breakdown": [
+      [
+       "are limited to 20 people",
+       "限制在 20 人"
+      ],
+      [
+       "are given out",
+       "被發放"
+      ],
+      [
+       "on a first-come, first-served basis",
+       "以先到先得的方式"
+      ]
+     ]
+    },
+    {
+     "en": "During this period, all ticket prices will be reduced by $3.",
+     "zh": "在這段期間，所有票價都會減少 3 美元。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ironpoint Maritime Museum: Plan Your Visit. The museum is open from Tuesday to Sunday, 9:30 A.M. to 5:30 P.M., and is closed on Mondays except public holidays. Last entry is one hour before closing time.",
+     "zh": "Ironpoint 海事博物館：參觀資訊。本館開放時間為星期二到星期日，上午九點半到下午五點半；星期一休館，國定假日除外。最後入館時間為閉館前一小時。"
+    },
+    {
+     "en": "Admission: Adults, $16; students with a school ID, $10; children aged 6 to 12, $8; children under 6, free. Visitors aged 65 and over are eligible for the student price. A family ticket for two adults and up to three children costs $42. On the first Sunday of every month, admission is free for local residents, but space is limited, so please arrive early.",
+     "zh": "門票：成人 16 美元；持學生證的學生 10 美元；6 到 12 歲兒童 8 美元；未滿 6 歲兒童免費。65 歲以上的參觀者可以享有學生票價。家庭票（兩位成人加最多三位兒童）42 美元。每個月的第一個星期天，本地居民免費入場，但名額有限，請早點來。"
+    },
+    {
+     "en": "Free guided tours begin at the main entrance at 10:00 A.M., 1:00 P.M., and 3:00 P.M. Each tour has a duration of about 50 minutes and visits the museum's three most popular exhibits, including a full-size fishing boat that is about 100 years old. Groups are limited to 20 people, and places are given out at the ticket desk on a first-come, first-served basis. Tours in Spanish and Japanese are offered on Saturdays at 11:00 A.M. Visitors who prefer to explore on their own may rent an audio guide for $4. It is available in six languages.",
+     "zh": "免費導覽在上午十點、下午一點和下午三點從大門口出發。每場導覽大約 50 分鐘，會參觀館內最受歡迎的三件展品，包括一艘大約有一百年歷史的實物大小漁船。每團限 20 人，名額在售票處依先到先得的方式發放。西班牙語和日語導覽在每週六上午十一點舉行。喜歡自己逛的參觀者，可以花 4 美元租借語音導覽機，共有六種語言。"
+    },
+    {
+     "en": "Please note: The Lighthouse Gallery on the top floor will be closed from October 6 to 20 while a new exhibit is being installed. During this period, all ticket prices will be reduced by $3.",
+     "zh": "請注意：頂樓的燈塔展廳將在十月六日到二十日關閉，以布置新的展覽。在這段期間，所有票價都會減少 3 美元。"
+    }
+   ],
+   "gloss": {
+    "admission": "門票；入場",
+    "adults": "成人（複數）",
+    "aged": "…歲的",
+    "all": "全部",
+    "arrive": "抵達",
+    "audio": "聲音的（audio guide 語音導覽機）",
+    "available": "有空的；可用的",
+    "basis": "方式；原則",
+    "before": "在…之前",
+    "begin": "開始",
+    "boat": "船",
+    "children": "兒童（child 的複數）",
+    "closed": "關閉的；休館的",
+    "closing": "關門；閉館",
+    "come": "來（first-come 先到的）",
+    "costs": "要價；花費",
+    "desk": "櫃台（ticket desk 售票處）",
+    "duration": "持續時間",
+    "during": "在…期間",
+    "each": "每一個",
+    "early": "早",
+    "eligible": "有資格的",
+    "entrance": "入口",
+    "entry": "入場；進入",
+    "every": "每一個",
+    "except": "除了",
+    "exhibit": "展覽；展品",
+    "exhibits": "展覽品（複數）",
+    "explore": "探索；逛",
+    "family": "家庭（host family 寄宿家庭）",
+    "first": "第一；先",
+    "fishing": "捕魚的（fishing boat 漁船）",
+    "floor": "地板",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "gallery": "展廳；展覽室",
+    "given": "被給予",
+    "groups": "團體；組",
+    "guide": "導覽（audio guide 語音導覽機）",
+    "guided": "有人導覽的",
+    "has": "有",
+    "holidays": "假日（複數）",
+    "hour": "小時",
+    "id": "證件（school ID 學生證）",
+    "including": "包括",
+    "installed": "安裝；布置（過去分詞）",
+    "japanese": "日語",
+    "languages": "語言（複數）",
+    "last": "最後的",
+    "lighthouse": "燈塔",
+    "limited": "有限的",
+    "local": "當地的",
+    "m": "（p.m. 下午）",
+    "main": "主要的",
+    "maritime": "海事的；航海的",
+    "minutes": "分鐘",
+    "mondays": "星期一（複數）",
+    "month": "月",
+    "most": "大部分",
+    "museum": "博物館",
+    "museum's": "博物館的",
+    "new": "新的",
+    "note": "紙條；筆記",
+    "october": "十月",
+    "offered": "提供（過去分詞）",
+    "old": "…歲的；舊的",
+    "one": "一；一個",
+    "open": "打開",
+    "own": "自己的",
+    "p": "（p.m. 下午）",
+    "people": "人們",
+    "period": "期間",
+    "places": "名額（複數）",
+    "plan": "規劃",
+    "please": "請；拜託",
+    "popular": "受歡迎的",
+    "prefer": "偏好",
+    "price": "價格",
+    "prices": "價格（複數）",
+    "public": "公共的",
+    "reduced": "減少",
+    "rent": "租借",
+    "residents": "居民",
+    "saturdays": "星期六（複數；每週六）",
+    "school": "學校",
+    "served": "服務（first-come, first-served 先到先得）",
+    "six": "六",
+    "size": "尺寸（full-size 實物大小的）",
+    "space": "空間；名額",
+    "spanish": "西班牙文",
+    "student": "學生",
+    "students": "學生們",
+    "sunday": "星期天",
+    "three": "三",
+    "ticket": "票",
+    "time": "時間；次",
+    "top": "頂端；最上面的",
+    "tour": "導覽",
+    "tours": "導覽（複數）",
+    "tuesday": "星期二",
+    "two": "二",
+    "under": "在…下面",
+    "visit": "參觀",
+    "visitors": "訪客（複數）",
+    "visits": "參觀",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the web page?",
+     "options": [
+      "To announce the opening of a new museum",
+      "To ask for volunteers to lead tours",
+      "To describe the history of fishing boats",
+      "To give information to people planning a museum visit"
+     ],
+     "answer": 3,
+     "explain": "標題是「Plan Your Visit」，內容是開放時間、票價、導覽和展廳關閉通知，都是給要來參觀的人的資訊。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much does a 70-year-old visitor pay for a ticket in September?",
+     "options": [
+      "$10",
+      "$16",
+      "$8",
+      "$13"
+     ],
+     "answer": 0,
+     "explain": "「Visitors aged 65 and over are eligible for the student price」，學生票是 10 美元。九月不在十月的降價期間，所以是 10 美元。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How can visitors join a free guided tour?",
+     "options": [
+      "By booking on the museum's website",
+      "By getting a place at the ticket desk",
+      "By paying $4 at the entrance",
+      "By calling the museum a day early"
+     ],
+     "answer": 1,
+     "explain": "第三段說導覽名額「are given out at the ticket desk on a first-come, first-served basis」，要到售票處拿名額。4 美元是租語音導覽機。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"installed\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "taken away",
+      "cleaned",
+      "set up",
+      "sold"
+     ],
+     "answer": 2,
+     "explain": "「while a new exhibit is being installed」是新展覽正在「布置、安裝」，最接近 set up。"
+    },
+    {
+     "type": "infer",
+     "prompt": "A visitor arrives at the museum at 4:45 P.M. on a Friday. What will most likely happen?",
+     "options": [
+      "The visitor can join a guided tour.",
+      "The visitor will get in for free.",
+      "The visitor will pay $3 less.",
+      "The visitor will not be allowed to enter."
+     ],
+     "answer": 3,
+     "explain": "博物館五點半關門，「Last entry is one hour before closing time」，也就是最晚四點半入館，四點四十五分到就進不去了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why will ticket prices be lower in October?",
+     "options": [
+      "Part of the museum will be closed.",
+      "The museum is celebrating its birthday.",
+      "Fewer tours will be offered.",
+      "The audio guides are being repaired."
+     ],
+     "answer": 0,
+     "explain": "最後一段說燈塔展廳十月六日到二十日關閉，「During this period, all ticket prices will be reduced by $3」，因為有一部分展區不開放。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Brochure: Port Ellison City Loop",
+   "zhTitle": "簡介：Port Ellison 城市觀光巴士",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "landmark",
+     "pos": "n.",
+     "ipa": "/ˈlændmɑːrk/",
+     "zh": "地標",
+     "exEn": "The old clock tower is a famous landmark in our town.",
+     "exZh": "那座舊鐘塔是我們鎮上有名的地標。"
+    },
+    {
+     "en": "board",
+     "pos": "v.",
+     "ipa": "/bɔːrd/",
+     "zh": "登上（車、船、飛機）",
+     "exEn": "Please show your ticket when you board the train.",
+     "exZh": "上火車時請出示車票。"
+    },
+    {
+     "en": "route",
+     "pos": "n.",
+     "ipa": "/ruːt/",
+     "zh": "路線",
+     "exEn": "This bus route goes past my school.",
+     "exZh": "這條公車路線會經過我們學校。"
+    },
+    {
+     "en": "scenic",
+     "pos": "adj.",
+     "ipa": "/ˈsiːnɪk/",
+     "zh": "風景優美的",
+     "exEn": "We took the scenic road along the river.",
+     "exZh": "我們走了沿著河邊、風景很美的那條路。"
+    },
+    {
+     "en": "commentary",
+     "pos": "n.",
+     "ipa": "/ˈkɑːmənteri/",
+     "zh": "解說；講解",
+     "exEn": "The video has commentary in English and Chinese.",
+     "exZh": "這支影片有英文和中文的解說。"
+    },
+    {
+     "en": "consecutive",
+     "pos": "adj.",
+     "ipa": "/kənˈsekjətɪv/",
+     "zh": "連續的",
+     "exEn": "It rained for five consecutive days.",
+     "exZh": "連續下了五天雨。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "With one ticket, you can get off at any stop, explore at your own pace, and board the next bus whenever you are ready.",
+     "zh": "只要一張票，你就可以在任何一站下車，用自己的步調逛，準備好了再搭下一班車。",
+     "breakdown": [
+      [
+       "get off at any stop",
+       "在任何一站下車"
+      ],
+      [
+       "at your own pace",
+       "用自己的步調"
+      ],
+      [
+       "whenever you are ready",
+       "在你準備好的任何時候"
+      ]
+     ]
+    },
+    {
+     "en": "It is the more scenic of the two, but buses run only every 30 minutes, so check the timetable at each stop.",
+     "zh": "它是兩條路線中風景比較美的，但每 30 分鐘才一班，所以請看每一站的時刻表。",
+     "breakdown": [
+      [
+       "the more scenic of the two",
+       "兩者之中風景比較美的"
+      ],
+      [
+       "run only every 30 minutes",
+       "每 30 分鐘才開一班"
+      ]
+     ]
+    },
+    {
+     "en": "The 48-hour ticket must be used on two consecutive days.",
+     "zh": "48 小時票必須在連續的兩天內使用。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "Port Ellison City Loop: See the City Your Way. The City Loop is an open-top sightseeing bus that connects 14 of Port Ellison's best-known landmarks. With one ticket, you can get off at any stop, explore at your own pace, and board the next bus whenever you are ready.",
+     "zh": "Port Ellison 城市環線：用你的方式看城市。城市環線是一種敞篷觀光巴士，串連 Port Ellison 十四個最有名的地標。只要一張票，你就可以在任何一站下車，用自己的步調逛，準備好了再搭下一班車。"
+    },
+    {
+     "en": "There are two routes. The Red Route travels through the Old Town, passing the Clock Tower, the Fish Market, and the Royal Gardens. A full trip takes about 75 minutes, and buses come every 15 minutes. The Blue Route follows the coast to Gull Point and the Harbor Bridge. It is the more scenic of the two, but buses run only every 30 minutes, so check the timetable at each stop. Both routes start and finish at Central Station (Stop 1), where you can change from one route to the other.",
+     "zh": "共有兩條路線。紅線穿過舊城區，會經過鐘塔、魚市場和皇家花園，繞一圈大約 75 分鐘，每 15 分鐘一班。藍線沿著海岸開往海鷗角和港灣大橋。它是兩條路線中風景比較美的，但每 30 分鐘才一班，所以請看每一站的時刻表。兩條路線的起點和終點都是中央車站（第 1 站），可以在那裡換搭另一條路線。"
+    },
+    {
+     "en": "Every bus offers free Wi-Fi and recorded commentary in eight languages. Simply plug in the earphones provided and choose your language on the screen beside your seat.",
+     "zh": "每輛車都有免費 Wi-Fi 和八種語言的錄音解說。只要插上車上提供的耳機，在座位旁的螢幕選擇語言就可以了。"
+    },
+    {
+     "en": "A 24-hour ticket costs $29, and a 48-hour ticket costs $39. The 48-hour ticket must be used on two consecutive days. Tickets bought online are 10 percent cheaper than those bought on the bus, and children under 5 ride free. Buses run from 9:00 A.M. to 6:00 P.M. from April to October and until 5:00 P.M. during the rest of the year. Please note that the top deck may be closed in heavy rain.",
+     "zh": "24 小時票 29 美元，48 小時票 39 美元。48 小時票必須在連續的兩天內使用。網路購票比在車上買便宜一成，未滿 5 歲的兒童免費搭乘。四月到十月的營運時間是上午九點到下午六點，其他月份則到下午五點。請注意，下大雨時上層座位可能會關閉。"
+    }
+   ],
+   "gloss": {
+    "any": "任何",
+    "april": "四月",
+    "beside": "在…旁邊",
+    "best": "最好的",
+    "blue": "藍色的",
+    "board": "搭上（車）",
+    "both": "兩個都",
+    "bought": "買（buy 的過去分詞）",
+    "bridge": "橋",
+    "bus": "公車",
+    "buses": "公車（複數）",
+    "central": "中央的",
+    "change": "換（車、路線）",
+    "cheaper": "比較便宜的",
+    "check": "檢查",
+    "children": "兒童（child 的複數）",
+    "choose": "選擇",
+    "city": "城市",
+    "clock": "時鐘",
+    "closed": "閉上；關上",
+    "coast": "海岸",
+    "come": "來",
+    "commentary": "解說",
+    "connects": "連接",
+    "consecutive": "連續的",
+    "costs": "要價",
+    "days": "天（複數）",
+    "deck": "（巴士的）層（top deck 上層）",
+    "during": "在…期間",
+    "each": "每一個",
+    "earphones": "耳機",
+    "eight": "八",
+    "every": "每一個",
+    "explore": "探索；逛",
+    "fi": "（Wi-Fi 無線網路）",
+    "finish": "結束",
+    "fish": "魚",
+    "follows": "沿著",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "gardens": "花園（複數）",
+    "get": "（get off 下車）",
+    "gull": "海鷗",
+    "harbor": "港口；港灣",
+    "heavy": "大的（heavy rain 大雨）",
+    "hour": "小時",
+    "known": "知名的（best-known 最有名的）",
+    "landmarks": "地標（複數）",
+    "language": "語言",
+    "languages": "語言（複數）",
+    "loop": "環線；環狀路線",
+    "m": "（p.m. 下午）",
+    "market": "市場",
+    "minutes": "分鐘",
+    "more": "更多",
+    "must": "必須",
+    "next": "下一個",
+    "note": "注意（please note 請注意）",
+    "october": "十月",
+    "offers": "提供",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "open": "敞開的（open-top 敞篷的）",
+    "other": "其他的",
+    "own": "自己的",
+    "p": "（p.m. 下午）",
+    "pace": "步調；速度",
+    "passing": "經過",
+    "percent": "百分之…",
+    "please": "請；拜託",
+    "plug": "插（plug in 插上）",
+    "point": "岬角（Gull Point 為地名）",
+    "port": "港口（Port Ellison 為城市名）",
+    "provided": "提供（過去分詞）",
+    "rain": "雨",
+    "ready": "準備好的",
+    "recorded": "錄好的",
+    "red": "紅色的",
+    "rest": "其餘部分（the rest of）",
+    "ride": "搭乘",
+    "route": "路線",
+    "routes": "路線（複數）",
+    "royal": "皇家的",
+    "run": "（車）行駛；營運",
+    "scenic": "風景優美的",
+    "screen": "螢幕；銀幕",
+    "seat": "座位",
+    "see": "看見",
+    "sightseeing": "觀光的",
+    "simply": "只是",
+    "start": "開始",
+    "station": "車站",
+    "stop": "站；停靠站",
+    "takes": "花（時間）",
+    "through": "穿過",
+    "ticket": "票",
+    "tickets": "票（複數）",
+    "timetable": "時刻表",
+    "top": "上層；頂部（open-top 敞篷的）",
+    "tower": "塔",
+    "town": "城鎮",
+    "travels": "行駛；行經",
+    "trip": "一趟",
+    "two": "二",
+    "under": "在…下面",
+    "until": "直到",
+    "used": "使用",
+    "way": "方式（by the way 對了）",
+    "whenever": "每當",
+    "wi": "（Wi-Fi 無線網路）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the brochure mainly about?",
+     "options": [
+      "A sightseeing bus service",
+      "A new train station",
+      "A walking tour of the Old Town",
+      "A boat trip along the coast"
+     ],
+     "answer": 0,
+     "explain": "開頭就說「The City Loop is an open-top sightseeing bus」，整篇介紹路線、解說、票價和時間，是觀光巴士服務。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where can riders change from one route to the other?",
+     "options": [
+      "At the Clock Tower",
+      "At Central Station",
+      "At Gull Point",
+      "At the Harbor Bridge"
+     ],
+     "answer": 1,
+     "explain": "第二段說兩條路線都在 Central Station 起訖，「where you can change from one route to the other」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do riders need to do to hear the commentary?",
+     "options": [
+      "Download an app before boarding",
+      "Pay an extra fee to the driver",
+      "Use earphones and pick a language on a screen",
+      "Sit on the top deck of the bus"
+     ],
+     "answer": 2,
+     "explain": "第三段說「plug in the earphones provided and choose your language on the screen」，插耳機、在螢幕選語言。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"pace\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "map",
+      "price",
+      "seat",
+      "speed"
+     ],
+     "answer": 3,
+     "explain": "「explore at your own pace」是用自己的「步調、速度」逛，最接近 speed。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about riders who want to visit the Harbor Bridge?",
+     "options": [
+      "They may have to wait longer for a bus.",
+      "They must buy a 48-hour ticket.",
+      "They can only go there in the morning.",
+      "They should get off at the Fish Market."
+     ],
+     "answer": 0,
+     "explain": "港灣大橋在藍線上，而藍線「run only every 30 minutes」，比紅線的 15 分鐘一班少，所以可能要等比較久。"
+    },
+    {
+     "type": "infer",
+     "prompt": "A tourist uses a 48-hour ticket for the first time on a Monday. On which other day can the ticket be used?",
+     "options": [
+      "Wednesday",
+      "Tuesday",
+      "Sunday",
+      "Any day that week"
+     ],
+     "answer": 1,
+     "explain": "48 小時票「must be used on two consecutive days」，星期一用了，另一天只能是連續的星期二。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Email: Your Table at The Copper Ladle",
+   "zhTitle": "電子郵件：Copper Ladle 餐廳訂位確認",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "party",
+     "pos": "n.",
+     "ipa": "/ˈpɑːrti/",
+     "zh": "（一起行動的）一群人；一行人",
+     "exEn": "The waiter asked, \"How many people are in your party?\"",
+     "exZh": "服務生問：「你們一共幾位？」"
+    },
+    {
+     "en": "patio",
+     "pos": "n.",
+     "ipa": "/ˈpætioʊ/",
+     "zh": "露天座位區；露台",
+     "exEn": "We had lunch on the patio because it was sunny.",
+     "exZh": "因為天氣晴朗，我們在露天座位區吃午餐。"
+    },
+    {
+     "en": "dietary",
+     "pos": "adj.",
+     "ipa": "/ˈdaɪəteri/",
+     "zh": "飲食的",
+     "exEn": "Please tell the school about any dietary needs.",
+     "exZh": "如果有任何飲食需求，請告訴學校。"
+    },
+    {
+     "en": "notice",
+     "pos": "n.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "事先通知",
+     "exEn": "The bus schedule changed without notice.",
+     "exZh": "公車時刻表沒有事先通知就改了。"
+    },
+    {
+     "en": "cancellation",
+     "pos": "n.",
+     "ipa": "/ˌkænsəˈleɪʃən/",
+     "zh": "取消",
+     "exEn": "Because of the storm, there were many flight cancellations.",
+     "exZh": "因為暴風雨，很多班機都取消了。"
+    },
+    {
+     "en": "hold",
+     "pos": "v.",
+     "ipa": "/hoʊld/",
+     "zh": "保留",
+     "exEn": "Can you hold this seat for me for five minutes?",
+     "exZh": "你可以幫我保留這個位子五分鐘嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We are pleased to confirm your table for a party of six on Saturday, April 12, at 7:00 P.M.",
+     "zh": "很高興為您確認：四月十二日星期六晚上七點，六位的座位。",
+     "breakdown": [
+      [
+       "We are pleased to confirm",
+       "我們很高興確認"
+      ],
+      [
+       "a party of six",
+       "一行六人"
+      ]
+     ]
+    },
+    {
+     "en": "Our chef is happy to prepare special dishes with advance notice.",
+     "zh": "只要事先告知，我們的主廚很樂意準備特別的餐點。",
+     "breakdown": [
+      [
+       "is happy to",
+       "很樂意"
+      ],
+      [
+       "with advance notice",
+       "有事先通知的話"
+      ]
+     ]
+    },
+    {
+     "en": "We hold tables for 15 minutes.",
+     "zh": "我們會為您保留座位 15 分鐘。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: Diego Morales; From: The Copper Ladle; Date: April 8; Subject: Your reservation on Saturday, April 12",
+     "zh": "收件人：Diego Morales；寄件人：The Copper Ladle 餐廳；日期：四月八日；主旨：您四月十二日星期六的訂位"
+    },
+    {
+     "en": "Dear Mr. Morales, Thank you for booking with The Copper Ladle. We are pleased to confirm your table for a party of six on Saturday, April 12, at 7:00 P.M. As you requested, we have reserved a table on our patio. If the weather turns cold or rainy, we will move your group to a table indoors by the window. Please let us know about any dietary needs, such as food allergies or a vegetarian diet, by replying to this email. Our chef is happy to prepare special dishes with advance notice. If you are celebrating a special occasion, we can also provide a small cake for $12.",
+     "zh": "Morales 先生您好：感謝您在 The Copper Ladle 訂位。很高興為您確認：四月十二日星期六晚上七點，六位的座位。依照您的要求，我們為您保留了露天座位區的桌子。如果天氣變冷或下雨，我們會把您一行人改到室內靠窗的位子。如果有任何飲食需求，例如食物過敏或吃素，請回覆這封信告訴我們。只要事先告知，我們的主廚很樂意準備特別的餐點。如果您要慶祝特別的日子，我們也可以提供一個小蛋糕，價格 12 美元。"
+    },
+    {
+     "en": "Please read our cancellation policy carefully. You may cancel or change your reservation free of charge up to 24 hours before your booking time. For cancellations made less than 24 hours in advance, or if your group does not arrive, a fee of $10 per person will be charged to the card you used to book. We hold tables for 15 minutes. If you expect to be late, please call us at 555-0148 so that we can keep your table for you.",
+     "zh": "請仔細閱讀我們的取消規定。在訂位時間 24 小時以前，您都可以免費取消或更改訂位。如果在不到 24 小時前才取消，或您的團體沒有出現，我們會向您訂位時使用的信用卡收取每人 10 美元的費用。我們會為您保留座位 15 分鐘。如果您預計會遲到，請撥 555-0148 告訴我們，讓我們為您保留座位。"
+    },
+    {
+     "en": "Free parking is available behind the restaurant, and street parking is also free after 6:00 P.M. We look forward to serving you on Saturday. Warm regards, Helen Tsai, Guest Relations Manager",
+     "zh": "餐廳後方有免費停車場，晚上六點以後路邊停車也免費。期待星期六為您服務。誠摯問候，賓客關係經理 Helen Tsai"
+    }
+   ],
+   "gloss": {
+    "advance": "事先（in advance / advance notice）",
+    "after": "在…之後",
+    "allergies": "過敏（複數）",
+    "any": "任何",
+    "april": "四月",
+    "arrive": "抵達",
+    "available": "有空的；可用的",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "book": "訂位；預訂",
+    "booking": "預約；預訂",
+    "cake": "蛋糕",
+    "call": "叫；打電話",
+    "cancel": "取消",
+    "cancellation": "取消",
+    "cancellations": "取消（複數）",
+    "card": "卡片",
+    "carefully": "小心地",
+    "celebrating": "慶祝",
+    "change": "改變",
+    "charge": "費用（free of charge 免費）",
+    "charged": "收費（過去分詞）",
+    "chef": "主廚",
+    "cold": "冰冷的",
+    "confirm": "確認",
+    "copper": "銅",
+    "date": "日期",
+    "dear": "親愛的",
+    "diego": "Diego（人名）",
+    "diet": "飲食",
+    "dietary": "飲食的",
+    "dishes": "菜餚；料理",
+    "email": "電子郵件",
+    "expect": "預計；預期",
+    "fee": "費用",
+    "food": "食物",
+    "forward": "（look forward to 期待）",
+    "free": "免費的；空閒的",
+    "group": "團體；一群",
+    "guest": "賓客",
+    "happy": "開心的",
+    "have": "有",
+    "hold": "保留",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "indoors": "在室內",
+    "keep": "保留",
+    "know": "認識；知道",
+    "ladle": "湯勺",
+    "late": "晚的",
+    "less": "更少的",
+    "let": "讓（let's 我們一起…吧）",
+    "look": "（look forward to 期待）",
+    "m": "（p.m. 下午）",
+    "made": "提出（過去分詞）",
+    "manager": "經理",
+    "minutes": "分鐘",
+    "move": "移動",
+    "mr": "先生（稱呼）",
+    "needs": "需求（複數）",
+    "notice": "事先通知",
+    "occasion": "場合；特別的日子",
+    "p": "（p.m. 下午）",
+    "parking": "停車",
+    "party": "一行人；一群人",
+    "patio": "露天座位區",
+    "per": "每",
+    "person": "人",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "policy": "規定；政策",
+    "prepare": "準備",
+    "provide": "提供",
+    "rainy": "下雨的",
+    "read": "讀",
+    "regards": "問候；Best regards 敬祝順心",
+    "relations": "關係（Guest Relations 賓客關係）",
+    "replying": "回覆",
+    "requested": "要求（過去式）",
+    "reservation": "訂位",
+    "reserved": "預留（過去分詞）",
+    "restaurant": "餐廳",
+    "saturday": "星期六",
+    "serving": "為…服務",
+    "six": "六",
+    "small": "小的",
+    "special": "特別的",
+    "street": "街道",
+    "subject": "主旨",
+    "such": "像是（such as）",
+    "table": "桌子；座位",
+    "tables": "桌子；座位",
+    "thank": "謝謝",
+    "time": "時間；次",
+    "turns": "變得",
+    "used": "使用",
+    "vegetarian": "素食的",
+    "warm": "溫暖的（Warm regards 誠摯問候）",
+    "weather": "天氣",
+    "will": "將會",
+    "window": "窗戶"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "Why was the email sent?",
+     "options": [
+      "To advertise a new menu at the restaurant",
+      "To confirm a reservation and explain the restaurant's rules",
+      "To tell a customer that the patio is closed",
+      "To ask a customer to pay a deposit"
+     ],
+     "answer": 1,
+     "explain": "信中先確認六位的訂位，接著說明飲食需求、取消規定和保留時間，所以是確認訂位並說明規定。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will happen if the weather is bad on April 12?",
+     "options": [
+      "The reservation will be canceled.",
+      "The group will receive a free cake.",
+      "The group will be seated inside.",
+      "The dinner will be moved to Sunday."
+     ],
+     "answer": 2,
+     "explain": "信上說「If the weather turns cold or rainy, we will move your group to a table indoors」，會改到室內座位。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Mr. Morales cancels his reservation on the afternoon of April 12. How much will he most likely be charged?",
+     "options": [
+      "$10",
+      "$12",
+      "Nothing",
+      "$60"
+     ],
+     "answer": 3,
+     "explain": "當天下午才取消，不到 24 小時前，要收「$10 per person」，六個人就是 60 美元。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"hold\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "keep",
+      "carry",
+      "lift",
+      "fill"
+     ],
+     "answer": 0,
+     "explain": "「We hold tables for 15 minutes」是說座位會「保留」15 分鐘，最接近 keep。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Mr. Morales?",
+     "options": [
+      "He is celebrating a birthday.",
+      "He asked to sit outside.",
+      "He is a vegetarian.",
+      "He has eaten at the restaurant before."
+     ],
+     "answer": 1,
+     "explain": "信上說「As you requested, we have reserved a table on our patio」，可以知道是他要求坐露天座位。生日、吃素都只是舉例，沒說是他。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How can guests ask for special dishes?",
+     "options": [
+      "By calling after 6:00 P.M.",
+      "By speaking to the chef at the table",
+      "By replying to the email in advance",
+      "By booking a table on the patio"
+     ],
+     "answer": 2,
+     "explain": "第二段說飲食需求請「by replying to this email」告知，主廚在「advance notice」下會準備，也就是事先回信。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Notice: Larkspan Air Flight Delay",
+   "zhTitle": "通知：Larkspan 航空班機延誤與補償",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "estimated",
+     "pos": "adj.",
+     "ipa": "/ˈestəmeɪtɪd/",
+     "zh": "預估的",
+     "exEn": "The estimated cost of the trip is $500.",
+     "exZh": "這趟旅行的預估花費是 500 美元。"
+    },
+    {
+     "en": "aircraft",
+     "pos": "n.",
+     "ipa": "/ˈerkræft/",
+     "zh": "飛機；航空器",
+     "exEn": "The airport can hold more than fifty aircraft.",
+     "exZh": "這座機場可以停五十多架飛機。"
+    },
+    {
+     "en": "compensation",
+     "pos": "n.",
+     "ipa": "/ˌkɑːmpənˈseɪʃən/",
+     "zh": "補償；賠償",
+     "exEn": "The company offered compensation for the broken phone.",
+     "exZh": "公司為那支壞掉的手機提供了賠償。"
+    },
+    {
+     "en": "entitled",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtaɪtəld/",
+     "zh": "有權利（得到）的",
+     "exEn": "Members are entitled to free drinks.",
+     "exZh": "會員可以享有免費飲料。"
+    },
+    {
+     "en": "connecting",
+     "pos": "adj.",
+     "ipa": "/kəˈnektɪŋ/",
+     "zh": "轉機的；接駁的",
+     "exEn": "We had only one hour to catch our connecting flight.",
+     "exZh": "我們只有一小時可以趕上轉機的班機。"
+    },
+    {
+     "en": "rebook",
+     "pos": "v.",
+     "ipa": "/riːˈbʊk/",
+     "zh": "重新預訂；改訂",
+     "exEn": "The airline rebooked us on a later train.",
+     "exZh": "航空公司幫我們改訂了晚一點的班次。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The new estimated departure time is 6:30 P.M.",
+     "zh": "新的預計起飛時間是下午六點半。"
+    },
+    {
+     "en": "Because your flight will leave more than three hours late, you are entitled to the following compensation.",
+     "zh": "由於您的班機將延誤超過三個小時，您可以獲得以下補償。",
+     "breakdown": [
+      [
+       "will leave more than three hours late",
+       "會晚超過三小時起飛"
+      ],
+      [
+       "you are entitled to",
+       "你有權獲得"
+      ],
+      [
+       "the following compensation",
+       "以下的補償"
+      ]
+     ]
+    },
+    {
+     "en": "Passengers who no longer wish to travel may request a full refund instead.",
+     "zh": "不想再搭乘的旅客，也可以改為申請全額退款。",
+     "breakdown": [
+      [
+       "no longer wish to travel",
+       "不再想搭乘"
+      ],
+      [
+       "request a full refund",
+       "申請全額退款"
+      ],
+      [
+       "instead",
+       "改為；作為替代"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: Passengers of Flight LK 562; From: Larkspan Air Customer Care; Date: November 8; Subject: Flight delay and compensation",
+     "zh": "收件人：LK 562 班機旅客；寄件人：Larkspan 航空顧客服務部；日期：十一月八日；主旨：班機延誤與補償"
+    },
+    {
+     "en": "Dear Passenger, We regret to inform you that Flight LK 562 from Seoul (ICN) to Taipei (TPE), originally scheduled to depart at 2:10 P.M. today, has been delayed. The new estimated departure time is 6:30 P.M. During a routine check, our engineers found that the aircraft needs further inspection, so a replacement aircraft is being flown in from Busan. Your safety is our first priority, and we sincerely apologize for the delay.",
+     "zh": "親愛的旅客：很遺憾通知您，原定今天下午兩點十分從首爾（ICN）飛往台北（TPE）的 LK 562 班機已經延誤。新的預計起飛時間是下午六點半。我們的工程師在例行檢查時發現，這架飛機需要進一步檢修，所以正從釜山調來另一架替代飛機。您的安全是我們的第一優先，對於這次延誤我們深感抱歉。"
+    },
+    {
+     "en": "Because your flight will leave more than three hours late, you are entitled to the following compensation. First, you will receive a meal voucher worth $15, which can be used at any restaurant or cafe in the departure area. To collect it, please show your boarding pass at the Larkspan service desk near Gate 21. Second, you may choose either $60 in travel credit or 6,000 Larkspan Miles. To make your choice, visit our website and enter your booking reference within 30 days.",
+     "zh": "由於您的班機將延誤超過三個小時，您可以獲得以下補償。第一，您會收到一張價值 15 美元的餐券，可以在出境區任何一家餐廳或咖啡店使用。領取時，請到 21 號登機門附近的 Larkspan 服務櫃台出示登機證。第二，您可以選擇 60 美元的旅遊抵用金，或 6,000 點 Larkspan 哩程。要做選擇，請在 30 天內到我們的網站輸入您的訂位代號。"
+    },
+    {
+     "en": "If you have a connecting flight with us that you will now miss, our staff will rebook you on the next available flight at no extra cost. Passengers who no longer wish to travel may request a full refund instead. Please keep checking the departure boards, as times may change. Thank you for your patience. Larkspan Air Customer Care",
+     "zh": "如果您原本有搭乘本公司的轉機航班，而現在會趕不上，我們的人員會免費幫您改訂下一班有空位的班機。不想再搭乘的旅客，也可以改為申請全額退款。由於時間可能還會變動，請持續留意航班資訊看板。謝謝您的耐心。Larkspan 航空顧客服務部 敬上"
+    }
+   ],
+   "gloss": {
+    "air": "航空（Larkspan Air 為公司名）",
+    "aircraft": "飛機",
+    "any": "任何",
+    "apologize": "道歉",
+    "area": "區域",
+    "available": "有空的；可用的",
+    "because": "因為",
+    "boarding": "登機；boarding pass 登機證",
+    "boards": "看板（departure boards 航班資訊看板）",
+    "booking": "預約；預訂",
+    "busan": "釜山",
+    "cafe": "咖啡店",
+    "care": "照顧（customer care 顧客服務）",
+    "change": "改變",
+    "check": "檢查",
+    "checking": "查看",
+    "choice": "選擇",
+    "choose": "選擇",
+    "collect": "領取",
+    "compensation": "補償；賠償",
+    "connecting": "轉機的",
+    "cost": "費用",
+    "credit": "抵用金（travel credit 旅遊抵用金）",
+    "customer": "顧客",
+    "date": "日期",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "delay": "延誤；延後",
+    "delayed": "延誤（過去分詞）",
+    "depart": "出發；離開",
+    "departure": "出發",
+    "desk": "櫃台",
+    "during": "在…期間",
+    "either": "（either…or 不是…就是）",
+    "engineers": "工程師（複數）",
+    "enter": "輸入",
+    "entitled": "有權利（得到）的",
+    "estimated": "預估的",
+    "extra": "額外的",
+    "first": "第一",
+    "flight": "班機",
+    "flown": "飛（fly 的過去分詞）",
+    "following": "以下的",
+    "found": "找到（過去式）",
+    "full": "滿的",
+    "further": "進一步的",
+    "gate": "登機門",
+    "has": "有",
+    "have": "有",
+    "hours": "小時（複數）",
+    "if": "如果（what if 萬一）",
+    "inform": "通知",
+    "inspection": "檢查；檢修",
+    "instead": "反而；代替",
+    "keep": "持續（keep + V-ing）",
+    "late": "晚的",
+    "leave": "離開",
+    "longer": "（no longer 不再）",
+    "m": "（p.m. 下午）",
+    "make": "做（make a choice 做選擇）",
+    "meal": "一餐",
+    "miles": "哩程（航空公司的累積點數）",
+    "miss": "錯過；趕不上",
+    "more": "更多",
+    "near": "近的",
+    "needs": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "november": "十一月",
+    "now": "現在",
+    "originally": "原本",
+    "p": "（p.m. 下午）",
+    "pass": "證（boarding pass 登機證）",
+    "passenger": "乘客",
+    "passengers": "乘客（複數）",
+    "patience": "耐心",
+    "please": "請；拜託",
+    "priority": "優先事項",
+    "rebook": "重新預訂；改訂",
+    "receive": "收到",
+    "reference": "代號（booking reference 訂位代號）",
+    "refund": "退款",
+    "regret": "遺憾（regret to inform 很遺憾通知）",
+    "replacement": "替代的",
+    "request": "申請；要求",
+    "restaurant": "餐廳",
+    "routine": "例行的",
+    "safety": "安全",
+    "scheduled": "預定（過去分詞）",
+    "second": "第二；一秒",
+    "seoul": "首爾",
+    "service": "服務；customer service 客服",
+    "show": "出示",
+    "sincerely": "真誠地；（書信結尾）敬上",
+    "staff": "員工",
+    "subject": "主旨",
+    "taipei": "台北",
+    "thank": "謝謝",
+    "three": "三",
+    "time": "時間；次",
+    "times": "時間（複數）",
+    "today": "今天",
+    "travel": "旅行",
+    "used": "使用",
+    "visit": "造訪（網站）",
+    "voucher": "餐券；兌換券",
+    "website": "網站",
+    "will": "將會",
+    "wish": "想要",
+    "within": "在…之內",
+    "worth": "價值…的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the message?",
+     "options": [
+      "To announce a new route from Seoul to Busan",
+      "To advertise cheaper flights to Taipei",
+      "To explain a delay and what passengers will receive",
+      "To remind passengers to check in online"
+     ],
+     "answer": 2,
+     "explain": "信中先通知班機延誤和原因，再說明延誤超過三小時可以拿到的餐券、抵用金等補償。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why has the flight been delayed?",
+     "options": [
+      "There is bad weather in Taipei.",
+      "The crew arrived late from Busan.",
+      "Too many passengers checked in.",
+      "The aircraft needs to be checked further."
+     ],
+     "answer": 3,
+     "explain": "第二段說工程師發現「the aircraft needs further inspection」，飛機需要進一步檢修。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where can passengers pick up their meal vouchers?",
+     "options": [
+      "At a service desk near Gate 21",
+      "At any restaurant in the departure area",
+      "On the Larkspan website",
+      "At the check-in counter"
+     ],
+     "answer": 0,
+     "explain": "第三段說「show your boarding pass at the Larkspan service desk near Gate 21」領取餐券。餐廳是「使用」餐券的地方。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"wish\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "need",
+      "want",
+      "refuse",
+      "forget"
+     ],
+     "answer": 1,
+     "explain": "「Passengers who no longer wish to travel」是「不再想」搭乘的旅客，最接近 want。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about passengers whose flight is delayed by only two hours?",
+     "options": [
+      "They would receive twice as much credit.",
+      "They could choose a full refund only.",
+      "They would not receive this compensation.",
+      "They would get a free hotel room."
+     ],
+     "answer": 2,
+     "explain": "補償是因為「more than three hours late」才提供，可以推知只延誤兩小時的旅客拿不到這些補償。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What must passengers do to receive travel credit or miles?",
+     "options": [
+      "Show their boarding pass at Gate 21",
+      "Book another flight within one year",
+      "Call customer care before 6:30 P.M.",
+      "Make a choice online within 30 days"
+     ],
+     "answer": 3,
+     "explain": "第三段說「visit our website and enter your booking reference within 30 days」，要在 30 天內上網選擇。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Summary: Wrenfield Car Rental Agreement",
+   "zhTitle": "摘要：Wrenfield 租車合約重點",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "renter",
+     "pos": "n.",
+     "ipa": "/ˈrentɚ/",
+     "zh": "承租人；租用者",
+     "exEn": "The renter must return the bike by 6 P.M.",
+     "exZh": "租用者必須在晚上六點前還車。"
+    },
+    {
+     "en": "surcharge",
+     "pos": "n.",
+     "ipa": "/ˈsɝːtʃɑːrdʒ/",
+     "zh": "附加費",
+     "exEn": "There is a small surcharge for paying by card.",
+     "exZh": "刷卡付款要多收一點附加費。"
+    },
+    {
+     "en": "mileage",
+     "pos": "n.",
+     "ipa": "/ˈmaɪlɪdʒ/",
+     "zh": "行駛里程數",
+     "exEn": "This old car has very high mileage.",
+     "exZh": "這台舊車的里程數非常高。"
+    },
+    {
+     "en": "fuel",
+     "pos": "n.",
+     "ipa": "/ˈfjuːəl/",
+     "zh": "燃料；油",
+     "exEn": "The plane stopped in Alaska to take on fuel.",
+     "exZh": "飛機在阿拉斯加停下來加油。"
+    },
+    {
+     "en": "toll",
+     "pos": "n.",
+     "ipa": "/toʊl/",
+     "zh": "（道路、橋的）通行費",
+     "exEn": "We paid a toll to cross the bridge.",
+     "exZh": "我們付了過路費才能過橋。"
+    },
+    {
+     "en": "damage",
+     "pos": "n.",
+     "ipa": "/ˈdæmɪdʒ/",
+     "zh": "損壞；損害",
+     "exEn": "The storm caused damage to many houses.",
+     "exZh": "暴風雨讓許多房子受損。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Your rental includes unlimited mileage, so there is no extra charge however far you drive.",
+     "zh": "您的租約包含不限里程，所以不論開多遠都不會多收費。",
+     "breakdown": [
+      [
+       "includes unlimited mileage",
+       "包含不限里程"
+      ],
+      [
+       "no extra charge",
+       "不額外收費"
+      ],
+      [
+       "however far you drive",
+       "不管你開多遠"
+      ]
+     ]
+    },
+    {
+     "en": "If it is not, we will refill it at a price higher than local gas stations, plus a $20 service fee.",
+     "zh": "如果沒有加滿，我們會幫您加滿，但油價會比當地加油站高，另外再加收 20 美元服務費。",
+     "breakdown": [
+      [
+       "If it is not",
+       "如果沒有（加滿）"
+      ],
+      [
+       "at a price higher than",
+       "以比…高的價格"
+      ],
+      [
+       "plus a $20 service fee",
+       "再加上 20 美元服務費"
+      ]
+     ]
+    },
+    {
+     "en": "You may have to pay for any new damage found when the car is returned, unless you have purchased our Full Cover protection.",
+     "zh": "還車時如果發現新的損傷，您可能要負擔費用，除非您有購買我們的全險保障。",
+     "breakdown": [
+      [
+       "any new damage found",
+       "任何被發現的新損傷"
+      ],
+      [
+       "when the car is returned",
+       "還車的時候"
+      ],
+      [
+       "unless",
+       "除非"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Wrenfield Car Rental: Key Points of Your Rental Agreement. Renter: Simon Park. Vehicle: compact car, automatic. Pickup and return: Bayview Airport, from June 3 at 10:00 A.M. to June 7 at 10:00 A.M. This summary explains the most important parts of your agreement. Please read it carefully before you sign.",
+     "zh": "Wrenfield 租車：租車合約重點。承租人：Simon Park。車輛：小型車，自排。取車與還車地點：Bayview 機場，從六月三日上午十點到六月七日上午十點。這份摘要說明合約中最重要的部分，請在簽名前仔細閱讀。"
+    },
+    {
+     "en": "Only drivers listed on the agreement may drive the vehicle. Each additional driver costs $8 per day and must show a valid driver's license at the counter. Drivers under 25 must also pay a young driver surcharge of $15 per day. Your rental includes unlimited mileage, so there is no extra charge however far you drive. However, the car may not be taken across the national border.",
+     "zh": "只有列在合約上的駕駛人可以開這輛車。每增加一位駕駛人，每天要多付 8 美元，而且必須在櫃台出示有效的駕照。未滿 25 歲的駕駛人，每天還要另付 15 美元的年輕駕駛附加費。您的租約包含不限里程，所以不論開多遠都不會多收費。不過，車子不可以開出國境。"
+    },
+    {
+     "en": "The car will be given to you with a full tank of fuel and must be returned full. If it is not, we will refill it at a price higher than local gas stations, plus a $20 service fee. Cars returned more than 59 minutes late will be charged for an extra day. Your car also has an electronic toll tag. Any road tolls will be added to your final bill, along with a $2 processing fee for each day the tag is used.",
+     "zh": "交車時油箱是滿的，還車時也必須加滿。如果沒有加滿，我們會幫您加滿，但油價會比當地加油站高，另外再加收 20 美元服務費。還車晚超過 59 分鐘，會多收一天的費用。您的車上也裝有電子收費標籤，所有道路通行費都會加到您最後的帳單上，標籤每使用一天，另收 2 美元手續費。"
+    },
+    {
+     "en": "Before you drive away, walk around the car with a staff member and mark any existing scratches or dents on the form. You may have to pay for any new damage found when the car is returned, unless you have purchased our Full Cover protection.",
+     "zh": "開車離開前，請和工作人員一起繞車子一圈，把原本就有的刮痕或凹痕標記在表格上。還車時如果發現新的損傷，您可能要負擔費用，除非您有購買我們的全險保障。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "added": "補充；加上",
+    "additional": "額外的",
+    "agreement": "合約；協議",
+    "airport": "機場",
+    "along": "一起；along with 連同",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "automatic": "自排的",
+    "away": "離開；遠離",
+    "before": "在…之前",
+    "bill": "帳單",
+    "border": "國界；邊境",
+    "car": "車",
+    "carefully": "小心地",
+    "cars": "車（複數）",
+    "charge": "費用",
+    "charged": "收費（過去分詞）",
+    "compact": "小型的",
+    "costs": "要價",
+    "counter": "櫃台",
+    "cover": "保障（Full Cover 全險）",
+    "damage": "損傷；損壞",
+    "day": "天",
+    "dents": "凹痕（複數）",
+    "drive": "開車",
+    "driver": "駕駛",
+    "driver's": "駕駛的（driver's license 駕照）",
+    "drivers": "駕駛（複數）",
+    "each": "每一個",
+    "electronic": "電子的",
+    "existing": "原本就有的；現有的",
+    "explains": "解釋",
+    "extra": "額外的",
+    "far": "遠的",
+    "fee": "費用",
+    "final": "最後的",
+    "form": "表格",
+    "found": "找到（過去式）",
+    "fuel": "燃料；油",
+    "full": "滿的",
+    "gas": "汽油（gas station 加油站）",
+    "given": "被給予",
+    "has": "有",
+    "have": "有",
+    "higher": "更高的",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "includes": "包含",
+    "june": "六月",
+    "key": "重要的（key points 重點）",
+    "late": "晚的",
+    "license": "執照；駕照",
+    "listed": "列出（過去式）",
+    "local": "當地的",
+    "m": "（p.m. 下午）",
+    "mark": "標記",
+    "member": "成員；社員",
+    "mileage": "行駛里程",
+    "minutes": "分鐘",
+    "more": "更多",
+    "most": "大部分",
+    "must": "必須",
+    "national": "國家的；national ID card 國民身分證",
+    "new": "新的",
+    "only": "只有",
+    "park": "Park（姓氏）",
+    "parts": "部分（複數）",
+    "pay": "付錢",
+    "per": "每",
+    "pickup": "取車",
+    "please": "請；拜託",
+    "plus": "加上",
+    "points": "重點",
+    "price": "價格",
+    "processing": "處理（processing fee 手續費）",
+    "protection": "保障；保護",
+    "purchased": "購買（過去分詞）",
+    "read": "讀",
+    "refill": "重新加滿",
+    "rental": "租賃；租車",
+    "renter": "承租人",
+    "return": "歸還；還車",
+    "returned": "歸還了",
+    "road": "道路",
+    "scratches": "刮痕（複數）",
+    "service": "服務；customer service 客服",
+    "show": "出示",
+    "sign": "簽名",
+    "staff": "員工",
+    "stations": "站（gas stations 加油站）",
+    "summary": "摘要",
+    "surcharge": "附加費",
+    "tag": "標籤；name tag 名牌",
+    "taken": "被開到；被帶到（take 的過去分詞）",
+    "tank": "油箱",
+    "toll": "通行費",
+    "tolls": "通行費（複數）",
+    "under": "在…下面",
+    "unless": "除非",
+    "unlimited": "無限的",
+    "used": "使用",
+    "valid": "有效的",
+    "vehicle": "車輛",
+    "walk": "走路",
+    "will": "將會",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the document?",
+     "options": [
+      "To advertise discounts on new cars",
+      "To explain how to drive across a border",
+      "To report damage found on a car",
+      "To summarize the rules of a car rental"
+     ],
+     "answer": 3,
+     "explain": "標題是「Key Points of Your Rental Agreement」，內容整理了駕駛人、里程、油、通行費、損傷等租車規定。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is included in Mr. Park's rental at no extra cost?",
+     "options": [
+      "Driving any distance",
+      "An additional driver",
+      "Road tolls",
+      "Full Cover protection"
+     ],
+     "answer": 0,
+     "explain": "「Your rental includes unlimited mileage, so there is no extra charge however far you drive」，不限里程、開多遠都不加錢。加駕駛人要錢，通行費會加到帳單上。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will happen if the car is returned without a full tank?",
+     "options": [
+      "Mr. Park will lose his deposit.",
+      "Mr. Park will pay for fuel and a service fee.",
+      "The car will be charged for an extra day.",
+      "Mr. Park must drive to a gas station with staff."
+     ],
+     "answer": 1,
+     "explain": "第三段說沒加滿的話公司會幫你加，價格比加油站高，「plus a $20 service fee」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"existing\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "very small",
+      "newly made",
+      "already there",
+      "easy to fix"
+     ],
+     "answer": 2,
+     "explain": "「mark any existing scratches」是把車上「本來就有的」刮痕標出來，最接近 already there。"
+    },
+    {
+     "type": "infer",
+     "prompt": "If Mr. Park returns the car at 11:30 A.M. on June 7, what will most likely happen?",
+     "options": [
+      "He will pay a $20 service fee.",
+      "He will not be charged anything extra.",
+      "He will have to pay a young driver surcharge.",
+      "He will be charged for an extra day."
+     ],
+     "answer": 3,
+     "explain": "還車時間是上午十點，十一點半已經晚了 90 分鐘，超過「59 minutes late」，所以會多收一天。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the cost of tolls?",
+     "options": [
+      "It will not be known until the end of the rental.",
+      "It is already included in the rental price.",
+      "It must be paid in cash at each toll.",
+      "It is $2 for each road."
+     ],
+     "answer": 0,
+     "explain": "通行費「will be added to your final bill」，要到最後帳單才會加上去，所以租車結束才知道總額。2 美元是每天的手續費，不是每條路。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Email: Update on Your Delayed Bag",
+   "zhTitle": "電子郵件：延誤行李處理進度",
+   "topic": "旅行",
+   "words": [
+    {
+     "en": "locate",
+     "pos": "v.",
+     "ipa": "/ˈloʊkeɪt/",
+     "zh": "找到（位置）",
+     "exEn": "The police located the missing dog in the park.",
+     "exZh": "警察在公園裡找到了走失的狗。"
+    },
+    {
+     "en": "courier",
+     "pos": "n.",
+     "ipa": "/ˈkʊriɚ/",
+     "zh": "快遞員；快遞公司",
+     "exEn": "The courier left the package at the front door.",
+     "exZh": "快遞員把包裹放在前門。"
+    },
+    {
+     "en": "track",
+     "pos": "v.",
+     "ipa": "/træk/",
+     "zh": "追蹤",
+     "exEn": "You can track your order on the app.",
+     "exZh": "你可以在 app 上追蹤訂單。"
+    },
+    {
+     "en": "essentials",
+     "pos": "n.",
+     "ipa": "/ɪˈsenʃəlz/",
+     "zh": "必需品",
+     "exEn": "We only packed the essentials for the camping trip.",
+     "exZh": "露營我們只帶了必需品。"
+    },
+    {
+     "en": "claim",
+     "pos": "n.",
+     "ipa": "/kleɪm/",
+     "zh": "（要求賠償、退款的）申請",
+     "exEn": "She made a claim for her broken suitcase.",
+     "exZh": "她為摔壞的行李箱提出了賠償申請。"
+    },
+    {
+     "en": "itemized",
+     "pos": "adj.",
+     "ipa": "/ˈaɪtəmaɪzd/",
+     "zh": "逐項列出的",
+     "exEn": "The store gave me an itemized bill.",
+     "exZh": "店家給了我一張逐項列出的帳單。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "During your connection in Bangkok, it was loaded onto a flight to Singapore by mistake.",
+     "zh": "您在曼谷轉機時，行李被誤裝上了飛往新加坡的班機。",
+     "breakdown": [
+      [
+       "During your connection in Bangkok",
+       "在您於曼谷轉機的期間"
+      ],
+      [
+       "was loaded onto",
+       "被裝上"
+      ],
+      [
+       "by mistake",
+       "不小心；誤"
+      ]
+     ]
+    },
+    {
+     "en": "Skyvale will repay these costs up to $50 per day, for a maximum of three days.",
+     "zh": "Skyvale 會補償這些花費，每天最多 50 美元，最多補三天。",
+     "breakdown": [
+      [
+       "repay these costs",
+       "償還這些花費"
+      ],
+      [
+       "up to $50 per day",
+       "每天最多 50 美元"
+      ],
+      [
+       "for a maximum of three days",
+       "最多三天"
+      ]
+     ]
+    },
+    {
+     "en": "If anything is damaged or missing, you must report it to us within seven days.",
+     "zh": "如果有任何東西損壞或遺失，您必須在七天內通知我們。"
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: Carmen Vega; From: Fiona Walsh, Skyvale Airways Baggage Services; Date: August 22; Subject: Your delayed bag (File TPE-SV-30451)",
+     "zh": "收件人：Carmen Vega；寄件人：Skyvale 航空行李服務部 Fiona Walsh；日期：八月二十二日；主旨：您的延誤行李（案件編號 TPE-SV-30451）"
+    },
+    {
+     "en": "Dear Ms. Vega, Thank you for reporting your missing suitcase at the airport in Taipei yesterday. I am pleased to tell you that we have located your bag. During your connection in Bangkok, it was loaded onto a flight to Singapore by mistake. It will arrive in Taipei on tonight's flight, SV 615. A courier will deliver it to the address you gave us, the Lumen Garden Hotel, tomorrow between 10:00 A.M. and 2:00 P.M. There is no charge for this service, and the hotel front desk may sign for the bag if you are out. You can track the delivery by entering your file number on our website.",
+     "zh": "Vega 小姐您好：謝謝您昨天在台北的機場通報行李箱遺失。很高興告訴您，我們已經找到您的行李了。您在曼谷轉機時，行李被誤裝上了飛往新加坡的班機。它會搭今晚的 SV 615 班機抵達台北。明天上午十點到下午兩點之間，快遞員會把行李送到您留給我們的地址，也就是 Lumen Garden 飯店。這項服務不收費；如果您不在，飯店櫃台可以代為簽收。您可以在我們的網站輸入案件編號，追蹤配送進度。"
+    },
+    {
+     "en": "While you wait, you may buy essentials such as toiletries and a change of clothes. Skyvale will repay these costs up to $50 per day, for a maximum of three days. To make a claim, please send us itemized receipts that show each item and its price. Please note that we cannot repay the cost of items that are not needed for daily use, such as electronics or jewelry.",
+     "zh": "等待期間，您可以購買必需品，例如盥洗用品和一套替換衣物。Skyvale 會補償這些花費，每天最多 50 美元，最多補三天。申請時，請寄給我們逐項列出每件物品和價格的收據。請注意，非日常必需的物品，例如電子產品或珠寶，我們無法補償。"
+    },
+    {
+     "en": "When your bag arrives, please check it carefully. If anything is damaged or missing, you must report it to us within seven days. We are sorry for the trouble this has caused and hope you enjoy the rest of your trip. Sincerely, Fiona Walsh, Baggage Services Agent",
+     "zh": "行李送到時，請仔細檢查。如果有任何東西損壞或遺失，您必須在七天內通知我們。對於造成您的困擾，我們深感抱歉，也希望您接下來的旅程愉快。行李服務專員 Fiona Walsh 敬上"
+    }
+   ],
+   "gloss": {
+    "address": "地址",
+    "agent": "專員",
+    "airport": "機場",
+    "airways": "航空公司",
+    "anything": "任何事物",
+    "arrive": "抵達",
+    "arrives": "到達",
+    "august": "八月",
+    "bag": "書包；袋子",
+    "baggage": "行李",
+    "bangkok": "曼谷",
+    "between": "在…之間",
+    "buy": "買",
+    "cannot": "不能",
+    "carefully": "小心地",
+    "caused": "造成（過去式）",
+    "change": "一套替換的（a change of clothes）",
+    "charge": "費用",
+    "check": "檢查",
+    "claim": "申請（索賠、補償）",
+    "clothes": "衣服",
+    "connection": "轉機",
+    "cost": "費用",
+    "costs": "費用（複數）",
+    "courier": "快遞員",
+    "daily": "日常的",
+    "damaged": "損壞的",
+    "date": "日期",
+    "day": "天",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "delayed": "延誤（過去分詞）",
+    "deliver": "送達",
+    "delivery": "配送",
+    "desk": "櫃台（front desk）",
+    "during": "在…期間",
+    "each": "每一個",
+    "electronics": "電子產品",
+    "enjoy": "享受",
+    "entering": "輸入",
+    "essentials": "必需品",
+    "file": "案件（file number 案件編號）",
+    "flight": "班機",
+    "front": "前面的（front desk 櫃台）",
+    "garden": "花園（Lumen Garden 為飯店名）",
+    "gave": "給（過去式）",
+    "has": "有",
+    "have": "有",
+    "hope": "希望",
+    "hotel": "飯店",
+    "if": "如果（what if 萬一）",
+    "item": "品項",
+    "itemized": "逐項列出的",
+    "items": "物品；項目",
+    "jewelry": "珠寶",
+    "loaded": "裝載（過去分詞）",
+    "located": "找到（過去分詞）",
+    "m": "（p.m. 下午）",
+    "make": "做；製作",
+    "maximum": "最多；上限",
+    "missing": "不見的",
+    "mistake": "錯誤（by mistake 不小心）",
+    "ms": "女士（稱呼）",
+    "must": "必須",
+    "needed": "需要",
+    "note": "紙條；筆記",
+    "number": "號碼",
+    "onto": "到…上面",
+    "p": "（p.m. 下午）",
+    "per": "每",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "price": "價格",
+    "receipts": "收據（複數）",
+    "repay": "償還；補償",
+    "report": "通報；報告",
+    "reporting": "通報",
+    "rest": "其餘部分（the rest of）",
+    "send": "傳送",
+    "service": "服務；customer service 客服",
+    "services": "服務（Baggage Services 行李服務部）",
+    "seven": "七",
+    "show": "列出；顯示",
+    "sign": "簽收（sign for）",
+    "sincerely": "真誠地；（書信結尾）敬上",
+    "singapore": "新加坡",
+    "sorry": "抱歉",
+    "subject": "主旨",
+    "such": "像是（such as）",
+    "suitcase": "行李箱",
+    "taipei": "台北",
+    "tell": "說；告訴",
+    "thank": "謝謝",
+    "three": "三",
+    "toiletries": "盥洗用品",
+    "tomorrow": "明天",
+    "tonight": "今晚",
+    "track": "追蹤",
+    "trip": "出門；旅程",
+    "trouble": "麻煩；困擾",
+    "use": "使用",
+    "wait": "等",
+    "website": "網站",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "within": "在…之內",
+    "yesterday": "昨天"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "Why did Ms. Walsh write to Ms. Vega?",
+     "options": [
+      "To give an update on a missing bag",
+      "To apologize for a canceled flight",
+      "To offer Ms. Vega a free hotel room",
+      "To ask Ms. Vega to pick up her bag at the airport"
+     ],
+     "answer": 0,
+     "explain": "信一開頭就說「we have located your bag」，接著說明行李何時送到、怎麼申請補償，是在告知遺失行李的最新進度。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Ms. Vega's bag not arrive with her?",
+     "options": [
+      "It was too heavy to be loaded.",
+      "It was put on the wrong flight.",
+      "It was left at the hotel.",
+      "It was damaged in Bangkok."
+     ],
+     "answer": 1,
+     "explain": "第二段說行李在曼谷轉機時「was loaded onto a flight to Singapore by mistake」，被裝錯班機了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is the most money Ms. Vega can be repaid for essentials?",
+     "options": [
+      "$50",
+      "$100",
+      "$150",
+      "$200"
+     ],
+     "answer": 2,
+     "explain": "每天最多 50 美元，「for a maximum of three days」，所以最多 50 × 3 = 150 美元。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"loaded\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "sold",
+      "weighed",
+      "opened",
+      "put"
+     ],
+     "answer": 3,
+     "explain": "「was loaded onto a flight」是行李被「裝上、放上」飛機，最接近 put。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which item would Skyvale most likely NOT pay for?",
+     "options": [
+      "A pair of headphones",
+      "A toothbrush",
+      "A T-shirt",
+      "A bottle of shampoo"
+     ],
+     "answer": 0,
+     "explain": "信上說「electronics」這類非日常必需品不補償，耳機是電子產品；牙刷、洗髮精、T 恤都是盥洗用品或衣物。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Ms. Vega?",
+     "options": [
+      "She lives in Singapore.",
+      "She is staying at the Lumen Garden Hotel.",
+      "She will fly to Bangkok tomorrow.",
+      "She works for Skyvale Airways."
+     ],
+     "answer": 1,
+     "explain": "行李要送到「the address you gave us, the Lumen Garden Hotel」，而且飯店櫃台可以代簽，可推知她住在那間飯店。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Itinerary: Three Days in the Misty Valley",
+   "zhTitle": "行程表：霧谷三日遊",
+   "topic": "旅行",
+   "words": [
+    {
+     "en": "punctual",
+     "pos": "adj.",
+     "ipa": "/ˈpʌŋktʃuəl/",
+     "zh": "準時的",
+     "exEn": "Our teacher is always punctual.",
+     "exZh": "我們老師總是很準時。"
+    },
+    {
+     "en": "lodge",
+     "pos": "n.",
+     "ipa": "/lɑːdʒ/",
+     "zh": "（山區的）小旅館；山莊",
+     "exEn": "We stayed at a small lodge near the lake.",
+     "exZh": "我們住在湖邊的一間小山莊。"
+    },
+    {
+     "en": "elevation",
+     "pos": "n.",
+     "ipa": "/ˌeləˈveɪʃən/",
+     "zh": "海拔；高度",
+     "exEn": "The village is at an elevation of 1,200 meters.",
+     "exZh": "這個村子海拔 1,200 公尺。"
+    },
+    {
+     "en": "optional",
+     "pos": "adj.",
+     "ipa": "/ˈɑːpʃənəl/",
+     "zh": "可自由選擇的；非必要的",
+     "exEn": "The art class after school is optional.",
+     "exZh": "放學後的美術課可以自由參加。"
+    },
+    {
+     "en": "excursion",
+     "pos": "n.",
+     "ipa": "/ɪkˈskɝːʒən/",
+     "zh": "（短程的）遠足；出遊",
+     "exEn": "The class went on an excursion to the science museum.",
+     "exZh": "全班去科學博物館校外參觀。"
+    },
+    {
+     "en": "gratuity",
+     "pos": "n.",
+     "ipa": "/ɡrəˈtuːəti/",
+     "zh": "小費",
+     "exEn": "A gratuity is already included in the bill.",
+     "exZh": "帳單裡已經含小費了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The bus leaves at 8:00 A.M. sharp, and we cannot wait for late passengers, so please be punctual.",
+     "zh": "巴士早上八點整出發，我們沒辦法等遲到的旅客，所以請準時。",
+     "breakdown": [
+      [
+       "8:00 A.M. sharp",
+       "早上八點整"
+      ],
+      [
+       "cannot wait for late passengers",
+       "無法等遲到的旅客"
+      ],
+      [
+       "be punctual",
+       "要準時"
+      ]
+     ]
+    },
+    {
+     "en": "Please bring a warm jacket, as it is often much cooler at the top.",
+     "zh": "請帶一件保暖的外套，因為山頂常常涼很多。"
+    },
+    {
+     "en": "Dinners, optional activities, and gratuities for the guide and driver are not included.",
+     "zh": "晚餐、自費活動，以及給導遊和司機的小費不包含在內。",
+     "breakdown": [
+      [
+       "optional activities",
+       "可自選的活動"
+      ],
+      [
+       "gratuities for the guide and driver",
+       "給導遊和司機的小費"
+      ],
+      [
+       "are not included",
+       "不包含在內"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Tamberly Tours: Three Days in the Misty Valley. Day 1 (Friday): Please meet your tour guide in front of the North Gate of Riverside Station at 7:45 A.M. The bus leaves at 8:00 A.M. sharp, and we cannot wait for late passengers, so please be punctual. After a three-hour drive, we will stop at Greenleaf Tea Farm, where you can watch tea leaves being picked and enjoy a tasting. Lunch will be served at the farm. In the afternoon, we will check in at Pinecrest Lodge, our home for the next two nights.",
+     "zh": "Tamberly 旅行社：霧谷三日遊。第一天（星期五）：請在早上七點四十五分到 Riverside 車站北門前和導遊會合。巴士早上八點整出發，我們沒辦法等遲到的旅客，所以請準時。車程大約三小時後，我們會在 Greenleaf 茶園停留，大家可以看採茶，也可以品茶。午餐在茶園享用。下午我們會入住 Pinecrest 山莊，接下來兩晚都住在這裡。"
+    },
+    {
+     "en": "Day 2 (Saturday): After breakfast, we will take a cable car up to Cloudtop Ridge, which sits at an elevation of about 1,800 meters. Please bring a warm jacket, as it is often much cooler at the top. Lunch will be at a family-run noodle shop in the village below. The afternoon is free. Guests may join an optional excursion to Silver Falls ($20) or a dumpling-making class at the lodge ($25). Please sign up with your guide by Friday evening.",
+     "zh": "第二天（星期六）：早餐後，我們會搭纜車上雲頂嶺，那裡海拔大約 1,800 公尺。請帶一件保暖的外套，因為山頂常常涼很多。午餐在山下村子裡一間家庭經營的麵店。下午是自由時間，旅客可以自費參加銀瀑的小旅行（20 美元），或在山莊上包水餃課（25 美元）。請在星期五晚上以前向導遊報名。"
+    },
+    {
+     "en": "Day 3 (Sunday): We will spend the morning at the busy Sunday market in the village before heading back to the city. The bus is expected to arrive at Riverside Station at around 5:00 P.M.",
+     "zh": "第三天（星期日）：上午我們會逛村子裡熱鬧的星期天市集，之後返回市區。巴士預計下午五點左右抵達 Riverside 車站。"
+    },
+    {
+     "en": "The tour price includes transportation, two nights at the lodge, daily breakfast, two lunches, and all entrance fees. Dinners, optional activities, and gratuities for the guide and driver are not included.",
+     "zh": "團費包含交通、兩晚山莊住宿、每天的早餐、兩頓午餐和所有門票。晚餐、自費活動，以及給導遊和司機的小費不包含在內。"
+    }
+   ],
+   "gloss": {
+    "activities": "活動",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "around": "在…周圍；到處",
+    "arrive": "抵達",
+    "back": "回去（head back 返回）",
+    "before": "在…之前",
+    "below": "在…下面",
+    "breakfast": "早餐",
+    "bring": "帶來",
+    "bus": "公車",
+    "busy": "忙碌的",
+    "cable": "纜繩（cable car 纜車）",
+    "cannot": "不能",
+    "car": "車廂（cable car 纜車）",
+    "check": "辦理（check in 入住）",
+    "city": "城市",
+    "class": "課程",
+    "cooler": "比較涼的",
+    "daily": "日常的",
+    "day": "天",
+    "days": "天（複數）",
+    "dinners": "晚餐（複數）",
+    "drive": "開車；車程",
+    "driver": "駕駛",
+    "dumpling": "水餃",
+    "elevation": "海拔",
+    "enjoy": "享受",
+    "entrance": "入場（entrance fees 門票）",
+    "evening": "傍晚；晚上",
+    "excursion": "短程旅行；遠足",
+    "expected": "預計",
+    "falls": "瀑布（Silver Falls 銀瀑）",
+    "family": "家庭（host family 寄宿家庭）",
+    "farm": "農場",
+    "fees": "費用（複數）",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "front": "前面",
+    "gate": "大門；校門",
+    "gratuities": "小費（複數）",
+    "guests": "旅客；客人（複數）",
+    "guide": "嚮導；引導",
+    "heading": "前往（head back 返回）",
+    "home": "家；住處",
+    "hour": "小時",
+    "included": "包括（過去式）",
+    "includes": "包含",
+    "jacket": "外套",
+    "join": "參加",
+    "late": "晚的",
+    "leaves": "離開",
+    "lodge": "山莊；小旅館",
+    "lunch": "午餐",
+    "lunches": "午餐（複數）",
+    "m": "（p.m. 下午）",
+    "making": "製作",
+    "market": "市場",
+    "meet": "認識；碰面",
+    "meters": "公尺",
+    "misty": "多霧的",
+    "morning": "早上",
+    "much": "…得多",
+    "next": "旁邊；下一個",
+    "nights": "晚上",
+    "noodle": "麵",
+    "north": "北邊的",
+    "often": "常常",
+    "optional": "可自由選擇的",
+    "p": "（p.m. 下午）",
+    "passengers": "乘客（複數）",
+    "picked": "採摘（過去分詞）",
+    "please": "請；拜託",
+    "price": "價格（tour price 團費）",
+    "punctual": "準時的",
+    "ridge": "山脊",
+    "riverside": "河邊（Riverside Station 為車站名）",
+    "run": "經營（family-run 家庭經營的）",
+    "saturday": "星期六",
+    "served": "供應（過去分詞）",
+    "sharp": "（時間）整；準時",
+    "shop": "店",
+    "sign": "報名（sign up）",
+    "silver": "銀色的",
+    "sits": "位於",
+    "spend": "度過；花（時間）",
+    "station": "車站",
+    "stop": "停止；阻止",
+    "sunday": "星期天",
+    "take": "搭乘",
+    "tasting": "品嚐；試吃",
+    "tea": "茶",
+    "three": "三",
+    "top": "上面；頂端",
+    "tour": "旅遊團；團體行程",
+    "tours": "旅遊；旅行社（Tamberly Tours 為旅行社名）",
+    "transportation": "交通運輸",
+    "two": "二",
+    "valley": "山谷",
+    "village": "村莊",
+    "wait": "等",
+    "warm": "溫暖的",
+    "watch": "看",
+    "will": "將會"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the document mainly about?",
+     "options": [
+      "The history of a tea farm",
+      "The schedule of a group trip",
+      "The rules for staying at a lodge",
+      "A cooking class in a village"
+     ],
+     "answer": 1,
+     "explain": "這是一份三天的行程表，依序寫出每天去哪裡、吃什麼，以及團費包含哪些項目。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where will the group eat lunch on Saturday?",
+     "options": [
+      "At Greenleaf Tea Farm",
+      "At Pinecrest Lodge",
+      "At a noodle shop in the village",
+      "At Cloudtop Ridge"
+     ],
+     "answer": 2,
+     "explain": "第二天（Saturday）寫「Lunch will be at a family-run noodle shop in the village below」。茶園是星期五的午餐。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why are guests told to bring a warm jacket?",
+     "options": [
+      "The bus has strong air conditioning.",
+      "The lodge has no heating.",
+      "Silver Falls is very windy.",
+      "It may be cold at Cloudtop Ridge."
+     ],
+     "answer": 3,
+     "explain": "雲頂嶺海拔約 1,800 公尺，「it is often much cooler at the top」，山頂比較冷。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"sharp\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "exactly",
+      "quickly",
+      "loudly",
+      "nearly"
+     ],
+     "answer": 0,
+     "explain": "「leaves at 8:00 A.M. sharp」是八點「整」準時出發，最接近 exactly。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What will guests most likely have to pay for on Sunday?",
+     "options": [
+      "Breakfast",
+      "Lunch",
+      "The bus ride back",
+      "Entrance to the market"
+     ],
+     "answer": 1,
+     "explain": "團費只含「two lunches」，星期五和星期六的午餐都有安排，星期天的午餐不在裡面，所以要自己付。早餐、交通、門票都包含。"
+    },
+    {
+     "type": "reading",
+     "prompt": "A guest wants to take the dumpling-making class. What should the guest do?",
+     "options": [
+      "Pay $20 at Silver Falls",
+      "Book it online before the tour",
+      "Tell the guide by Friday evening",
+      "Ask at the lodge on Sunday"
+     ],
+     "answer": 2,
+     "explain": "第二段說自費活動「Please sign up with your guide by Friday evening」，要在星期五晚上前向導遊報名。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Instructions: Using the Orvale Rail Pass",
+   "zhTitle": "說明：Orvale 火車通行證使用方式",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "activate",
+     "pos": "v.",
+     "ipa": "/ˈæktəveɪt/",
+     "zh": "啟用；開通",
+     "exEn": "You need to activate your new card before using it.",
+     "exZh": "新卡使用前要先開卡。"
+    },
+    {
+     "en": "inspector",
+     "pos": "n.",
+     "ipa": "/ɪnˈspektɚ/",
+     "zh": "查票員；檢查員",
+     "exEn": "The inspector checked everyone's tickets on the train.",
+     "exZh": "查票員在火車上檢查每個人的車票。"
+    },
+    {
+     "en": "mandatory",
+     "pos": "adj.",
+     "ipa": "/ˈmændətɔːri/",
+     "zh": "強制的；必須的",
+     "exEn": "Wearing a helmet is mandatory on this ride.",
+     "exZh": "搭這項遊樂設施一定要戴安全帽。"
+    },
+    {
+     "en": "supplement",
+     "pos": "n.",
+     "ipa": "/ˈsʌpləmənt/",
+     "zh": "補充費用；附加費",
+     "exEn": "You need to pay a supplement for a window seat.",
+     "exZh": "靠窗座位要另外加價。"
+    },
+    {
+     "en": "transferable",
+     "pos": "adj.",
+     "ipa": "/trænsˈfɝːrəbəl/",
+     "zh": "可轉讓的",
+     "exEn": "These concert tickets are not transferable.",
+     "exZh": "這些演唱會門票不能轉讓。"
+    },
+    {
+     "en": "void",
+     "pos": "adj.",
+     "ipa": "/vɔɪd/",
+     "zh": "無效的",
+     "exEn": "The coupon is void after May 31.",
+     "exZh": "這張優惠券五月三十一日以後就無效了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The pass must be activated within 11 months of the date of purchase.",
+     "zh": "通行證必須在購買日起 11 個月內啟用。",
+     "breakdown": [
+      [
+       "must be activated",
+       "必須被啟用"
+      ],
+      [
+       "within 11 months of",
+       "在…之後的 11 個月內"
+      ],
+      [
+       "the date of purchase",
+       "購買日期"
+      ]
+     ]
+    },
+    {
+     "en": "On express trains, however, they are mandatory and cost a supplement of $5 per trip.",
+     "zh": "不過，搭快車一定要訂位，每趟要另付 5 美元。",
+     "breakdown": [
+      [
+       "however",
+       "不過"
+      ],
+      [
+       "are mandatory",
+       "是強制的"
+      ],
+      [
+       "cost a supplement of $5 per trip",
+       "每趟要加付 5 美元"
+      ]
+     ]
+    },
+    {
+     "en": "Your pass is not transferable and may be used only by the person whose name is printed on it.",
+     "zh": "通行證不能轉讓，只限票面上印有姓名的本人使用。",
+     "breakdown": [
+      [
+       "is not transferable",
+       "不可轉讓"
+      ],
+      [
+       "may be used only by",
+       "只能由…使用"
+      ],
+      [
+       "the person whose name is printed on it",
+       "名字印在上面的那個人"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Orvale Rail Pass: How to Use Your Pass. Thank you for purchasing an Orvale Rail Pass. Your pass gives you unlimited travel on all regional and express trains operated by Orvale Rail for the number of days you selected. Please read these instructions before your first journey.",
+     "zh": "Orvale 火車通行證：使用方式。感謝您購買 Orvale 火車通行證。在您選擇的天數內，可以無限次搭乘 Orvale 鐵路經營的所有區間車和快車。第一次搭車前，請先閱讀這份說明。"
+    },
+    {
+     "en": "Activating your pass: Your pass is not valid until it has been activated. You can activate it at any staffed ticket office by showing your passport, or in the Orvale Rail app. The pass must be activated within 11 months of the date of purchase. Once activated, it can be used from the first travel day you chose until midnight on the last day. Before boarding each train, write the date and your departure and arrival stations in the travel diary on the back of your pass, or add the trip in the app. Inspectors may ask to see your diary, and passengers without a completed diary may have to buy a full-price ticket.",
+     "zh": "啟用通行證：通行證要啟用後才有效。您可以在任何有人員服務的售票處出示護照啟用，或在 Orvale Rail app 裡啟用。通行證必須在購買日起 11 個月內啟用。啟用後，從您選擇的第一個旅行日起，可以使用到最後一天的午夜為止。每次上車前，請在通行證背面的旅行紀錄上寫下日期、出發站和抵達站，或在 app 裡新增這趟行程。查票員可能會要求查看紀錄，沒有填好紀錄的旅客，可能要買全票。"
+    },
+    {
+     "en": "Seat reservations: Reservations are not required on regional trains. On express trains, however, they are mandatory and cost a supplement of $5 per trip. Night trains require an additional sleeper supplement, which varies by route.",
+     "zh": "座位預訂：搭區間車不需要訂位。不過，搭快車一定要訂位，每趟要另付 5 美元。夜車還需要另付臥鋪費用，金額依路線而不同。"
+    },
+    {
+     "en": "Important rules: Your pass is not transferable and may be used only by the person whose name is printed on it. Passes that have been changed by hand will be considered void. Lost or stolen passes cannot be replaced or refunded, so please keep yours in a safe place.",
+     "zh": "重要規定：通行證不能轉讓，只限票面上印有姓名的本人使用。用手塗改過的通行證會被視為無效。遺失或被偷的通行證無法補發或退費，所以請把通行證放在安全的地方。"
+    }
+   ],
+   "gloss": {
+    "activate": "啟用",
+    "activated": "啟用（過去分詞）",
+    "activating": "啟用",
+    "add": "加入",
+    "additional": "額外的",
+    "all": "全部",
+    "any": "任何",
+    "app": "應用程式；App",
+    "arrival": "抵達",
+    "ask": "問；要求",
+    "back": "背面",
+    "before": "在…之前",
+    "boarding": "上車",
+    "buy": "買",
+    "cannot": "不能",
+    "changed": "塗改；更改（過去分詞）",
+    "chose": "選擇（choose 的過去式）",
+    "completed": "填好的；完成的",
+    "considered": "被視為（過去分詞）",
+    "cost": "要價；花費",
+    "date": "日期",
+    "day": "天",
+    "days": "天（複數）",
+    "departure": "出發",
+    "diary": "紀錄本（travel diary 旅行紀錄）",
+    "each": "每一個",
+    "express": "快車的；特快的",
+    "first": "第一",
+    "full": "全額的（full-price 全票）",
+    "gives": "給",
+    "hand": "手（by hand 用手）",
+    "has": "有",
+    "have": "有",
+    "however": "然而；不過",
+    "important": "重要的",
+    "inspectors": "查票員（複數）",
+    "instructions": "說明；指示",
+    "journey": "旅程",
+    "keep": "保存",
+    "last": "最後的",
+    "lost": "遺失的",
+    "mandatory": "強制的；必須的",
+    "midnight": "半夜",
+    "months": "月（複數）",
+    "must": "必須",
+    "name": "名字",
+    "night": "夜間的（night train 夜車）",
+    "number": "號碼",
+    "office": "（ticket office 售票處）",
+    "once": "一旦",
+    "only": "只有",
+    "operated": "經營；營運（過去分詞）",
+    "pass": "通行證",
+    "passengers": "乘客（複數）",
+    "passes": "通行證（複數）",
+    "passport": "護照",
+    "per": "每",
+    "person": "人",
+    "place": "地方",
+    "please": "請；拜託",
+    "price": "價格（full-price 全票）",
+    "printed": "印好的",
+    "purchase": "購買",
+    "purchasing": "購買",
+    "rail": "鐵路",
+    "read": "讀",
+    "refunded": "退款（過去分詞）",
+    "regional": "區域的（regional train 區間車）",
+    "replaced": "補發；更換（過去分詞）",
+    "require": "需要",
+    "required": "需要的；規定的",
+    "reservations": "訂位（複數）",
+    "route": "路線",
+    "rules": "規則",
+    "safe": "安全的；保住的",
+    "seat": "座位",
+    "see": "看見",
+    "selected": "選擇（過去式）",
+    "showing": "出示",
+    "sleeper": "臥鋪（的）",
+    "staffed": "有人員服務的",
+    "stations": "車站（複數）",
+    "stolen": "被偷的（steal 的過去分詞）",
+    "supplement": "附加費",
+    "thank": "謝謝",
+    "ticket": "票",
+    "train": "火車",
+    "trains": "火車（複數）",
+    "transferable": "可轉讓的",
+    "travel": "旅行",
+    "trip": "一趟",
+    "unlimited": "無限的",
+    "until": "直到",
+    "use": "使用",
+    "used": "使用",
+    "valid": "有效的",
+    "varies": "不同；有差異",
+    "void": "無效的",
+    "will": "將會",
+    "within": "在…之內",
+    "without": "沒有",
+    "write": "寫"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the purpose of the instructions?",
+     "options": [
+      "To advertise a new express train",
+      "To announce higher ticket prices",
+      "To explain how to use a rail pass",
+      "To describe the history of Orvale Rail"
+     ],
+     "answer": 2,
+     "explain": "標題是「How to Use Your Pass」，內容說明啟用方式、旅行紀錄、訂位和規定，是通行證的使用說明。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How can a pass holder activate the pass?",
+     "options": [
+      "By writing in the travel diary",
+      "By calling a ticket inspector",
+      "By paying a $5 supplement",
+      "By showing a passport at a staffed ticket office"
+     ],
+     "answer": 3,
+     "explain": "第二段說「You can activate it at any staffed ticket office by showing your passport, or in the Orvale Rail app」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What must pass holders do before boarding each train?",
+     "options": [
+      "Record their trip in the diary or the app",
+      "Reserve a seat on every train",
+      "Show their passport to the driver",
+      "Buy a full-price ticket"
+     ],
+     "answer": 0,
+     "explain": "第二段說「Before boarding each train, write the date and your departure and arrival stations in the travel diary... or add the trip in the app」。區間車不用訂位，所以不是每班都要訂。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"void\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "very expensive",
+      "not valid",
+      "easy to read",
+      "completely new"
+     ],
+     "answer": 1,
+     "explain": "塗改過的通行證「will be considered void」，就是會被當成「無效」，最接近 not valid。"
+    },
+    {
+     "type": "infer",
+     "prompt": "A pass holder takes three express trains in one week. How much will the seat reservations cost in total?",
+     "options": [
+      "$5",
+      "$10",
+      "$15",
+      "Nothing"
+     ],
+     "answer": 2,
+     "explain": "快車訂位是強制的，「$5 per trip」，搭三趟就是 5 × 3 = 15 美元。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the pass?",
+     "options": [
+      "It can be refunded if it is lost.",
+      "It is valid only on regional trains.",
+      "It must be activated on the day it is bought.",
+      "It cannot be lent to a friend."
+     ],
+     "answer": 3,
+     "explain": "通行證「is not transferable」，只能本人使用，所以不能借給朋友。遺失不能退費、快車也能搭、可在 11 個月內啟用，其他選項都不對。"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Guide: Understanding Travel Insurance",
+   "zhTitle": "指南：認識旅遊保險",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "coverage",
+     "pos": "n.",
+     "ipa": "/ˈkʌvərɪdʒ/",
+     "zh": "（保險的）保障範圍",
+     "exEn": "This plan offers coverage for lost phones.",
+     "exZh": "這個方案有保障手機遺失。"
+    },
+    {
+     "en": "interruption",
+     "pos": "n.",
+     "ipa": "/ˌɪntəˈrʌpʃən/",
+     "zh": "中斷",
+     "exEn": "There was a short interruption in the live stream.",
+     "exZh": "直播中斷了一下。"
+    },
+    {
+     "en": "premium",
+     "pos": "n.",
+     "ipa": "/ˈpriːmiəm/",
+     "zh": "保險費",
+     "exEn": "The premium is paid once a year.",
+     "exZh": "保險費一年付一次。"
+    },
+    {
+     "en": "deductible",
+     "pos": "n.",
+     "ipa": "/dɪˈdʌktəbəl/",
+     "zh": "自負額（保險理賠前要自己先付的錢）",
+     "exEn": "With a higher deductible, you pay more of the cost yourself.",
+     "exZh": "自負額越高，你要自己付的部分就越多。"
+    },
+    {
+     "en": "exclusion",
+     "pos": "n.",
+     "ipa": "/ɪkˈskluːʒən/",
+     "zh": "不保事項；排除項目",
+     "exEn": "Read the list of exclusions before you sign.",
+     "exZh": "簽名前先看清楚不保事項的清單。"
+    },
+    {
+     "en": "proof",
+     "pos": "n.",
+     "ipa": "/pruːf/",
+     "zh": "證明；證據",
+     "exEn": "You need proof of age to get the student price.",
+     "exZh": "要出示年齡證明才能買學生票。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It is for general information only and is not a recommendation to buy any particular plan.",
+     "zh": "本指南僅供一般參考，並不是推薦您購買任何特定的方案。",
+     "breakdown": [
+      [
+       "for general information only",
+       "僅供一般參考"
+      ],
+      [
+       "is not a recommendation",
+       "不是推薦"
+      ],
+      [
+       "any particular plan",
+       "任何特定的方案"
+      ]
+     ]
+    },
+    {
+     "en": "A deductible is the amount you must pay yourself before the plan starts to pay.",
+     "zh": "自負額是保險方案開始給付之前，你必須自己先付的金額。",
+     "breakdown": [
+      [
+       "the amount you must pay yourself",
+       "你必須自己付的金額"
+      ],
+      [
+       "before the plan starts to pay",
+       "在保險開始給付之前"
+      ]
+     ]
+    },
+    {
+     "en": "Every policy also lists exclusions, which are situations it does not cover.",
+     "zh": "每份保單也都會列出不保事項，也就是保單不給付的情況。",
+     "breakdown": [
+      [
+       "lists exclusions",
+       "列出不保事項"
+      ],
+      [
+       "which are situations",
+       "也就是那些情況"
+      ],
+      [
+       "it does not cover",
+       "它不保障的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Starling Travel: Understanding Travel Insurance. Many customers ask us what travel insurance is and how it works. This short guide explains some common terms. It is for general information only and is not a recommendation to buy any particular plan. Every plan has its own rules, so always read the full policy before you make a decision.",
+     "zh": "Starling 旅行社：認識旅遊保險。很多客人問我們，旅遊保險是什麼、怎麼運作。這份簡短的指南解釋一些常見的用語。本指南僅供一般參考，並不是推薦您購買任何特定的方案。每個方案都有自己的規定，所以做決定之前，一定要讀完整份保單。"
+    },
+    {
+     "en": "Travel insurance can help pay for certain unexpected costs before or during a trip. Common types of coverage include trip cancellation, trip interruption, lost or delayed baggage, and medical care abroad. Trip cancellation coverage may return money you have already paid if you must cancel for a reason listed in the policy. Trip interruption applies when a trip has to end early after it has already begun.",
+     "zh": "旅遊保險可以幫忙支付旅行前或旅行中某些意料之外的花費。常見的保障項目包括旅程取消、旅程中斷、行李遺失或延誤，以及在國外就醫。旅程取消保障是指：如果你因為保單上列出的原因必須取消行程，可能可以拿回已經付出去的錢。旅程中斷則是指旅程開始之後，不得不提早結束的情況。"
+    },
+    {
+     "en": "The premium is the price you pay for the plan. It usually depends on things such as the length of your trip, its total cost, and the kinds of coverage you choose. A deductible is the amount you must pay yourself before the plan starts to pay. For example, if your plan has a $100 deductible and you have a covered loss of $400, the plan would pay $300.",
+     "zh": "保險費是你買這個方案所付的價錢，通常取決於旅程長短、旅費總額，以及你選擇的保障種類等。自負額是保險方案開始給付之前，你必須自己先付的金額。舉例來說，如果你的方案自負額是 100 美元，而你有一筆 400 美元、在保障範圍內的損失，保險就會給付 300 美元。"
+    },
+    {
+     "en": "Every policy also lists exclusions, which are situations it does not cover. For instance, many plans do not pay if you simply change your mind about a trip. If you need to make a claim, you will usually be asked for proof, such as receipts, a letter from the airline, or a police report, so keep copies of important documents while you travel.",
+     "zh": "每份保單也都會列出不保事項，也就是保單不給付的情況。例如，如果你只是改變心意不想去了，很多方案是不給付的。如果你需要申請理賠，通常會被要求提供證明，例如收據、航空公司的信件或報案紀錄，所以旅行時請保留重要文件的副本。"
+    }
+   ],
+   "gloss": {
+    "abroad": "在國外",
+    "after": "在…之後",
+    "airline": "航空公司",
+    "already": "已經",
+    "always": "總是；永遠",
+    "amount": "金額",
+    "any": "任何",
+    "applies": "適用",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "baggage": "行李",
+    "before": "在…之前",
+    "begun": "開始（begin 的過去分詞）",
+    "buy": "買",
+    "cancel": "取消",
+    "cancellation": "取消",
+    "care": "照護（medical care 醫療）",
+    "certain": "某些",
+    "change": "改變",
+    "choose": "選擇",
+    "claim": "理賠申請",
+    "common": "常見的",
+    "copies": "副本（複數）",
+    "cost": "費用",
+    "costs": "費用（複數）",
+    "cover": "保障；給付",
+    "coverage": "保障範圍；保障",
+    "covered": "在保障範圍內的",
+    "customers": "顧客（複數）",
+    "decision": "決定",
+    "deductible": "自負額",
+    "delayed": "延誤（過去分詞）",
+    "depends": "取決於（depend on）",
+    "documents": "文件（複數）",
+    "during": "在…期間",
+    "early": "初；早的",
+    "end": "結束",
+    "every": "每一個",
+    "example": "例子",
+    "exclusions": "不保事項（複數）",
+    "explains": "解釋",
+    "full": "滿的",
+    "general": "一般的",
+    "guide": "指南",
+    "has": "有",
+    "have": "有",
+    "help": "幫忙",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "include": "包括；接納",
+    "information": "資訊",
+    "instance": "例子（for instance 例如）",
+    "insurance": "保險",
+    "interruption": "中斷",
+    "keep": "一直（keep + V-ing）；保留",
+    "kinds": "種類（複數）",
+    "length": "長度；長短",
+    "letter": "信件",
+    "listed": "列出（過去式）",
+    "lists": "列出",
+    "loss": "損失",
+    "lost": "遺失的",
+    "make": "做；製作",
+    "many": "很多",
+    "medical": "醫療的",
+    "mind": "心意（change your mind 改變心意）",
+    "money": "錢",
+    "must": "必須",
+    "need": "需要",
+    "only": "只有",
+    "own": "自己的",
+    "paid": "付錢（過去式）",
+    "particular": "特定的",
+    "pay": "付錢",
+    "plan": "方案",
+    "plans": "方案（複數）",
+    "police": "警察（police report 報案紀錄）",
+    "policy": "保單",
+    "premium": "保險費",
+    "price": "價格",
+    "proof": "證明",
+    "read": "讀",
+    "reason": "原因",
+    "receipts": "收據（複數）",
+    "recommendation": "推薦；建議",
+    "report": "報告；紀錄",
+    "return": "退還",
+    "rules": "規則",
+    "short": "短的",
+    "simply": "只是",
+    "situations": "情況（複數）",
+    "some": "一些",
+    "starts": "開始",
+    "such": "像是（such as）",
+    "terms": "用語；術語",
+    "things": "事情",
+    "total": "總數",
+    "travel": "旅行",
+    "trip": "出門；旅程",
+    "types": "類型（複數）",
+    "understanding": "認識；了解",
+    "unexpected": "突發的；意外的",
+    "usually": "通常",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "works": "運作",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the guide?",
+     "options": [
+      "To recommend the best insurance plan to buy",
+      "To advertise a discount on trips abroad",
+      "To describe how to report a crime while traveling",
+      "To explain some basic terms about travel insurance"
+     ],
+     "answer": 3,
+     "explain": "開頭說「This short guide explains some common terms」，而且特別說明「is not a recommendation to buy any particular plan」，所以目的是解釋用語，不是推薦方案。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the guide, what is a premium?",
+     "options": [
+      "The price paid for an insurance plan",
+      "Money returned after a trip is canceled",
+      "The amount a traveler pays before the plan pays",
+      "A list of situations a plan does not cover"
+     ],
+     "answer": 0,
+     "explain": "第三段說「The premium is the price you pay for the plan」。「保險開始給付前自己先付的錢」是 deductible（自負額）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "A traveler's plan has a $50 deductible, and the traveler has a covered loss of $250. How much would the plan most likely pay?",
+     "options": [
+      "$250",
+      "$200",
+      "$300",
+      "$50"
+     ],
+     "answer": 1,
+     "explain": "照文中的例子，保險給付 = 損失 − 自負額，所以 250 − 50 = 200 美元。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"particular\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "expensive",
+      "unusual",
+      "specific",
+      "popular"
+     ],
+     "answer": 2,
+     "explain": "「not a recommendation to buy any particular plan」是不推薦任何「特定的」方案，最接近 specific。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is given as an example of an exclusion?",
+     "options": [
+      "Losing your baggage",
+      "Ending a trip early",
+      "Needing medical care abroad",
+      "Changing your mind about a trip"
+     ],
+     "answer": 3,
+     "explain": "第四段說不保事項的例子是「many plans do not pay if you simply change your mind about a trip」。其他三個是第二段列出的保障項目。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which is NOT mentioned as a kind of proof?",
+     "options": [
+      "A photo of a hotel room",
+      "A receipt",
+      "A letter from an airline",
+      "A police report"
+     ],
+     "answer": 0,
+     "explain": "文中舉的證明是「receipts, a letter from the airline, or a police report」，沒有提到飯店房間的照片。"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Email: A Reply to Your Survey",
+   "zhTitle": "電子郵件：旅客意見調查回覆",
+   "topic": "旅行",
+   "words": [
+    {
+     "en": "constructive",
+     "pos": "adj.",
+     "ipa": "/kənˈstrʌktɪv/",
+     "zh": "有建設性的",
+     "exEn": "Thank you for your constructive comments on my essay.",
+     "exZh": "謝謝你對我的作文提出有建設性的意見。"
+    },
+    {
+     "en": "forward",
+     "pos": "v.",
+     "ipa": "/ˈfɔːrwɚd/",
+     "zh": "轉寄；轉交",
+     "exEn": "I will forward the email to my teacher.",
+     "exZh": "我會把這封信轉寄給老師。"
+    },
+    {
+     "en": "acknowledge",
+     "pos": "v.",
+     "ipa": "/əkˈnɑːlɪdʒ/",
+     "zh": "承認；表示知道",
+     "exEn": "The coach acknowledged that the team made mistakes.",
+     "exZh": "教練承認球隊犯了錯。"
+    },
+    {
+     "en": "faulty",
+     "pos": "adj.",
+     "ipa": "/ˈfɔːlti/",
+     "zh": "有毛病的；故障的",
+     "exEn": "The store replaced my faulty charger.",
+     "exZh": "店家幫我換掉了有問題的充電器。"
+    },
+    {
+     "en": "token",
+     "pos": "n.",
+     "ipa": "/ˈtoʊkən/",
+     "zh": "表示；象徵（as a token of 作為…的表示）",
+     "exEn": "She gave me a card as a token of thanks.",
+     "exZh": "她送我一張卡片表示謝意。"
+    },
+    {
+     "en": "appreciation",
+     "pos": "n.",
+     "ipa": "/əˌpriːʃiˈeɪʃən/",
+     "zh": "感謝；感激",
+     "exEn": "We sent flowers to show our appreciation.",
+     "exZh": "我們送花表達感謝。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We read every response carefully, and yours was especially detailed and constructive.",
+     "zh": "我們會仔細閱讀每一份回覆，而您的意見特別詳細，也很有建設性。",
+     "breakdown": [
+      [
+       "every response",
+       "每一份回覆"
+      ],
+      [
+       "yours was",
+       "您的（回覆）是"
+      ],
+      [
+       "especially detailed and constructive",
+       "特別詳細又有建設性"
+      ]
+     ]
+    },
+    {
+     "en": "Starting in November, we will address this by extending the visit to 90 minutes and leaving the lodge 30 minutes earlier.",
+     "zh": "從十一月開始，我們會把市集停留時間延長到 90 分鐘，並提早 30 分鐘從山莊出發，來改善這個問題。",
+     "breakdown": [
+      [
+       "Starting in November",
+       "從十一月開始"
+      ],
+      [
+       "address this",
+       "處理這個問題"
+      ],
+      [
+       "by extending the visit to 90 minutes",
+       "藉由把參觀時間延長到 90 分鐘"
+      ]
+     ]
+    },
+    {
+     "en": "As a token of our appreciation, please accept the code below, which gives you 15 percent off your next booking with us.",
+     "zh": "為了表達我們的感謝，請收下下方的優惠碼，下次向我們預訂行程時可以享有八五折。",
+     "breakdown": [
+      [
+       "As a token of our appreciation",
+       "作為我們感謝的表示"
+      ],
+      [
+       "please accept",
+       "請收下"
+      ],
+      [
+       "15 percent off",
+       "打八五折；減 15%"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "To: Gavin Hughes; From: Bianca Rossi, Tamberly Tours; Date: October 14; Subject: Thank you for completing our survey",
+     "zh": "收件人：Gavin Hughes；寄件人：Tamberly 旅行社 Bianca Rossi；日期：十月十四日；主旨：感謝您填寫問卷"
+    },
+    {
+     "en": "Dear Mr. Hughes, Thank you for taking the time to complete our survey after your recent Three Days in the Misty Valley tour. We read every response carefully, and yours was especially detailed and constructive. I was delighted to read your kind words about your guide, Oscar Lindqvist. I have forwarded your comments to him, and he was very pleased. Guides who receive excellent ratings are recognized at our monthly staff meeting, so your comments will make a real difference to him.",
+     "zh": "Hughes 先生您好：謝謝您參加最近的「霧谷三日遊」之後，花時間填寫我們的問卷。我們會仔細閱讀每一份回覆，而您的意見特別詳細，也很有建設性。看到您稱讚導遊 Oscar Lindqvist，我非常開心。我已經把您的意見轉給他了，他很高興。評分優異的導遊會在我們每月的員工會議上受到表揚，所以您的意見對他來說真的很重要。"
+    },
+    {
+     "en": "I would also like to acknowledge the problems you mentioned. You are right that the Wi-Fi on the bus was not working during your trip; the faulty device was replaced the following week. Several other guests also felt that one hour at the Sunday market was not enough. Starting in November, we will address this by extending the visit to 90 minutes and leaving the lodge 30 minutes earlier. As for the noise in your room, Pinecrest Lodge has informed us that the construction work next door was completed at the end of September.",
+     "zh": "我也想回應您提到的問題。您說得沒錯，您那趟旅程中巴士上的 Wi-Fi 是壞的；故障的機器已經在隔週換新了。另外也有好幾位旅客覺得星期天市集只停留一小時不夠。從十一月開始，我們會把市集停留時間延長到 90 分鐘，並提早 30 分鐘從山莊出發，來改善這個問題。至於您房間的噪音，Pinecrest 山莊已經通知我們，隔壁的施工在九月底就完工了。"
+    },
+    {
+     "en": "As a token of our appreciation, please accept the code below, which gives you 15 percent off your next booking with us. It can be used for any tour departing before the end of next year, but it cannot be combined with other offers. We hope to welcome you on another trip soon. Discount code: MVTHANKS15. Warm regards, Bianca Rossi, Customer Experience Team",
+     "zh": "為了表達我們的感謝，請收下下方的優惠碼，下次向我們預訂行程時可以享有八五折。這個優惠碼適用於明年底以前出發的任何行程，但不能和其他優惠合併使用。希望很快能再次和您一起旅行。優惠碼：MVTHANKS15。誠摯問候，顧客體驗團隊 Bianca Rossi"
+    }
+   ],
+   "gloss": {
+    "accept": "接受；錄取",
+    "acknowledge": "承認；回應",
+    "address": "處理（問題）",
+    "after": "在…之後",
+    "another": "另一個",
+    "any": "任何",
+    "appreciation": "感謝",
+    "before": "在…之前",
+    "below": "在…下面",
+    "booking": "預訂",
+    "bus": "公車",
+    "cannot": "不能",
+    "carefully": "小心地",
+    "code": "代碼（discount code 優惠碼）",
+    "combined": "合併（過去分詞）",
+    "comments": "意見（複數）",
+    "complete": "完成；填寫（問卷）",
+    "completed": "完成（過去分詞）",
+    "completing": "填完；完成",
+    "construction": "施工；建造",
+    "constructive": "有建設性的",
+    "customer": "顧客",
+    "date": "日期",
+    "days": "天（複數）",
+    "dear": "親愛的",
+    "delighted": "非常高興的",
+    "departing": "出發",
+    "detailed": "詳細的",
+    "device": "裝置",
+    "difference": "不同；差別",
+    "discount": "折扣",
+    "door": "門（next door 隔壁）",
+    "during": "在…期間",
+    "earlier": "較早的",
+    "end": "結尾",
+    "enough": "足夠的",
+    "especially": "尤其",
+    "every": "每一個",
+    "excellent": "優秀的",
+    "experience": "體驗",
+    "extending": "延長",
+    "faulty": "故障的；有毛病的",
+    "felt": "覺得（feel 的過去式）",
+    "fi": "（Wi-Fi 無線網路）",
+    "following": "接下來的（the following week 隔週）",
+    "forwarded": "轉交（過去式）",
+    "gives": "給",
+    "guests": "旅客；客人（複數）",
+    "guide": "導遊",
+    "guides": "導遊（複數）",
+    "has": "有",
+    "have": "有",
+    "hope": "希望",
+    "hour": "小時",
+    "informed": "通知（過去分詞）",
+    "kind": "親切的",
+    "leaving": "離開；出發",
+    "like": "喜歡；像",
+    "lodge": "山莊；小旅館",
+    "make": "做；製作",
+    "market": "市場",
+    "meeting": "會議",
+    "mentioned": "提到",
+    "minutes": "分鐘",
+    "misty": "多霧的",
+    "monthly": "每月的",
+    "mr": "先生（稱呼）",
+    "next": "下一個；隔壁的（next door）",
+    "noise": "吵鬧聲",
+    "november": "十一月",
+    "october": "十月",
+    "offers": "優惠（複數）",
+    "one": "一；一個",
+    "other": "其他的",
+    "percent": "百分之…",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "problems": "問題（複數）",
+    "ratings": "評分（複數）",
+    "read": "讀",
+    "real": "真的",
+    "receive": "收到",
+    "recent": "最近的",
+    "recognized": "表揚；肯定（過去分詞）",
+    "regards": "問候；Best regards 敬祝順心",
+    "replaced": "更換（過去分詞）",
+    "response": "回覆；回應",
+    "right": "右邊；對的",
+    "room": "房間",
+    "september": "九月",
+    "several": "幾個",
+    "soon": "很快",
+    "staff": "員工",
+    "starting": "開始",
+    "subject": "主旨",
+    "sunday": "星期天",
+    "survey": "調查",
+    "taking": "花（時間）",
+    "team": "團隊",
+    "thank": "謝謝",
+    "three": "三",
+    "time": "時間；次",
+    "token": "表示；象徵（as a token of 作為…的表示）",
+    "tour": "旅遊團；行程",
+    "tours": "旅遊；旅行社（Tamberly Tours 為旅行社名）",
+    "trip": "出門；旅程",
+    "used": "使用",
+    "valley": "山谷",
+    "visit": "停留；參觀",
+    "warm": "溫暖的",
+    "week": "星期",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "wi": "（Wi-Fi 無線網路）",
+    "will": "將會",
+    "words": "話；字",
+    "work": "工程（construction work 施工）",
+    "working": "運作",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "Why did Ms. Rossi write to Mr. Hughes?",
+     "options": [
+      "To respond to his comments on a survey",
+      "To invite him to join a new tour",
+      "To ask him to complete a survey",
+      "To explain a change in tour prices"
+     ],
+     "answer": 0,
+     "explain": "信一開頭感謝他填問卷，接著回應他對導遊的稱讚和提出的問題，所以是在回覆他的問卷意見。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened to the bus Wi-Fi?",
+     "options": [
+      "It was removed from all buses.",
+      "A broken device was replaced.",
+      "It will be fixed in November.",
+      "It now costs extra to use."
+     ],
+     "answer": 1,
+     "explain": "第三段說「the faulty device was replaced the following week」，故障的機器隔週就換掉了。十一月改的是市集時間。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How will the tour change starting in November?",
+     "options": [
+      "Guests will stay at a different lodge.",
+      "The tour will be one day longer.",
+      "Guests will spend more time at the market.",
+      "The group will leave the lodge later."
+     ],
+     "answer": 2,
+     "explain": "十一月起市集停留延長到 90 分鐘，並「leaving the lodge 30 minutes earlier」，是更早出發，不是更晚。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"address\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "send to",
+      "live at",
+      "ask about",
+      "deal with"
+     ],
+     "answer": 3,
+     "explain": "「we will address this by extending the visit」是用延長時間來「處理」市集時間不夠的問題，最接近 deal with。"
+    },
+    {
+     "type": "infer",
+     "prompt": "When did Mr. Hughes most likely take the tour?",
+     "options": [
+      "Before the end of September",
+      "In November",
+      "After October 14",
+      "Early next year"
+     ],
+     "answer": 0,
+     "explain": "他房間有隔壁施工的噪音，而施工「was completed at the end of September」，可推知他是在九月底以前參加的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Mr. Lindqvist?",
+     "options": [
+      "He wrote the survey questions.",
+      "He may be recognized at a staff meeting.",
+      "He will lead the November tours.",
+      "He works at Pinecrest Lodge."
+     ],
+     "answer": 1,
+     "explain": "信上說評分優異的導遊「are recognized at our monthly staff meeting」，而 Mr. Hughes 大力稱讚他，所以他可能會在員工會議上受表揚。"
+    }
+   ]
+  }
+ ]
+}

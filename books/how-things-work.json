@@ -1,0 +1,3475 @@
+{
+ "id": "how-things-work",
+ "kind": "shorts",
+ "level": 4,
+ "title": "How Things Work",
+ "titleZh": "東西怎麼運作？",
+ "author": "原創短文",
+ "levelNote": "L4・高一・英檢中級・每篇約 270–300 字、7 個生字",
+ "passLine": 0.8,
+ "accent": "#1d8a99",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "微波爐怎麼熱飯？手機怎麼知道你在哪？飛機為什麼掉不下來？十篇生活科普短文，從身邊的小問題讀懂科學原理，順便練英文說明文。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Inside the Microwave",
+   "zhTitle": "微波爐裡發生了什麼事？",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "invisible",
+     "pos": "adj.",
+     "ipa": "/ɪnˈvɪzəbəl/",
+     "zh": "看不見的",
+     "exEn": "Air is invisible, but we can feel the wind.",
+     "exZh": "空氣是看不見的，但我們感覺得到風。"
+    },
+    {
+     "en": "molecule",
+     "pos": "n.",
+     "ipa": "/ˈmɑːləkjuːl/",
+     "zh": "分子",
+     "exEn": "Everything around us is made of tiny molecules.",
+     "exZh": "我們周圍的一切都是由微小的分子組成的。"
+    },
+    {
+     "en": "react",
+     "pos": "v.",
+     "ipa": "/riˈækt/",
+     "zh": "起反應；回應",
+     "exEn": "How did your parents react to your test score?",
+     "exZh": "你爸媽看到你的考試成績有什麼反應？"
+    },
+    {
+     "en": "directly",
+     "pos": "adv.",
+     "ipa": "/dəˈrɛktli/",
+     "zh": "直接地",
+     "exEn": "Never look directly at the sun.",
+     "exZh": "千萬不要直視太陽。"
+    },
+    {
+     "en": "reflect",
+     "pos": "v.",
+     "ipa": "/rɪˈflɛkt/",
+     "zh": "反射；映出",
+     "exEn": "The calm lake reflects the mountains like a mirror.",
+     "exZh": "平靜的湖面像鏡子一樣映出群山。"
+    },
+    {
+     "en": "escape",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/",
+     "zh": "逃出；漏出",
+     "exEn": "Close the window so the warm air doesn't escape.",
+     "exZh": "把窗戶關上，暖空氣才不會跑掉。"
+    },
+    {
+     "en": "accident",
+     "pos": "n.",
+     "ipa": "/ˈæksədənt/",
+     "zh": "意外；偶然（by accident 意外地）",
+     "exEn": "I deleted the photo by accident.",
+     "exZh": "我不小心把照片刪掉了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Most foods contain a lot of water, and water molecules, which are far too small to see, react strongly to microwaves.",
+     "zh": "大部分食物都含有很多水，而水分子小到根本看不見，它們對微波的反應非常強烈。",
+     "breakdown": [
+      [
+       "contain a lot of water",
+       "含有很多水"
+      ],
+      [
+       "which are far too small to see",
+       "（關係子句補充說明）小到根本看不見"
+      ],
+      [
+       "react strongly to …",
+       "對…反應強烈"
+      ]
+     ]
+    },
+    {
+     "en": "These holes are smaller than the microwaves, which means the waves are blocked, while light can still pass through so you can watch your food.",
+     "zh": "這些洞比微波還小，所以微波會被擋住，光卻還是能穿過去，讓你看得到食物。",
+     "breakdown": [
+      [
+       "which means …",
+       "這表示…（which 指前面整件事）"
+      ],
+      [
+       "are blocked",
+       "被擋住（被動語態）"
+      ],
+      [
+       "while …",
+       "而…（表示對比）"
+      ]
+     ]
+    },
+    {
+     "en": "In other words, the microwave doesn't heat the air or the bowl directly; it heats the water inside the food.",
+     "zh": "換句話說，微波爐並不是直接加熱空氣或碗，而是加熱食物裡的水。",
+     "breakdown": [
+      [
+       "In other words",
+       "換句話說"
+      ],
+      [
+       "heat … directly",
+       "直接加熱…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "It's late, and Jun has just come home from basketball practice. He puts a bowl of leftover rice into the microwave, presses a few buttons, and waits. Two minutes later, the rice is steaming hot, but the bowl is only a little warm. How can a machine heat food so quickly without any fire at all?",
+     "zh": "天色已晚，Jun 剛打完籃球練習回到家。他把一碗剩飯放進微波爐，按了幾個按鈕，然後等著。兩分鐘後，飯熱得冒煙，碗卻只有一點溫溫的。一台機器怎麼能完全不用火，就這麼快把食物加熱？"
+    },
+    {
+     "en": "The answer is a kind of invisible energy called microwaves. Like radio waves and light, microwaves travel as waves, but our eyes cannot see them. Inside the oven, a special part produces these waves and sends them into the cooking space. Most foods contain a lot of water, and water molecules, which are far too small to see, react strongly to microwaves. The waves make the molecules twist back and forth billions of times every second. As the molecules move faster and bump into each other, the food gets hotter. In other words, the microwave doesn't heat the air or the bowl directly; it heats the water inside the food.",
+     "zh": "答案是一種看不見的能量，叫做微波。微波跟無線電波和光一樣，都是以波的形式前進，但我們的眼睛看不到它。微波爐裡有個特別的零件會產生這些波，把它們送進烹煮的空間。大部分食物都含有很多水，而水分子小到根本看不見，它們對微波的反應非常強烈。微波會讓水分子每秒來回扭轉幾十億次。分子動得越快、彼此互相碰撞，食物就越熱。換句話說，微波爐並不是直接加熱空氣或碗，而是加熱食物裡的水。"
+    },
+    {
+     "en": "The metal walls of the oven reflect the waves, so they bounce around inside instead of escaping. If you look closely at the door, you will notice a metal screen covered with tiny holes. These holes are smaller than the microwaves, which means the waves are blocked, while light can still pass through so you can watch your food. Many ovens also have a turning plate, because the waves are not spread evenly. Without it, some parts of your dinner would be boiling while others stayed cold.",
+     "zh": "微波爐的金屬內壁會反射微波，所以微波會在裡面彈來彈去，而不會跑出去。仔細看爐門，你會發現一片布滿小洞的金屬網。這些洞比微波還小，所以微波會被擋住，光卻還是能穿過去，讓你看得到食物。很多微波爐也有會轉的盤子，因為微波分布得並不平均。沒有轉盤的話，你的晚餐可能有些地方滾燙，有些地方卻還是冷的。"
+    },
+    {
+     "en": "Interestingly, the microwave oven was discovered partly by accident. According to a famous story, an engineer in the 1940s was working near a machine that produced microwaves when he noticed that a chocolate bar in his pocket had melted. Curious, he tried popcorn next, and it popped.",
+     "zh": "有趣的是，微波爐的發明有一部分是意外。根據一個有名的故事，1940 年代有位工程師在一台會產生微波的機器旁工作，發現口袋裡的巧克力棒融化了。他很好奇，接著拿爆米花來試，結果爆米花真的爆開了。"
+    }
+   ],
+   "gloss": {
+    "accident": "意外；偶然（by accident 意外地）",
+    "according": "根據（according to）",
+    "air": "空氣",
+    "all": "全部",
+    "answer": "答案；回答",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "back": "回（back and forth 來回）",
+    "bar": "條（chocolate bar 巧克力棒）",
+    "basketball": "籃球",
+    "because": "因為",
+    "billions": "數十億",
+    "blocked": "被擋住",
+    "boiling": "沸騰的；滾燙的",
+    "bounce": "反彈；彈來彈去",
+    "bowl": "碗",
+    "bump": "碰撞（bump into 撞上）",
+    "buttons": "按鈕",
+    "called": "叫做；名為",
+    "cannot": "不能",
+    "chocolate": "巧克力",
+    "closely": "仔細地",
+    "cold": "冷的",
+    "come": "來",
+    "contain": "含有",
+    "cooking": "烹飪",
+    "covered": "覆蓋；擺滿",
+    "curious": "好奇的",
+    "dinner": "晚餐",
+    "directly": "直接地",
+    "discovered": "發現",
+    "door": "門",
+    "each": "每一個",
+    "energy": "能量；活力",
+    "engineer": "工程師",
+    "escaping": "逃出；漏出",
+    "evenly": "平均地",
+    "every": "每一個",
+    "eyes": "眼睛",
+    "famous": "有名的",
+    "far": "遠遠（far too 太過）",
+    "faster": "更快",
+    "few": "一些；少數",
+    "fire": "火",
+    "food": "食物",
+    "foods": "食物（複數）",
+    "forth": "向前（back and forth 來回）",
+    "gets": "得到",
+    "has": "有",
+    "have": "有",
+    "heat": "加熱",
+    "heats": "加熱",
+    "holes": "洞（複數）",
+    "home": "家",
+    "hot": "熱的",
+    "hotter": "更熱",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "interestingly": "有趣的是",
+    "invisible": "看不見的",
+    "kind": "種類",
+    "late": "晚的",
+    "later": "之後",
+    "leftover": "剩下的（leftover rice 剩飯）",
+    "light": "光",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "look": "看起來",
+    "lot": "很多（a lot of）",
+    "machine": "機器",
+    "make": "做；製作",
+    "many": "很多",
+    "means": "意思是",
+    "melted": "熔化",
+    "metal": "金屬",
+    "microwave": "微波爐；微波",
+    "microwaves": "微波",
+    "minutes": "分鐘",
+    "molecules": "分子（複數）",
+    "most": "大部分",
+    "move": "移動",
+    "near": "近的",
+    "next": "接著；下一個",
+    "notice": "注意到",
+    "noticed": "注意到",
+    "only": "只有",
+    "other": "其他的",
+    "others": "其他人",
+    "oven": "爐子（microwave oven 微波爐）",
+    "ovens": "爐子（複數）",
+    "part": "零件；部分",
+    "partly": "部分地",
+    "parts": "部分（複數）",
+    "pass": "通過",
+    "plate": "盤子",
+    "pocket": "口袋",
+    "popcorn": "爆米花",
+    "popped": "爆開",
+    "practice": "練習",
+    "presses": "按",
+    "produced": "生產（過去分詞）",
+    "produces": "產生",
+    "puts": "放",
+    "quickly": "很快地",
+    "radio": "無線電",
+    "react": "反應",
+    "reflect": "反思；反射",
+    "rice": "米飯",
+    "s": "（1940s）…年代",
+    "screen": "網子（金屬網）",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sends": "傳送",
+    "small": "小的",
+    "smaller": "更小",
+    "some": "一些",
+    "space": "空間",
+    "special": "特別的",
+    "spread": "分散（spread out）",
+    "stayed": "保持；停留",
+    "steaming": "冒著熱氣的",
+    "still": "還是；仍然",
+    "story": "故事",
+    "strongly": "強烈地",
+    "through": "穿過",
+    "times": "次",
+    "tiny": "很小的",
+    "travel": "前進；傳播",
+    "tried": "試過",
+    "turning": "轉動的",
+    "twist": "扭轉；轉動",
+    "two": "二",
+    "waits": "等",
+    "walls": "內壁；牆壁",
+    "warm": "溫暖的",
+    "watch": "看",
+    "water": "水",
+    "wave": "波",
+    "waves": "波（複數）",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "words": "話（in other words 換句話說）",
+    "working": "運作"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How a microwave oven heats food",
+      "How to cook rice quickly",
+      "The history of popcorn",
+      "Why metal is dangerous in the kitchen"
+     ],
+     "answer": 0,
+     "explain": "整篇在解釋微波怎麼讓食物裡的水分子動起來而變熱，還有爐門、轉盤的作用。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the passage, what does a microwave oven mainly heat?",
+     "options": [
+      "The water inside the food",
+      "The air inside the oven",
+      "The plate under the food",
+      "The metal walls of the oven"
+     ],
+     "answer": 0,
+     "explain": "第二段最後說：it heats the water inside the food。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why does the oven door have a metal screen with tiny holes?",
+     "options": [
+      "To block the waves while letting light through",
+      "To let hot air escape from the oven",
+      "To make the food cool down faster",
+      "To help the plate turn around"
+     ],
+     "answer": 0,
+     "explain": "第三段：洞比微波小，微波被擋住，但光能穿過，所以看得到食物。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Jun's bowl only a little warm while the rice was steaming hot?",
+     "options": [
+      "Microwaves heat the water in food, not the bowl directly.",
+      "The bowl was made of ice.",
+      "Jun only heated the rice for two seconds.",
+      "The microwave was broken."
+     ],
+     "answer": 0,
+     "explain": "微波主要加熱食物裡的水，不直接加熱碗，所以碗只有一點溫。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"the waves are not spread evenly\" means the waves ___.",
+     "options": [
+      "reach some parts of the food more than others",
+      "move more slowly than light",
+      "stay in one corner of the room",
+      "turn off and on every second"
+     ],
+     "answer": 0,
+     "explain": "後面說沒有轉盤的話，有些地方滾燙、有些地方冷，可見微波分布不平均。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"invisible\" mean?",
+     "options": [
+      "看不見的",
+      "很危險的",
+      "很強烈的",
+      "會移動的"
+     ],
+     "answer": 0,
+     "explain": "invisible = in（不）+ visible（看得見的），也就是「看不見的」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "react",
+      "reach",
+      "ready",
+      "relax"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 react（起反應），注意中間的 /æ/ 和結尾的 /kt/。",
+     "speak": "react"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "How a Fridge Keeps Things Cold",
+   "zhTitle": "冰箱怎麼讓東西變冷？",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "remove",
+     "pos": "v.",
+     "ipa": "/rɪˈmuːv/",
+     "zh": "移除；拿走",
+     "exEn": "Please remove your shoes before you come in.",
+     "exZh": "進來之前請先把鞋子脫掉。"
+    },
+    {
+     "en": "evaporate",
+     "pos": "v.",
+     "ipa": "/ɪˈvæpəreɪt/",
+     "zh": "蒸發",
+     "exEn": "Puddles evaporate quickly on sunny days.",
+     "exZh": "晴天時水坑很快就會蒸發。"
+    },
+    {
+     "en": "absorb",
+     "pos": "v.",
+     "ipa": "/əbˈzɔːrb/",
+     "zh": "吸收",
+     "exEn": "A sponge absorbs water very well.",
+     "exZh": "海綿非常會吸水。"
+    },
+    {
+     "en": "temperature",
+     "pos": "n.",
+     "ipa": "/ˈtɛmpərətʃɚ/",
+     "zh": "溫度",
+     "exEn": "The temperature dropped to ten degrees last night.",
+     "exZh": "昨晚溫度降到十度。"
+    },
+    {
+     "en": "squeeze",
+     "pos": "v.",
+     "ipa": "/skwiːz/",
+     "zh": "擠壓",
+     "exEn": "She squeezed an orange to make fresh juice.",
+     "exZh": "她擠了一顆柳丁做新鮮果汁。"
+    },
+    {
+     "en": "release",
+     "pos": "v.",
+     "ipa": "/rɪˈliːs/",
+     "zh": "釋放；放出",
+     "exEn": "Plants release oxygen into the air.",
+     "exZh": "植物會把氧氣釋放到空氣中。"
+    },
+    {
+     "en": "cycle",
+     "pos": "n.",
+     "ipa": "/ˈsaɪkəl/",
+     "zh": "循環",
+     "exEn": "Rain is an important part of the water cycle.",
+     "exZh": "雨是水循環中很重要的一部分。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When a liquid turns into a gas, it absorbs heat from whatever is around it.",
+     "zh": "液體變成氣體時，會從周圍的東西吸收熱。",
+     "breakdown": [
+      [
+       "turns into a gas",
+       "變成氣體"
+      ],
+      [
+       "absorbs heat from …",
+       "從…吸收熱"
+      ],
+      [
+       "whatever is around it",
+       "它周圍的任何東西"
+      ]
+     ]
+    },
+    {
+     "en": "Thin pipes, which run through the walls of the fridge, carry a special liquid that turns into a gas at a very low temperature.",
+     "zh": "冰箱的牆壁裡有細細的管子穿過，管子裡裝著一種特殊液體，在很低的溫度就會變成氣體。",
+     "breakdown": [
+      [
+       "which run through the walls",
+       "（關係子句）穿過牆壁的"
+      ],
+      [
+       "a special liquid that …",
+       "一種會…的特殊液體"
+      ],
+      [
+       "at a very low temperature",
+       "在很低的溫度"
+      ]
+     ]
+    },
+    {
+     "en": "It then passes through pipes on the back or bottom of the fridge, where it releases its heat into the kitchen and turns back into a liquid.",
+     "zh": "接著它流過冰箱背面或底部的管子，在那裡把熱釋放到廚房，又變回液體。",
+     "breakdown": [
+      [
+       "passes through …",
+       "通過…"
+      ],
+      [
+       "where …",
+       "在那裡…（關係副詞）"
+      ],
+      [
+       "turns back into a liquid",
+       "變回液體"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On a hot summer afternoon, Tessa opens the fridge, grabs a cold drink, and stands at the open door for a moment, enjoying the cool air. Her mom tells her to close it. \"You're letting the cold out!\" she says. But here's a surprising fact: a fridge doesn't actually make cold. Instead, it removes heat from the inside and moves it somewhere else.",
+     "zh": "一個炎熱的夏日午後，Tessa 打開冰箱，拿了一罐冰飲料，站在敞開的冰箱門前一會兒，享受涼涼的空氣。媽媽叫她把門關上。「你把冷都放出來了！」媽媽說。但有個令人意外的事實：冰箱其實並不會「製造冷」，而是把裡面的熱移走，搬到別的地方去。"
+    },
+    {
+     "en": "To understand how, think about what happens when you climb out of a swimming pool. Even on a warm day, you may feel cold, because the water on your skin is evaporating. When a liquid turns into a gas, it absorbs heat from whatever is around it. A fridge uses this same idea. Thin pipes, which run through the walls of the fridge, carry a special liquid that turns into a gas at a very low temperature. As this liquid evaporates inside the pipes, it absorbs heat from the food and the air inside, so everything grows colder.",
+     "zh": "想知道怎麼做到的，先想想你從游泳池爬上來時會怎樣。就算天氣很暖，你也可能覺得冷，因為皮膚上的水正在蒸發。液體變成氣體時，會從周圍的東西吸收熱。冰箱用的就是同樣的原理。冰箱的牆壁裡有細細的管子穿過，管子裡裝著一種特殊液體，在很低的溫度就會變成氣體。這種液體在管子裡蒸發時，會吸收食物和冰箱內空氣的熱，所以裡面的東西都變得越來越冷。"
+    },
+    {
+     "en": "Of course, the heat has to go somewhere. The gas flows to a machine called a compressor, which squeezes it tightly. Squeezing a gas heats it up, so it becomes warmer than the room. It then passes through pipes on the back or bottom of the fridge, where it releases its heat into the kitchen and turns back into a liquid. Finally, the liquid passes through a narrow opening, its pressure drops, and it becomes very cold, ready to start the cycle again. This cycle repeats all day long, which is why you sometimes hear a quiet hum.",
+     "zh": "當然，熱總得有個去處。氣體會流到一台叫做壓縮機的機器，被緊緊擠壓。氣體被擠壓就會變熱，所以它變得比房間還暖。接著它流過冰箱背面或底部的管子，在那裡把熱釋放到廚房，又變回液體。最後，液體通過一個窄窄的開口，壓力下降，變得非常冷，準備再開始一次循環。這個循環整天不斷重複，這就是為什麼你有時會聽到輕輕的嗡嗡聲。"
+    },
+    {
+     "en": "If you touch the back of your fridge, it will probably feel warm. And leaving the door open on a hot day won't cool your kitchen. In fact, because the machine must work harder, the room gets slightly warmer.",
+     "zh": "如果你摸摸冰箱背面，可能會覺得溫溫的。而且在大熱天把冰箱門開著，並不會讓廚房變涼。事實上，因為機器得更賣力運轉，房間反而會變得稍微更熱。"
+    }
+   ],
+   "gloss": {
+    "absorbs": "吸收",
+    "actually": "其實；真的",
+    "afternoon": "下午",
+    "again": "再一次",
+    "air": "空氣",
+    "all": "全部",
+    "around": "在…周圍；到處",
+    "back": "背面；回（turn back 變回）",
+    "because": "因為",
+    "becomes": "變得",
+    "bottom": "底部",
+    "called": "叫做；名為",
+    "carry": "帶；搬運",
+    "climb": "爬",
+    "close": "關上",
+    "cold": "冰冷的",
+    "colder": "更冷",
+    "compressor": "壓縮機",
+    "cool": "涼爽的；使變涼",
+    "course": "（of course 當然）",
+    "cycle": "循環",
+    "day": "天",
+    "door": "門",
+    "drink": "飲料",
+    "drops": "下降",
+    "else": "其他",
+    "enjoying": "享受",
+    "evaporates": "蒸發",
+    "evaporating": "正在蒸發",
+    "even": "甚至；連",
+    "everything": "每件事",
+    "fact": "事實",
+    "feel": "覺得",
+    "finally": "最後",
+    "flows": "流動",
+    "food": "食物",
+    "fridge": "冰箱",
+    "gas": "氣體",
+    "gets": "得到",
+    "go": "去",
+    "grabs": "抓；拿",
+    "grows": "變得",
+    "happens": "發生",
+    "harder": "更賣力地",
+    "has": "有",
+    "hear": "聽到",
+    "heat": "熱；熱量",
+    "heats": "使變熱（heat up 加熱）",
+    "here's": "這裡有（here is）",
+    "hot": "熱的",
+    "hum": "嗡嗡聲",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "kitchen": "廚房",
+    "leaving": "留下",
+    "letting": "讓（let … out 放出去）",
+    "liquid": "液體",
+    "long": "長的；很久",
+    "low": "低的",
+    "machine": "機器",
+    "make": "做；製作",
+    "mom": "媽媽",
+    "moment": "一下子",
+    "moves": "移動",
+    "must": "必須",
+    "narrow": "窄的",
+    "open": "打開",
+    "opening": "開口",
+    "opens": "打開",
+    "passes": "通過",
+    "pipes": "管子",
+    "pool": "池子（swimming pool 游泳池）",
+    "pressure": "壓力",
+    "probably": "大概",
+    "quiet": "安靜的",
+    "ready": "準備好的",
+    "releases": "釋放",
+    "removes": "移除；拿走",
+    "repeats": "重複",
+    "room": "房間",
+    "run": "穿過；延伸",
+    "same": "一樣的",
+    "says": "說",
+    "skin": "皮膚",
+    "slightly": "稍微",
+    "sometimes": "有時候",
+    "somewhere": "某個地方",
+    "special": "特別的",
+    "squeezes": "擠壓",
+    "squeezing": "擠壓",
+    "stands": "站",
+    "start": "開始",
+    "summer": "夏天；暑假",
+    "surprising": "令人驚訝的",
+    "swimming": "游泳",
+    "tells": "說",
+    "temperature": "溫度",
+    "thin": "細的",
+    "think": "想；思考",
+    "through": "穿過",
+    "tightly": "緊緊地",
+    "touch": "碰觸",
+    "turns": "變成（turn into）",
+    "understand": "懂",
+    "uses": "使用",
+    "walls": "牆壁",
+    "warm": "溫暖的",
+    "warmer": "比較暖的",
+    "water": "水",
+    "whatever": "不管什麼",
+    "will": "將會",
+    "work": "運作；工作"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What does the passage mainly explain?",
+     "options": [
+      "How a fridge moves heat out from its inside",
+      "Why you should never open the fridge door",
+      "How to keep drinks cold without a fridge",
+      "Why swimming pools feel cold in summer"
+     ],
+     "answer": 0,
+     "explain": "整篇在說冰箱不是製造冷，而是用液體蒸發吸熱、再把熱排到外面。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens when the special liquid evaporates inside the pipes?",
+     "options": [
+      "It absorbs heat from the food and air inside.",
+      "It releases heat into the kitchen.",
+      "It turns into solid ice.",
+      "It makes the door close by itself."
+     ],
+     "answer": 0,
+     "explain": "第二段：液體在管子裡蒸發時，會吸收食物和空氣的熱。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the compressor do?",
+     "options": [
+      "It squeezes the gas, which makes it hotter.",
+      "It turns the gas into ice.",
+      "It blows cold air into the kitchen.",
+      "It opens a narrow hole in the wall."
+     ],
+     "answer": 0,
+     "explain": "第三段：compressor 把氣體緊緊擠壓，氣體被擠壓就會變熱。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the back of a fridge usually feel warm?",
+     "options": [
+      "The heat taken from inside is released there.",
+      "The food is stored at the back.",
+      "The fridge is broken.",
+      "Sunlight always hits the back of it."
+     ],
+     "answer": 0,
+     "explain": "熱從冰箱裡被搬出來，在背面或底部的管子釋放，所以摸起來溫溫的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why isn't Tessa's mom's sentence \"You're letting the cold out!\" exactly correct?",
+     "options": [
+      "A fridge doesn't make cold; it removes heat.",
+      "The fridge has no door.",
+      "Cold air cannot move at all.",
+      "Tessa was holding a hot drink."
+     ],
+     "answer": 0,
+     "explain": "文章說冰箱其實不會「製造冷」，而是把熱移走，所以「把冷放出來」不太精確。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"a quiet hum\" is most likely ___.",
+     "options": [
+      "a low, steady sound",
+      "a bright light",
+      "a cold wind",
+      "a strong smell"
+     ],
+     "answer": 0,
+     "explain": "前面說 you sometimes hear，所以是一種聲音；機器運轉時輕輕的嗡嗡聲。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"evaporate\" mean?",
+     "options": [
+      "蒸發",
+      "吸收",
+      "擠壓",
+      "釋放"
+     ],
+     "answer": 0,
+     "explain": "evaporate = 蒸發，例如皮膚上的水慢慢變成水蒸氣。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Chasing Rainbows",
+   "zhTitle": "追彩虹",
+   "topic": "自然",
+   "words": [
+    {
+     "en": "shower",
+     "pos": "n.",
+     "ipa": "/ˈʃaʊɚ/",
+     "zh": "陣雨",
+     "exEn": "We got caught in a shower on the way home.",
+     "exZh": "我們回家路上遇到一場陣雨。"
+    },
+    {
+     "en": "object",
+     "pos": "n.",
+     "ipa": "/ˈɑːbdʒɪkt/",
+     "zh": "物體；東西",
+     "exEn": "There is a strange object under the bed.",
+     "exZh": "床底下有個奇怪的東西。"
+    },
+    {
+     "en": "bend",
+     "pos": "v.",
+     "ipa": "/bɛnd/",
+     "zh": "彎曲；（光）折射",
+     "exEn": "Bend your knees when you lift something heavy.",
+     "exZh": "搬重物時要彎曲膝蓋。"
+    },
+    {
+     "en": "separate",
+     "pos": "v.",
+     "ipa": "/ˈsɛpəreɪt/",
+     "zh": "分開",
+     "exEn": "Please separate the paper from the plastic.",
+     "exZh": "請把紙類和塑膠分開。"
+    },
+    {
+     "en": "appear",
+     "pos": "v.",
+     "ipa": "/əˈpɪr/",
+     "zh": "出現",
+     "exEn": "Stars appear in the sky after sunset.",
+     "exZh": "日落後星星出現在天空。"
+    },
+    {
+     "en": "spray",
+     "pos": "v.",
+     "ipa": "/spreɪ/",
+     "zh": "噴灑",
+     "exEn": "He sprayed water on the plants every morning.",
+     "exZh": "他每天早上都在植物上噴水。"
+    },
+    {
+     "en": "personal",
+     "pos": "adj.",
+     "ipa": "/ˈpɝːsənəl/",
+     "zh": "個人的；專屬自己的",
+     "exEn": "This is just my personal opinion.",
+     "exZh": "這只是我個人的意見。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each color bends by a slightly different amount: red bends the least, and violet bends the most.",
+     "zh": "每種顏色彎折的程度稍有不同：紅色彎得最少，紫色彎得最多。",
+     "breakdown": [
+      [
+       "by a slightly different amount",
+       "以稍微不同的程度"
+      ],
+      [
+       "the least / the most",
+       "最少／最多"
+      ]
+     ]
+    },
+    {
+     "en": "Together, millions of drops form the bands of color that you see, with red on the outside and violet on the inside.",
+     "zh": "數百萬顆雨滴加在一起，就形成你看到的一條條色帶，紅色在外側，紫色在內側。",
+     "breakdown": [
+      [
+       "form the bands of color",
+       "形成色帶"
+      ],
+      [
+       "that you see",
+       "（關係子句）你看到的"
+      ],
+      [
+       "with red on the outside",
+       "紅色在外側（with 補充說明）"
+      ]
+     ]
+    },
+    {
+     "en": "This is why rainbows usually appear in the morning or late afternoon, when the sun is low in the sky.",
+     "zh": "這就是為什麼彩虹通常出現在早上或傍晚，那時太陽在天空中的位置比較低。",
+     "breakdown": [
+      [
+       "This is why …",
+       "這就是為什麼…"
+      ],
+      [
+       "when the sun is low",
+       "（關係副詞）那時太陽很低"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "After an afternoon shower, Diego steps outside and sees a bright rainbow stretching across the sky. He walks toward it for a closer look, but no matter how far he goes, the rainbow seems to stay the same distance away. That's because a rainbow isn't an object sitting in one place. It is a trick of light, created by millions of tiny raindrops.",
+     "zh": "午後一場陣雨過後，Diego 走到外面，看見一道明亮的彩虹橫跨天空。他朝彩虹走去，想看得更清楚，可是不管走多遠，彩虹好像總是保持同樣的距離。那是因為彩虹並不是待在某個地方的物體，而是光玩的把戲，由數百萬顆小雨滴造成。"
+    },
+    {
+     "en": "Sunlight looks white, but it is actually a mix of many colors. When sunlight enters a raindrop, it slows down and bends. Each color bends by a slightly different amount: red bends the least, and violet bends the most. As a result, the colors begin to separate. The light then bounces off the back of the drop and bends again as it leaves, which spreads the colors out even more. Every drop sends out a tiny fan of colors, but your eye catches only one color from each drop. Together, millions of drops form the bands of color that you see, with red on the outside and violet on the inside.",
+     "zh": "陽光看起來是白色的，但其實是許多顏色混在一起。陽光進入雨滴時會變慢並且彎折。每種顏色彎折的程度稍有不同：紅色彎得最少，紫色彎得最多。結果，顏色就開始分開了。接著光從雨滴的背面反彈，離開時又再彎折一次，讓顏色散得更開。每顆雨滴都會送出一小片扇形的彩色光，但你的眼睛從每顆雨滴只接收到一種顏色。數百萬顆雨滴加在一起，就形成你看到的一條條色帶，紅色在外側，紫色在內側。"
+    },
+    {
+     "en": "Because of the way light travels, you can only see a rainbow when the sun is behind you and the rain is in front of you. This is why rainbows usually appear in the morning or late afternoon, when the sun is low in the sky. You can even make your own rainbow on a sunny day by spraying water from a garden hose with your back to the sun.",
+     "zh": "因為光前進的方式，只有在太陽在你背後、雨在你前方時，你才看得到彩虹。這就是為什麼彩虹通常出現在早上或傍晚，那時太陽在天空中的位置比較低。在晴天，你甚至可以背對太陽，用花園的水管噴水，做出你自己的彩虹。"
+    },
+    {
+     "en": "Here's something to remember: no two people see exactly the same rainbow. Since the light reaching your eyes comes from different raindrops than the light reaching your friend's eyes, each of you is looking at your own personal rainbow. And from an airplane, a rainbow can sometimes be seen as a complete circle.",
+     "zh": "有件事值得記住：沒有兩個人看到的彩虹是完全一樣的。因為進入你眼睛的光，和進入你朋友眼睛的光來自不同的雨滴，所以你們各自看著屬於自己的彩虹。還有，從飛機上看，彩虹有時會是一個完整的圓圈。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "actually": "其實；真的",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "airplane": "飛機",
+    "amount": "數量；差距",
+    "appear": "出現",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bands": "帶狀；條紋（bands of color 色帶）",
+    "because": "因為",
+    "begin": "開始",
+    "behind": "在…後面",
+    "bends": "彎折",
+    "bounces": "反彈",
+    "bright": "明亮的",
+    "catches": "接收到；抓住",
+    "circle": "圓圈",
+    "closer": "更近的",
+    "color": "顏色",
+    "colors": "顏色",
+    "comes": "來",
+    "complete": "完整的",
+    "created": "造成",
+    "day": "天",
+    "diego": "迪亞哥（人名）",
+    "different": "不一樣的",
+    "distance": "距離",
+    "down": "向下",
+    "drop": "（一顆）雨滴",
+    "drops": "雨滴（複數）",
+    "each": "每一個",
+    "enters": "進入",
+    "even": "甚至；連",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "eye": "眼睛",
+    "eyes": "眼睛",
+    "fan": "扇形（a fan of colors 扇形散開的顏色）",
+    "far": "遠的",
+    "form": "形成",
+    "friend's": "朋友的",
+    "front": "前面",
+    "garden": "花園",
+    "goes": "去；通往",
+    "here": "這裡",
+    "hose": "水管（garden hose 澆花水管）",
+    "inside": "裡面；內側",
+    "late": "晚的",
+    "least": "最少（the least）",
+    "leaves": "離開",
+    "light": "光",
+    "look": "看起來",
+    "looking": "看",
+    "looks": "看；看起來",
+    "low": "低的",
+    "make": "做；製作",
+    "many": "很多",
+    "matter": "事情（no matter how 不管多麼）",
+    "millions": "數百萬",
+    "mix": "混合",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "object": "物體",
+    "one": "一；一個",
+    "only": "只有",
+    "outside": "外面；外側",
+    "own": "自己的",
+    "people": "人們",
+    "personal": "個人的",
+    "place": "地方",
+    "rain": "雨",
+    "rainbow": "彩虹",
+    "rainbows": "彩虹（複數）",
+    "raindrop": "雨滴",
+    "raindrops": "雨滴（複數）",
+    "reaching": "到達",
+    "red": "紅色的",
+    "remember": "記得",
+    "result": "結果",
+    "same": "一樣的",
+    "see": "看見",
+    "seems": "似乎",
+    "seen": "看過（see 的過去分詞）",
+    "sees": "看到",
+    "sends": "傳送",
+    "separate": "分開",
+    "shower": "陣雨",
+    "since": "因為",
+    "sitting": "待著；位於",
+    "sky": "天空",
+    "slightly": "稍微",
+    "slows": "變慢（slow down）",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "spraying": "噴灑",
+    "spreads": "散開；展開",
+    "stay": "住；待",
+    "steps": "走（step outside 走到外面）",
+    "stretching": "延伸；橫跨",
+    "sun": "太陽",
+    "sunlight": "陽光",
+    "sunny": "晴朗的",
+    "tiny": "很小的",
+    "together": "一起",
+    "toward": "朝向",
+    "travels": "前進",
+    "trick": "把戲；小花招",
+    "two": "二",
+    "usually": "通常",
+    "violet": "紫色",
+    "walks": "走",
+    "water": "水",
+    "way": "方式",
+    "white": "白色的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Rainbows form when raindrops bend and reflect sunlight.",
+      "Rainbows are objects that stay in one place.",
+      "Rainbows can only be seen from airplanes.",
+      "Sunlight is white because it has no colors."
+     ],
+     "answer": 0,
+     "explain": "文章解釋陽光進入雨滴後折射、反射、分出顏色，形成彩虹。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which color bends the most inside a raindrop?",
+     "options": [
+      "Violet",
+      "Red",
+      "Yellow",
+      "White"
+     ],
+     "answer": 0,
+     "explain": "第二段：red bends the least, and violet bends the most。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When can you see a rainbow?",
+     "options": [
+      "When the sun is behind you and the rain is in front of you",
+      "When the sun is right above your head",
+      "When you look straight at the sun",
+      "Only when it is raining very hard"
+     ],
+     "answer": 0,
+     "explain": "第三段：只有太陽在背後、雨在前方時才看得到。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why couldn't Diego get closer to the rainbow?",
+     "options": [
+      "A rainbow is not a real object sitting in one place.",
+      "He walked too slowly.",
+      "The rain stopped too quickly.",
+      "The wind kept blowing the rainbow away."
+     ],
+     "answer": 0,
+     "explain": "第一段說彩虹不是待在某處的物體，而是光的把戲，所以怎麼走都靠近不了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is it usually hard to see a rainbow at noon?",
+     "options": [
+      "The sun is high in the sky.",
+      "It never rains at noon.",
+      "Sunlight has no colors at noon.",
+      "Raindrops are too big at noon."
+     ],
+     "answer": 0,
+     "explain": "彩虹多在太陽低的早上或傍晚出現；中午太陽高掛，所以不容易看到。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 2, \"the colors begin to separate\" means the colors ___.",
+     "options": [
+      "move apart from each other",
+      "mix together into white",
+      "disappear completely",
+      "become much brighter"
+     ],
+     "answer": 0,
+     "explain": "前面說每種顏色彎折程度不同，所以顏色會一個個分開來。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "bend",
+      "band",
+      "bond",
+      "blend"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 bend（彎曲），母音是 /ɛ/；band 是 /æ/，bond 是 /ɑ/。",
+     "speak": "bend"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Why Is the Sky Blue?",
+   "zhTitle": "天空為什麼是藍色的？",
+   "topic": "自然",
+   "words": [
+    {
+     "en": "desert",
+     "pos": "n.",
+     "ipa": "/ˈdɛzɚt/",
+     "zh": "沙漠",
+     "exEn": "Very little rain falls in the desert.",
+     "exZh": "沙漠裡很少下雨。"
+    },
+    {
+     "en": "breathe",
+     "pos": "v.",
+     "ipa": "/briːð/",
+     "zh": "呼吸",
+     "exEn": "Breathe slowly when you feel nervous.",
+     "exZh": "緊張的時候要慢慢呼吸。"
+    },
+    {
+     "en": "gentle",
+     "pos": "adj.",
+     "ipa": "/ˈdʒɛntəl/",
+     "zh": "溫和的；平緩的",
+     "exEn": "She spoke to the little cat in a gentle voice.",
+     "exZh": "她用溫柔的聲音跟小貓說話。"
+    },
+    {
+     "en": "scatter",
+     "pos": "v.",
+     "ipa": "/ˈskætɚ/",
+     "zh": "散射；使分散",
+     "exEn": "The wind scattered the leaves across the yard.",
+     "exZh": "風把葉子吹得滿院子都是。"
+    },
+    {
+     "en": "direction",
+     "pos": "n.",
+     "ipa": "/dəˈrɛkʃən/",
+     "zh": "方向",
+     "exEn": "Which direction is the train station?",
+     "exZh": "火車站在哪個方向？"
+    },
+    {
+     "en": "sensitive",
+     "pos": "adj.",
+     "ipa": "/ˈsɛnsətɪv/",
+     "zh": "敏感的",
+     "exEn": "A dog's nose is very sensitive to smells.",
+     "exZh": "狗的鼻子對氣味非常敏感。"
+    },
+    {
+     "en": "sunset",
+     "pos": "n.",
+     "ipa": "/ˈsʌnsɛt/",
+     "zh": "日落；夕陽",
+     "exEn": "We watched the sunset from the beach.",
+     "exZh": "我們在海灘上看夕陽。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When sunlight hits these molecules, some of the light is scattered, or sent off in every direction.",
+     "zh": "陽光碰到這些分子時，有一部分光會被散射，也就是被送往四面八方。",
+     "breakdown": [
+      [
+       "is scattered",
+       "被散射（被動語態）"
+      ],
+      [
+       "or …",
+       "也就是…（換句話說）"
+      ],
+      [
+       "in every direction",
+       "往每個方向"
+      ]
+     ]
+    },
+    {
+     "en": "Short blue waves are scattered much more strongly than long red ones.",
+     "zh": "短的藍光波被散射得比長的紅光波強烈得多。",
+     "breakdown": [
+      [
+       "much more strongly than …",
+       "比…強烈得多"
+      ],
+      [
+       "long red ones",
+       "長的紅色的（ones 代替 waves）"
+      ]
+     ]
+    },
+    {
+     "en": "Meanwhile, on the moon, where there is almost no air to scatter light, the sky looks black even in the middle of the day.",
+     "zh": "另一方面，在幾乎沒有空氣能散射光線的月球上，即使是大白天，天空看起來也是黑的。",
+     "breakdown": [
+      [
+       "where there is almost no air",
+       "（關係副詞）那裡幾乎沒有空氣"
+      ],
+      [
+       "even in the middle of the day",
+       "即使是大白天"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ask a five-year-old why the sky is blue, and you might hear, \"Because it reflects the ocean.\" It's a lovely idea, but it isn't correct. The sky is just as blue above deserts, far away from any sea. The real reason has to do with sunlight and the air we breathe.",
+     "zh": "問一個五歲小孩天空為什麼是藍的，你可能會聽到：「因為它反射了海洋。」這個想法很可愛，但並不正確。就算在遠離海洋的沙漠上空，天空也一樣藍。真正的原因跟陽光和我們呼吸的空氣有關。"
+    },
+    {
+     "en": "As you may know, sunlight is made up of all the colors of the rainbow. These colors travel as waves of different lengths. Red light has long, gentle waves, while blue light has shorter, tighter ones. The air around us is mostly made of tiny molecules of two gases, nitrogen and oxygen. When sunlight hits these molecules, some of the light is scattered, or sent off in every direction. Short blue waves are scattered much more strongly than long red ones. As a result, blue light bounces all over the sky and reaches our eyes from every direction, so wherever we look, the sky appears blue.",
+     "zh": "你可能知道，陽光是由彩虹的所有顏色組成的。這些顏色以不同長度的波前進。紅光的波又長又平緩，藍光的波則比較短、比較密。我們周圍的空氣主要由兩種氣體的微小分子組成：氮和氧。陽光碰到這些分子時，有一部分光會被散射，也就是被送往四面八方。短的藍光波被散射得比長的紅光波強烈得多。結果，藍光在整片天空中彈來彈去，從每個方向進入我們的眼睛，所以不管往哪裡看，天空都是藍的。"
+    },
+    {
+     "en": "You might wonder why the sky isn't violet, since violet waves are even shorter. One reason is that sunlight contains less violet than blue. Another is that our eyes are much more sensitive to blue, so that's the color we notice.",
+     "zh": "你可能會想，既然紫光的波更短，天空為什麼不是紫色的？其中一個原因是陽光裡的紫光比藍光少。另一個原因是我們的眼睛對藍色敏感得多，所以我們注意到的是藍色。"
+    },
+    {
+     "en": "The same idea explains sunsets. When the sun is low, its light must travel through much more air before it reaches you. Along the way, most of the blue light gets scattered away, leaving mainly the reds and oranges, which paint the evening sky. Meanwhile, on the moon, where there is almost no air to scatter light, the sky looks black even in the middle of the day. Without air, there would be no blue sky at all.",
+     "zh": "同樣的道理也能解釋日落。太陽低的時候，它的光要穿過多得多的空氣才能到達你這裡。一路上，大部分的藍光都被散射掉了，主要剩下紅色和橘色，把傍晚的天空染上顏色。另一方面，在幾乎沒有空氣能散射光線的月球上，即使是大白天，天空看起來也是黑的。沒有空氣，就根本不會有藍天。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "air": "空氣",
+    "all": "全部",
+    "almost": "幾乎",
+    "along": "沿著（along the way 一路上）",
+    "another": "另一個",
+    "any": "任何",
+    "appears": "出現",
+    "around": "在…周圍；到處",
+    "ask": "問；要求",
+    "away": "離開；遠離",
+    "because": "因為",
+    "before": "在…之前",
+    "black": "黑色的",
+    "blue": "藍色的",
+    "bounces": "彈跳；反彈",
+    "breathe": "呼吸",
+    "color": "顏色",
+    "colors": "顏色",
+    "contains": "含有",
+    "correct": "正確的",
+    "day": "天",
+    "deserts": "沙漠（複數）",
+    "different": "不一樣的",
+    "direction": "方向",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "explains": "解釋",
+    "eyes": "眼睛",
+    "far": "遠的",
+    "five": "五",
+    "gases": "氣體（複數）",
+    "gentle": "平緩的；溫和的",
+    "gets": "得到",
+    "has": "有",
+    "hear": "聽到",
+    "hits": "碰到；打到",
+    "idea": "點子",
+    "know": "認識；知道",
+    "leaving": "留下",
+    "lengths": "長度（複數）",
+    "less": "更少的",
+    "light": "光",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "lovely": "可愛的；美好的",
+    "low": "低的",
+    "made": "做（過去式）",
+    "mainly": "主要地",
+    "meanwhile": "另一方面；同時",
+    "middle": "中間",
+    "molecules": "分子（複數）",
+    "moon": "月亮",
+    "more": "更多",
+    "most": "大部分",
+    "mostly": "大部分",
+    "much": "很多",
+    "must": "必須",
+    "nitrogen": "氮",
+    "notice": "注意到",
+    "ocean": "海洋",
+    "old": "歲（five-year-old 五歲小孩）",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "oranges": "橘色（複數）",
+    "oxygen": "氧",
+    "paint": "（像畫一樣）染上顏色",
+    "rainbow": "彩虹",
+    "reaches": "到達",
+    "real": "真的",
+    "reason": "原因",
+    "red": "紅色的",
+    "reds": "紅色（複數）",
+    "reflects": "反射",
+    "result": "結果",
+    "same": "一樣的",
+    "scatter": "散射",
+    "scattered": "被散射",
+    "sea": "海",
+    "sensitive": "敏感的",
+    "sent": "傳送（send 的過去式）",
+    "short": "短的",
+    "shorter": "比較短的",
+    "since": "因為",
+    "sky": "天空",
+    "some": "一些",
+    "strongly": "強烈地",
+    "sun": "太陽",
+    "sunlight": "陽光",
+    "sunsets": "日落（複數）",
+    "through": "穿過",
+    "tighter": "更緊密的",
+    "tiny": "很小的",
+    "travel": "前進；傳播",
+    "two": "二",
+    "violet": "紫色",
+    "wave": "波",
+    "waves": "波（複數）",
+    "way": "路（along the way 一路上）",
+    "wherever": "無論哪裡",
+    "while": "而；當…的時候",
+    "without": "沒有；不帶",
+    "wonder": "想知道；納悶",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What does the passage mainly explain?",
+     "options": [
+      "Why the sky is blue and why sunsets are red and orange",
+      "Why the ocean looks blue from space",
+      "How the moon gets its light",
+      "Why deserts get very little rain"
+     ],
+     "answer": 0,
+     "explain": "文章解釋藍光被空氣散射得最多，所以天空是藍的，也順便解釋了日落的顏色。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the passage, which is TRUE about blue light?",
+     "options": [
+      "Its waves are shorter than those of red light.",
+      "It is scattered less than red light.",
+      "Sunlight contains no blue light.",
+      "Our eyes cannot see it very well."
+     ],
+     "answer": 0,
+     "explain": "第二段：紅光的波長，藍光的波比較短、比較密。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why isn't the sky violet?",
+     "options": [
+      "Sunlight has less violet, and our eyes are more sensitive to blue.",
+      "Violet waves are longer than blue waves.",
+      "The air blocks all violet light.",
+      "The ocean reflects only blue light."
+     ],
+     "answer": 0,
+     "explain": "第三段給了兩個原因：陽光裡紫光比藍光少，而且眼睛對藍色比較敏感。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What would the sky most likely look like on a planet with no air?",
+     "options": [
+      "Black, even during the day",
+      "Bright blue",
+      "Red all day long",
+      "Green and purple"
+     ],
+     "answer": 0,
+     "explain": "第四段說月球幾乎沒有空氣，所以白天天空也是黑的；沒有空氣就沒有藍天。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"has to do with\" most likely means ___.",
+     "options": [
+      "is connected to",
+      "must finish",
+      "is very different from",
+      "is afraid of"
+     ],
+     "answer": 0,
+     "explain": "The real reason has to do with sunlight and the air = 真正的原因「跟」陽光和空氣「有關」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"sensitive\" mean?",
+     "options": [
+      "敏感的",
+      "溫和的",
+      "分散的",
+      "正確的"
+     ],
+     "answer": 0,
+     "explain": "sensitive = 敏感的；眼睛對藍色比較敏感，所以我們注意到藍色。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The strong wind ___ the leaves all over the yard.",
+     "options": [
+      "scattered",
+      "breathed",
+      "reflected",
+      "noticed"
+     ],
+     "answer": 0,
+     "explain": "葉子被吹得到處都是，是「使分散」，用 scattered。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Magic Behind Your Touch Screen",
+   "zhTitle": "觸控螢幕的祕密",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "glove",
+     "pos": "n.",
+     "ipa": "/ɡlʌv/",
+     "zh": "手套",
+     "exEn": "I lost one of my gloves on the bus.",
+     "exZh": "我在公車上弄丟了一隻手套。"
+    },
+    {
+     "en": "grid",
+     "pos": "n.",
+     "ipa": "/ɡrɪd/",
+     "zh": "網格；格子",
+     "exEn": "A Go board is a grid of nineteen by nineteen lines.",
+     "exZh": "圍棋棋盤是十九乘十九條線的網格。"
+    },
+    {
+     "en": "material",
+     "pos": "n.",
+     "ipa": "/məˈtɪriəl/",
+     "zh": "材料；材質",
+     "exEn": "Cotton is a soft material for summer clothes.",
+     "exZh": "棉是適合做夏天衣服的柔軟材質。"
+    },
+    {
+     "en": "conduct",
+     "pos": "v.",
+     "ipa": "/kənˈdʌkt/",
+     "zh": "傳導（電、熱）",
+     "exEn": "Metal conducts heat, so the pan handle gets hot.",
+     "exZh": "金屬會導熱，所以鍋柄會變燙。"
+    },
+    {
+     "en": "measure",
+     "pos": "v.",
+     "ipa": "/ˈmɛʒɚ/",
+     "zh": "測量",
+     "exEn": "The nurse measured my height and weight.",
+     "exZh": "護理師幫我量了身高和體重。"
+    },
+    {
+     "en": "detect",
+     "pos": "v.",
+     "ipa": "/dɪˈtɛkt/",
+     "zh": "偵測；察覺",
+     "exEn": "Smoke alarms detect smoke and make a loud noise.",
+     "exZh": "煙霧警報器偵測到煙就會發出很大的聲音。"
+    },
+    {
+     "en": "ordinary",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrdənɛri/",
+     "zh": "普通的；一般的",
+     "exEn": "It was just an ordinary Monday at school.",
+     "exZh": "那只是學校裡一個普通的星期一。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Your body, which is mostly salty water, can conduct electricity too.",
+     "zh": "你的身體大部分是含鹽的水，也能導電。",
+     "breakdown": [
+      [
+       "which is mostly salty water",
+       "（關係子句補充說明）大部分是含鹽的水"
+      ],
+      [
+       "conduct electricity",
+       "導電"
+      ]
+     ]
+    },
+    {
+     "en": "When it detects a change, it checks which row and which column are affected, and that tells it where your finger is.",
+     "zh": "一偵測到變化，它就檢查是哪一列、哪一行受到影響，由此得知你的手指在哪裡。",
+     "breakdown": [
+      [
+       "detects a change",
+       "偵測到變化"
+      ],
+      [
+       "are affected",
+       "受到影響（被動語態）"
+      ],
+      [
+       "that tells it …",
+       "那就告訴它…"
+      ]
+     ]
+    },
+    {
+     "en": "Wool and leather do not conduct electricity well, so ordinary gloves block the very change that the screen is looking for.",
+     "zh": "羊毛和皮革不太會導電，所以普通手套正好擋住了螢幕要找的那個變化。",
+     "breakdown": [
+      [
+       "the very change",
+       "正是那個變化（very 強調「正是」）"
+      ],
+      [
+       "that the screen is looking for",
+       "（關係子句）螢幕在找的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On a freezing winter morning, Rafael tries to answer a message while waiting for the bus. He taps his phone again and again, but nothing happens. The problem isn't his phone; it's his thick wool gloves. To understand why gloves get in the way, we need to look at how most touch screens work.",
+     "zh": "一個冷得要命的冬天早上，Rafael 在等公車時想回一則訊息。他一直點手機，卻什麼反應都沒有。問題不在手機，而在他那雙厚厚的羊毛手套。想知道手套為什麼會礙事，我們得先看看大部分觸控螢幕是怎麼運作的。"
+    },
+    {
+     "en": "Most phones and tablets today use what is called a capacitive touch screen. Under the glass lies a thin grid of lines, arranged in rows and columns. These lines are made from a special material that carries electricity but is also clear, so you can see the screen through it. A small electric charge is spread across this grid all the time. Your body, which is mostly salty water, can conduct electricity too. When your fingertip touches the glass, it draws away a tiny amount of charge at that exact spot.",
+     "zh": "現在大部分的手機和平板用的是所謂的電容式觸控螢幕。玻璃底下有一層細線構成的網格，排成一列列、一行行。這些線用一種特殊材料做成，能導電，又是透明的，所以你能透過它看到螢幕。這個網格上隨時都分布著微小的電荷。你的身體大部分是含鹽的水，也能導電。指尖碰到玻璃時，就會在那個確切的位置吸走一點點電荷。"
+    },
+    {
+     "en": "A chip inside the device keeps measuring the charge across the whole grid many times every second. When it detects a change, it checks which row and which column are affected, and that tells it where your finger is. Because the grid is checked so often, the phone can follow your finger as it slides, and it can even notice two fingers at once, which is how you zoom in on a photo.",
+     "zh": "裝置裡的晶片每秒會很多次地測量整個網格上的電荷。一偵測到變化，它就檢查是哪一列、哪一行受到影響，由此得知你的手指在哪裡。因為網格被檢查得非常頻繁，手機能跟著你滑動的手指移動，甚至能同時察覺兩根手指，你就是這樣把照片放大的。"
+    },
+    {
+     "en": "Wool and leather do not conduct electricity well, so ordinary gloves block the very change that the screen is looking for. That is why some winter gloves have special threads sewn into the fingertips. Strangely, a sausage can work as well, since it contains water and salt, just like your finger. Rafael, however, decides to take off one glove instead.",
+     "zh": "羊毛和皮革不太會導電，所以普通手套正好擋住了螢幕要找的那個變化。這就是為什麼有些冬天手套會在指尖縫上特殊的線。奇怪的是，香腸也可以用，因為它跟你的手指一樣含有水和鹽。不過 Rafael 決定乾脆脫掉一隻手套。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "affected": "受到影響",
+    "again": "再一次",
+    "all": "全部",
+    "amount": "數量；差距",
+    "answer": "答案；回答",
+    "arranged": "排列",
+    "away": "離開；遠離",
+    "because": "因為",
+    "block": "擋住",
+    "body": "身體",
+    "bus": "公車",
+    "called": "叫做；名為",
+    "capacitive": "電容式的",
+    "carries": "傳送；帶有",
+    "change": "改變",
+    "charge": "電荷",
+    "checked": "檢查",
+    "checks": "檢查",
+    "chip": "晶片",
+    "clear": "透明的",
+    "column": "（直的）行",
+    "columns": "（直的）行（複數）",
+    "conduct": "傳導",
+    "contains": "含有",
+    "decides": "決定",
+    "detects": "偵測到",
+    "device": "裝置",
+    "draws": "吸走；拉（draw away）",
+    "electric": "電的",
+    "electricity": "電",
+    "even": "甚至；連",
+    "every": "每一個",
+    "exact": "確切的",
+    "finger": "手指",
+    "fingers": "手指（複數）",
+    "fingertip": "指尖",
+    "fingertips": "指尖（複數）",
+    "follow": "跟著",
+    "freezing": "冷得要命的",
+    "get": "（get in the way 妨礙）",
+    "glass": "玻璃",
+    "glove": "手套",
+    "gloves": "手套（複數）",
+    "grid": "網格",
+    "happens": "發生",
+    "have": "有",
+    "however": "然而；不過",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "keeps": "持續",
+    "leather": "皮革",
+    "lies": "位於",
+    "like": "喜歡；像",
+    "lines": "線條",
+    "look": "看起來",
+    "looking": "看",
+    "made": "做（過去式）",
+    "many": "很多",
+    "material": "材料；物質",
+    "measuring": "測量",
+    "message": "訊息",
+    "morning": "早上",
+    "most": "大部分",
+    "mostly": "大部分",
+    "need": "需要",
+    "nothing": "沒有東西",
+    "notice": "注意到",
+    "often": "常常",
+    "once": "一次",
+    "one": "一；一個",
+    "ordinary": "普通的；平凡的",
+    "phone": "手機",
+    "phones": "手機",
+    "photo": "照片",
+    "problem": "問題",
+    "row": "（橫的）列",
+    "rows": "（橫的）列（複數）",
+    "salt": "鹽",
+    "salty": "鹹的；含鹽的",
+    "sausage": "香腸",
+    "screen": "螢幕；銀幕",
+    "screens": "螢幕",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sewn": "縫（sew 的過去分詞）",
+    "since": "因為",
+    "slides": "滑動",
+    "small": "小的",
+    "some": "一些",
+    "special": "特別的",
+    "spot": "位置；地點",
+    "spread": "分散（spread out）",
+    "strangely": "奇怪的是",
+    "tablets": "平板電腦",
+    "take": "脫掉（take off）",
+    "taps": "輕點",
+    "tells": "說",
+    "thick": "厚的",
+    "thin": "細的",
+    "threads": "線（複數）",
+    "through": "穿過",
+    "time": "時間；次",
+    "times": "次",
+    "tiny": "很小的",
+    "today": "今天",
+    "touch": "碰觸",
+    "touches": "碰觸",
+    "tries": "嘗試",
+    "two": "二",
+    "under": "在…下面",
+    "understand": "懂",
+    "use": "使用",
+    "waiting": "等待",
+    "water": "水",
+    "way": "路（get in the way 礙事）",
+    "well": "好地；嗯",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "winter": "冬天；冬季",
+    "wool": "羊毛",
+    "work": "工作；作品",
+    "zoom": "放大（zoom in）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How a touch screen senses where your finger is",
+      "How to keep your phone warm in winter",
+      "Why everyone should wear gloves",
+      "How to zoom in on photos"
+     ],
+     "answer": 0,
+     "explain": "文章解釋電容式觸控螢幕怎麼靠電荷變化找出手指的位置，也說明手套為什麼不能用。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is under the glass of a capacitive touch screen?",
+     "options": [
+      "A thin grid of clear lines that carry electricity",
+      "A layer of salty water",
+      "Many tiny cameras",
+      "Soft wool threads"
+     ],
+     "answer": 0,
+     "explain": "第二段：玻璃下有一層排成列和行的細線網格，能導電又是透明的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How does the phone know where your finger is?",
+     "options": [
+      "It checks which row and column show a change in charge.",
+      "It feels the heat from your finger.",
+      "It listens for the sound of tapping.",
+      "It takes a photo of your hand."
+     ],
+     "answer": 0,
+     "explain": "第三段：晶片偵測到變化，檢查哪一列、哪一行受影響，就知道手指在哪。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do gloves with special threads in the fingertips work on touch screens?",
+     "options": [
+      "The threads can conduct electricity.",
+      "The threads keep fingers warmer.",
+      "The threads are made of glass.",
+      "The threads make the screen brighter."
+     ],
+     "answer": 0,
+     "explain": "普通手套不能用是因為不導電，所以特殊的線一定是能導電的材質。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 4, \"the very change\" means ___.",
+     "options": [
+      "exactly the change",
+      "a very large change",
+      "a sudden change",
+      "a slow change"
+     ],
+     "answer": 0,
+     "explain": "這裡的 very 是形容詞，意思是「正是那個」，不是「非常」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"conduct\" mean in this passage?",
+     "options": [
+      "傳導（電）",
+      "測量",
+      "偵測",
+      "排列"
+     ],
+     "answer": 0,
+     "explain": "conduct electricity = 導電。身體含鹽水，所以能導電。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "glove",
+      "globe",
+      "glow",
+      "grove"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 glove（手套），唸 /ɡlʌv/；globe 是 /ɡloʊb/。",
+     "speak": "glove"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Secrets in Black and White",
+   "zhTitle": "黑白方塊裡的祕密",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "pattern",
+     "pos": "n.",
+     "ipa": "/ˈpætɚn/",
+     "zh": "圖案；模式",
+     "exEn": "Her dress has a pattern of small flowers.",
+     "exZh": "她的洋裝有小花圖案。"
+    },
+    {
+     "en": "invent",
+     "pos": "v.",
+     "ipa": "/ɪnˈvɛnt/",
+     "zh": "發明",
+     "exEn": "Paper was invented in China a long time ago.",
+     "exZh": "紙在很久以前於中國被發明出來。"
+    },
+    {
+     "en": "represent",
+     "pos": "v.",
+     "ipa": "/ˌrɛprɪˈzɛnt/",
+     "zh": "代表",
+     "exEn": "On this map, blue lines represent rivers.",
+     "exZh": "在這張地圖上，藍線代表河流。"
+    },
+    {
+     "en": "corner",
+     "pos": "n.",
+     "ipa": "/ˈkɔːrnɚ/",
+     "zh": "角；角落",
+     "exEn": "There is a small desk in the corner of my room.",
+     "exZh": "我房間的角落有一張小書桌。"
+    },
+    {
+     "en": "scan",
+     "pos": "v.",
+     "ipa": "/skæn/",
+     "zh": "掃描",
+     "exEn": "Please scan your ticket at the gate.",
+     "exZh": "請在閘門掃描你的票。"
+    },
+    {
+     "en": "angle",
+     "pos": "n.",
+     "ipa": "/ˈæŋɡəl/",
+     "zh": "角度",
+     "exEn": "Try taking the photo from a different angle.",
+     "exZh": "試著從不同的角度拍這張照片。"
+    },
+    {
+     "en": "damage",
+     "pos": "v.",
+     "ipa": "/ˈdæmɪdʒ/",
+     "zh": "損壞；損害",
+     "exEn": "The typhoon damaged several houses near the beach.",
+     "exZh": "颱風毀損了海邊好幾間房子。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Just as every word on your screen is stored as a long string of 1s and 0s, these squares can represent letters, numbers, or a website address.",
+     "zh": "就像你螢幕上的每個字都是以一長串 1 和 0 儲存的，這些方塊也可以代表字母、數字或網址。",
+     "breakdown": [
+      [
+       "Just as …",
+       "就像…一樣"
+      ],
+      [
+       "is stored as …",
+       "被儲存成…（被動語態）"
+      ],
+      [
+       "a long string of …",
+       "一長串…"
+      ]
+     ]
+    },
+    {
+     "en": "They tell the camera where the code is, how big it is, and which way it is turned, so you can scan it from almost any angle.",
+     "zh": "它們告訴相機條碼在哪裡、有多大、轉向哪個方向，所以你幾乎從任何角度都能掃描。",
+     "breakdown": [
+      [
+       "where / how big / which way",
+       "三個名詞子句當受詞"
+      ],
+      [
+       "from almost any angle",
+       "幾乎從任何角度"
+      ]
+     ]
+    },
+    {
+     "en": "Thanks to this backup, a code can still be read even if part of it is dirty, damaged, or covered.",
+     "zh": "多虧有這個備份，就算條碼有一部分髒了、壞了或被遮住，還是讀得出來。",
+     "breakdown": [
+      [
+       "Thanks to …",
+       "多虧…"
+      ],
+      [
+       "can still be read",
+       "仍然能被讀取（被動語態）"
+      ],
+      [
+       "even if …",
+       "即使…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "At a night market, Wen wants to buy a bubble tea, so she points her phone at a small square of black and white dots taped to the counter. A second later, the payment page opens. Shops use these QR codes everywhere, from menus to train tickets, but how can a pattern of little squares hold so much information?",
+     "zh": "在夜市裡，Wen 想買一杯珍珠奶茶，於是把手機對準貼在櫃檯上的一小塊黑白點點方塊。一秒後，付款頁面就跳出來了。從菜單到火車票，店家到處都在用這種 QR code，但一個由小方塊組成的圖案，怎麼能裝下這麼多資訊？"
+    },
+    {
+     "en": "QR stands for \"Quick Response.\" The code was invented in Japan in the 1990s by a company that made car parts, which needed a faster way to keep track of thousands of parts. The idea was simple: turn information into a grid of tiny squares. Each square is either dark or light, and a computer reads dark as 1 and light as 0. Just as every word on your screen is stored as a long string of 1s and 0s, these squares can represent letters, numbers, or a website address.",
+     "zh": "QR 代表「Quick Response（快速回應）」。這種條碼是 1990 年代在日本發明的，發明它的是一家製造汽車零件的公司，他們需要更快的方法來追蹤成千上萬個零件。想法很簡單：把資訊變成一格格的小方塊。每個方塊不是深色就是淺色，電腦把深色讀成 1、淺色讀成 0。就像你螢幕上的每個字都是以一長串 1 和 0 儲存的，這些方塊也可以代表字母、數字或網址。"
+    },
+    {
+     "en": "Look closely at any QR code, and you will see three larger squares in its corners. These act like signposts. They tell the camera where the code is, how big it is, and which way it is turned, so you can scan it from almost any angle. Even more cleverly, the code also stores extra data that can be used to rebuild missing parts. Thanks to this backup, a code can still be read even if part of it is dirty, damaged, or covered. This is why some shops are able to place a small picture in the middle of their codes without breaking them.",
+     "zh": "仔細看任何一個 QR code，你會看到三個角落各有一個比較大的方塊。它們就像路標一樣，告訴相機條碼在哪裡、有多大、轉向哪個方向，所以你幾乎從任何角度都能掃描。更聰明的是，條碼還存了額外的資料，可以用來重建缺少的部分。多虧有這個備份，就算條碼有一部分髒了、壞了或被遮住，還是讀得出來。這就是為什麼有些店家能在條碼中間放一張小圖片，卻不會讓條碼失效。"
+    },
+    {
+     "en": "A single QR code can hold up to a few thousand letters and numbers, which is more than enough for a short message. Next time you scan one, remember that you are really reading a secret language of light and dark.",
+     "zh": "一個 QR code 最多可以裝下好幾千個字母和數字，要放一則短訊息綽綽有餘。下次你掃描 QR code 的時候，記得你其實是在讀一種由明暗組成的祕密語言。"
+    }
+   ],
+   "gloss": {
+    "able": "能夠的",
+    "act": "起作用（act like 像…一樣作用）",
+    "address": "地址",
+    "almost": "幾乎",
+    "angle": "角度",
+    "any": "任何",
+    "backup": "備份",
+    "big": "大的",
+    "black": "黑色的",
+    "breaking": "弄壞；使失效",
+    "bubble": "泡泡（bubble tea 珍珠奶茶）",
+    "buy": "買",
+    "camera": "鏡頭；相機",
+    "car": "車",
+    "cleverly": "聰明地",
+    "closely": "仔細地",
+    "code": "條碼；代碼",
+    "codes": "條碼（複數）",
+    "company": "公司",
+    "computer": "電腦",
+    "corners": "角落（複數）",
+    "counter": "櫃檯",
+    "covered": "被遮住的",
+    "damaged": "損壞的",
+    "dark": "深色的；暗",
+    "data": "資料",
+    "dirty": "髒的",
+    "dots": "點（複數）",
+    "each": "每一個",
+    "either": "（either A or B 不是 A 就是 B）",
+    "enough": "足夠的",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everywhere": "到處",
+    "extra": "額外的",
+    "faster": "更快",
+    "few": "一些；少數",
+    "grid": "網格",
+    "hold": "容納；裝",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "information": "資訊",
+    "invented": "被發明",
+    "keep": "保持（keep track of 追蹤）",
+    "language": "語言",
+    "larger": "較大的",
+    "later": "之後",
+    "letters": "字母",
+    "light": "淺色的",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "look": "看起來",
+    "made": "做（過去式）",
+    "market": "市場（night market 夜市）",
+    "menus": "菜單（複數）",
+    "message": "訊息",
+    "middle": "中間",
+    "missing": "缺少的",
+    "more": "更多",
+    "much": "很多",
+    "needed": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "numbers": "數字",
+    "one": "一；一個",
+    "opens": "打開",
+    "page": "頁",
+    "part": "部分；一段",
+    "parts": "零件",
+    "pattern": "模式；規律",
+    "payment": "付款",
+    "phone": "手機",
+    "picture": "照片；圖片",
+    "place": "放置",
+    "points": "對準（point at）",
+    "quick": "快速的",
+    "read": "讀",
+    "reading": "閱讀",
+    "reads": "讀",
+    "really": "真的",
+    "rebuild": "重建",
+    "remember": "記得",
+    "represent": "代表",
+    "response": "回應",
+    "s": "（複數，1s and 0s 一串 1 和 0）",
+    "scan": "掃描",
+    "screen": "螢幕；銀幕",
+    "second": "第二；一秒",
+    "secret": "祕密",
+    "see": "看見",
+    "shops": "商店（複數）",
+    "short": "短的",
+    "signposts": "路標（複數）",
+    "simple": "簡單的",
+    "single": "單一的；not a single 一個也沒有",
+    "small": "小的",
+    "some": "一些",
+    "square": "方塊；正方形",
+    "squares": "方塊（複數）",
+    "stands": "代表（stand for）",
+    "still": "還是；仍然",
+    "stored": "儲存（過去式）",
+    "stores": "儲存",
+    "string": "一串",
+    "taped": "用膠帶貼上",
+    "tea": "茶",
+    "tell": "說；告訴",
+    "thanks": "多虧（thanks to）",
+    "thousand": "一千",
+    "thousands": "數千",
+    "three": "三",
+    "tickets": "票（複數）",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "track": "追蹤（keep track of 記錄、掌握）",
+    "train": "火車",
+    "turn": "變成（turn A into B）",
+    "turned": "轉向",
+    "use": "使用",
+    "used": "使用",
+    "wants": "想要",
+    "way": "方向（which way 哪個方向）",
+    "website": "網站",
+    "white": "白色的",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "word": "字"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How QR codes store and protect information",
+      "How to pay for bubble tea at a night market",
+      "Why Japan makes so many car parts",
+      "How phone cameras take clear photos"
+     ],
+     "answer": 0,
+     "explain": "文章說明 QR code 怎麼用黑白方塊存資料、角落方塊的作用，以及為什麼弄髒了還讀得出來。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the QR code first invented?",
+     "options": [
+      "To keep track of car parts faster",
+      "To make paying for drinks easier",
+      "To print cheaper train tickets",
+      "To build better websites"
+     ],
+     "answer": 0,
+     "explain": "第二段：一家汽車零件公司需要更快的方法來追蹤成千上萬個零件。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do the three larger squares in the corners do?",
+     "options": [
+      "They help the camera find the code and see which way it is turned.",
+      "They store the website address.",
+      "They make the code look more beautiful.",
+      "They hide a small picture."
+     ],
+     "answer": 0,
+     "explain": "第三段：它們像路標，告訴相機條碼在哪、多大、轉向哪個方向。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why can a QR code still work with a small picture in its middle?",
+     "options": [
+      "Its extra data can rebuild the parts the picture covers.",
+      "The camera never looks at the middle.",
+      "The picture contains all the information.",
+      "Pictures make the code easier to see."
+     ],
+     "answer": 0,
+     "explain": "條碼存有可以重建缺少部分的額外資料，所以中間被圖片遮住也能讀。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"signposts\" are most likely things that ___.",
+     "options": [
+      "show you where something is or which way to go",
+      "store extra copies of data",
+      "make a code dirty",
+      "take payments at shops"
+     ],
+     "answer": 0,
+     "explain": "後面說它們告訴相機條碼在哪、轉向哪裡，就像路上的路標在指路。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"represent\" mean?",
+     "options": [
+      "代表",
+      "發明",
+      "掃描",
+      "損壞"
+     ],
+     "answer": 0,
+     "explain": "represent = 代表；方塊可以代表字母、數字或網址。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Thanks to the three big squares, you can scan a QR code from almost any ___.",
+     "options": [
+      "angle",
+      "pattern",
+      "damage",
+      "payment"
+     ],
+     "answer": 0,
+     "explain": "from almost any angle = 幾乎從任何角度。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "What's Inside a Battery?",
+   "zhTitle": "電池裡裝了什麼？",
+   "topic": "科學",
+   "words": [
+    {
+     "en": "calculator",
+     "pos": "n.",
+     "ipa": "/ˈkælkjəleɪtɚ/",
+     "zh": "計算機",
+     "exEn": "You may not use a calculator on this test.",
+     "exZh": "這次考試不能用計算機。"
+    },
+    {
+     "en": "chemical",
+     "pos": "adj.",
+     "ipa": "/ˈkɛmɪkəl/",
+     "zh": "化學的",
+     "exEn": "Burning wood is a chemical change.",
+     "exZh": "燒木頭是一種化學變化。"
+    },
+    {
+     "en": "substance",
+     "pos": "n.",
+     "ipa": "/ˈsʌbstəns/",
+     "zh": "物質",
+     "exEn": "Honey is a sticky substance made by bees.",
+     "exZh": "蜂蜜是蜜蜂做出來的一種黏黏的物質。"
+    },
+    {
+     "en": "reaction",
+     "pos": "n.",
+     "ipa": "/riˈækʃən/",
+     "zh": "反應",
+     "exEn": "Mixing vinegar and baking soda causes a bubbly reaction.",
+     "exZh": "把醋和小蘇打混在一起會產生冒泡的反應。"
+    },
+    {
+     "en": "rechargeable",
+     "pos": "adj.",
+     "ipa": "/riˈtʃɑːrdʒəbəl/",
+     "zh": "可充電的",
+     "exEn": "My bike light uses a rechargeable battery.",
+     "exZh": "我的腳踏車燈用的是可充電電池。"
+    },
+    {
+     "en": "backward",
+     "pos": "adv.",
+     "ipa": "/ˈbækwɚd/",
+     "zh": "反向地；倒著",
+     "exEn": "Can you say the alphabet backward?",
+     "exZh": "你能倒著背字母表嗎？"
+    },
+    {
+     "en": "stack",
+     "pos": "v.",
+     "ipa": "/stæk/",
+     "zh": "堆疊",
+     "exEn": "He stacked the books neatly on his desk.",
+     "exZh": "他把書整齊地疊在書桌上。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It stores chemical energy, which it turns into electricity only when you need it.",
+     "zh": "它儲存的是化學能，只有在你需要的時候才轉換成電。",
+     "breakdown": [
+      [
+       "chemical energy",
+       "化學能"
+      ],
+      [
+       "which it turns into electricity",
+       "（關係子句）它把化學能轉換成電"
+      ],
+      [
+       "only when …",
+       "只有在…的時候"
+      ]
+     ]
+    },
+    {
+     "en": "Since they cannot travel through the inside of the battery, they rush through the wire instead, powering your calculator or flashlight on the way.",
+     "zh": "因為電子無法穿過電池內部，只好改走電線，一路上讓你的計算機或手電筒運作。",
+     "breakdown": [
+      [
+       "Since …",
+       "因為…"
+      ],
+      [
+       "instead",
+       "改為；反而"
+      ],
+      [
+       "powering …",
+       "（分詞構句）同時供電給…"
+      ]
+     ]
+    },
+    {
+     "en": "Over hundreds of cycles, fewer ions can make the trip, which explains why an old phone seems to run out of power so quickly.",
+     "zh": "經過幾百次循環，能完成這趟旅程的離子越來越少，這就說明了為什麼舊手機好像特別快沒電。",
+     "breakdown": [
+      [
+       "Over hundreds of cycles",
+       "經過幾百次循環"
+      ],
+      [
+       "which explains why …",
+       "這說明了為什麼…（which 指前面整件事）"
+      ],
+      [
+       "run out of power",
+       "用完電"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Iris has a math test tomorrow, but her calculator won't turn on. She sighs, replaces the batteries, and it works again. It is easy to imagine that a battery is a little box filled with electricity, like a bottle filled with juice. In reality, a battery doesn't hold electricity at all. It stores chemical energy, which it turns into electricity only when you need it.",
+     "zh": "Iris 明天要考數學，可是她的計算機開不了。她嘆了口氣，換了電池，計算機又能用了。我們很容易以為電池是一個裝滿電的小盒子，就像裝滿果汁的瓶子。實際上，電池裡根本沒有裝電。它儲存的是化學能，只有在你需要的時候才轉換成電。"
+    },
+    {
+     "en": "Every battery has two ends, marked plus and minus. Inside, each end is made of a different material, and between them is a substance that lets certain tiny particles, called ions, pass through but blocks electrons. When you connect the battery to a device, a chemical reaction begins. At the minus end, the reaction releases electrons. Since they cannot travel through the inside of the battery, they rush through the wire instead, powering your calculator or flashlight on the way. Meanwhile, ions move through the inside to balance things out. When the chemicals are used up, the reaction stops, and the battery is \"dead.\"",
+     "zh": "每顆電池都有兩端，分別標著正和負。在電池裡面，兩端由不同的材料做成，中間隔著一種物質，它讓某些叫做離子的微小粒子通過，卻擋住電子。把電池接上裝置時，化學反應就開始了。在負極那一端，反應會釋放出電子。因為電子無法穿過電池內部，只好改走電線，一路上讓你的計算機或手電筒運作。同時，離子在電池內部移動，讓兩邊保持平衡。等化學物質用完了，反應就停止，電池也就「沒電」了。"
+    },
+    {
+     "en": "Rechargeable batteries, like the one in your phone, can run this reaction backward. When you plug in your phone, the charger pushes the ions back to where they started, ready to be used again. Unfortunately, each cycle causes tiny changes to the materials. Over hundreds of cycles, fewer ions can make the trip, which explains why an old phone seems to run out of power so quickly.",
+     "zh": "可充電電池，像是你手機裡那顆，可以讓這個反應反向進行。手機插上電時，充電器會把離子推回原來的地方，準備再次使用。可惜的是，每一次循環都會讓材料產生微小的變化。經過幾百次循環，能完成這趟旅程的離子越來越少，這就說明了為什麼舊手機好像特別快沒電。"
+    },
+    {
+     "en": "The first true battery was built around 1800 by an Italian scientist named Alessandro Volta. He stacked disks of two different metals, with pieces of cloth soaked in salt water between them. The word \"volt,\" which you can see printed on almost every battery, comes from his name.",
+     "zh": "第一顆真正的電池大約在 1800 年，由一位名叫 Alessandro Volta 的義大利科學家製造出來。他把兩種不同金屬的圓片疊起來，中間夾著泡過鹽水的布。幾乎每顆電池上都印著的「volt（伏特）」這個字，就是來自他的名字。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "around": "在…周圍；到處",
+    "back": "後面",
+    "backward": "反向地",
+    "balance": "平衡",
+    "batteries": "電池（複數）",
+    "battery": "電池",
+    "begins": "開始",
+    "between": "在…之間",
+    "blocks": "擋住",
+    "bottle": "瓶子",
+    "box": "盒子",
+    "built": "建造（過去式）",
+    "calculator": "計算機",
+    "called": "叫做；名為",
+    "cannot": "不能",
+    "causes": "造成",
+    "certain": "某些",
+    "changes": "改變",
+    "charger": "充電器",
+    "chemical": "化學的",
+    "chemicals": "化學物質",
+    "cloth": "布",
+    "comes": "來",
+    "connect": "連接",
+    "cycle": "循環",
+    "cycles": "循環（複數）",
+    "dead": "沒電的",
+    "device": "裝置",
+    "different": "不一樣的",
+    "disks": "圓片（複數）",
+    "each": "每一個",
+    "easy": "簡單的",
+    "electricity": "電",
+    "electrons": "電子",
+    "end": "（電池的）一端",
+    "ends": "兩端；末端",
+    "energy": "能量；活力",
+    "every": "每一個",
+    "explains": "解釋",
+    "fewer": "更少的",
+    "filled": "充滿；擠滿",
+    "first": "第一",
+    "flashlight": "手電筒",
+    "has": "有",
+    "hold": "裝；存放",
+    "hundreds": "好幾百",
+    "imagine": "想像",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "ions": "離子",
+    "italian": "義大利的",
+    "juice": "果汁",
+    "lets": "讓",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "marked": "標示",
+    "material": "材料",
+    "materials": "材料（複數）",
+    "math": "數學",
+    "meanwhile": "同時",
+    "metals": "金屬（複數）",
+    "minus": "負；減",
+    "move": "移動",
+    "name": "名字",
+    "named": "名叫",
+    "need": "需要",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "particles": "粒子",
+    "pass": "通過",
+    "phone": "手機",
+    "pieces": "一塊塊",
+    "plug": "插上（plug in 插電）",
+    "plus": "正；加",
+    "power": "電力",
+    "powering": "供電給",
+    "printed": "印上的",
+    "pushes": "推",
+    "quickly": "很快地",
+    "reaction": "反應",
+    "ready": "準備好的",
+    "reality": "現實（in reality 實際上）",
+    "rechargeable": "可充電的",
+    "releases": "釋放",
+    "replaces": "更換",
+    "run": "進行（run out of 用完）",
+    "rush": "衝；急速移動",
+    "salt": "鹽",
+    "scientist": "科學家",
+    "see": "看見",
+    "seems": "似乎",
+    "sighs": "嘆氣",
+    "since": "自從",
+    "soaked": "浸泡過的",
+    "stacked": "堆疊",
+    "started": "開始",
+    "stops": "停止",
+    "stores": "儲存",
+    "substance": "物質",
+    "test": "考試；測試",
+    "things": "事情",
+    "through": "穿過",
+    "tiny": "很小的",
+    "tomorrow": "明天",
+    "travel": "移動；通過",
+    "trip": "旅程",
+    "true": "真正的",
+    "turn": "開（turn on）",
+    "turns": "轉換；變成",
+    "two": "二",
+    "unfortunately": "可惜的是",
+    "used": "使用",
+    "volt": "伏特（電壓單位）",
+    "water": "水",
+    "way": "途中（on the way 一路上）",
+    "wire": "電線",
+    "word": "字",
+    "works": "運作"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How batteries turn chemical energy into electricity",
+      "How to choose the best calculator",
+      "The life story of Alessandro Volta",
+      "Why phones break so easily"
+     ],
+     "answer": 0,
+     "explain": "文章解釋電池儲存的是化學能，透過化學反應讓電子流過電線，並說明充電和電池變老。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does a battery actually store?",
+     "options": [
+      "Chemical energy",
+      "Electricity",
+      "Light",
+      "Salt water"
+     ],
+     "answer": 0,
+     "explain": "第一段：a battery doesn't hold electricity at all. It stores chemical energy。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why do the electrons travel through the wire?",
+     "options": [
+      "They cannot pass through the inside of the battery.",
+      "The wire is warmer than the battery.",
+      "The ions pull them out of the device.",
+      "The wire stores them for later."
+     ],
+     "answer": 0,
+     "explain": "第二段：電子無法穿過電池內部，所以改走電線。"
+    },
+    {
+     "type": "infer",
+     "prompt": "When a battery is \"dead,\" what has most likely happened?",
+     "options": [
+      "Its chemicals are used up, so the reaction has stopped.",
+      "It has broken into small pieces.",
+      "It has become too hot to touch.",
+      "It is too full of electricity."
+     ],
+     "answer": 0,
+     "explain": "第二段最後：化學物質用完，反應就停了，電池就「沒電」。所以 dead 是沒電，不是真的死掉。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"run this reaction backward\" most likely means ___.",
+     "options": [
+      "make the reaction go in the opposite direction",
+      "stop the reaction forever",
+      "make the reaction much faster",
+      "move the battery to the back of the phone"
+     ],
+     "answer": 0,
+     "explain": "後面說充電器把離子推回原來的地方，也就是讓反應反過來進行。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"substance\" mean?",
+     "options": [
+      "物質",
+      "計算機",
+      "反應",
+      "電線"
+     ],
+     "answer": 0,
+     "explain": "substance = 物質；兩端之間的那種物質只讓離子通過。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "stack",
+      "stick",
+      "stock",
+      "snack"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 stack（堆疊），母音是 /æ/；stick 是 /ɪ/，stock 是 /ɑ/。",
+     "speak": "stack"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Fighting Noise with Noise",
+   "zhTitle": "用聲音打敗噪音",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "roar",
+     "pos": "n.",
+     "ipa": "/rɔːr/",
+     "zh": "轟鳴聲；吼聲",
+     "exEn": "We could hear the roar of the crowd from outside the stadium.",
+     "exZh": "我們在體育場外就聽得到群眾的吼聲。"
+    },
+    {
+     "en": "pressure",
+     "pos": "n.",
+     "ipa": "/ˈprɛʃɚ/",
+     "zh": "壓力",
+     "exEn": "Check the air pressure in your bike tires.",
+     "exZh": "檢查一下你腳踏車輪胎的氣壓。"
+    },
+    {
+     "en": "constantly",
+     "pos": "adv.",
+     "ipa": "/ˈkɑːnstəntli/",
+     "zh": "不斷地；一直",
+     "exEn": "My little brother constantly asks questions.",
+     "exZh": "我弟弟一直問問題。"
+    },
+    {
+     "en": "fraction",
+     "pos": "n.",
+     "ipa": "/ˈfrækʃən/",
+     "zh": "一小部分（a fraction of a second 一瞬間）",
+     "exEn": "She won the race by a fraction of a second.",
+     "exZh": "她以極些微的差距贏了比賽。"
+    },
+    {
+     "en": "opposite",
+     "pos": "n.",
+     "ipa": "/ˈɑːpəzɪt/",
+     "zh": "相反的事物",
+     "exEn": "Hot is the opposite of cold.",
+     "exZh": "熱是冷的相反。"
+    },
+    {
+     "en": "cancel",
+     "pos": "v.",
+     "ipa": "/ˈkænsəl/",
+     "zh": "抵消（cancel out）；取消",
+     "exEn": "The concert was canceled because of the typhoon.",
+     "exZh": "演唱會因為颱風取消了。"
+    },
+    {
+     "en": "predict",
+     "pos": "v.",
+     "ipa": "/prɪˈdɪkt/",
+     "zh": "預測",
+     "exEn": "It's hard to predict the weather in spring.",
+     "exZh": "春天的天氣很難預測。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Noise-canceling headphones have tiny microphones built into them, which constantly listen to the sounds around you.",
+     "zh": "降噪耳機裡裝了小小的麥克風，不斷地聽你周圍的聲音。",
+     "breakdown": [
+      [
+       "built into them",
+       "內建在裡面的（過去分詞）"
+      ],
+      [
+       "which constantly listen to …",
+       "（關係子句）不斷地聽…"
+      ]
+     ]
+    },
+    {
+     "en": "When the two waves meet inside your ear, they cancel each other out, leaving something close to silence.",
+     "zh": "兩道波在你耳朵裡相遇時，就會互相抵消，只留下接近安靜的狀態。",
+     "breakdown": [
+      [
+       "cancel each other out",
+       "互相抵消"
+      ],
+      [
+       "leaving …",
+       "（分詞構句）結果留下…"
+      ],
+      [
+       "close to silence",
+       "接近安靜"
+      ]
+     ]
+    },
+    {
+     "en": "This trick works best on steady, low sounds, such as engines or air conditioners, because they are easy to predict.",
+     "zh": "這招對穩定、低沉的聲音最有效，例如引擎或冷氣，因為它們很容易預測。",
+     "breakdown": [
+      [
+       "works best on …",
+       "對…最有效"
+      ],
+      [
+       "such as …",
+       "例如…"
+      ],
+      [
+       "easy to predict",
+       "容易預測"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On a long flight to visit his grandparents, Mateo puts on a pair of noise-canceling headphones. Suddenly, the loud roar of the engines almost disappears, even before he starts any music. It feels like magic, but it is actually clever science. Surprisingly, these headphones fight noise by adding more sound.",
+     "zh": "在去探望祖父母的長途飛行上，Mateo 戴上一副降噪耳機。突然間，引擎巨大的轟鳴聲幾乎消失了，而他甚至還沒開始放音樂。感覺像魔法，其實是很聰明的科學。令人意外的是，這種耳機是靠「加入更多聲音」來對抗噪音的。"
+    },
+    {
+     "en": "To see how this works, you first need to know what sound is. When something makes a noise, it pushes on the air around it, creating waves of pressure. In each wave, there are high points, where air is pressed together, and low points, where it is spread apart. These waves travel to your ears, and your brain hears them as sound.",
+     "zh": "想了解這是怎麼做到的，你得先知道聲音是什麼。東西發出聲音時，會推動周圍的空氣，產生一波波的壓力。每一道波裡都有高點，也就是空氣被擠在一起的地方；也有低點，也就是空氣被拉開的地方。這些波傳到你的耳朵，大腦就把它們聽成聲音。"
+    },
+    {
+     "en": "Noise-canceling headphones have tiny microphones built into them, which constantly listen to the sounds around you. A small chip studies the incoming noise and, in a fraction of a second, creates a new sound wave that is its exact opposite. Wherever the noise has a high point, the new wave has a low point, and the other way around. When the two waves meet inside your ear, they cancel each other out, leaving something close to silence. Meanwhile, the music you want to hear is played normally on top.",
+     "zh": "降噪耳機裡裝了小小的麥克風，不斷地聽你周圍的聲音。一個小晶片會分析傳進來的噪音，並在一瞬間產生一道完全相反的新聲波。噪音有高點的地方，新的波就是低點，反過來也一樣。兩道波在你耳朵裡相遇時，就會互相抵消，只留下接近安靜的狀態。同時，你想聽的音樂照常播放，疊在上面。"
+    },
+    {
+     "en": "This trick works best on steady, low sounds, such as engines or air conditioners, because they are easy to predict. Sudden or high-pitched sounds, like a baby crying or people chatting, are harder to cancel, so the soft padding around your ears does most of the work there. Engineers now use the same idea in some cars to make rides quieter. Still, remember to take your headphones off when you cross the street.",
+     "zh": "這招對穩定、低沉的聲音最有效，例如引擎或冷氣，因為它們很容易預測。突然的或高頻的聲音，像是小嬰兒哭或人們聊天，比較難抵消，所以那部分主要靠耳朵周圍柔軟的耳墊。現在工程師也把同樣的原理用在一些汽車上，讓乘車更安靜。不過，過馬路的時候還是要記得把耳機拿下來。"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "adding": "加入",
+    "air": "空氣",
+    "almost": "幾乎",
+    "any": "任何",
+    "apart": "分開",
+    "around": "在…周圍；到處",
+    "baby": "嬰兒",
+    "because": "因為",
+    "before": "在…之前",
+    "best": "最好的",
+    "brain": "大腦",
+    "built": "建造（過去式）",
+    "cancel": "抵消",
+    "canceling": "消除（noise-canceling 降噪的）",
+    "cars": "車（複數）",
+    "chatting": "聊天",
+    "chip": "晶片",
+    "clever": "聰明的；巧妙的",
+    "close": "接近的（close to）",
+    "conditioners": "（air conditioners 冷氣機）",
+    "constantly": "不斷地",
+    "creates": "產生",
+    "creating": "產生",
+    "cross": "穿越；過（馬路）",
+    "crying": "哭",
+    "disappears": "消失",
+    "each": "每一個",
+    "ear": "耳朵",
+    "ears": "耳朵",
+    "easy": "簡單的",
+    "engineers": "工程師（複數）",
+    "engines": "引擎（複數）",
+    "even": "甚至；連",
+    "exact": "完全的；確切的",
+    "feels": "覺得",
+    "fight": "對抗",
+    "first": "第一",
+    "flight": "飛行；班機",
+    "fraction": "一小部分（a fraction of a second 一瞬間）",
+    "grandparents": "祖父母",
+    "harder": "更難的",
+    "has": "有",
+    "have": "有",
+    "headphones": "耳機",
+    "hear": "聽到",
+    "hears": "聽到",
+    "high": "高的",
+    "idea": "點子",
+    "incoming": "傳進來的",
+    "inside": "在裡面",
+    "know": "認識；知道",
+    "leaving": "留下",
+    "like": "喜歡；像",
+    "listen": "聽",
+    "long": "長的；很久",
+    "loud": "大聲的",
+    "low": "低的；低沉的",
+    "magic": "魔術；魔法",
+    "make": "做；製作",
+    "makes": "做",
+    "meanwhile": "同時",
+    "meet": "認識；碰面",
+    "microphones": "麥克風（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "music": "音樂",
+    "need": "需要",
+    "new": "新的",
+    "noise": "噪音",
+    "normally": "正常地",
+    "now": "現在",
+    "opposite": "相反的事物",
+    "other": "其他的",
+    "padding": "襯墊；耳墊",
+    "pair": "一雙；一對",
+    "people": "人們",
+    "pitched": "音調…的（high-pitched 高頻的、尖的）",
+    "played": "播放；玩",
+    "point": "點",
+    "points": "點",
+    "predict": "預測",
+    "pressed": "擠壓",
+    "pressure": "壓力",
+    "pushes": "推",
+    "puts": "放",
+    "quieter": "更安靜",
+    "remember": "記得",
+    "rides": "乘車；搭乘",
+    "roar": "轟鳴聲",
+    "same": "一樣的",
+    "science": "自然科學",
+    "second": "第二；一秒",
+    "see": "看見",
+    "silence": "安靜；寂靜",
+    "small": "小的",
+    "soft": "輕柔的",
+    "some": "一些",
+    "something": "某個東西",
+    "sound": "聲音",
+    "sounds": "聲音（複數）",
+    "spread": "分散（spread out）",
+    "starts": "開始",
+    "steady": "穩定的",
+    "still": "還是；仍然",
+    "street": "街道",
+    "studies": "分析；研究",
+    "such": "像是（such as）",
+    "sudden": "突然的",
+    "suddenly": "突然間",
+    "surprisingly": "令人意外的是",
+    "take": "拿下（take off）",
+    "tiny": "很小的",
+    "together": "一起",
+    "top": "上面（on top 疊在上面）",
+    "travel": "前進；傳播",
+    "trick": "招數；技巧",
+    "two": "二",
+    "use": "使用",
+    "visit": "探望",
+    "want": "想要",
+    "wave": "波",
+    "waves": "波（複數）",
+    "way": "方式（the other way around 反過來）",
+    "wherever": "無論哪裡",
+    "work": "工作；效果",
+    "works": "有效；運作"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How headphones use sound waves to cancel noise",
+      "Why airplane engines are so loud",
+      "How to choose music for a long flight",
+      "Why you shouldn't wear headphones outside"
+     ],
+     "answer": 0,
+     "explain": "文章解釋降噪耳機怎麼產生相反的聲波，把噪音抵消掉。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do the tiny microphones in the headphones do?",
+     "options": [
+      "They listen to the sounds around you.",
+      "They make the music louder.",
+      "They record your voice.",
+      "They block the wind."
+     ],
+     "answer": 0,
+     "explain": "第三段：麥克風 constantly listen to the sounds around you。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which kind of sound is hardest for noise-canceling headphones to cancel?",
+     "options": [
+      "People chatting",
+      "An airplane engine",
+      "An air conditioner",
+      "A steady, low hum"
+     ],
+     "answer": 0,
+     "explain": "第四段：突然或高頻的聲音（嬰兒哭、人聊天）比較難抵消；引擎、冷氣這類穩定低沉的聲音最好消。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the engine noise almost disappear even before Mateo started his music?",
+     "options": [
+      "The headphones were already making opposite sound waves.",
+      "The pilot turned off the engines.",
+      "Mateo fell asleep right away.",
+      "The plane had already landed."
+     ],
+     "answer": 0,
+     "explain": "降噪功能本身就會產生相反的聲波抵消噪音，不需要先放音樂。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"in a fraction of a second\" most likely means ___.",
+     "options": [
+      "very, very quickly",
+      "after a long time",
+      "once every hour",
+      "only at night"
+     ],
+     "answer": 0,
+     "explain": "fraction 是一小部分；「一秒的一小部分」就是一瞬間、非常快。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"predict\" mean?",
+     "options": [
+      "預測",
+      "抵消",
+      "壓力",
+      "不斷地"
+     ],
+     "answer": 0,
+     "explain": "predict = 預測；穩定的聲音容易預測，所以容易抵消。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Wherever the noise has a high point, the new wave has a low point. The new wave is the noise's exact ___.",
+     "options": [
+      "opposite",
+      "pressure",
+      "fraction",
+      "roar"
+     ],
+     "answer": 0,
+     "explain": "高點對低點，是完全「相反」的波，用 opposite。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "How Your Phone Knows Where You Are",
+   "zhTitle": "手機怎麼知道你在哪裡？",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "satellite",
+     "pos": "n.",
+     "ipa": "/ˈsætəlaɪt/",
+     "zh": "人造衛星",
+     "exEn": "Weather reports use pictures taken by satellites.",
+     "exZh": "氣象報告會用到人造衛星拍的照片。"
+    },
+    {
+     "en": "accurate",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/",
+     "zh": "準確的",
+     "exEn": "Is the clock in the classroom accurate?",
+     "exZh": "教室裡的時鐘準嗎？"
+    },
+    {
+     "en": "calculate",
+     "pos": "v.",
+     "ipa": "/ˈkælkjəleɪt/",
+     "zh": "計算",
+     "exEn": "Can you calculate how much we spent today?",
+     "exZh": "你可以算一下我們今天花了多少錢嗎？"
+    },
+    {
+     "en": "precise",
+     "pos": "adj.",
+     "ipa": "/prɪˈsaɪs/",
+     "zh": "精確的",
+     "exEn": "We need precise measurements for this experiment.",
+     "exZh": "這個實驗需要精確的測量。"
+    },
+    {
+     "en": "gravity",
+     "pos": "n.",
+     "ipa": "/ˈɡrævəti/",
+     "zh": "重力；地心引力",
+     "exEn": "Gravity makes an apple fall to the ground.",
+     "exZh": "重力讓蘋果掉到地上。"
+    },
+    {
+     "en": "adjust",
+     "pos": "v.",
+     "ipa": "/əˈdʒʌst/",
+     "zh": "調整",
+     "exEn": "You can adjust the seat to fit your height.",
+     "exZh": "你可以調整座椅來配合你的身高。"
+    },
+    {
+     "en": "drift",
+     "pos": "v.",
+     "ipa": "/drɪft/",
+     "zh": "漂移；偏離",
+     "exEn": "The small boat drifted away from the shore.",
+     "exZh": "小船漂離了岸邊。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Since radio waves travel at the speed of light, the phone can compare the time a signal was sent with the time it arrived and calculate how far away the satellite is.",
+     "zh": "因為無線電波以光速前進，手機可以比較訊號送出和抵達的時間，算出那顆衛星離自己有多遠。",
+     "breakdown": [
+      [
+       "at the speed of light",
+       "以光速"
+      ],
+      [
+       "compare A with B",
+       "比較 A 和 B"
+      ],
+      [
+       "the time a signal was sent",
+       "訊號被送出的時間（省略 that 的關係子句＋被動）"
+      ],
+      [
+       "how far away …",
+       "…有多遠"
+      ]
+     ]
+    },
+    {
+     "en": "In practice, phones use at least four satellites, since the extra one helps correct errors in the phone's own clock, which is far less precise than the clocks in space.",
+     "zh": "實際上，手機至少會用四顆衛星，因為多的那一顆可以幫忙修正手機自己時鐘的誤差，手機的時鐘遠遠沒有太空中的時鐘那麼精確。",
+     "breakdown": [
+      [
+       "In practice",
+       "實際上"
+      ],
+      [
+       "helps correct errors",
+       "幫忙修正誤差"
+      ],
+      [
+       "far less precise than …",
+       "遠不如…精確"
+      ]
+     ]
+    },
+    {
+     "en": "It only listens, which is why GPS can serve billions of people at the same time.",
+     "zh": "它只負責「聽」，這就是為什麼 GPS 能同時服務幾十億人。",
+     "breakdown": [
+      [
+       "which is why …",
+       "這就是為什麼…"
+      ],
+      [
+       "at the same time",
+       "同時"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Lena is exploring a new city with her family, and none of them know the way to their hotel. She opens a map app, and a small blue dot appears, showing exactly where they are. But how does her phone know? The answer lies more than 20,000 kilometers above her head.",
+     "zh": "Lena 和家人在一座陌生的城市裡探索，他們沒有人知道怎麼走回飯店。她打開地圖 app，一個藍色小點出現了，精確顯示他們所在的位置。可是她的手機怎麼會知道？答案就在她頭頂上方兩萬多公里的地方。"
+    },
+    {
+     "en": "Circling the Earth are about 30 satellites that make up the Global Positioning System, or GPS. Each satellite carries an extremely accurate clock, and it constantly sends out radio signals. Every signal includes two pieces of information: where the satellite is and the exact time the signal left. Your phone, which has a small GPS receiver inside, picks up these signals. Since radio waves travel at the speed of light, the phone can compare the time a signal was sent with the time it arrived and calculate how far away the satellite is.",
+     "zh": "繞著地球運轉的，是大約 30 顆組成「全球定位系統」（GPS）的人造衛星。每顆衛星都帶著一個極度準確的時鐘，並且不斷發送無線電訊號。每個訊號都包含兩項資訊：衛星在哪裡，以及訊號送出的確切時間。你的手機裡有一個小小的 GPS 接收器，可以接收這些訊號。因為無線電波以光速前進，手機可以比較訊號送出和抵達的時間，算出那顆衛星離自己有多遠。"
+    },
+    {
+     "en": "Knowing the distance to one satellite isn't enough, because you could be anywhere on a giant ball-shaped surface around it. With distances to three satellites, however, there are only two places where all three distances match, and only one of them is near the ground. In practice, phones use at least four satellites, since the extra one helps correct errors in the phone's own clock, which is far less precise than the clocks in space. Interestingly, your phone never sends anything back to the satellites. It only listens, which is why GPS can serve billions of people at the same time.",
+     "zh": "只知道跟一顆衛星的距離還不夠，因為你可能在它周圍一個巨大球面上的任何地方。不過，如果知道跟三顆衛星的距離，就只剩兩個地方能同時符合這三個距離，而其中只有一個靠近地面。實際上，手機至少會用四顆衛星，因為多的那一顆可以幫忙修正手機自己時鐘的誤差，手機的時鐘遠遠沒有太空中的時鐘那麼精確。有趣的是，你的手機從來不會傳任何東西回給衛星。它只負責「聽」，這就是為什麼 GPS 能同時服務幾十億人。"
+    },
+    {
+     "en": "One more surprising detail: because the satellites move so fast and are so far from Earth's gravity, their clocks tick at a slightly different speed from clocks on the ground, just as Albert Einstein predicted. Engineers adjust for this difference. Without that correction, your blue dot would drift several kilometers off course every single day.",
+     "zh": "還有一個令人意外的細節：因為衛星移動得很快，又離地球的重力很遠，它們的時鐘走的速度跟地面上的時鐘有一點點不同，正如愛因斯坦所預測的。工程師會針對這個差異做調整。如果沒有這項修正，你的藍點每天都會偏離好幾公里。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "accurate": "準確的",
+    "adjust": "調整",
+    "all": "全部",
+    "answer": "答案；回答",
+    "anything": "任何事物",
+    "anywhere": "任何地方",
+    "app": "應用程式",
+    "appears": "出現",
+    "around": "在…周圍；到處",
+    "arrived": "抵達",
+    "away": "離開；遠離",
+    "back": "後面",
+    "ball": "球",
+    "because": "因為",
+    "billions": "數十億",
+    "blue": "藍色的",
+    "calculate": "計算",
+    "carries": "帶著",
+    "circling": "繞著…轉",
+    "city": "城市",
+    "clock": "時鐘",
+    "clocks": "時鐘（複數）",
+    "compare": "比較",
+    "constantly": "不斷地",
+    "correct": "修正",
+    "correction": "修正",
+    "course": "路線（off course 偏離路線）",
+    "day": "天",
+    "detail": "細節",
+    "difference": "不同；差別",
+    "different": "不一樣的",
+    "distance": "距離",
+    "distances": "距離（複數）",
+    "dot": "點",
+    "drift": "漂移；偏離",
+    "each": "每一個",
+    "engineers": "工程師（複數）",
+    "enough": "足夠的",
+    "errors": "誤差（複數）",
+    "every": "每一個",
+    "exact": "確切的",
+    "exactly": "完全地；正好",
+    "exploring": "探索",
+    "extra": "額外的",
+    "extremely": "極度地",
+    "family": "家人",
+    "far": "遠的",
+    "fast": "快的；很快地",
+    "four": "四",
+    "giant": "巨大的",
+    "global": "全球的",
+    "gravity": "重力",
+    "ground": "地面",
+    "has": "有",
+    "head": "頭",
+    "helps": "幫忙",
+    "hotel": "飯店",
+    "however": "然而；不過",
+    "includes": "包含",
+    "information": "資訊",
+    "inside": "在裡面",
+    "interestingly": "有趣的是",
+    "kilometers": "公里",
+    "know": "認識；知道",
+    "knowing": "知道",
+    "least": "至少（at least）",
+    "left": "離開（leave 的過去式）",
+    "less": "更少的",
+    "lies": "在於；位於",
+    "light": "光",
+    "listens": "聽",
+    "make": "做；製作",
+    "map": "地圖",
+    "match": "符合；吻合",
+    "more": "更多",
+    "move": "移動",
+    "near": "近的",
+    "never": "從來沒有",
+    "new": "新的",
+    "none": "沒有一個",
+    "one": "一；一個",
+    "only": "只有",
+    "opens": "打開",
+    "own": "自己的",
+    "people": "人們",
+    "phone": "手機",
+    "phone's": "手機的",
+    "phones": "手機",
+    "picks": "接收（pick up）",
+    "pieces": "項（two pieces of information 兩項資訊）",
+    "places": "地方（複數）",
+    "positioning": "定位",
+    "practice": "實際（in practice 實際上）",
+    "precise": "精確的",
+    "predicted": "預測",
+    "radio": "無線電",
+    "receiver": "接收器",
+    "same": "一樣的",
+    "satellite": "人造衛星",
+    "satellites": "人造衛星（複數）",
+    "sends": "傳送",
+    "sent": "傳送（send 的過去式）",
+    "serve": "服務",
+    "several": "幾個",
+    "shaped": "形狀的（ball-shaped 球形的）",
+    "showing": "顯示",
+    "signal": "訊號",
+    "signals": "訊號（複數）",
+    "since": "因為",
+    "single": "單一的；not a single 一個也沒有",
+    "slightly": "稍微",
+    "small": "小的",
+    "space": "太空",
+    "speed": "速度",
+    "surface": "表面",
+    "surprising": "令人驚訝的",
+    "system": "系統",
+    "three": "三",
+    "tick": "（時鐘）滴答走",
+    "time": "時間；次",
+    "travel": "前進；傳播",
+    "two": "二",
+    "use": "使用",
+    "wave": "波",
+    "waves": "波（複數）",
+    "way": "路（the way to 去…的路）",
+    "without": "沒有；不帶"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How a phone uses satellite signals to find where it is",
+      "How to find a hotel in a new city",
+      "Why Einstein studied satellites",
+      "How phones send messages into space"
+     ],
+     "answer": 0,
+     "explain": "文章說明手機接收衛星訊號、用時間差算距離，再用多顆衛星定出位置。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What two pieces of information does each satellite signal include?",
+     "options": [
+      "Where the satellite is and the exact time the signal left",
+      "Where you are and what time it is in your city",
+      "The hotel's address and a map",
+      "The phone's speed and its battery level"
+     ],
+     "answer": 0,
+     "explain": "第二段：where the satellite is and the exact time the signal left。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why do phones use at least four satellites?",
+     "options": [
+      "The extra one helps correct errors in the phone's clock.",
+      "Three satellites are often broken.",
+      "Each satellite covers only one country.",
+      "Four signals are easier to hear."
+     ],
+     "answer": 0,
+     "explain": "第三段：多的那一顆可以幫忙修正手機時鐘的誤差。"
+    },
+    {
+     "type": "infer",
+     "prompt": "If a phone could receive a signal from only one satellite, what would most likely happen?",
+     "options": [
+      "It couldn't tell exactly where you are.",
+      "It would find you even faster.",
+      "It would send a message back to the satellite.",
+      "Its clock would stop working."
+     ],
+     "answer": 0,
+     "explain": "第三段說只知道跟一顆衛星的距離不夠，你可能在一個巨大球面上的任何地方。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 4, \"drift several kilometers off course\" most likely means ___.",
+     "options": [
+      "slowly move away from the correct position",
+      "stay in exactly the same place",
+      "become much brighter on the map",
+      "disappear from the screen forever"
+     ],
+     "answer": 0,
+     "explain": "沒有修正的話，藍點會一點一點偏離正確位置，所以 drift off course 是「偏離」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"precise\" mean?",
+     "options": [
+      "精確的",
+      "巨大的",
+      "額外的",
+      "驚人的"
+     ],
+     "answer": 0,
+     "explain": "precise = 精確的；手機時鐘遠不如太空中的時鐘精確。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "drift",
+      "draft",
+      "drip",
+      "thrift"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 drift（漂移），母音是 /ɪ/，結尾是 /ft/；draft 是 /æ/。",
+     "speak": "drift"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "How Do Airplanes Stay Up?",
+   "zhTitle": "飛機為什麼飛得起來？",
+   "topic": "科學",
+   "words": [
+    {
+     "en": "curved",
+     "pos": "adj.",
+     "ipa": "/kɝːvd/",
+     "zh": "彎曲的",
+     "exEn": "Drive slowly on this curved mountain road.",
+     "exZh": "在這條彎曲的山路上要開慢一點。"
+    },
+    {
+     "en": "tilt",
+     "pos": "v.",
+     "ipa": "/tɪlt/",
+     "zh": "傾斜；使傾斜",
+     "exEn": "She tilted her head and smiled at the camera.",
+     "exZh": "她歪著頭對鏡頭微笑。"
+    },
+    {
+     "en": "runway",
+     "pos": "n.",
+     "ipa": "/ˈrʌnweɪ/",
+     "zh": "跑道",
+     "exEn": "The plane waited at the end of the runway.",
+     "exZh": "飛機在跑道盡頭等候。"
+    },
+    {
+     "en": "force",
+     "pos": "n.",
+     "ipa": "/fɔːrs/",
+     "zh": "力；力量",
+     "exEn": "It takes a lot of force to open this heavy door.",
+     "exZh": "要很大的力氣才能打開這扇重門。"
+    },
+    {
+     "en": "explanation",
+     "pos": "n.",
+     "ipa": "/ˌɛkspləˈneɪʃən/",
+     "zh": "解釋；說明",
+     "exEn": "The teacher gave a clear explanation of the problem.",
+     "exZh": "老師對這道題目做了清楚的說明。"
+    },
+    {
+     "en": "provide",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪd/",
+     "zh": "提供",
+     "exEn": "The library provides free Wi-Fi for students.",
+     "exZh": "圖書館為學生提供免費 Wi-Fi。"
+    },
+    {
+     "en": "resistance",
+     "pos": "n.",
+     "ipa": "/rɪˈzɪstəns/",
+     "zh": "阻力；抵抗",
+     "exEn": "Riding against the wind means more air resistance.",
+     "exZh": "逆風騎車代表空氣阻力更大。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "So when the wing pushes air down, the air pushes the wing up.",
+     "zh": "所以當機翼把空氣往下推，空氣就把機翼往上推。",
+     "breakdown": [
+      [
+       "pushes air down",
+       "把空氣往下推"
+      ],
+      [
+       "pushes the wing up",
+       "把機翼往上推"
+      ]
+     ]
+    },
+    {
+     "en": "Although this explanation is popular, it is wrong.",
+     "zh": "雖然這個解釋很普遍，但它是錯的。",
+     "breakdown": [
+      [
+       "Although …",
+       "雖然…（英文不再加 but）"
+      ],
+      [
+       "popular",
+       "普遍的；常見的"
+      ]
+     ]
+    },
+    {
+     "en": "Weight pulls it down, the engines provide thrust to move it forward, and drag, which is the resistance of the air, holds it back.",
+     "zh": "飛機的重量把它往下拉，引擎提供推力讓它往前，而阻力，也就是空氣的抵抗，把它往後拖。",
+     "breakdown": [
+      [
+       "provide thrust",
+       "提供推力"
+      ],
+      [
+       "which is the resistance of the air",
+       "（關係子句補充說明）也就是空氣的阻力"
+      ],
+      [
+       "holds it back",
+       "把它往後拖住"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Looking out the window as her plane takes off, Nadia can hardly believe that a huge machine, heavier than dozens of cars, is rising into the sky. Yet thousands of airplanes take off and land safely around the world every day. The secret lies mostly in their wings.",
+     "zh": "飛機起飛時，Nadia 望著窗外，幾乎不敢相信一台比幾十輛車還重的巨大機器正升上天空。然而，全世界每天都有成千上萬架飛機安全地起飛和降落。祕密主要就在它們的機翼上。"
+    },
+    {
+     "en": "An airplane wing is not flat. It is curved on top and tilted slightly upward at the front. As the plane speeds down the runway, air rushes over and under the wing. Because of the wing's shape and angle, the air flowing past it is turned downward. According to one of Newton's laws, every push creates an equal push in the opposite direction. So when the wing pushes air down, the air pushes the wing up. This upward force is called lift.",
+     "zh": "飛機的機翼並不是平的。它的上方是彎曲的，前端還稍微向上傾斜。飛機在跑道上加速時，空氣從機翼的上方和下方急速流過。因為機翼的形狀和角度，流過它的空氣會被往下轉向。根據牛頓的一條定律，每一次推，都會產生一個大小相等、方向相反的推力。所以當機翼把空氣往下推，空氣就把機翼往上推。這股向上的力叫做升力。"
+    },
+    {
+     "en": "There is another way to describe the same thing. The air moving over the curved top of the wing speeds up, and its pressure drops. With higher pressure below and lower pressure above, the wing is pushed upward. You may have read that the air on top moves faster because it has to \"catch up\" with the air below at the back of the wing. Although this explanation is popular, it is wrong. In fact, the air over the top usually arrives at the back much earlier.",
+     "zh": "還有另一種方式可以描述同一件事。流過機翼彎曲上方的空氣會加速，壓力也跟著下降。下方壓力較高、上方壓力較低，機翼就被往上推。你可能讀過一種說法：上方的空氣之所以跑得比較快，是因為它必須在機翼後端「追上」下方的空氣。雖然這個解釋很普遍，但它是錯的。事實上，上方的空氣通常會早得多抵達機翼後端。"
+    },
+    {
+     "en": "Lift is only one of four forces acting on a plane. Weight pulls it down, the engines provide thrust to move it forward, and drag, which is the resistance of the air, holds it back. To leave the ground, a plane must move fast enough for lift to become greater than its weight. Amazingly, some stunt planes can even fly upside down. By tilting their wings at the right angle, pilots still push air downward, proving that angle matters as much as shape.",
+     "zh": "升力只是作用在飛機上的四種力之一。飛機的重量把它往下拉，引擎提供推力讓它往前，而阻力，也就是空氣的抵抗，把它往後拖。要離開地面，飛機必須跑得夠快，讓升力大於它的重量。令人驚訝的是，有些特技飛機甚至能倒著飛。只要把機翼傾斜到正確的角度，飛行員還是能把空氣往下推，這證明了角度和形狀一樣重要。"
+    }
+   ],
+   "gloss": {
+    "above": "上方",
+    "according": "根據（according to）",
+    "acting": "作用",
+    "air": "空氣",
+    "airplane": "飛機",
+    "airplanes": "飛機（複數）",
+    "although": "雖然",
+    "amazingly": "令人驚訝的是",
+    "angle": "角度",
+    "another": "另一個",
+    "around": "在…周圍；到處",
+    "arrives": "抵達",
+    "back": "後面",
+    "because": "因為",
+    "become": "變成",
+    "believe": "相信",
+    "below": "下方",
+    "called": "叫做；名為",
+    "cars": "車（複數）",
+    "catch": "追上（catch up）",
+    "creates": "創造；造成",
+    "curved": "彎曲的",
+    "day": "天",
+    "describe": "描述",
+    "direction": "方向",
+    "down": "向下",
+    "downward": "向下",
+    "dozens": "幾十（dozens of 好幾十個）",
+    "drag": "阻力",
+    "drops": "下降",
+    "earlier": "更早",
+    "engines": "引擎（複數）",
+    "enough": "足夠的",
+    "equal": "相等的",
+    "even": "甚至；連",
+    "every": "每一個",
+    "explanation": "解釋",
+    "fact": "事實",
+    "fast": "快的；很快地",
+    "faster": "更快",
+    "flat": "平的",
+    "flowing": "流動",
+    "fly": "飛",
+    "force": "力",
+    "forces": "力（複數）",
+    "forward": "向前",
+    "four": "四",
+    "front": "前端",
+    "greater": "更大的",
+    "ground": "地面",
+    "hardly": "幾乎不",
+    "has": "有",
+    "have": "有",
+    "heavier": "更重的",
+    "higher": "較高的",
+    "holds": "拖住（hold back）",
+    "huge": "巨大的",
+    "land": "降落",
+    "laws": "定律（複數）",
+    "leave": "離開",
+    "lies": "在於（lie in）",
+    "lift": "升力",
+    "looking": "看",
+    "lower": "較低的",
+    "machine": "機器",
+    "matters": "重要；有關係",
+    "mostly": "主要地",
+    "move": "移動",
+    "moves": "移動",
+    "moving": "在動",
+    "much": "很多",
+    "must": "必須",
+    "one": "一；一個",
+    "only": "只有",
+    "opposite": "相反的",
+    "past": "經過",
+    "pilots": "飛行員（複數）",
+    "plane": "飛機",
+    "planes": "飛機（複數）",
+    "popular": "普遍的；常見的",
+    "pressure": "壓力",
+    "provide": "提供",
+    "proving": "證明",
+    "pulls": "拉；扯",
+    "push": "推",
+    "pushed": "推",
+    "pushes": "推",
+    "read": "讀",
+    "resistance": "阻力",
+    "right": "正確的",
+    "rising": "上升",
+    "runway": "跑道",
+    "rushes": "急速流動",
+    "safely": "安全地",
+    "same": "一樣的",
+    "secret": "祕密",
+    "shape": "形狀",
+    "sky": "天空",
+    "slightly": "稍微",
+    "some": "一些",
+    "speeds": "加速前進（speed down 沿著…疾馳）",
+    "still": "還是；仍然",
+    "stunt": "特技",
+    "take": "起飛（take off）",
+    "takes": "起飛（take off）",
+    "thing": "事情；東西",
+    "thousands": "數千",
+    "thrust": "推力",
+    "tilted": "傾斜的",
+    "tilting": "傾斜",
+    "top": "上面；頂端",
+    "turned": "轉向",
+    "under": "在…下面",
+    "underneath": "在下面",
+    "upside": "上面（upside down 上下顛倒）",
+    "upward": "向上",
+    "usually": "通常",
+    "way": "方式",
+    "weight": "重量",
+    "window": "窗戶",
+    "wing": "機翼",
+    "wing's": "機翼的",
+    "wings": "機翼（複數）",
+    "world": "世界",
+    "wrong": "錯的；不對勁",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How wings create lift to keep airplanes in the air",
+      "How pilots learn to fly upside down",
+      "Why airplanes are heavier than cars",
+      "Why airports need very long runways"
+     ],
+     "answer": 0,
+     "explain": "文章用牛頓定律和氣壓差兩種角度解釋機翼怎麼產生升力。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the passage, what happens when the wing pushes air down?",
+     "options": [
+      "The air pushes the wing up.",
+      "The plane slows down.",
+      "The wing becomes flat.",
+      "The air gets warmer."
+     ],
+     "answer": 0,
+     "explain": "第二段：when the wing pushes air down, the air pushes the wing up。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the passage say about the idea that air on top must \"catch up\" with the air below?",
+     "options": [
+      "It is popular, but it is wrong.",
+      "It is the only correct explanation.",
+      "It was first explained by Newton.",
+      "It explains how stunt planes fly."
+     ],
+     "answer": 0,
+     "explain": "第三段：Although this explanation is popular, it is wrong。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does the upside-down stunt plane show?",
+     "options": [
+      "The angle of a wing matters, not only its shape.",
+      "Stunt planes do not need wings.",
+      "A plane's weight does not matter.",
+      "There is no lift when a plane flies upside down."
+     ],
+     "answer": 0,
+     "explain": "倒著飛時機翼形狀是反的，但靠傾斜角度還是能把空氣往下推，所以角度也很重要。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 4, \"drag\" is a force that ___.",
+     "options": [
+      "slows the plane down",
+      "lifts the plane up",
+      "pulls the plane toward the ground",
+      "pushes the plane forward"
+     ],
+     "answer": 0,
+     "explain": "drag 是空氣的阻力，把飛機往後拖（holds it back），也就是讓它變慢。往下拉的是重量，往前推的是推力。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"resistance\" mean?",
+     "options": [
+      "阻力",
+      "跑道",
+      "解釋",
+      "推力"
+     ],
+     "answer": 0,
+     "explain": "resistance = 阻力；drag 就是空氣的阻力。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "As the plane speeds down the ___, air rushes over and under the wing.",
+     "options": [
+      "runway",
+      "resistance",
+      "explanation",
+      "force"
+     ],
+     "answer": 0,
+     "explain": "飛機起飛前在「跑道」上加速，用 runway。"
+    }
+   ]
+  }
+ ]
+}

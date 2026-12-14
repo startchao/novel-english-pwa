@@ -1,0 +1,3058 @@
+{
+ "id": "trade-show",
+ "level": 5,
+ "title": "The Trade Show",
+ "titleZh": "國際展覽會",
+ "author": "原創分級故事",
+ "levelNote": "L5・高二以上・多益閱讀風格・每課約 470–530 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#a63d40",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "24 歲的行銷專員 Ting 要帶著台灣小公司的桌遊，第一次到德國參加國際展覽。印刷延誤、樣品卡在海關、說明書翻錯、攤位躲在柱子後面——她能談成第一個海外經銷商嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Booth in Germany",
+   "zhTitle": "德國的攤位",
+   "words": [
+    {
+     "en": "exhibitor",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪbɪtɚ/",
+     "zh": "參展商",
+     "exEn": "The fair has over 500 exhibitors.",
+     "exZh": "這個展覽有超過 500 家參展商。",
+     "forms": "exhibitors"
+    },
+    {
+     "en": "application",
+     "pos": "n.",
+     "ipa": "/ˌæplɪˈkeɪʃən/",
+     "zh": "申請；申請表",
+     "exEn": "Please fill out the application form.",
+     "exZh": "請填寫申請表。"
+    },
+    {
+     "en": "representative",
+     "pos": "n.",
+     "ipa": "/ˌreprɪˈzentətɪv/",
+     "zh": "代表",
+     "exEn": "She is our sales representative in Japan.",
+     "exZh": "她是我們在日本的業務代表。"
+    },
+    {
+     "en": "booth",
+     "pos": "n.",
+     "ipa": "/buːθ/",
+     "zh": "（展覽的）攤位",
+     "exEn": "Our booth is near the main entrance.",
+     "exZh": "我們的攤位在主入口附近。"
+    },
+    {
+     "en": "preference",
+     "pos": "n.",
+     "ipa": "/ˈprefərəns/",
+     "zh": "偏好",
+     "exEn": "Do you have a seat preference?",
+     "exZh": "你對座位有偏好嗎？",
+     "forms": "preferences"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the report is Friday.",
+     "exZh": "報告的截止期限是星期五。"
+    },
+    {
+     "en": "deposit",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːzɪt/",
+     "zh": "訂金；押金",
+     "exEn": "We paid a deposit to book the room.",
+     "exZh": "我們付了訂金來預訂房間。",
+     "forms": "deposits"
+    },
+    {
+     "en": "refundable",
+     "pos": "adj.",
+     "ipa": "/rɪˈfʌndəbəl/",
+     "zh": "可退款的",
+     "exEn": "This ticket is not refundable.",
+     "exZh": "這張票不能退款。"
+    },
+    {
+     "en": "approve",
+     "pos": "v.",
+     "ipa": "/əˈpruːv/",
+     "zh": "核准；批准",
+     "exEn": "The manager approved my request.",
+     "exZh": "經理核准了我的申請。",
+     "forms": "approved, approval"
+    },
+    {
+     "en": "estimate",
+     "pos": "n.",
+     "ipa": "/ˈestɪmət/",
+     "zh": "估價；估計",
+     "exEn": "Can you give me a cost estimate?",
+     "exZh": "你可以給我一份費用估價嗎？"
+    },
+    {
+     "en": "accommodation",
+     "pos": "n.",
+     "ipa": "/əˌkɑːməˈdeɪʃən/",
+     "zh": "住宿",
+     "exEn": "The price includes flights and accommodation.",
+     "exZh": "價格包含機票和住宿。"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "We have a small budget this year.",
+     "exZh": "我們今年的預算不多。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Please note that booth locations are assigned by the organizer.",
+     "zh": "請注意，攤位位置由主辦單位分配。",
+     "breakdown": [
+      [
+       "Please note that",
+       "請注意"
+      ],
+      [
+       "booth locations",
+       "攤位位置"
+      ],
+      [
+       "are assigned by",
+       "由……分配"
+      ],
+      [
+       "the organizer",
+       "主辦單位"
+      ]
+     ]
+    },
+    {
+     "en": "This is higher than our budget of NT$300,000, so I suggest two changes.",
+     "zh": "這超出了我們 300,000 元的預算，所以我建議兩項調整。",
+     "breakdown": [
+      [
+       "This is higher than",
+       "這比……高"
+      ],
+      [
+       "our budget of NT$300,000",
+       "我們 30 萬元的預算"
+      ],
+      [
+       "so I suggest",
+       "所以我建議"
+      ],
+      [
+       "two changes",
+       "兩項調整"
+      ]
+     ]
+    },
+    {
+     "en": "Ting, who had never been to Europe, said yes before she could think of a reason to say no.",
+     "zh": "從沒去過歐洲的 Ting，還來不及想出拒絕的理由就答應了。",
+     "breakdown": [
+      [
+       "who had never been to Europe",
+       "從沒去過歐洲（補充說明 Ting）"
+      ],
+      [
+       "said yes",
+       "答應"
+      ],
+      [
+       "before she could think of",
+       "在她想到……之前"
+      ],
+      [
+       "a reason to say no",
+       "拒絕的理由"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Lin Yu-ting, whom everyone at work called Ting, was twenty-four and had been a marketing specialist at Lantern Box Games for eight months. The company was small: eleven employees, a warehouse in Neihu, and a cat that belonged to nobody. Its best-selling product was Night Market Rush, a card game in which players run food stalls and race to serve hungry customers. The game had sold well in Taiwan, but it had never been sold anywhere else. Most of Ting's work involved writing social media posts and answering customer emails, and the biggest event she had ever organized was a weekend demo day at a bookstore.",
+     "zh": "林郁婷，公司裡大家都叫她 Ting，今年二十四歲，在「燈籠盒桌遊」當行銷專員已經八個月了。公司很小：十一個員工、一間在內湖的倉庫，還有一隻不屬於任何人的貓。公司最暢銷的產品是《夜市大作戰》，這是一款卡牌遊戲，玩家要經營小吃攤，比賽誰能最快招呼飢餓的客人。這款遊戲在台灣賣得不錯，但從來沒有在其他地方賣過。Ting 的工作大多是寫社群貼文和回覆顧客的 email，她辦過最大的活動，是在一家書店舉辦的週末試玩日。"
+    },
+    {
+     "en": "On a rainy Monday in March, the company's founder, Arthur Kuo, called Ting into the meeting room. \"This October, we're going to the Northlight Game Fair in Dortmund, Germany,\" he said. \"It has more than a thousand exhibitors and visitors from all over Europe. Taiwan is a small market. If we want to grow, we need distributors overseas, and this is where they go to find new games. I want you to manage it.\" Ting, who had never been to Europe, said yes before she could think of a reason to say no. That afternoon, she downloaded the application form.",
+     "zh": "三月某個下雨的星期一，公司創辦人郭 Arthur 把 Ting 叫進會議室。「今年十月，我們要去德國多特蒙德參加北光桌遊展，」他說，「那裡有一千多家參展商，還有來自歐洲各地的觀眾。台灣市場很小。如果我們想成長，就需要海外的經銷商，而他們都是去那裡找新遊戲的。我要妳負責這件事。」從沒去過歐洲的 Ting，還來不及想出拒絕的理由就答應了。那天下午，她下載了報名表。"
+    },
+    {
+     "en": "NORTHLIGHT GAME FAIR, EXHIBITOR APPLICATION. Company: Lantern Box Games Co., Ltd. (Taipei, Taiwan). Contact representative: Lin Yu-ting, Marketing Specialist. Booth type: Small (6 square meters, €1,700). Location preference: near the main entrance, if possible. Application deadline: April 30. A deposit of 30 percent is due within 14 days of approval. Deposits are refundable until June 1. Please note that booth locations are assigned by the organizer. Preferences will be considered but cannot be guaranteed.",
+     "zh": "北光桌遊展　參展商報名表。公司：燈籠盒桌遊有限公司（台灣台北）。聯絡代表：林郁婷，行銷專員。攤位類型：小型（6 平方公尺，1,700 歐元）。位置偏好：如果可以，靠近主入口。報名截止日：4 月 30 日。核准後 14 天內須支付 30% 的訂金。訂金在 6 月 1 日前可以退還。請注意，攤位位置由主辦單位分配。我們會考慮各位的偏好，但無法保證。"
+    },
+    {
+     "en": "Two days later, Ting sent Arthur her first estimate. \"Dear Arthur, Here is my cost estimate for the fair. Booth fee: about NT$58,000. Flights and accommodation for three people, six nights: about NT$165,000. Shipping 400 copies of the game: about NT$70,000. Printing English and German rulebooks: NT$25,000. Signs, flyers, and local transportation: NT$30,000. Total: about NT$348,000. This is higher than our budget of NT$300,000, so I suggest two changes. First, we could book a hotel outside the city center. Second, we could ship 300 copies instead of 400. Best regards, Ting.\"",
+     "zh": "兩天後，Ting 寄給 Arthur 她的第一份估價。「親愛的 Arthur：以下是我對這次展覽的費用估算。攤位費：約新台幣 58,000 元。三人機票和六晚住宿：約 165,000 元。運送 400 套遊戲：約 70,000 元。印製英文和德文說明書：25,000 元。招牌、傳單和當地交通：30,000 元。總計：約 348,000 元。這超出了我們 300,000 元的預算，所以我建議兩項調整。第一，我們可以訂市中心以外的飯店。第二，我們可以只運 300 套，而不是 400 套。敬祝順心，Ting」"
+    },
+    {
+     "en": "Arthur's reply came in less than ten minutes: \"Approved, with both changes. Send the application today.\" Ting checked every line once more and submitted it that evening. In May, the organizer approved it, and she paid the deposit. She booked a small hotel twenty minutes from the fair by train and made a shipping schedule with a different color for every task. Everything was going according to plan. Then, on a Friday afternoon in July, her phone rang. It was Mr. Chang from Hsinmei Printing, the supplier that printed their cards and boxes. \"Ms. Lin,\" he said slowly, \"I'm afraid we have a problem.\"",
+     "zh": "Arthur 不到十分鐘就回信了：「核准，兩項調整都照辦。今天就把報名表送出去。」Ting 把每一行再檢查一次，當天傍晚就送出了。五月，主辦單位核准了報名，她也付了訂金。她訂了一間離展場搭火車二十分鐘的小飯店，還做了一份出貨時程表，每項工作都用不同的顏色標示。一切都照著計畫進行。然後，七月某個星期五下午，她的電話響了。是欣美印刷的張先生，負責印他們卡牌和盒子的供應商。「林小姐，」他慢慢地說，「恐怕我們遇到一個問題了。」"
+    }
+   ],
+   "gloss": {
+    "accommodation": "住宿",
+    "according": "根據（according to）",
+    "afraid": "恐怕（I'm afraid 恐怕）",
+    "afternoon": "下午",
+    "all": "全部",
+    "answering": "回覆；回答",
+    "anywhere": "任何地方",
+    "application": "申請；申請書",
+    "approval": "核准",
+    "approved": "批准（過去式）",
+    "april": "四月",
+    "assigned": "分配（過去分詞）",
+    "before": "在…之前",
+    "belonged": "屬於（過去式）",
+    "best": "最好的",
+    "biggest": "最大的",
+    "book": "預訂",
+    "booked": "預訂（過去式）",
+    "bookstore": "書店",
+    "booth": "攤位",
+    "both": "兩個都",
+    "box": "盒子",
+    "boxes": "箱子",
+    "budget": "預算",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "cannot": "不能",
+    "card": "卡片；卡牌",
+    "cards": "卡片；business cards 名片",
+    "cat": "貓",
+    "center": "中央",
+    "changes": "改變",
+    "checked": "檢查",
+    "city": "城市",
+    "co": "公司（Co. = Company）",
+    "color": "顏色",
+    "company": "公司",
+    "company's": "公司的",
+    "considered": "考慮（過去分詞）",
+    "contact": "聯絡",
+    "copies": "（書、遊戲的）份、套（複數）",
+    "cost": "費用",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "days": "天（複數）",
+    "deadline": "截止期限",
+    "dear": "親愛的",
+    "demo": "試玩；示範",
+    "deposit": "訂金",
+    "deposits": "訂金（複數）",
+    "different": "不一樣的",
+    "distributors": "經銷商（複數）",
+    "dortmund": "多特蒙德（德國城市）",
+    "downloaded": "下載（過去式）",
+    "due": "應支付的；到期的",
+    "eight": "八",
+    "eleven": "十一",
+    "else": "其他",
+    "emails": "電子郵件（複數）",
+    "employees": "員工（複數）",
+    "english": "英文",
+    "entrance": "入口",
+    "estimate": "估計",
+    "europe": "歐洲",
+    "evening": "傍晚；晚上",
+    "event": "活動",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "exhibitor": "參展商",
+    "exhibitors": "參展商（複數）",
+    "fair": "展覽會；博覽會",
+    "fee": "費用",
+    "find": "找到",
+    "first": "第一",
+    "flights": "機票；航班（複數）",
+    "flyers": "傳單（複數）",
+    "food": "食物",
+    "form": "表單",
+    "founder": "創辦人",
+    "four": "四",
+    "friday": "星期五",
+    "game": "遊戲",
+    "games": "遊戲（複數）",
+    "german": "德文的；德國的",
+    "germany": "德國",
+    "go": "去；圍棋（Go）",
+    "going": "去；進行",
+    "grow": "成長",
+    "guaranteed": "保證（過去分詞）",
+    "has": "有",
+    "have": "有",
+    "here": "這裡",
+    "higher": "更高的",
+    "hotel": "飯店",
+    "hungry": "餓的",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "involved": "包含；涉及（過去式）",
+    "july": "七月",
+    "june": "六月",
+    "later": "之後",
+    "less": "更少的",
+    "lin": "林（姓）",
+    "line": "一行（字）",
+    "local": "當地的",
+    "location": "位置",
+    "locations": "位置（複數）",
+    "ltd": "有限公司（Ltd. = Limited）",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "manage": "負責；管理",
+    "march": "三月",
+    "market": "市場",
+    "marketing": "行銷",
+    "media": "媒體；social media 社群媒體",
+    "meeting": "會議",
+    "meters": "公尺",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "near": "近的",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "night": "晚上",
+    "nights": "晚上",
+    "nobody": "沒有人",
+    "note": "注意",
+    "nt": "新台幣（NT$）",
+    "october": "十月",
+    "once": "一次",
+    "organized": "籌辦；舉辦（過去式）",
+    "organizer": "主辦單位",
+    "outside": "在…外面",
+    "overseas": "在海外；海外的",
+    "paid": "付錢（過去式）",
+    "people": "人們",
+    "percent": "百分之…",
+    "phone": "手機",
+    "plan": "計畫",
+    "players": "玩家（複數）",
+    "please": "請；拜託",
+    "possible": "可能的",
+    "posts": "貼文（複數）",
+    "preference": "偏好",
+    "preferences": "偏好（複數）",
+    "printed": "印刷（過去式）",
+    "printing": "印刷",
+    "problem": "問題",
+    "product": "產品",
+    "race": "比賽；搶著（做某事）",
+    "rainy": "下雨的",
+    "rang": "響（過去式）",
+    "reason": "原因",
+    "refundable": "可退款的",
+    "regards": "問候（Best regards 敬祝順心）",
+    "reply": "回覆",
+    "representative": "代表",
+    "room": "房間",
+    "rulebooks": "規則說明書（複數）",
+    "run": "經營（店、攤位）",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "schedule": "時程表；行程表",
+    "second": "第二",
+    "selling": "銷售",
+    "send": "傳送",
+    "sent": "傳送（send 的過去式）",
+    "serve": "招呼；為……服務",
+    "ship": "運送",
+    "shipping": "運送；出貨",
+    "signs": "招牌（複數）",
+    "six": "六",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "social": "社群的",
+    "sold": "賣（過去式）",
+    "specialist": "專員；專家",
+    "square": "平方的",
+    "stalls": "攤位；小吃攤（複數）",
+    "submitted": "投件；提交（過去式）",
+    "suggest": "推薦；建議",
+    "supplier": "供應商",
+    "taipei": "台北",
+    "taiwan": "台灣",
+    "task": "任務",
+    "ten": "十",
+    "think": "想；思考",
+    "thousand": "一千",
+    "three": "三",
+    "ting": "婷（名字的一部分）",
+    "today": "今天",
+    "total": "總數",
+    "train": "火車",
+    "transportation": "交通運輸",
+    "twenty": "二十",
+    "two": "二",
+    "type": "類型",
+    "until": "直到",
+    "visitors": "訪客（複數）",
+    "want": "想要",
+    "warehouse": "倉庫",
+    "weekend": "週末",
+    "well": "好地；嗯",
+    "will": "將會",
+    "within": "在…之內",
+    "work": "工作；作品",
+    "writing": "寫",
+    "yu": "（名字的一部分）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"deposit\" mean?",
+     "options": [
+      "截止期限",
+      "訂金；押金",
+      "住宿",
+      "預算"
+     ],
+     "answer": 1,
+     "explain": "deposit = 訂金；押金，先付的一部分錢。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "headline",
+      "dateline",
+      "deadline",
+      "deadlock"
+     ],
+     "answer": 2,
+     "explain": "deadline 是「截止期限」。",
+     "speak": "deadline"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Application ____: April 30.",
+     "options": [
+      "preference",
+      "deposit",
+      "representative",
+      "deadline"
+     ],
+     "answer": 3,
+     "explain": "報名表上「Application deadline」是報名截止日。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which booth did Ting choose on the form?",
+     "options": [
+      "A small booth of 6 square meters",
+      "A standard booth near the entrance",
+      "A shared table",
+      "A large booth for publishers"
+     ],
+     "answer": 0,
+     "explain": "表上寫 Booth type: Small (6 square meters, €1,700)。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the form, what is true about the deposit?",
+     "options": [
+      "It is never refundable.",
+      "It can be refunded until June 1.",
+      "It must be paid before applying.",
+      "It is 50 percent of the booth fee."
+     ],
+     "answer": 1,
+     "explain": "Deposits are refundable until June 1；訂金是 30%，核准後 14 天內付。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much higher than the budget was Ting's first estimate?",
+     "options": [
+      "About NT$30,000",
+      "About NT$58,000",
+      "About NT$48,000",
+      "About NT$348,000"
+     ],
+     "answer": 2,
+     "explain": "估價約 348,000 元，預算 300,000 元，差約 48,000 元。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Ting is looking for a new job in Germany.",
+      "Arthur explains how to play Night Market Rush.",
+      "A printing company opens a new office in Taipei.",
+      "Ting starts preparing for her company's first overseas game fair."
+     ],
+     "answer": 3,
+     "explain": "這課講 Ting 接下任務、填報名表、做預算，準備公司第一次出國參展。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Mr. Chang's phone call most likely mean for Ting?",
+     "options": [
+      "There may be a problem with printing the games.",
+      "The fair has been canceled.",
+      "Arthur rejected her budget.",
+      "Her hotel booking was lost."
+     ],
+     "answer": 0,
+     "explain": "打電話來的是印刷廠，說「我們遇到問題了」，很可能是印刷出了狀況。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Preferences will be considered but cannot be guaranteed\" most likely means...",
+     "options": [
+      "Every exhibitor gets the location they want.",
+      "The organizer will think about your request but may not follow it.",
+      "You must pay extra to choose a location.",
+      "Exhibitors cannot ask for any location."
+     ],
+     "answer": 1,
+     "explain": "considered 會考慮，cannot be guaranteed 無法保證，所以不一定照你的要求。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Production Delay",
+   "zhTitle": "生產延誤",
+   "words": [
+    {
+     "en": "notify",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪfaɪ/",
+     "zh": "通知",
+     "exEn": "Please notify us of any changes.",
+     "exZh": "如有任何變動，請通知我們。"
+    },
+    {
+     "en": "supplier",
+     "pos": "n.",
+     "ipa": "/səˈplaɪɚ/",
+     "zh": "供應商",
+     "exEn": "We buy paper from a local supplier.",
+     "exZh": "我們向本地的供應商買紙。"
+    },
+    {
+     "en": "inconvenience",
+     "pos": "n.",
+     "ipa": "/ˌɪnkənˈviːnjəns/",
+     "zh": "不便",
+     "exEn": "Sorry for the inconvenience.",
+     "exZh": "造成不便，非常抱歉。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "I apologize for the late reply.",
+     "exZh": "很抱歉這麼晚回覆。"
+    },
+    {
+     "en": "freight",
+     "pos": "n.",
+     "ipa": "/freɪt/",
+     "zh": "貨運；貨物",
+     "exEn": "Sea freight is cheaper than air freight.",
+     "exZh": "海運比空運便宜。"
+    },
+    {
+     "en": "revised",
+     "pos": "adj.",
+     "ipa": "/rɪˈvaɪzd/",
+     "zh": "修訂過的",
+     "exEn": "Here is the revised schedule.",
+     "exZh": "這是修訂後的時程表。"
+    },
+    {
+     "en": "shipment",
+     "pos": "n.",
+     "ipa": "/ˈʃɪpmənt/",
+     "zh": "一批貨；出貨",
+     "exEn": "The shipment will arrive next week.",
+     "exZh": "這批貨下週會到。"
+    },
+    {
+     "en": "courier",
+     "pos": "n.",
+     "ipa": "/ˈkʊriɚ/",
+     "zh": "快遞（公司）",
+     "exEn": "I sent the documents by courier.",
+     "exZh": "我用快遞寄了文件。"
+    },
+    {
+     "en": "invoice",
+     "pos": "n.",
+     "ipa": "/ˈɪnvɔɪs/",
+     "zh": "發票；請款單",
+     "exEn": "Please send the invoice by email.",
+     "exZh": "請用 email 寄發票。"
+    },
+    {
+     "en": "quantity",
+     "pos": "n.",
+     "ipa": "/ˈkwɑːntəti/",
+     "zh": "數量",
+     "exEn": "The price depends on the quantity.",
+     "exZh": "價格取決於數量。"
+    },
+    {
+     "en": "nephew",
+     "pos": "n.",
+     "ipa": "/ˈnefjuː/",
+     "zh": "姪子；外甥",
+     "exEn": "My nephew is ten years old.",
+     "exZh": "我的姪子十歲。"
+    },
+    {
+     "en": "tracking",
+     "pos": "n.",
+     "ipa": "/ˈtrækɪŋ/",
+     "zh": "（貨物的）追蹤",
+     "exEn": "Check the tracking page for updates.",
+     "exZh": "查看追蹤頁面了解最新進度。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We regret to notify you that your order of 300 copies of Night Market Rush will be delayed.",
+     "zh": "很遺憾通知您，您訂購的 300 套《夜市大作戰》將會延誤。",
+     "breakdown": [
+      [
+       "We regret to notify you that",
+       "我們很遺憾通知您"
+      ],
+      [
+       "your order of 300 copies",
+       "您訂購的 300 套"
+      ],
+      [
+       "will be delayed",
+       "將會延誤"
+      ]
+     ]
+    },
+    {
+     "en": "We sincerely apologize for any inconvenience this may cause.",
+     "zh": "若因此造成您的不便，我們深感抱歉。",
+     "breakdown": [
+      [
+       "We sincerely apologize",
+       "我們深感抱歉"
+      ],
+      [
+       "for any inconvenience",
+       "為任何不便"
+      ],
+      [
+       "this may cause",
+       "這件事可能造成的"
+      ]
+     ]
+    },
+    {
+     "en": "Each shipment must include a commercial invoice and a packing list.",
+     "zh": "每批貨都必須附上商業發票和裝箱單。",
+     "breakdown": [
+      [
+       "Each shipment",
+       "每批貨"
+      ],
+      [
+       "must include",
+       "必須包含"
+      ],
+      [
+       "a commercial invoice",
+       "一份商業發票"
+      ],
+      [
+       "a packing list",
+       "一份裝箱單"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The official notice arrived by email an hour after the call. \"Subject: Production Delay, Order HM-2291. Dear Ms. Lin, We regret to notify you that your order of 300 copies of Night Market Rush will be delayed. Our paper supplier has not delivered the special card stock required for your game, and its new delivery date is August 25. As a result, we now expect to finish printing on September 12 instead of August 20. We sincerely apologize for any inconvenience this may cause. Sincerely, Chang Wei-ming, Sales Manager, Hsinmei Printing.\"",
+     "zh": "通話後一小時，正式通知用 email 寄來了。「主旨：生產延誤，訂單 HM-2291。親愛的林小姐：很遺憾通知您，您訂購的 300 套《夜市大作戰》將會延誤。我們的紙張供應商尚未送來您的遊戲所需的特殊卡紙，新的到貨日期是 8 月 25 日。因此，我們目前預計在 9 月 12 日完成印刷，而不是 8 月 20 日。若因此造成您的不便，我們深感抱歉。張偉明 敬上，業務經理，欣美印刷。」"
+    },
+    {
+     "en": "Ting opened the shipping schedule she had made in June. Sea freight from Keelung to Hamburg took about six weeks, and after that, the boxes still needed a truck to Dortmund. If printing finished on September 12, the copies would arrive after the fair had already ended. She called Vincent Shih, who handled the company's orders and shipping, and together they stayed late to write a revised plan. Air freight was much faster, but shipping all 300 copies by air would cost almost three times as much as sending them by sea.",
+     "zh": "Ting 打開她六月做的出貨時程表。從基隆走海運到漢堡大約要六週，之後箱子還得用卡車運到多特蒙德。如果 9 月 12 日才印完，這些遊戲會在展覽結束後才送到。她打電話給負責公司訂單和出貨的石 Vincent，兩人一起加班，寫出一份修訂後的計畫。空運快得多，但如果 300 套全部走空運，費用幾乎是海運的三倍。"
+    },
+    {
+     "en": "REVISED SHIPMENT SCHEDULE (Version 2). Shipment A: 40 copies, sent by air courier on October 12 and delivered to the fair warehouse on October 16. (Note: The fair warehouse accepts deliveries only from October 14 to 20.) Shipment B: 260 copies, sent by sea freight on September 18 and arriving at our partner's warehouse in Hamburg in late October. These copies will not be available at the fair. Each shipment must include a commercial invoice and a packing list.",
+     "zh": "修訂版出貨時程（第 2 版）。A 批貨：40 套，10 月 12 日以航空快遞寄出，10 月 16 日送達展場倉庫。（注意：展場倉庫只在 10 月 14 日到 20 日之間收貨。）B 批貨：260 套，9 月 18 日以海運寄出，十月下旬抵達我們合作夥伴在漢堡的倉庫。這些遊戲不會在展覽上出現。每批貨都必須附上商業發票和裝箱單。"
+    },
+    {
+     "en": "Arthur frowned when he saw the plan. \"Forty copies? That's not much to sell.\" \"Then we shouldn't try to sell them,\" Ting said. \"The quantity is small, so let's use them for demonstrations and give the rest to the people who matter most: distributors and reviewers. The other 260 copies can be sold later in Europe if we find a partner.\" \"And the courier?\" Arthur asked. \"It will cost about NT$12,000 more than we planned,\" Ting admitted. \"But it's the only way to get the games there in time.\" Arthur thought for a moment, and then he nodded.",
+     "zh": "Arthur 看到計畫時皺起眉頭。「四十套？這樣賣不了多少。」「那我們就不要拿來賣，」Ting 說，「數量很少，所以我們拿來做示範，剩下的送給最重要的人：經銷商和評論者。另外那 260 套，如果我們找到合作夥伴，之後可以在歐洲賣。」「那快遞呢？」Arthur 問。「會比原本計畫多花大約 12,000 元，」Ting 承認，「但這是唯一能及時把遊戲送到的方法。」Arthur 想了一下，然後點點頭。"
+    },
+    {
+     "en": "The rulebooks were the other problem. To save money, Arthur had asked a friend's nephew to translate the rules into English and German. \"He studied German at university for a year,\" Arthur said. Ting could not read German, so she checked only the English translation, corrected a few small errors, and sent both files to the printer. By early October, everything seemed ready. On October 18, the night before their flight, Ting opened the tracking page for Shipment A one last time. She expected to see the word \"Delivered.\" Instead, a line of red text appeared: \"Held by customs. Additional documents required.\" She read it three times. Then she picked up her phone and called Vincent.",
+     "zh": "說明書是另一個問題。為了省錢，Arthur 請朋友的姪子把遊戲規則翻成英文和德文。「他在大學念過一年德文，」Arthur 說。Ting 看不懂德文，所以她只檢查了英文翻譯，改了幾個小錯誤，就把兩個檔案都寄給印刷廠。到了十月初，一切看起來都準備好了。10 月 18 日，出發前一晚，Ting 最後一次打開 A 批貨的追蹤頁面。她以為會看到「已送達」。結果出現了一行紅字：「遭海關扣留。需補充文件。」她讀了三遍，然後拿起手機打給 Vincent。"
+    }
+   ],
+   "gloss": {
+    "accepts": "接受",
+    "additional": "額外的；補充的",
+    "admitted": "承認",
+    "after": "在…之後",
+    "air": "空中",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "any": "任何",
+    "apologize": "道歉",
+    "appeared": "出現（過去式）",
+    "arrive": "抵達",
+    "arrived": "抵達",
+    "arriving": "抵達",
+    "asked": "問；請求",
+    "august": "八月",
+    "available": "有空的；可用的",
+    "b": "B（代號）",
+    "before": "在…之前",
+    "both": "兩個都",
+    "boxes": "箱子",
+    "call": "叫；打電話",
+    "called": "叫做；名為",
+    "card": "卡片",
+    "cause": "造成",
+    "checked": "檢查",
+    "commercial": "商業的",
+    "company's": "公司的",
+    "copies": "（遊戲的）套（複數）",
+    "corrected": "改正（過去式）",
+    "cost": "花費（過去式）",
+    "courier": "快遞（公司）",
+    "customs": "海關",
+    "date": "日期",
+    "dear": "親愛的",
+    "delay": "延誤；延後",
+    "delayed": "延誤（過去分詞）",
+    "delivered": "送來；交貨（過去式）",
+    "deliveries": "送貨；交貨（複數）",
+    "delivery": "配送",
+    "demonstrations": "示範（複數）",
+    "distributors": "經銷商（複數）",
+    "documents": "文件（複數）",
+    "dortmund": "多特蒙德（德國城市）",
+    "each": "每一個",
+    "early": "初；早的",
+    "email": "電子郵件",
+    "ended": "結束",
+    "english": "英文",
+    "errors": "錯誤（複數）",
+    "europe": "歐洲",
+    "everything": "每件事",
+    "expect": "預計",
+    "expected": "期望；應該",
+    "fair": "展覽會",
+    "faster": "更快",
+    "few": "一些；少數",
+    "files": "檔案（複數）",
+    "find": "找到",
+    "finish": "完成",
+    "finished": "完成了",
+    "flight": "班機",
+    "forty": "四十",
+    "freight": "貨運",
+    "friend's": "朋友的",
+    "frowned": "皺眉",
+    "game": "遊戲",
+    "games": "遊戲（複數）",
+    "german": "德文",
+    "get": "得到",
+    "give": "給",
+    "hamburg": "漢堡（德國城市）",
+    "handled": "處理；負責（過去式）",
+    "has": "有",
+    "held": "扣留（hold 的過去分詞）",
+    "hm": "（訂單編號）",
+    "hour": "小時",
+    "if": "如果（what if 萬一）",
+    "include": "包括；接納",
+    "inconvenience": "不便",
+    "instead": "反而；代替",
+    "invoice": "發票",
+    "june": "六月",
+    "keelung": "基隆",
+    "last": "最後的",
+    "late": "晚的",
+    "later": "之後",
+    "lin": "林（姓）",
+    "line": "一行（字）",
+    "list": "清單",
+    "made": "做（過去式）",
+    "manager": "經理",
+    "market": "市場",
+    "matter": "重要",
+    "ming": "（名字的一部分）",
+    "moment": "一下子",
+    "money": "錢",
+    "more": "更多",
+    "most": "大部分",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "must": "必須",
+    "needed": "需要",
+    "nephew": "姪子；外甥",
+    "new": "新的",
+    "night": "晚上",
+    "nodded": "點頭",
+    "note": "紙條；筆記",
+    "notice": "通知",
+    "notify": "通知",
+    "now": "現在",
+    "nt": "新台幣（NT$）",
+    "october": "十月",
+    "official": "官方的",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "order": "訂單",
+    "orders": "訂單（複數）",
+    "other": "其他的",
+    "packing": "包裝（packing list 裝箱單）",
+    "page": "頁",
+    "paper": "紙；考卷",
+    "partner": "夥伴；搭檔",
+    "partner's": "合作夥伴的",
+    "people": "人們",
+    "phone": "手機",
+    "picked": "拿起（picked up）",
+    "plan": "計畫",
+    "planned": "計畫（過去式）",
+    "printer": "印刷廠",
+    "printing": "印刷",
+    "problem": "問題",
+    "production": "生產",
+    "quantity": "數量",
+    "read": "讀",
+    "ready": "準備好的",
+    "red": "紅色的",
+    "regret": "後悔",
+    "required": "需要的；規定的",
+    "rest": "其餘的",
+    "result": "結果",
+    "reviewers": "評論者（複數）",
+    "revised": "修訂過的",
+    "rulebooks": "規則說明書（複數）",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "sales": "業務；銷售",
+    "save": "節省",
+    "saw": "看到了（see 的過去式）",
+    "schedule": "時程表",
+    "sea": "海",
+    "see": "看見",
+    "seemed": "似乎",
+    "sell": "賣",
+    "sending": "寄送",
+    "sent": "傳送（send 的過去式）",
+    "september": "九月",
+    "shipment": "一批貨；出貨",
+    "shipping": "運送；出貨",
+    "shouldn't": "不應該（should not）",
+    "sincerely": "真誠地；（書信結尾）敬上",
+    "six": "六",
+    "small": "小的",
+    "sold": "賣（過去式）",
+    "special": "特別的",
+    "stayed": "保持；停留",
+    "still": "還是；仍然",
+    "stock": "紙材（card stock 卡紙）",
+    "studied": "學習（過去式）",
+    "subject": "主旨",
+    "supplier": "供應商",
+    "text": "文字",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "ting": "Ting（人名）",
+    "together": "一起",
+    "took": "花（時間）",
+    "tracking": "追蹤",
+    "translate": "翻譯",
+    "translation": "翻譯",
+    "truck": "卡車",
+    "try": "試",
+    "university": "大學",
+    "use": "使用",
+    "version": "版本",
+    "warehouse": "倉庫",
+    "way": "方法",
+    "weeks": "星期（複數）",
+    "wei": "（名字的一部分）",
+    "will": "將會",
+    "word": "字",
+    "write": "寫",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"freight\" mean?",
+     "options": [
+      "發票",
+      "數量",
+      "貨運；貨物",
+      "供應商"
+     ],
+     "answer": 2,
+     "explain": "freight = 貨運，sea freight 海運、air freight 空運。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "carrier",
+      "courtier",
+      "career",
+      "courier"
+     ],
+     "answer": 3,
+     "explain": "courier 是「快遞（公司）」。",
+     "speak": "courier"
+    },
+    {
+     "type": "cloze",
+     "prompt": "We sincerely ____ for any inconvenience this may cause.",
+     "options": [
+      "apologize",
+      "notify",
+      "deliver",
+      "require"
+     ],
+     "answer": 0,
+     "explain": "apologize for… 為……道歉，是道歉信的固定說法。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why will the printing be finished late?",
+     "options": [
+      "The printing machines are broken.",
+      "The paper supplier has not delivered the special card stock.",
+      "Ting changed the design of the game.",
+      "The printer is closed in August."
+     ],
+     "answer": 1,
+     "explain": "信中說紙張供應商還沒送來特殊卡紙。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How will Shipment A be sent?",
+     "options": [
+      "By sea freight",
+      "By train",
+      "By air courier",
+      "Ting will carry it in her suitcase"
+     ],
+     "answer": 2,
+     "explain": "Shipment A: 40 copies, sent by air courier。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Ting check only the English rulebook?",
+     "options": [
+      "The German version was not ready.",
+      "Arthur told her not to check it.",
+      "The printer checked the German one.",
+      "She could not read German."
+     ],
+     "answer": 3,
+     "explain": "Ting could not read German, so she checked only the English translation."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "A printing delay forces Ting to change the shipping plan.",
+      "Ting learns to speak German.",
+      "Arthur hires a new designer.",
+      "The company sells all 300 copies in Taiwan."
+     ],
+     "answer": 0,
+     "explain": "印刷延誤，Ting 只好修改出貨計畫，本課圍繞這件事。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Shipment A sent on October 12 instead of earlier?",
+     "options": [
+      "The courier company was busy in September.",
+      "The fair warehouse accepts deliveries only from October 14.",
+      "Ting forgot to send it.",
+      "The games were not printed until October 12."
+     ],
+     "answer": 1,
+     "explain": "展場倉庫 10 月 14 日才開始收貨，太早寄沒地方放。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Held by customs\" most likely means the shipment...",
+     "options": [
+      "has already been delivered to the fair",
+      "was sent back to Taiwan",
+      "is being kept by officials and has not been allowed through yet",
+      "is lost forever"
+     ],
+     "answer": 2,
+     "explain": "held 是被扣住，customs 是海關，加上需要補文件，表示貨還沒被放行。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Held at Customs",
+   "zhTitle": "卡在海關",
+   "words": [
+    {
+     "en": "scenery",
+     "pos": "n.",
+     "ipa": "/ˈsiːnəri/",
+     "zh": "風景",
+     "exEn": "The scenery on the train ride was beautiful.",
+     "exZh": "搭火車沿途的風景很美。"
+    },
+    {
+     "en": "agent",
+     "pos": "n.",
+     "ipa": "/ˈeɪdʒənt/",
+     "zh": "代理人；代辦",
+     "exEn": "Our travel agent booked the hotel.",
+     "exZh": "我們的旅行社代辦訂了飯店。"
+    },
+    {
+     "en": "carton",
+     "pos": "n.",
+     "ipa": "/ˈkɑːrtn/",
+     "zh": "紙箱",
+     "exEn": "The books came in three cartons.",
+     "exZh": "書裝在三個紙箱裡送來。",
+     "forms": "cartons"
+    },
+    {
+     "en": "customs",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmz/",
+     "zh": "海關",
+     "exEn": "Our bags were checked at customs.",
+     "exZh": "我們的行李在海關被檢查。"
+    },
+    {
+     "en": "commercial",
+     "pos": "adj.",
+     "ipa": "/kəˈmɝːʃəl/",
+     "zh": "商業的",
+     "exEn": "A commercial invoice shows the value of the goods.",
+     "exZh": "商業發票會列出貨物的價值。"
+    },
+    {
+     "en": "contents",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntents/",
+     "zh": "內容物",
+     "exEn": "Please list the contents of the box.",
+     "exZh": "請列出箱子裡的內容物。"
+    },
+    {
+     "en": "declare",
+     "pos": "v.",
+     "ipa": "/dɪˈkler/",
+     "zh": "申報",
+     "exEn": "Do you have anything to declare?",
+     "exZh": "你有任何東西要申報嗎？",
+     "forms": "declared"
+    },
+    {
+     "en": "release",
+     "pos": "v.",
+     "ipa": "/rɪˈliːs/",
+     "zh": "放行；釋出",
+     "exEn": "The goods were released this morning.",
+     "exZh": "貨物今天早上放行了。",
+     "forms": "released"
+    },
+    {
+     "en": "template",
+     "pos": "n.",
+     "ipa": "/ˈtemplət/",
+     "zh": "範本；樣板",
+     "exEn": "I used a template to write the letter.",
+     "exZh": "我用範本寫了這封信。"
+    },
+    {
+     "en": "volunteer",
+     "pos": "n.",
+     "ipa": "/ˌvɑːlənˈtɪr/",
+     "zh": "志工",
+     "exEn": "She works as a volunteer at the library.",
+     "exZh": "她在圖書館當志工。"
+    },
+    {
+     "en": "apparently",
+     "pos": "adv.",
+     "ipa": "/əˈperəntli/",
+     "zh": "顯然；似乎",
+     "exEn": "Apparently, the meeting was canceled.",
+     "exZh": "會議似乎被取消了。"
+    },
+    {
+     "en": "embarrassing",
+     "pos": "adj.",
+     "ipa": "/ɪmˈberəsɪŋ/",
+     "zh": "令人尷尬的；丟臉的",
+     "exEn": "It was embarrassing to fall in front of everyone.",
+     "exZh": "在大家面前跌倒真的很丟臉。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Customs requires an accurate description and a declared value for all goods.",
+     "zh": "海關要求所有貨物都要有正確的品名描述和申報價值。",
+     "breakdown": [
+      [
+       "Customs requires",
+       "海關要求"
+      ],
+      [
+       "an accurate description",
+       "正確的描述"
+      ],
+      [
+       "a declared value",
+       "申報的價值"
+      ],
+      [
+       "for all goods",
+       "所有貨物"
+      ]
+     ]
+    },
+    {
+     "en": "Whoever had prepared the invoice had used an old template from the company's paper orders.",
+     "zh": "準備發票的人用的是公司以前訂紙用的舊範本。",
+     "breakdown": [
+      [
+       "Whoever had prepared the invoice",
+       "不管是誰準備了發票"
+      ],
+      [
+       "had used",
+       "當時用了"
+      ],
+      [
+       "an old template",
+       "一個舊範本"
+      ],
+      [
+       "from the company's paper orders",
+       "來自公司的訂紙單"
+      ]
+     ]
+    },
+    {
+     "en": "She sent it to Vincent first, even though it was after midnight in Taipei.",
+     "zh": "雖然台北已經過了午夜，她還是先寄給 Vincent。",
+     "breakdown": [
+      [
+       "She sent it to Vincent first",
+       "她先寄給 Vincent"
+      ],
+      [
+       "even though",
+       "即使；雖然"
+      ],
+      [
+       "it was after midnight in Taipei",
+       "台北已經過了午夜"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ting, Arthur, and Peggy Lo, the company's designer, landed in Frankfurt early on October 19 and took a train to Dortmund. Ting hardly noticed the scenery outside the window because she was reading emails. Vincent, who had stayed in Taipei, had contacted the courier company the night before, and by the time the train arrived, there was a message from their customs agent in Germany. She opened it with a nervous feeling in her stomach.",
+     "zh": "Ting、Arthur 和公司的設計師羅 Peggy 在 10 月 19 日一早降落法蘭克福，再搭火車前往多特蒙德。Ting 幾乎沒注意窗外的風景，因為她一直在看 email。留在台北的 Vincent 前一晚已經聯絡了快遞公司，等火車到站時，他們在德國的報關代理已經來信了。她打開信的時候，胃裡一陣緊張。"
+    },
+    {
+     "en": "\"Dear Ms. Lin, Your shipment of two cartons is currently being held by customs. The commercial invoice describes the contents simply as paper products and does not state the value of each item. Customs requires an accurate description and a declared value for all goods. Please send a corrected invoice as soon as possible. If I receive it by 10:00 a.m. tomorrow, the shipment can probably be released by October 21. Kind regards, Jonas Brandt, Customs Clearance, Seawind Freight.\"",
+     "zh": "「親愛的林小姐：您的兩箱貨物目前遭海關扣留。商業發票上只把內容物簡單寫成紙製品，也沒有註明每件物品的價值。海關要求所有貨物都要有正確的品名描述和申報價值。請盡快寄來更正後的發票。如果我在明天上午十點前收到，貨物應該可以在 10 月 21 日前放行。順頌商祺，Jonas Brandt，報關部，海風貨運。」"
+    },
+    {
+     "en": "Ting found the problem in minutes. Whoever had prepared the invoice had used an old template from the company's paper orders. In the hotel lobby that evening, she wrote a new one: \"Description: board games (card games), 40 sets. Value: €12 per set. Purpose: trade show samples, not for sale.\" She sent it to Vincent first, even though it was after midnight in Taipei. He replied in four minutes: \"Looks perfect. Now go to sleep.\" She forwarded it to Mr. Brandt and, for the first time that day, took a deep breath.",
+     "zh": "Ting 幾分鐘就找到問題了。準備發票的人用的是公司以前訂紙用的舊範本。那天晚上她在飯店大廳重新寫了一份：「品名：桌上遊戲（卡牌遊戲），40 套。價值：每套 12 歐元。用途：商展樣品，非賣品。」雖然台北已經過了午夜，她還是先寄給 Vincent。他四分鐘就回了：「看起來很完美。現在去睡覺。」她把發票轉寄給 Brandt 先生，那是她那天第一次好好地深呼吸。"
+    },
+    {
+     "en": "The next morning at breakfast, they met Jana, a German university student who was working at the fair as a volunteer and staying at the same hotel. Peggy proudly showed her one of the five copies they had carried in their suitcases. Jana opened the German rulebook, began to read, and then covered her mouth with her hand. \"Is something wrong?\" Ting asked. \"Well,\" Jana said carefully, \"it says, 'At the start of your turn, overturn the table and take two cards.'\" Peggy turned pale. The Chinese rule said to turn over two cards on the table, but the translator had apparently mixed it up with a phrase meaning \"flip the table.\" Jana kept reading and found four more mistakes, including one that told players to \"pay the customers\" instead of \"serve the customers.\" \"This is so embarrassing,\" Peggy said quietly. All forty copies in the shipment had the same rulebook, and there was no time to print new ones.",
+     "zh": "隔天早餐時，他們認識了 Jana，一位在展覽當志工的德國大學生，剛好也住在同一間飯店。Peggy 驕傲地拿出他們放在行李箱裡帶來的五套遊戲之一給她看。Jana 打開德文說明書，開始讀，然後用手摀住嘴巴。「有什麼問題嗎？」Ting 問。「嗯，」Jana 小心地說，「上面寫著：『在你的回合開始時，掀翻桌子，然後拿兩張牌。』」Peggy 臉色發白。中文規則寫的是「翻開桌上的兩張牌」，但譯者顯然把它跟「翻桌」這個說法搞混了。Jana 繼續讀，又找到四個錯誤，其中一個叫玩家「付錢給客人」，而不是「招呼客人」。「這真的太丟臉了，」Peggy 小聲地說。那批貨裡的四十套遊戲用的全是同一本說明書，而且已經沒有時間重印了。"
+    },
+    {
+     "en": "At 11:30, an email arrived from Mr. Brandt: the shipment had been released and would be delivered to the fair the next morning. Arthur cheered so loudly that people at the next table turned around. That afternoon, the team went to the fair center to see their booth for the first time. Ting looked at the number on the floor, then at the map, and then at the floor again. \"This can't be right,\" she said.",
+     "zh": "十一點半，Brandt 先生來信了：貨物已經放行，隔天早上會送到展場。Arthur 歡呼得太大聲，隔壁桌的人都轉過頭來看。那天下午，團隊第一次到展覽中心看他們的攤位。Ting 看看地上的號碼，再看看地圖，然後又看看地上。「這不可能吧，」她說。"
+    }
+   ],
+   "gloss": {
+    "accurate": "準確的",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "agent": "代理人；代辦",
+    "all": "全部",
+    "apparently": "顯然；似乎",
+    "around": "在…周圍；到處",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "because": "因為",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "board": "板（board game 桌上遊戲）",
+    "booth": "攤位",
+    "breakfast": "早餐",
+    "breath": "呼吸",
+    "card": "卡片",
+    "cards": "卡牌（複數）",
+    "carefully": "小心地",
+    "carried": "攜帶；拿（過去式）",
+    "cartons": "紙箱（複數）",
+    "center": "中心",
+    "cheered": "歡呼",
+    "chinese": "中文的",
+    "clearance": "（海關）結關；清關",
+    "commercial": "商業的",
+    "company": "公司",
+    "company's": "公司的",
+    "contacted": "聯絡（過去式）",
+    "contents": "內容物",
+    "copies": "（遊戲的）套（複數）",
+    "corrected": "更正過的；改正（過去式）",
+    "courier": "快遞（公司）",
+    "covered": "遮住（過去式）",
+    "currently": "目前",
+    "customers": "客人（複數）",
+    "customs": "海關",
+    "day": "天",
+    "dear": "親愛的",
+    "declared": "申報的",
+    "deep": "深的",
+    "delivered": "送達；交貨（過去分詞）",
+    "describes": "描述",
+    "description": "說明；描述",
+    "designer": "設計師",
+    "dortmund": "多特蒙德（德國城市）",
+    "each": "每一個",
+    "early": "初；早的",
+    "email": "電子郵件",
+    "emails": "電子郵件（複數）",
+    "embarrassing": "丟臉的；令人尷尬的",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "fair": "展覽會",
+    "feeling": "感覺",
+    "first": "第一",
+    "five": "五",
+    "flip": "翻（flip the table 翻桌）",
+    "floor": "地板",
+    "forty": "四十",
+    "forwarded": "轉寄（過去式）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "frankfurt": "法蘭克福（德國城市）",
+    "freight": "貨運",
+    "games": "遊戲（複數）",
+    "german": "德國的；德文的",
+    "germany": "德國",
+    "go": "去；圍棋（Go）",
+    "goods": "貨物",
+    "hand": "手",
+    "hardly": "幾乎不",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "hotel": "飯店",
+    "if": "如果（what if 萬一）",
+    "including": "包括",
+    "instead": "反而；代替",
+    "invoice": "發票",
+    "item": "品項",
+    "kept": "持續（keep 的過去式）",
+    "kind": "親切的（Kind regards 順頌商祺）",
+    "landed": "降落（過去式）",
+    "lin": "林（姓）",
+    "lobby": "大廳",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "loudly": "大聲地",
+    "m": "（a.m. 上午）",
+    "map": "地圖",
+    "meaning": "意思是",
+    "message": "訊息",
+    "met": "碰面（meet 的過去式）",
+    "midnight": "半夜",
+    "minutes": "分鐘",
+    "mistakes": "錯誤",
+    "mixed": "搞混（mixed up）",
+    "more": "更多",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "nervous": "緊張的",
+    "new": "新的",
+    "next": "隔壁的；下一個",
+    "night": "晚上",
+    "noticed": "注意到",
+    "now": "現在",
+    "number": "號碼",
+    "october": "十月",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "opened": "打開了",
+    "orders": "訂單（複數）",
+    "outside": "在…外面",
+    "overturn": "掀翻；打翻",
+    "pale": "蒼白的",
+    "paper": "紙；考卷",
+    "pay": "付錢給",
+    "people": "人們",
+    "per": "每",
+    "perfect": "完美的",
+    "phrase": "詞組；說法",
+    "players": "玩家（複數）",
+    "please": "請；拜託",
+    "possible": "可能的",
+    "prepared": "準備（過去分詞）",
+    "print": "印刷",
+    "probably": "大概",
+    "problem": "問題",
+    "products": "產品（複數）",
+    "proudly": "驕傲地",
+    "purpose": "目的；on purpose 故意地",
+    "quietly": "小聲地",
+    "read": "讀",
+    "reading": "閱讀",
+    "receive": "收到",
+    "regards": "問候",
+    "released": "放行（過去分詞）",
+    "replied": "回答（過去式）",
+    "requires": "要求；規定",
+    "right": "對的",
+    "rule": "規則",
+    "rulebook": "規則說明書",
+    "said": "說（say 的過去式）",
+    "sale": "出售（for sale 出售的）",
+    "same": "一樣的",
+    "samples": "樣品（複數）",
+    "says": "說",
+    "scenery": "風景",
+    "seawind": "海風（公司名）",
+    "see": "看見",
+    "send": "傳送",
+    "sent": "傳送（send 的過去式）",
+    "serve": "招呼；為……服務",
+    "set": "套",
+    "sets": "套（複數）",
+    "shipment": "一批貨",
+    "show": "展覽（trade show 商展）",
+    "showed": "給…看",
+    "simply": "只是",
+    "sleep": "睡覺",
+    "something": "某個東西",
+    "soon": "很快",
+    "start": "開始",
+    "state": "說明；註明",
+    "stayed": "保持；停留",
+    "staying": "住宿；停留",
+    "stomach": "胃",
+    "student": "學生",
+    "suitcases": "行李箱（複數）",
+    "table": "桌子",
+    "taipei": "台北",
+    "take": "拿",
+    "team": "團隊",
+    "template": "範本",
+    "though": "雖然（even though 即使）",
+    "time": "時間；次",
+    "ting": "Ting（人名）",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "trade": "貿易；trade show 商展",
+    "train": "訓練",
+    "translator": "譯者",
+    "turn": "回合；翻（turn over 翻開）",
+    "turned": "變得；轉身（turned around 轉過身）",
+    "two": "二",
+    "university": "大學",
+    "used": "使用",
+    "value": "價值",
+    "volunteer": "當志工；志工",
+    "well": "好地；嗯",
+    "went": "去（go 的過去式）",
+    "whoever": "不管是誰",
+    "window": "窗戶",
+    "working": "工作",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"release\" mean in this lesson?",
+     "options": [
+      "申報",
+      "包裝",
+      "拒絕",
+      "放行"
+     ],
+     "answer": 3,
+     "explain": "the shipment can be released = 貨物可以被放行。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "carton",
+      "cartoon",
+      "carbon",
+      "curtain"
+     ],
+     "answer": 0,
+     "explain": "carton 是「紙箱」。",
+     "speak": "carton"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Jana was working at the fair as a ____.",
+     "options": [
+      "template",
+      "volunteer",
+      "carton",
+      "scenery"
+     ],
+     "answer": 1,
+     "explain": "Jana 在展覽當志工（volunteer），其他選項都不是人。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was wrong with the commercial invoice?",
+     "options": [
+      "It had the wrong address in Germany.",
+      "It listed 400 copies instead of 40.",
+      "It called the games paper products and gave no value.",
+      "It was written in Chinese."
+     ],
+     "answer": 2,
+     "explain": "發票只寫 paper products，也沒寫每件的價值。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the German rulebook tell players to do?",
+     "options": [
+      "Turn over two cards on the table",
+      "Pay for two cards",
+      "Give two cards to the next player",
+      "Overturn the table and take two cards"
+     ],
+     "answer": 3,
+     "explain": "德文版寫成 overturn the table and take two cards，翻譯錯了。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why can't the team simply use new rulebooks?",
+     "options": [
+      "There is no time to print new ones.",
+      "The printer has closed.",
+      "Jana refuses to help.",
+      "The new rulebooks are too expensive to ship."
+     ],
+     "answer": 0,
+     "explain": "there was no time to print new ones。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Ting goes sightseeing in Frankfurt.",
+      "Ting solves a customs problem, but new problems appear.",
+      "The team decides to cancel the trip.",
+      "Jana joins Lantern Box Games."
+     ],
+     "answer": 1,
+     "explain": "Ting 修好發票讓貨物放行，卻又發現說明書錯誤和攤位問題。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ting send the new invoice to Vincent before Mr. Brandt?",
+     "options": [
+      "Vincent must sign every email she sends.",
+      "Mr. Brandt does not read English.",
+      "She wants someone to check it before it goes to the agent.",
+      "She sent it to the wrong person by mistake."
+     ],
+     "answer": 2,
+     "explain": "她想先讓負責出貨的 Vincent 確認沒錯，再寄給報關代理。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Peggy turned pale\" most likely means...",
+     "options": [
+      "She turned around to leave.",
+      "She started to laugh.",
+      "She got very angry and shouted.",
+      "Her face lost its color because she was shocked."
+     ],
+     "answer": 3,
+     "explain": "pale 是蒼白；設計師發現說明書有大錯，嚇得臉色發白。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Behind the Pillar",
+   "zhTitle": "柱子後面",
+   "words": [
+    {
+     "en": "located",
+     "pos": "adj.",
+     "ipa": "/ˈloʊkeɪtɪd/",
+     "zh": "位於……的",
+     "exEn": "The hotel is located near the station.",
+     "exZh": "飯店位於車站附近。"
+    },
+    {
+     "en": "entrance",
+     "pos": "n.",
+     "ipa": "/ˈentrəns/",
+     "zh": "入口",
+     "exEn": "Meet me at the main entrance.",
+     "exZh": "在主入口跟我碰面。"
+    },
+    {
+     "en": "reserve",
+     "pos": "v.",
+     "ipa": "/rɪˈzɝːv/",
+     "zh": "保留；預訂",
+     "exEn": "These seats are reserved for guests.",
+     "exZh": "這些座位保留給來賓。",
+     "forms": "reserved"
+    },
+    {
+     "en": "publisher",
+     "pos": "n.",
+     "ipa": "/ˈpʌblɪʃɚ/",
+     "zh": "出版商",
+     "exEn": "The publisher will release the game next year.",
+     "exZh": "出版商明年會推出這款遊戲。",
+     "forms": "publishers"
+    },
+    {
+     "en": "pillar",
+     "pos": "n.",
+     "ipa": "/ˈpɪlɚ/",
+     "zh": "柱子",
+     "exEn": "A big pillar blocked my view.",
+     "exZh": "一根大柱子擋住了我的視線。"
+    },
+    {
+     "en": "wander",
+     "pos": "v.",
+     "ipa": "/ˈwɑːndɚ/",
+     "zh": "閒逛；漫步",
+     "exEn": "We wandered around the night market.",
+     "exZh": "我們在夜市裡閒逛。",
+     "forms": "wandered"
+    },
+    {
+     "en": "glance",
+     "pos": "v.",
+     "ipa": "/ɡlæns/",
+     "zh": "瞄一眼",
+     "exEn": "She glanced at her watch.",
+     "exZh": "她瞄了一眼手錶。",
+     "forms": "glanced"
+    },
+    {
+     "en": "demonstration",
+     "pos": "n.",
+     "ipa": "/ˌdemənˈstreɪʃən/",
+     "zh": "示範；展示",
+     "exEn": "He gave a demonstration of the new phone.",
+     "exZh": "他示範了新手機的用法。",
+     "forms": "demonstrations"
+    },
+    {
+     "en": "sticker",
+     "pos": "n.",
+     "ipa": "/ˈstɪkɚ/",
+     "zh": "貼紙",
+     "exEn": "She put a sticker on her notebook.",
+     "exZh": "她在筆記本上貼了一張貼紙。",
+     "forms": "stickers"
+    },
+    {
+     "en": "streamer",
+     "pos": "n.",
+     "ipa": "/ˈstriːmɚ/",
+     "zh": "直播主",
+     "exEn": "The streamer plays games live every night.",
+     "exZh": "那位直播主每晚都直播玩遊戲。"
+    },
+    {
+     "en": "opportunity",
+     "pos": "n.",
+     "ipa": "/ˌɑːpɚˈtuːnəti/",
+     "zh": "機會",
+     "exEn": "This is a great opportunity to learn.",
+     "exZh": "這是學習的好機會。"
+    },
+    {
+     "en": "aisle",
+     "pos": "n.",
+     "ipa": "/aɪl/",
+     "zh": "走道",
+     "exEn": "The aisles were full of visitors.",
+     "exZh": "走道上擠滿了參觀者。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Restrooms and a storage area are located behind Section F.",
+     "zh": "洗手間和儲藏區位於 F 區後方。",
+     "breakdown": [
+      [
+       "Restrooms and a storage area",
+       "洗手間和儲藏區"
+      ],
+      [
+       "are located",
+       "位於"
+      ],
+      [
+       "behind Section F",
+       "F 區後方"
+      ]
+     ]
+    },
+    {
+     "en": "Ting realized that this might be their only opportunity.",
+     "zh": "Ting 發現，這可能是他們唯一的機會。",
+     "breakdown": [
+      [
+       "Ting realized that",
+       "Ting 意識到"
+      ],
+      [
+       "this might be",
+       "這可能是"
+      ],
+      [
+       "their only opportunity",
+       "他們唯一的機會"
+      ]
+     ]
+    },
+    {
+     "en": "Our booth is hard to find (F-27, behind the pillar), but we promise it's worth the walk.",
+     "zh": "我們的攤位很難找（F-27，在柱子後面），但我們保證值得走這一趟。",
+     "breakdown": [
+      [
+       "Our booth is hard to find",
+       "我們的攤位很難找"
+      ],
+      [
+       "but we promise",
+       "但我們保證"
+      ],
+      [
+       "it's worth the walk",
+       "值得走這一趟"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The exhibitor guide described Hall 3 this way: \"FLOOR PLAN NOTES, HALL 3. The main entrance is located on the north side of the hall, next to the ticket desks. Sections A to C, closest to the entrance, are reserved for large publishers. Sections D and E contain family and party games. Section F, at the far south end, is for first-time exhibitors. Restrooms and a storage area are located behind Section F. Please note that Section F can be reached only by walking through Section E.\"",
+     "zh": "參展商手冊是這樣介紹第 3 館的：「第 3 館平面圖說明。主入口位於展館北側，緊鄰售票櫃台。最靠近入口的 A 到 C 區保留給大型出版商。D 區和 E 區是家庭遊戲和派對遊戲。位在最南端的 F 區是給第一次參展的廠商。洗手間和儲藏區位於 F 區後方。請注意，F 區只能穿過 E 區才能到達。」"
+    },
+    {
+     "en": "Booth F-27 was in the last row of Section F, partly hidden behind a thick concrete pillar. Visitors who came in through the main entrance had to pass more than two hundred booths before they reached it, and most of them stopped long before that. Ting went to the organizer's office and asked whether they could move. A polite staff member explained that all booths had been assigned months earlier and that no other space was available. \"Many first-time exhibitors are in the same situation,\" she added kindly.",
+     "zh": "F-27 號攤位在 F 區的最後一排，有一部分被一根粗大的水泥柱子擋住。從主入口進來的觀眾，得經過兩百多個攤位才會走到這裡，而大部分人早在那之前就停下來了。Ting 跑去主辦單位的辦公室，問他們能不能換位置。一位很有禮貌的工作人員解釋說，所有攤位幾個月前就分配好了，已經沒有其他空位。「很多第一次參展的廠商都是這種情況，」她好心地補了一句。"
+    },
+    {
+     "en": "The first day of the fair was as quiet as Ting had feared. People wandered past on their way to the restrooms, glanced at the colorful boxes, and kept walking. By five o'clock, the team had given only eleven demonstrations. Peggy, with Jana's help, had printed the corrected German rules on stickers and spent most of the day sticking them over the mistakes, one rulebook at a time.",
+     "zh": "展覽第一天就跟 Ting 擔心的一樣冷清。人們在去洗手間的路上晃過來，瞄一眼色彩繽紛的盒子，就繼續往前走。到了五點，團隊只做了十一場示範。Peggy 在 Jana 的幫忙下，把更正後的德文規則印在貼紙上，花了一整天把貼紙貼在錯誤的地方，一次處理一本說明書。"
+    },
+    {
+     "en": "That evening, Ting sat in the hotel lobby and searched online for posts about the fair, hoping for an idea. Many visitors were sharing clips from a streamer named Lotte Brinkmann, whose channel, Lotte at the Table, had a large audience of board game fans. Lotte was at the fair all week, looking for \"hidden gems,\" small games from new publishers. Her latest post said, \"Show me something I've never seen before. I'll be in Hall 3 tomorrow.\" Ting realized that this might be their only opportunity. She wrote a short message: \"Hello Lotte, I'm Ting from Lantern Box Games, a small company from Taiwan. Our game, Night Market Rush, is about running a food stall at a busy Taiwanese night market. Our booth is hard to find (F-27, behind the pillar), but we promise it's worth the walk. We'd be happy to give you a demonstration at any time.\" She read it twice, worried that it sounded too casual, and then pressed send before she could change her mind.",
+     "zh": "那天晚上，Ting 坐在飯店大廳，上網搜尋關於這個展覽的貼文，希望能想到點子。很多觀眾都在分享一位叫 Lotte Brinkmann 的直播主的片段，她的頻道「Lotte 上桌」有一大群桌遊迷觀眾。Lotte 整個禮拜都在展場，尋找「隱藏版好物」，也就是新出版商的小型遊戲。她最新的貼文寫著：「給我看一些我從沒見過的東西。我明天會在第 3 館。」Ting 發現，這可能是他們唯一的機會。她寫了一則簡短的訊息：「哈囉 Lotte，我是燈籠盒桌遊的 Ting，我們是一家來自台灣的小公司。我們的遊戲《夜市大作戰》是在熱鬧的台灣夜市經營小吃攤。我們的攤位很難找（F-27，在柱子後面），但我們保證值得走這一趟。我們隨時都很樂意為妳示範。」她讀了兩遍，擔心語氣太隨便，然後趁自己還沒改變主意前按下傳送。"
+    },
+    {
+     "en": "By the next morning, there was still no reply. At 10:40, Ting was setting up the demo table when Peggy suddenly grabbed her arm. A small crowd was coming down the aisle toward them, led by a tall woman holding a camera on a stick. \"Is this the night market game?\" the woman asked with a smile. \"Someone told me it was hard to find.\"",
+     "zh": "到了隔天早上，還是沒有回音。十點四十分，Ting 正在擺示範桌，Peggy 突然抓住她的手臂。一小群人正沿著走道朝他們走來，帶頭的是一位高高的女生，手上拿著一根裝著相機的自拍桿。「這就是那個夜市遊戲嗎？」她笑著問，「有人跟我說很難找。」"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "aisle": "走道",
+    "all": "全部",
+    "any": "任何",
+    "area": "區域",
+    "arm": "手臂",
+    "asked": "問；請求",
+    "assigned": "分配（過去分詞）",
+    "audience": "觀眾",
+    "available": "有空的；可用的",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "board": "棋盤",
+    "booth": "攤位",
+    "booths": "攤位（複數）",
+    "box": "盒子",
+    "boxes": "箱子",
+    "busy": "忙碌的",
+    "c": "C（區的代號）",
+    "came": "來（過去式）",
+    "camera": "相機",
+    "casual": "休閒的",
+    "change": "改變",
+    "channel": "頻道",
+    "clips": "影片片段（複數）",
+    "closest": "最靠近的",
+    "colorful": "色彩繽紛的",
+    "coming": "來；快到了",
+    "company": "公司",
+    "concrete": "水泥的；混凝土的",
+    "contain": "包含",
+    "corrected": "更正過的",
+    "crowd": "人群",
+    "d": "D（區的代號）",
+    "day": "天",
+    "demo": "示範",
+    "demonstration": "示範",
+    "demonstrations": "示範（複數）",
+    "described": "描述",
+    "desks": "書桌",
+    "down": "向下",
+    "e": "E（區的代號）",
+    "earlier": "較早的",
+    "eleven": "十一",
+    "end": "結尾",
+    "entrance": "入口",
+    "evening": "傍晚；晚上",
+    "exhibitor": "參展商",
+    "exhibitors": "參展商（複數）",
+    "explained": "解釋",
+    "f": "F（區的代號）",
+    "fair": "展覽會",
+    "family": "家庭（host family 寄宿家庭）",
+    "fans": "粉絲",
+    "far": "遠的",
+    "feared": "擔心；害怕（過去式）",
+    "find": "找到",
+    "first": "第一",
+    "five": "五",
+    "floor": "樓層；地板（floor plan 平面圖）",
+    "food": "食物",
+    "game": "遊戲",
+    "games": "遊戲（複數）",
+    "gems": "寶石（hidden gems 隱藏版好物）",
+    "german": "德文的",
+    "give": "給",
+    "given": "給（give 的過去分詞）",
+    "glanced": "瞄一眼（過去式）",
+    "grabbed": "抓住（過去式）",
+    "guide": "手冊；指南",
+    "hall": "大廳",
+    "happy": "開心的",
+    "hard": "困難的；用力地",
+    "hello": "喂；哈囉",
+    "help": "幫忙",
+    "hidden": "隱藏的；被擋住的",
+    "holding": "拿著；舉著",
+    "hoping": "希望",
+    "hotel": "飯店",
+    "hundred": "百",
+    "idea": "點子",
+    "kept": "保存；持續（keep 的過去式）",
+    "kindly": "好心地",
+    "large": "大的",
+    "last": "最後的",
+    "latest": "最新的",
+    "led": "帶領（lead 的過去式）",
+    "lobby": "大廳",
+    "located": "位於……的",
+    "long": "長的；很久",
+    "looking": "看",
+    "main": "主要的",
+    "many": "很多",
+    "market": "市場",
+    "member": "成員；社員",
+    "message": "訊息",
+    "mind": "腦袋；心思",
+    "mistakes": "錯誤",
+    "months": "月（複數）",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "move": "移動",
+    "named": "名叫",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "north": "北邊的",
+    "note": "紙條；筆記",
+    "notes": "說明；筆記",
+    "o'clock": "點鐘",
+    "office": "辦公室",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opportunity": "機會",
+    "organizer's": "主辦單位的",
+    "other": "其他的",
+    "partly": "部分地",
+    "party": "派對",
+    "pass": "經過",
+    "past": "經過",
+    "people": "人們",
+    "pillar": "柱子",
+    "plan": "圖（floor plan 平面圖）",
+    "please": "請；拜託",
+    "polite": "有禮貌的",
+    "post": "貼文；發文",
+    "posts": "張貼；上傳",
+    "pressed": "按下（過去式）",
+    "printed": "印好的",
+    "promise": "答應",
+    "publishers": "出版商（複數）",
+    "quiet": "安靜的",
+    "reached": "到達（過去式）",
+    "read": "讀",
+    "realized": "發現；意識到",
+    "reply": "回覆",
+    "reserved": "保留（過去分詞）",
+    "restrooms": "洗手間（複數）",
+    "row": "排",
+    "rulebook": "規則說明書",
+    "rules": "規則（複數）",
+    "running": "經營",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "searched": "搜尋（過去式）",
+    "section": "區",
+    "sections": "區（複數）",
+    "seen": "看過（see 的過去分詞）",
+    "send": "傳送",
+    "setting": "擺設（setting up 布置）",
+    "sharing": "分享",
+    "short": "短的",
+    "show": "表演給…看",
+    "side": "側；邊",
+    "situation": "情況",
+    "small": "小的",
+    "smile": "微笑",
+    "someone": "某人",
+    "something": "某個東西",
+    "sounded": "聽起來",
+    "south": "南邊的",
+    "space": "空間；地盤",
+    "spent": "花（時間）",
+    "staff": "員工",
+    "stall": "攤位；小吃攤",
+    "stick": "桿子；棍子",
+    "stickers": "貼紙（複數）",
+    "sticking": "貼上",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "storage": "倉庫；儲藏",
+    "streamer": "直播主",
+    "suddenly": "突然",
+    "table": "桌子",
+    "taiwan": "台灣",
+    "taiwanese": "台灣的",
+    "tall": "高的",
+    "team": "隊伍",
+    "thick": "厚的",
+    "through": "穿過",
+    "ticket": "票（ticket desks 售票櫃台）",
+    "time": "次",
+    "ting": "Ting（人名）",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "toward": "朝向",
+    "twice": "兩次",
+    "two": "二",
+    "visitors": "訪客（複數）",
+    "walk": "走路",
+    "walking": "走路",
+    "wandered": "閒晃；漫步（過去式）",
+    "way": "方式（by the way 對了）",
+    "we'd": "我們會（we would）",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "whether": "是否",
+    "woman": "女士",
+    "worried": "擔心的",
+    "worth": "值得",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"aisle\" mean?",
+     "options": [
+      "走道",
+      "柱子",
+      "入口",
+      "貼紙"
+     ],
+     "answer": 0,
+     "explain": "aisle = 走道，s 不發音，唸 /aɪl/。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pillow",
+      "pillar",
+      "pilot",
+      "killer"
+     ],
+     "answer": 1,
+     "explain": "pillar 是「柱子」。",
+     "speak": "pillar"
+    },
+    {
+     "type": "cloze",
+     "prompt": "People ____ past on their way to the restrooms.",
+     "options": [
+      "reserved",
+      "located",
+      "wandered",
+      "assigned"
+     ],
+     "answer": 2,
+     "explain": "wander past = 晃過去，只有 wandered 能接 past 表示走過。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the floor plan notes, which sections are reserved for large publishers?",
+     "options": [
+      "Sections D and E",
+      "Section F",
+      "Only Section B",
+      "Sections A to C"
+     ],
+     "answer": 3,
+     "explain": "Sections A to C, closest to the entrance, are reserved for large publishers."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many demonstrations did the team give on the first day?",
+     "options": [
+      "Eleven",
+      "Fifty",
+      "Two hundred",
+      "Twenty-seven"
+     ],
+     "answer": 0,
+     "explain": "By five o'clock, the team had given only eleven demonstrations."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Lotte looking for at the fair?",
+     "options": [
+      "Large companies to work for",
+      "Small games from new publishers",
+      "A booth near the entrance",
+      "Translators for her channel"
+     ],
+     "answer": 1,
+     "explain": "她在找 hidden gems，也就是新出版商的小型遊戲。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Ting moves the booth to Section A.",
+      "Peggy designs a new game at the fair.",
+      "A poor booth location makes the first day quiet, so Ting contacts a streamer.",
+      "The organizer gives the team a free booth."
+     ],
+     "answer": 2,
+     "explain": "攤位位置差、第一天很冷清，Ting 於是聯絡直播主找機會。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Who is the tall woman with the camera most likely to be?",
+     "options": [
+      "Jana, the volunteer",
+      "Petra, a distributor",
+      "A staff member from the organizer",
+      "Lotte Brinkmann, the streamer"
+     ],
+     "answer": 3,
+     "explain": "她拿著自拍桿相機、問夜市遊戲在哪，應該就是收到訊息的直播主 Lotte。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In this lesson, \"hidden gems\" most likely means...",
+     "options": [
+      "excellent things that not many people know about",
+      "expensive jewelry",
+      "games that are hard to play",
+      "boxes stored behind the booth"
+     ],
+     "answer": 0,
+     "explain": "gem 是寶石；hidden gems 比喻還沒被很多人發現的好東西。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Live from Section F",
+   "zhTitle": "F 區直播中",
+   "words": [
+    {
+     "en": "livestream",
+     "pos": "n.",
+     "ipa": "/ˈlaɪvstriːm/",
+     "zh": "直播",
+     "exEn": "Thousands of people watched the livestream.",
+     "exZh": "有好幾千人看了這場直播。"
+    },
+    {
+     "en": "viewer",
+     "pos": "n.",
+     "ipa": "/ˈvjuːɚ/",
+     "zh": "觀眾（看節目的人）",
+     "exEn": "The show has many young viewers.",
+     "exZh": "這個節目有很多年輕觀眾。",
+     "forms": "viewers"
+    },
+    {
+     "en": "distributor",
+     "pos": "n.",
+     "ipa": "/dɪˈstrɪbjətɚ/",
+     "zh": "經銷商",
+     "exEn": "We are looking for a distributor in Japan.",
+     "exZh": "我們正在找日本的經銷商。"
+    },
+    {
+     "en": "purchasing",
+     "pos": "n.",
+     "ipa": "/ˈpɝːtʃəsɪŋ/",
+     "zh": "採購",
+     "exEn": "She works in purchasing.",
+     "exZh": "她在採購部門工作。"
+    },
+    {
+     "en": "minutes",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/",
+     "zh": "會議紀錄",
+     "exEn": "Who will take the minutes today?",
+     "exZh": "今天誰負責做會議紀錄？"
+    },
+    {
+     "en": "attendee",
+     "pos": "n.",
+     "ipa": "/əˌtenˈdiː/",
+     "zh": "出席者",
+     "exEn": "All attendees received a name card.",
+     "exZh": "所有出席者都拿到了名牌。",
+     "forms": "attendees"
+    },
+    {
+     "en": "exclusive",
+     "pos": "adj.",
+     "ipa": "/ɪkˈskluːsɪv/",
+     "zh": "獨家的",
+     "exEn": "The store has exclusive rights to sell the game.",
+     "exZh": "這家店有這款遊戲的獨家販售權。"
+    },
+    {
+     "en": "propose",
+     "pos": "v.",
+     "ipa": "/prəˈpoʊz/",
+     "zh": "提議",
+     "exEn": "She proposed a new plan.",
+     "exZh": "她提出了一個新計畫。",
+     "forms": "proposed"
+    },
+    {
+     "en": "wholesale",
+     "pos": "adj.",
+     "ipa": "/ˈhoʊlseɪl/",
+     "zh": "批發的",
+     "exEn": "The wholesale price is lower than the store price.",
+     "exZh": "批發價比店裡的價格低。"
+    },
+    {
+     "en": "quote",
+     "pos": "n.",
+     "ipa": "/kwoʊt/",
+     "zh": "報價（單）",
+     "exEn": "Can you send us a price quote?",
+     "exZh": "可以寄報價單給我們嗎？"
+    },
+    {
+     "en": "reasonable",
+     "pos": "adj.",
+     "ipa": "/ˈriːzənəbəl/",
+     "zh": "合理的",
+     "exEn": "The price seems reasonable.",
+     "exZh": "這個價格看起來很合理。"
+    },
+    {
+     "en": "profit",
+     "pos": "n.",
+     "ipa": "/ˈprɑːfɪt/",
+     "zh": "利潤",
+     "exEn": "The company made a small profit this year.",
+     "exZh": "公司今年賺了一點利潤。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Kestrel requests exclusive rights in these three countries for two years.",
+     "zh": "Kestrel 要求在這三個國家享有為期兩年的獨家權利。",
+     "breakdown": [
+      [
+       "Kestrel requests",
+       "Kestrel 要求"
+      ],
+      [
+       "exclusive rights",
+       "獨家權利"
+      ],
+      [
+       "in these three countries",
+       "在這三個國家"
+      ],
+      [
+       "for two years",
+       "為期兩年"
+      ]
+     ]
+    },
+    {
+     "en": "Lantern Box will send a price quote and a draft contract by October 31.",
+     "zh": "燈籠盒將於 10 月 31 日前寄出報價單和合約草稿。",
+     "breakdown": [
+      [
+       "will send",
+       "將會寄出"
+      ],
+      [
+       "a price quote",
+       "一份報價單"
+      ],
+      [
+       "a draft contract",
+       "一份合約草稿"
+      ],
+      [
+       "by October 31",
+       "在 10 月 31 日之前"
+      ]
+     ]
+    },
+    {
+     "en": "If Kestrel ordered at least 1,000 copies, the printer would give them a lower price per copy, and the shipping cost per copy would fall, too.",
+     "zh": "如果 Kestrel 訂至少 1,000 套，印刷廠給的單價會比較低，每套的運費也會跟著下降。",
+     "breakdown": [
+      [
+       "If Kestrel ordered at least 1,000 copies",
+       "如果 Kestrel 訂至少 1,000 套"
+      ],
+      [
+       "a lower price per copy",
+       "每套較低的價格"
+      ],
+      [
+       "the shipping cost per copy would fall",
+       "每套運費會下降"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Lotte's livestream lasted forty minutes. Ting explained the rules in English, and Lotte translated them into German for her viewers. When Lotte noticed the sticker on page two, she lifted one corner and read the original rule aloud. \"Overturn the table?\" she laughed. \"Honestly, I like this version better.\" She played two rounds with Peggy and two visitors, lost the first, won the second, and told her viewers that Night Market Rush was the most fun she had had in Hall 3. While they played, comments appeared on the screen in German, English, and Polish, and several viewers asked where they could buy the game.",
+     "zh": "Lotte 的直播持續了四十分鐘。Ting 用英文解說規則，Lotte 再翻成德文給她的觀眾聽。Lotte 注意到第二頁的貼紙時，掀起一角，把原本的規則大聲唸出來。「掀翻桌子？」她笑著說，「老實說，我比較喜歡這個版本。」她和 Peggy 還有兩位觀眾玩了兩局，第一局輸了、第二局贏了，然後告訴觀眾，《夜市大作戰》是她在第 3 館玩得最開心的遊戲。他們玩的時候，螢幕上不斷出現德文、英文和波蘭文的留言，還有好幾位觀眾問哪裡買得到這款遊戲。"
+    },
+    {
+     "en": "By noon, a line had formed beside the pillar. By the end of the second day, the team had given more than 150 demonstrations and collected 64 business cards. One card belonged to Petra Novak, the purchasing manager at Kestrel Games, a distributor based in Prague that supplies board games to stores in Germany, Austria, and the Czech Republic. She had watched the stream on her phone and asked for a meeting the following morning. Ting took notes and typed them up afterward.",
+     "zh": "到了中午，柱子旁邊已經排起隊伍。第二天結束時，團隊已經做了超過 150 場示範，收到 64 張名片。其中一張是 Petra Novak 的，她是 Kestrel 遊戲的採購經理，Kestrel 是一家位於布拉格的經銷商，供應桌遊給德國、奧地利和捷克的店家。她在手機上看了直播，於是約了隔天早上開會。Ting 做了筆記，之後再打成文件。"
+    },
+    {
+     "en": "MEETING MINUTES. Date: October 24, 9:00 to 9:45 a.m. Location: Booth F-27. Attendees: Petra Novak (Kestrel Games), Arthur Kuo and Lin Yu-ting (Lantern Box Games). 1. Kestrel is interested in distributing Night Market Rush in Germany, Austria, and the Czech Republic. 2. Kestrel requests exclusive rights in these three countries for two years. 3. Proposed first order: 1,000 to 1,500 copies. 4. Kestrel proposed a wholesale price of €10 per copy. Lantern Box asked for €13. No agreement was reached. Action items: Lantern Box will send a price quote and a draft contract by October 31. Kestrel will confirm the order quantity by November 15.",
+     "zh": "會議紀錄。日期：10 月 24 日，上午 9:00 至 9:45。地點：F-27 號攤位。出席者：Petra Novak（Kestrel 遊戲）、郭 Arthur 與林郁婷（燈籠盒桌遊）。1. Kestrel 有興趣在德國、奧地利和捷克經銷《夜市大作戰》。2. Kestrel 要求在這三個國家享有為期兩年的獨家權利。3. 提議的首批訂單：1,000 到 1,500 套。4. Kestrel 提議的批發價是每套 10 歐元，燈籠盒則要求 13 歐元。雙方未達成共識。待辦事項：燈籠盒將於 10 月 31 日前寄出報價單和合約草稿。Kestrel 將於 11 月 15 日前確認訂購數量。"
+    },
+    {
+     "en": "After Petra left, Arthur leaned back in his chair. \"Ten euros is too low,\" he said. \"But thirteen might be too high for her.\" Ting had already been thinking about this. If Kestrel ordered at least 1,000 copies, the printer would give them a lower price per copy, and the shipping cost per copy would fall, too. She did the math on her phone. \"At eleven fifty, we would still make a reasonable profit,\" she said. Arthur looked at her for a long moment. \"Put it in the quote,\" he said. \"And from now on, you're our representative for Europe. You speak to Petra, not me.\"",
+     "zh": "Petra 離開後，Arthur 往椅背一靠。「十歐元太低了，」他說，「可是十三歐元對她來說可能太高。」Ting 早就在想這件事了。如果 Kestrel 訂至少 1,000 套，印刷廠給的單價會比較低，每套的運費也會跟著下降。她用手機算了一下。「十一塊五的話，我們還是有合理的利潤，」她說。Arthur 看了她好一會兒。「把這個寫進報價單，」他說，「還有，從現在起，妳就是我們在歐洲的代表。跟 Petra 聯絡的人是妳，不是我。」"
+    },
+    {
+     "en": "On the last evening, as they were packing up the booth, Ting's phone buzzed. It was an email from Petra. \"Thank you again for the meeting. Our team is very excited about the game. However, before we can continue, there is one important issue I need to discuss with you.\" Ting read the sentence twice. Then she showed the screen to Arthur, who stopped folding the tablecloth. Neither of them said a word. Around them, other exhibitors were laughing and taking down their signs.",
+     "zh": "最後一天傍晚，他們正在收攤位時，Ting 的手機震動了。是 Petra 寄來的 email。「再次感謝您撥空開會。我們團隊對這款遊戲非常期待。不過，在我們繼續之前，有一個重要的問題需要跟您討論。」Ting 把這句話讀了兩遍，然後把螢幕拿給 Arthur 看，他摺桌巾的手停了下來。兩個人都沒說話。他們四周，其他參展商正一邊說笑，一邊拆下招牌。"
+    }
+   ],
+   "gloss": {
+    "action": "行動",
+    "after": "在…之後",
+    "afterward": "之後",
+    "again": "再一次",
+    "agreement": "合約；協議",
+    "aloud": "大聲地",
+    "already": "已經",
+    "appeared": "出現（過去式）",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "attendees": "出席者（複數）",
+    "austria": "奧地利",
+    "back": "後面",
+    "based": "總部設在（based in）",
+    "before": "在…之前",
+    "belonged": "屬於（過去式）",
+    "beside": "在……旁邊",
+    "better": "更好的；比較",
+    "board": "棋盤",
+    "booth": "攤位",
+    "box": "盒子",
+    "business": "商業（business card 名片）",
+    "buy": "買",
+    "buzzed": "（手機）震動（過去式）",
+    "card": "卡片",
+    "cards": "名片；卡片（複數）",
+    "chair": "椅子",
+    "collected": "收集；收走",
+    "comments": "留言（複數）",
+    "confirm": "確認",
+    "continue": "繼續",
+    "contract": "合約",
+    "copies": "（遊戲的）套（複數）",
+    "copy": "（遊戲的）一套",
+    "corner": "角落",
+    "cost": "花費（過去式）",
+    "countries": "國家",
+    "czech": "捷克的",
+    "date": "日期",
+    "day": "天",
+    "demonstrations": "示範（複數）",
+    "discuss": "討論",
+    "distributing": "經銷",
+    "distributor": "經銷商",
+    "down": "向下",
+    "draft": "草稿；起草",
+    "eleven": "十一",
+    "email": "電子郵件",
+    "end": "結尾",
+    "english": "英文",
+    "europe": "歐洲",
+    "euros": "歐元（複數）",
+    "evening": "傍晚；晚上",
+    "excited": "興奮的",
+    "exclusive": "獨家的",
+    "exhibitors": "參展商（複數）",
+    "explained": "解釋",
+    "f": "F（區的代號）",
+    "fall": "下降",
+    "fifty": "五十（eleven fifty 十一點五）",
+    "first": "第一",
+    "folding": "摺疊",
+    "following": "接下來的；隔天的",
+    "formed": "形成（過去式）",
+    "forty": "四十",
+    "fun": "樂趣（have fun 玩得開心）",
+    "game": "遊戲",
+    "games": "遊戲（複數）",
+    "german": "德文",
+    "germany": "德國",
+    "give": "給",
+    "given": "被給予",
+    "hall": "大廳",
+    "high": "高的",
+    "honestly": "誠實地",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "interested": "有興趣的",
+    "issue": "問題；議題",
+    "items": "項目（action items 待辦事項）",
+    "last": "最後的",
+    "lasted": "持續（過去式）",
+    "laughed": "笑了",
+    "laughing": "在笑",
+    "leaned": "靠過去",
+    "least": "至少（at least）",
+    "left": "剩下；左邊；離開",
+    "lifted": "掀起；抬起（過去式）",
+    "like": "喜歡；像",
+    "lin": "林（姓）",
+    "line": "隊伍；一排",
+    "livestream": "直播",
+    "location": "地點",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "low": "低的",
+    "lower": "較低的",
+    "m": "（a.m. 上午；p.m. 下午）",
+    "make": "做；製作",
+    "manager": "經理",
+    "market": "市場",
+    "math": "數學",
+    "meeting": "會議",
+    "minutes": "分鐘；會議紀錄（meeting minutes）",
+    "moment": "一下子",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "need": "需要",
+    "neither": "兩者都不",
+    "night": "晚上",
+    "noon": "中午",
+    "notes": "音符",
+    "noticed": "注意到",
+    "november": "十一月",
+    "now": "現在",
+    "october": "十月",
+    "one": "一；一個",
+    "order": "順序；訂單",
+    "ordered": "訂購（過去式）",
+    "original": "原創的；原本的",
+    "other": "其他的",
+    "overturn": "掀翻；打翻",
+    "packing": "收拾；打包（packing up）",
+    "page": "頁",
+    "per": "每",
+    "phone": "手機",
+    "pillar": "柱子",
+    "played": "玩（過去式）",
+    "polish": "波蘭文",
+    "prague": "布拉格（捷克首都）",
+    "price": "價格",
+    "printer": "印刷廠",
+    "profit": "利潤",
+    "proposed": "提議（過去式）",
+    "purchasing": "採購",
+    "put": "放",
+    "quantity": "數量",
+    "quote": "報價（單）",
+    "reached": "伸手（拿）",
+    "read": "讀",
+    "reasonable": "合理的",
+    "representative": "代表",
+    "republic": "共和國（Czech Republic 捷克）",
+    "requests": "要求",
+    "rights": "權利（複數）",
+    "rounds": "局；輪（複數）",
+    "rule": "規則",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "screen": "螢幕",
+    "second": "第二；一秒",
+    "send": "傳送",
+    "sentence": "句子",
+    "several": "幾個",
+    "shipping": "運送",
+    "showed": "給…看",
+    "signs": "招牌（複數）",
+    "speak": "說話",
+    "sticker": "貼紙",
+    "still": "還是；仍然",
+    "stopped": "停止了",
+    "stores": "商店（複數）",
+    "stream": "直播",
+    "supplies": "供應",
+    "table": "桌子",
+    "tablecloth": "桌巾",
+    "taking": "拿下（taking down 拆下）",
+    "team": "隊伍",
+    "ten": "十",
+    "thank": "謝謝",
+    "thinking": "想；思考",
+    "thirteen": "十三",
+    "three": "三",
+    "ting": "Ting（人名）",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "translated": "翻譯（過去式）",
+    "twice": "兩次",
+    "two": "二",
+    "typed": "打字（過去式）",
+    "version": "版本",
+    "viewers": "觀眾（複數）",
+    "visitors": "訪客（複數）",
+    "watched": "看著",
+    "while": "而；當…的時候",
+    "wholesale": "批發的",
+    "will": "將會",
+    "won": "贏了（win 的過去式）",
+    "word": "字",
+    "years": "年；歲",
+    "yu": "（名字的一部分）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"wholesale\" mean?",
+     "options": [
+      "獨家的",
+      "批發的",
+      "合理的",
+      "零售的"
+     ],
+     "answer": 1,
+     "explain": "wholesale price = 批發價，賣給店家的價格。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "contributor",
+      "distribution",
+      "distributor",
+      "district"
+     ],
+     "answer": 2,
+     "explain": "distributor 是「經銷商」。",
+     "speak": "distributor"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Kestrel requests ____ rights in these three countries for two years.",
+     "options": [
+      "nervous",
+      "honest",
+      "quiet",
+      "exclusive"
+     ],
+     "answer": 3,
+     "explain": "exclusive rights = 獨家權利，其他形容詞不能修飾 rights。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who is Petra Novak?",
+     "options": [
+      "A purchasing manager at a distributor in Prague",
+      "A streamer who works with Lotte",
+      "A volunteer at the fair",
+      "A customs agent in Germany"
+     ],
+     "answer": 0,
+     "explain": "Petra Novak, the purchasing manager at Kestrel Games, a distributor based in Prague。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What wholesale price did Kestrel propose?",
+     "options": [
+      "€11.50 per copy",
+      "€10 per copy",
+      "€13 per copy",
+      "€12 per copy"
+     ],
+     "answer": 1,
+     "explain": "Kestrel proposed a wholesale price of €10 per copy."
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the minutes, what must Lantern Box do by October 31?",
+     "options": [
+      "Confirm the order quantity",
+      "Ship 1,500 copies",
+      "Send a price quote and a draft contract",
+      "Pay a deposit to Kestrel"
+     ],
+     "answer": 2,
+     "explain": "Action items: Lantern Box will send a price quote and a draft contract by October 31."
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Lotte decides to start her own game company.",
+      "Arthur and Petra sign a contract at the fair.",
+      "Ting loses a game against Lotte on camera.",
+      "The livestream makes the booth popular and leads to a meeting with a distributor."
+     ],
+     "answer": 3,
+     "explain": "直播讓攤位爆紅，也帶來和經銷商 Petra 的會議。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Arthur stop folding the tablecloth?",
+     "options": [
+      "He is worried the issue might stop the deal.",
+      "His hands are tired.",
+      "Petra has just arrived at the booth.",
+      "He wants to read a new game rule."
+     ],
+     "answer": 0,
+     "explain": "Petra 說繼續之前有重要問題要談，Arthur 擔心交易會出狀況，所以停下動作。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In meeting minutes, \"action items\" most likely means...",
+     "options": [
+      "games with a lot of action",
+      "tasks that people must do after the meeting",
+      "items sold at the booth",
+      "the names of the attendees"
+     ],
+     "answer": 1,
+     "explain": "action items 是會議後各方要執行的待辦事項。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Follow-Up",
+   "zhTitle": "後續追蹤",
+   "words": [
+    {
+     "en": "retail",
+     "pos": "adj.",
+     "ipa": "/ˈriːteɪl/",
+     "zh": "零售的",
+     "exEn": "The retail price is NT$900.",
+     "exZh": "零售價是新台幣 900 元。"
+    },
+    {
+     "en": "professional",
+     "pos": "adj.",
+     "ipa": "/prəˈfeʃənəl/",
+     "zh": "專業的",
+     "exEn": "We hired a professional photographer.",
+     "exZh": "我們請了一位專業攝影師。",
+     "forms": "professionally"
+    },
+    {
+     "en": "relieved",
+     "pos": "adj.",
+     "ipa": "/rɪˈliːvd/",
+     "zh": "鬆了一口氣的",
+     "exEn": "I was relieved to hear the news.",
+     "exZh": "聽到這個消息，我鬆了一口氣。"
+    },
+    {
+     "en": "follow up",
+     "pos": "phr.",
+     "ipa": "/ˈfɑːloʊ ʌp/",
+     "zh": "後續追蹤；跟進",
+     "exEn": "I'll follow up with an email tomorrow.",
+     "exZh": "我明天會再寄 email 跟進。",
+     "forms": "follow-up"
+    },
+    {
+     "en": "appreciate",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃieɪt/",
+     "zh": "感激",
+     "exEn": "I really appreciate your help.",
+     "exZh": "非常感謝你的幫忙。"
+    },
+    {
+     "en": "attach",
+     "pos": "v.",
+     "ipa": "/əˈtætʃ/",
+     "zh": "附上（檔案）",
+     "exEn": "Please attach your photo to the form.",
+     "exZh": "請在表格上附上你的照片。",
+     "forms": "attached"
+    },
+    {
+     "en": "summary",
+     "pos": "n.",
+     "ipa": "/ˈsʌməri/",
+     "zh": "摘要",
+     "exEn": "Write a short summary of the meeting.",
+     "exZh": "寫一份會議的簡短摘要。"
+    },
+    {
+     "en": "actual",
+     "pos": "adj.",
+     "ipa": "/ˈæktʃuəl/",
+     "zh": "實際的",
+     "exEn": "The actual cost was higher than the estimate.",
+     "exZh": "實際花費比估價高。"
+    },
+    {
+     "en": "expense",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/",
+     "zh": "費用；支出",
+     "exEn": "Keep a record of your travel expenses.",
+     "exZh": "把你的差旅費用記錄下來。",
+     "forms": "expenses"
+    },
+    {
+     "en": "exceed",
+     "pos": "v.",
+     "ipa": "/ɪkˈsiːd/",
+     "zh": "超過",
+     "exEn": "The cost must not exceed NT$5,000.",
+     "exZh": "費用不能超過新台幣 5,000 元。",
+     "forms": "exceeded"
+    },
+    {
+     "en": "inquiry",
+     "pos": "n.",
+     "ipa": "/ˈɪnkwəri/",
+     "zh": "詢問；洽詢",
+     "exEn": "We received many inquiries about the new game.",
+     "exZh": "我們收到很多關於新遊戲的詢問。",
+     "forms": "inquiries"
+    },
+    {
+     "en": "recommendation",
+     "pos": "n.",
+     "ipa": "/ˌrekəmenˈdeɪʃən/",
+     "zh": "建議",
+     "exEn": "My recommendation is to start early.",
+     "exZh": "我的建議是早點開始。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I am pleased to follow up on our discussion.",
+     "zh": "很高興能就我們的討論做後續追蹤。",
+     "breakdown": [
+      [
+       "I am pleased to",
+       "我很高興能"
+      ],
+      [
+       "follow up on",
+       "針對……做後續追蹤"
+      ],
+      [
+       "our discussion",
+       "我們的討論"
+      ]
+     ]
+    },
+    {
+     "en": "First, we have hired a professional German translator, and we would appreciate it if your team could review the new rulebook.",
+     "zh": "第一，我們已經聘請一位專業的德文譯者，如果貴團隊能幫忙審閱新的說明書，我們會非常感激。",
+     "breakdown": [
+      [
+       "we have hired",
+       "我們已經聘請"
+      ],
+      [
+       "a professional German translator",
+       "一位專業德文譯者"
+      ],
+      [
+       "we would appreciate it if",
+       "如果……我們會很感激"
+      ],
+      [
+       "review the new rulebook",
+       "審閱新的說明書"
+      ]
+     ]
+    },
+    {
+     "en": "Actual expenses: NT$318,000, which exceeded the budget by 6 percent, mainly because of courier and customs fees.",
+     "zh": "實際支出：新台幣 318,000 元，超出預算 6%，主要是因為快遞和海關費用。",
+     "breakdown": [
+      [
+       "Actual expenses",
+       "實際支出"
+      ],
+      [
+       "which exceeded the budget by 6 percent",
+       "超出預算 6%"
+      ],
+      [
+       "mainly because of",
+       "主要是因為"
+      ],
+      [
+       "courier and customs fees",
+       "快遞和海關費用"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Petra's issue turned out to be the rulebook. \"Many of our store owners have now seen the livestream,\" she wrote. \"The mistake about overturning the table is funny, but our stores cannot sell a game with stickers inside. For the retail version, we need a professionally translated German rulebook and a box with German text. Can you do this by March?\" Ting felt relieved. The problem was real, but it could be solved. In fact, Petra had not said no to the price, the exclusive rights, or the order size. She had only asked for a better rulebook, which Lantern Box should have made in the first place.",
+     "zh": "結果 Petra 說的問題是說明書。「我們很多店家老闆現在都看過那場直播了，」她寫道，「那個掀翻桌子的錯誤很好笑，但我們的店不能賣裡面貼著貼紙的遊戲。零售版需要一本專業翻譯的德文說明書，盒子上也要有德文。你們能在三月前完成嗎？」Ting 鬆了一口氣。問題是真的，但是可以解決。事實上，Petra 並沒有拒絕價格、獨家權利或訂購數量。她只是要求一本更好的說明書，而這本來就是燈籠盒一開始就該做好的。"
+    },
+    {
+     "en": "Back in Taipei, she wrote her follow-up email. \"Dear Petra, Thank you for meeting with us at the Northlight Game Fair and for your message of October 25. I am pleased to follow up on our discussion. First, we have hired a professional German translator, and we would appreciate it if your team could review the new rulebook. Second, I have attached our price quote of €11.50 per copy for orders of 1,000 copies or more, along with a draft contract. Finally, we would like to offer the 260 copies at our partner's warehouse in Hamburg to your stores as free demo copies. Please let me know if you have any questions. Best regards, Lin Yu-ting.\"",
+     "zh": "回到台北後，她寫了追蹤信。「親愛的 Petra：感謝您在北光桌遊展與我們會面，也謝謝您 10 月 25 日的來信。很高興能就我們的討論做後續追蹤。第一，我們已經聘請一位專業的德文譯者，如果貴團隊能幫忙審閱新的說明書，我們會非常感激。第二，附件是我們的報價單，訂購 1,000 套以上每套 11.50 歐元，另附合約草稿。最後，我們想把放在漢堡合作夥伴倉庫的 260 套遊戲，免費提供給貴公司的店家當示範品。如有任何問題，請隨時告訴我。敬祝順心，林郁婷」"
+    },
+    {
+     "en": "Petra replied on November 12. Kestrel accepted the price and confirmed a first order of 1,500 copies, to be delivered in March. When Ting read the email aloud in the office, Arthur bought bubble tea for all eleven employees, and somebody even gave the cat a treat. That week, Ting wrote her final report, trying to be honest about both the successes and the mistakes.",
+     "zh": "Petra 在 11 月 12 日回信了。Kestrel 接受這個價格，並確認首批訂單 1,500 套，三月交貨。Ting 在辦公室裡把信大聲唸出來時，Arthur 請全公司十一個員工喝珍奶，甚至有人給那隻貓吃了零食。那個禮拜，Ting 寫好了她的成果報告，盡量誠實地寫出成功的地方和犯過的錯。"
+    },
+    {
+     "en": "TRADE SHOW RESULTS REPORT. Prepared by Lin Yu-ting, Marketing. Summary: Lantern Box Games exhibited at the Northlight Game Fair (October 22 to 25) for the first time. Budget: NT$300,000. Actual expenses: NT$318,000, which exceeded the budget by 6 percent, mainly because of courier and customs fees. Results: 186 demonstrations, 92 business cards, one distribution contract (1,500 copies), and 14 inquiries from other countries. Lessons learned: Order printing at least four months before an event. Have every translation checked by a native speaker. Check all shipping documents before goods leave Taiwan. Recommendation: Return next year with a larger booth.",
+     "zh": "商展成果報告。撰寫人：林郁婷，行銷部。摘要：燈籠盒桌遊首次參加北光桌遊展（10 月 22 日至 25 日）。預算：新台幣 300,000 元。實際支出：新台幣 318,000 元，超出預算 6%，主要是因為快遞和海關費用。成果：示範 186 場、名片 92 張、經銷合約一份（1,500 套），以及來自其他國家的詢問 14 件。經驗與教訓：至少在活動前四個月下單印刷。每份翻譯都要請母語人士檢查。貨物離開台灣前，檢查所有出貨文件。建議：明年再度參展，並使用較大的攤位。"
+    },
+    {
+     "en": "The next morning, Arthur called her into the meeting room, just as he had in March. \"I read your report,\" he said. \"I've already called the organizer. Next year, we'll have a standard booth in Section D, much closer to the entrance. And this time, you won't just manage the booth. I'd like you to lead our new international team.\" Ting thought about the pillar, the stickers, and the long line of people who had found them anyway. Then she went back to her desk, opened a new folder, and named it \"Northlight, Year Two.\"",
+     "zh": "隔天早上，Arthur 又把她叫進會議室，就跟三月那次一樣。「我看了妳的報告，」他說，「我已經打電話給主辦單位了。明年我們會有一個 D 區的標準攤位，離入口近多了。而且這一次，妳不只是負責攤位。我希望妳帶領我們新成立的國際團隊。」Ting 想起那根柱子、那些貼紙，還有那一長排不管多難找還是找到他們的人。然後她回到座位，開了一個新資料夾，取名為「北光，第二年」。"
+    }
+   ],
+   "gloss": {
+    "accepted": "接受（過去式）",
+    "actual": "實際的",
+    "all": "全部",
+    "along": "一起；along with 連同",
+    "aloud": "大聲地",
+    "already": "已經",
+    "any": "任何",
+    "anyway": "反正；無論如何",
+    "appreciate": "感激；欣賞",
+    "asked": "問；請求",
+    "attached": "附上（過去式）",
+    "back": "後面",
+    "because": "因為",
+    "before": "在…之前",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "booth": "攤位",
+    "both": "兩個都",
+    "bought": "買（buy 的過去式）",
+    "box": "盒子",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "budget": "預算",
+    "business": "生意",
+    "called": "叫做；名為",
+    "cannot": "不能",
+    "cards": "名片（複數）",
+    "cat": "貓",
+    "check": "檢查",
+    "checked": "檢查",
+    "closer": "更靠近",
+    "confirmed": "確認；證實（過去式）",
+    "contract": "合約",
+    "copies": "（遊戲的）套（複數）",
+    "copy": "（遊戲的）一套",
+    "countries": "國家",
+    "courier": "快遞",
+    "customs": "海關",
+    "d": "D（區的代號）",
+    "dear": "親愛的",
+    "delivered": "送達；交貨（過去分詞）",
+    "demo": "示範用的",
+    "demonstrations": "示範（複數）",
+    "desk": "書桌",
+    "discussion": "討論",
+    "distribution": "經銷",
+    "documents": "文件（複數）",
+    "draft": "草稿的",
+    "eleven": "十一",
+    "email": "電子郵件",
+    "employees": "員工（複數）",
+    "entrance": "入口",
+    "even": "甚至；連",
+    "event": "活動",
+    "every": "每一個",
+    "exceeded": "超過（過去式）",
+    "exclusive": "獨家的",
+    "exhibited": "參展（過去式）",
+    "expenses": "費用（複數）",
+    "fact": "事實",
+    "fair": "展覽會",
+    "fees": "費用（複數）",
+    "felt": "覺得（feel 的過去式）",
+    "final": "最後的",
+    "finally": "最後",
+    "first": "第一",
+    "folder": "資料夾",
+    "follow": "跟進（follow up 後續追蹤）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "funny": "好笑的",
+    "game": "遊戲",
+    "games": "遊戲（複數）",
+    "gave": "給（過去式）",
+    "german": "德文的",
+    "goods": "貨物",
+    "hamburg": "漢堡（德國城市）",
+    "have": "有",
+    "hired": "聘請（過去式；過去分詞）",
+    "honest": "誠實的",
+    "if": "如果（what if 萬一）",
+    "inquiries": "詢問（複數）",
+    "inside": "在裡面",
+    "international": "國際的",
+    "issue": "問題",
+    "know": "認識；知道",
+    "larger": "較大的",
+    "lead": "帶領；領導",
+    "learned": "學會了",
+    "least": "至少（at least）",
+    "leave": "離開",
+    "lessons": "教訓；經驗（lessons learned）",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "lin": "林（姓）",
+    "line": "一排；一條線",
+    "livestream": "直播",
+    "long": "長的；很久",
+    "made": "做（過去式）",
+    "mainly": "主要地",
+    "manage": "負責；管理",
+    "many": "很多",
+    "march": "三月",
+    "marketing": "行銷部",
+    "meeting": "會議",
+    "message": "訊息",
+    "mistake": "錯誤",
+    "mistakes": "錯誤",
+    "months": "月（複數）",
+    "more": "更多",
+    "morning": "早上",
+    "much": "很多",
+    "named": "名叫",
+    "native": "母語的（native speaker 母語人士）",
+    "need": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "november": "十一月",
+    "now": "現在",
+    "nt": "新台幣（NT$）",
+    "october": "十月",
+    "offer": "提議；提供",
+    "office": "辦公室",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "order": "訂單",
+    "orders": "訂單（複數）",
+    "organizer": "主辦單位",
+    "other": "其他的",
+    "overturning": "掀翻",
+    "owners": "老闆；擁有者（複數）",
+    "partner's": "合作夥伴的",
+    "people": "人們",
+    "per": "每",
+    "percent": "百分之……",
+    "pillar": "柱子",
+    "place": "（in the first place 一開始）",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "prepared": "撰寫；準備（過去分詞）",
+    "price": "價格",
+    "printing": "印刷",
+    "problem": "問題",
+    "professional": "專業的",
+    "professionally": "專業地",
+    "questions": "問題（複數）",
+    "quote": "報價（單）",
+    "read": "讀",
+    "real": "真的",
+    "recommendation": "推薦；建議",
+    "regards": "問候；Best regards 敬祝順心",
+    "relieved": "鬆了一口氣的",
+    "replied": "回答（過去式）",
+    "report": "報告",
+    "results": "結果（複數）",
+    "retail": "零售的",
+    "return": "回來；再次參加",
+    "review": "審閱；檢查",
+    "rights": "權利（複數）",
+    "room": "房間",
+    "rulebook": "規則說明書",
+    "said": "說（say 的過去式）",
+    "second": "第二；一秒",
+    "section": "區",
+    "seen": "看過（see 的過去分詞）",
+    "sell": "賣",
+    "shipping": "運送；出貨",
+    "should": "應該",
+    "show": "展覽",
+    "size": "大小；數量",
+    "solved": "解決（過去式）",
+    "somebody": "某人",
+    "speaker": "說……語言的人",
+    "standard": "標準的",
+    "stickers": "貼紙（複數）",
+    "store": "商店",
+    "stores": "商店（複數）",
+    "successes": "成功之處（複數）",
+    "summary": "摘要",
+    "table": "桌子",
+    "taipei": "台北",
+    "taiwan": "台灣",
+    "tea": "茶",
+    "team": "隊伍",
+    "text": "文字",
+    "thank": "謝謝",
+    "thought": "想（think 的過去式）",
+    "time": "時間；次",
+    "ting": "Ting（人名）",
+    "trade": "貿易（trade show 商展）",
+    "translated": "翻譯的",
+    "translation": "翻譯",
+    "translator": "譯者",
+    "treat": "零食；點心",
+    "trying": "嘗試",
+    "turned": "轉；變成",
+    "two": "二",
+    "version": "版本",
+    "warehouse": "倉庫",
+    "we'll": "我們會（we will）",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "yu": "（名字的一部分）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"inquiry\" mean?",
+     "options": [
+      "摘要",
+      "費用",
+      "詢問；洽詢",
+      "建議"
+     ],
+     "answer": 2,
+     "explain": "inquiry = 詢問、洽詢，inquiries 是複數。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "excel",
+      "excess",
+      "except",
+      "exceed"
+     ],
+     "answer": 3,
+     "explain": "exceed 是「超過」。",
+     "speak": "exceed"
+    },
+    {
+     "type": "cloze",
+     "prompt": "I am pleased to follow ____ on our discussion.",
+     "options": [
+      "up",
+      "off",
+      "out",
+      "in"
+     ],
+     "answer": 0,
+     "explain": "follow up on… = 針對……做後續追蹤。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Petra ask Lantern Box to do?",
+     "options": [
+      "Lower the price to €10",
+      "Make a professionally translated German rulebook and a box with German text",
+      "Send all 1,500 copies by air",
+      "Remove the stickers by hand"
+     ],
+     "answer": 1,
+     "explain": "零售版需要專業翻譯的德文說明書和德文盒子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Ting offer to do with the 260 copies in Hamburg?",
+     "options": [
+      "Sell them to Lotte's viewers",
+      "Send them back to Taiwan",
+      "Give them to Kestrel's stores as free demo copies",
+      "Sell them at the next fair"
+     ],
+     "answer": 2,
+     "explain": "we would like to offer the 260 copies… to your stores as free demo copies。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did the actual expenses exceed the budget?",
+     "options": [
+      "Because the hotel was too expensive",
+      "Because they bought a larger booth",
+      "Because of the bubble tea party",
+      "Mainly because of courier and customs fees"
+     ],
+     "answer": 3,
+     "explain": "mainly because of courier and customs fees。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "The deal is completed, and Ting reports the results and gets a bigger role.",
+      "Ting decides to leave the company.",
+      "Petra cancels the order because of the rulebook.",
+      "Arthur moves the company to Germany."
+     ],
+     "answer": 0,
+     "explain": "Petra 下了訂單，Ting 寫成果報告，還被指派帶領國際團隊。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Ting feel relieved after reading Petra's email?",
+     "options": [
+      "Petra wants to lower the price.",
+      "Petra's issue can be solved and she has not rejected the deal.",
+      "Ting can stop working on the project.",
+      "Petra has already paid for the order."
+     ],
+     "answer": 1,
+     "explain": "問題可以解決，而且 Petra 沒有拒絕價格、權利或數量，所以 Ting 鬆了一口氣。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"which Lantern Box should have made in the first place\" — \"in the first place\" most likely means...",
+     "options": [
+      "in the best position",
+      "at the first booth",
+      "from the beginning",
+      "in the most important city"
+     ],
+     "answer": 2,
+     "explain": "in the first place = 一開始、本來就應該。"
+    }
+   ]
+  }
+ ]
+}

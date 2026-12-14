@@ -1,0 +1,3542 @@
+{
+ "id": "culture-corner",
+ "kind": "shorts",
+ "level": 4,
+ "title": "Culture Corner",
+ "titleZh": "文化小角落",
+ "author": "原創短文",
+ "levelNote": "L4・高一・英檢中級・每篇約 270–300 字、7 個生字",
+ "passLine": 0.8,
+ "accent": "#b5651d",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十位來自世界各地的交換學生，用第一人稱介紹自己國家的節日和習慣：感恩節、秋夕、日本新年、亡靈節、排燈節……每篇都和台灣比一比，看看哪裡一樣、哪裡不同。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "A Table Full of Thanks",
+   "zhTitle": "滿桌的感謝",
+   "topic": "節日",
+   "words": [
+    {
+     "en": "harvest",
+     "pos": "n.",
+     "ipa": "/ˈhɑːrvɪst/",
+     "zh": "收成；收穫",
+     "exEn": "Farmers were happy with this year's rice harvest.",
+     "exZh": "農夫們對今年的稻米收成很滿意。"
+    },
+    {
+     "en": "gather",
+     "pos": "v.",
+     "ipa": "/ˈɡæðɚ/",
+     "zh": "聚集",
+     "exEn": "The students gathered around the new piano.",
+     "exZh": "學生們圍在新鋼琴旁邊。"
+    },
+    {
+     "en": "feast",
+     "pos": "n.",
+     "ipa": "/fiːst/",
+     "zh": "盛宴；大餐",
+     "exEn": "Grandma cooked a feast for my birthday.",
+     "exZh": "奶奶為我的生日煮了一頓大餐。"
+    },
+    {
+     "en": "grateful",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtfəl/",
+     "zh": "感激的",
+     "exEn": "I'm grateful for my friends' help.",
+     "exZh": "我很感激朋友們的幫忙。"
+    },
+    {
+     "en": "reunion",
+     "pos": "n.",
+     "ipa": "/riˈjuːnjən/",
+     "zh": "團聚；團圓",
+     "exEn": "Our family has a big reunion every summer.",
+     "exZh": "我們家每年夏天都有一次大團聚。"
+    },
+    {
+     "en": "leftovers",
+     "pos": "n.",
+     "ipa": "/ˈleftoʊvɚz/",
+     "zh": "剩菜",
+     "exEn": "We had pizza leftovers for breakfast.",
+     "exZh": "我們早餐吃剩下的披薩。"
+    },
+    {
+     "en": "tradition",
+     "pos": "n.",
+     "ipa": "/trəˈdɪʃən/",
+     "zh": "傳統",
+     "exEn": "Eating mooncakes is a Mid-Autumn tradition.",
+     "exZh": "吃月餅是中秋節的傳統。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The one I miss most is Thanksgiving, which takes place on the fourth Thursday of November.",
+     "zh": "我最想念的是感恩節，它在十一月的第四個星期四。",
+     "breakdown": [
+      [
+       "The one I miss most",
+       "我最想念的那一個"
+      ],
+      [
+       "which takes place on…",
+       "（which 補充說明）在…舉行"
+      ],
+      [
+       "the fourth Thursday of November",
+       "十一月的第四個星期四"
+      ]
+     ]
+    },
+    {
+     "en": "Thanksgiving lasts only one day, while Lunar New Year celebrations go on for several days.",
+     "zh": "感恩節只有一天，農曆新年的慶祝卻會持續好幾天。",
+     "breakdown": [
+      [
+       "lasts only one day",
+       "只持續一天"
+      ],
+      [
+       "while…",
+       "而…（表示對比）"
+      ],
+      [
+       "go on for several days",
+       "持續好幾天"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi, I'm Hannah, an exchange student from Ohio in the United States. Since I arrived in Taipei last summer, people have often asked me about American holidays. The one I miss most is Thanksgiving, which takes place on the fourth Thursday of November. It started as a celebration of the autumn harvest, and today it is a day for giving thanks.",
+     "zh": "嗨，我是 Hannah，來自美國俄亥俄州的交換學生。自從去年夏天來到台北，大家常問我美國的節日。我最想念的是感恩節，它在十一月的第四個星期四。感恩節一開始是慶祝秋天的收成，現在則是一個表達感謝的日子。"
+    },
+    {
+     "en": "On Thanksgiving, relatives who live far apart gather at one house. My grandparents drive four hours to join us, and my aunt flies in from Texas. The whole day is about the feast. The main dish is a huge roast turkey, which my dad puts in the oven early in the morning. We also have mashed potatoes, stuffing, cranberry sauce, and pumpkin pie. Before we eat, each person says one thing they are grateful for. Last year, my little brother said he was grateful for our dog, which made everyone laugh.",
+     "zh": "感恩節這天，住得很遠的親戚會聚集到同一個家裡。我的祖父母要開四個小時的車來和我們團聚，我阿姨則從德州搭飛機過來。這一整天的重點就是大餐。主菜是一隻超大的烤火雞，我爸一大早就把它放進烤箱。我們還有馬鈴薯泥、火雞填料、蔓越莓醬和南瓜派。開動前，每個人要說一件自己感謝的事。去年，我弟弟說他很感謝我們家的狗，讓大家都笑了。"
+    },
+    {
+     "en": "When I told my Taiwanese host family about Thanksgiving, they said it sounded a lot like the reunion dinner on Lunar New Year's Eve. In both cases, people travel long distances to be together, so roads and airports get very crowded. In both cases, the meal matters more than gifts. However, there are some differences. Thanksgiving lasts only one day, while Lunar New Year celebrations go on for several days. Also, Taiwanese children receive red envelopes, but nobody gives money at Thanksgiving.",
+     "zh": "我跟台灣的寄宿家庭介紹感恩節時，他們說聽起來很像除夕的團圓飯。兩者都是大家長途跋涉回去團聚，所以道路和機場都會很擠；兩者也都是吃飯比禮物重要。不過，它們也有一些不同。感恩節只有一天，農曆新年的慶祝卻會持續好幾天。還有，台灣的小孩會拿紅包，但感恩節沒有人給錢。"
+    },
+    {
+     "en": "My favorite part actually comes the next day: leftovers. We eat turkey sandwiches for almost a week! This year, my host family and I are planning a small Thanksgiving dinner in Taipei. A whole turkey is hard to find here, so we might roast a chicken instead. I think that's fine, because the most important tradition isn't the food. It's sitting together and saying thank you.",
+     "zh": "我最喜歡的部分其實在隔天：剩菜。我們會連吃將近一個禮拜的火雞三明治！今年，我和寄宿家庭打算在台北辦一場小小的感恩節晚餐。在這裡很難買到一整隻火雞，所以我們可能改烤一隻雞。我覺得沒關係，因為最重要的傳統不是食物，而是大家坐在一起，說聲謝謝。"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "airports": "機場",
+    "almost": "幾乎",
+    "american": "美國的",
+    "apart": "分開；相隔",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "aunt": "阿姨；姑姑",
+    "autumn": "秋天",
+    "because": "因為",
+    "before": "在…之前",
+    "both": "兩個都",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "cases": "情況（in both cases 兩者都）",
+    "celebration": "慶祝；慶祝活動",
+    "celebrations": "慶祝活動",
+    "chicken": "雞肉",
+    "children": "孩子們",
+    "comes": "來",
+    "cranberry": "蔓越莓",
+    "crowded": "擁擠的",
+    "dad": "爸爸",
+    "day": "天",
+    "days": "天（複數）",
+    "differences": "不同之處",
+    "dinner": "晚餐",
+    "dish": "一道菜；盤子",
+    "distances": "距離（long distances 長途）",
+    "dog": "狗",
+    "drive": "開車；車程",
+    "each": "每一個",
+    "early": "初；早的",
+    "eat": "吃",
+    "envelopes": "信封（red envelopes 紅包）",
+    "eve": "前夕（New Year's Eve 除夕；Christmas Eve 平安夜）",
+    "everyone": "每個人",
+    "exchange": "交換",
+    "family": "家庭（host family 寄宿家庭）",
+    "far": "遠的",
+    "favorite": "最喜歡的",
+    "feast": "盛宴；大餐",
+    "find": "找到",
+    "fine": "沒問題的；好的",
+    "flies": "搭飛機",
+    "food": "食物",
+    "four": "四",
+    "fourth": "第四",
+    "gather": "聚集",
+    "get": "得到",
+    "gifts": "禮物",
+    "gives": "給",
+    "giving": "給",
+    "go": "進行（go on 持續）",
+    "grandparents": "祖父母",
+    "grateful": "感激的",
+    "hannah": "Hannah（人名）",
+    "hard": "困難的；用力地",
+    "harvest": "收成；收穫",
+    "have": "有",
+    "here": "這裡",
+    "hi": "嗨",
+    "holidays": "節日；假日",
+    "host": "主人（host family 寄宿家庭）",
+    "hours": "小時（複數）",
+    "house": "房子",
+    "however": "然而；不過",
+    "huge": "巨大的",
+    "important": "重要的",
+    "instead": "反而；代替",
+    "join": "參加",
+    "last": "最後的",
+    "lasts": "持續",
+    "laugh": "笑",
+    "leftovers": "剩菜",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "live": "居住",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "lunar": "農曆的；月亮的",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "mashed": "搗成泥的（mashed potatoes 馬鈴薯泥）",
+    "matters": "重要",
+    "meal": "一餐",
+    "miss": "想念",
+    "money": "錢",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "november": "十一月",
+    "often": "常常",
+    "ohio": "俄亥俄州（美國的一州）",
+    "one": "一；一個",
+    "only": "只有",
+    "oven": "烤箱",
+    "part": "部分；一段",
+    "people": "人們",
+    "person": "人",
+    "pie": "派",
+    "place": "（take place 舉行）",
+    "planning": "計畫",
+    "potatoes": "馬鈴薯",
+    "pumpkin": "南瓜",
+    "puts": "放",
+    "receive": "收到",
+    "red": "紅色的",
+    "relatives": "親戚",
+    "reunion": "團聚；團圓",
+    "roads": "道路",
+    "roast": "烤的",
+    "said": "說（say 的過去式）",
+    "sandwiches": "三明治（複數）",
+    "sauce": "醬",
+    "saying": "說",
+    "says": "說",
+    "several": "幾個",
+    "since": "自從",
+    "sitting": "坐",
+    "small": "小的",
+    "some": "一些",
+    "sounded": "聽起來",
+    "started": "開始",
+    "states": "州；國家（United States 美國）",
+    "student": "學生",
+    "stuffing": "（火雞的）填料",
+    "summer": "夏天；暑假",
+    "taipei": "台北",
+    "taiwanese": "台灣的；台灣人",
+    "takes": "（take place 舉行）",
+    "texas": "德州（美國的一州）",
+    "thank": "謝謝",
+    "thanks": "謝謝",
+    "thanksgiving": "感恩節",
+    "thing": "事情；東西",
+    "think": "想；思考",
+    "thursday": "星期四",
+    "today": "今天",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "tradition": "傳統",
+    "travel": "旅行；長途移動",
+    "turkey": "火雞",
+    "united": "聯合的（United States 美國）",
+    "week": "星期",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "An American student explains Thanksgiving and compares it with a Taiwanese holiday.",
+      "How to cook a turkey for a big family dinner.",
+      "Why American families travel so much in November.",
+      "The history of red envelopes in Taiwan."
+     ],
+     "answer": 0,
+     "explain": "文章介紹感恩節怎麼過，再和台灣的除夕團圓飯比較異同。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When is Thanksgiving celebrated in the United States?",
+     "options": [
+      "On the fourth Thursday of November",
+      "On the last day of October",
+      "On the first Monday of November",
+      "On the fourth Friday of December"
+     ],
+     "answer": 0,
+     "explain": "第一段：which takes place on the fourth Thursday of November。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does each person do before the Thanksgiving meal?",
+     "options": [
+      "Says one thing they are grateful for",
+      "Gives a small gift to the host",
+      "Helps put the turkey in the oven",
+      "Tells a funny story about a pet"
+     ],
+     "answer": 0,
+     "explain": "第二段：Before we eat, each person says one thing they are grateful for."
+    },
+    {
+     "type": "infer",
+     "prompt": "What can we infer about Hannah's view of Thanksgiving?",
+     "options": [
+      "Being together matters more than the exact food.",
+      "The holiday is boring without a real turkey.",
+      "Lunar New Year is much better than Thanksgiving.",
+      "Eating leftovers is the worst part of the holiday."
+     ],
+     "answer": 0,
+     "explain": "Hannah 說最重要的傳統不是食物，而是大家坐在一起說謝謝，所以用雞代替火雞也沒關係。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 4, \"leftovers\" most likely means ___.",
+     "options": [
+      "food that is not finished at a meal and is eaten later",
+      "people who leave a party early",
+      "gifts that are opened the next day",
+      "dishes that are cooked very quickly"
+     ],
+     "answer": 0,
+     "explain": "「隔天」吃、連吃一個禮拜的火雞三明治，可知 leftovers 是吃剩的食物。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"grateful\" mean?",
+     "options": [
+      "感激的",
+      "驚訝的",
+      "擁擠的",
+      "傳統的"
+     ],
+     "answer": 0,
+     "explain": "grateful = 感激的；be grateful for 感謝某事。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The dinner on Lunar New Year's Eve is a family ___, when everyone comes home to eat together.",
+     "options": [
+      "reunion",
+      "harvest",
+      "leftover",
+      "turkey"
+     ],
+     "answer": 0,
+     "explain": "大家回家一起吃飯，是家人的「團聚」（reunion）。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Under the Same Moon",
+   "zhTitle": "同一輪明月下",
+   "topic": "節日",
+   "words": [
+    {
+     "en": "lunar",
+     "pos": "adj.",
+     "ipa": "/ˈluːnɚ/",
+     "zh": "月亮的；農曆的",
+     "exEn": "The lunar calendar follows the moon.",
+     "exZh": "農曆是依照月亮來計算的。"
+    },
+    {
+     "en": "hometown",
+     "pos": "n.",
+     "ipa": "/ˈhoʊmtaʊn/",
+     "zh": "家鄉",
+     "exEn": "My dad's hometown is a small town by the sea.",
+     "exZh": "我爸的家鄉是海邊的一個小鎮。"
+    },
+    {
+     "en": "honor",
+     "pos": "v.",
+     "ipa": "/ˈɑːnɚ/",
+     "zh": "向…致敬；紀念",
+     "exEn": "The city built a statue to honor the brave firefighters.",
+     "exZh": "這座城市蓋了一座雕像來向勇敢的消防員致敬。"
+    },
+    {
+     "en": "ancestor",
+     "pos": "n.",
+     "ipa": "/ˈænsestɚ/",
+     "zh": "祖先",
+     "exEn": "My ancestors came to Taiwan about two hundred years ago.",
+     "exZh": "我的祖先大約兩百年前來到台灣。"
+    },
+    {
+     "en": "shape",
+     "pos": "n.",
+     "ipa": "/ʃeɪp/",
+     "zh": "形狀",
+     "exEn": "This cookie is in the shape of a star.",
+     "exZh": "這塊餅乾是星星的形狀。"
+    },
+    {
+     "en": "steam",
+     "pos": "v.",
+     "ipa": "/stiːm/",
+     "zh": "蒸",
+     "exEn": "My mom often steams fish with ginger.",
+     "exZh": "我媽常用薑來蒸魚。"
+    },
+    {
+     "en": "similar",
+     "pos": "adj.",
+     "ipa": "/ˈsɪməlɚ/",
+     "zh": "相似的",
+     "exEn": "My sister and I have similar handwriting.",
+     "exZh": "我和姊姊的字跡很像。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It falls on the fifteenth day of the eighth month of the lunar calendar, when the moon is full and round.",
+     "zh": "它落在農曆八月十五日，那時月亮又圓又滿。",
+     "breakdown": [
+      [
+       "It falls on…",
+       "（節日）落在…這一天"
+      ],
+      [
+       "the lunar calendar",
+       "農曆"
+      ],
+      [
+       "when the moon is full and round",
+       "（when 補充說明）那時月亮又圓又滿"
+      ]
+     ]
+    },
+    {
+     "en": "Then they steam the cakes on a layer of pine needles, which gives them a fresh smell.",
+     "zh": "然後他們把年糕放在一層松針上蒸，讓它帶有清新的香味。",
+     "breakdown": [
+      [
+       "steam the cakes",
+       "把糕蒸熟"
+      ],
+      [
+       "a layer of pine needles",
+       "一層松針"
+      ],
+      [
+       ", which gives them…",
+       "（which 指前面整件事）讓它們有…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hello! My name is Ji-woo, and I come from Seoul, South Korea. When I learned that Taiwan celebrates the Mid-Autumn Festival, I was surprised, because Korea has a holiday on the very same day. We call it Chuseok. It falls on the fifteenth day of the eighth month of the lunar calendar, when the moon is full and round. Some people call it Korean Thanksgiving, since it is a time to give thanks for the harvest.",
+     "zh": "哈囉！我叫 Ji-woo，來自韓國首爾。知道台灣也過中秋節的時候，我很驚訝，因為韓國在同一天也有一個節日，我們叫它「秋夕」。它落在農曆八月十五日，那天的月亮又圓又滿。有些人把它叫做「韓國感恩節」，因為這是感謝豐收的時節。"
+    },
+    {
+     "en": "Chuseok is one of the biggest holidays in Korea, and the public holiday usually lasts three days. Millions of people leave the big cities and travel to their hometowns, so the highways are packed with cars. On the morning of Chuseok, many families hold a special ceremony to honor their ancestors. They set a table with rice, fruit, and other dishes, and then they bow together. Later, some families visit their ancestors' graves and clean the area around them.",
+     "zh": "秋夕是韓國最大的節日之一，國定假日通常放三天。數百萬人離開大城市、回到家鄉，所以高速公路塞滿了車。秋夕當天早上，很多家庭會舉行特別的儀式來祭拜祖先。他們在桌上擺好飯、水果和其他菜餚，然後一起鞠躬。之後，有些家庭會去祖先的墳前，把周圍整理乾淨。"
+    },
+    {
+     "en": "The food I look forward to most is songpyeon, a small rice cake with a half-moon shape. Inside, there is a sweet filling, such as sesame seeds, beans, or chestnuts. Families often make songpyeon together the night before. Then they steam the cakes on a layer of pine needles, which gives them a fresh smell. My grandmother's are always perfect, while mine usually look like tiny potatoes!",
+     "zh": "我最期待的食物是松片，一種半月形的小年糕。裡面包著甜甜的內餡，像是芝麻、豆子或栗子。很多家庭會在前一晚一起包松片，然後把年糕放在一層松針上蒸，讓它帶有清新的香味。我奶奶包的總是很完美，我包的通常看起來像小馬鈴薯！"
+    },
+    {
+     "en": "In Taiwan, the festival feels quite different. Instead of rice cakes, people share mooncakes and pomelos. My classmates also told me that many families have a barbecue outdoors, which surprised me, because in Korea we spend most of the day indoors with relatives. Still, the two holidays are similar in one important way: both are about families coming together under the same bright moon.",
+     "zh": "在台灣，這個節日的感覺很不一樣。大家不吃年糕，而是分享月餅和柚子。同學還告訴我，很多家庭會在戶外烤肉，這讓我很驚訝，因為在韓國，我們一整天大多和親戚待在室內。不過，這兩個節日在一個重要的地方很相似：都是一家人在同一輪明月下團聚。"
+    }
+   ],
+   "gloss": {
+    "always": "總是；永遠",
+    "ancestors": "祖先",
+    "ancestors'": "祖先的",
+    "area": "區域",
+    "around": "在…周圍；到處",
+    "autumn": "秋天",
+    "barbecue": "烤肉",
+    "beans": "豆子（複數）；green beans 四季豆",
+    "because": "因為",
+    "before": "在…之前",
+    "big": "大的",
+    "biggest": "最大的",
+    "both": "兩個都",
+    "bow": "鞠躬",
+    "bright": "明亮的",
+    "cake": "糕（rice cake 年糕）",
+    "cakes": "糕；年糕",
+    "calendar": "曆法（lunar calendar 農曆）",
+    "call": "叫；打電話",
+    "cars": "車（複數）",
+    "celebrates": "慶祝",
+    "ceremony": "儀式；典禮",
+    "chestnuts": "栗子",
+    "chuseok": "秋夕（韓國的中秋節）",
+    "cities": "城市",
+    "classmates": "同學",
+    "clean": "打掃",
+    "come": "來",
+    "coming": "來；快到了",
+    "day": "天",
+    "days": "天（複數）",
+    "different": "不一樣的",
+    "dishes": "菜餚",
+    "eighth": "第八的",
+    "falls": "（節日）落在（某一天）",
+    "families": "家庭",
+    "feels": "覺得",
+    "festival": "節日；慶典",
+    "fifteenth": "第十五",
+    "filling": "內餡",
+    "food": "食物",
+    "forward": "向前（look forward to 期待）",
+    "fresh": "新鮮的",
+    "fruit": "水果",
+    "full": "滿的",
+    "give": "給",
+    "gives": "給",
+    "grandmother's": "奶奶的；外婆的",
+    "graves": "墳墓",
+    "half": "一半",
+    "harvest": "收成；收穫",
+    "has": "有",
+    "have": "有",
+    "hello": "喂；哈囉",
+    "highways": "高速公路",
+    "hold": "舉行",
+    "holiday": "節日；假日",
+    "holidays": "節日；假日",
+    "hometowns": "家鄉（複數）",
+    "honor": "向…致敬；祭拜",
+    "important": "重要的",
+    "indoors": "在室內",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "ji": "Ji-woo（人名）",
+    "korea": "韓國",
+    "korean": "韓國的",
+    "lasts": "持續",
+    "later": "之後",
+    "layer": "層",
+    "learned": "學會了",
+    "leave": "離開",
+    "like": "喜歡；像",
+    "look": "看起來",
+    "lunar": "農曆的；月亮的",
+    "make": "做；製作",
+    "many": "很多",
+    "mid": "中間的（Mid-Autumn Festival 中秋節）",
+    "millions": "數百萬",
+    "mine": "我的（東西）",
+    "month": "月",
+    "moon": "月亮",
+    "mooncakes": "月餅",
+    "morning": "早上",
+    "most": "大部分",
+    "name": "名字",
+    "needles": "針（pine needles 松針）",
+    "night": "晚上",
+    "often": "常常",
+    "one": "一；一個",
+    "other": "其他的",
+    "outdoors": "在戶外",
+    "packed": "擠滿的（packed with 塞滿）",
+    "people": "人們",
+    "perfect": "完美的",
+    "pine": "松樹",
+    "pomelos": "柚子",
+    "potatoes": "馬鈴薯",
+    "public": "公共的",
+    "quite": "相當；很",
+    "relatives": "親戚",
+    "rice": "米飯",
+    "round": "圓的",
+    "same": "一樣的",
+    "seeds": "種子（sesame seeds 芝麻）",
+    "seoul": "首爾",
+    "sesame": "芝麻",
+    "set": "擺好（set up 擺好）",
+    "shape": "形狀",
+    "share": "分享",
+    "similar": "類似的",
+    "since": "因為；既然",
+    "small": "小的",
+    "smell": "聞；味道",
+    "some": "一些",
+    "songpyeon": "松片（韓國中秋的半月形年糕）",
+    "south": "南方的（South Korea 南韓）",
+    "special": "特別的",
+    "spend": "度過（時間）",
+    "steam": "蒸",
+    "still": "還是；仍然",
+    "such": "像是（such as）",
+    "surprised": "驚訝的",
+    "sweet": "甜的（sweet potatoes 地瓜）",
+    "table": "桌子",
+    "taiwan": "台灣",
+    "thanks": "謝謝",
+    "thanksgiving": "感恩節",
+    "three": "三",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "travel": "旅行；長途移動",
+    "two": "二",
+    "under": "在…下面",
+    "usually": "通常",
+    "visit": "探望",
+    "way": "方式（by the way 對了）",
+    "while": "而；當…的時候",
+    "woo": "Ji-woo（人名）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "A Korean holiday that falls on the same day as Taiwan's Mid-Autumn Festival",
+      "How to make mooncakes at home",
+      "Why Korean highways are crowded every weekend",
+      "The history of the lunar calendar"
+     ],
+     "answer": 0,
+     "explain": "文章介紹韓國的秋夕，它和台灣的中秋節在同一天，最後比較兩者。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do many Korean families do on the morning of Chuseok?",
+     "options": [
+      "They hold a ceremony to honor their ancestors.",
+      "They have a barbecue outdoors.",
+      "They buy mooncakes and pomelos.",
+      "They watch the full moon in a park."
+     ],
+     "answer": 0,
+     "explain": "第二段：many families hold a special ceremony to honor their ancestors。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is songpyeon?",
+     "options": [
+      "A small half-moon-shaped rice cake with a sweet filling",
+      "A round cake that looks like the full moon",
+      "A fruit that people share during the festival",
+      "A soup made with beans and chestnuts"
+     ],
+     "answer": 0,
+     "explain": "第三段：a small rice cake with a half-moon shape，裡面有甜餡。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Ji-woo mean by saying the songpyeon \"look like tiny potatoes\"?",
+     "options": [
+      "Ji-woo isn't very good at shaping them yet.",
+      "Ji-woo puts potatoes inside them.",
+      "Ji-woo's grandmother makes them too big.",
+      "Ji-woo thinks they taste like potatoes."
+     ],
+     "answer": 0,
+     "explain": "前面說奶奶包的很完美，自己包的卻像小馬鈴薯，表示形狀還捏不好，是自嘲。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 2, \"packed with cars\" most likely means ___.",
+     "options": [
+      "very full of cars",
+      "closed to all cars",
+      "selling new cars",
+      "empty and quiet"
+     ],
+     "answer": 0,
+     "explain": "數百萬人同時回家鄉，所以高速公路「塞滿」了車。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"ancestor\" mean?",
+     "options": [
+      "祖先",
+      "親戚",
+      "鄰居",
+      "家鄉"
+     ],
+     "answer": 0,
+     "explain": "ancestor = 祖先，秋夕早上要祭拜的對象。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "steam",
+      "stem",
+      "stream",
+      "team"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 steam（蒸），本文說把松片放在松針上蒸。",
+     "speak": "steam"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "A Fresh Start in January",
+   "zhTitle": "一月的新開始",
+   "topic": "文化",
+   "words": [
+    {
+     "en": "familiar",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪljɚ/",
+     "zh": "熟悉的",
+     "exEn": "This song sounds familiar. Have I heard it before?",
+     "exZh": "這首歌聽起來好熟悉，我以前聽過嗎？"
+    },
+    {
+     "en": "symbolize",
+     "pos": "v.",
+     "ipa": "/ˈsɪmbəlaɪz/",
+     "zh": "象徵",
+     "exEn": "In many countries, white doves symbolize peace.",
+     "exZh": "在許多國家，白鴿象徵和平。"
+    },
+    {
+     "en": "midnight",
+     "pos": "n.",
+     "ipa": "/ˈmɪdnaɪt/",
+     "zh": "午夜；半夜十二點",
+     "exEn": "The train arrives just after midnight.",
+     "exZh": "火車在半夜十二點剛過時抵達。"
+    },
+    {
+     "en": "layer",
+     "pos": "n.",
+     "ipa": "/ˈleɪɚ/",
+     "zh": "層",
+     "exEn": "The cake has three layers of chocolate.",
+     "exZh": "這個蛋糕有三層巧克力。"
+    },
+    {
+     "en": "shrine",
+     "pos": "n.",
+     "ipa": "/ʃraɪn/",
+     "zh": "神社；聖地",
+     "exEn": "We walked up the hill to visit an old shrine.",
+     "exZh": "我們走上山丘去參觀一座古老的神社。"
+    },
+    {
+     "en": "fortune",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrtʃən/",
+     "zh": "運勢；籤；運氣",
+     "exEn": "The fortune in my cookie said I would have a happy year.",
+     "exZh": "我籤餅裡的籤說我會有快樂的一年。"
+    },
+    {
+     "en": "envelope",
+     "pos": "n.",
+     "ipa": "/ˈenvəloʊp/",
+     "zh": "信封",
+     "exEn": "She put the letter in an envelope and sealed it.",
+     "exZh": "她把信放進信封，然後封好。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The long noodles symbolize a long life.",
+     "zh": "長長的麵條象徵長壽。",
+     "breakdown": [
+      [
+       "The long noodles",
+       "長長的麵條"
+      ],
+      [
+       "symbolize",
+       "象徵"
+      ],
+      [
+       "a long life",
+       "長壽"
+      ]
+     ]
+    },
+    {
+     "en": "Although our calendars are different, both countries welcome the new year by cleaning, eating together, and making wishes for the future.",
+     "zh": "雖然我們用的曆法不同，兩個國家都用打掃、一起吃飯和許願來迎接新年。",
+     "breakdown": [
+      [
+       "Although…",
+       "雖然…（轉折）"
+      ],
+      [
+       "welcome the new year",
+       "迎接新年"
+      ],
+      [
+       "by + V-ing",
+       "藉由做…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi, I'm Riku from Osaka, Japan. In Taiwan, the biggest holiday of the year is Lunar New Year, which usually comes in January or February. In Japan, however, we celebrate the new year on January 1, just like most Western countries. Even so, our New Year has many traditions that might feel familiar to Taiwanese people.",
+     "zh": "嗨，我是來自日本大阪的 Riku。在台灣，一年中最大的節日是農曆新年，通常落在一月或二月。不過在日本，我們跟大多數西方國家一樣，在一月一日過新年。即使如此，我們的新年還是有很多台灣人可能會覺得很熟悉的傳統。"
+    },
+    {
+     "en": "Preparation begins at the end of December. Families do a big cleaning so that the new year can start fresh. On New Year's Eve, many people eat a bowl of long buckwheat noodles called toshikoshi soba. The long noodles symbolize a long life. Just before midnight, Buddhist temples around the country begin ringing their bells 108 times. I usually watch it on TV, but last year I listened to the deep sound with my dad at a temple near our home.",
+     "zh": "準備工作從十二月底開始。家家戶戶會大掃除，讓新的一年有個全新的開始。除夕夜，很多人會吃一碗叫做「跨年蕎麥麵」的長蕎麥麵。長長的麵條象徵長壽。快到午夜時，全國各地的佛寺會開始敲鐘 108 下。我通常在電視上看，但去年我和爸爸在家附近的寺廟，親耳聽到那低沉的鐘聲。"
+    },
+    {
+     "en": "On New Year's Day, we eat osechi, special dishes that are packed in beautiful boxes stacked in layers. Each dish has a meaning. For example, black beans are a wish for good health. Then we visit a shrine for hatsumode, the first visit of the year. We pray for good luck and buy small paper fortunes that tell us what the year might bring. If people get a bad fortune, many of them tie it to a special rack at the shrine and leave it behind.",
+     "zh": "元旦那天，我們吃「御節料理」，這些特別的菜裝在一層層疊起來的漂亮盒子裡。每道菜都有意義，例如黑豆代表希望身體健康。接著我們去神社「初詣」，也就是一年中第一次參拜。我們祈求好運，還會買小小的紙籤，看看這一年運勢如何。抽到不好的籤的話，很多人會把它綁在神社專用的架子上，把它留在那裡。"
+    },
+    {
+     "en": "Children's favorite part is otoshidama, which is money that adults give them in small decorated envelopes. When I told my Taiwanese friends, they laughed and said, \"That's just like our red envelopes!\" We also send New Year cards, which the post office delivers on the morning of January 1. Although our calendars are different, both countries welcome the new year by cleaning, eating together, and making wishes for the future.",
+     "zh": "小孩最喜歡的是「壓歲錢」，也就是大人裝在漂亮小信封裡給他們的錢。我跟台灣朋友說的時候，他們笑著說：「那跟我們的紅包一模一樣嘛！」我們也會寄賀年卡，郵局會在一月一日早上送到。雖然我們用的曆法不同，兩個國家都用打掃、一起吃飯和許願來迎接新年。"
+    }
+   ],
+   "gloss": {
+    "adults": "大人",
+    "although": "雖然",
+    "around": "在…周圍；到處",
+    "bad": "壞的；不好的",
+    "beans": "豆子（複數）；green beans 四季豆",
+    "beautiful": "美麗的",
+    "before": "在…之前",
+    "begin": "開始",
+    "begins": "開始",
+    "behind": "在…後面",
+    "bells": "鐘（複數）",
+    "big": "大的",
+    "biggest": "最大的",
+    "black": "黑色的",
+    "both": "兩個都",
+    "bowl": "碗；棋罐",
+    "boxes": "箱子",
+    "bring": "帶來",
+    "buckwheat": "蕎麥",
+    "buddhist": "佛教的",
+    "buy": "買",
+    "calendars": "曆法；日曆",
+    "called": "叫做；名為",
+    "cards": "卡片；business cards 名片",
+    "celebrate": "慶祝",
+    "children's": "孩子們的",
+    "cleaning": "打掃",
+    "comes": "來",
+    "countries": "國家",
+    "country": "國家",
+    "dad": "爸爸",
+    "day": "天",
+    "december": "十二月",
+    "decorated": "有裝飾的；漂亮的",
+    "deep": "深的",
+    "delivers": "遞送",
+    "different": "不一樣的",
+    "dish": "一道菜；盤子",
+    "dishes": "菜餚",
+    "each": "每一個",
+    "eat": "吃",
+    "eating": "吃",
+    "end": "結尾",
+    "envelopes": "信封（red envelopes 紅包）",
+    "eve": "前夕（New Year's Eve 除夕；Christmas Eve 平安夜）",
+    "even": "甚至；連",
+    "example": "例子",
+    "familiar": "熟悉的",
+    "families": "家庭",
+    "favorite": "最喜歡的",
+    "february": "二月",
+    "feel": "覺得",
+    "first": "第一",
+    "fortune": "運勢；籤",
+    "fortunes": "籤；運勢（複數）",
+    "fresh": "全新的（start fresh 重新開始）",
+    "friends": "朋友們",
+    "future": "未來",
+    "get": "得到",
+    "give": "給",
+    "good": "好的",
+    "has": "有",
+    "hatsumode": "初詣（新年第一次參拜）",
+    "health": "健康",
+    "hi": "嗨",
+    "holiday": "節日；假日",
+    "home": "家",
+    "however": "然而；不過",
+    "if": "如果（what if 萬一）",
+    "january": "一月",
+    "japan": "日本",
+    "last": "最後的",
+    "laughed": "笑了",
+    "layers": "層",
+    "leave": "離開",
+    "life": "生活；人生",
+    "like": "喜歡；像",
+    "listened": "聽（過去式）",
+    "long": "長的；很久",
+    "luck": "運氣",
+    "lunar": "農曆的；月亮的",
+    "making": "製作",
+    "many": "很多",
+    "meaning": "意義",
+    "midnight": "半夜",
+    "money": "錢",
+    "morning": "早上",
+    "most": "大部分",
+    "near": "近的",
+    "new": "新的",
+    "noodles": "麵（複數）",
+    "office": "辦公室（post office 郵局）",
+    "osaka": "大阪",
+    "osechi": "御節料理（日本新年菜）",
+    "otoshidama": "壓歲錢（日本）",
+    "packed": "裝進（盒子）",
+    "paper": "紙；考卷",
+    "part": "部分；一段",
+    "people": "人們",
+    "post": "郵件（post office 郵局）",
+    "pray": "祈禱；祈求",
+    "preparation": "準備",
+    "rack": "架子",
+    "red": "紅色的",
+    "riku": "Riku（人名）",
+    "ringing": "敲（鐘）",
+    "said": "說（say 的過去式）",
+    "send": "傳送",
+    "shrine": "神社",
+    "small": "小的",
+    "soba": "蕎麥麵",
+    "sound": "聲音",
+    "special": "特別的",
+    "stacked": "疊起來的",
+    "start": "開始",
+    "symbolize": "象徵",
+    "taiwan": "台灣",
+    "taiwanese": "台灣的；台灣人",
+    "tell": "說；告訴",
+    "temple": "寺廟",
+    "temples": "寺廟（複數）",
+    "tie": "綁",
+    "times": "次",
+    "together": "一起",
+    "told": "告訴（tell 的過去式）",
+    "toshikoshi": "跨年（toshikoshi soba 跨年蕎麥麵）",
+    "traditions": "傳統（複數）",
+    "tv": "電視",
+    "usually": "通常",
+    "visit": "探望",
+    "watch": "看",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "western": "西方的",
+    "wish": "希望；許願",
+    "wishes": "願望（make wishes 許願）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "How Japanese people celebrate New Year and how it compares with Taiwan",
+      "Why Japan stopped using the lunar calendar",
+      "How to cook toshikoshi soba",
+      "The meaning of temple bells in Buddhism"
+     ],
+     "answer": 0,
+     "explain": "文章介紹日本新年的各種習俗，並和台灣的農曆新年比較。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When do Japanese people celebrate the new year?",
+     "options": [
+      "On January 1",
+      "On the same day as Lunar New Year",
+      "On the first full moon of the year",
+      "In late February"
+     ],
+     "answer": 0,
+     "explain": "第一段：we celebrate the new year on January 1。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do the long noodles eaten on New Year's Eve symbolize?",
+     "options": [
+      "A long life",
+      "Good grades",
+      "A clean house",
+      "A safe trip"
+     ],
+     "answer": 0,
+     "explain": "第二段：The long noodles symbolize a long life."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Riku's Taiwanese friends laugh?",
+     "options": [
+      "Otoshidama reminded them of something from their own culture.",
+      "They thought Japanese New Year cards were funny.",
+      "They didn't believe Riku's story.",
+      "They had never received money as children."
+     ],
+     "answer": 0,
+     "explain": "他們說「跟我們的紅包一模一樣」，是因為覺得很熟悉而笑。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"stacked in layers\" most likely means ___.",
+     "options": [
+      "placed one on top of another",
+      "wrapped in colorful paper",
+      "lined up side by side",
+      "cut into small pieces"
+     ],
+     "answer": 0,
+     "explain": "layer 是「層」，盒子一層層疊起來，就是一個疊在另一個上面。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At the shrine, we buy small paper ___ that tell us what the year might bring.",
+     "options": [
+      "fortunes",
+      "envelopes",
+      "shrines",
+      "layers"
+     ],
+     "answer": 0,
+     "explain": "告訴我們這一年會怎樣的紙，是「籤」（fortunes）。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"familiar\" mean?",
+     "options": [
+      "熟悉的",
+      "奇怪的",
+      "傳統的",
+      "特別的"
+     ],
+     "answer": 0,
+     "explain": "familiar = 熟悉的；台灣人看到日本新年習俗會覺得熟悉。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "More Than a Cup of Tea",
+   "zhTitle": "不只是一杯茶",
+   "topic": "美食",
+   "words": [
+    {
+     "en": "stereotype",
+     "pos": "n.",
+     "ipa": "/ˈsteriətaɪp/",
+     "zh": "刻板印象",
+     "exEn": "It's a stereotype that all gamers are lazy.",
+     "exZh": "「玩遊戲的人都很懶」是一種刻板印象。"
+    },
+    {
+     "en": "occasion",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒən/",
+     "zh": "場合；特別的日子",
+     "exEn": "We use the nice plates only on special occasions.",
+     "exZh": "我們只有在特別的日子才用那些漂亮的盤子。"
+    },
+    {
+     "en": "custom",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəm/",
+     "zh": "習俗",
+     "exEn": "Giving red envelopes is a Lunar New Year custom.",
+     "exZh": "發紅包是農曆新年的習俗。"
+    },
+    {
+     "en": "spread",
+     "pos": "v.",
+     "ipa": "/spred/",
+     "zh": "塗；抹",
+     "exEn": "He spread peanut butter on his toast.",
+     "exZh": "他在吐司上抹了花生醬。"
+    },
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑːrɡjuː/",
+     "zh": "爭論",
+     "exEn": "My cousins always argue about who gets the front seat.",
+     "exZh": "我的表兄弟姊妹總是在爭誰坐前座。"
+    },
+    {
+     "en": "pour",
+     "pos": "v.",
+     "ipa": "/pɔːr/",
+     "zh": "倒（液體）",
+     "exEn": "Could you pour me a glass of water?",
+     "exZh": "可以幫我倒一杯水嗎？"
+    },
+    {
+     "en": "elegant",
+     "pos": "adj.",
+     "ipa": "/ˈelɪɡənt/",
+     "zh": "優雅的",
+     "exEn": "The hotel lobby looked elegant with its tall windows.",
+     "exZh": "有著高大窗戶的飯店大廳看起來很優雅。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The custom is often said to have started in the 1840s with a duchess, a woman from a noble family, who felt hungry during the long hours between lunch and a late dinner.",
+     "zh": "這個習俗常被認為起源於 1840 年代的一位公爵夫人，也就是出身貴族家庭的女性，她在午餐和很晚的晚餐之間那段漫長時間裡會肚子餓。",
+     "breakdown": [
+      [
+       "is often said to have started",
+       "常被認為起源於（to have p.p. 表示更早發生）"
+      ],
+      [
+       "a duchess, a woman from a noble family",
+       "公爵夫人，也就是貴族家庭的女性（同位語）"
+      ],
+      [
+       "who felt hungry…",
+       "（who 引導關係子句）覺得餓的…"
+      ]
+     ]
+    },
+    {
+     "en": "British tea time is about slowing down with friends, while bubble tea is quick and fun.",
+     "zh": "英式下午茶的重點是和朋友一起放慢腳步，珍珠奶茶則是快速又好玩。",
+     "breakdown": [
+      [
+       "is about + V-ing",
+       "重點在於…"
+      ],
+      [
+       "slowing down",
+       "放慢腳步"
+      ],
+      [
+       "while…",
+       "而…（表示對比）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hello, I'm Charlotte, and I'm from a small town near London. Before I came to Taiwan, my classmates here imagined that British people stop everything at four o'clock to drink tea from fancy cups. That's a stereotype, though. We do drink a lot of tea, usually with milk, but a full afternoon tea is something most families enjoy only on a special occasion, such as a birthday.",
+     "zh": "哈囉，我是 Charlotte，來自倫敦附近的一個小鎮。來台灣之前，我在這裡的同學以為英國人一到四點就會放下一切，用精緻的杯子喝茶。不過，那其實是刻板印象。我們確實很常喝茶，而且通常加牛奶，但完整的下午茶，大多數家庭只有在特別的日子才會享用，例如生日。"
+    },
+    {
+     "en": "The custom is often said to have started in the 1840s with a duchess, a woman from a noble family, who felt hungry during the long hours between lunch and a late dinner. She began having tea and small snacks in the afternoon and invited her friends to join her. Soon it became fashionable across the country.",
+     "zh": "這個習俗常被認為起源於 1840 年代的一位公爵夫人，也就是出身貴族家庭的女性。她在午餐和很晚的晚餐之間那段漫長的時間裡會肚子餓，於是開始在下午喝茶、吃點小點心，還邀請朋友一起來。很快地，這種習慣就在全國流行起來。"
+    },
+    {
+     "en": "A traditional afternoon tea is served on a stand with three levels. The bottom plate holds small sandwiches with the crusts cut off, often filled with cucumber or egg. The middle has scones, which are soft, round cakes. You cut them in half and spread them with jam and thick cream. People love to argue about whether the jam or the cream should go first! The top plate is for tiny cakes and sweets. Someone pours the tea from a pot, and everyone chats for a long time. It feels quite elegant, even if you're wearing jeans.",
+     "zh": "傳統的下午茶會放在三層的點心架上。最下層是切掉吐司邊的小三明治，常常夾小黃瓜或蛋。中間那層是司康，一種鬆軟的圓形小餅。你把它切成兩半，抹上果醬和濃稠的奶油。大家很愛爭論到底要先抹果醬還是先抹奶油！最上層是迷你蛋糕和甜點。有人從茶壺裡倒茶，大家可以聊上好久。就算你穿著牛仔褲，也會覺得自己很優雅。"
+    },
+    {
+     "en": "Taiwan has a strong tea culture, too, but it feels very different. Here, tea often comes in a plastic cup with a big straw and chewy tapioca pearls, and people drink it while walking down the street. I've also visited a tea house in the mountains, where the owner showed me how to make oolong tea in tiny cups. British tea time is about slowing down with friends, while bubble tea is quick and fun. I love both.",
+     "zh": "台灣也有很深厚的茶文化，但感覺很不一樣。在這裡，茶常常裝在塑膠杯裡，插著粗吸管、加了有嚼勁的珍珠，大家邊走在街上邊喝。我也去過山上的一間茶館，老闆示範怎麼用小小的杯子泡烏龍茶。英式下午茶的重點是和朋友一起放慢腳步，珍珠奶茶則是快速又好玩。這兩種我都愛。"
+    }
+   ],
+   "gloss": {
+    "across": "遍及（across the country 全國各地）",
+    "afternoon": "下午",
+    "argue": "爭論",
+    "became": "變成（過去式）",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "between": "在…之間",
+    "big": "大的",
+    "birthday": "生日",
+    "both": "兩個都",
+    "bottom": "最下面的",
+    "british": "英國的；英國人",
+    "bubble": "泡泡；bubble tea 珍珠奶茶",
+    "cakes": "蛋糕；小餅",
+    "came": "來（過去式）",
+    "charlotte": "Charlotte（人名）",
+    "chats": "聊天",
+    "chewy": "有嚼勁的",
+    "classmates": "同學",
+    "comes": "來",
+    "country": "國家",
+    "cream": "奶油",
+    "crusts": "吐司邊",
+    "cucumber": "小黃瓜",
+    "culture": "文化",
+    "cup": "獎盃；杯子",
+    "cups": "杯子",
+    "custom": "習俗；習慣",
+    "cut": "切",
+    "different": "不一樣的",
+    "dinner": "晚餐",
+    "down": "向下",
+    "drink": "喝；飲料",
+    "duchess": "公爵夫人",
+    "during": "在…期間",
+    "egg": "蛋",
+    "elegant": "優雅的",
+    "enjoy": "享受；喜歡",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "fancy": "精緻的；高級的",
+    "fashionable": "流行的；時髦的",
+    "feels": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "充滿；擠滿",
+    "first": "第一",
+    "four": "四",
+    "friends": "朋友們",
+    "full": "滿的",
+    "fun": "樂趣（have fun 玩得開心）",
+    "go": "去；圍棋（Go）",
+    "half": "一半",
+    "has": "有",
+    "have": "有",
+    "hello": "喂；哈囉",
+    "here": "這裡",
+    "holds": "放著；裝著",
+    "hours": "小時（複數）",
+    "house": "房子",
+    "hungry": "餓的",
+    "if": "如果（what if 萬一）",
+    "imagined": "想像",
+    "invited": "邀請",
+    "jam": "果醬",
+    "jeans": "牛仔褲",
+    "join": "參加",
+    "late": "晚的",
+    "levels": "層",
+    "london": "倫敦",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "love": "愛；超喜歡",
+    "lunch": "午餐",
+    "make": "做；製作",
+    "middle": "中間",
+    "milk": "牛奶",
+    "most": "大部分",
+    "mountains": "山（複數）",
+    "near": "近的",
+    "noble": "貴族的",
+    "o'clock": "點鐘",
+    "occasion": "場合；特別的日子",
+    "often": "常常",
+    "only": "只有",
+    "oolong": "烏龍（茶）",
+    "owner": "老闆；主人",
+    "pearls": "珍珠（tapioca pearls 粉圓）",
+    "people": "人們",
+    "plastic": "塑膠的",
+    "plate": "盤子",
+    "pot": "壺（茶壺）",
+    "pours": "倒",
+    "quick": "快速的",
+    "quite": "相當；很",
+    "round": "圓的",
+    "s": "（1840s 指 1840 年代）",
+    "said": "說（say 的過去式）",
+    "sandwiches": "三明治（複數）",
+    "scones": "司康（英式小圓餅）",
+    "served": "端上；供應",
+    "should": "應該",
+    "showed": "給…看",
+    "slowing": "放慢（slowing down 放慢腳步）",
+    "small": "小的",
+    "snacks": "零食",
+    "soft": "輕柔的",
+    "someone": "某人",
+    "something": "某個東西",
+    "soon": "很快",
+    "special": "特別的",
+    "spread": "塗；抹",
+    "stand": "架子（點心架）",
+    "started": "開始",
+    "stereotype": "刻板印象",
+    "stop": "停止；阻止",
+    "straw": "吸管",
+    "street": "街道",
+    "strong": "深厚的；強烈的",
+    "such": "像是（such as）",
+    "sweets": "甜點；糖果",
+    "taiwan": "台灣",
+    "tapioca": "樹薯粉（tapioca pearls 粉圓）",
+    "tea": "茶",
+    "thick": "厚的",
+    "though": "雖然（even though 即使）",
+    "three": "三",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "top": "上面；頂端",
+    "town": "城鎮",
+    "traditional": "傳統的",
+    "usually": "通常",
+    "visited": "拜訪；去過",
+    "walking": "走路",
+    "wearing": "穿著",
+    "whether": "是否",
+    "while": "而；當…的時候",
+    "woman": "女士"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Afternoon tea is a special British custom, and Taiwan has its own different tea culture.",
+      "British people drink tea at four o'clock every day.",
+      "Scones are healthier than bubble tea.",
+      "Tea houses in Taiwan's mountains are becoming popular."
+     ],
+     "answer": 0,
+     "explain": "文章介紹英式下午茶的由來和吃法，再和台灣的茶文化比較。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Charlotte, when do most British families have a full afternoon tea?",
+     "options": [
+      "Only on special occasions, such as a birthday",
+      "Every day at four o'clock",
+      "Every weekend after lunch",
+      "Only when they visit London"
+     ],
+     "answer": 0,
+     "explain": "第一段：most families enjoy only on a special occasion, such as a birthday。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is on the middle level of the stand?",
+     "options": [
+      "Scones",
+      "Small sandwiches",
+      "Tiny cakes and sweets",
+      "A pot of tea"
+     ],
+     "answer": 0,
+     "explain": "第三段：The middle has scones."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Charlotte mention what her classmates imagined about British people?",
+     "options": [
+      "To show that people can have the wrong idea about another culture",
+      "To explain why she drinks so much tea",
+      "To prove that her classmates know a lot about Britain",
+      "To show that tea time is the same in every country"
+     ],
+     "answer": 0,
+     "explain": "她接著說 That's a stereotype，用同學的想像來說明大家對別的文化可能有錯誤印象。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 2, \"fashionable\" most likely means ___.",
+     "options": [
+      "popular at a certain time",
+      "very expensive",
+      "hard to prepare",
+      "only for rich families"
+     ],
+     "answer": 0,
+     "explain": "很快就在全國 became fashionable，表示變得「流行」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "spread",
+      "spray",
+      "spend",
+      "speed"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 spread（塗、抹），把果醬和奶油抹在司康上。",
+     "speak": "spread"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"stereotype\" mean?",
+     "options": [
+      "刻板印象",
+      "場合",
+      "習俗",
+      "優雅"
+     ],
+     "answer": 0,
+     "explain": "stereotype = 刻板印象，例如以為英國人每天四點都喝下午茶。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Lights in the Cold",
+   "zhTitle": "寒冬裡的燈光",
+   "topic": "文化",
+   "words": [
+    {
+     "en": "stall",
+     "pos": "n.",
+     "ipa": "/stɔːl/",
+     "zh": "攤位",
+     "exEn": "My aunt runs a fruit stall at the night market.",
+     "exZh": "我阿姨在夜市擺水果攤。"
+    },
+    {
+     "en": "handmade",
+     "pos": "adj.",
+     "ipa": "/ˌhændˈmeɪd/",
+     "zh": "手工的",
+     "exEn": "She gave me a handmade card for my birthday.",
+     "exZh": "她送我一張親手做的生日卡。"
+    },
+    {
+     "en": "ornament",
+     "pos": "n.",
+     "ipa": "/ˈɔːrnəmənt/",
+     "zh": "裝飾品",
+     "exEn": "We hung paper ornaments in the classroom.",
+     "exZh": "我們在教室裡掛上紙做的裝飾品。"
+    },
+    {
+     "en": "roast",
+     "pos": "v.",
+     "ipa": "/roʊst/",
+     "zh": "烤；烘",
+     "exEn": "We roasted sweet potatoes over the fire.",
+     "exZh": "我們在火上烤地瓜。"
+    },
+    {
+     "en": "atmosphere",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪr/",
+     "zh": "氣氛",
+     "exEn": "The café has a quiet, friendly atmosphere.",
+     "exZh": "這間咖啡店的氣氛安靜又友善。"
+    },
+    {
+     "en": "cozy",
+     "pos": "adj.",
+     "ipa": "/ˈkoʊzi/",
+     "zh": "溫暖舒適的",
+     "exEn": "My room feels cozy when it rains outside.",
+     "exZh": "外面下雨的時候，我的房間感覺好溫暖舒服。"
+    },
+    {
+     "en": "appear",
+     "pos": "v.",
+     "ipa": "/əˈpɪr/",
+     "zh": "出現",
+     "exEn": "A rainbow appeared after the rain.",
+     "exZh": "雨後出現了一道彩虹。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Walking past the busy food stalls, I always think of my favorite place back home: the Christmas market.",
+     "zh": "走過熱鬧的小吃攤時，我總會想起家鄉我最喜歡的地方：聖誕市集。",
+     "breakdown": [
+      [
+       "Walking past…",
+       "經過…的時候（分詞構句）"
+      ],
+      [
+       "think of",
+       "想到"
+      ],
+      [
+       "back home",
+       "在家鄉"
+      ]
+     ]
+    },
+    {
+     "en": "Christmas markets, on the other hand, only appear for a few weeks, which makes them feel special.",
+     "zh": "另一方面，聖誕市集只出現短短幾週，所以感覺特別珍貴。",
+     "breakdown": [
+      [
+       "on the other hand",
+       "另一方面（轉折）"
+      ],
+      [
+       "only appear for a few weeks",
+       "只出現短短幾週"
+      ],
+      [
+       ", which makes them feel special",
+       "（which 指前面整件事）讓它們感覺很特別"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hi, I'm Lena from Germany. Ever since I arrived in Taiwan, my host sister has taken me to night markets almost every weekend. Walking past the busy food stalls, I always think of my favorite place back home: the Christmas market. In Germany, almost every city and many small towns have one, and most of them open about four weeks before Christmas.",
+     "zh": "嗨，我是來自德國的 Lena。自從我來到台灣，我寄宿家庭的姊妹幾乎每個週末都帶我去逛夜市。走過熱鬧的小吃攤時，我總會想起家鄉我最喜歡的地方：聖誕市集。在德國，幾乎每個城市和許多小鎮都有聖誕市集，大部分在聖誕節前大約四週開張。"
+    },
+    {
+     "en": "A Christmas market usually fills the main square of a town. Rows of small wooden stalls are decorated with lights and green branches, and each one sells something different. Some sell handmade toys, candles, and glass ornaments for Christmas trees. Others sell food, such as sausages, gingerbread cookies, and roasted almonds coated in sugar, which you can smell from far away. Since it's freezing in December, people hold cups of hot drinks to keep their hands warm. Kids often drink a hot fruit punch made especially for them.",
+     "zh": "聖誕市集通常佔滿小鎮的中央廣場。一排排木頭小攤位用燈飾和綠色枝葉裝飾，每一攤賣的東西都不一樣。有些賣手工玩具、蠟燭，還有掛在聖誕樹上的玻璃裝飾品；有些賣食物，像是香腸、薑餅，還有裹著糖的烤杏仁，大老遠就聞得到香味。因為十二月冷得要命，大家會捧著一杯杯熱飲來暖手。小孩常喝一種專門為他們調的熱水果飲。"
+    },
+    {
+     "en": "What I love most is the atmosphere. Music plays, the lights glow against the dark sky, and sometimes snow falls on the rooftops. Even though it's cold, it feels cozy to walk around with family and friends. At home, many families also count down the days with an Advent calendar, which has a little door to open each day until Christmas Eve.",
+     "zh": "我最喜歡的是那裡的氣氛。音樂響起，燈光在黑暗的夜空下閃耀，有時候雪還會落在屋頂上。雖然很冷，和家人朋友一起逛卻覺得很溫暖舒服。在家裡，很多家庭也會用「降臨曆」來倒數日子，上面有一個個小門，每天打開一扇，一直到平安夜。"
+    },
+    {
+     "en": "Taiwanese night markets and German Christmas markets have a lot in common. Both are crowded, noisy in a happy way, and full of delicious smells. However, night markets are open all year, and they usually stay busy until late at night. Christmas markets, on the other hand, only appear for a few weeks, which makes them feel special. My host sister and I have made a plan: someday she'll visit me in December, and I'll be her guide for a change.",
+     "zh": "台灣的夜市和德國的聖誕市集有很多共同點。兩者都人擠人、熱鬧得很開心，而且到處都是美味的香氣。不過，夜市一整年都有，通常熱鬧到深夜。另一方面，聖誕市集只出現短短幾週，所以感覺特別珍貴。我和寄宿家庭的姊妹已經約好了：有一天她要在十二月來找我，換我當她的導遊。"
+    }
+   ],
+   "gloss": {
+    "advent": "將臨期（聖誕節前約四週）",
+    "against": "襯著；在…的映襯下",
+    "all": "全部",
+    "almonds": "杏仁",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "appear": "出現",
+    "around": "在…周圍；到處",
+    "arrived": "抵達",
+    "atmosphere": "氣氛",
+    "away": "離開；遠離",
+    "back": "回到（back home 在家鄉）",
+    "before": "在…之前",
+    "both": "兩個都",
+    "branches": "樹枝",
+    "busy": "忙碌的",
+    "calendar": "日曆（Advent calendar 降臨曆）",
+    "candles": "蠟燭（複數）",
+    "change": "改變（for a change 換換花樣）",
+    "christmas": "聖誕節",
+    "city": "城市",
+    "coated": "裹著；覆蓋著",
+    "cold": "冰冷的",
+    "common": "常見的",
+    "cookies": "餅乾",
+    "count": "數（count down 倒數）",
+    "cozy": "溫暖舒適的",
+    "crowded": "擁擠的",
+    "cups": "杯子",
+    "dark": "暗的；深色的",
+    "day": "天",
+    "days": "天（複數）",
+    "december": "十二月",
+    "decorated": "裝飾",
+    "delicious": "美味的",
+    "different": "不一樣的",
+    "door": "門",
+    "down": "向下",
+    "drink": "喝；飲料",
+    "drinks": "飲料",
+    "each": "每一個",
+    "especially": "特別地；專門",
+    "eve": "前夕（New Year's Eve 除夕；Christmas Eve 平安夜）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "falls": "落下；跌倒",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "far": "遠的",
+    "favorite": "最喜歡的",
+    "feel": "覺得",
+    "feels": "覺得",
+    "few": "一些；少數",
+    "fills": "填滿；佔滿",
+    "food": "食物",
+    "four": "四",
+    "freezing": "冷得要命的；極冷的",
+    "friends": "朋友們",
+    "fruit": "水果",
+    "full": "滿的",
+    "german": "德國的",
+    "germany": "德國",
+    "gingerbread": "薑餅",
+    "glass": "玻璃",
+    "glow": "發光；發亮",
+    "green": "綠色的",
+    "guide": "導遊；嚮導",
+    "hand": "手（on the other hand 另一方面）",
+    "handmade": "手工的",
+    "hands": "手（複數）",
+    "happy": "開心的",
+    "has": "有",
+    "have": "有",
+    "hi": "嗨",
+    "hold": "拿；握",
+    "home": "家",
+    "host": "主人（host family 寄宿家庭）",
+    "hot": "熱的",
+    "however": "然而；不過",
+    "keep": "保持",
+    "kids": "小孩（複數）",
+    "late": "晚的",
+    "lena": "Lena（人名）",
+    "lights": "燈光",
+    "little": "一點；小的",
+    "lot": "很多（a lot of）",
+    "love": "愛；超喜歡",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "makes": "做",
+    "many": "很多",
+    "market": "市場",
+    "markets": "市集（複數）",
+    "most": "大部分",
+    "music": "音樂",
+    "night": "晚上",
+    "noisy": "吵鬧的；熱鬧的",
+    "often": "常常",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "ornaments": "裝飾品",
+    "other": "其他的",
+    "others": "其他人",
+    "past": "經過",
+    "people": "人們",
+    "place": "名次；地方",
+    "plan": "計畫",
+    "plays": "播放",
+    "punch": "（水果）調飲",
+    "roasted": "烤（過去式）",
+    "rooftops": "屋頂",
+    "rows": "排；列",
+    "sausages": "香腸",
+    "sell": "賣",
+    "sells": "賣",
+    "she'll": "她將會（she will）",
+    "since": "因為；既然",
+    "sister": "姊妹",
+    "sky": "天空",
+    "small": "小的",
+    "smell": "聞；味道",
+    "smells": "聞；聞起來",
+    "snow": "雪",
+    "some": "一些",
+    "someday": "有一天",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "special": "特別的",
+    "square": "廣場",
+    "stalls": "攤位",
+    "stay": "保持；待",
+    "such": "像是（such as）",
+    "sugar": "糖",
+    "taiwan": "台灣",
+    "taiwanese": "台灣的；台灣人",
+    "taken": "帶（take 的過去分詞）",
+    "think": "想；思考",
+    "though": "雖然（even though 即使）",
+    "town": "城鎮",
+    "towns": "城鎮（複數）",
+    "toys": "玩具（複數）",
+    "trees": "樹",
+    "until": "直到",
+    "usually": "通常",
+    "visit": "探望",
+    "walk": "走路",
+    "walking": "走路",
+    "warm": "溫暖的",
+    "way": "方式（by the way 對了）",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "wooden": "木頭的",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "German Christmas markets and how they compare with Taiwanese night markets",
+      "How to make gingerbread cookies",
+      "Why it snows in Germany every December",
+      "The history of Advent calendars"
+     ],
+     "answer": 0,
+     "explain": "文章介紹德國聖誕市集，並和台灣夜市比較。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When do most German Christmas markets open?",
+     "options": [
+      "About four weeks before Christmas",
+      "On Christmas Eve",
+      "All year round",
+      "In early October"
+     ],
+     "answer": 0,
+     "explain": "第一段：most of them open about four weeks before Christmas。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which of these is NOT mentioned as something sold at the market?",
+     "options": [
+      "Bubble tea",
+      "Handmade toys",
+      "Roasted almonds",
+      "Glass ornaments"
+     ],
+     "answer": 0,
+     "explain": "第二段提到手工玩具、烤杏仁、玻璃裝飾品，沒有提到珍珠奶茶。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Lena mean by \"I'll be her guide for a change\"?",
+     "options": [
+      "Lena will show the host sister around, instead of the other way around.",
+      "Lena wants to change jobs in the future.",
+      "Lena will become a tour guide at a night market.",
+      "Lena doesn't want the host sister to visit."
+     ],
+     "answer": 0,
+     "explain": "現在是寄宿家庭的姊妹帶 Lena 逛夜市，以後換 Lena 在德國帶她逛，角色對調。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"cozy\" most likely means ___.",
+     "options": [
+      "warm and comfortable",
+      "cold and dark",
+      "busy and noisy",
+      "boring and quiet"
+     ],
+     "answer": 0,
+     "explain": "雖然很冷（Even though it's cold），和家人朋友一起逛卻覺得 cozy，可知是溫暖舒適。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Each wooden ___ sells something different, from toys to sausages.",
+     "options": [
+      "stall",
+      "ornament",
+      "atmosphere",
+      "calendar"
+     ],
+     "answer": 0,
+     "explain": "賣東西的木頭小屋是「攤位」（stall）。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"atmosphere\" mean?",
+     "options": [
+      "氣氛",
+      "裝飾品",
+      "攤位",
+      "蠟燭"
+     ],
+     "answer": 0,
+     "explain": "atmosphere = 氣氛；Lena 最喜歡聖誕市集的氣氛。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "A Festival of Lights",
+   "zhTitle": "光明的節日",
+   "topic": "節日",
+   "words": [
+    {
+     "en": "victory",
+     "pos": "n.",
+     "ipa": "/ˈvɪktəri/",
+     "zh": "勝利",
+     "exEn": "The team celebrated its victory with a big dinner.",
+     "exZh": "球隊用一頓大餐慶祝勝利。"
+    },
+    {
+     "en": "darkness",
+     "pos": "n.",
+     "ipa": "/ˈdɑːrknəs/",
+     "zh": "黑暗",
+     "exEn": "The lights went out, and the room was in total darkness.",
+     "exZh": "燈熄了，房間一片漆黑。"
+    },
+    {
+     "en": "lamp",
+     "pos": "n.",
+     "ipa": "/læmp/",
+     "zh": "燈；油燈",
+     "exEn": "I read in bed with a small lamp.",
+     "exZh": "我在床上開著一盞小燈看書。"
+    },
+    {
+     "en": "prosperity",
+     "pos": "n.",
+     "ipa": "/prɑːˈsperəti/",
+     "zh": "繁榮；興旺",
+     "exEn": "The new bridge brought prosperity to the small town.",
+     "exZh": "新橋為這個小鎮帶來繁榮。"
+    },
+    {
+     "en": "pattern",
+     "pos": "n.",
+     "ipa": "/ˈpætɚn/",
+     "zh": "圖案",
+     "exEn": "Her dress has a pattern of tiny flowers.",
+     "exZh": "她的洋裝上有小碎花的圖案。"
+    },
+    {
+     "en": "powder",
+     "pos": "n.",
+     "ipa": "/ˈpaʊdɚ/",
+     "zh": "粉末",
+     "exEn": "Add a spoon of cocoa powder to the milk.",
+     "exZh": "在牛奶裡加一匙可可粉。"
+    },
+    {
+     "en": "exchange",
+     "pos": "v.",
+     "ipa": "/ɪksˈtʃeɪndʒ/",
+     "zh": "交換；互贈",
+     "exEn": "We exchanged gifts at the class party.",
+     "exZh": "我們在班級派對上交換禮物。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Diwali is celebrated by people of several religions, and for many families it represents the victory of light over darkness and good over evil.",
+     "zh": "好幾種宗教的人都會慶祝排燈節，對許多家庭來說，它代表光明戰勝黑暗、善良戰勝邪惡。",
+     "breakdown": [
+      [
+       "is celebrated by…",
+       "被…慶祝（被動語態）"
+      ],
+      [
+       "represents",
+       "代表"
+      ],
+      [
+       "the victory of A over B",
+       "A 戰勝 B"
+      ]
+     ]
+    },
+    {
+     "en": "These are colorful patterns that we create on the floor near the front door, using colored powder, rice, or flower petals.",
+     "zh": "這是我們在大門附近的地上創作的彩色圖案，用的是彩色粉末、米或花瓣。",
+     "breakdown": [
+      [
+       "colorful patterns that we create",
+       "我們創作的彩色圖案（that 引導關係子句）"
+      ],
+      [
+       "using…",
+       "使用…（分詞構句）"
+      ],
+      [
+       "flower petals",
+       "花瓣"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Namaste! I'm Arjun from India. If you asked me to name the most exciting time of the year, I would say Diwali, the festival of lights. It usually comes in October or November, and the main celebrations last about five days. Diwali is celebrated by people of several religions, and for many families it represents the victory of light over darkness and good over evil.",
+     "zh": "Namaste（你好）！我是來自印度的 Arjun。如果你要我說出一年中最令人興奮的時候，我會說是排燈節，也就是「光明節」。它通常在十月或十一月，主要的慶祝活動大約持續五天。好幾種宗教的人都會慶祝排燈節，對許多家庭來說，它代表光明戰勝黑暗、善良戰勝邪惡。"
+    },
+    {
+     "en": "Preparations start early. Families clean their homes from top to bottom, and many people buy new clothes. On the main night, we light rows of small clay lamps called diyas and place them on windowsills, doorsteps, and balconies. Many families also pray for prosperity in the coming year. When the whole street is glowing, it looks as if the stars have come down to the ground.",
+     "zh": "準備工作很早就開始了。每個家庭會把家裡從上到下打掃乾淨，很多人也會買新衣服。在最重要的那一晚，我們點亮一排排叫做 diya 的小陶土油燈，把它們放在窗台、門口台階和陽台上。很多家庭也會祈求來年興旺。整條街都亮起來的時候，看起來就像星星降落到地面上一樣。"
+    },
+    {
+     "en": "My younger sister and I are in charge of the rangoli. These are colorful patterns that we create on the floor near the front door, using colored powder, rice, or flower petals. Ours usually take more than two hours, and our dog has ruined one more than once! Diwali is also a time for sweets. Neighbors and friends exchange boxes of them, so by the end of the week, our kitchen is full of treats.",
+     "zh": "我和妹妹負責做 rangoli。這是我們在大門附近的地上創作的彩色圖案，用的是彩色粉末、米或花瓣。我們的作品通常要花兩個多小時，而且我們家的狗已經不只一次把它弄壞了！排燈節也是吃甜點的時節。鄰居和朋友會互送一盒盒甜點，所以到了那個星期結束時，我們家廚房堆滿了點心。"
+    },
+    {
+     "en": "When I described Diwali to my classmates in Taiwan, they immediately compared it to Lunar New Year. They're right in many ways. Both holidays involve cleaning the house, wearing new clothes, visiting relatives, and setting off fireworks. The glowing lanterns of the Lantern Festival also remind me of our lamps. Still, Diwali has its own special feeling. In my opinion, the best part is the quiet moment when the lamps are lit and the whole family stands together in the warm light.",
+     "zh": "我跟台灣的同學介紹排燈節時，他們馬上拿它來跟農曆新年比較。他們說得很有道理。兩個節日都會打掃家裡、穿新衣、拜訪親戚和放煙火。元宵節閃閃發亮的燈籠，也讓我想起我們的油燈。不過，排燈節還是有它獨特的感覺。我覺得最棒的時刻，是油燈點亮後那片寧靜，全家人一起站在溫暖的燈光裡。"
+    }
+   ],
+   "gloss": {
+    "arjun": "Arjun（人名）",
+    "asked": "問；請求",
+    "balconies": "陽台（複數）",
+    "best": "最好的",
+    "both": "兩個都",
+    "bottom": "底部",
+    "boxes": "箱子",
+    "buy": "買",
+    "called": "叫做；名為",
+    "celebrated": "慶祝；舉辦",
+    "celebrations": "慶祝活動",
+    "charge": "負責（in charge of 負責…）",
+    "classmates": "同學",
+    "clay": "黏土；陶土",
+    "clean": "打掃",
+    "cleaning": "打掃",
+    "clothes": "衣服",
+    "colored": "有顏色的",
+    "colorful": "色彩繽紛的",
+    "come": "來",
+    "comes": "來",
+    "coming": "來；快到了",
+    "compared": "比較",
+    "create": "創造；創作",
+    "darkness": "黑暗",
+    "days": "天（複數）",
+    "described": "描述",
+    "diwali": "排燈節（印度的光明節）",
+    "diyas": "diya 小油燈（複數）",
+    "dog": "狗",
+    "door": "門",
+    "doorsteps": "門口台階",
+    "down": "向下",
+    "early": "初；早的",
+    "end": "結尾",
+    "evil": "邪惡",
+    "exchange": "交換",
+    "exciting": "令人興奮的",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "feeling": "感覺",
+    "festival": "節日；慶典",
+    "fireworks": "煙火",
+    "five": "五",
+    "floor": "地板",
+    "flower": "花",
+    "friends": "朋友們",
+    "front": "前面",
+    "full": "滿的",
+    "glowing": "發著光的",
+    "good": "好的",
+    "ground": "地面",
+    "has": "有",
+    "have": "有",
+    "holidays": "節日；假日",
+    "homes": "家（複數）",
+    "hours": "小時（複數）",
+    "house": "房子",
+    "if": "如果（as if 好像）",
+    "immediately": "馬上；立刻",
+    "india": "印度",
+    "involve": "包含；涉及",
+    "kitchen": "廚房",
+    "lamps": "燈（複數）",
+    "lantern": "燈籠（Lantern Festival 元宵節）",
+    "lanterns": "燈籠（複數）",
+    "last": "最後的",
+    "light": "光；點亮",
+    "lights": "燈光",
+    "lit": "點亮（light 的過去分詞）",
+    "looks": "看；看起來",
+    "lunar": "農曆的；月亮的",
+    "main": "主要的",
+    "many": "很多",
+    "moment": "時刻",
+    "more": "更多",
+    "most": "大部分",
+    "namaste": "（印地語）你好",
+    "name": "名字",
+    "near": "近的",
+    "neighbors": "鄰居（複數）",
+    "new": "新的",
+    "night": "晚上",
+    "november": "十一月",
+    "october": "十月",
+    "once": "一次",
+    "one": "一；一個",
+    "opinion": "意見（in my opinion 我認為）",
+    "ours": "我們的",
+    "own": "自己的",
+    "part": "部分；一段",
+    "patterns": "圖案（複數）",
+    "people": "人們",
+    "petals": "花瓣",
+    "place": "放置",
+    "powder": "粉末",
+    "pray": "祈禱；祈求",
+    "preparations": "準備工作",
+    "prosperity": "繁榮；興旺",
+    "quiet": "安靜的",
+    "rangoli": "rangoli（印度的彩色地面圖案）",
+    "relatives": "親戚",
+    "religions": "宗教（複數）",
+    "remind": "使想起",
+    "represents": "代表",
+    "rice": "米飯",
+    "right": "右邊；對的",
+    "rows": "排；列",
+    "ruined": "弄壞；毀了",
+    "say": "說",
+    "setting": "放（setting off fireworks 放煙火）",
+    "several": "幾個",
+    "sister": "姊妹",
+    "small": "小的",
+    "special": "特別的",
+    "stands": "看台；站",
+    "stars": "星星；星等",
+    "start": "開始",
+    "still": "還是；仍然",
+    "street": "街道",
+    "sweets": "甜點；糖果",
+    "taiwan": "台灣",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "time": "時間；次",
+    "together": "一起",
+    "top": "上面；頂端",
+    "treats": "點心；好吃的東西",
+    "two": "二",
+    "using": "使用",
+    "usually": "通常",
+    "victory": "勝利",
+    "visiting": "拜訪",
+    "warm": "溫暖的",
+    "ways": "方法（複數）",
+    "wearing": "穿著",
+    "week": "星期",
+    "whole": "整個",
+    "windowsills": "窗台",
+    "year": "年",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "Diwali, the Indian festival of lights, and how it compares with Taiwanese holidays",
+      "How to make clay lamps at home",
+      "Why Indian families clean their homes every week",
+      "The history of fireworks in Asia"
+     ],
+     "answer": 0,
+     "explain": "文章介紹印度的排燈節，並和台灣的農曆新年、元宵節比較。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is rangoli?",
+     "options": [
+      "Colorful patterns made on the floor",
+      "Small clay lamps",
+      "Boxes of sweets",
+      "New clothes for the festival"
+     ],
+     "answer": 0,
+     "explain": "第三段：These are colorful patterns that we create on the floor。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the passage, which activity do Diwali and Lunar New Year share?",
+     "options": [
+      "Wearing new clothes",
+      "Making rangoli",
+      "Lighting diyas on balconies",
+      "Making patterns with flower petals"
+     ],
+     "answer": 0,
+     "explain": "第四段：Both holidays involve cleaning the house, wearing new clothes, visiting relatives, and setting off fireworks."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Arjun say the street looks as if the stars have come down to the ground?",
+     "options": [
+      "Because so many small lamps are glowing everywhere",
+      "Because it is a very clear night",
+      "Because fireworks fall from the sky",
+      "Because the street is covered in white powder"
+     ],
+     "answer": 0,
+     "explain": "家家戶戶點了一排排小油燈，整條街閃閃發亮，就像星星落到地上。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"in charge of\" most likely means ___.",
+     "options": [
+      "responsible for",
+      "afraid of",
+      "tired of",
+      "paid for"
+     ],
+     "answer": 0,
+     "explain": "Arjun 和妹妹「負責」做 rangoli，花兩個多小時完成。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Neighbors and friends ___ boxes of sweets, so the kitchen is full of treats.",
+     "options": [
+      "exchange",
+      "ruin",
+      "represent",
+      "pray"
+     ],
+     "answer": 0,
+     "explain": "鄰居和朋友「互送」（exchange）一盒盒甜點。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "powder",
+      "power",
+      "ponder",
+      "plunder"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 powder（粉末），rangoli 用彩色粉末做成。",
+     "speak": "powder"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Marigolds and Memories",
+   "zhTitle": "萬壽菊與回憶",
+   "topic": "節日",
+   "words": [
+    {
+     "en": "confuse",
+     "pos": "v.",
+     "ipa": "/kənˈfjuːz/",
+     "zh": "混淆；搞混",
+     "exEn": "People often confuse the twins because they look so alike.",
+     "exZh": "這對雙胞胎長得太像，大家常常搞混。"
+    },
+    {
+     "en": "cheerful",
+     "pos": "adj.",
+     "ipa": "/ˈtʃɪrfəl/",
+     "zh": "開心的；愉快的",
+     "exEn": "Our new classroom is bright and cheerful.",
+     "exZh": "我們的新教室明亮又讓人心情愉快。"
+    },
+    {
+     "en": "altar",
+     "pos": "n.",
+     "ipa": "/ˈɔːltɚ/",
+     "zh": "祭壇；供桌",
+     "exEn": "There is a small altar with flowers in the temple.",
+     "exZh": "廟裡有一個擺著花的小供桌。"
+    },
+    {
+     "en": "marigold",
+     "pos": "n.",
+     "ipa": "/ˈmærɪɡoʊld/",
+     "zh": "萬壽菊",
+     "exEn": "Grandpa planted orange marigolds in the garden.",
+     "exZh": "爺爺在花園裡種了橘色的萬壽菊。"
+    },
+    {
+     "en": "scent",
+     "pos": "n.",
+     "ipa": "/sent/",
+     "zh": "香味；氣味",
+     "exEn": "I love the scent of fresh bread in the morning.",
+     "exZh": "我喜歡早上剛出爐麵包的香味。"
+    },
+    {
+     "en": "spirit",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/",
+     "zh": "靈魂；精神",
+     "exEn": "The festival is a time to remember the spirits of family members.",
+     "exZh": "這個節日是懷念家人在天之靈的時候。"
+    },
+    {
+     "en": "cemetery",
+     "pos": "n.",
+     "ipa": "/ˈseməteri/",
+     "zh": "墓園",
+     "exEn": "My family visits the cemetery every spring.",
+     "exZh": "我們家每年春天都會去墓園。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Halloween is about costumes and candy, while the Day of the Dead, which we celebrate on November 1 and 2, is a time when families remember loved ones who have passed away.",
+     "zh": "萬聖節的重點是變裝和糖果，而我們在十一月一日和二日慶祝的亡靈節，是家人懷念已經過世的親人的日子。",
+     "breakdown": [
+      [
+       "while…",
+       "而…（表示對比）"
+      ],
+      [
+       "which we celebrate on…",
+       "（which 補充說明）我們在…慶祝"
+      ],
+      [
+       "loved ones who have passed away",
+       "已經過世的親人（who 引導關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "Still, in both countries, people believe that remembering someone keeps them close to us.",
+     "zh": "不過，在兩個國家，大家都相信：只要記得一個人，他們就會一直在我們身邊。",
+     "breakdown": [
+      [
+       "Still,",
+       "不過；儘管如此"
+      ],
+      [
+       "remembering someone",
+       "記得一個人（動名詞當主詞）"
+      ],
+      [
+       "keeps them close to us",
+       "讓他們一直在我們身邊"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hola! I'm Valeria from Mexico City. People sometimes confuse the Day of the Dead with Halloween, since they happen at about the same time of year. But they're actually very different. Halloween is about costumes and candy, while the Day of the Dead, which we celebrate on November 1 and 2, is a time when families remember loved ones who have passed away. It may sound sad, but for us it's a warm and even cheerful holiday.",
+     "zh": "Hola（你好）！我是來自墨西哥城的 Valeria。大家有時候會把亡靈節和萬聖節搞混，因為兩個節日差不多在同一個時候。但它們其實很不一樣。萬聖節的重點是變裝和糖果，而我們在十一月一日和二日慶祝的亡靈節，是家人懷念已經過世的親人的日子。聽起來可能有點傷感，但對我們來說，這是一個溫暖、甚至很歡樂的節日。"
+    },
+    {
+     "en": "In the days before, many families build an altar at home called an ofrenda. We cover it with photos of our relatives, candles, and their favorite foods. Our altar always has a cup of strong coffee for my grandfather, because he drank one every morning. We also add pan de muerto, a sweet bread, and colorful sugar skulls. The skulls aren't meant to be scary. They often have big smiles and bright decorations, and some even have names written on them.",
+     "zh": "節日前幾天，很多家庭會在家裡布置一個叫做 ofrenda 的祭壇。我們在上面擺滿親人的照片、蠟燭和他們最愛的食物。我們家的祭壇上總有一杯濃咖啡，是給我祖父的，因為他以前每天早上都會喝一杯。我們也會擺上亡靈麵包（一種甜麵包），還有色彩繽紛的糖骷髏。這些骷髏不是用來嚇人的，它們常常帶著大大的笑臉和鮮豔的裝飾，有些上面還寫著名字。"
+    },
+    {
+     "en": "The most important flowers are bright orange marigolds. Many people believe that their strong color and scent help the spirits of loved ones find their way home for a visit. Some families also go to the cemetery, where they clean the graves and decorate them with flowers. They might stay for hours, sharing food, playing music, and telling funny stories about the people they miss.",
+     "zh": "最重要的花是亮橘色的萬壽菊。很多人相信，萬壽菊鮮豔的顏色和香味，能幫助親人的靈魂找到回家的路，回來看看大家。有些家庭也會到墓園去，把墳墓打掃乾淨，再用花朵裝飾。他們可能會待上好幾個小時，一起分享食物、演奏音樂，說說關於思念的人的趣事。"
+    },
+    {
+     "en": "In Taiwan, I learned about Tomb Sweeping Day, when families visit their ancestors' graves, clean them, and offer food. My host mother also sets out dishes for the ancestors at home on Lunar New Year's Eve. I was amazed by how similar these customs are to ours. Our celebration is full of bright colors and music, while Tomb Sweeping Day feels calmer. Still, in both countries, people believe that remembering someone keeps them close to us.",
+     "zh": "在台灣，我認識了清明節：家人會到祖先的墳前掃墓、供上食物。我的寄宿家庭媽媽在除夕也會在家裡擺菜祭拜祖先。我很驚訝這些習俗跟我們的竟然這麼像。我們的節日充滿鮮豔的色彩和音樂，清明節則比較平靜。不過，在兩個國家，大家都相信：只要記得一個人，他們就會一直在我們身邊。"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "add": "加入",
+    "altar": "祭壇",
+    "always": "總是；永遠",
+    "amazed": "感到驚訝的",
+    "ancestors": "祖先",
+    "ancestors'": "祖先的",
+    "away": "離開；遠離",
+    "because": "因為",
+    "before": "在…之前",
+    "believe": "相信",
+    "big": "大的",
+    "both": "兩個都",
+    "bread": "麵包",
+    "bright": "明亮的",
+    "build": "布置；搭建",
+    "called": "叫做；名為",
+    "calmer": "比較平靜的",
+    "candles": "蠟燭（複數）",
+    "candy": "糖果",
+    "celebrate": "慶祝",
+    "celebration": "慶祝；慶祝活動",
+    "cemetery": "墓園",
+    "cheerful": "開心的；愉快的",
+    "city": "城市",
+    "clean": "打掃",
+    "close": "近的；接近的",
+    "coffee": "咖啡（coffee table 茶几）",
+    "color": "顏色",
+    "colorful": "色彩繽紛的",
+    "colors": "顏色",
+    "confuse": "混淆；使困惑",
+    "costumes": "變裝服裝",
+    "countries": "國家",
+    "cover": "覆蓋；擺滿",
+    "cup": "獎盃；杯子",
+    "customs": "習俗（複數）",
+    "day": "天",
+    "days": "天（複數）",
+    "de": "（西班牙語）的（pan de muerto 亡靈麵包）",
+    "dead": "死去的（the Day of the Dead 亡靈節）",
+    "decorate": "裝飾",
+    "decorations": "裝飾",
+    "different": "不一樣的",
+    "dishes": "菜餚",
+    "drank": "喝（drink 的過去式）",
+    "eve": "前夕（New Year's Eve 除夕；Christmas Eve 平安夜）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "families": "家庭",
+    "favorite": "最喜歡的",
+    "feels": "覺得",
+    "find": "找到",
+    "flowers": "花（複數）",
+    "food": "食物",
+    "foods": "食物（複數）",
+    "full": "滿的",
+    "funny": "好笑的",
+    "go": "去；圍棋（Go）",
+    "grandfather": "爺爺；外公",
+    "graves": "墳墓",
+    "halloween": "萬聖節",
+    "happen": "發生",
+    "has": "有",
+    "have": "有",
+    "help": "幫忙",
+    "hola": "（西班牙語）嗨",
+    "holiday": "節日；假日",
+    "home": "家",
+    "host": "主人（host family 寄宿家庭）",
+    "hours": "小時（複數）",
+    "important": "重要的",
+    "keeps": "使保持",
+    "learned": "學會了",
+    "loved": "被愛的（loved ones 親愛的家人）",
+    "lunar": "農曆的；月亮的",
+    "many": "很多",
+    "marigolds": "萬壽菊（複數）",
+    "meant": "打算；用意是（be meant to 目的是）",
+    "mexico": "墨西哥",
+    "miss": "想念",
+    "morning": "早上",
+    "most": "大部分",
+    "mother": "母親",
+    "muerto": "muerto（pan de muerto 亡靈麵包）",
+    "music": "音樂",
+    "names": "名字（複數）",
+    "new": "新的",
+    "november": "十一月",
+    "offer": "供奉；提供",
+    "ofrenda": "ofrenda（亡靈節的家中祭壇）",
+    "often": "常常",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "orange": "橘色的",
+    "ours": "我們的",
+    "pan": "麵包（pan de muerto 亡靈麵包，西班牙語）",
+    "passed": "過去（passed away 過世）",
+    "people": "人們",
+    "photos": "照片",
+    "playing": "演奏",
+    "relatives": "親戚",
+    "remember": "記得",
+    "remembering": "記得；回想",
+    "sad": "難過的",
+    "same": "一樣的",
+    "scary": "可怕的",
+    "scent": "香味；氣味",
+    "sets": "擺放（sets out 擺出）",
+    "sharing": "分享",
+    "similar": "類似的",
+    "since": "因為；既然",
+    "skulls": "骷髏頭",
+    "smiles": "微笑",
+    "some": "一些",
+    "someone": "某人",
+    "sometimes": "有時候",
+    "sound": "聽起來",
+    "spirits": "靈魂",
+    "stay": "住；待",
+    "still": "還是；仍然",
+    "stories": "故事",
+    "strong": "濃的；強烈的",
+    "sugar": "糖",
+    "sweeping": "打掃（Tomb Sweeping Day 清明節）",
+    "sweet": "甜的（sweet potatoes 地瓜）",
+    "taiwan": "台灣",
+    "telling": "說",
+    "time": "時間；次",
+    "tomb": "墳墓（Tomb Sweeping Day 清明節）",
+    "valeria": "Valeria（人名）",
+    "visit": "探望",
+    "warm": "溫暖的",
+    "way": "方式（by the way 對了）",
+    "while": "而；當…的時候",
+    "written": "寫（過去分詞）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "A Mexican holiday for remembering loved ones, and similar customs in Taiwan",
+      "Why Halloween is popular in Mexico",
+      "How to grow orange marigolds",
+      "A scary story about spirits in a cemetery"
+     ],
+     "answer": 0,
+     "explain": "文章介紹墨西哥懷念親人的亡靈節，並和台灣的清明節、除夕祭祖比較。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When is the Day of the Dead celebrated?",
+     "options": [
+      "On November 1 and 2",
+      "On October 31",
+      "On Lunar New Year's Eve",
+      "On Tomb Sweeping Day"
+     ],
+     "answer": 0,
+     "explain": "第一段：which we celebrate on November 1 and 2。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why is there a cup of strong coffee on Valeria's family altar?",
+     "options": [
+      "Valeria's grandfather drank one every morning.",
+      "Coffee keeps the family awake all night.",
+      "Valeria's parents need it to stay up late.",
+      "Coffee helps the marigolds grow."
+     ],
+     "answer": 0,
+     "explain": "第二段：because he drank one every morning（祖父生前每天早上都喝一杯）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What do the smiling sugar skulls show about the holiday?",
+     "options": [
+      "It is warm and cheerful, not scary.",
+      "It is mainly for scaring children.",
+      "It is a serious and silent day.",
+      "It is the same as Halloween."
+     ],
+     "answer": 0,
+     "explain": "糖骷髏不是要嚇人，還帶著笑臉，呼應第一段說這是溫暖、歡樂的節日。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"passed away\" most likely means ___.",
+     "options": [
+      "died",
+      "moved to another city",
+      "walked past quickly",
+      "finished school"
+     ],
+     "answer": 0,
+     "explain": "亡靈節是懷念 loved ones who have passed away，指已經「過世」的親人。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"cemetery\" mean?",
+     "options": [
+      "墓園",
+      "祭壇",
+      "寺廟",
+      "公園"
+     ],
+     "answer": 0,
+     "explain": "cemetery = 墓園；有些家庭會去墓園打掃、裝飾墳墓。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Many people believe that the bright color and ___ of marigolds help spirits find their way home.",
+     "options": [
+      "scent",
+      "altar",
+      "cemetery",
+      "costume"
+     ],
+     "answer": 0,
+     "explain": "花的顏色和「香味」（scent）能幫助靈魂找到回家的路。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "A City That Dances",
+   "zhTitle": "會跳舞的城市",
+   "topic": "文化",
+   "words": [
+    {
+     "en": "enormous",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔːrməs/",
+     "zh": "巨大的",
+     "exEn": "An enormous cake was waiting for us at the party.",
+     "exZh": "派對上有一個超大的蛋糕在等著我們。"
+    },
+    {
+     "en": "float",
+     "pos": "n.",
+     "ipa": "/floʊt/",
+     "zh": "（遊行的）花車",
+     "exEn": "The parade had a float shaped like a giant whale.",
+     "exZh": "遊行中有一台像巨大鯨魚的花車。"
+    },
+    {
+     "en": "compete",
+     "pos": "v.",
+     "ipa": "/kəmˈpiːt/",
+     "zh": "競爭；比賽",
+     "exEn": "Ten teams will compete in the chess tournament.",
+     "exZh": "有十支隊伍會參加這場西洋棋比賽。"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "評審；裁判",
+     "exEn": "The judges gave our dance team high scores.",
+     "exZh": "評審給我們舞蹈隊很高的分數。"
+    },
+    {
+     "en": "neighborhood",
+     "pos": "n.",
+     "ipa": "/ˈneɪbɚhʊd/",
+     "zh": "社區；街坊",
+     "exEn": "There is a great noodle shop in my neighborhood.",
+     "exZh": "我家附近有一家很棒的麵店。"
+    },
+    {
+     "en": "rehearse",
+     "pos": "v.",
+     "ipa": "/rɪˈhɝːs/",
+     "zh": "排練",
+     "exEn": "The band rehearsed every day before the concert.",
+     "exZh": "樂團在演唱會前每天排練。"
+    },
+    {
+     "en": "rhythm",
+     "pos": "n.",
+     "ipa": "/ˈrɪðəm/",
+     "zh": "節奏",
+     "exEn": "Clap your hands to the rhythm of the music.",
+     "exZh": "跟著音樂的節奏拍手。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Despite their name, samba schools aren't places where you study math or history.",
+     "zh": "森巴學校雖然叫「學校」，卻不是讀數學或歷史的地方。",
+     "breakdown": [
+      [
+       "Despite their name",
+       "儘管名字這樣叫（despite + 名詞）"
+      ],
+      [
+       "places where you study…",
+       "你讀…的地方（where 引導關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "Drummers rehearse together for months until their rhythm is perfect.",
+     "zh": "鼓手們一起排練好幾個月，直到節奏完美為止。",
+     "breakdown": [
+      [
+       "rehearse together",
+       "一起排練"
+      ],
+      [
+       "for months",
+       "好幾個月"
+      ],
+      [
+       "until…",
+       "直到…"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Oi! I'm Thiago from Rio de Janeiro, Brazil. My Taiwanese friends know two things about my country: soccer and Carnival. Carnival is a huge festival that takes place every year in February or early March, just before Lent, a religious period that leads up to Easter. For several days, cities all over Brazil are filled with music, dancing, and color.",
+     "zh": "Oi（嗨）！我是來自巴西里約熱內盧的 Thiago。我的台灣朋友對我的國家知道兩件事：足球和嘉年華。嘉年華是每年二月或三月初舉行的大型慶典，就在大齋期之前，大齋期是復活節前的一段宗教時期。一連好幾天，巴西各地的城市都充滿音樂、舞蹈和色彩。"
+    },
+    {
+     "en": "In Rio, the most famous event is the samba parade. Despite their name, samba schools aren't places where you study math or history. They're community groups, often from the same neighborhood, that compete against each other in a parade. Each school chooses a theme, designs thousands of costumes, and builds enormous floats that are taller than a house. Then its members dance through a special stadium while judges score them on the music, the costumes, and many other details.",
+     "zh": "在里約，最有名的活動是森巴遊行。森巴學校雖然叫「學校」，卻不是讀數學或歷史的地方。它們是社區團體，成員常常來自同一個街區，在遊行中互相比賽。每個學校會選一個主題，設計好幾千套服裝，還打造比房子還高的巨大花車。然後成員們跳著舞穿過一座特別的場館，由評審根據音樂、服裝和許多其他細節來打分數。"
+    },
+    {
+     "en": "What surprises people is how much work goes into it. Many samba schools start preparing for the next Carnival soon after one ends. Drummers rehearse together for months until their rhythm is perfect. My uncle plays in a drum section, and every weekend he comes home with sore arms and a big smile. Besides the parade, there are free street parties in many neighborhoods, which anyone can join, from little kids to grandparents.",
+     "zh": "讓人驚訝的是，這要花多少功夫。很多森巴學校在一屆嘉年華結束後不久，就開始為下一屆做準備。鼓手們一起排練好幾個月，直到節奏完美為止。我叔叔在鼓隊裡打鼓，每個週末回家都手臂痠痛，卻笑得很開心。除了遊行之外，很多社區還有免費的街頭派對，誰都可以參加，從小朋友到爺爺奶奶都有。"
+    },
+    {
+     "en": "In Taiwan, the closest thing I've seen is a temple parade. Last spring, my host family took me to one with loud drums, lion dancers, and people carrying statues of gods through the streets. Like Carnival, it brought a whole community together, and many people had practiced for a long time. The feeling was different, though: the temple parade was more about faith and respect, while Carnival is mostly a joyful party. Both showed me that a festival can make a whole city feel like one big family.",
+     "zh": "在台灣，我看過最接近的是廟會遶境。去年春天，寄宿家庭帶我去看了一場，有響亮的鑼鼓、舞獅，還有人扛著神像穿過大街小巷。跟嘉年華一樣，它讓整個社區凝聚在一起，而且很多人都練習了很久。不過，感覺還是不太一樣：遶境比較著重信仰和敬意，嘉年華則主要是歡樂的派對。這兩者都讓我看到，一個節慶可以讓整座城市像一個大家庭。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "anyone": "任何人",
+    "arms": "手臂",
+    "before": "在…之前",
+    "besides": "除了…之外（還有）",
+    "big": "大的",
+    "both": "兩個都",
+    "brazil": "巴西",
+    "brought": "帶來（bring 的過去式）",
+    "builds": "打造；建造",
+    "carnival": "嘉年華",
+    "carrying": "扛著；抬著",
+    "chooses": "選擇",
+    "cities": "城市",
+    "city": "城市",
+    "closest": "最接近的",
+    "color": "顏色",
+    "comes": "來",
+    "community": "社區",
+    "compete": "競爭",
+    "costumes": "表演服（複數）",
+    "country": "國家",
+    "dance": "舞蹈；跳舞",
+    "dancers": "舞者（lion dancers 舞獅的人）",
+    "dancing": "跳舞",
+    "days": "天（複數）",
+    "de": "（葡萄牙語）的（Rio de Janeiro 里約熱內盧）",
+    "designs": "設計",
+    "despite": "儘管",
+    "details": "細節",
+    "different": "不一樣的",
+    "drum": "鼓",
+    "drummers": "鼓手（複數）",
+    "drums": "鼓",
+    "each": "每一個",
+    "early": "初；早的",
+    "easter": "復活節",
+    "ends": "結束",
+    "enormous": "巨大的",
+    "event": "活動",
+    "every": "每一個",
+    "faith": "信仰",
+    "family": "家庭（host family 寄宿家庭）",
+    "famous": "有名的",
+    "february": "二月",
+    "feel": "覺得",
+    "feeling": "感覺",
+    "festival": "節日；慶典",
+    "filled": "充滿；擠滿",
+    "floats": "（遊行的）花車",
+    "free": "免費的；空閒的",
+    "friends": "朋友們",
+    "gods": "神明",
+    "goes": "去；通往",
+    "grandparents": "祖父母",
+    "groups": "團體；組",
+    "history": "歷史",
+    "home": "家",
+    "host": "主人（host family 寄宿家庭）",
+    "house": "房子",
+    "huge": "巨大的",
+    "janeiro": "Janeiro（Rio de Janeiro 里約熱內盧）",
+    "join": "參加",
+    "joyful": "歡樂的",
+    "judges": "評審",
+    "kids": "小孩（複數）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "leads": "通往（leads up to 在…之前）",
+    "lent": "大齋期（復活節前的宗教時期）",
+    "like": "喜歡；像",
+    "lion": "獅子（lion dancers 舞獅的人）",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "loud": "大聲的",
+    "make": "做；製作",
+    "many": "很多",
+    "march": "三月",
+    "math": "數學",
+    "members": "成員；社員",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "mostly": "大部分",
+    "much": "很多",
+    "music": "音樂",
+    "name": "名字",
+    "neighborhood": "街坊；附近一帶",
+    "neighborhoods": "社區",
+    "next": "旁邊；下一個",
+    "often": "常常",
+    "oi": "（葡萄牙語）嗨",
+    "one": "一；一個",
+    "other": "其他的",
+    "parade": "遊行",
+    "parties": "派對（複數）",
+    "party": "派對",
+    "people": "人們",
+    "perfect": "完美的",
+    "period": "時期",
+    "place": "（take place 舉行）",
+    "places": "地方（複數）",
+    "plays": "演奏",
+    "practiced": "練習了",
+    "preparing": "準備",
+    "rehearse": "排練",
+    "religious": "宗教的",
+    "respect": "尊敬；敬意",
+    "rhythm": "節律；節奏",
+    "rio": "Rio（Rio de Janeiro 里約熱內盧）",
+    "samba": "森巴（巴西舞蹈和音樂）",
+    "same": "一樣的",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "score": "打分數",
+    "section": "部分；（樂隊的）組",
+    "seen": "看過（see 的過去分詞）",
+    "several": "幾個",
+    "showed": "給…看",
+    "smile": "微笑",
+    "soccer": "足球",
+    "soon": "很快",
+    "sore": "痠痛的",
+    "special": "特別的",
+    "spring": "春天",
+    "stadium": "體育場；場館",
+    "start": "開始",
+    "statues": "雕像；神像",
+    "street": "街道",
+    "streets": "街道",
+    "study": "讀書；學習",
+    "surprises": "使驚訝",
+    "taiwan": "台灣",
+    "taiwanese": "台灣的；台灣人",
+    "takes": "（take place 舉行）",
+    "taller": "比較高的",
+    "temple": "寺廟",
+    "theme": "主題",
+    "thiago": "Thiago（人名）",
+    "thing": "事情；東西",
+    "things": "事情",
+    "though": "雖然（even though 即使）",
+    "thousands": "數千",
+    "through": "穿過",
+    "time": "時間；次",
+    "together": "一起",
+    "took": "帶（take 的過去式）",
+    "two": "二",
+    "uncle": "叔叔；伯伯；舅舅",
+    "until": "直到",
+    "weekend": "週末",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "work": "工作；作品",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of the passage?",
+     "options": [
+      "Brazil's Carnival brings communities together, much like a temple parade in Taiwan.",
+      "Samba schools teach math and history through dance.",
+      "Carnival is held on the same date every year.",
+      "Thiago's uncle is the best drummer in Rio."
+     ],
+     "answer": 0,
+     "explain": "文章介紹巴西嘉年華和森巴學校，最後和台灣的廟會遶境比較：都能凝聚社區。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What are samba schools?",
+     "options": [
+      "Community groups that compete in a parade",
+      "Schools where students learn to play soccer",
+      "Music classes for little kids",
+      "Special stadiums built for Carnival"
+     ],
+     "answer": 0,
+     "explain": "第二段：They're community groups... that compete against each other in a parade."
+    },
+    {
+     "type": "reading",
+     "prompt": "When does Carnival take place?",
+     "options": [
+      "In February or early March, just before Lent",
+      "Right after Easter",
+      "Only in December",
+      "On the same day every year"
+     ],
+     "answer": 0,
+     "explain": "第一段：every year in February or early March, just before Lent。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Thiago's uncle come home with \"sore arms and a big smile\"?",
+     "options": [
+      "Drumming is hard work, but he enjoys it.",
+      "He carries floats every weekend and hates it.",
+      "He won a soccer game that day.",
+      "He is tired of rehearsing and wants to quit."
+     ],
+     "answer": 0,
+     "explain": "手臂痠痛表示練鼓很辛苦，笑得開心表示他很喜歡。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 2, \"floats\" most likely means ___.",
+     "options": [
+      "large decorated vehicles in a parade",
+      "things that stay on top of water",
+      "costumes worn by drummers",
+      "seats in a stadium"
+     ],
+     "answer": 0,
+     "explain": "在遊行中、比房子還高、由森巴學校打造，指遊行的「花車」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rhythm",
+      "rhyme",
+      "rhino",
+      "myth"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 rhythm（節奏），鼓手要練到節奏完美。",
+     "speak": "rhythm"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"rehearse\" mean?",
+     "options": [
+      "排練",
+      "比賽",
+      "評分",
+      "設計"
+     ],
+     "answer": 0,
+     "explain": "rehearse = 排練；鼓手們一起排練好幾個月。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Caps in the Air",
+   "zhTitle": "拋向空中的帽子",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "milestone",
+     "pos": "n.",
+     "ipa": "/ˈmaɪlstoʊn/",
+     "zh": "里程碑；重要時刻",
+     "exEn": "Getting my first job was a big milestone.",
+     "exZh": "找到第一份工作是我人生的重要里程碑。"
+    },
+    {
+     "en": "ceremony",
+     "pos": "n.",
+     "ipa": "/ˈserəmoʊni/",
+     "zh": "典禮；儀式",
+     "exEn": "The award ceremony starts at seven.",
+     "exZh": "頒獎典禮七點開始。"
+    },
+    {
+     "en": "gown",
+     "pos": "n.",
+     "ipa": "/ɡaʊn/",
+     "zh": "長袍；禮服",
+     "exEn": "The judge wore a long black gown.",
+     "exZh": "法官穿著一件黑色長袍。"
+    },
+    {
+     "en": "tassel",
+     "pos": "n.",
+     "ipa": "/ˈtæsəl/",
+     "zh": "流蘇",
+     "exEn": "The red lantern has a gold tassel at the bottom.",
+     "exZh": "這個紅燈籠底下有一條金色的流蘇。"
+    },
+    {
+     "en": "applaud",
+     "pos": "v.",
+     "ipa": "/əˈplɔːd/",
+     "zh": "鼓掌",
+     "exEn": "Everyone applauded when the play ended.",
+     "exZh": "戲演完時，大家都鼓掌了。"
+    },
+    {
+     "en": "diploma",
+     "pos": "n.",
+     "ipa": "/dɪˈploʊmə/",
+     "zh": "畢業證書",
+     "exEn": "My parents framed my diploma and hung it on the wall.",
+     "exZh": "我爸媽把我的畢業證書裱框掛在牆上。"
+    },
+    {
+     "en": "achievement",
+     "pos": "n.",
+     "ipa": "/əˈtʃiːvmənt/",
+     "zh": "成就",
+     "exEn": "Finishing the marathon was a great achievement.",
+     "exZh": "跑完馬拉松是一項了不起的成就。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "It's a milestone that marks the end of twelve years of school, and the ceremony comes with traditions that have been around for a long time.",
+     "zh": "它是代表十二年學校生活結束的里程碑，而畢業典禮也有許多流傳已久的傳統。",
+     "breakdown": [
+      [
+       "a milestone that marks…",
+       "標誌著…的里程碑（that 引導關係子句）"
+      ],
+      [
+       "comes with",
+       "伴隨著"
+      ],
+      [
+       "have been around for a long time",
+       "已經存在很久（現在完成式）"
+      ]
+     ]
+    },
+    {
+     "en": "At the end of the ceremony, the graduates move their tassels from the right side of the cap to the left, which shows that they've officially graduated.",
+     "zh": "典禮結束時，畢業生會把流蘇從帽子的右邊撥到左邊，代表他們正式畢業了。",
+     "breakdown": [
+      [
+       "from A to B",
+       "從 A 移到 B"
+      ],
+      [
+       ", which shows that…",
+       "（which 指前面整件事）表示…"
+      ],
+      [
+       "officially",
+       "正式地"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Hey, I'm Caleb, a junior from California who is spending a semester in Taiwan. When people here ask about American high school, they usually want to hear about school sports or the cafeteria. But for many students and families, the real highlight of high school is graduation. It's a milestone that marks the end of twelve years of school, and the ceremony comes with traditions that have been around for a long time.",
+     "zh": "嘿，我是 Caleb，來自加州的 11 年級生，這學期在台灣交換。這裡的人問起美國高中時，通常想聽的是學校的運動比賽或學生餐廳。但對很多學生和家庭來說，高中真正的高潮是畢業。它是代表十二年學校生活結束的里程碑，而畢業典禮也有許多流傳已久的傳統。"
+    },
+    {
+     "en": "On graduation day, every senior wears a long gown and a flat, square cap with a tassel hanging from it. The colors usually match the school's colors. Graduates walk into the gym or stadium in a long line while a slow, famous march plays. After a few speeches, including one by a student with excellent grades, the principal calls each graduate's name. Families cheer and applaud, sometimes so loudly that you can't hear the next name. Each student walks across the stage and receives a diploma.",
+     "zh": "畢業典禮那天，每位畢業班學生都穿上長袍，戴著方形的平頂帽，帽子上垂著一條流蘇。顏色通常和學校的代表色一樣。畢業生排成長長一列走進體育館或運動場，同時播放著一首緩慢又有名的進行曲。經過幾段致詞，包括一位成績優異的學生的演講之後，校長會一一唱名畢業生。家人會歡呼鼓掌，有時候大聲到聽不見下一個名字。每個學生走過舞台，領取畢業證書。"
+    },
+    {
+     "en": "Then comes my favorite moment. At the end of the ceremony, the graduates move their tassels from the right side of the cap to the left, which shows that they've officially graduated. Finally, they throw their caps into the air. Last June, I watched my older sister do this, and our whole family screamed. Afterward, many families throw a graduation party at home to celebrate the achievement with relatives, neighbors, and friends.",
+     "zh": "接著是我最喜歡的時刻。典禮結束時，畢業生會把流蘇從帽子的右邊撥到左邊，代表他們正式畢業了。最後，他們把帽子拋向空中。去年六月，我看著姊姊這麼做，我們全家都尖叫了起來。之後，很多家庭會在家裡辦畢業派對，和親戚、鄰居和朋友一起慶祝這份成就。"
+    },
+    {
+     "en": "Graduation in Taiwan is different in some interesting ways. My classmates told me that high school students here usually wear their school uniforms instead of gowns, and friends give each other bouquets of flowers. Many students also write cards to thank their teachers, which I think is a lovely tradition. I'm looking forward to my own graduation next year. I just hope my cap doesn't land on someone's head.",
+     "zh": "台灣的畢業典禮在一些有趣的地方不太一樣。同學告訴我，這裡的高中生通常穿學校制服，不穿長袍，朋友之間會互送花束。很多學生也會寫卡片感謝老師，我覺得這是很棒的傳統。我很期待明年自己的畢業典禮，只希望我的帽子不要掉到別人頭上。"
+    }
+   ],
+   "gloss": {
+    "achievement": "成就",
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "afterward": "之後",
+    "air": "空中",
+    "american": "美國的",
+    "applaud": "鼓掌",
+    "around": "在…周圍；到處",
+    "ask": "問；要求",
+    "bouquets": "花束（複數）",
+    "cafeteria": "學生餐廳",
+    "caleb": "Caleb（人名）",
+    "california": "加州",
+    "calls": "取名為；叫",
+    "cap": "帽子（畢業帽）",
+    "caps": "帽子（複數）",
+    "cards": "卡片；business cards 名片",
+    "celebrate": "慶祝",
+    "ceremony": "儀式；典禮",
+    "cheer": "歡呼；加油",
+    "classmates": "同學",
+    "colors": "顏色",
+    "comes": "來",
+    "day": "天",
+    "different": "不一樣的",
+    "diploma": "畢業證書",
+    "each": "每一個",
+    "end": "結尾",
+    "every": "每一個",
+    "excellent": "優秀的",
+    "families": "家庭",
+    "family": "家庭（host family 寄宿家庭）",
+    "famous": "有名的",
+    "favorite": "最喜歡的",
+    "few": "一些；少數",
+    "finally": "最後",
+    "flat": "扁平的",
+    "flowers": "花（複數）",
+    "forward": "向前（look forward to 期待）",
+    "friends": "朋友們",
+    "give": "給",
+    "gown": "長袍（畢業袍）",
+    "gowns": "長袍（複數）",
+    "grades": "成績",
+    "graduate": "畢業生；畢業",
+    "graduated": "畢業",
+    "graduates": "畢業生",
+    "graduation": "畢業；畢業典禮",
+    "gym": "體育館；健身房",
+    "hanging": "垂掛著",
+    "have": "有",
+    "head": "頭",
+    "hear": "聽到",
+    "here": "這裡",
+    "hey": "嘿",
+    "high": "高的（high school 高中）",
+    "highlight": "最精彩的部分",
+    "home": "家",
+    "hope": "希望",
+    "including": "包括",
+    "instead": "反而；代替",
+    "interesting": "有趣的",
+    "june": "六月",
+    "junior": "（美國高中）11 年級生",
+    "land": "落下；降落",
+    "last": "最後的",
+    "left": "剩下；左邊；離開",
+    "line": "一排；一條線",
+    "long": "長的；很久",
+    "looking": "看",
+    "loudly": "大聲地",
+    "lovely": "很棒的；可愛的",
+    "many": "很多",
+    "march": "進行曲",
+    "marks": "標誌著；代表",
+    "match": "和…一樣；搭配",
+    "milestone": "里程碑；重要時刻",
+    "moment": "時刻",
+    "move": "移動",
+    "name": "名字",
+    "neighbors": "鄰居（複數）",
+    "next": "旁邊；下一個",
+    "officially": "正式地",
+    "older": "更年長的",
+    "one": "一；一個",
+    "other": "其他的",
+    "own": "自己的",
+    "party": "派對",
+    "people": "人們",
+    "plays": "播放",
+    "principal": "校長",
+    "real": "真的",
+    "receives": "收到；領取",
+    "relatives": "親戚",
+    "right": "右邊；對的",
+    "school": "學校",
+    "school's": "學校的",
+    "screamed": "尖叫（過去式）",
+    "semester": "學期",
+    "senior": "（美國高中）12 年級生；畢業班學生",
+    "shows": "表示",
+    "side": "邊",
+    "sister": "姊妹",
+    "slow": "慢的",
+    "some": "一些",
+    "someone": "某人",
+    "sometimes": "有時候",
+    "speeches": "演講；致詞",
+    "spending": "度過（時間）",
+    "sports": "運動",
+    "square": "方形的",
+    "stadium": "體育場",
+    "stage": "舞台",
+    "student": "學生",
+    "students": "學生們",
+    "taiwan": "台灣",
+    "tassel": "流蘇",
+    "tassels": "流蘇（複數）",
+    "teachers": "老師們",
+    "thank": "謝謝",
+    "they've": "他們已經（they have）",
+    "think": "想；思考",
+    "throw": "拋；丟（throw a party 辦派對）",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "tradition": "傳統",
+    "traditions": "傳統（複數）",
+    "twelve": "十二",
+    "uniforms": "制服",
+    "usually": "通常",
+    "walk": "走路",
+    "walks": "走",
+    "want": "想要",
+    "watched": "看著",
+    "ways": "方法（複數）",
+    "wear": "穿著",
+    "wears": "穿著",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "write": "寫",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "American high school graduation traditions and how they differ from Taiwan's",
+      "How to become the top student in a class",
+      "Why American students care more about sports than classes",
+      "How to plan a graduation party"
+     ],
+     "answer": 0,
+     "explain": "文章介紹美國高中畢業典禮的傳統，最後和台灣比較。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do graduates do with their tassels at the end of the ceremony?",
+     "options": [
+      "Move them from the right side of the cap to the left",
+      "Give them to their teachers",
+      "Throw them into the air",
+      "Cut them off and keep them"
+     ],
+     "answer": 0,
+     "explain": "第三段：move their tassels from the right side of the cap to the left。拋向空中的是帽子，不是流蘇。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Caleb's classmates, what do high school students in Taiwan usually wear at graduation?",
+     "options": [
+      "Their school uniforms",
+      "Long gowns and square caps",
+      "Their favorite sports clothes",
+      "Traditional costumes"
+     ],
+     "answer": 0,
+     "explain": "第四段：high school students here usually wear their school uniforms instead of gowns。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Caleb hope the cap doesn't land on someone's head?",
+     "options": [
+      "Graduates throw their caps into the air, and the caps have to come down somewhere.",
+      "Caleb's cap is too heavy to wear.",
+      "Caleb plans to throw it at a friend.",
+      "Caps are not allowed at graduation in Taiwan."
+     ],
+     "answer": 0,
+     "explain": "第三段提到畢業生會把帽子拋向空中，拋上去就會掉下來，所以 Caleb 開玩笑希望不要砸到別人。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 1, \"highlight\" most likely means ___.",
+     "options": [
+      "the best or most important part",
+      "a bright light on a stage",
+      "a hard test at the end of the year",
+      "a type of school club"
+     ],
+     "answer": 0,
+     "explain": "對很多人來說，高中 the real highlight 是畢業，也就是最精彩、最重要的部分。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Families cheer and ___, sometimes so loudly that you can't hear the next name.",
+     "options": [
+      "applaud",
+      "graduate",
+      "receive",
+      "march"
+     ],
+     "answer": 0,
+     "explain": "家人歡呼並「鼓掌」（applaud）。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"diploma\" mean?",
+     "options": [
+      "畢業證書",
+      "流蘇",
+      "典禮",
+      "成就"
+     ],
+     "answer": 0,
+     "explain": "diploma = 畢業證書，學生走過舞台時領取。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "An Outsider at the Races",
+   "zhTitle": "外國人看龍舟",
+   "topic": "節日",
+   "words": [
+    {
+     "en": "outsider",
+     "pos": "n.",
+     "ipa": "/ˌaʊtˈsaɪdɚ/",
+     "zh": "外人；局外人",
+     "exEn": "As a new student, I felt like an outsider at first.",
+     "exZh": "身為新同學，我一開始覺得自己像個外人。"
+    },
+    {
+     "en": "legend",
+     "pos": "n.",
+     "ipa": "/ˈledʒənd/",
+     "zh": "傳說",
+     "exEn": "There is an old legend about a dragon in this lake.",
+     "exZh": "這座湖有一個關於龍的古老傳說。"
+    },
+    {
+     "en": "crew",
+     "pos": "n.",
+     "ipa": "/kruː/",
+     "zh": "（船上的）全體隊員；工作人員",
+     "exEn": "The crew worked together to win the race.",
+     "exZh": "全體隊員同心協力贏得比賽。"
+    },
+    {
+     "en": "paddle",
+     "pos": "n.",
+     "ipa": "/ˈpædəl/",
+     "zh": "槳",
+     "exEn": "Hold the paddle with both hands.",
+     "exZh": "用雙手握住槳。"
+    },
+    {
+     "en": "balance",
+     "pos": "n.",
+     "ipa": "/ˈbæləns/",
+     "zh": "平衡",
+     "exEn": "It's hard to keep your balance on a skateboard.",
+     "exZh": "在滑板上很難保持平衡。"
+    },
+    {
+     "en": "wrap",
+     "pos": "v.",
+     "ipa": "/ræp/",
+     "zh": "包；裹",
+     "exEn": "She wrapped the gift in blue paper.",
+     "exZh": "她用藍色的紙把禮物包起來。"
+    },
+    {
+     "en": "sticky",
+     "pos": "adj.",
+     "ipa": "/ˈstɪki/",
+     "zh": "黏的",
+     "exEn": "My hands were sticky after eating the candy.",
+     "exZh": "吃完糖果後，我的手黏黏的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Instead of describing a holiday from my own country, I'd like to describe a Taiwanese holiday from an outsider's point of view.",
+     "zh": "這次我不介紹自己國家的節日，而是想從外國人的角度來介紹一個台灣的節日。",
+     "breakdown": [
+      [
+       "Instead of + V-ing",
+       "不…，而是…"
+      ],
+      [
+       "I'd like to",
+       "我想要（I would like to）"
+      ],
+      [
+       "from an outsider's point of view",
+       "從外人的角度"
+      ]
+     ]
+    },
+    {
+     "en": "Northern-style zongzi are steamed, while southern-style ones are boiled, and my host family argued happily about which is better.",
+     "zh": "北部粽是蒸的，南部粽是煮的，我的寄宿家庭還開開心心地爭論哪一種比較好吃。",
+     "breakdown": [
+      [
+       "are steamed / are boiled",
+       "被蒸／被煮（被動語態）"
+      ],
+      [
+       "while",
+       "而（表示對比）"
+      ],
+      [
+       "argued about which is better",
+       "爭論哪一種比較好"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Ciao! I'm Matteo, an exchange student from Italy who has lived with a Taiwanese host family since last fall. Instead of describing a holiday from my own country, I'd like to describe a Taiwanese holiday from an outsider's point of view. My favorite is the Dragon Boat Festival, which falls on the fifth day of the fifth lunar month, usually in June.",
+     "zh": "Ciao（嗨）！我是 Matteo，來自義大利的交換學生，從去年秋天開始住在一個台灣寄宿家庭。這次我不介紹自己國家的節日，而是想從外國人的角度來介紹一個台灣的節日。我最喜歡的是端午節，它在農曆五月初五，通常是在六月。"
+    },
+    {
+     "en": "My classmates told me the festival is connected to a legend about Qu Yuan, a loyal poet who lived more than two thousand years ago. According to the story, people rowed boats on a river to search for him when he disappeared into its waters, and they threw rice into the river to keep the fish away. Today, those actions live on in the festival's two main traditions: boat races and zongzi.",
+     "zh": "同學告訴我，這個節日和一個關於屈原的傳說有關。屈原是兩千多年前一位忠心的詩人。根據故事，他消失在河水中之後，人們划船到河上尋找他，還把米丟進河裡，讓魚不要靠近。今天，這些舉動流傳下來，成了端午節的兩大傳統：划龍舟和吃粽子。"
+    },
+    {
+     "en": "Last June, my host family took me to watch the races. Each long, narrow boat had a carved dragon head at the front and a crew of rowers who moved their paddles in perfect time. A drummer sat facing them and kept the beat, which pushed the crew to go faster. Near the finish line, one crew member climbed onto the dragon head to grab a flag. I held my breath, because they had to keep their balance while the boat was flying through the water!",
+     "zh": "去年六月，寄宿家庭帶我去看龍舟賽。每艘又長又窄的船前面都有雕刻的龍頭，船上的划手們整齊一致地划槳。一位鼓手面對他們坐著打節拍，催促大家划得更快。快到終點時，一位隊員爬上龍頭去奪標。我緊張得屏住呼吸，因為船在水面上飛馳，那個人還得保持平衡！"
+    },
+    {
+     "en": "The other highlight was zongzi, sticky rice wrapped in bamboo leaves and tied with string. Inside mine, I found pork, mushrooms, peanuts, and an egg yolk. To my surprise, Taiwanese people have strong opinions about them. Northern-style zongzi are steamed, while southern-style ones are boiled, and my host family argued happily about which is better. I also tried to make an egg stand up at noon, another local custom. It took me twenty minutes, but I finally did it!",
+     "zh": "另一個亮點是粽子：用竹葉包起來、再用繩子綁好的糯米。我吃的那顆裡面有豬肉、香菇、花生和蛋黃。讓我驚訝的是，台灣人對粽子很有自己的看法。北部粽是蒸的，南部粽是煮的，我的寄宿家庭還開開心心地爭論哪一種比較好吃。我也試著在中午讓蛋立起來，這是另一個當地的習俗。我花了二十分鐘，最後終於成功了！"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to 根據…）",
+    "actions": "行動；舉動",
+    "ago": "…以前",
+    "another": "另一個",
+    "argued": "主張；爭論（過去式）",
+    "away": "離開；遠離",
+    "balance": "平衡",
+    "bamboo": "竹子",
+    "beat": "節拍",
+    "because": "因為",
+    "better": "更好的；比較",
+    "boat": "船",
+    "boats": "船（複數）",
+    "boiled": "煮的；水煮",
+    "breath": "呼吸（held my breath 屏住呼吸）",
+    "carved": "雕刻的",
+    "ciao": "（義大利語）嗨",
+    "classmates": "同學",
+    "climbed": "爬",
+    "connected": "有關（be connected to 和…有關）",
+    "country": "國家",
+    "crew": "全體隊員；船員",
+    "custom": "習俗；習慣",
+    "day": "天",
+    "describe": "描述",
+    "describing": "描述；介紹",
+    "disappeared": "消失",
+    "dragon": "龍",
+    "drummer": "鼓手",
+    "each": "每一個",
+    "egg": "蛋",
+    "exchange": "交換",
+    "facing": "面對著",
+    "fall": "秋天",
+    "falls": "（節日）落在（某一天）",
+    "family": "家庭（host family 寄宿家庭）",
+    "faster": "更快",
+    "favorite": "最喜歡的",
+    "festival": "節日；慶典",
+    "fifth": "第五",
+    "finally": "最後",
+    "finish": "終點（finish line 終點線）",
+    "fish": "魚",
+    "flag": "旗子",
+    "flying": "飛快地前進",
+    "found": "找到（過去式）",
+    "front": "前面",
+    "go": "去；圍棋（Go）",
+    "grab": "抓住；奪取",
+    "happily": "開心地",
+    "has": "有",
+    "have": "有",
+    "head": "頭",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "highlight": "最精彩的部分",
+    "holiday": "節日；假日",
+    "host": "主人（host family 寄宿家庭）",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "italy": "義大利",
+    "june": "六月",
+    "keep": "保持",
+    "kept": "保持（keep the beat 打節拍）",
+    "last": "最後的",
+    "leaves": "葉子（leaf 的複數）",
+    "legend": "傳說",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "live": "延續（live on 流傳下來）",
+    "lived": "住",
+    "local": "當地的",
+    "long": "長的；很久",
+    "loyal": "忠心的",
+    "lunar": "農曆的；月亮的",
+    "main": "主要的",
+    "make": "做；製作",
+    "matteo": "Matteo（人名）",
+    "member": "成員（crew member 隊員）",
+    "mine": "我的（東西）",
+    "minutes": "分鐘",
+    "month": "月",
+    "more": "更多",
+    "moved": "移動了",
+    "mushrooms": "香菇；蘑菇",
+    "narrow": "窄的",
+    "near": "近的",
+    "noon": "中午",
+    "northern": "北部的",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "onto": "到…上面",
+    "opinions": "意見；看法",
+    "other": "其他的",
+    "outsider's": "外人的；局外人的",
+    "own": "自己的",
+    "paddles": "槳（複數）",
+    "peanuts": "花生",
+    "people": "人們",
+    "perfect": "完美的（in perfect time 整齊一致）",
+    "poet": "詩人",
+    "point": "點（point of view 觀點）",
+    "pork": "豬肉",
+    "pushed": "催促；推動",
+    "qu": "Qu Yuan（屈原）",
+    "races": "比賽（複數）",
+    "rice": "米飯",
+    "river": "河流",
+    "rowed": "划（船）",
+    "rowers": "划手（複數）",
+    "sat": "坐（sit 的過去式）",
+    "search": "尋找",
+    "since": "自從",
+    "southern": "南部的",
+    "stand": "站",
+    "steamed": "蒸的",
+    "sticky": "黏的（sticky rice 糯米）",
+    "story": "故事",
+    "string": "繩子",
+    "strong": "強烈的",
+    "student": "學生",
+    "style": "風格；式",
+    "surprise": "驚訝（to my surprise 讓我驚訝的是）",
+    "taiwanese": "台灣的；台灣人",
+    "thousand": "一千",
+    "threw": "丟；傳（throw 的過去式）",
+    "through": "穿過",
+    "tied": "綁住",
+    "time": "節拍（in perfect time 動作完全一致）",
+    "today": "今天",
+    "told": "告訴（tell 的過去式）",
+    "took": "帶（take 的過去式）",
+    "traditions": "傳統（複數）",
+    "tried": "試過",
+    "twenty": "二十",
+    "two": "二",
+    "usually": "通常",
+    "view": "看法（point of view 觀點）",
+    "watch": "看",
+    "water": "水",
+    "waters": "水域；河水",
+    "while": "而；當…的時候",
+    "wrapped": "包起來的",
+    "years": "年；歲",
+    "yolk": "蛋黃",
+    "yuan": "Qu Yuan（屈原）",
+    "zongzi": "粽子"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "A foreign student's experience of Taiwan's Dragon Boat Festival",
+      "How to win a dragon boat race",
+      "The life of an ancient poet",
+      "Holidays that Italy and Taiwan share"
+     ],
+     "answer": 0,
+     "explain": "Matteo 從外國人的角度介紹端午節的傳說、龍舟賽和粽子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "When is the Dragon Boat Festival?",
+     "options": [
+      "On the fifth day of the fifth lunar month",
+      "On the fifteenth day of the eighth lunar month",
+      "On the first day of the first lunar month",
+      "On the fourth Thursday of November"
+     ],
+     "answer": 0,
+     "explain": "第一段：the fifth day of the fifth lunar month, usually in June。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does the drummer on the boat do?",
+     "options": [
+      "Keeps the beat to push the crew to go faster",
+      "Grabs the flag near the finish line",
+      "Steers the boat around the other boats",
+      "Throws rice into the river"
+     ],
+     "answer": 0,
+     "explain": "第三段：A drummer... kept the beat, which pushed the crew to go faster."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Matteo nervous near the finish line?",
+     "options": [
+      "Grabbing the flag from a fast-moving boat looked difficult.",
+      "Matteo's host family was in the losing boat.",
+      "The drummer suddenly stopped playing.",
+      "Matteo was sitting on the dragon head."
+     ],
+     "answer": 0,
+     "explain": "奪標的人要在飛馳的船上保持平衡，看起來很難，所以 Matteo 緊張得屏住呼吸。"
+    },
+    {
+     "type": "guess",
+     "prompt": "In paragraph 3, \"in perfect time\" most likely means ___.",
+     "options": [
+      "together, at exactly the same moment",
+      "earlier than everyone expected",
+      "very slowly and carefully",
+      "only after the race is finished"
+     ],
+     "answer": 0,
+     "explain": "划手們跟著鼓聲一起划槳，in perfect time 指動作完全一致。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Zongzi are made of ___ rice wrapped in bamboo leaves and tied with string.",
+     "options": [
+      "sticky",
+      "crispy",
+      "frozen",
+      "spicy"
+     ],
+     "answer": 0,
+     "explain": "粽子是用「糯米」（sticky rice）做的。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"legend\" mean?",
+     "options": [
+      "傳說",
+      "外人",
+      "槳",
+      "平衡"
+     ],
+     "answer": 0,
+     "explain": "legend = 傳說；端午節和屈原的傳說有關。"
+    }
+   ]
+  }
+ ]
+}

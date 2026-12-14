@@ -1,0 +1,3207 @@
+{
+ "id": "business-news",
+ "kind": "shorts",
+ "level": 5,
+ "title": "Business News",
+ "titleZh": "商業新聞快報",
+ "author": "原創短文",
+ "levelNote": "L5・高二以上・多益新聞報導風格・每篇約 220–270 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#8c6d1f",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "十篇虛構的地方商業新聞：自備杯折扣、剩食麵包、農場與超市合作、共享機車、舞蹈教室展店、遊戲延期、新辦公室徵才、機器人倉庫、週休三日試辦和語言學習新創。用多益 Part 7 新聞文章的題型，練習抓主旨、細節、推論和字義。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Coffee Shop Rewards Customers Who Bring Their Own Cups",
+   "zhTitle": "咖啡店推出自備杯折扣",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "discount",
+     "pos": "n.",
+     "ipa": "/ˈdɪskaʊnt/",
+     "zh": "折扣",
+     "exEn": "Students get a small discount at the museum.",
+     "exZh": "學生在博物館可以享有小小的折扣。"
+    },
+    {
+     "en": "reusable",
+     "pos": "adj.",
+     "ipa": "/ˌriːˈjuːzəbəl/",
+     "zh": "可重複使用的",
+     "exEn": "She carries a reusable bag when she goes shopping.",
+     "exZh": "她去買東西時會帶可重複使用的袋子。"
+    },
+    {
+     "en": "apply",
+     "pos": "v.",
+     "ipa": "/əˈplaɪ/",
+     "zh": "適用（apply to 適用於）",
+     "exEn": "The new rule applies to all students.",
+     "exZh": "新規定適用於所有學生。"
+    },
+    {
+     "en": "regular",
+     "pos": "n.",
+     "ipa": "/ˈreɡjəlɚ/",
+     "zh": "常客；老顧客",
+     "exEn": "The waiter knows what every regular likes to order.",
+     "exZh": "服務生知道每位常客喜歡點什麼。"
+    },
+    {
+     "en": "reduce",
+     "pos": "v.",
+     "ipa": "/rɪˈduːs/",
+     "zh": "減少",
+     "exEn": "Turning off the lights can reduce your electric bill.",
+     "exZh": "隨手關燈可以減少電費。"
+    },
+    {
+     "en": "profit",
+     "pos": "n.",
+     "ipa": "/ˈprɑːfɪt/",
+     "zh": "利潤；獲利",
+     "exEn": "The shop made a small profit in its first year.",
+     "exZh": "這家店第一年賺了一點點利潤。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The discount applies to all hot and cold drinks, including tea and hot chocolate.",
+     "zh": "折扣適用於所有冷熱飲，包括茶和熱可可。",
+     "breakdown": [
+      [
+       "applies to",
+       "適用於"
+      ],
+      [
+       "all hot and cold drinks",
+       "所有冷熱飲"
+      ],
+      [
+       "including ...",
+       "包括……"
+      ]
+     ]
+    },
+    {
+     "en": "Offering a discount seemed like an easy way to reduce waste and thank the people who already care about it.",
+     "zh": "提供折扣看起來是個簡單的方法，可以減少垃圾，也謝謝那些本來就在乎這件事的人。",
+     "breakdown": [
+      [
+       "Offering a discount",
+       "提供折扣（動名詞當主詞）"
+      ],
+      [
+       "seemed like an easy way to ...",
+       "看起來是……的簡單方法"
+      ],
+      [
+       "the people who already care about it",
+       "本來就在乎這件事的人"
+      ]
+     ]
+    },
+    {
+     "en": "She admits that the discount will lower her profit on each drink, but she believes it will bring in more repeat business.",
+     "zh": "她承認折扣會讓每杯飲料的利潤變少，但她相信這會帶來更多回頭客。",
+     "breakdown": [
+      [
+       "admits that ...",
+       "承認……"
+      ],
+      [
+       "lower her profit",
+       "降低她的利潤"
+      ],
+      [
+       "bring in more repeat business",
+       "帶來更多回頭生意"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "LARKFIELD — Customers at Copper Kettle Coffee can now save money by doing something simple: bringing their own cups. Starting on Monday, the small coffee shop on Station Road will take ten percent off any drink served in a reusable cup brought from home. The discount applies to all hot and cold drinks, including tea and hot chocolate.",
+     "zh": "拉克菲爾德報導——現在只要做一件簡單的事，就能在 Copper Kettle 咖啡店省錢：自己帶杯子。從星期一開始，這家位在車站路上的小咖啡店，只要飲料是裝在顧客從家裡帶來的環保杯裡，一律打九折。折扣適用於所有冷熱飲，包括茶和熱可可。"
+    },
+    {
+     "en": "Owner Gwen Liao said the idea came from her own customers. \"Every week, several regulars asked whether they could use their own travel mugs,\" she explained. \"At the same time, we were throwing away hundreds of paper cups. Offering a discount seemed like an easy way to reduce waste and thank the people who already care about it.\"",
+     "zh": "老闆廖 Gwen 說，這個點子來自她自己的顧客。「每個星期都有好幾位常客問，可不可以用自己的隨行杯，」她解釋。「同時，我們也一直在丟掉好幾百個紙杯。提供折扣看起來是個簡單的方法，可以減少垃圾，也謝謝那些本來就很在乎這件事的人。」"
+    },
+    {
+     "en": "Customers who forget their cups will still have options. The shop has started selling its own steel cups for twelve dollars, and each one comes with a free first drink. Staff will also wash any cup before filling it if a customer asks.",
+     "zh": "忘了帶杯子的顧客還是有別的選擇。店裡開始賣自家的不鏽鋼杯，一個十二元，而且每個都附送第一杯免費飲料。顧客如果要求，店員也會在裝飲料前先幫忙把杯子洗乾淨。"
+    },
+    {
+     "en": "Ms. Liao hopes to cut the shop's use of paper cups by half before the end of the year. She admits that the discount will lower her profit on each drink, but she believes it will bring in more repeat business. \"If people feel good about coming here, they'll come back,\" she said. Two other cafes on the same street are reportedly considering similar programs.",
+     "zh": "廖女士希望在年底前把店裡的紙杯用量減少一半。她承認折扣會讓每杯飲料的利潤變少，但她相信這會帶來更多回頭客。「如果大家來這裡覺得開心，他們就會再回來，」她說。據說同一條街上另外兩家咖啡店也在考慮推出類似的方案。"
+    }
+   ],
+   "gloss": {
+    "admits": "承認",
+    "all": "全部",
+    "already": "已經",
+    "any": "任何",
+    "applies": "適用（apply to 適用於）",
+    "asked": "問；請求",
+    "asks": "問",
+    "away": "離開；遠離",
+    "back": "回來（come back）",
+    "before": "在…之前",
+    "believes": "相信",
+    "bring": "帶來",
+    "bringing": "帶來",
+    "brought": "帶來（bring 的過去式）",
+    "business": "生意",
+    "cafes": "咖啡店（複數）",
+    "came": "來（過去式）",
+    "care": "在乎",
+    "chocolate": "巧克力",
+    "coffee": "咖啡（coffee table 茶几）",
+    "cold": "冰冷的",
+    "come": "來",
+    "comes": "來",
+    "coming": "來；快到了",
+    "considering": "考慮",
+    "cup": "獎盃；杯子",
+    "cups": "杯子",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "cut": "減少；削減",
+    "discount": "折扣",
+    "doing": "做",
+    "dollars": "元",
+    "drink": "飲料",
+    "drinks": "飲料",
+    "each": "每一個",
+    "easy": "簡單的",
+    "end": "結尾",
+    "every": "每一個",
+    "explained": "解釋",
+    "feel": "覺得",
+    "filling": "裝滿；倒入",
+    "first": "第一",
+    "forget": "忘記",
+    "free": "免費的；空閒的",
+    "good": "好的",
+    "half": "一半",
+    "has": "有",
+    "have": "有",
+    "here": "這裡",
+    "home": "家",
+    "hopes": "希望",
+    "hot": "熱的",
+    "hundreds": "好幾百",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "including": "包括",
+    "like": "喜歡；像",
+    "lower": "降低",
+    "monday": "星期一",
+    "money": "錢",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "mugs": "馬克杯；隨行杯（複數）",
+    "now": "現在",
+    "offering": "提供",
+    "one": "一；一個",
+    "options": "選項（複數）",
+    "other": "其他的",
+    "own": "自己的",
+    "owner": "老闆；擁有者",
+    "paper": "紙；考卷",
+    "people": "人們",
+    "percent": "百分之…",
+    "profit": "利潤",
+    "programs": "方案；計畫（複數）",
+    "reduce": "減少",
+    "regulars": "常客（複數）",
+    "repeat": "重複的（repeat business 回頭客生意）",
+    "reportedly": "據報導；據說",
+    "reusable": "可重複使用的",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "save": "節省",
+    "seemed": "似乎",
+    "selling": "銷售",
+    "served": "供應；盛裝（過去分詞）",
+    "several": "幾個",
+    "shop": "店",
+    "similar": "類似的",
+    "simple": "簡單的",
+    "small": "小的",
+    "something": "某個東西",
+    "staff": "員工",
+    "started": "開始",
+    "starting": "開始",
+    "steel": "鋼；鐵",
+    "still": "還是；仍然",
+    "street": "街道",
+    "take": "扣除（take off 打折）",
+    "tea": "茶",
+    "ten": "十",
+    "thank": "謝謝",
+    "they'll": "他們會（they will）",
+    "throwing": "丟（throw away 丟掉）",
+    "time": "時間（at the same time 同時）",
+    "travel": "旅行用的（travel mug 隨行杯）",
+    "twelve": "十二",
+    "two": "二",
+    "use": "使用",
+    "wash": "洗",
+    "waste": "浪費；廢棄物",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "whether": "是否",
+    "will": "將會",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A coffee shop moving to a new street",
+      "A coffee shop offering a discount to customers who bring cups",
+      "A company that makes paper cups",
+      "A coffee shop raising its drink prices"
+     ],
+     "answer": 1,
+     "explain": "整篇在講 Copper Kettle 咖啡店對自備杯子的顧客打九折，所以主旨是自備杯折扣。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which drinks does the discount apply to?",
+     "options": [
+      "All hot and cold drinks",
+      "Only hot coffee",
+      "Only cold drinks",
+      "Only drinks bought before noon"
+     ],
+     "answer": 0,
+     "explain": "第一段說「The discount applies to all hot and cold drinks」，冷熱飲都適用。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do customers get when they buy a steel cup?",
+     "options": [
+      "A free cup washing service for a year",
+      "Twenty percent off every drink",
+      "A paper cup for later",
+      "A free first drink"
+     ],
+     "answer": 3,
+     "explain": "第三段說每個不鏽鋼杯「comes with a free first drink」，附送第一杯免費飲料。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"regulars\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "normal sizes",
+      "store rules",
+      "frequent customers",
+      "part-time workers"
+     ],
+     "answer": 2,
+     "explain": "「several regulars asked whether they could use their own travel mugs」——會常常來問的是「常客」，最接近 frequent customers。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What can be inferred about the shop before the program started?",
+     "options": [
+      "It did not sell any cold drinks.",
+      "It used a large number of paper cups.",
+      "It was losing all of its regular customers.",
+      "It already sold steel cups."
+     ],
+     "answer": 1,
+     "explain": "廖女士說他們「were throwing away hundreds of paper cups」，可以推知以前店裡用掉很多紙杯。不鏽鋼杯是現在才「has started selling」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What might happen on Station Road in the future?",
+     "options": [
+      "Other cafes may offer a similar discount.",
+      "Copper Kettle will close.",
+      "Paper cups will no longer be allowed.",
+      "Ms. Liao will open a second shop."
+     ],
+     "answer": 0,
+     "explain": "最後一句說同一條街上另外兩家咖啡店「are reportedly considering similar programs」，所以其他店可能也會推出類似折扣。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Bakery Sells Leftover Bread Through a Mobile App",
+   "zhTitle": "麵包店用 App 賣當天剩下的麵包",
+   "topic": "飲食",
+   "words": [
+    {
+     "en": "leftover",
+     "pos": "adj.",
+     "ipa": "/ˈleftˌoʊvɚ/",
+     "zh": "剩下的；吃剩的",
+     "exEn": "We had leftover rice for lunch the next day.",
+     "exZh": "我們隔天午餐吃剩下的飯。"
+    },
+    {
+     "en": "reserve",
+     "pos": "v.",
+     "ipa": "/rɪˈzɝːv/",
+     "zh": "預訂；保留",
+     "exEn": "I reserved a table for four at seven.",
+     "exZh": "我訂了七點的四人桌。"
+    },
+    {
+     "en": "contain",
+     "pos": "v.",
+     "ipa": "/kənˈteɪn/",
+     "zh": "包含；裝有",
+     "exEn": "This box contains old photos.",
+     "exZh": "這個盒子裡裝著舊照片。"
+    },
+    {
+     "en": "worth",
+     "pos": "n.",
+     "ipa": "/wɝːθ/",
+     "zh": "（某金額）價值的量",
+     "exEn": "He bought twenty dollars' worth of snacks for the trip.",
+     "exZh": "他為了旅行買了價值二十元的零食。"
+    },
+    {
+     "en": "average",
+     "pos": "n.",
+     "ipa": "/ˈævərɪdʒ/",
+     "zh": "平均；平均數",
+     "exEn": "She reads an average of two books a month.",
+     "exZh": "她平均一個月讀兩本書。"
+    },
+    {
+     "en": "demand",
+     "pos": "n.",
+     "ipa": "/dɪˈmænd/",
+     "zh": "需求",
+     "exEn": "There is high demand for bikes in the summer.",
+     "exZh": "夏天腳踏車的需求很高。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Shoppers in Corran Bay can now buy fresh bread at half price, as long as they are willing to wait until the evening.",
+     "zh": "科蘭灣的消費者現在可以用半價買到新鮮麵包，只要願意等到晚上就行。",
+     "breakdown": [
+      [
+       "at half price",
+       "以半價"
+      ],
+      [
+       "as long as ...",
+       "只要……"
+      ],
+      [
+       "are willing to",
+       "願意"
+      ]
+     ]
+    },
+    {
+     "en": "Each bag contains at least ten dollars' worth of baked goods, though customers do not know exactly what they will get.",
+     "zh": "每袋至少裝有價值十元的烘焙食品，不過顧客不會知道確切會拿到哪些東西。",
+     "breakdown": [
+      [
+       "ten dollars' worth of ...",
+       "價值十元的……"
+      ],
+      [
+       "though ...",
+       "不過……；雖然……"
+      ],
+      [
+       "exactly what they will get",
+       "到底會拿到什麼"
+      ]
+     ]
+    },
+    {
+     "en": "Mr. Hsu said the bakery may start offering sandwich bags in the afternoon if demand keeps growing.",
+     "zh": "徐先生說，如果需求持續增加，麵包店可能會開始在下午推出三明治袋。",
+     "breakdown": [
+      [
+       "may start offering",
+       "可能開始提供"
+      ],
+      [
+       "if demand keeps growing",
+       "如果需求持續增加"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "CORRAN BAY — Shoppers in Corran Bay can now buy fresh bread at half price, as long as they are willing to wait until the evening. Golden Crust Bakery, which has served the town for more than twenty years, has joined a mobile app that helps food businesses sell items that are left over at the end of the day.",
+     "zh": "科蘭灣報導——科蘭灣的消費者現在可以用半價買到新鮮麵包，只要願意等到晚上就行。在鎮上開了二十多年的金色麵包皮烘焙坊（Golden Crust Bakery），加入了一款手機 App，這款 App 專門幫助餐飲業者把一天結束時剩下的商品賣出去。"
+    },
+    {
+     "en": "Here is how it works. Around 6 P.M., the bakery lists the bread and pastries that have not sold. Users of the app can reserve a \"surprise bag\" for five dollars and pick it up before the shop closes at 8 P.M. Each bag contains at least ten dollars' worth of baked goods, though customers do not know exactly what they will get.",
+     "zh": "運作方式是這樣的：大約晚上六點，麵包店會把還沒賣掉的麵包和糕點列出來。App 使用者可以花五元預訂一個「驚喜袋」，並在晚上八點關店前取貨。每袋至少裝有價值十元的烘焙食品，不過顧客不會知道確切會拿到哪些東西。"
+    },
+    {
+     "en": "\"Before, we gave some of our leftover bread to a local shelter, but we still had to throw a lot away,\" said manager Brandon Hsu. \"Now almost nothing goes in the trash.\" According to Mr. Hsu, the bakery has sold an average of 25 bags a night since joining the app last month. The shelter will continue to receive bread every Sunday.",
+     "zh": "「以前我們會把一部分剩下的麵包送給當地的收容中心，但還是得丟掉很多，」店長徐 Brandon 說。「現在幾乎沒有東西會進垃圾桶。」徐先生表示，自從上個月加入這個 App 以來，麵包店平均每晚賣出 25 袋。收容中心每個星期天仍然會收到麵包。"
+    },
+    {
+     "en": "The app has also introduced the bakery to new customers. Many of the people who pick up bags have never visited the shop before, and some have returned during the day to buy cakes at full price. Mr. Hsu said the bakery may start offering sandwich bags in the afternoon if demand keeps growing.",
+     "zh": "這個 App 也替麵包店帶來了新客人。很多來拿驚喜袋的人以前從沒來過這家店，有些人後來還在白天回來，用原價買蛋糕。徐先生說，如果需求持續增加，麵包店可能會開始在下午推出三明治袋。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "afternoon": "下午",
+    "almost": "幾乎",
+    "app": "應用程式；App",
+    "around": "在…周圍；到處",
+    "average": "平均（an average of 平均…）",
+    "away": "離開；遠離",
+    "bag": "書包；袋子",
+    "bags": "袋子",
+    "baked": "烘焙的（baked goods 烘焙食品）",
+    "bakery": "麵包店；烘焙坊",
+    "before": "在…之前",
+    "bread": "麵包",
+    "businesses": "店家；企業（複數）",
+    "buy": "買",
+    "cakes": "蛋糕（複數）",
+    "closes": "關閉",
+    "contains": "包含；裝有",
+    "continue": "繼續",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "demand": "需求",
+    "dollars": "元",
+    "dollars'": "……元的（ten dollars' worth 價值十元的）",
+    "during": "在…期間",
+    "each": "每一個",
+    "end": "結尾",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "five": "五",
+    "food": "食物",
+    "fresh": "新鮮的",
+    "full": "全額的（at full price 原價）",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "goes": "去；通往",
+    "goods": "商品；物品",
+    "growing": "增加；成長",
+    "half": "一半",
+    "has": "有",
+    "have": "有",
+    "helps": "幫忙",
+    "here": "這裡",
+    "if": "如果（what if 萬一）",
+    "introduced": "介紹；引介（過去分詞）",
+    "items": "物品；項目",
+    "joined": "加入",
+    "joining": "加入",
+    "keeps": "持續",
+    "know": "認識；知道",
+    "last": "最後的",
+    "least": "至少（at least）",
+    "left": "剩下（left over）",
+    "leftover": "剩下的",
+    "lists": "列出；公布",
+    "local": "當地的",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "m": "（p.m. 下午）",
+    "manager": "經理",
+    "many": "很多",
+    "mobile": "行動的；手機的",
+    "month": "月",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "never": "從來沒有",
+    "new": "新的",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "offering": "提供",
+    "p": "（p.m. 下午）",
+    "pastries": "糕點；酥皮點心（複數）",
+    "people": "人們",
+    "pick": "拿取（pick up 取貨）",
+    "price": "價格",
+    "receive": "收到",
+    "reserve": "預訂",
+    "returned": "回來（過去分詞）",
+    "said": "說（say 的過去式）",
+    "sandwich": "三明治",
+    "sell": "賣",
+    "served": "服務（過去分詞）",
+    "shelter": "收容所",
+    "shop": "店",
+    "since": "自從",
+    "sold": "賣（過去式）",
+    "some": "一些",
+    "start": "開始",
+    "still": "還是；仍然",
+    "sunday": "星期天",
+    "surprise": "驚喜；意外",
+    "ten": "十",
+    "though": "雖然（even though 即使）",
+    "throw": "丟",
+    "town": "城鎮",
+    "trash": "垃圾",
+    "twenty": "二十",
+    "until": "直到",
+    "visited": "拜訪；去過（過去分詞）",
+    "wait": "等",
+    "will": "將會",
+    "willing": "願意的",
+    "works": "運作（how it works 運作方式）",
+    "worth": "價值",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A bakery opening a second shop",
+      "A new type of bread from a local bakery",
+      "A bakery using an app to sell unsold food",
+      "A shelter that needs more food donations"
+     ],
+     "answer": 2,
+     "explain": "整篇在講金色麵包皮烘焙坊加入 App，把當天剩下的麵包便宜賣出去。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much does a surprise bag cost?",
+     "options": [
+      "Two dollars",
+      "Five dollars",
+      "Ten dollars",
+      "Twenty-five dollars"
+     ],
+     "answer": 1,
+     "explain": "第二段說使用者可以「reserve a \"surprise bag\" for five dollars」，一袋五元。十元是袋子裡東西的價值。"
+    },
+    {
+     "type": "reading",
+     "prompt": "By what time must customers pick up their bags?",
+     "options": [
+      "8 P.M.",
+      "6 P.M.",
+      "7 P.M.",
+      "Noon the next day"
+     ],
+     "answer": 0,
+     "explain": "第二段說要「pick it up before the shop closes at 8 P.M.」，晚上八點關店前要取貨。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"lists\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "counts",
+      "cooks",
+      "hides",
+      "posts"
+     ],
+     "answer": 3,
+     "explain": "麵包店把沒賣完的品項「lists」在 App 上，就是「公布、張貼」出來讓人預訂，最接近 posts。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about some people who used the app?",
+     "options": [
+      "They complained about the surprise bags.",
+      "They work at the local shelter.",
+      "They later became paying customers at regular prices.",
+      "They only shop on Sundays."
+     ],
+     "answer": 2,
+     "explain": "最後一段說有些人「have returned during the day to buy cakes at full price」，可以推知他們後來變成用原價消費的客人。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What would most likely lead the bakery to sell sandwich bags?",
+     "options": [
+      "The shelter asking for sandwiches",
+      "More people wanting the surprise bags",
+      "The app raising its fees",
+      "A drop in daytime sales"
+     ],
+     "answer": 1,
+     "explain": "徐先生說「if demand keeps growing」就可能推出三明治袋，也就是如果更多人想買，才會這麼做。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Supermarket Chain Teams Up with a Local Farm",
+   "zhTitle": "連鎖超市與在地農場合作",
+   "topic": "農業",
+   "words": [
+    {
+     "en": "agreement",
+     "pos": "n.",
+     "ipa": "/əˈɡriːmənt/",
+     "zh": "協議；合約",
+     "exEn": "The two schools signed an agreement to share a library.",
+     "exZh": "兩所學校簽了共用圖書館的協議。"
+    },
+    {
+     "en": "supply",
+     "pos": "v.",
+     "ipa": "/səˈplaɪ/",
+     "zh": "供應；提供",
+     "exEn": "The town supplies free water at the park.",
+     "exZh": "鎮上在公園提供免費飲用水。"
+    },
+    {
+     "en": "steady",
+     "pos": "adj.",
+     "ipa": "/ˈstedi/",
+     "zh": "穩定的",
+     "exEn": "She has a steady job at a bank.",
+     "exZh": "她在銀行有一份穩定的工作。"
+    },
+    {
+     "en": "produce",
+     "pos": "n.",
+     "ipa": "/ˈproʊduːs/",
+     "zh": "農產品（蔬果）",
+     "exEn": "The market sells fresh produce every morning.",
+     "exZh": "市場每天早上都賣新鮮蔬果。"
+    },
+    {
+     "en": "benefit",
+     "pos": "v.",
+     "ipa": "/ˈbenəfɪt/",
+     "zh": "對……有好處；受益",
+     "exEn": "The new park will benefit families in the area.",
+     "exZh": "新公園會讓這一帶的家庭受益。"
+    },
+    {
+     "en": "harvest",
+     "pos": "n.",
+     "ipa": "/ˈhɑːrvɪst/",
+     "zh": "收成；採收",
+     "exEn": "The rice harvest was good this year.",
+     "exZh": "今年稻米收成很好。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "In the past, the farm sold most of its produce at weekend markets, where sales depended heavily on the weather.",
+     "zh": "過去，農場大部分的蔬果都在週末市集賣，銷量非常看天氣。",
+     "breakdown": [
+      [
+       "most of its produce",
+       "它大部分的農產品"
+      ],
+      [
+       "where ...",
+       "在那裡……（關係副詞，補充說明市集）"
+      ],
+      [
+       "depended heavily on",
+       "非常依賴；很看"
+      ]
+     ]
+    },
+    {
+     "en": "Because the vegetables travel only a short distance, they can reach stores within a day of being picked.",
+     "zh": "因為蔬菜運送的距離很短，採收後一天內就能送到店裡。",
+     "breakdown": [
+      [
+       "travel only a short distance",
+       "只運送很短的距離"
+      ],
+      [
+       "within a day of being picked",
+       "採收後一天之內"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "HALVERTON — Fresh Basket, a supermarket chain with twelve stores in the Halverton area, announced on Tuesday that it has signed a two-year agreement with Green Hollow Farm, a family-run farm about 30 kilometers outside the city. Under the deal, the farm will supply vegetables and eggs to all twelve stores, and its products will be sold in a special section called \"From Our Neighbors.\"",
+     "zh": "哈爾弗頓報導——在哈爾弗頓地區有十二家分店的連鎖超市 Fresh Basket 星期二宣布，已經和綠谷農場簽下兩年的合約。綠谷農場是一座家庭經營的農場，位在市區外約 30 公里。根據這份協議，農場將供應蔬菜和雞蛋給全部十二家分店，產品會放在一個叫做「來自鄰居」的專區販售。"
+    },
+    {
+     "en": "For Green Hollow, the agreement means a steady income. In the past, the farm sold most of its produce at weekend markets, where sales depended heavily on the weather. \"A rainy Saturday could cost us half a week's income,\" said farm owner Irene Chou. \"Now we can plan our planting months ahead, because we know how much the stores will buy.\"",
+     "zh": "對綠谷農場來說，這份合約代表穩定的收入。過去，農場大部分的蔬果都在週末市集賣，銷量非常看天氣。「一個下雨的星期六，就可能讓我們少掉半個星期的收入，」農場主人周 Irene 說。「現在我們可以提前好幾個月規劃要種什麼，因為我們知道超市會買多少。」"
+    },
+    {
+     "en": "Fresh Basket says the partnership will also benefit shoppers. Because the vegetables travel only a short distance, they can reach stores within a day of being picked. The chain's purchasing director, Gavin Lo, said customer surveys showed a growing interest in local food. \"People want to know where their food comes from,\" he said. \"Each package will show the farm's name and the date of harvest.\"",
+     "zh": "Fresh Basket 表示，這次合作也會讓消費者受益。因為蔬菜運送的距離很短，採收後一天內就能送到店裡。這家連鎖超市的採購主管羅 Gavin 說，顧客問卷調查顯示，大家對在地食物越來越有興趣。「大家想知道自己的食物是從哪裡來的，」他說。「每一包都會標示農場名稱和採收日期。」"
+    },
+    {
+     "en": "The first deliveries are scheduled for early next month. If the program is successful, Fresh Basket plans to add two more local farms by the end of next year, including one that grows fruit.",
+     "zh": "第一批貨預定下個月初送達。如果這個計畫成功，Fresh Basket 打算在明年年底前再增加兩座在地農場合作，其中包括一座種水果的農場。"
+    }
+   ],
+   "gloss": {
+    "add": "加入",
+    "agreement": "合約；協議",
+    "ahead": "提前（months ahead 提前好幾個月）",
+    "all": "全部",
+    "announced": "宣布（過去式）",
+    "area": "區域",
+    "basket": "籃子",
+    "because": "因為",
+    "benefit": "對……有好處",
+    "buy": "買",
+    "called": "叫做；名為",
+    "chain": "連鎖店",
+    "city": "城市",
+    "comes": "來",
+    "cost": "使損失（cost us 讓我們少掉）",
+    "customer": "顧客",
+    "date": "日期",
+    "day": "天",
+    "deal": "協議；交易",
+    "deliveries": "送貨（複數）",
+    "depended": "依賴（depend on）",
+    "director": "主管；總監",
+    "distance": "距離",
+    "each": "每一個",
+    "early": "初；早的",
+    "eggs": "雞蛋（複數）",
+    "end": "結尾",
+    "family": "家庭（host family 寄宿家庭）",
+    "farm": "農場",
+    "farms": "農場（複數）",
+    "first": "第一",
+    "food": "食物",
+    "fresh": "新鮮的",
+    "fruit": "水果",
+    "green": "綠色的",
+    "growing": "越來越多的",
+    "grows": "種植",
+    "half": "一半",
+    "harvest": "收成；採收",
+    "has": "有",
+    "heavily": "大量地；很大程度地",
+    "if": "如果（what if 萬一）",
+    "including": "包括",
+    "income": "收入",
+    "interest": "興趣",
+    "kilometers": "公里（複數）",
+    "know": "認識；知道",
+    "local": "當地的",
+    "markets": "市集（複數）",
+    "means": "代表；意味著",
+    "month": "月",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "much": "很多",
+    "name": "名字",
+    "next": "下一個；明年（next year）",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "outside": "在…外面",
+    "owner": "老闆；擁有者",
+    "package": "包裝；一包",
+    "partnership": "合作關係",
+    "past": "過去（in the past）",
+    "people": "人們",
+    "picked": "採收（過去分詞）",
+    "plan": "計畫",
+    "plans": "計畫（複數）",
+    "planting": "種植",
+    "produce": "農產品（蔬果）",
+    "products": "產品（複數）",
+    "program": "計畫；課程",
+    "purchasing": "採購",
+    "rainy": "下雨的",
+    "reach": "送達",
+    "run": "經營（family-run 家庭經營的）",
+    "said": "說（say 的過去式）",
+    "sales": "銷量",
+    "saturday": "星期六",
+    "says": "說",
+    "scheduled": "預定（過去分詞）",
+    "section": "章節；一節",
+    "shoppers": "購物者；消費者",
+    "short": "短的",
+    "show": "標示",
+    "showed": "顯示（過去式）",
+    "signed": "簽名（過去式）",
+    "sold": "賣（過去式）",
+    "special": "特別的",
+    "steady": "穩定的",
+    "stores": "商店；分店（複數）",
+    "successful": "成功的",
+    "supermarket": "超市",
+    "supply": "供應",
+    "surveys": "問卷調查（複數）",
+    "travel": "運送；移動",
+    "tuesday": "星期二",
+    "twelve": "十二",
+    "two": "二",
+    "under": "根據（under the deal）",
+    "vegetables": "蔬菜（複數）",
+    "want": "想要",
+    "weather": "天氣",
+    "week": "星期",
+    "weekend": "週末",
+    "will": "將會",
+    "within": "在…之內",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A farm that is closing its weekend market",
+      "A new supermarket opening in Halverton",
+      "A study about the weather and farming",
+      "A business deal between a supermarket chain and a farm"
+     ],
+     "answer": 3,
+     "explain": "整篇在講 Fresh Basket 超市和綠谷農場簽兩年合約，由農場供應蔬菜和蛋。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Green Hollow Farm sell most of its products in the past?",
+     "options": [
+      "Online",
+      "At its own shop on the farm",
+      "At weekend markets",
+      "To restaurants"
+     ],
+     "answer": 2,
+     "explain": "第二段說農場過去「sold most of its produce at weekend markets」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What information will appear on each package?",
+     "options": [
+      "The price per kilogram",
+      "The farm's name and the harvest date",
+      "A recipe for the vegetables",
+      "The name of the store manager"
+     ],
+     "answer": 1,
+     "explain": "羅先生說每一包都會「show the farm's name and the date of harvest」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"steady\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "reliable",
+      "slow",
+      "extra",
+      "small"
+     ],
+     "answer": 0,
+     "explain": "跟以前看天氣、收入不固定相比，簽約後收入「steady」，就是穩定、可靠的，最接近 reliable。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was rain a problem for Green Hollow Farm in the past?",
+     "options": [
+      "It damaged the farm's trucks.",
+      "The supermarket refused wet vegetables.",
+      "The farm could not plant anything in the rain.",
+      "Fewer people likely came to the markets on rainy days."
+     ],
+     "answer": 3,
+     "explain": "市集的銷量「depended heavily on the weather」，下雨的星期六會少掉很多收入，可以推知下雨天去市集的人比較少。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Fresh Basket plan to do if the program is successful?",
+     "options": [
+      "Open twelve more stores",
+      "Buy Green Hollow Farm",
+      "Work with more local farms",
+      "Stop selling imported fruit"
+     ],
+     "answer": 2,
+     "explain": "最後一段說如果成功，打算「add two more local farms」，也就是和更多在地農場合作。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Scooter-Sharing Service Adds Ten New Stations",
+   "zhTitle": "電動機車共享服務擴點",
+   "topic": "交通",
+   "words": [
+    {
+     "en": "rent",
+     "pos": "v.",
+     "ipa": "/rent/",
+     "zh": "租用",
+     "exEn": "We rented bikes and rode around the lake.",
+     "exZh": "我們租了腳踏車繞湖騎了一圈。"
+    },
+    {
+     "en": "valid",
+     "pos": "adj.",
+     "ipa": "/ˈvælɪd/",
+     "zh": "有效的",
+     "exEn": "This ticket is valid for one month.",
+     "exZh": "這張票一個月內有效。"
+    },
+    {
+     "en": "commuter",
+     "pos": "n.",
+     "ipa": "/kəˈmjuːtɚ/",
+     "zh": "通勤者",
+     "exEn": "The morning train is full of commuters.",
+     "exZh": "早上的火車擠滿了通勤族。"
+    },
+    {
+     "en": "expansion",
+     "pos": "n.",
+     "ipa": "/ɪkˈspænʃən/",
+     "zh": "擴張；擴大",
+     "exEn": "The expansion of the airport will take three years.",
+     "exZh": "機場的擴建工程要花三年。"
+    },
+    {
+     "en": "complain",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/",
+     "zh": "抱怨；投訴",
+     "exEn": "Neighbors complained about the noise.",
+     "exZh": "鄰居投訴噪音。"
+    },
+    {
+     "en": "response",
+     "pos": "n.",
+     "ipa": "/rɪˈspɑːns/",
+     "zh": "回應（in response 作為回應）",
+     "exEn": "In response to the rain, the game was moved indoors.",
+     "exZh": "因為下雨，比賽改到室內進行。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Many users are commuters who ride from a train station to their office, a trip that is too long to walk but too short to make driving worthwhile.",
+     "zh": "很多使用者是通勤族，從火車站騎到辦公室——這段路走路嫌太遠，開車又嫌太近、不划算。",
+     "breakdown": [
+      [
+       "commuters who ride from ... to ...",
+       "從……騎到……的通勤族"
+      ],
+      [
+       "a trip that is too long to walk",
+       "走路嫌太遠的一段路（同位語補充說明）"
+      ],
+      [
+       "too short to make driving worthwhile",
+       "太近，開車不划算"
+      ]
+     ]
+    },
+    {
+     "en": "In response, ZipRoute says it will charge users a fee if they park outside a station, and it will hire six more workers to check stations throughout the day.",
+     "zh": "對此，ZipRoute 表示，使用者如果停在站點以外的地方就會被收費，公司也會再雇用六名員工，全天巡查各個站點。",
+     "breakdown": [
+      [
+       "In response",
+       "作為回應"
+      ],
+      [
+       "charge users a fee",
+       "向使用者收費"
+      ],
+      [
+       "throughout the day",
+       "一整天"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "ELMRIDGE — Riders in Elmridge will soon find it easier to rent an electric scooter. ZipRoute, a scooter-sharing company that started in the city two years ago, said on Wednesday that it will open ten new parking stations next month, bringing its total to 45. Most of the new stations will be located near train stations, college campuses, and the city's largest shopping area.",
+     "zh": "艾姆里奇報導——艾姆里奇的騎士很快就能更方便地租到電動機車了。兩年前在市內起步的機車共享公司 ZipRoute 星期三表示，下個月將新增十個停車站點，讓站點總數達到 45 個。新站點大多會設在火車站、大學校園和市內最大的購物區附近。"
+    },
+    {
+     "en": "The service works through a smartphone app. Users with a valid scooter license can find a nearby scooter, unlock it with their phone, and return it to any ZipRoute station. Rides cost one dollar to start, plus 20 cents per minute. Each scooter carries two helmets in a storage box under the seat.",
+     "zh": "這項服務是透過手機 App 使用的。持有有效機車駕照的使用者，可以找到附近的機車，用手機解鎖，再還到任何一個 ZipRoute 站點。騎乘起價一元，之後每分鐘加收 0.2 元。每台機車座墊下的置物箱裡都放有兩頂安全帽。"
+    },
+    {
+     "en": "According to the company, the number of rides has nearly doubled over the past year. Many users are commuters who ride from a train station to their office, a trip that is too long to walk but too short to make driving worthwhile. \"Our goal is to fill that gap,\" said ZipRoute's operations manager, Nadia Ferris. \"The new stations were chosen based on where our users most often start and end their trips.\"",
+     "zh": "根據公司的說法，過去一年騎乘次數幾乎翻倍。很多使用者是通勤族，從火車站騎到辦公室——這段路走路嫌太遠，開車又嫌太近、不划算。「我們的目標就是填補這個空缺，」ZipRoute 的營運經理 Nadia Ferris 說。「新站點是根據使用者最常出發和結束行程的地點來挑選的。」"
+    },
+    {
+     "en": "Not everyone is pleased with the expansion. Some shop owners have complained that scooters are sometimes left blocking sidewalks. In response, ZipRoute says it will charge users a fee if they park outside a station, and it will hire six more workers to check stations throughout the day.",
+     "zh": "不是每個人都樂見這次擴點。一些店家抱怨，機車有時候被亂停、擋住人行道。對此，ZipRoute 表示，使用者如果停在站點以外的地方就會被收費，公司也會再雇用六名員工，全天巡查各個站點。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "ago": "…以前",
+    "any": "任何",
+    "app": "應用程式；App",
+    "area": "區域",
+    "based": "以…為基礎",
+    "blocking": "擋住",
+    "box": "盒子",
+    "bringing": "使達到",
+    "campuses": "校園（複數）",
+    "carries": "載有；放有",
+    "cents": "分（貨幣單位，100 cents = 1 dollar）",
+    "charge": "收費",
+    "check": "檢查",
+    "chosen": "選擇（過去分詞）",
+    "city": "城市",
+    "college": "大學",
+    "commuters": "通勤者（複數）",
+    "company": "公司",
+    "complained": "抱怨（過去式）",
+    "cost": "費用為",
+    "day": "天",
+    "dollar": "元",
+    "doubled": "變成兩倍",
+    "driving": "開車",
+    "each": "每一個",
+    "easier": "比較容易的",
+    "electric": "電動的",
+    "end": "結束",
+    "everyone": "每個人",
+    "expansion": "擴張；擴點",
+    "fee": "費用",
+    "fill": "填補",
+    "find": "找到",
+    "gap": "空缺；缺口",
+    "goal": "目標",
+    "has": "有",
+    "have": "有",
+    "helmets": "安全帽（複數）",
+    "hire": "雇用",
+    "if": "如果（what if 萬一）",
+    "largest": "最大的",
+    "left": "被留在（某處）",
+    "license": "執照；駕照",
+    "located": "位於",
+    "long": "長的；很久",
+    "make": "做；製作",
+    "manager": "經理",
+    "many": "很多",
+    "minute": "分鐘",
+    "month": "月",
+    "more": "更多",
+    "most": "大部分",
+    "near": "近的",
+    "nearby": "附近的",
+    "nearly": "將近",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "number": "數量（the number of）",
+    "office": "辦公室",
+    "often": "常常",
+    "one": "一；一個",
+    "open": "開設",
+    "operations": "營運",
+    "outside": "在…外面",
+    "owners": "老闆；擁有者（複數）",
+    "park": "停（車）",
+    "parking": "停車",
+    "past": "過去的（over the past year）",
+    "per": "每",
+    "phone": "手機",
+    "pleased": "高興的",
+    "plus": "加上",
+    "rent": "租用",
+    "response": "回應（in response 作為回應）",
+    "return": "歸還",
+    "ride": "騎（車）",
+    "rides": "騎乘次數；搭乘（複數）",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "scooter": "機車；速克達",
+    "scooters": "機車",
+    "seat": "座位",
+    "service": "服務；customer service 客服",
+    "sharing": "共享（scooter-sharing 機車共享）",
+    "shop": "店",
+    "shopping": "購物",
+    "short": "短的",
+    "sidewalks": "人行道（複數）",
+    "six": "六",
+    "smartphone": "智慧型手機",
+    "some": "一些",
+    "sometimes": "有時候",
+    "soon": "很快",
+    "start": "開始",
+    "started": "開始",
+    "station": "站點",
+    "stations": "站點（複數）",
+    "storage": "置物",
+    "ten": "十",
+    "through": "透過",
+    "throughout": "在整個…期間",
+    "total": "總數",
+    "train": "火車",
+    "trip": "出門；旅程",
+    "trips": "行程（複數）",
+    "two": "二",
+    "under": "在…下面",
+    "unlock": "解鎖",
+    "users": "使用者（複數）",
+    "valid": "有效的",
+    "walk": "走路",
+    "wednesday": "星期三",
+    "will": "將會",
+    "workers": "工人",
+    "works": "運作",
+    "worthwhile": "值得的；划算的",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A scooter-sharing company adding more stations",
+      "A new law about scooter helmets",
+      "A train company buying electric scooters",
+      "A shopping area that is closing"
+     ],
+     "answer": 0,
+     "explain": "整篇在講 ZipRoute 下個月新增十個站點，以及相關的使用方式和爭議。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do users need in order to ride a ZipRoute scooter?",
+     "options": [
+      "A college student card",
+      "Their own helmet",
+      "A monthly pass",
+      "A valid scooter license"
+     ],
+     "answer": 3,
+     "explain": "第二段說「Users with a valid scooter license」才能使用。安全帽車上就有，不用自己帶。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where are the helmets kept?",
+     "options": [
+      "At each parking station",
+      "At the company office",
+      "In a storage box under the seat",
+      "In nearby shops"
+     ],
+     "answer": 2,
+     "explain": "第二段說每台車「carries two helmets in a storage box under the seat」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"worthwhile\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "dangerous",
+      "worth the effort",
+      "expensive",
+      "popular"
+     ],
+     "answer": 1,
+     "explain": "路程「too short to make driving worthwhile」是說太近了，開車不值得、不划算，最接近 worth the effort。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why will ZipRoute charge some users a fee?",
+     "options": [
+      "To stop scooters from being left on sidewalks",
+      "To pay for the new helmets",
+      "Because rides have become shorter",
+      "Because the scooters need more charging"
+     ],
+     "answer": 0,
+     "explain": "店家抱怨機車擋住人行道，公司「In response」對停在站點外的人收費，可以推知目的是減少亂停。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about how the new station locations were chosen?",
+     "options": [
+      "They were chosen by local shop owners.",
+      "They were all placed in parks.",
+      "They were picked at random.",
+      "They were based on data about users' trips."
+     ],
+     "answer": 3,
+     "explain": "Ferris 說新站點是「based on where our users most often start and end their trips」，表示公司是依照使用者的騎乘紀錄來選的。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Dance Studio Chain Opens Three New Locations",
+   "zhTitle": "舞蹈教室連鎖品牌展店",
+   "topic": "娛樂",
+   "words": [
+    {
+     "en": "routine",
+     "pos": "n.",
+     "ipa": "/ruːˈtiːn/",
+     "zh": "（一套）舞步；固定程序",
+     "exEn": "The team practiced the new routine every day.",
+     "exZh": "隊伍每天練習新的那套舞。"
+    },
+    {
+     "en": "inspire",
+     "pos": "v.",
+     "ipa": "/ɪnˈspaɪɚ/",
+     "zh": "啟發；給……靈感",
+     "exEn": "The movie was inspired by a true story.",
+     "exZh": "這部電影的靈感來自真實故事。"
+    },
+    {
+     "en": "founder",
+     "pos": "n.",
+     "ipa": "/ˈfaʊndɚ/",
+     "zh": "創辦人",
+     "exEn": "The founder of the club still comes to every meeting.",
+     "exZh": "社團的創辦人每次聚會都還會來。"
+    },
+    {
+     "en": "former",
+     "pos": "adj.",
+     "ipa": "/ˈfɔːrmɚ/",
+     "zh": "以前的；前任的",
+     "exEn": "Our coach is a former tennis player.",
+     "exZh": "我們的教練以前是網球選手。"
+    },
+    {
+     "en": "instructor",
+     "pos": "n.",
+     "ipa": "/ɪnˈstrʌktɚ/",
+     "zh": "教練；講師",
+     "exEn": "The swimming instructor showed us how to breathe.",
+     "exZh": "游泳教練教我們怎麼換氣。"
+    },
+    {
+     "en": "explore",
+     "pos": "v.",
+     "ipa": "/ɪkˈsplɔːr/",
+     "zh": "探索；研究（可能性）",
+     "exEn": "The school is exploring ways to save energy.",
+     "exZh": "學校正在研究節省能源的方法。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each class focuses on a single routine, which students learn step by step over four weeks.",
+     "zh": "每一期課程專心教一支舞，學生用四個星期一步一步學會。",
+     "breakdown": [
+      [
+       "focuses on",
+       "專注於"
+      ],
+      [
+       "a single routine",
+       "單單一支舞"
+      ],
+      [
+       ", which students learn ...",
+       "（補充說明）學生會……學會它"
+      ],
+      [
+       "step by step",
+       "一步一步地"
+      ]
+     ]
+    },
+    {
+     "en": "Having a clear goal, like the final video, gives them a reason to keep practicing.",
+     "zh": "有一個明確的目標，像是最後的影片，會讓他們有理由一直練下去。",
+     "breakdown": [
+      [
+       "Having a clear goal",
+       "有一個明確的目標（動名詞當主詞）"
+      ],
+      [
+       "gives them a reason to ...",
+       "給他們……的理由"
+      ],
+      [
+       "keep practicing",
+       "持續練習"
+      ]
+     ]
+    },
+    {
+     "en": "Ms. Wong said the company is also exploring online lessons for students who live too far from a studio, though no launch date has been set.",
+     "zh": "黃女士說，公司也在研究為住得離教室太遠的學生開設線上課程，不過還沒有決定推出日期。",
+     "breakdown": [
+      [
+       "is exploring",
+       "正在研究"
+      ],
+      [
+       "students who live too far from a studio",
+       "住得離教室太遠的學生"
+      ],
+      [
+       "no launch date has been set",
+       "還沒訂出推出日期"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "SUNVALE — Beatline Dance Studio, a chain that teaches dance routines inspired by K-pop music videos, will open three new locations in Sunvale this spring. The company currently runs five studios in nearby cities, and its classes are especially popular with teenagers and young adults.",
+     "zh": "桑維爾報導——教授 K-pop 音樂影片風格舞蹈的連鎖品牌 Beatline 舞蹈教室，今年春天將在桑維爾開設三家新分店。這家公司目前在鄰近城市經營五間教室，課程特別受到青少年和年輕人的歡迎。"
+    },
+    {
+     "en": "Each class focuses on a single routine, which students learn step by step over four weeks. On the last day, students can record a short video of the full dance in the studio, using professional lighting and cameras. \"Many of our students are shy at first,\" said founder Celine Wong, a former backup dancer. \"Having a clear goal, like the final video, gives them a reason to keep practicing.\"",
+     "zh": "每一期課程專心教一支舞，學生用四個星期一步一步學會。最後一天，學生可以在教室裡用專業的燈光和攝影機，錄一段完整舞蹈的短片。「我們很多學生一開始都很害羞，」創辦人黃 Celine 說，她以前是伴舞舞者。「有一個明確的目標，像是最後的影片，會讓他們有理由一直練下去。」"
+    },
+    {
+     "en": "Ms. Wong started the business six years ago in a rented room above a restaurant. Back then, she taught every class herself. Today, Beatline employs more than 40 instructors, and all of them must complete a three-month training program before teaching. The company also offers beginner classes for adults over 40, which have grown faster than expected.",
+     "zh": "黃女士六年前在一家餐廳樓上租了一個房間開始創業。那時候，每一堂課都是她自己教。如今，Beatline 雇用了 40 多位舞蹈老師，而且每位老師開始教課前，都必須完成三個月的培訓課程。公司也為 40 歲以上的成人開設初學班，這類課程的成長速度比預期還快。"
+    },
+    {
+     "en": "The new studios will each have two practice rooms and a small recording space. To celebrate the openings, Beatline will offer free trial classes during the first week. Ms. Wong said the company is also exploring online lessons for students who live too far from a studio, though no launch date has been set.",
+     "zh": "每間新教室都會有兩間練舞室和一個小型錄影空間。為了慶祝開幕，Beatline 第一週會提供免費體驗課。黃女士說，公司也在研究為住得離教室太遠的學生開設線上課程，不過還沒有決定推出日期。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "adults": "成人（複數）",
+    "ago": "…以前",
+    "all": "全部",
+    "back": "當時（back then）",
+    "backup": "後援的（backup dancer 伴舞舞者）",
+    "before": "在…之前",
+    "beginner": "初學者的",
+    "business": "生意",
+    "cameras": "攝影機（複數）",
+    "celebrate": "慶祝",
+    "chain": "鍊子",
+    "cities": "城市",
+    "class": "課；一期課程",
+    "classes": "課（複數）",
+    "clear": "清楚的",
+    "company": "公司",
+    "complete": "完成",
+    "currently": "目前",
+    "dance": "舞蹈；跳舞",
+    "dancer": "舞者",
+    "date": "日期",
+    "day": "天",
+    "during": "在…期間",
+    "each": "每一個",
+    "employs": "雇用",
+    "especially": "尤其",
+    "every": "每一個",
+    "expected": "預期（過去分詞）",
+    "exploring": "研究；探索",
+    "far": "遠的",
+    "faster": "更快",
+    "final": "最後的",
+    "first": "第一",
+    "five": "五",
+    "focuses": "專注（focus on）",
+    "former": "以前的",
+    "founder": "創辦人",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "gives": "給",
+    "goal": "目標",
+    "grown": "成長（過去分詞）",
+    "has": "有",
+    "have": "有",
+    "herself": "她自己",
+    "inspired": "受啟發",
+    "instructors": "老師（複數）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "keep": "一直（keep + V-ing）；保留",
+    "last": "最後的",
+    "launch": "上市；發表",
+    "learn": "學習",
+    "lessons": "課程（複數）",
+    "lighting": "燈光",
+    "like": "喜歡；像",
+    "live": "居住",
+    "locations": "分店；地點（複數）",
+    "many": "很多",
+    "month": "月",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "music": "音樂",
+    "must": "必須",
+    "nearby": "附近的",
+    "new": "新的",
+    "offer": "提供",
+    "offers": "提供",
+    "online": "網路上",
+    "open": "打開",
+    "openings": "開幕（複數）",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "popular": "受歡迎的",
+    "practice": "練習",
+    "practicing": "練習",
+    "professional": "專業的",
+    "program": "課程",
+    "reason": "原因",
+    "record": "錄製",
+    "recording": "錄影",
+    "rented": "租來的",
+    "restaurant": "餐廳",
+    "room": "房間",
+    "rooms": "房間（複數）",
+    "routine": "一套舞步；例行公事",
+    "routines": "（一套）舞步（複數）",
+    "runs": "經營",
+    "said": "說（say 的過去式）",
+    "set": "訂定（has been set 已訂好）",
+    "short": "短的",
+    "shy": "害羞的",
+    "single": "單一的；not a single 一個也沒有",
+    "six": "六",
+    "small": "小的",
+    "space": "空間；地盤",
+    "spring": "春天",
+    "started": "開始",
+    "step": "一步（step by step 一步一步）",
+    "students": "學生們",
+    "studio": "（舞蹈）教室；工作室",
+    "studios": "教室；工作室（複數）",
+    "taught": "教了（teach 的過去式）",
+    "teaches": "教",
+    "teaching": "教",
+    "teenagers": "青少年（複數）",
+    "though": "雖然（even though 即使）",
+    "three": "三",
+    "today": "今天",
+    "training": "訓練",
+    "trial": "試用的；體驗的",
+    "two": "二",
+    "using": "使用",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "will": "將會",
+    "years": "年；歲",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A dance competition for teenagers",
+      "The growth of a dance studio business",
+      "A new K-pop music video",
+      "A restaurant that offers dance shows"
+     ],
+     "answer": 1,
+     "explain": "整篇在講 Beatline 舞蹈教室要開三家新分店，也介紹了它的發展和未來計畫。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long does it take students to learn one routine?",
+     "options": [
+      "Four weeks",
+      "One week",
+      "Two weeks",
+      "Three months"
+     ],
+     "answer": 0,
+     "explain": "第二段說學生「learn step by step over four weeks」。三個月是老師的培訓時間。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What must instructors do before they start teaching?",
+     "options": [
+      "Record a music video",
+      "Teach a free trial class",
+      "Work at the studio for six years",
+      "Finish a three-month training program"
+     ],
+     "answer": 3,
+     "explain": "第三段說老師「must complete a three-month training program before teaching」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"exploring\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "traveling to",
+      "refusing",
+      "considering",
+      "finishing"
+     ],
+     "answer": 2,
+     "explain": "公司「is exploring online lessons」，而且還沒有推出日期，意思是正在考慮、研究，最接近 considering。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the classes for adults over 40?",
+     "options": [
+      "They are taught only online.",
+      "More people have joined them than the company predicted.",
+      "They will end this spring.",
+      "They are more expensive than other classes."
+     ],
+     "answer": 1,
+     "explain": "文中說這些課「have grown faster than expected」，表示參加的人比公司原本預估的多。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Ms. Wong, why do students record a final video?",
+     "options": [
+      "To give them a goal that keeps them practicing",
+      "To enter a contest",
+      "To help the studio advertise",
+      "To get a certificate"
+     ],
+     "answer": 0,
+     "explain": "黃女士說明確的目標像是最後的影片「gives them a reason to keep practicing」，讓學生有動力持續練習。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Game Studio Delays Release of Its Next Title",
+   "zhTitle": "遊戲公司延後新作發售",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "anticipated",
+     "pos": "adj.",
+     "ipa": "/ænˈtɪsəˌpeɪtɪd/",
+     "zh": "備受期待的",
+     "exEn": "The band's new album is one of the most anticipated of the year.",
+     "exZh": "這個樂團的新專輯是今年最受期待的專輯之一。"
+    },
+    {
+     "en": "release",
+     "pos": "v.",
+     "ipa": "/rɪˈliːs/",
+     "zh": "發行；推出",
+     "exEn": "The singer will release a new song next week.",
+     "exZh": "這位歌手下週會推出新歌。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːləˌdʒaɪz/",
+     "zh": "道歉",
+     "exEn": "He apologized for being late.",
+     "exZh": "他為遲到道歉。"
+    },
+    {
+     "en": "patience",
+     "pos": "n.",
+     "ipa": "/ˈpeɪʃəns/",
+     "zh": "耐心",
+     "exEn": "Thank you for your patience while we fix the problem.",
+     "exZh": "在我們處理問題期間，感謝您的耐心等候。"
+    },
+    {
+     "en": "refund",
+     "pos": "n.",
+     "ipa": "/ˈriːfʌnd/",
+     "zh": "退款",
+     "exEn": "The shoes were too small, so I asked for a refund.",
+     "exZh": "鞋子太小了，所以我要求退款。"
+    },
+    {
+     "en": "reputation",
+     "pos": "n.",
+     "ipa": "/ˌrepjəˈteɪʃən/",
+     "zh": "名聲；聲譽",
+     "exEn": "The restaurant has a reputation for great noodles.",
+     "exZh": "這家餐廳以好吃的麵出名。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We would rather delay the launch than release something we're not proud of.",
+     "zh": "我們寧可延後上市，也不要推出一款自己不引以為傲的作品。",
+     "breakdown": [
+      [
+       "would rather A than B",
+       "寧可 A 也不要 B"
+      ],
+      [
+       "delay the launch",
+       "延後上市"
+      ],
+      [
+       "something we're not proud of",
+       "我們不引以為傲的東西"
+      ]
+     ]
+    },
+    {
+     "en": "Players who pre-ordered the game will receive a bonus costume for their character as a thank-you for their patience.",
+     "zh": "預購遊戲的玩家會收到一套角色的額外服裝，感謝他們耐心等候。",
+     "breakdown": [
+      [
+       "Players who pre-ordered the game",
+       "預購了遊戲的玩家"
+      ],
+      [
+       "a bonus costume",
+       "一套額外的服裝"
+      ],
+      [
+       "as a thank-you for ...",
+       "作為對……的謝禮"
+      ]
+     ]
+    },
+    {
+     "en": "Industry watchers say the decision is unlikely to hurt the studio's reputation, since its previous two games were both praised for their quality.",
+     "zh": "業界觀察人士說，這個決定應該不太會傷害這家工作室的名聲，因為它前兩款遊戲的品質都受到好評。",
+     "breakdown": [
+      [
+       "is unlikely to",
+       "不太可能"
+      ],
+      [
+       "since ...",
+       "因為……"
+      ],
+      [
+       "were praised for",
+       "因……受到稱讚"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "NORTHGATE — Lanternfox Games announced on Monday that its highly anticipated adventure game, Moonfern Kingdom, will be released in March of next year instead of this October. The studio, which has about 60 employees, said the extra five months would be used to fix bugs and improve the game's performance on older tablets and phones.",
+     "zh": "諾斯蓋特報導——Lanternfox 遊戲公司星期一宣布，備受期待的冒險遊戲《月蕨王國》將延到明年三月發售，而不是原訂的今年十月。這家約有 60 名員工的工作室表示，多出來的五個月會用來修正程式錯誤，並改善遊戲在舊款平板和手機上的運作表現。"
+    },
+    {
+     "en": "In a video message posted on the company's website, creative director Julian Park apologized to fans. \"We know many of you have been waiting a long time, and we're sorry to make you wait even longer,\" he said. \"But during testing, we found that the game ran too slowly on some devices. We would rather delay the launch than release something we're not proud of.\"",
+     "zh": "創意總監 Julian Park 在公司網站上發布的影片中向玩家道歉。「我們知道很多人已經等了很久，很抱歉要讓大家再等更久，」他說。「但在測試時，我們發現遊戲在某些裝置上跑得太慢。我們寧可延後上市，也不要推出一款自己不引以為傲的作品。」"
+    },
+    {
+     "en": "Moonfern Kingdom was first revealed two years ago, and a free demo released last spring has been downloaded more than one million times. Players who pre-ordered the game will receive a bonus costume for their character as a thank-you for their patience. Those who wish to cancel their orders can request a full refund from the online store where they made the purchase.",
+     "zh": "《月蕨王國》在兩年前首次公開，去年春天推出的免費試玩版下載次數已經超過一百萬次。預購遊戲的玩家會收到一套角色的額外服裝，感謝他們耐心等候。想取消訂單的人，可以向當初購買的線上商店申請全額退款。"
+    },
+    {
+     "en": "Delays are common in the game industry, where projects often take longer than planned. Industry watchers say the decision is unlikely to hurt the studio's reputation, since its previous two games were both praised for their quality. However, the delay means Lanternfox will have no new releases this year, which could lower its earnings.",
+     "zh": "在遊戲產業，延期很常見，因為開發案常常比原本計畫的花更多時間。業界觀察人士說，這個決定應該不太會傷害這家工作室的名聲，因為它前兩款遊戲的品質都受到好評。不過，延期代表 Lanternfox 今年不會有新作推出，這可能會讓它的收入減少。"
+    }
+   ],
+   "gloss": {
+    "adventure": "冒險",
+    "ago": "…以前",
+    "announced": "宣布（過去式）",
+    "anticipated": "備受期待的",
+    "apologized": "道歉（過去式）",
+    "bonus": "額外的；贈送的",
+    "both": "兩個都",
+    "bugs": "程式錯誤（複數）",
+    "cancel": "取消",
+    "character": "（遊戲）角色",
+    "common": "常見的",
+    "company's": "公司的",
+    "costume": "（節日）服裝；戲服",
+    "creative": "創意的",
+    "decision": "決定",
+    "delay": "延誤；延後",
+    "demo": "試玩版",
+    "devices": "裝置（複數）",
+    "director": "總監",
+    "downloaded": "下載（過去式）",
+    "during": "在…期間",
+    "earnings": "收入；盈餘",
+    "employees": "員工（複數）",
+    "even": "甚至；連",
+    "extra": "額外的",
+    "fans": "粉絲",
+    "first": "第一",
+    "five": "五",
+    "fix": "修理",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "full": "滿的",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "has": "有",
+    "have": "有",
+    "highly": "非常；高度地",
+    "however": "然而；不過",
+    "hurt": "傷害",
+    "improve": "改善；進步",
+    "industry": "產業",
+    "instead": "反而；代替",
+    "know": "認識；知道",
+    "last": "最後的",
+    "launch": "上市；發表",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "lower": "降低",
+    "made": "做出（made the purchase 購買）",
+    "make": "做；製作",
+    "many": "很多",
+    "march": "三月",
+    "means": "意思是",
+    "message": "訊息",
+    "million": "百萬",
+    "monday": "星期一",
+    "months": "月（複數）",
+    "more": "更多",
+    "new": "新的",
+    "next": "明年（next year）",
+    "october": "十月",
+    "often": "常常",
+    "older": "較舊的",
+    "one": "一；一個",
+    "online": "網路上",
+    "ordered": "訂購（pre-ordered 預購）",
+    "orders": "訂單（複數）",
+    "park": "Park（人名，姓氏）",
+    "patience": "耐心",
+    "performance": "（運作）效能",
+    "phones": "手機",
+    "planned": "計畫（過去式）",
+    "players": "玩家（複數）",
+    "posted": "發布（過去式）",
+    "praised": "稱讚",
+    "pre": "預先（pre-order 預購）",
+    "previous": "之前的",
+    "projects": "開發案（複數）",
+    "proud": "以…為榮",
+    "purchase": "購買",
+    "quality": "品質",
+    "ran": "運作；跑（run 的過去式）",
+    "rather": "寧願（would rather）",
+    "receive": "收到",
+    "refund": "退款",
+    "release": "發行；推出",
+    "released": "發行；推出（過去分詞）",
+    "releases": "新作（複數）",
+    "reputation": "聲譽",
+    "request": "申請；要求",
+    "revealed": "公開；揭露（過去分詞）",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "since": "自從",
+    "slowly": "慢慢地",
+    "some": "一些",
+    "something": "某個東西",
+    "sorry": "抱歉",
+    "spring": "春天",
+    "store": "商店",
+    "studio": "工作室",
+    "tablets": "平板",
+    "take": "花（時間）",
+    "testing": "測試",
+    "thank": "謝謝",
+    "time": "時間；次",
+    "times": "次",
+    "two": "二",
+    "unlikely": "不太可能的",
+    "used": "使用",
+    "video": "影片",
+    "wait": "等",
+    "waiting": "等待",
+    "watchers": "觀察者（industry watchers 業界觀察人士）",
+    "website": "網站",
+    "will": "將會",
+    "wish": "希望；許願",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main purpose of the article?",
+     "options": [
+      "To review a new adventure game",
+      "To announce that a game studio is hiring",
+      "To report that a game will come out later than planned",
+      "To explain how to download a free demo"
+     ],
+     "answer": 2,
+     "explain": "文章一開頭就說《月蕨王國》從今年十月延到明年三月，整篇都在講延期的原因和影響。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was the release of Moonfern Kingdom delayed?",
+     "options": [
+      "The studio lost some employees.",
+      "The game ran too slowly on some devices.",
+      "The online store closed.",
+      "The story was not finished."
+     ],
+     "answer": 1,
+     "explain": "Park 說測試時發現遊戲「ran too slowly on some devices」，所以要延期修正。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will players who pre-ordered the game receive?",
+     "options": [
+      "A bonus costume for their character",
+      "A free demo",
+      "A full refund",
+      "A second game for free"
+     ],
+     "answer": 0,
+     "explain": "第三段說預購玩家「will receive a bonus costume for their character」。退款是想取消的人才申請。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"revealed\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "repaired",
+      "sold out",
+      "finished",
+      "shown to the public"
+     ],
+     "answer": 3,
+     "explain": "遊戲「was first revealed two years ago」是指兩年前第一次對外公開，最接近 shown to the public。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What can be inferred from the number of demo downloads?",
+     "options": [
+      "The game will be free when it is released.",
+      "The demo had many bugs.",
+      "Many players are interested in the game.",
+      "Most players have already canceled their orders."
+     ],
+     "answer": 2,
+     "explain": "試玩版下載超過一百萬次，可以推知很多玩家對這款遊戲有興趣，這也呼應文中說它「highly anticipated」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the article, what is one possible negative effect of the delay?",
+     "options": [
+      "Fans will no longer trust the studio.",
+      "The studio may earn less money this year.",
+      "The studio will have to cancel its next game.",
+      "Older tablets will not be able to run the game."
+     ],
+     "answer": 1,
+     "explain": "最後一段說延期代表今年沒有新作，「which could lower its earnings」，可能讓收入減少。觀察人士反而認為名聲不太會受影響。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Software Firm Opens Downtown Office, Plans to Hire 150",
+   "zhTitle": "軟體公司進駐市中心、計畫招募 150 人",
+   "topic": "商業",
+   "words": [
+    {
+     "en": "hire",
+     "pos": "v.",
+     "ipa": "/haɪɚ/",
+     "zh": "雇用；招募",
+     "exEn": "The shop hired two students for the summer.",
+     "exZh": "這家店暑假雇了兩個學生。"
+    },
+    {
+     "en": "internship",
+     "pos": "n.",
+     "ipa": "/ˈɪntɝːnʃɪp/",
+     "zh": "實習（工作）",
+     "exEn": "She did an internship at a newspaper last summer.",
+     "exZh": "她去年夏天在一家報社實習。"
+    },
+    {
+     "en": "applicant",
+     "pos": "n.",
+     "ipa": "/ˈæplɪkənt/",
+     "zh": "申請人；應徵者",
+     "exEn": "Each applicant must send a short video.",
+     "exZh": "每位申請人都必須寄一段短片。"
+    },
+    {
+     "en": "renovate",
+     "pos": "v.",
+     "ipa": "/ˈrenəˌveɪt/",
+     "zh": "翻修；整修",
+     "exEn": "They renovated the old house before moving in.",
+     "exZh": "他們搬進去之前先翻修了那棟老房子。"
+    },
+    {
+     "en": "occupy",
+     "pos": "v.",
+     "ipa": "/ˈɑːkjəˌpaɪ/",
+     "zh": "占用；使用（空間）",
+     "exEn": "The library occupies the whole third floor.",
+     "exZh": "圖書館占了整個三樓。"
+    },
+    {
+     "en": "struggle",
+     "pos": "v.",
+     "ipa": "/ˈstrʌɡəl/",
+     "zh": "艱難掙扎；經營困難",
+     "exEn": "The small team struggled to finish the project on time.",
+     "exZh": "這個小團隊很辛苦才準時完成計畫。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The company plans to hire about 150 people over the next 18 months, making it one of the largest employers to move into the area in recent years.",
+     "zh": "公司計畫在未來 18 個月內招募約 150 人，成為近年來搬進這一帶規模最大的雇主之一。",
+     "breakdown": [
+      [
+       "over the next 18 months",
+       "在接下來的 18 個月內"
+      ],
+      [
+       "making it one of ...",
+       "（分詞構句）使它成為……之一"
+      ],
+      [
+       "in recent years",
+       "近年來"
+      ]
+     ]
+    },
+    {
+     "en": "\"We care more about what you can build than where you studied,\" said hiring manager Holly Su.",
+     "zh": "「比起你在哪裡讀書，我們更在乎你能做出什麼，」招募經理蘇 Holly 說。",
+     "breakdown": [
+      [
+       "care more about A than B",
+       "在乎 A 多過 B"
+      ],
+      [
+       "what you can build",
+       "你能做出什麼"
+      ],
+      [
+       "where you studied",
+       "你在哪裡讀書"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "PORT ASHFORD — Pinewell Software, a company that makes scheduling apps for schools and clinics, officially opened its new office in downtown Port Ashford on Thursday. The company plans to hire about 150 people over the next 18 months, making it one of the largest employers to move into the area in recent years.",
+     "zh": "阿什福德港報導——專門為學校和診所開發排程 App 的 Pinewell 軟體公司，星期四在阿什福德港市中心的新辦公室正式開幕。公司計畫在未來 18 個月內招募約 150 人，成為近年來搬進這一帶規模最大的雇主之一。"
+    },
+    {
+     "en": "Most of the openings are for software engineers, designers, and customer support staff. In addition, Pinewell is creating a paid internship program for university students, who will work on real projects alongside experienced employees. Applicants do not need a computer science degree, according to the company. \"We care more about what you can build than where you studied,\" said hiring manager Holly Su.",
+     "zh": "大部分的職缺是軟體工程師、設計師和客服人員。此外，Pinewell 也在為大學生規劃有薪實習計畫，實習生會和資深員工一起參與真正的專案。公司表示，應徵者不一定要有資訊工程學位。「比起你在哪裡讀書，我們更在乎你能做出什麼，」招募經理蘇 Holly 說。"
+    },
+    {
+     "en": "The office occupies two floors of a renovated factory building near the riverside park. It includes a rooftop garden, a quiet library room, and a cafeteria that serves free lunch on Fridays. Employees will be allowed to work from home up to two days a week.",
+     "zh": "辦公室占用河濱公園附近一棟翻修過的舊工廠的兩層樓。裡面有屋頂花園、一間安靜的圖書室，還有一間星期五提供免費午餐的員工餐廳。員工每週最多可以在家工作兩天。"
+    },
+    {
+     "en": "City officials welcomed the news. The downtown area has struggled since several large stores closed during the past decade, and local business owners hope the new workers will bring more customers to nearby restaurants and shops. Pinewell chose Port Ashford partly because of its lower rents and its location just one hour by train from the capital. Those interested in applying can visit the careers page on the company's website.",
+     "zh": "市府官員對這個消息表示歡迎。過去十年間好幾家大型商店關門後，市中心的景氣一直很辛苦，當地店家希望這些新上班族能替附近的餐廳和商店帶來更多客人。Pinewell 選擇阿什福德港，部分原因是這裡租金較低，而且搭火車到首都只要一小時。有興趣應徵的人可以到公司網站的徵才頁面查看。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "addition": "增加（in addition 此外）",
+    "allowed": "允許",
+    "alongside": "在……旁邊；和……一起",
+    "applying": "應徵；申請",
+    "apps": "應用程式",
+    "area": "區域",
+    "because": "因為",
+    "bring": "帶來",
+    "build": "打造；做出",
+    "building": "建築物",
+    "business": "生意",
+    "cafeteria": "學生餐廳",
+    "capital": "首都",
+    "care": "在乎",
+    "careers": "職涯；徵才（careers page 徵才頁面）",
+    "chose": "選擇（choose 的過去式）",
+    "city": "城市",
+    "clinics": "診所（複數）",
+    "closed": "關門（過去式）",
+    "company": "公司",
+    "company's": "公司的",
+    "computer": "電腦",
+    "creating": "建立",
+    "customer": "顧客",
+    "customers": "顧客（複數）",
+    "days": "天（複數）",
+    "decade": "十年；年代",
+    "degree": "學位",
+    "designers": "設計師（複數）",
+    "downtown": "市中心（的）",
+    "during": "在…期間",
+    "employees": "員工（複數）",
+    "employers": "雇主（複數）",
+    "engineers": "工程師（複數）",
+    "experienced": "有經驗的",
+    "factory": "工廠",
+    "floors": "樓層（複數）",
+    "free": "免費的；空閒的",
+    "fridays": "每個星期五",
+    "garden": "花園",
+    "has": "有",
+    "hire": "雇用；招募",
+    "hiring": "招募（hiring manager 招募經理）",
+    "home": "家",
+    "hope": "希望",
+    "hour": "小時",
+    "includes": "包含",
+    "interested": "有興趣的",
+    "internship": "實習",
+    "large": "大的",
+    "largest": "最大的",
+    "library": "圖書館",
+    "local": "當地的",
+    "location": "位置",
+    "lower": "更低",
+    "lunch": "午餐",
+    "makes": "做",
+    "making": "製作",
+    "manager": "經理",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "move": "搬（move into 搬進）",
+    "near": "近的",
+    "nearby": "附近的",
+    "need": "需要",
+    "new": "新的",
+    "news": "消息",
+    "next": "接下來的",
+    "occupies": "占用",
+    "office": "辦公室",
+    "officially": "正式地",
+    "officials": "官員（複數）",
+    "one": "一；一個",
+    "opened": "開設（過去式）",
+    "openings": "職缺（複數）",
+    "owners": "老闆（複數）",
+    "page": "頁",
+    "paid": "有薪的",
+    "park": "公園",
+    "partly": "部分地",
+    "past": "經過",
+    "people": "人們",
+    "plans": "計畫（複數）",
+    "program": "計畫；課程",
+    "projects": "專案（複數）",
+    "quiet": "安靜的",
+    "real": "真的",
+    "recent": "最近的",
+    "renovated": "翻修過的",
+    "rents": "租金（複數）",
+    "restaurants": "餐廳（複數）",
+    "riverside": "河濱的",
+    "rooftop": "屋頂的",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "scheduling": "排程",
+    "schools": "學校（複數）",
+    "science": "科學（computer science 資訊工程）",
+    "serves": "供應",
+    "several": "幾個",
+    "shops": "商店（複數）",
+    "since": "自從",
+    "software": "軟體",
+    "staff": "員工",
+    "stores": "商店（複數）",
+    "struggled": "陷入困境；經營困難",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "support": "客服；支持",
+    "thursday": "星期四",
+    "train": "火車",
+    "two": "二",
+    "university": "大學",
+    "visit": "前往；瀏覽（網頁）",
+    "website": "網站",
+    "week": "星期",
+    "welcomed": "歡迎（過去式）",
+    "will": "將會",
+    "work": "工作；作品",
+    "workers": "上班族；員工（複數）",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A factory that is closing near the river",
+      "A new train line to the capital",
+      "A university starting a computer science program",
+      "A software company opening an office and planning to hire workers"
+     ],
+     "answer": 3,
+     "explain": "整篇在講 Pinewell 軟體公司在市中心開新辦公室，並計畫招募約 150 人。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Ms. Su, what matters most when the company looks at applicants?",
+     "options": [
+      "Which university they went to",
+      "Whether they have a computer science degree",
+      "What they are able to create",
+      "How close they live to the office"
+     ],
+     "answer": 2,
+     "explain": "蘇經理說「We care more about what you can build than where you studied」，最在乎的是應徵者能做出什麼。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is NOT mentioned as a feature of the new office?",
+     "options": [
+      "A rooftop garden",
+      "A fitness room",
+      "A quiet library room",
+      "Free lunch on Fridays"
+     ],
+     "answer": 1,
+     "explain": "屋頂花園、圖書室、星期五免費午餐都有提到，只有健身房沒提到。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"occupies\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "uses",
+      "repairs",
+      "sells",
+      "designs"
+     ],
+     "answer": 0,
+     "explain": "「The office occupies two floors」是說辦公室占用、使用了兩層樓，最接近 uses。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why are local business owners most likely pleased with the news?",
+     "options": [
+      "They will get free software from Pinewell.",
+      "They plan to apply for jobs at Pinewell.",
+      "Their rents will go down.",
+      "They expect more people to spend money in the area."
+     ],
+     "answer": 3,
+     "explain": "第四段說店家希望新員工「will bring more customers to nearby restaurants and shops」，可以推知他們期待生意變好。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about downtown Port Ashford?",
+     "options": [
+      "It is the capital of the country.",
+      "Its rents are the highest in the region.",
+      "It has lost some businesses in recent years.",
+      "It has no train station."
+     ],
+     "answer": 2,
+     "explain": "文中說好幾家大型商店關門後，市中心「has struggled」，可以推知這一帶近年流失了一些商家。而且它離首都還要一小時車程，不是首都。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Online Retailer Brings Robots into Its Warehouse",
+   "zhTitle": "網路商店用機器人改造倉庫",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "install",
+     "pos": "v.",
+     "ipa": "/ɪnˈstɔːl/",
+     "zh": "安裝；設置",
+     "exEn": "The school installed new lights in the gym.",
+     "exZh": "學校在體育館裝了新的燈。"
+    },
+    {
+     "en": "significant",
+     "pos": "adj.",
+     "ipa": "/sɪɡˈnɪfɪkənt/",
+     "zh": "顯著的；重大的",
+     "exEn": "There was a significant drop in sales last month.",
+     "exZh": "上個月的銷售量大幅下滑。"
+    },
+    {
+     "en": "shift",
+     "pos": "n.",
+     "ipa": "/ʃɪft/",
+     "zh": "輪班；班次",
+     "exEn": "My mom works the night shift at the hospital.",
+     "exZh": "我媽媽在醫院上夜班。"
+    },
+    {
+     "en": "automation",
+     "pos": "n.",
+     "ipa": "/ˌɔːtəˈmeɪʃən/",
+     "zh": "自動化",
+     "exEn": "Automation has changed how cars are made.",
+     "exZh": "自動化改變了汽車的製造方式。"
+    },
+    {
+     "en": "eliminate",
+     "pos": "v.",
+     "ipa": "/ɪˈlɪməˌneɪt/",
+     "zh": "消除；淘汰",
+     "exEn": "The new system will eliminate paper forms.",
+     "exZh": "新系統會淘汰紙本表格。"
+    },
+    {
+     "en": "monitor",
+     "pos": "v.",
+     "ipa": "/ˈmɑːnɪtɚ/",
+     "zh": "監看；監控",
+     "exEn": "Nurses monitor the patients all night.",
+     "exZh": "護理師整晚都在留意病人的狀況。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Before the upgrade, an employee filling orders could walk more than 15 kilometers during a single shift.",
+     "zh": "升級之前，負責撿貨的員工一個班可能要走超過 15 公里。",
+     "breakdown": [
+      [
+       "an employee filling orders",
+       "負責撿貨出單的員工（分詞修飾名詞）"
+      ],
+      [
+       "during a single shift",
+       "在一個班之內"
+      ]
+     ]
+    },
+    {
+     "en": "Instead, some workers have been trained to monitor and repair the robots, positions that pay more than their previous roles.",
+     "zh": "相反地，部分員工接受訓練，負責監看和維修機器人，這些職位的薪水比他們原本的工作高。",
+     "breakdown": [
+      [
+       "Instead",
+       "相反地；反而"
+      ],
+      [
+       "have been trained to",
+       "已經接受訓練去……"
+      ],
+      [
+       "positions that pay more than ...",
+       "（同位語）比……薪水更高的職位"
+      ]
+     ]
+    },
+    {
+     "en": "Some employees say the faster pace makes their shifts more tiring, even though they walk less.",
+     "zh": "有些員工說，雖然走的路變少了，但工作節奏變快，反而讓輪班更累。",
+     "breakdown": [
+      [
+       "the faster pace",
+       "更快的節奏"
+      ],
+      [
+       "makes their shifts more tiring",
+       "讓他們的輪班更累"
+      ],
+      [
+       "even though",
+       "雖然；即使"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "ELMSTEAD — Cartwell, an online store that sells home goods and office supplies, has completed a major upgrade at its warehouse in Elmstead. Over the past six months, the company installed about 200 small robots that carry shelves of products to workers, so that workers no longer have to walk up and down long rows to find items.",
+     "zh": "艾姆斯特德報導——販售居家用品和辦公文具的網路商店 Cartwell，已經完成艾姆斯特德倉庫的大規模升級。過去六個月，公司裝設了約 200 台小型機器人，負責把整座貨架的商品載到員工面前，員工不必再於長長的貨架走道間來回走動找貨。"
+    },
+    {
+     "en": "The change has made a significant difference. Before the upgrade, an employee filling orders could walk more than 15 kilometers during a single shift. Now, workers stay at packing stations while the robots bring the shelves to them. According to the company, the warehouse can now process about 40 percent more orders per day, and most customers receive their packages one day sooner than before.",
+     "zh": "這項改變帶來了顯著的差別。升級之前，負責撿貨的員工一個班可能要走超過 15 公里。現在，員工待在包裝站，由機器人把貨架送過來。公司表示，倉庫現在每天能處理的訂單多了約四成，大部分顧客也比以前早一天收到包裹。"
+    },
+    {
+     "en": "Many people worry that automation will eliminate jobs, but Cartwell says it has not laid off any warehouse employees. Instead, some workers have been trained to monitor and repair the robots, positions that pay more than their previous roles. \"The robots handle the walking, and our people handle the thinking,\" said warehouse director Oscar Lin. \"Our staff now spend more of their time checking quality and solving problems.\"",
+     "zh": "很多人擔心自動化會讓工作消失，但 Cartwell 表示沒有裁掉任何倉庫員工。相反地，部分員工接受訓練，負責監看和維修機器人，這些職位的薪水比他們原本的工作高。「走路交給機器人，動腦交給我們的人，」倉庫主管林 Oscar 說。「我們的員工現在把更多時間花在檢查品質和解決問題上。」"
+    },
+    {
+     "en": "Not every worker has welcomed the change, however. Some employees say the faster pace makes their shifts more tiring, even though they walk less. Cartwell says it is reviewing break schedules and will ask staff for feedback before installing robots at its second warehouse next year.",
+     "zh": "不過，並不是每位員工都歡迎這項改變。有些員工說，雖然走的路變少了，但工作節奏變快，反而讓輪班更累。Cartwell 表示正在檢討休息時間的安排，明年在第二座倉庫裝設機器人之前，也會先徵詢員工的意見。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "any": "任何",
+    "ask": "問；要求",
+    "automation": "自動化",
+    "before": "在…之前",
+    "break": "休息（lunch break 午休）",
+    "bring": "帶來",
+    "carry": "載運",
+    "change": "改變",
+    "checking": "檢查",
+    "company": "公司",
+    "completed": "完成（過去分詞）",
+    "customers": "顧客（複數）",
+    "day": "天",
+    "difference": "不同；差別",
+    "director": "主管",
+    "down": "向下",
+    "during": "在…期間",
+    "eliminate": "消除；使消失",
+    "employee": "員工",
+    "employees": "員工（複數）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "faster": "更快",
+    "feedback": "回饋意見",
+    "filling": "處理（訂單）；撿貨",
+    "find": "找到",
+    "goods": "用品；商品",
+    "handle": "處理；負責",
+    "has": "有",
+    "have": "有",
+    "home": "居家（home goods 居家用品）",
+    "however": "然而；不過",
+    "installed": "安裝（過去式）",
+    "installing": "安裝",
+    "instead": "反而；代替",
+    "items": "物品；項目",
+    "jobs": "工作（複數）",
+    "kilometers": "公里（複數）",
+    "laid": "lay off 裁員（過去分詞）",
+    "less": "更少的",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "made": "做（過去式）",
+    "major": "大規模的；重大的",
+    "makes": "做",
+    "many": "很多",
+    "monitor": "監看",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "next": "旁邊；下一個",
+    "now": "現在",
+    "office": "辦公室",
+    "one": "一；一個",
+    "online": "網路上的",
+    "orders": "訂單（複數）",
+    "pace": "節奏；速度",
+    "packages": "包裹（複數）",
+    "packing": "包裝",
+    "past": "經過",
+    "pay": "支付（薪水）",
+    "people": "人們",
+    "per": "每",
+    "percent": "百分之…",
+    "positions": "職位（複數）",
+    "previous": "之前的",
+    "problems": "問題（複數）",
+    "process": "處理",
+    "products": "產品（複數）",
+    "quality": "品質",
+    "receive": "收到",
+    "repair": "維修",
+    "reviewing": "檢討；重新審視",
+    "robots": "機器人（複數）",
+    "roles": "職務；角色（複數）",
+    "rows": "排；走道（複數）",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "says": "說",
+    "schedules": "時間表",
+    "second": "第二的",
+    "sells": "賣",
+    "shelves": "貨架（複數）",
+    "shift": "輪班；班次",
+    "shifts": "輪班；班次（複數）",
+    "significant": "顯著的",
+    "single": "單一的（a single shift 一個班）",
+    "six": "六",
+    "small": "小的",
+    "solving": "解決",
+    "some": "一些",
+    "sooner": "更早",
+    "spend": "花（時間）",
+    "staff": "員工",
+    "stations": "站；工作區（複數）",
+    "stay": "住；待",
+    "store": "商店",
+    "supplies": "用品（office supplies 辦公文具）",
+    "thinking": "想；思考",
+    "though": "雖然（even though 即使）",
+    "time": "時間；次",
+    "tiring": "累人的",
+    "trained": "訓練（過去式）",
+    "upgrade": "升級",
+    "walk": "走路",
+    "walking": "走路",
+    "warehouse": "倉庫",
+    "welcomed": "歡迎（過去分詞）",
+    "while": "而；當…的時候",
+    "will": "將會",
+    "worker": "員工；工人",
+    "workers": "員工（複數）",
+    "worry": "擔心",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "How a company has used robots to change its warehouse work",
+      "A company that sells robots to other businesses",
+      "Why an online store is closing its warehouse",
+      "A new delivery service for office supplies"
+     ],
+     "answer": 0,
+     "explain": "整篇在講 Cartwell 在倉庫導入機器人，帶來的效率改變、員工角色變化和一些反對聲音。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do the robots in the warehouse do?",
+     "options": [
+      "Pack boxes for customers",
+      "Deliver packages to homes",
+      "Clean the warehouse at night",
+      "Bring shelves of products to workers"
+     ],
+     "answer": 3,
+     "explain": "第一段說機器人「carry shelves of products to workers」，把貨架載到員工面前。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the article, what has happened to some warehouse workers?",
+     "options": [
+      "They have been laid off.",
+      "They have moved to the company's second warehouse.",
+      "They have been trained to take care of the robots.",
+      "They now work from home."
+     ],
+     "answer": 2,
+     "explain": "第三段說公司沒有裁員，而是讓部分員工「trained to monitor and repair the robots」。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"pace\" in paragraph 4 is closest in meaning to",
+     "options": [
+      "salary",
+      "speed",
+      "space",
+      "rule"
+     ],
+     "answer": 1,
+     "explain": "「the faster pace makes their shifts more tiring」——節奏變快讓人更累，pace 在這裡是速度、節奏，最接近 speed。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does Mr. Lin suggest about the robots?",
+     "options": [
+      "They allow workers to spend more time on skilled tasks.",
+      "They will soon replace all the warehouse staff.",
+      "They are too expensive to repair.",
+      "They make more mistakes than people do."
+     ],
+     "answer": 0,
+     "explain": "林主管說「The robots handle the walking, and our people handle the thinking」，員工把時間花在檢查品質和解決問題，表示機器人讓員工能做更需要技能的工作。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will Cartwell do before installing robots at its second warehouse?",
+     "options": [
+      "Hire more delivery drivers",
+      "Lower its prices",
+      "Build a new packing station",
+      "Ask employees for their opinions"
+     ],
+     "answer": 3,
+     "explain": "最後一句說公司會「ask staff for feedback before installing robots at its second warehouse」。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Design Firm to Test a Four-Day Workweek",
+   "zhTitle": "設計公司試辦每週四天工作制",
+   "topic": "職場",
+   "words": [
+    {
+     "en": "trial",
+     "pos": "n.",
+     "ipa": "/ˈtraɪəl/",
+     "zh": "試驗；試辦",
+     "exEn": "The school is running a trial of shorter classes.",
+     "exZh": "學校正在試辦較短的上課時間。"
+    },
+    {
+     "en": "permanent",
+     "pos": "adj.",
+     "ipa": "/ˈpɝːmənənt/",
+     "zh": "永久的；長期固定的",
+     "exEn": "She finally found a permanent job.",
+     "exZh": "她終於找到一份正職工作。"
+    },
+    {
+     "en": "arrangement",
+     "pos": "n.",
+     "ipa": "/əˈreɪndʒmənt/",
+     "zh": "安排",
+     "exEn": "We made an arrangement to meet at the station.",
+     "exZh": "我們約好在車站碰面。"
+    },
+    {
+     "en": "urgent",
+     "pos": "adj.",
+     "ipa": "/ˈɝːdʒənt/",
+     "zh": "緊急的",
+     "exEn": "Please call me back. It's urgent.",
+     "exZh": "請回電給我，事情很緊急。"
+    },
+    {
+     "en": "productivity",
+     "pos": "n.",
+     "ipa": "/ˌproʊdʌkˈtɪvəti/",
+     "zh": "生產力；工作效率",
+     "exEn": "A quiet office can improve productivity.",
+     "exZh": "安靜的辦公室可以提升工作效率。"
+    },
+    {
+     "en": "optimistic",
+     "pos": "adj.",
+     "ipa": "/ˌɑːptəˈmɪstɪk/",
+     "zh": "樂觀的",
+     "exEn": "The coach is optimistic about the next game.",
+     "exZh": "教練對下一場比賽很樂觀。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The company, which creates websites and advertising materials for small businesses, will run the trial for six months before deciding whether to make the schedule permanent.",
+     "zh": "這家為小型企業製作網站和廣告素材的公司，會先試辦六個月，再決定要不要讓這個工作制度固定下來。",
+     "breakdown": [
+      [
+       ", which creates ...",
+       "（補充說明）這家製作……的公司"
+      ],
+      [
+       "run the trial",
+       "進行試辦"
+      ],
+      [
+       "before deciding whether to ...",
+       "在決定要不要……之前"
+      ],
+      [
+       "make the schedule permanent",
+       "讓這個時間表變成固定的"
+      ]
+     ]
+    },
+    {
+     "en": "Chief Executive Fiona Tsai said the idea came from an employee survey conducted last year, in which many workers reported feeling exhausted.",
+     "zh": "執行長蔡 Fiona 說，這個想法來自去年做的一份員工問卷，當時很多員工表示覺得精疲力盡。",
+     "breakdown": [
+      [
+       "an employee survey conducted last year",
+       "去年進行的員工問卷（過去分詞修飾名詞）"
+      ],
+      [
+       "in which ...",
+       "在那份問卷中……"
+      ],
+      [
+       "reported feeling exhausted",
+       "表示覺得精疲力盡"
+      ]
+     ]
+    },
+    {
+     "en": "Some business experts remain doubtful, noting that clients may expect service every weekday.",
+     "zh": "有些商業專家仍然存疑，他們指出客戶可能希望每個平日都有人服務。",
+     "breakdown": [
+      [
+       "remain doubtful",
+       "仍然存疑"
+      ],
+      [
+       "noting that ...",
+       "（分詞構句）並指出……"
+      ],
+      [
+       "every weekday",
+       "每個平日"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "WESTHAVEN — Starting next month, the 85 employees of Kestrel Design Group will work only four days a week, with no reduction in pay. The company, which creates websites and advertising materials for small businesses, will run the trial for six months before deciding whether to make the schedule permanent.",
+     "zh": "威斯黑文報導——從下個月起，Kestrel 設計集團的 85 名員工每週只要上班四天，而且薪水不會減少。這家為小型企業製作網站和廣告素材的公司，會先試辦六個月，再決定要不要讓這個工作制度固定下來。"
+    },
+    {
+     "en": "Under the new arrangement, staff will work Monday through Thursday, from 8:30 A.M. to 5:30 P.M. The office will be closed on Fridays, but a small team will take turns answering urgent calls from clients. To make the shorter week possible, the company plans to cut the number of internal meetings in half and limit most meetings to 30 minutes.",
+     "zh": "在新的安排下，員工星期一到星期四上班，時間從早上八點半到下午五點半。辦公室星期五不開，但會有一個小組輪流接聽客戶的緊急電話。為了讓縮短的工作週可行，公司打算把內部會議的數量砍掉一半，而且大部分會議限制在 30 分鐘以內。"
+    },
+    {
+     "en": "Chief Executive Fiona Tsai said the idea came from an employee survey conducted last year, in which many workers reported feeling exhausted. \"We noticed that people often did their best work early in the week and were running out of energy by Friday,\" Ms. Tsai explained. \"We want to find out whether a longer weekend can help them come back more focused and creative.\"",
+     "zh": "執行長蔡 Fiona 說，這個想法來自去年做的一份員工問卷，當時很多員工表示覺得精疲力盡。「我們注意到，大家通常在一週的前半段表現最好，到了星期五就沒力了，」蔡執行長解釋。「我們想知道，比較長的週末能不能讓他們回來上班時更專注、更有創意。」"
+    },
+    {
+     "en": "The company will measure the results by tracking how quickly projects are completed, how satisfied clients are, and how many sick days employees take. If productivity falls sharply, Kestrel may return to a five-day schedule. Some business experts remain doubtful, noting that clients may expect service every weekday. Still, Ms. Tsai is optimistic. \"If it doesn't work, we'll have learned something,\" she said. \"If it does, everybody wins.\"",
+     "zh": "公司會追蹤專案完成的速度、客戶的滿意度，以及員工請病假的天數，來評估成效。如果工作效率大幅下滑，Kestrel 可能會恢復每週五天的上班制度。有些商業專家仍然存疑，他們指出客戶可能希望每個平日都有人服務。不過，蔡執行長很樂觀。「如果行不通，我們也學到了東西，」她說。「如果行得通，大家都是贏家。」"
+    }
+   ],
+   "gloss": {
+    "advertising": "廣告",
+    "answering": "接聽；回覆",
+    "arrangement": "安排",
+    "back": "後面",
+    "before": "在…之前",
+    "best": "最好的",
+    "business": "生意",
+    "businesses": "企業（複數）",
+    "calls": "電話（複數）",
+    "came": "來（過去式）",
+    "clients": "客戶（複數）",
+    "closed": "關閉的",
+    "come": "來",
+    "company": "公司",
+    "completed": "完成（過去分詞）",
+    "conducted": "進行；執行（過去分詞）",
+    "creates": "製作",
+    "creative": "有創意的",
+    "cut": "削減",
+    "day": "天",
+    "days": "天（複數）",
+    "deciding": "決定",
+    "design": "設計",
+    "doubtful": "懷疑的",
+    "early": "前段（early in the week 一週前半）",
+    "employee": "員工的",
+    "employees": "員工（複數）",
+    "energy": "能量；活力",
+    "every": "每一個",
+    "everybody": "每個人",
+    "exhausted": "精疲力盡的",
+    "expect": "期待；預期",
+    "experts": "專家",
+    "explained": "解釋",
+    "falls": "下降",
+    "feeling": "感覺",
+    "find": "查明（find out）",
+    "five": "五",
+    "focused": "專注的",
+    "four": "四",
+    "friday": "星期五",
+    "fridays": "每個星期五",
+    "group": "集團",
+    "half": "一半",
+    "have": "有",
+    "help": "幫忙",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "internal": "內部的",
+    "last": "上一個（last year 去年）",
+    "learned": "學會了",
+    "limit": "限制",
+    "longer": "更久的",
+    "m": "（p.m. 下午）",
+    "make": "做；製作",
+    "many": "很多",
+    "materials": "素材；資料",
+    "measure": "衡量；評估",
+    "meetings": "會議（複數）",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "month": "月",
+    "months": "月（複數）",
+    "more": "更多",
+    "most": "大部分",
+    "ms": "女士（稱呼）",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "noticed": "注意到",
+    "noting": "指出",
+    "number": "數量（the number of）",
+    "office": "辦公室",
+    "often": "常常",
+    "only": "只有",
+    "optimistic": "樂觀的",
+    "p": "（p.m. 下午）",
+    "pay": "薪水",
+    "people": "人們",
+    "permanent": "永久的；固定的",
+    "plans": "計畫（複數）",
+    "possible": "可能的",
+    "productivity": "生產力；工作效率",
+    "projects": "專案（複數）",
+    "quickly": "很快地",
+    "reduction": "減少",
+    "remain": "仍然；保持",
+    "reported": "表示；回報",
+    "results": "成效；結果（複數）",
+    "return": "恢復；回到",
+    "run": "進行（試辦）",
+    "running": "用完（running out of）",
+    "said": "說（say 的過去式）",
+    "satisfied": "滿意的",
+    "schedule": "時間表；工作制度",
+    "service": "服務；customer service 客服",
+    "sharply": "急遽地；大幅地",
+    "shorter": "較短的",
+    "sick": "生病的（sick days 病假）",
+    "six": "六",
+    "small": "小的",
+    "some": "一些",
+    "something": "某個東西",
+    "staff": "員工",
+    "starting": "開始",
+    "still": "還是；仍然",
+    "survey": "調查",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "team": "小組",
+    "through": "到（Monday through Thursday 週一到週四）",
+    "thursday": "星期四",
+    "tracking": "追蹤",
+    "trial": "試辦",
+    "turns": "輪流（take turns）；轉動",
+    "under": "在……之下",
+    "urgent": "緊急的",
+    "want": "想要",
+    "we'll": "我們會（we will）",
+    "websites": "網站（複數）",
+    "week": "星期",
+    "weekday": "平日",
+    "weekend": "週末",
+    "whether": "是否",
+    "will": "將會",
+    "wins": "贏",
+    "work": "工作；作品",
+    "workers": "工人",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A company that is hiring 85 new designers",
+      "A company's plan to test a shorter workweek",
+      "A survey about how clients choose a design firm",
+      "A company that will close on weekends"
+     ],
+     "answer": 1,
+     "explain": "整篇在講 Kestrel 設計集團要試辦六個月的每週四天工作制，以及原因和評估方式。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How does the company plan to make the shorter week possible?",
+     "options": [
+      "By having fewer and shorter meetings",
+      "By hiring more employees",
+      "By working longer hours on Thursdays only",
+      "By taking on fewer clients"
+     ],
+     "answer": 0,
+     "explain": "第二段說公司會「cut the number of internal meetings in half and limit most meetings to 30 minutes」，也就是減少並縮短會議。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is NOT mentioned as a way the company will measure the results?",
+     "options": [
+      "How fast projects are finished",
+      "How happy clients are",
+      "How many sick days employees take",
+      "How many new clients sign up"
+     ],
+     "answer": 3,
+     "explain": "最後一段列出的評估方式是專案速度、客戶滿意度和病假天數，沒有提到新客戶數量。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"exhausted\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "excited",
+      "confused",
+      "very tired",
+      "bored"
+     ],
+     "answer": 2,
+     "explain": "員工到了星期五「running out of energy」，表示 exhausted 是非常疲累，最接近 very tired。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about Fridays during the trial?",
+     "options": [
+      "Employees will work from home.",
+      "Some employees will still be available for emergencies.",
+      "Clients will not be able to reach anyone.",
+      "The office will hold training sessions."
+     ],
+     "answer": 1,
+     "explain": "第二段說星期五辦公室關閉，但「a small team will take turns answering urgent calls」，可推知仍有人處理緊急狀況。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What would most likely cause Kestrel to end the four-day schedule?",
+     "options": [
+      "If employees got much less work done",
+      "If employees took fewer sick days",
+      "If clients were more satisfied",
+      "If meetings became shorter"
+     ],
+     "answer": 0,
+     "explain": "文中說「If productivity falls sharply, Kestrel may return to a five-day schedule」，如果工作效率大幅下降，就可能改回五天。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Language Learning Start-up Raises $8 Million",
+   "zhTitle": "語言學習新創募資八百萬元",
+   "topic": "教育",
+   "words": [
+    {
+     "en": "investor",
+     "pos": "n.",
+     "ipa": "/ɪnˈvestɚ/",
+     "zh": "投資人",
+     "exEn": "The investors liked the young team's idea.",
+     "exZh": "投資人很喜歡這個年輕團隊的點子。"
+    },
+    {
+     "en": "tutor",
+     "pos": "n.",
+     "ipa": "/ˈtuːtɚ/",
+     "zh": "家教；輔導老師",
+     "exEn": "My tutor helps me with math every Tuesday.",
+     "exZh": "我的家教每週二幫我複習數學。"
+    },
+    {
+     "en": "frustration",
+     "pos": "n.",
+     "ipa": "/frʌˈstreɪʃən/",
+     "zh": "挫折感；沮喪",
+     "exEn": "He shouted in frustration when his computer stopped working.",
+     "exZh": "電腦當機時，他沮喪得大叫。"
+    },
+    {
+     "en": "assign",
+     "pos": "v.",
+     "ipa": "/əˈsaɪn/",
+     "zh": "指派；分配（作業）",
+     "exEn": "Our teacher assigned two chapters for homework.",
+     "exZh": "老師指定兩章當作業。"
+    },
+    {
+     "en": "competition",
+     "pos": "n.",
+     "ipa": "/ˌkɑːmpəˈtɪʃən/",
+     "zh": "競爭",
+     "exEn": "There is a lot of competition between the two shops.",
+     "exZh": "這兩家店之間競爭很激烈。"
+    },
+    {
+     "en": "intense",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtens/",
+     "zh": "激烈的；強烈的",
+     "exEn": "The final game was intense from start to finish.",
+     "exZh": "決賽從頭到尾都很激烈。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Unlike many language apps that focus on vocabulary games, Wordnest connects users with trained tutors for ten-minute video chats.",
+     "zh": "和許多主打單字遊戲的語言 App 不同，Wordnest 讓使用者和受過訓練的家教進行十分鐘的視訊對話。",
+     "breakdown": [
+      [
+       "Unlike ...",
+       "和……不同"
+      ],
+      [
+       "apps that focus on vocabulary games",
+       "主打單字遊戲的 App"
+      ],
+      [
+       "connects users with ...",
+       "讓使用者和……連上線"
+      ]
+     ]
+    },
+    {
+     "en": "\"I studied Spanish for six years and could pass any written test, but I froze the moment someone spoke to me,\" she said.",
+     "zh": "「我學了六年西班牙文，任何筆試都考得過，可是只要有人跟我說話，我就僵住了，」她說。",
+     "breakdown": [
+      [
+       "could pass any written test",
+       "任何筆試都考得過"
+      ],
+      [
+       "froze",
+       "僵住了（freeze 的過去式）"
+      ],
+      [
+       "the moment ...",
+       "一……就……"
+      ]
+     ]
+    },
+    {
+     "en": "Analysts note, however, that competition in the education app market is intense, and Wordnest will need to keep growing quickly to stand out.",
+     "zh": "不過分析師指出，教育 App 市場的競爭很激烈，Wordnest 必須持續快速成長，才能脫穎而出。",
+     "breakdown": [
+      [
+       "note that ...",
+       "指出……"
+      ],
+      [
+       "however",
+       "然而（插入句中）"
+      ],
+      [
+       "stand out",
+       "脫穎而出"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "STONEBRIDGE — Wordnest, a start-up that runs a language learning app built around short daily conversations, announced on Friday that it has raised $8 million from a group of investors. The company plans to use the money to add four new languages, expand its team of 30 employees, and develop features for schools.",
+     "zh": "史東布里奇報導——經營一款以每日簡短對話為核心的語言學習 App 的新創公司 Wordnest，星期五宣布已經從一群投資人那裡募得八百萬元。公司打算用這筆錢增加四種新語言、擴大目前 30 人的團隊，並開發給學校使用的功能。"
+    },
+    {
+     "en": "Unlike many language apps that focus on vocabulary games, Wordnest connects users with trained tutors for ten-minute video chats. Before each chat, learners complete a short lesson that prepares them for the topic, such as ordering food or describing a weekend trip. Afterward, the app gives them a summary of the mistakes they made and the new expressions they used successfully.",
+     "zh": "和許多主打單字遊戲的語言 App 不同，Wordnest 讓使用者和受過訓練的家教進行十分鐘的視訊對話。每次對話前，學習者要先完成一小段課程，為當次的主題做準備，例如點餐或描述週末旅行。對話結束後，App 會整理出他們犯的錯誤，以及成功用上的新說法。"
+    },
+    {
+     "en": "Co-founder Lydia Moss said the idea grew out of her own frustration as a student. \"I studied Spanish for six years and could pass any written test, but I froze the moment someone spoke to me,\" she said. \"We built Wordnest so that speaking becomes a daily habit, not something people fear.\" The app currently has about 200,000 active users, most of whom are adults preparing for jobs that require a second language.",
+     "zh": "共同創辦人 Lydia Moss 說，這個點子來自她自己當學生時的挫折。「我學了六年西班牙文，任何筆試都考得過，可是只要有人跟我說話，我就僵住了，」她說。「我們打造 Wordnest，是希望開口說話變成每天的習慣，而不是讓人害怕的事。」這款 App 目前約有 20 萬名活躍使用者，其中大多數是正在為需要第二語言的工作做準備的成年人。"
+    },
+    {
+     "en": "The new funding will allow the company to launch a version for high schools next fall. Teachers will be able to assign speaking practice as homework and listen to recordings of their students' conversations. Wordnest also hopes to lower costs for learners by offering group chats, in which up to four users share one tutor. Analysts note, however, that competition in the education app market is intense, and Wordnest will need to keep growing quickly to stand out.",
+     "zh": "有了這筆新資金，公司明年秋天就能推出高中版。老師可以把口說練習指派成回家作業，也可以聽學生對話的錄音。Wordnest 也希望推出最多四位使用者共用一位家教的小組對話，替學習者降低費用。不過分析師指出，教育 App 市場的競爭很激烈，Wordnest 必須持續快速成長，才能脫穎而出。"
+    }
+   ],
+   "gloss": {
+    "able": "能夠的",
+    "active": "活躍的",
+    "add": "加入",
+    "adults": "成人（複數）",
+    "afterward": "之後",
+    "allow": "允許",
+    "announced": "宣布（過去式）",
+    "any": "任何",
+    "app": "應用程式；App",
+    "apps": "應用程式",
+    "around": "在…周圍；到處",
+    "assign": "指派",
+    "becomes": "變得",
+    "before": "在…之前",
+    "built": "打造（過去式）",
+    "chat": "聊天",
+    "chats": "對話；聊天（複數）",
+    "company": "公司",
+    "competition": "競爭",
+    "complete": "完成",
+    "connects": "連結；使……連上",
+    "conversations": "對話（複數）",
+    "costs": "費用（複數）",
+    "currently": "目前",
+    "daily": "日常的",
+    "describing": "描述",
+    "develop": "開發",
+    "each": "每一個",
+    "education": "教育",
+    "employees": "員工（複數）",
+    "expand": "擴大",
+    "expressions": "說法；用語（複數）",
+    "fall": "秋天",
+    "fear": "害怕",
+    "features": "功能（複數）",
+    "focus": "專注（focus on）",
+    "food": "食物",
+    "founder": "創辦人（co-founder 共同創辦人）",
+    "four": "四",
+    "friday": "星期五",
+    "froze": "僵住（freeze 的過去式）",
+    "frustration": "挫折感",
+    "funding": "資金",
+    "games": "遊戲",
+    "gives": "給",
+    "grew": "源自（grew out of）",
+    "group": "團體；一群",
+    "growing": "成長",
+    "habit": "習慣",
+    "has": "有",
+    "high": "高的（high school 高中）",
+    "homework": "功課",
+    "hopes": "希望",
+    "however": "然而；不過",
+    "idea": "點子",
+    "intense": "激烈的",
+    "investors": "投資人（複數）",
+    "jobs": "工作（複數）",
+    "keep": "一直（keep + V-ing）；保留",
+    "language": "語言",
+    "languages": "語言（複數）",
+    "launch": "上市；發表",
+    "learners": "學習者（複數）",
+    "learning": "學習",
+    "lesson": "一堂課",
+    "listen": "聽",
+    "lower": "降低",
+    "made": "做（過去式）",
+    "many": "很多",
+    "market": "市場",
+    "million": "百萬",
+    "minute": "分鐘",
+    "mistakes": "錯誤",
+    "moment": "一……就（the moment）",
+    "money": "錢",
+    "most": "大部分",
+    "need": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "note": "指出",
+    "offering": "提供",
+    "one": "一；一個",
+    "ordering": "點（餐）",
+    "own": "自己的",
+    "pass": "通過（考試）",
+    "people": "人們",
+    "plans": "計畫（複數）",
+    "practice": "練習",
+    "prepares": "使……做好準備",
+    "preparing": "準備",
+    "quickly": "很快地",
+    "raised": "募集（資金）",
+    "recordings": "錄音（複數）",
+    "require": "需要",
+    "runs": "經營",
+    "said": "說（say 的過去式）",
+    "schools": "學校（複數）",
+    "second": "第二的（second language 第二語言）",
+    "share": "共用",
+    "short": "短的",
+    "six": "六",
+    "someone": "某人",
+    "something": "某個東西",
+    "spanish": "西班牙文",
+    "speaking": "說話；口說",
+    "spoke": "說話（speak 的過去式）",
+    "stand": "stand out 脫穎而出",
+    "start": "start-up 新創公司",
+    "student": "學生",
+    "students'": "學生的",
+    "studied": "學習（過去式）",
+    "successfully": "成功地",
+    "such": "像是（such as）",
+    "summary": "摘要",
+    "teachers": "老師們",
+    "team": "隊伍",
+    "ten": "十",
+    "test": "考試；測試",
+    "topic": "主題",
+    "trained": "受過訓練的",
+    "trip": "出門；旅程",
+    "tutor": "家教",
+    "tutors": "家教（複數）",
+    "use": "使用",
+    "used": "使用",
+    "users": "使用者（複數）",
+    "version": "版本",
+    "video": "影片",
+    "vocabulary": "字彙",
+    "weekend": "週末",
+    "will": "將會",
+    "written": "書面的（written test 筆試）",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the article mainly about?",
+     "options": [
+      "A high school that is starting a Spanish class",
+      "A study comparing different ways to learn vocabulary",
+      "A company receiving money to grow its language app",
+      "A tutor who teaches students online"
+     ],
+     "answer": 2,
+     "explain": "整篇在講 Wordnest 募得八百萬元，以及它的 App 特色和接下來的發展計畫。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do learners do before each video chat?",
+     "options": [
+      "Play a vocabulary game",
+      "Complete a short lesson on the topic",
+      "Take a written test",
+      "Choose a tutor from another country"
+     ],
+     "answer": 1,
+     "explain": "第二段說每次對話前，學習者要「complete a short lesson that prepares them for the topic」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What will teachers be able to do with the high school version?",
+     "options": [
+      "Give speaking practice as homework",
+      "Become Wordnest tutors",
+      "Create their own vocabulary games",
+      "Take a free Spanish course"
+     ],
+     "answer": 0,
+     "explain": "最後一段說老師可以「assign speaking practice as homework」，還能聽學生的對話錄音。"
+    },
+    {
+     "type": "guess",
+     "prompt": "The word \"froze\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "felt very cold",
+      "laughed loudly",
+      "became angry",
+      "was unable to respond"
+     ],
+     "answer": 3,
+     "explain": "她筆試都會，但有人跟她說話時就「froze」，意思是緊張到說不出話、無法反應，最接近 was unable to respond。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What is suggested about the group chats?",
+     "options": [
+      "They will only be offered to high schools.",
+      "They will last longer than ten minutes.",
+      "They will be cheaper per person than private chats.",
+      "They will not include a tutor."
+     ],
+     "answer": 2,
+     "explain": "公司希望用最多四人共用一位家教的方式「lower costs for learners」，可以推知每人的費用會比一對一便宜。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to analysts, what challenge does Wordnest face?",
+     "options": [
+      "It has too few employees.",
+      "Many other education apps are competing for users.",
+      "Teachers do not like speaking homework.",
+      "Its investors want their money back."
+     ],
+     "answer": 1,
+     "explain": "最後一句說教育 App 市場「competition ... is intense」，也就是有很多對手在搶使用者。"
+    }
+   ]
+  }
+ ]
+}

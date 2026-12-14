@@ -1,0 +1,3009 @@
+{
+ "id": "rookie-reporter",
+ "level": 4,
+ "title": "Rookie Reporter",
+ "titleZh": "菜鳥記者",
+ "author": "原創分級故事",
+ "levelNote": "L4・高一・英檢中級・每課約 450–500 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#2e6f95",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "16 歲的 Nadia 剛加入校刊，第一個大報導就是追查學校餐廳每天丟掉多少食物。當一則爆紅的謠言貼文搶先瘋傳，她要跟著搶快，還是堅持先查證？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Room 214",
+   "zhTitle": "214 教室",
+   "words": [
+    {
+     "en": "editor",
+     "pos": "n.",
+     "ipa": "/ˈɛdɪtɚ/",
+     "zh": "編輯；總編輯",
+     "exEn": "The editor fixed the spelling mistakes in my story.",
+     "exZh": "編輯修正了我報導裡的拼字錯誤。"
+    },
+    {
+     "en": "assignment",
+     "pos": "n.",
+     "ipa": "/əˈsaɪnmənt/",
+     "zh": "（分派的）任務；作業",
+     "exEn": "My first assignment was to cover the school play.",
+     "exZh": "我的第一個任務是採訪學校的戲劇演出。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdɛdˌlaɪn/",
+     "zh": "截止期限；截稿日",
+     "exEn": "The deadline for the essay is next Monday.",
+     "exZh": "這篇作文的截止期限是下週一。"
+    },
+    {
+     "en": "publish",
+     "pos": "v.",
+     "ipa": "/ˈpʌblɪʃ/",
+     "zh": "發表；出版；刊登",
+     "exEn": "The magazine will publish her poem in May.",
+     "exZh": "那本雜誌五月會刊登她的詩。"
+    },
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ipa": "/ˈɛvɪdəns/",
+     "zh": "證據",
+     "exEn": "The police found no evidence in the room.",
+     "exZh": "警方在房間裡沒有找到任何證據。"
+    },
+    {
+     "en": "reliable",
+     "pos": "adj.",
+     "ipa": "/rɪˈlaɪəbəl/",
+     "zh": "可靠的；可信賴的",
+     "exEn": "Is this website a reliable source of news?",
+     "exZh": "這個網站是可靠的新聞來源嗎？"
+    },
+    {
+     "en": "assume",
+     "pos": "v.",
+     "ipa": "/əˈsum/",
+     "zh": "假定；想當然認為",
+     "exEn": "Don't assume that everyone agrees with you.",
+     "exZh": "不要想當然地認為每個人都同意你。"
+    },
+    {
+     "en": "hesitate",
+     "pos": "v.",
+     "ipa": "/ˈhɛzɪˌteɪt/",
+     "zh": "猶豫；遲疑",
+     "exEn": "If you need help, don't hesitate to ask.",
+     "exZh": "如果需要幫忙，別猶豫，儘管問。"
+    },
+    {
+     "en": "curious",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊriəs/",
+     "zh": "好奇的",
+     "exEn": "Cats are curious about everything.",
+     "exZh": "貓對什麼都很好奇。"
+    },
+    {
+     "en": "investigate",
+     "pos": "v.",
+     "ipa": "/ɪnˈvɛstɪˌɡeɪt/",
+     "zh": "調查",
+     "exEn": "Scientists are investigating the strange noise.",
+     "exZh": "科學家正在調查那個奇怪的聲音。"
+    },
+    {
+     "en": "headline",
+     "pos": "n.",
+     "ipa": "/ˈhɛdˌlaɪn/",
+     "zh": "（新聞）標題",
+     "exEn": "A good headline makes people want to read more.",
+     "exZh": "好的標題會讓人想繼續讀下去。"
+    },
+    {
+     "en": "enormous",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔrməs/",
+     "zh": "巨大的；龐大的",
+     "exEn": "An enormous truck blocked the road.",
+     "exZh": "一輛巨大的卡車擋住了馬路。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Their adviser, Ms. Okafor, was a former newspaper reporter who now taught English.",
+     "zh": "他們的指導老師 Okafor 老師以前是報社記者，現在教英文。",
+     "breakdown": [
+      [
+       "Their adviser, Ms. Okafor,",
+       "他們的指導老師 Okafor 老師（同位語）"
+      ],
+      [
+       "was a former newspaper reporter",
+       "以前是報社記者"
+      ],
+      [
+       "who now taught English",
+       "（關係子句）現在教英文"
+      ]
+     ]
+    },
+    {
+     "en": "If your evidence isn't reliable, your story isn't either.",
+     "zh": "如果你的證據不可靠，你的報導也不會可靠。",
+     "breakdown": [
+      [
+       "If your evidence isn't reliable",
+       "如果你的證據不可靠"
+      ],
+      [
+       "your story isn't either",
+       "你的報導也不（可靠）"
+      ]
+     ]
+    },
+    {
+     "en": "Walking home, Nadia felt excited and terrified at the same time.",
+     "zh": "走路回家時，Nadia 又興奮又害怕。",
+     "breakdown": [
+      [
+       "Walking home",
+       "（分詞構句）走路回家時"
+      ],
+      [
+       "felt excited and terrified",
+       "覺得興奮又害怕"
+      ],
+      [
+       "at the same time",
+       "同時"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Nadia Rahman had never thought of herself as a writer. At her old school in Ohio, she had been the quiet girl in the back of the library, reading other people's stories instead of telling her own. However, when she started tenth grade at Maple Ridge High School, she made herself a promise to try one thing that scared her. That was how she ended up in Room 214 on a Tuesday afternoon, sitting at a long table with eight strangers who all worked for the school newspaper, the Maple Ridge Messenger.",
+     "zh": "Nadia Rahman 從來不覺得自己是個會寫作的人。在俄亥俄州的舊學校，她是那個坐在圖書館後排的安靜女生，總是在讀別人的故事，而不是說自己的故事。不過，升上 Maple Ridge 高中十年級（相當於高一）時，她跟自己約好：要試一件讓她害怕的事。就這樣，某個星期二下午，她坐進了 214 教室的長桌旁，身邊是八個陌生人，他們全都在校刊《Maple Ridge 信差報》工作。"
+    },
+    {
+     "en": "The editor, a tall senior named Gabriel, was writing a list on the whiteboard. \"Welcome to the newsroom,\" he said without turning around. \"We publish online every Friday and print a paper edition once a month. Every reporter gets an assignment, and every assignment has a deadline. Miss a deadline, and the story goes to someone else.\" A few older students laughed, but Nadia could tell he was serious.",
+     "zh": "總編輯是個高個子的高三生，名叫 Gabriel，他正在白板上寫清單。「歡迎來到編輯室，」他頭也沒回地說，「我們每週五在網路上發布，每個月印一次紙本。每個記者都會分到一個採訪任務，每個任務都有截稿日。錯過截稿日，這篇報導就交給別人。」幾個學長姐笑了，但 Nadia 看得出來他是認真的。"
+    },
+    {
+     "en": "Their adviser, Ms. Okafor, was a former newspaper reporter who now taught English. She pointed at a sign above the door, which read FACTS FIRST. \"Anyone can have an opinion,\" she said. \"Your job is to find out what is true and to show your readers how you know it. If your evidence isn't reliable, your story isn't either. Never assume. Check.\"",
+     "zh": "他們的指導老師 Okafor 老師以前是報社記者，現在教英文。她指著門上方的一塊牌子，上面寫著「事實優先」。「任何人都可以有意見，」她說，「你們的工作是找出什麼是真的，並且讓讀者知道你是怎麼知道的。如果你的證據不可靠，你的報導也不會可靠。永遠不要想當然，要查證。」"
+    },
+    {
+     "en": "When Gabriel asked for story ideas, Nadia hesitated. Then, remembering her promise, she raised her hand. \"Every day at lunch, I watch people throw away whole apples, unopened milk, and sandwiches they never touched,\" she said. \"The trash cans fill up in about ten minutes. I'm curious how much food the cafeteria actually wastes.\" For a moment, nobody spoke. Then Gabriel wrote FOOD WASTE on the board in big letters. \"Good,\" he said. \"That's yours. Investigate it.\"",
+     "zh": "Gabriel 問大家有什麼報導點子時，Nadia 猶豫了一下。接著，想起自己的承諾，她舉起了手。「每天午餐時，我都看到大家把整顆蘋果、沒開過的牛奶，還有碰都沒碰的三明治丟掉，」她說，「垃圾桶大概十分鐘就滿了。我很好奇學校餐廳到底浪費了多少食物。」有一會兒，沒人說話。然後 Gabriel 在白板上用大大的字寫下「剩食」。「很好，」他說，「這題給妳。去調查吧。」"
+    },
+    {
+     "en": "Walking home, Nadia felt excited and terrified at the same time. She had no idea how to investigate anything. That night, she read old issues of the Messenger online, studying how the reporters wrote their headlines and how they used the words of the people they talked to. One story, written two years earlier, caught her eye. Its headline asked, \"Cafeteria Food: Is It Really That Bad?\" The reporter had interviewed only students, and nobody from the kitchen had been asked a single question.",
+     "zh": "走路回家時，Nadia 又興奮又害怕。她完全不知道該怎麼調查任何事。那天晚上，她上網讀《信差報》以前的各期報紙，研究記者怎麼下標題、怎麼引用受訪者說的話。有一篇兩年前寫的報導引起了她的注意。標題問：「餐廳的食物：真的有那麼糟嗎？」那位記者只訪問了學生，廚房裡沒有任何人被問過一個問題。"
+    },
+    {
+     "en": "The next day at lunch, Nadia brought a notebook to the cafeteria. As she wrote down what she saw, she noticed something she had missed before. Behind the serving line, two kitchen workers were carrying enormous black bags toward the back door. One of them looked up, saw her notebook, and frowned. A minute later, a man in a white apron was walking straight toward her table.",
+     "zh": "隔天午餐時，Nadia 帶了一本筆記本到餐廳。她一邊記下看到的情況，一邊注意到一件以前沒發現的事。在打菜區後面，兩個廚房員工正把巨大的黑色垃圾袋往後門搬。其中一人抬起頭，看到她的筆記本，皺起了眉頭。一分鐘後，一個穿著白圍裙的男人直直朝她的桌子走來。"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "actually": "其實；真的",
+    "adviser": "指導老師",
+    "afternoon": "下午",
+    "all": "全部",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "apples": "蘋果",
+    "apron": "圍裙",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "assignment": "採訪任務",
+    "assume": "想當然認為",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bad": "壞的；不好的",
+    "bags": "袋子",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "big": "大的",
+    "black": "黑色的",
+    "board": "白板",
+    "brought": "帶來（bring 的過去式）",
+    "cafeteria": "學生餐廳",
+    "cans": "罐子；（trash cans）垃圾桶",
+    "carrying": "搬；拿著",
+    "caught": "（caught her eye）引起注意",
+    "check": "檢查",
+    "curious": "好奇的",
+    "day": "天",
+    "deadline": "截稿日；截止期限",
+    "door": "門",
+    "down": "向下",
+    "earlier": "較早的",
+    "edition": "（報刊的）版；期",
+    "editor": "總編輯",
+    "eight": "八",
+    "either": "也（不）",
+    "else": "其他",
+    "ended": "（ended up）最後到了",
+    "english": "英文",
+    "enormous": "巨大的",
+    "every": "每一個",
+    "evidence": "證據",
+    "excited": "興奮的",
+    "eye": "眼睛；（caught her eye）引起注意",
+    "facts": "事實",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "fill": "填滿",
+    "find": "找到",
+    "first": "第一",
+    "food": "食物",
+    "former": "以前的",
+    "friday": "星期五",
+    "frowned": "皺眉",
+    "gets": "得到",
+    "girl": "女孩",
+    "goes": "（the story goes to…）交給",
+    "good": "好的",
+    "grade": "年級",
+    "hand": "手",
+    "has": "有",
+    "have": "有",
+    "headline": "標題",
+    "headlines": "標題（複數）",
+    "herself": "她自己",
+    "hesitated": "猶豫（過去式）",
+    "high": "高的（high school 高中）",
+    "home": "家",
+    "however": "然而；不過",
+    "idea": "點子",
+    "ideas": "點子；想法",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "interviewed": "訪問（過去式）",
+    "investigate": "調查",
+    "issues": "（報刊的）期數",
+    "job": "工作",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "later": "之後",
+    "laughed": "笑了",
+    "letters": "字母",
+    "library": "圖書館",
+    "line": "（打菜的）隊伍；一排",
+    "list": "名單",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "man": "男人",
+    "milk": "牛奶",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "miss": "錯過",
+    "missed": "錯過；沒注意到",
+    "moment": "一下子",
+    "month": "月",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "named": "名叫",
+    "never": "從來沒有",
+    "newspaper": "報紙；校刊",
+    "newsroom": "編輯室；新聞室",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "noticed": "注意到",
+    "now": "現在",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "once": "一次",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opinion": "意見；看法",
+    "other": "其他的",
+    "own": "自己的",
+    "paper": "報紙",
+    "people": "人們",
+    "people's": "人們的",
+    "pointed": "指（過去式）",
+    "print": "印刷",
+    "promise": "答應",
+    "publish": "發布；刊登",
+    "question": "題目；問題",
+    "quiet": "安靜的",
+    "raised": "舉起",
+    "read": "讀",
+    "readers": "讀者（複數）",
+    "reading": "閱讀",
+    "really": "真的",
+    "reliable": "可靠的",
+    "remembering": "記得；回想",
+    "reporter": "記者",
+    "reporters": "記者（複數）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sandwiches": "三明治（複數）",
+    "saw": "看到了（see 的過去式）",
+    "scared": "害怕的",
+    "school": "學校",
+    "senior": "（高中）四年級生",
+    "serious": "嚴肅的",
+    "serving": "供餐的；打菜的",
+    "show": "讓…看；說明",
+    "sign": "牌子；標示",
+    "single": "單一的；not a single 一個也沒有",
+    "sitting": "坐",
+    "someone": "某人",
+    "something": "某個東西",
+    "spoke": "說話（speak 的過去式）",
+    "started": "開始",
+    "stories": "故事",
+    "story": "報導；故事",
+    "straight": "正的；直的",
+    "strangers": "陌生人",
+    "students": "學生們",
+    "studying": "研究；讀書",
+    "table": "桌子",
+    "talked": "講話",
+    "tall": "高的",
+    "taught": "教了（teach 的過去式）",
+    "tell": "說；告訴",
+    "telling": "說",
+    "ten": "十",
+    "tenth": "第十的",
+    "terrified": "非常害怕的",
+    "thing": "事情；東西",
+    "thought": "想（think 的過去式）",
+    "throw": "丟",
+    "time": "時間；次",
+    "touched": "碰；觸摸（過去分詞）",
+    "toward": "朝向",
+    "trash": "垃圾",
+    "true": "真實的",
+    "try": "試",
+    "tuesday": "星期二",
+    "turning": "轉身",
+    "two": "二",
+    "unopened": "未開封的",
+    "used": "使用",
+    "walking": "走路",
+    "waste": "浪費；廢棄物",
+    "wastes": "浪費",
+    "watch": "看",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "white": "白色的",
+    "whiteboard": "白板",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "words": "話；字",
+    "worked": "工作",
+    "workers": "工人",
+    "writer": "作家；寫作的人",
+    "writing": "寫",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"deadline\" mean?",
+     "options": [
+      "新聞標題",
+      "證據",
+      "分派的任務",
+      "截止期限；截稿日"
+     ],
+     "answer": 3,
+     "explain": "deadline = 截止期限。Gabriel 說錯過截稿日，報導就交給別人。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "residence",
+      "eventual",
+      "evidence",
+      "evident"
+     ],
+     "answer": 2,
+     "explain": "evidence 是「證據」。",
+     "speak": "evidence"
+    },
+    {
+     "type": "cloze",
+     "prompt": "If your evidence isn't ____, your story isn't either.",
+     "options": [
+      "hungry",
+      "reliable",
+      "enormous",
+      "curious"
+     ],
+     "answer": 1,
+     "explain": "證據要「可靠」，報導才可靠，所以填 reliable。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happens if a reporter misses a deadline?",
+     "options": [
+      "The story goes to someone else.",
+      "The reporter has to leave the newspaper.",
+      "Ms. Okafor writes the story herself.",
+      "The paper edition is canceled."
+     ],
+     "answer": 0,
+     "explain": "Gabriel 說：Miss a deadline, and the story goes to someone else."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Nadia notice about the old cafeteria story?",
+     "options": [
+      "It had no headline.",
+      "It was written by Gabriel.",
+      "It said the food was excellent.",
+      "Only students had been interviewed."
+     ],
+     "answer": 3,
+     "explain": "The reporter had interviewed only students, and nobody from the kitchen had been asked a single question."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does the story point out that nobody from the kitchen was asked a question?",
+     "options": [
+      "To show that the old story was too long",
+      "To show that students never read the paper",
+      "To show that the old story only told one side",
+      "To show that the kitchen workers were rude"
+     ],
+     "answer": 2,
+     "explain": "只訪問學生、沒問廚房，代表那篇報導只呈現了一方的說法，不夠公正。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the man in the white apron walk toward Nadia?",
+     "options": [
+      "Gabriel had sent him to find her.",
+      "He saw her taking notes about the kitchen.",
+      "He wanted to give her a free sandwich.",
+      "She was sitting in his seat."
+     ],
+     "answer": 1,
+     "explain": "員工看到她的筆記本就皺眉，接著那個男人就朝她走來，可見是因為她在記錄廚房的事。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"When Gabriel asked for story ideas, Nadia hesitated.\" Here, \"hesitated\" means...",
+     "options": [
+      "paused because she was unsure",
+      "shouted loudly",
+      "left the room quickly",
+      "laughed at the idea"
+     ],
+     "answer": 0,
+     "explain": "她之後才「想起承諾」舉手，可見一開始是不確定、遲疑了一下。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Nadia complains about the cafeteria food.",
+      "Gabriel teaches Nadia how to take photos.",
+      "Nadia moves from Ohio and gets lost at school.",
+      "Nadia joins the school paper and gets her first big assignment."
+     ],
+     "answer": 3,
+     "explain": "這課講 Nadia 加入校刊，提出剩食題目並開始調查。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Other Side of the Counter",
+   "zhTitle": "櫃台的另一邊",
+   "words": [
+    {
+     "en": "interview",
+     "pos": "n./v.",
+     "ipa": "/ˈɪntɚˌvju/",
+     "zh": "採訪；訪問",
+     "exEn": "The singer gave an interview after the show.",
+     "exZh": "那位歌手在表演後接受了採訪。"
+    },
+    {
+     "en": "prepare",
+     "pos": "v.",
+     "ipa": "/prɪˈpɛr/",
+     "zh": "準備",
+     "exEn": "We need to prepare for the test.",
+     "exZh": "我們需要為考試做準備。"
+    },
+    {
+     "en": "specific",
+     "pos": "adj.",
+     "ipa": "/spəˈsɪfɪk/",
+     "zh": "具體的；明確的",
+     "exEn": "Can you give me a specific example?",
+     "exZh": "你可以給我一個具體的例子嗎？"
+    },
+    {
+     "en": "record",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔrd/",
+     "zh": "錄（音、影）；記錄",
+     "exEn": "He recorded the song on his phone.",
+     "exZh": "他用手機錄下了那首歌。"
+    },
+    {
+     "en": "reluctant",
+     "pos": "adj.",
+     "ipa": "/rɪˈlʌktənt/",
+     "zh": "不情願的",
+     "exEn": "She was reluctant to talk about her mistake.",
+     "exZh": "她不太情願談自己犯的錯。"
+    },
+    {
+     "en": "quote",
+     "pos": "n.",
+     "ipa": "/kwoʊt/",
+     "zh": "引言；引用的話",
+     "exEn": "The article ended with a quote from the coach.",
+     "exZh": "那篇文章以教練說的一句話作結。"
+    },
+    {
+     "en": "impression",
+     "pos": "n.",
+     "ipa": "/ɪmˈprɛʃən/",
+     "zh": "印象",
+     "exEn": "My first impression of the city was great.",
+     "exZh": "我對這座城市的第一印象很好。"
+    },
+    {
+     "en": "defend",
+     "pos": "v.",
+     "ipa": "/dɪˈfɛnd/",
+     "zh": "為…辯護；保護",
+     "exEn": "He always defends his little sister.",
+     "exZh": "他總是護著他妹妹。"
+    },
+    {
+     "en": "frustrated",
+     "pos": "adj.",
+     "ipa": "/ˈfrʌˌstreɪtɪd/",
+     "zh": "沮喪的；受挫的",
+     "exEn": "I felt frustrated when my computer crashed again.",
+     "exZh": "電腦又當機時，我覺得很沮喪。"
+    },
+    {
+     "en": "source",
+     "pos": "n.",
+     "ipa": "/sɔrs/",
+     "zh": "（消息）來源",
+     "exEn": "A good reporter talks to more than one source.",
+     "exZh": "好記者會訪問不只一個消息來源。"
+    },
+    {
+     "en": "accurate",
+     "pos": "adj.",
+     "ipa": "/ˈækjərɪt/",
+     "zh": "準確的；精確的",
+     "exEn": "Make sure your numbers are accurate.",
+     "exZh": "確定你的數字是準確的。"
+    },
+    {
+     "en": "complaint",
+     "pos": "n.",
+     "ipa": "/kəmˈpleɪnt/",
+     "zh": "抱怨；投訴",
+     "exEn": "The hotel got a complaint about the noise.",
+     "exZh": "飯店收到一則關於噪音的投訴。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Be specific, and let him do the talking.",
+     "zh": "問得具體一點，讓他多說話。",
+     "breakdown": [
+      [
+       "Be specific",
+       "要具體"
+      ],
+      [
+       "let him do the talking",
+       "讓他來說話"
+      ]
+     ]
+    },
+    {
+     "en": "She had expected him to defend the kitchen; instead, he seemed as frustrated as she was.",
+     "zh": "她原本以為他會替廚房辯護；結果，他看起來跟她一樣沮喪。",
+     "breakdown": [
+      [
+       "had expected him to defend",
+       "原本預期他會辯護"
+      ],
+      [
+       "instead",
+       "（轉折）反而"
+      ],
+      [
+       "as frustrated as she was",
+       "跟她一樣沮喪"
+      ]
+     ]
+    },
+    {
+     "en": "A quote from one source, however sincere, was not the same as proof.",
+     "zh": "單一消息來源的一句話，不管多真誠，都不等於證據。",
+     "breakdown": [
+      [
+       "a quote from one source",
+       "來自單一來源的引言"
+      ],
+      [
+       "however sincere",
+       "不管多真誠"
+      ],
+      [
+       "was not the same as proof",
+       "不等於證據"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"You're writing something about my kitchen?\" the man asked. His name tag said D. DELGADO, FOOD SERVICE MANAGER. Nadia's face turned hot, but she managed to explain that she was a reporter for the Messenger and that she was working on a story about food waste. Mr. Delgado studied her for a long moment. \"The last kid who wrote about this place called our pizza 'cardboard with cheese,'\" he said. \"Nobody asked me anything.\" Then, to her surprise, he added, \"If you want real answers, come see me Thursday at two.\"",
+     "zh": "「妳在寫跟我廚房有關的東西？」那個男人問。他的名牌上寫著「D. DELGADO，餐飲服務經理」。Nadia 的臉一下子發燙，但她還是設法說明自己是《信差報》的記者，正在寫一篇關於剩食的報導。Delgado 先生打量了她很久。「上一個寫這裡的小孩說我們的披薩是『加了起司的紙板』，」他說，「沒有人問過我任何事。」接著，出乎她意料地，他又說：「如果妳想要真正的答案，星期四兩點來找我。」"
+    },
+    {
+     "en": "Nadia spent the next two days preparing. Ms. Okafor showed her how to write questions that couldn't be answered with a simple yes or no. \"Don't ask, 'Do you waste a lot of food?'\" she explained. \"He'll just say no. Ask, 'What happens to the food that isn't eaten?' Be specific, and let him do the talking.\" She also reminded Nadia to ask before recording the interview, since a good reporter never records anyone without permission.",
+     "zh": "Nadia 花了接下來兩天做準備。Okafor 老師教她怎麼寫出不能只用「是」或「不是」回答的問題。「不要問『你們浪費很多食物嗎？』」她解釋，「他只會說沒有。要問『沒被吃掉的食物後來怎麼了？』問得具體一點，讓他多說話。」她也提醒 Nadia 錄音前要先徵求同意，因為好記者絕不會未經允許就錄下別人說話。"
+    },
+    {
+     "en": "On Thursday, Mr. Delgado led her into a small office that smelled of coffee and cleaning spray. At first, he was reluctant, giving short answers and checking the clock. However, when Nadia asked which part of his job was the hardest, he leaned back in his chair. \"Throwing food away,\" he said quietly. \"My grandmother grew up with almost nothing. Every time I throw out good food, I hear her voice.\" He explained that, under the school lunch rules, every student has to take a fruit or a vegetable, even if they don't plan to eat it. \"Food that has been served can't go back into the kitchen. It's a safety rule. So it goes in the trash.\"",
+     "zh": "星期四，Delgado 先生帶她走進一間有咖啡和清潔噴霧味道的小辦公室。一開始，他不太情願，回答都很短，還一直看時鐘。不過，當 Nadia 問他工作中最難的是哪個部分時，他往椅背一靠。「把食物丟掉，」他小聲說，「我奶奶小時候幾乎什麼都沒有。每次我丟掉好好的食物，就會聽到她的聲音。」他解釋，依照學校午餐的規定，每個學生都必須拿一份水果或蔬菜，就算不打算吃也一樣。「已經端出去的食物不能再回到廚房，這是安全規定。所以就進了垃圾桶。」"
+    },
+    {
+     "en": "\"Couldn't you give some of it away?\" Nadia asked. He sighed. \"Maybe. Unopened milk, packaged snacks, whole fruit. I've asked about it before, but nobody ever followed up. Everyone has a complaint about the cafeteria. Nobody has a plan.\" Nadia wrote that down word for word, knowing it would make a powerful quote.",
+     "zh": "「不能把一部分送出去嗎？」Nadia 問。他嘆了口氣。「也許可以。沒開的牛奶、包裝好的點心、整顆的水果。我以前問過，但從來沒有人後續處理。每個人對餐廳都有怨言，卻沒有人有計畫。」Nadia 一字不漏地寫下這段話，她知道這會是一句很有力的引言。"
+    },
+    {
+     "en": "Afterward, she sat in the library and reviewed her notes. She realized that her first impression of Mr. Delgado had been wrong. She had expected him to defend the kitchen; instead, he seemed as frustrated as she was. Still, Ms. Okafor's sign echoed in her head. A quote from one source, however sincere, was not the same as proof. To be accurate, she needed numbers, not just feelings. When she had asked how much food the kitchen threw away each day, he had only shrugged. \"A lot. Nobody's ever weighed it.\"",
+     "zh": "之後，她坐在圖書館整理筆記。她發現自己對 Delgado 先生的第一印象錯了。她原本以為他會替廚房辯護；結果，他看起來跟她一樣沮喪。不過，Okafor 老師的那塊牌子還在她腦中迴響。單一消息來源的一句話，不管多真誠，都不等於證據。要寫得準確，她需要的是數字，不只是感受。她問廚房每天丟掉多少食物時，他只聳了聳肩：「很多。從來沒人秤過。」"
+    },
+    {
+     "en": "That gave Nadia an idea, and it was either brilliant or completely crazy. She texted her friend Theo, who took photos for the Messenger. \"How do you feel about garbage?\" she wrote. Three dots appeared, disappeared, and appeared again. \"Why?\" he finally replied. \"What are you getting me into?\"",
+     "zh": "這讓 Nadia 想到一個點子，不是超聰明就是完全瘋了。她傳訊息給替《信差報》拍照的朋友 Theo：「你對垃圾有什麼感覺？」對話框的三個點出現、消失、又出現。「為什麼這樣問？」他終於回覆，「妳要把我拖進什麼事裡？」"
+    }
+   ],
+   "gloss": {
+    "accurate": "準確的；精確的",
+    "added": "補充；加上",
+    "afterward": "之後",
+    "again": "再一次",
+    "almost": "幾乎",
+    "answered": "回答；回覆",
+    "answers": "回答",
+    "anyone": "任何人",
+    "anything": "任何事物",
+    "appeared": "出現（過去式）",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "back": "後面",
+    "before": "在…之前",
+    "brilliant": "非常聰明的；絕妙的",
+    "cafeteria": "學生餐廳",
+    "called": "叫做；名為",
+    "cardboard": "紙板",
+    "chair": "椅子",
+    "checking": "查看",
+    "cheese": "起司；乳酪",
+    "cleaning": "清潔（用的）",
+    "clock": "時鐘",
+    "coffee": "咖啡（coffee table 茶几）",
+    "come": "來",
+    "complaint": "抱怨；投訴",
+    "completely": "完全地",
+    "couldn't": "不能（could not）",
+    "crazy": "瘋狂的",
+    "day": "天",
+    "days": "天（複數）",
+    "defend": "為…辯護",
+    "disappeared": "消失（過去式）",
+    "dots": "點（複數）",
+    "down": "向下",
+    "each": "每一個",
+    "eat": "吃",
+    "eaten": "吃（過去分詞）",
+    "echoed": "迴響；（腦中）一直響起",
+    "either": "也（不）",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "expected": "期望；應該",
+    "explain": "解釋",
+    "explained": "解釋",
+    "face": "臉",
+    "feel": "覺得",
+    "feelings": "感受",
+    "finally": "最後",
+    "first": "第一",
+    "followed": "（followed up）後續追蹤處理",
+    "food": "食物",
+    "friend": "朋友",
+    "fruit": "水果",
+    "frustrated": "沮喪的；受挫的",
+    "garbage": "垃圾",
+    "gave": "給（過去式）",
+    "getting": "（getting me into）把我拖進",
+    "give": "給",
+    "giving": "給",
+    "go": "去；圍棋（Go）",
+    "goes": "去；通往",
+    "good": "好的",
+    "grandmother": "奶奶；外婆",
+    "grew": "長大（過去式）",
+    "happens": "發生",
+    "hardest": "最難的",
+    "has": "有",
+    "he'll": "他將會（he will）",
+    "head": "頭",
+    "hear": "聽到",
+    "hot": "熱的",
+    "however": "然而；不過",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "impression": "印象",
+    "instead": "反而；代替",
+    "interview": "採訪；訪問",
+    "job": "工作",
+    "kid": "小孩",
+    "kitchen": "廚房",
+    "knowing": "知道",
+    "last": "最後的",
+    "leaned": "靠過去",
+    "led": "帶領（lead 的過去式）",
+    "let": "讓（let's 我們一起…吧）",
+    "library": "圖書館",
+    "long": "長的；很久",
+    "lot": "很多（a lot of）",
+    "lunch": "午餐",
+    "make": "做；製作",
+    "man": "男人",
+    "managed": "設法做到",
+    "manager": "經理",
+    "maybe": "也許",
+    "milk": "牛奶",
+    "moment": "一下子",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "name": "名字",
+    "needed": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "notes": "筆記",
+    "nothing": "沒有東西",
+    "numbers": "數字",
+    "office": "辦公室",
+    "one": "一；一個",
+    "only": "只有",
+    "packaged": "有包裝的",
+    "part": "部分；一段",
+    "permission": "許可",
+    "photos": "照片",
+    "pizza": "披薩",
+    "place": "地方",
+    "plan": "計畫",
+    "powerful": "有力量的",
+    "preparing": "準備",
+    "proof": "證據；證明",
+    "questions": "問題（複數）",
+    "quietly": "小聲地",
+    "quote": "引言；引述的話",
+    "real": "真的",
+    "realized": "發現；意識到",
+    "recording": "錄音",
+    "records": "錄音；錄下",
+    "reluctant": "不情願的",
+    "reminded": "提醒（過去式）",
+    "replied": "回答（過去式）",
+    "reporter": "記者",
+    "reviewed": "檢視；整理（過去式）",
+    "rule": "規則",
+    "rules": "規則",
+    "safety": "安全",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "sat": "坐（sit 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "see": "看見",
+    "seemed": "似乎",
+    "served": "端上；供應（過去分詞）",
+    "service": "服務；customer service 客服",
+    "short": "短的",
+    "showed": "給…看",
+    "shrugged": "聳肩（過去式）",
+    "sighed": "嘆氣（過去式）",
+    "sign": "牌子；標誌；報名（sign up）",
+    "simple": "簡單的",
+    "since": "因為；既然",
+    "sincere": "真誠的",
+    "small": "小的",
+    "smelled": "聞起來有…的味道",
+    "snacks": "零食",
+    "some": "一些",
+    "something": "某個東西",
+    "source": "（消息）來源",
+    "specific": "具體的；明確的",
+    "spent": "花（時間）",
+    "spray": "噴霧",
+    "still": "還是；仍然",
+    "story": "報導；故事",
+    "student": "學生",
+    "studied": "仔細打量（過去式）",
+    "surprise": "驚喜；意外",
+    "tag": "標籤；（name tag）名牌",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talking": "說話",
+    "texted": "傳訊息（過去式）",
+    "three": "三",
+    "threw": "丟；傳（throw 的過去式）",
+    "throw": "丟",
+    "throwing": "丟",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "trash": "垃圾",
+    "turned": "轉；變成",
+    "two": "二",
+    "under": "在…下面",
+    "unopened": "未開封的",
+    "vegetable": "蔬菜",
+    "voice": "聲音",
+    "want": "想要",
+    "waste": "浪費；廢棄物",
+    "weighed": "秤重（過去式）",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "word": "字",
+    "working": "（working on）正在做",
+    "write": "寫",
+    "writing": "寫",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"reluctant\" mean?",
+     "options": [
+      "具體的",
+      "好奇的",
+      "不情願的",
+      "準確的"
+     ],
+     "answer": 2,
+     "explain": "reluctant = 不情願的。Delgado 先生一開始回答很短、一直看時鐘。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "constant",
+      "complaint",
+      "compliment",
+      "complete"
+     ],
+     "answer": 1,
+     "explain": "complaint 是「抱怨、怨言」。",
+     "speak": "complaint"
+    },
+    {
+     "type": "cloze",
+     "prompt": "To be ____, she needed numbers, not just feelings.",
+     "options": [
+      "accurate",
+      "reluctant",
+      "frustrated",
+      "sincere"
+     ],
+     "answer": 0,
+     "explain": "要寫得「準確」需要數字，所以填 accurate。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Ms. Okafor tell Nadia not to ask, \"Do you waste a lot of food?\"",
+     "options": [
+      "The question was too long.",
+      "It was a rude question.",
+      "He did not know the word \"waste.\"",
+      "He could simply answer no."
+     ],
+     "answer": 3,
+     "explain": "She explained: \"He'll just say no.\" 是非題很容易被一句話帶過。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Mr. Delgado, why can't served food go back into the kitchen?",
+     "options": [
+      "The kitchen is too small.",
+      "The principal wants it thrown away.",
+      "It is a safety rule.",
+      "Students do not like leftovers."
+     ],
+     "answer": 2,
+     "explain": "Food that has been served can't go back into the kitchen. It's a safety rule."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Mr. Delgado willing to talk to Nadia?",
+     "options": [
+      "He wanted her to stop writing the story.",
+      "Nobody had asked for his side before.",
+      "The principal ordered him to.",
+      "He wanted to be famous."
+     ],
+     "answer": 1,
+     "explain": "他說上一篇報導「沒有人問過我任何事」，所以他想讓自己的說法被聽到。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Nadia text Theo about garbage?",
+     "options": [
+      "She wanted help weighing the food that was thrown away.",
+      "She wanted him to clean the cafeteria.",
+      "She wanted him to write the article.",
+      "She was angry at him."
+     ],
+     "answer": 0,
+     "explain": "Delgado 說「從來沒人秤過」，Nadia 想到點子，就找負責拍照的 Theo 一起處理垃圾。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Ms. Okafor's sign echoed in her head.\" Here, \"echoed\" means...",
+     "options": [
+      "was painted on a wall",
+      "fell off the door",
+      "was quickly forgotten",
+      "kept repeating in her mind"
+     ],
+     "answer": 3,
+     "explain": "echo 原指回音，這裡指那句話一直在她腦中迴響。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Mr. Delgado refuses to answer any questions.",
+      "Theo and Nadia argue about garbage.",
+      "Nadia interviews the cafeteria manager and hears his side of the story.",
+      "Nadia writes her first article in one night."
+     ],
+     "answer": 2,
+     "explain": "這課重點是 Nadia 準備並進行採訪，了解 Delgado 先生的立場。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Ninety Pounds",
+   "zhTitle": "九十磅",
+   "words": [
+    {
+     "en": "sort",
+     "pos": "v.",
+     "ipa": "/sɔrt/",
+     "zh": "分類；整理",
+     "exEn": "Please sort the books by size.",
+     "exZh": "請把書按大小分類。"
+    },
+    {
+     "en": "category",
+     "pos": "n.",
+     "ipa": "/ˈkætəˌɡɔri/",
+     "zh": "類別；種類",
+     "exEn": "This game won in the best music category.",
+     "exZh": "這款遊戲在最佳音樂類別得獎。"
+    },
+    {
+     "en": "measure",
+     "pos": "v.",
+     "ipa": "/ˈmɛʒɚ/",
+     "zh": "測量",
+     "exEn": "Measure the table before you buy a cloth.",
+     "exZh": "買桌巾之前先量一下桌子。"
+    },
+    {
+     "en": "volunteer",
+     "pos": "n.",
+     "ipa": "/ˌvɑlənˈtɪr/",
+     "zh": "志工；自願者",
+     "exEn": "Volunteers cleaned the beach on Saturday.",
+     "exZh": "志工們星期六清理了海灘。"
+    },
+    {
+     "en": "separate",
+     "pos": "v.",
+     "ipa": "/ˈsɛpəˌreɪt/",
+     "zh": "分開；區分",
+     "exEn": "Separate the eggs into two bowls.",
+     "exZh": "把蛋分到兩個碗裡。"
+    },
+    {
+     "en": "calculate",
+     "pos": "v.",
+     "ipa": "/ˈkælkjəˌleɪt/",
+     "zh": "計算",
+     "exEn": "Can you calculate how much we spent?",
+     "exZh": "你能算出我們花了多少錢嗎？"
+    },
+    {
+     "en": "data",
+     "pos": "n.",
+     "ipa": "/ˈdeɪtə/",
+     "zh": "數據；資料",
+     "exEn": "The data shows that more teens read online.",
+     "exZh": "數據顯示越來越多青少年在網路上閱讀。"
+    },
+    {
+     "en": "average",
+     "pos": "n.",
+     "ipa": "/ˈævərɪdʒ/",
+     "zh": "平均",
+     "exEn": "On average, I sleep seven hours a night.",
+     "exZh": "平均來說，我每晚睡七個小時。"
+    },
+    {
+     "en": "estimate",
+     "pos": "v.",
+     "ipa": "/ˈɛstəˌmeɪt/",
+     "zh": "估計",
+     "exEn": "We estimated that the trip would take two hours.",
+     "exZh": "我們估計這趟路要兩個小時。"
+    },
+    {
+     "en": "outline",
+     "pos": "v.",
+     "ipa": "/ˈaʊtˌlaɪn/",
+     "zh": "列大綱；概述",
+     "exEn": "Outline your ideas before you write.",
+     "exZh": "動筆之前先把想法列成大綱。"
+    },
+    {
+     "en": "anonymous",
+     "pos": "adj.",
+     "ipa": "/əˈnɑnəməs/",
+     "zh": "匿名的",
+     "exEn": "Someone left an anonymous note on my desk.",
+     "exZh": "有人在我桌上留了一張匿名紙條。"
+    },
+    {
+     "en": "caption",
+     "pos": "n.",
+     "ipa": "/ˈkæpʃən/",
+     "zh": "（照片的）說明文字",
+     "exEn": "Write a short caption under each photo.",
+     "exZh": "在每張照片下面寫一段簡短的說明。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The plan was simple, although it was far from pleasant.",
+     "zh": "計畫很簡單，雖然一點也不愉快。",
+     "breakdown": [
+      [
+       "the plan was simple",
+       "計畫很簡單"
+      ],
+      [
+       "although",
+       "（轉折）雖然"
+      ],
+      [
+       "far from pleasant",
+       "一點也不愉快"
+      ]
+     ]
+    },
+    {
+     "en": "The environmental club, which had been looking for a project, sent four volunteers.",
+     "zh": "正在找專題做的環保社派了四位志工來。",
+     "breakdown": [
+      [
+       "The environmental club",
+       "環保社"
+      ],
+      [
+       "which had been looking for a project",
+       "（關係子句）一直在找專題的"
+      ],
+      [
+       "sent four volunteers",
+       "派了四位志工"
+      ]
+     ]
+    },
+    {
+     "en": "Nadia stared at the spreadsheet, feeling both proud and slightly sick.",
+     "zh": "Nadia 盯著試算表，既驕傲又有點反胃。",
+     "breakdown": [
+      [
+       "stared at the spreadsheet",
+       "盯著試算表"
+      ],
+      [
+       "feeling both proud and slightly sick",
+       "（分詞構句）感到既驕傲又有點不舒服"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "With Ms. Okafor's help, Nadia got permission from the principal, Dr. Whitfield, to run a five-day food waste study. The plan was simple, although it was far from pleasant. Every day after lunch, she and Theo would sort the cafeteria trash into categories and measure each one on a scale borrowed from the science department. The environmental club, which had been looking for a project, sent four volunteers. Mr. Delgado lent them gloves, aprons, and a corner of the loading area behind the kitchen.",
+     "zh": "在 Okafor 老師的幫忙下，Nadia 取得了 Whitfield 校長的同意，進行為期五天的剩食調查。計畫很簡單，雖然一點也不愉快。每天午餐後，她和 Theo 要把餐廳的垃圾分類，再用跟自然科借來的磅秤一類一類秤重。正在找專題做的環保社派了四位志工來。Delgado 先生借給他們手套、圍裙，還有廚房後面卸貨區的一個角落。"
+    },
+    {
+     "en": "The first day was a disaster. Nobody had thought about how heavy the bags would be, and one of them split open, covering Theo's sneakers in spaghetti sauce. \"For the record,\" he said, staring at his feet, \"this is not what I imagined when I joined the newspaper.\" Nevertheless, they kept going. They separated the trash into four piles: food that had been partly eaten, food that had not been touched at all, sealed items like milk cartons and snack bags, and everything else, such as napkins and plastic forks.",
+     "zh": "第一天簡直是災難。沒有人想過垃圾袋會有多重，其中一袋還破了，義大利麵醬灑滿 Theo 的球鞋。「先說清楚，」他盯著自己的腳說，「這跟我加入校刊時想像的完全不一樣。」儘管如此，他們還是繼續做下去。他們把垃圾分成四堆：吃了一部分的食物、完全沒碰過的食物、像牛奶盒和零食袋這種密封的東西，以及其他所有東西，例如餐巾紙和塑膠叉子。"
+    },
+    {
+     "en": "By the third day, the team had a system. Theo photographed each pile before it was weighed, while Nadia entered the numbers into a spreadsheet. One of the club members, a quiet ninth grader named Imani, turned out to be brilliant at math. She calculated the totals each afternoon and double-checked every entry, which saved them from at least two embarrassing mistakes.",
+     "zh": "到了第三天，團隊已經有一套流程。Theo 在每一堆秤重前先拍照，Nadia 則把數字輸入試算表。環保社有個安靜的九年級生（相當於國三）叫 Imani，結果她數學超強。她每天下午計算總數，並且把每一筆資料都再檢查一次，讓他們至少避免了兩個很丟臉的錯誤。"
+    },
+    {
+     "en": "When the week was over, the data told a clear story. On average, the cafeteria was throwing away about ninety pounds of food each day, which was roughly the weight of a small tenth grader. Even more surprising, almost a third of it had never been touched. Hundreds of apples and oranges, dozens of sealed milk cartons, and stacks of packaged crackers were going straight into the trash. Imani estimated that over a school year of about 180 days, the total would come to more than eight tons.",
+     "zh": "一週結束時，數據清楚地說明了一切。平均來說，餐廳每天丟掉大約九十磅（約四十公斤）的食物，差不多是一個瘦小高一生的體重。更讓人驚訝的是，其中將近三分之一從來沒被碰過。數百顆蘋果和柳橙、好幾十盒密封的牛奶，還有一疊疊包裝好的餅乾，直接進了垃圾桶。Imani 估計，一個學年大約 180 天，總量會超過八噸。"
+    },
+    {
+     "en": "Nadia stared at the spreadsheet, feeling both proud and slightly sick. For the first time, she understood why reporters cared so much about numbers. Anyone could say \"a lot.\" Ninety pounds a day was something readers could actually picture. Moreover, the sealed items supported exactly what Mr. Delgado had told her: some of the waste could be saved.",
+     "zh": "Nadia 盯著試算表，既驕傲又有點反胃。她第一次明白記者為什麼這麼在意數字。任何人都可以說「很多」，但「一天九十磅」是讀者真的能想像出來的畫面。而且，那些密封的東西正好證實了 Delgado 先生告訴她的話：有些浪費是可以挽救的。"
+    },
+    {
+     "en": "That evening, as she was beginning to outline her article, her phone started buzzing nonstop. The group chat for her English class was exploding. Someone had shared a post from an anonymous account called @MRHS_Unfiltered. It showed a blurry photo of the cafeteria's back door, surrounded by black bags. The caption read: \"Maple Ridge throws out 500 POUNDS of food EVERY DAY while students go hungry. Kitchen staff take the rest home. Share before they delete this!\" The post already had more than two thousand views.",
+     "zh": "那天晚上，她正開始列文章大綱時，手機開始響個不停。英文課的群組聊天室炸開了。有人分享了一則匿名帳號 @MRHS_Unfiltered 的貼文。照片很模糊，拍的是餐廳後門，周圍堆滿黑色垃圾袋。說明文字寫著：「Maple Ridge 每天丟掉 500 磅食物，學生卻在餓肚子。剩下的被廚房員工帶回家。趁他們刪掉前快分享！」這則貼文已經有超過兩千次觀看。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號",
+    "actually": "其實；真的",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "although": "雖然",
+    "anonymous": "匿名的",
+    "anyone": "任何人",
+    "apples": "蘋果",
+    "aprons": "圍裙（複數）",
+    "area": "區域",
+    "article": "文章",
+    "average": "平均",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bags": "袋子",
+    "before": "在…之前",
+    "beginning": "開始",
+    "behind": "在…後面",
+    "black": "黑色的",
+    "blurry": "模糊的",
+    "borrowed": "借來的",
+    "both": "兩個都",
+    "brilliant": "非常聰明的；很厲害的",
+    "buzzing": "（手機）震動",
+    "cafeteria": "學生餐廳",
+    "calculated": "計算",
+    "called": "叫做；名為",
+    "caption": "（照片的）說明文字",
+    "cared": "在乎",
+    "cartons": "（紙）盒（複數）",
+    "categories": "類別（複數）",
+    "chat": "聊天",
+    "checked": "檢查",
+    "class": "班級",
+    "clear": "清楚的",
+    "club": "社團",
+    "come": "來",
+    "corner": "角落",
+    "covering": "覆蓋；沾滿",
+    "crackers": "餅乾（複數）",
+    "data": "數據；資料",
+    "day": "天",
+    "days": "天（複數）",
+    "delete": "刪除",
+    "department": "部門",
+    "disaster": "災難",
+    "door": "門",
+    "double": "重複的；雙重的",
+    "dozens": "好幾十個",
+    "dr": "博士；（Dr.）稱謂",
+    "each": "每一個",
+    "eaten": "吃（過去分詞）",
+    "eight": "八",
+    "else": "其他",
+    "embarrassing": "令人尷尬的；丟臉的",
+    "english": "英文",
+    "entered": "輸入（過去式）",
+    "entry": "（一筆）資料",
+    "environmental": "環境的",
+    "estimated": "估計（過去式）",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "exploding": "爆炸；（訊息）暴增",
+    "far": "遠的",
+    "feeling": "感覺",
+    "feet": "腳",
+    "first": "第一",
+    "five": "五",
+    "food": "食物",
+    "forks": "叉子（複數）",
+    "four": "四",
+    "gloves": "手套（複數）",
+    "go": "去；圍棋（Go）",
+    "going": "去；進行",
+    "got": "得到；起來（過去式）",
+    "grader": "年級生（seventh grader 七年級生）",
+    "group": "團體；一群",
+    "heavy": "重的",
+    "help": "幫忙",
+    "home": "家",
+    "hundreds": "好幾百",
+    "hungry": "餓的",
+    "imagined": "想像",
+    "items": "物品；項目",
+    "joined": "加入",
+    "kept": "保存；持續（keep 的過去式）",
+    "kitchen": "廚房",
+    "least": "至少（at least）",
+    "lent": "借出（lend 的過去式）",
+    "like": "喜歡；像",
+    "loading": "卸貨；裝貨（loading area 卸貨區）",
+    "looking": "看",
+    "lot": "很多（a lot of）",
+    "lunch": "午餐",
+    "math": "數學",
+    "measure": "測量",
+    "members": "成員；社員",
+    "milk": "牛奶",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "moreover": "此外；而且",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "named": "名叫",
+    "napkins": "餐巾紙（複數）",
+    "never": "從來沒有",
+    "nevertheless": "儘管如此",
+    "newspaper": "報紙；校刊",
+    "ninety": "九十",
+    "ninth": "第九的",
+    "nobody": "沒有人",
+    "nonstop": "不停地",
+    "numbers": "數字",
+    "one": "一；一個",
+    "open": "打開",
+    "oranges": "柳橙（複數）",
+    "outline": "列大綱",
+    "packaged": "有包裝的",
+    "partly": "部分地",
+    "permission": "許可",
+    "phone": "手機",
+    "photo": "照片",
+    "photographed": "拍照（過去式）",
+    "picture": "想像；描繪",
+    "pile": "一堆",
+    "piles": "堆（複數）",
+    "plan": "計畫",
+    "plastic": "塑膠的",
+    "pleasant": "愉快的",
+    "post": "貼文",
+    "pounds": "磅（重量單位，1 磅約 0.45 公斤）",
+    "principal": "校長",
+    "project": "專題",
+    "proud": "以…為榮",
+    "quiet": "安靜的",
+    "read": "讀",
+    "readers": "讀者（複數）",
+    "record": "紀錄（for the record 先說清楚）",
+    "reporters": "記者（複數）",
+    "rest": "其餘的",
+    "roughly": "大約",
+    "run": "進行；執行",
+    "said": "說（say 的過去式）",
+    "sauce": "醬",
+    "saved": "使…免於（過去式）",
+    "say": "說",
+    "scale": "磅秤",
+    "school": "學校",
+    "science": "自然科學",
+    "sealed": "密封的",
+    "sent": "傳送（send 的過去式）",
+    "separated": "分開",
+    "share": "分享",
+    "shared": "分享（過去式）",
+    "showed": "給…看",
+    "sick": "噁心；想吐",
+    "simple": "簡單的",
+    "slightly": "稍微；有點",
+    "small": "小的",
+    "snack": "零食；點心",
+    "sneakers": "球鞋（複數）",
+    "some": "一些",
+    "someone": "某人",
+    "something": "某個東西",
+    "sort": "分類；整理",
+    "spaghetti": "義大利麵",
+    "split": "裂開",
+    "spreadsheet": "試算表",
+    "stacks": "一疊疊",
+    "staff": "員工",
+    "stared": "盯著看（過去式）",
+    "staring": "盯著看",
+    "started": "開始",
+    "story": "故事",
+    "straight": "正的；直的",
+    "students": "學生們",
+    "study": "調查；研究",
+    "such": "像是（such as）",
+    "supported": "支持；證實（過去式）",
+    "surprising": "令人驚訝的",
+    "surrounded": "被…包圍",
+    "system": "一套方法；流程",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "team": "隊伍",
+    "tenth": "第十的",
+    "third": "第三",
+    "thought": "想（think 的過去式）",
+    "thousand": "一千",
+    "throwing": "丟",
+    "throws": "丟",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "tons": "噸（複數）",
+    "total": "總數",
+    "totals": "總數（複數）",
+    "touched": "碰；觸摸（過去分詞）",
+    "trash": "垃圾",
+    "turned": "（turned out）結果是",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "unfiltered": "未經過濾的",
+    "views": "觀看次數",
+    "volunteers": "志工（複數）",
+    "waste": "浪費；廢棄物",
+    "week": "星期",
+    "weighed": "秤重（過去式）",
+    "weight": "體重；重量",
+    "while": "而；當…的時候",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"anonymous\" mean?",
+     "options": [
+      "平均的",
+      "匿名的",
+      "模糊的",
+      "密封的"
+     ],
+     "answer": 1,
+     "explain": "anonymous = 匿名的，看不出是誰發的帳號。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "category",
+      "catalog",
+      "categorize",
+      "cemetery"
+     ],
+     "answer": 0,
+     "explain": "category 是「類別」。",
+     "speak": "category"
+    },
+    {
+     "type": "cloze",
+     "prompt": "On ____, the cafeteria was throwing away about ninety pounds of food each day.",
+     "options": [
+      "caption",
+      "category",
+      "volunteer",
+      "average"
+     ],
+     "answer": 3,
+     "explain": "on average = 平均來說。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which was NOT one of the four piles?",
+     "options": [
+      "Sealed items like milk cartons",
+      "Napkins and plastic forks",
+      "Food that was cooked but never served",
+      "Food that had been partly eaten"
+     ],
+     "answer": 2,
+     "explain": "四堆是：吃了一部分的、沒碰過的、密封的、其他（餐巾紙、叉子）。沒有「煮了沒端出去」這一堆。"
+    },
+    {
+     "type": "reading",
+     "prompt": "About how much food did the cafeteria throw away each day?",
+     "options": [
+      "About 180 pounds",
+      "About ninety pounds",
+      "About five hundred pounds",
+      "About eight tons"
+     ],
+     "answer": 1,
+     "explain": "On average, the cafeteria was throwing away about ninety pounds of food each day."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Imani help the team?",
+     "options": [
+      "She calculated the totals and double-checked the numbers.",
+      "She took photos of every pile.",
+      "She lent them a scale from home.",
+      "She wrote the article for Nadia."
+     ],
+     "answer": 0,
+     "explain": "She calculated the totals each afternoon and double-checked every entry."
+    },
+    {
+     "type": "infer",
+     "prompt": "How is the anonymous post different from Nadia's study?",
+     "options": [
+      "It uses more careful numbers.",
+      "It was written by Mr. Delgado.",
+      "It agrees with Nadia's data.",
+      "It makes much bigger claims without showing proof."
+     ],
+     "answer": 3,
+     "explain": "貼文說一天 500 磅、員工把食物帶回家，卻只有一張模糊照片；Nadia 量到的是約 90 磅。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The group chat for her English class was exploding.\" Here, \"exploding\" means...",
+     "options": [
+      "being deleted by a teacher",
+      "becoming very quiet",
+      "getting a lot of messages very quickly",
+      "catching fire"
+     ],
+     "answer": 2,
+     "explain": "手機響個不停，代表群組裡訊息一下子爆量。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "The environmental club plants a garden.",
+      "The team measures the cafeteria's food waste, and then a rumor appears online.",
+      "Theo quits the newspaper because of the garbage.",
+      "Nadia learns how to cook spaghetti."
+     ],
+     "answer": 1,
+     "explain": "這課講一週的剩食秤重與數據結果，最後出現一則匿名謠言貼文。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Race to Post",
+   "zhTitle": "搶先發文",
+   "words": [
+    {
+     "en": "rumor",
+     "pos": "n.",
+     "ipa": "/ˈrumɚ/",
+     "zh": "謠言；傳聞",
+     "exEn": "Don't believe every rumor you hear.",
+     "exZh": "不要相信你聽到的每個謠言。"
+    },
+    {
+     "en": "spread",
+     "pos": "v.",
+     "ipa": "/sprɛd/",
+     "zh": "散播；傳開",
+     "exEn": "The news spread quickly across the school.",
+     "exZh": "這個消息很快在學校傳開了。"
+    },
+    {
+     "en": "accuse",
+     "pos": "v.",
+     "ipa": "/əˈkjuz/",
+     "zh": "指控；指責",
+     "exEn": "She accused him of taking her pen.",
+     "exZh": "她指控他拿了她的筆。"
+    },
+    {
+     "en": "tempting",
+     "pos": "adj.",
+     "ipa": "/ˈtɛmptɪŋ/",
+     "zh": "誘人的；吸引人的",
+     "exEn": "The chocolate cake looks very tempting.",
+     "exZh": "那個巧克力蛋糕看起來很誘人。"
+    },
+    {
+     "en": "confirm",
+     "pos": "v.",
+     "ipa": "/kənˈfɝm/",
+     "zh": "證實；確認",
+     "exEn": "Please confirm the time of the meeting.",
+     "exZh": "請確認開會的時間。"
+    },
+    {
+     "en": "viral",
+     "pos": "adj.",
+     "ipa": "/ˈvaɪrəl/",
+     "zh": "（網路上）爆紅的；瘋傳的",
+     "exEn": "His cat video went viral overnight.",
+     "exZh": "他的貓咪影片一夜之間爆紅。"
+    },
+    {
+     "en": "react",
+     "pos": "v.",
+     "ipa": "/riˈækt/",
+     "zh": "反應；回應",
+     "exEn": "How did your parents react to the news?",
+     "exZh": "你爸媽對這個消息有什麼反應？"
+    },
+    {
+     "en": "misleading",
+     "pos": "adj.",
+     "ipa": "/mɪsˈlidɪŋ/",
+     "zh": "誤導的；使人誤解的",
+     "exEn": "The ad was misleading about the price.",
+     "exZh": "那則廣告在價格上誤導人。"
+    },
+    {
+     "en": "correction",
+     "pos": "n.",
+     "ipa": "/kəˈrɛkʃən/",
+     "zh": "更正；修正",
+     "exEn": "The newspaper printed a correction the next day.",
+     "exZh": "報紙隔天刊登了更正。"
+    },
+    {
+     "en": "verify",
+     "pos": "v.",
+     "ipa": "/ˈvɛrəˌfaɪ/",
+     "zh": "查證；核實",
+     "exEn": "Verify the facts before you share a post.",
+     "exZh": "分享貼文前先查證事實。"
+    },
+    {
+     "en": "pressure",
+     "pos": "n.",
+     "ipa": "/ˈprɛʃɚ/",
+     "zh": "壓力",
+     "exEn": "She works well under pressure.",
+     "exZh": "她在壓力下也能表現得很好。"
+    },
+    {
+     "en": "credible",
+     "pos": "adj.",
+     "ipa": "/ˈkrɛdəbəl/",
+     "zh": "可信的；可靠的",
+     "exEn": "We need a more credible source.",
+     "exZh": "我們需要更可信的來源。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Ms. Okafor, who had been listening from her desk, finally spoke.",
+     "zh": "一直在自己座位上聽著的 Okafor 老師終於開口了。",
+     "breakdown": [
+      [
+       "Ms. Okafor",
+       "Okafor 老師"
+      ],
+      [
+       "who had been listening from her desk",
+       "（關係子句）一直在座位上聽著的"
+      ],
+      [
+       "finally spoke",
+       "終於開口"
+      ]
+     ]
+    },
+    {
+     "en": "Being first matters, but being right matters more.",
+     "zh": "搶第一很重要，但正確更重要。",
+     "breakdown": [
+      [
+       "being first",
+       "搶第一（動名詞當主詞）"
+      ],
+      [
+       "matters",
+       "很重要"
+      ],
+      [
+       "being right matters more",
+       "正確更重要"
+      ]
+     ]
+    },
+    {
+     "en": "Once you publish something misleading, the correction never travels as far as the mistake.",
+     "zh": "一旦你發布了誤導人的東西，更正永遠傳得沒有錯誤那麼遠。",
+     "breakdown": [
+      [
+       "Once you publish",
+       "一旦你發布"
+      ],
+      [
+       "something misleading",
+       "誤導人的東西"
+      ],
+      [
+       "never travels as far as the mistake",
+       "永遠傳得不像錯誤那麼遠"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "By the next morning, the post had been shared hundreds of times, and the rumor was spreading through the hallways faster than any fire drill. In the lunch line, students glared at the kitchen staff. Someone had written THIEVES on a napkin and left it on the counter. Nadia watched Mr. Delgado pick it up, fold it carefully, and put it in his pocket without a word. It was the first time Nadia had seen a rumor hurt a real person.",
+     "zh": "到了隔天早上，那則貼文已經被分享了好幾百次，謠言在走廊上傳得比任何一次消防演習都快。排隊打午餐時，學生們狠狠瞪著廚房員工。有人在一張餐巾紙上寫了「小偷」，放在櫃台上。Nadia 看著 Delgado 先生把它拿起來，仔細摺好，一句話也沒說就放進口袋。這是 Nadia 第一次看到謠言傷害一個真實的人。"
+    },
+    {
+     "en": "At lunch, the newsroom was packed. \"This is our moment,\" Gabriel said, pacing in front of the whiteboard. \"Everyone is talking about food waste, and we're the only ones with real data. If we post something tonight, even a short update, we own this story. If we wait, people will remember that anonymous account, not us.\" Several reporters nodded. It was tempting. Nadia had spent a week up to her elbows in garbage, and the idea of being first made her heart race.",
+     "zh": "午餐時間，編輯室擠滿了人。「這是我們的機會，」Gabriel 在白板前走來走去，「大家都在討論剩食，而只有我們有真正的數據。如果我們今晚發點東西，就算只是簡短的更新，這條新聞就是我們的。如果我們等，大家會記得的是那個匿名帳號，不是我們。」好幾個記者點頭。這確實很誘人。Nadia 花了一整個星期在垃圾裡打滾，想到能搶第一，她的心跳就加快了。"
+    },
+    {
+     "en": "Yet something bothered her. \"The post says five hundred pounds,\" she said slowly. \"We measured about ninety. And it accuses the staff of stealing food. We have no evidence of that at all.\" \"So we correct the number,\" Gabriel said. \"That's still news.\" \"But if we post now, people will connect our story to theirs,\" Nadia replied. \"They'll think we're confirming the rest of it.\"",
+     "zh": "然而，有件事讓她很在意。「貼文說五百磅，」她慢慢地說，「我們量到的大約是九十磅。而且它指控員工偷食物，我們完全沒有這方面的證據。」「那我們就更正數字，」Gabriel 說，「那還是新聞。」「可是如果我們現在發，大家會把我們的報導跟他們的連在一起，」Nadia 回答，「他們會以為我們證實了其他的部分。」"
+    },
+    {
+     "en": "Ms. Okafor, who had been listening from her desk, finally spoke. \"Let me ask you something. What is that photo actually showing?\" Nobody could answer. The image was so blurry that the bags could have held anything. \"A viral post feels like news because so many people are reacting to it,\" she continued. \"However, the number of shares tells you how popular a claim is, not whether it's true. Being first matters, but being right matters more. Once you publish something misleading, the correction never travels as far as the mistake.\"",
+     "zh": "一直在自己座位上聽著的 Okafor 老師終於開口了。「我問你們一件事。那張照片到底拍到了什麼？」沒有人答得出來。照片模糊到那些袋子裡裝什麼都有可能。「一則爆紅的貼文會讓人覺得是新聞，因為有那麼多人在回應它，」她接著說，「但是分享次數只能告訴你一個說法有多受歡迎，不能告訴你它是不是真的。搶第一很重要，但正確更重要。一旦你發布了誤導人的東西，更正永遠傳得沒有錯誤那麼遠。」"
+    },
+    {
+     "en": "The room went quiet. Gabriel crossed his arms, clearly frustrated, but he didn't argue. \"Fine,\" he said at last. \"Verify it. You have until Friday. But if this blows up even bigger before then, we've lost the story.\" Feeling the pressure, Nadia agreed. She had three days to find out where the photo had come from, who had posted it, and whether any part of it was credible.",
+     "zh": "教室安靜下來。Gabriel 雙手抱胸，明顯很不高興，但他沒有反駁。「好吧，」他終於說，「去查證。妳有時間到星期五。但如果在那之前這件事鬧得更大，這條新聞就沒了。」感受到壓力的 Nadia 答應了。她有三天的時間，查出照片從哪裡來、是誰貼的，以及裡面有沒有任何一部分是可信的。"
+    },
+    {
+     "en": "That night, she zoomed in on the image until the pixels turned into squares. In one corner, almost hidden behind a bag, there was something she hadn't noticed before: a blue bin with a white symbol on its side. Before she could figure out what it meant, a new post appeared on the account. This time, it included a name. \"Ask the cafeteria manager, D. Delgado, where the food REALLY goes.\"",
+     "zh": "那天晚上，她把照片放大到像素都變成一個個方塊。在一個角落，幾乎被一個袋子擋住的地方，有個她之前沒注意到的東西：一個側面印著白色符號的藍色垃圾桶。她還沒想通那代表什麼，那個帳號又出現了一則新貼文。這一次，裡面有一個名字：「去問餐廳經理 D. Delgado，食物『真正』去了哪裡。」"
+    }
+   ],
+   "gloss": {
+    "account": "（網路）帳號",
+    "accuses": "指控",
+    "actually": "其實；真的",
+    "agreed": "同意",
+    "all": "全部",
+    "almost": "幾乎",
+    "anonymous": "匿名的",
+    "answer": "答案；回答",
+    "any": "任何",
+    "anything": "任何事物",
+    "appeared": "出現（過去式）",
+    "argue": "爭論",
+    "arms": "手臂",
+    "ask": "問；要求",
+    "bag": "書包；袋子",
+    "bags": "袋子",
+    "because": "因為",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "bigger": "更大的",
+    "bin": "（垃圾）桶",
+    "blows": "（blows up）鬧大；爆發",
+    "blue": "藍色的",
+    "blurry": "模糊的",
+    "bothered": "使困擾；讓人在意（過去式）",
+    "cafeteria": "學生餐廳",
+    "carefully": "小心地",
+    "claim": "說法；聲稱",
+    "clearly": "顯然",
+    "come": "來",
+    "confirming": "證實（進行式）",
+    "connect": "聯想在一起；連結",
+    "continued": "繼續（過去式）",
+    "corner": "角落",
+    "correct": "更正",
+    "correction": "更正",
+    "counter": "櫃台",
+    "credible": "可信的",
+    "crossed": "交叉（過去式）；arms crossed 雙手抱胸",
+    "data": "資料",
+    "days": "天（複數）",
+    "desk": "書桌",
+    "drill": "演習；演練",
+    "elbows": "手肘（複數）",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "evidence": "證據",
+    "far": "遠的",
+    "faster": "更快",
+    "feeling": "感覺",
+    "feels": "覺得",
+    "figure": "（figure out）弄懂；想出",
+    "finally": "最後",
+    "find": "找到",
+    "fine": "沒問題的；好的",
+    "fire": "火災",
+    "first": "第一",
+    "five": "五",
+    "fold": "摺",
+    "food": "食物",
+    "friday": "星期五",
+    "front": "前面",
+    "frustrated": "挫折的；沮喪的",
+    "garbage": "垃圾",
+    "glared": "怒視（過去式）",
+    "goes": "去；通往",
+    "hadn't": "還沒有（had not）",
+    "hallways": "走廊",
+    "have": "有",
+    "heart": "心",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "hidden": "藏著的；被擋住的",
+    "however": "然而；不過",
+    "hundred": "百",
+    "hundreds": "好幾百",
+    "hurt": "痛；受傷",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "image": "影像",
+    "included": "包括（過去式）",
+    "kitchen": "廚房",
+    "last": "最後的",
+    "left": "剩下；左邊；離開",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "line": "隊伍",
+    "listening": "聽",
+    "lost": "失去（過去分詞）",
+    "lunch": "午餐",
+    "made": "做（過去式）",
+    "manager": "經理",
+    "many": "很多",
+    "matters": "重要",
+    "meant": "意思是（過去式）",
+    "measured": "測量（過去式）",
+    "misleading": "誤導的",
+    "mistake": "錯誤",
+    "moment": "一下子",
+    "more": "更多",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "napkin": "餐巾紙",
+    "never": "從來沒有",
+    "new": "新的",
+    "news": "消息",
+    "newsroom": "編輯室",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "ninety": "九十",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "noticed": "注意到",
+    "now": "現在",
+    "number": "數字；數量",
+    "once": "一次",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "only": "只有",
+    "own": "擁有；（own this story）這條新聞是我們的",
+    "pacing": "踱步；走來走去",
+    "packed": "擠滿的",
+    "part": "部分；一段",
+    "people": "人們",
+    "person": "人",
+    "photo": "照片",
+    "pick": "（pick up）撿起",
+    "pixels": "像素（複數）",
+    "pocket": "口袋",
+    "popular": "受歡迎的",
+    "post": "貼文；發文",
+    "posted": "發布（過去式）",
+    "pounds": "磅（重量單位）",
+    "pressure": "壓力",
+    "publish": "發布",
+    "put": "放",
+    "quiet": "安靜的",
+    "race": "（心跳）加快",
+    "reacting": "反應；回應（進行式）",
+    "real": "真的",
+    "really": "真的",
+    "remember": "記得",
+    "replied": "回答（過去式）",
+    "reporters": "記者（複數）",
+    "rest": "其餘的",
+    "right": "右邊；對的",
+    "room": "房間",
+    "rumor": "謠言",
+    "said": "說（say 的過去式）",
+    "says": "說",
+    "seen": "看過（see 的過去分詞）",
+    "several": "幾個",
+    "shared": "分享（過去式）",
+    "shares": "分享次數",
+    "short": "短的",
+    "showing": "顯示；呈現",
+    "side": "陣營；一方",
+    "slowly": "慢慢地",
+    "someone": "某人",
+    "something": "某個東西",
+    "spent": "花（時間）",
+    "spoke": "說話（speak 的過去式）",
+    "spreading": "散播；傳開",
+    "squares": "格子（複數）",
+    "staff": "員工",
+    "stealing": "偷",
+    "still": "還是；仍然",
+    "story": "報導；新聞",
+    "students": "學生們",
+    "symbol": "符號；標誌",
+    "talking": "說話",
+    "tells": "說",
+    "tempting": "誘人的；吸引人的",
+    "theirs": "他們的",
+    "they'll": "他們會（they will）",
+    "thieves": "小偷（thief 的複數）",
+    "think": "想；思考",
+    "three": "三",
+    "through": "穿過",
+    "time": "時間；次",
+    "times": "次",
+    "tonight": "今晚",
+    "travels": "傳播；移動",
+    "true": "真實的",
+    "turned": "轉；變成",
+    "until": "直到",
+    "update": "更新；最新消息",
+    "verify": "查證",
+    "viral": "（網路上）爆紅的；瘋傳的",
+    "wait": "等",
+    "waste": "浪費；廢棄物",
+    "watched": "看著",
+    "we've": "我們已經（we have）",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "whether": "是否",
+    "white": "白色的",
+    "whiteboard": "白板",
+    "will": "將會",
+    "without": "沒有；不帶",
+    "word": "字",
+    "written": "寫（過去分詞）",
+    "yet": "然而；卻",
+    "zoomed": "（zoomed in）放大"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"verify\" mean?",
+     "options": [
+      "查證；核實",
+      "指控",
+      "散播",
+      "發表"
+     ],
+     "answer": 0,
+     "explain": "verify = 查證。Gabriel 說 Verify it. You have until Friday."
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "credit",
+      "edible",
+      "creditor",
+      "credible"
+     ],
+     "answer": 3,
+     "explain": "credible 是「可信的」。",
+     "speak": "credible"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Once you publish something ____, the correction never travels as far as the mistake.",
+     "options": [
+      "credible",
+      "careful",
+      "misleading",
+      "tempting"
+     ],
+     "answer": 2,
+     "explain": "發布「誤導人的」東西才需要更正，所以填 misleading。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Gabriel want to post something that night?",
+     "options": [
+      "He thought the post was completely true.",
+      "He wanted the newspaper to be first and own the story.",
+      "He wanted to defend the anonymous account.",
+      "Ms. Okafor told him to."
+     ],
+     "answer": 1,
+     "explain": "If we post something tonight... we own this story. If we wait, people will remember that anonymous account, not us."
+    },
+    {
+     "type": "reading",
+     "prompt": "What problems did Nadia see in the post?",
+     "options": [
+      "The number was much too high, and there was no evidence of stealing.",
+      "It used the wrong school name.",
+      "It was posted by a teacher.",
+      "It had no photo."
+     ],
+     "answer": 0,
+     "explain": "貼文說 500 磅，他們量到約 90 磅；而且指控員工偷食物，卻沒有證據。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Nadia find when she zoomed in on the photo?",
+     "options": [
+      "Mr. Delgado's face",
+      "A date written on a bag",
+      "A student holding a phone",
+      "A blue bin with a white symbol"
+     ],
+     "answer": 3,
+     "explain": "a blue bin with a white symbol on its side."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mr. Delgado fold the napkin and put it away without a word?",
+     "options": [
+      "He wanted to use it as evidence against Nadia.",
+      "He did not notice what it said.",
+      "He was hurt but chose to stay calm.",
+      "He agreed that his staff were thieves."
+     ],
+     "answer": 2,
+     "explain": "被寫「小偷」一定很受傷，但他沒有發脾氣，只是默默收起來。下一句也說謠言傷害了真實的人。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"If this blows up even bigger before then, we've lost the story.\" Here, \"blows up\" means...",
+     "options": [
+      "becomes boring",
+      "becomes a bigger issue that more people talk about",
+      "explodes like a bomb",
+      "gets deleted"
+     ],
+     "answer": 1,
+     "explain": "blow up 在這裡指事情鬧大、越來越多人討論。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Nadia decides to verify the facts instead of rushing to post.",
+      "Gabriel fires Nadia from the newspaper.",
+      "Nadia posts her data on social media right away.",
+      "The cafeteria closes because of the rumor."
+     ],
+     "answer": 0,
+     "explain": "這課的重點是面對搶快的壓力，Nadia 選擇先查證。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Fact or Opinion?",
+   "zhTitle": "事實還是意見？",
+   "words": [
+    {
+     "en": "custodian",
+     "pos": "n.",
+     "ipa": "/kʌˈstoʊdiən/",
+     "zh": "工友；管理員",
+     "exEn": "The custodian fixed the broken door.",
+     "exZh": "工友修好了壞掉的門。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskɛdʒul/",
+     "zh": "時間表；行程",
+     "exEn": "Check the bus schedule before you leave.",
+     "exZh": "出門前先查一下公車時刻表。"
+    },
+    {
+     "en": "approach",
+     "pos": "v.",
+     "ipa": "/əˈproʊtʃ/",
+     "zh": "走近；接近",
+     "exEn": "A small dog approached us in the park.",
+     "exZh": "公園裡一隻小狗朝我們走過來。"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "He admitted that he broke the window.",
+     "exZh": "他承認是他打破了窗戶。"
+    },
+    {
+     "en": "expose",
+     "pos": "v.",
+     "ipa": "/ɪkˈspoʊz/",
+     "zh": "揭發；揭露",
+     "exEn": "The report exposed problems at the factory.",
+     "exZh": "那篇報導揭發了工廠的問題。"
+    },
+    {
+     "en": "apology",
+     "pos": "n.",
+     "ipa": "/əˈpɑlədʒi/",
+     "zh": "道歉",
+     "exEn": "She wrote an apology to her friend.",
+     "exZh": "她寫了一封道歉信給朋友。"
+    },
+    {
+     "en": "draft",
+     "pos": "n.",
+     "ipa": "/dræft/",
+     "zh": "草稿；初稿",
+     "exEn": "My first draft was too long.",
+     "exZh": "我的初稿太長了。"
+    },
+    {
+     "en": "conclusion",
+     "pos": "n.",
+     "ipa": "/kənˈkluʒən/",
+     "zh": "結論；結尾",
+     "exEn": "End your essay with a strong conclusion.",
+     "exZh": "用一個有力的結論結束你的作文。"
+    },
+    {
+     "en": "opinion",
+     "pos": "n.",
+     "ipa": "/əˈpɪnjən/",
+     "zh": "意見；看法",
+     "exEn": "In my opinion, the movie was too slow.",
+     "exZh": "我覺得那部電影節奏太慢了。"
+    },
+    {
+     "en": "objective",
+     "pos": "adj.",
+     "ipa": "/əbˈdʒɛktɪv/",
+     "zh": "客觀的",
+     "exEn": "A judge must be objective.",
+     "exZh": "裁判必須保持客觀。"
+    },
+    {
+     "en": "context",
+     "pos": "n.",
+     "ipa": "/ˈkɑntɛkst/",
+     "zh": "背景；脈絡",
+     "exEn": "You need some context to understand the joke.",
+     "exZh": "你需要一點背景才聽得懂這個笑話。"
+    },
+    {
+     "en": "revise",
+     "pos": "v.",
+     "ipa": "/rɪˈvaɪz/",
+     "zh": "修改；修訂",
+     "exEn": "Revise your essay before you hand it in.",
+     "exZh": "交作文前先修改一下。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Instead of yelling at him, Nadia showed him the data and the recycling schedule.",
+     "zh": "Nadia 沒有對他大吼，而是給他看了數據和回收時間表。",
+     "breakdown": [
+      [
+       "Instead of yelling at him",
+       "沒有對他大吼，而是…"
+      ],
+      [
+       "showed him the data",
+       "給他看數據"
+      ],
+      [
+       "the recycling schedule",
+       "回收時間表"
+      ]
+     ]
+    },
+    {
+     "en": "A fact is something that can be checked, like the number of pounds on a scale.",
+     "zh": "事實是可以被查證的東西，例如磅秤上的磅數。",
+     "breakdown": [
+      [
+       "a fact is something",
+       "事實是一種東西"
+      ],
+      [
+       "that can be checked",
+       "（關係子句）可以被查證的"
+      ],
+      [
+       "like the number of pounds on a scale",
+       "例如磅秤上的磅數"
+      ]
+     ]
+    },
+    {
+     "en": "Your job is to stay objective and give context, so that readers can decide for themselves.",
+     "zh": "你的工作是保持客觀、提供背景，讓讀者可以自己判斷。",
+     "breakdown": [
+      [
+       "stay objective",
+       "保持客觀"
+      ],
+      [
+       "give context",
+       "提供背景"
+      ],
+      [
+       "so that readers can decide for themselves",
+       "好讓讀者自己判斷"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Early the next morning, Nadia showed the photo to Mr. Hollis, the head custodian, who knew every corner of the building. He took one look and laughed, though not unkindly. \"That blue bin is for recycling,\" he said. \"This picture was taken on a Wednesday. Every Wednesday, we put out the cardboard boxes from the food deliveries. Those bags are full of flattened boxes, not food.\" To prove it, he showed her the recycling schedule on his clipboard. The following Wednesday, Theo photographed the same doorway, with the same bags in the same place.",
+     "zh": "隔天一大早，Nadia 把照片拿給對學校每個角落都瞭若指掌的工友主任 Hollis 先生看。他看了一眼就笑了，不過沒有惡意。「那個藍色的桶子是資源回收用的，」他說，「這張照片是星期三拍的。每個星期三，我們會把送食材來的紙箱拿出去。那些袋子裡裝的是壓扁的紙箱，不是食物。」為了證明，他給她看了夾板上的回收時間表。下一個星期三，Theo 在同一個門口拍了照，同樣的袋子放在同樣的位置。"
+    },
+    {
+     "en": "Finding the person behind the account took longer. Imani noticed that the first post used a phrase, \"share before they delete this,\" that a junior named Corey often used in his gaming videos. When Nadia approached him in the hallway, Corey went pale. He admitted that a friend had told him the story and that he had believed it without checking. \"I thought I was exposing something,\" he mumbled. \"I didn't think anyone would actually get hurt.\" Instead of yelling at him, Nadia showed him the data and the recycling schedule. That afternoon, he deleted both posts and wrote an apology to Mr. Delgado.",
+     "zh": "要找出帳號背後的人花了比較久。Imani 注意到第一則貼文用了一句話「趁他們刪掉前快分享」，這是一個叫 Corey 的高二生在他的遊戲影片裡常說的。當 Nadia 在走廊上走向他時，Corey 臉色發白。他承認是一個朋友跟他說了這件事，而他沒查證就相信了。「我以為我是在揭發什麼，」他小聲說，「我沒想到真的會有人受傷。」Nadia 沒有對他大吼，而是給他看了數據和回收時間表。那天下午，他刪掉了兩則貼文，並寫了一封道歉信給 Delgado 先生。"
+    },
+    {
+     "en": "Now came the hardest part: writing. Nadia's first draft was full of feelings. She called the waste \"shocking\" and \"disgusting,\" and her conclusion told readers they should be ashamed. When Gabriel handed it back, the margins were covered in red ink. \"Who says it's shocking?\" he had written next to one line. \"You or the facts?\"",
+     "zh": "接下來是最難的部分：寫作。Nadia 的初稿充滿了情緒。她說這些浪費「令人震驚」又「噁心」，結論還告訴讀者他們應該感到羞愧。Gabriel 把稿子還給她時，頁邊寫滿了紅字。「誰說令人震驚？」他在其中一行旁邊寫著，「是妳，還是事實？」"
+    },
+    {
+     "en": "Ms. Okafor helped her see the difference. A fact is something that can be checked, like the number of pounds on a scale. An opinion is a personal judgment, like calling something disgusting. \"Opinions aren't bad,\" she explained. \"But in a news story, let your sources give the opinions, and tell readers who said them. Your job is to stay objective and give context, so that readers can decide for themselves.\"",
+     "zh": "Okafor 老師幫她看清其中的差別。事實是可以被查證的東西，例如磅秤上的磅數。意見是個人的判斷，例如說某件事很噁心。「有意見不是壞事，」她解釋，「但在新聞報導裡，讓你的消息來源去表達意見，並且告訴讀者是誰說的。你的工作是保持客觀、提供背景，讓讀者可以自己判斷。」"
+    },
+    {
+     "en": "So Nadia revised. She cut her own opinions and replaced them with numbers and quotes. She opened with the most important fact: Maple Ridge throws away about ninety pounds of food a day, and nearly a third of it is untouched. She included Mr. Delgado's words, students' reasons for skipping their fruit, and a clear explanation of why the viral claims were false. In the end, the article was shorter and calmer, but much stronger.",
+     "zh": "於是 Nadia 開始修改。她刪掉自己的意見，換成數字和引言。她用最重要的事實開頭：Maple Ridge 每天丟掉大約九十磅的食物，而且將近三分之一完全沒被碰過。她放進了 Delgado 先生的話、學生們不吃水果的理由，還清楚說明了那些爆紅說法為什麼是錯的。最後，文章變得比較短、比較冷靜，卻有力得多。"
+    },
+    {
+     "en": "The story went online on Friday morning under the headline \"Ninety Pounds a Day: Inside Maple Ridge's Lunch Waste.\" By noon, it had been shared more times than Corey's post ever was. Then, during sixth period, a message appeared on the classroom screen: \"Nadia Rahman, please report to the principal's office.\"",
+     "zh": "報導在星期五早上上線，標題是〈一天九十磅：揭開 Maple Ridge 的午餐浪費〉。到了中午，它被分享的次數已經超過 Corey 那則貼文的總數。接著，在第六節課時，教室螢幕上跳出一則訊息：「Nadia Rahman，請到校長室報到。」"
+    }
+   ],
+   "gloss": {
+    "account": "（網路）帳號",
+    "actually": "其實；真的",
+    "admitted": "承認",
+    "afternoon": "下午",
+    "anyone": "任何人",
+    "apology": "道歉",
+    "appeared": "出現（過去式）",
+    "approached": "走近（過去式）",
+    "article": "文章",
+    "ashamed": "羞愧的",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bad": "壞的；不好的",
+    "bags": "袋子",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "believed": "相信（過去式）",
+    "bin": "桶；箱",
+    "blue": "藍色的",
+    "both": "兩個都",
+    "boxes": "箱子",
+    "building": "大樓；建築物",
+    "called": "叫做；名為",
+    "calling": "把…稱為",
+    "calmer": "比較冷靜的",
+    "came": "來（過去式）",
+    "cardboard": "紙板",
+    "checked": "檢查",
+    "checking": "查看",
+    "claims": "說法；聲稱（複數）",
+    "classroom": "教室",
+    "clear": "清楚的",
+    "clipboard": "寫字夾板",
+    "conclusion": "結論",
+    "context": "背景；脈絡",
+    "corner": "角落",
+    "covered": "覆蓋；擺滿",
+    "custodian": "工友",
+    "cut": "刪掉",
+    "data": "資料",
+    "day": "天",
+    "decide": "決定",
+    "delete": "刪除",
+    "deleted": "刪除（過去式）",
+    "delgado's": "Delgado 的",
+    "deliveries": "送貨（複數）",
+    "difference": "不同；差別",
+    "disgusting": "噁心的",
+    "doorway": "門口",
+    "draft": "初稿",
+    "during": "在…期間",
+    "early": "初；早的",
+    "end": "結尾",
+    "ever": "曾經",
+    "every": "每一個",
+    "explained": "解釋",
+    "explanation": "解釋",
+    "exposing": "揭發（進行式）",
+    "fact": "事實",
+    "facts": "事實（複數）",
+    "false": "錯誤的；不實的",
+    "feelings": "感受",
+    "finding": "找到",
+    "first": "第一",
+    "flattened": "壓扁的",
+    "following": "接下來的",
+    "food": "食物",
+    "friday": "星期五",
+    "friend": "朋友",
+    "fruit": "水果",
+    "full": "滿的",
+    "gaming": "打電玩的；遊戲的",
+    "get": "得到",
+    "give": "給",
+    "hallway": "走廊",
+    "handed": "遞給；交還",
+    "hardest": "最難的",
+    "head": "主管的；首席的",
+    "headline": "標題",
+    "helped": "幫忙",
+    "hurt": "痛；受傷",
+    "important": "重要的",
+    "included": "包括（過去式）",
+    "ink": "墨水",
+    "inside": "揭開；…的內幕",
+    "instead": "反而；代替",
+    "job": "工作",
+    "judgment": "判斷",
+    "junior": "（美國高中）三年級生，約等於台灣的高二",
+    "knew": "知道；會（know 的過去式）",
+    "laughed": "笑了",
+    "let": "讓（let's 我們一起…吧）",
+    "like": "喜歡；像",
+    "line": "（文字的）一行",
+    "longer": "更久的",
+    "look": "看起來",
+    "lunch": "午餐",
+    "margins": "頁邊空白",
+    "message": "訊息",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "mumbled": "含糊地說（過去式）",
+    "named": "名叫",
+    "nearly": "將近",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "ninety": "九十",
+    "noon": "中午",
+    "noticed": "注意到",
+    "now": "現在",
+    "number": "數量",
+    "numbers": "數字",
+    "objective": "客觀的",
+    "office": "辦公室",
+    "often": "常常",
+    "one": "一；一個",
+    "online": "網路上",
+    "opened": "打開了",
+    "opinion": "意見；看法",
+    "opinions": "意見（複數）",
+    "own": "自己的",
+    "pale": "（臉色）蒼白的",
+    "part": "部分；一段",
+    "period": "（上課的）節",
+    "person": "人",
+    "personal": "個人的",
+    "photo": "照片",
+    "photographed": "被拍照（過去分詞）",
+    "phrase": "片語；一句話",
+    "picture": "照片；圖片",
+    "place": "名次；地方",
+    "please": "請；拜託",
+    "post": "貼文",
+    "posts": "貼文（複數）",
+    "pounds": "磅（重量單位）",
+    "principal": "校長",
+    "prove": "證明",
+    "put": "放",
+    "quotes": "引言（複數）",
+    "readers": "讀者（複數）",
+    "reasons": "理由（複數）",
+    "recycling": "回收物",
+    "red": "紅色的",
+    "replaced": "取代；換成（過去式）",
+    "report": "報到",
+    "revised": "修改（過去式）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "says": "說",
+    "scale": "磅秤",
+    "schedule": "時間表；行程",
+    "screen": "螢幕；銀幕",
+    "see": "看見",
+    "share": "分享",
+    "shared": "分享（過去式）",
+    "shocking": "令人震驚的",
+    "shorter": "較短的",
+    "should": "應該",
+    "showed": "給…看",
+    "sixth": "第六",
+    "skipping": "跳過；略過",
+    "something": "某個東西",
+    "sources": "資料來源",
+    "stay": "住；待",
+    "story": "報導",
+    "stronger": "更強的；更牢固的",
+    "students'": "學生們的",
+    "taken": "拍攝（take 的過去分詞）",
+    "tell": "說；告訴",
+    "themselves": "他們自己",
+    "think": "想；思考",
+    "third": "第三",
+    "though": "雖然（even though 即使）",
+    "thought": "想（think 的過去式）",
+    "throws": "丟",
+    "times": "次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "under": "在…下面",
+    "unkindly": "不友善地；惡意地",
+    "untouched": "沒被碰過的",
+    "used": "使用",
+    "videos": "影片（複數）",
+    "viral": "爆紅的",
+    "waste": "浪費；廢棄物",
+    "wednesday": "星期三",
+    "went": "去（go 的過去式）",
+    "without": "沒有；不帶",
+    "words": "話；字",
+    "writing": "寫",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "yelling": "大吼大叫"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"objective\" mean?",
+     "options": [
+      "匿名的",
+      "可信的",
+      "誤導的",
+      "客觀的"
+     ],
+     "answer": 3,
+     "explain": "objective（形容詞）= 客觀的，不帶個人情緒。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "connection",
+      "collection",
+      "conclusion",
+      "confusion"
+     ],
+     "answer": 2,
+     "explain": "conclusion 是「結論」。",
+     "speak": "conclusion"
+    },
+    {
+     "type": "cloze",
+     "prompt": "So Nadia ____. She cut her own opinions and replaced them with numbers and quotes.",
+     "options": [
+      "approached",
+      "revised",
+      "admitted",
+      "exposed"
+     ],
+     "answer": 1,
+     "explain": "刪掉意見、換成數字和引言，就是「修改」文章，所以填 revised。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was actually inside the bags in the photo?",
+     "options": [
+      "Flattened cardboard boxes",
+      "Unopened milk cartons",
+      "Leftover pizza",
+      "Plastic forks and napkins"
+     ],
+     "answer": 0,
+     "explain": "Those bags are full of flattened boxes, not food."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the team figure out who ran the anonymous account?",
+     "options": [
+      "Corey signed his name on the post.",
+      "Mr. Hollis saw him take the photo.",
+      "Gabriel asked the principal.",
+      "The post used a phrase Corey often said in his videos."
+     ],
+     "answer": 3,
+     "explain": "Imani noticed that the first post used a phrase... that a junior named Corey often used in his gaming videos."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which sentence is an opinion, not a fact?",
+     "options": [
+      "\"The photo was taken on a Wednesday.\"",
+      "\"Corey deleted both posts.\"",
+      "\"The waste is disgusting.\"",
+      "\"The cafeteria throws away about ninety pounds a day.\""
+     ],
+     "answer": 2,
+     "explain": "disgusting（噁心）是個人判斷，是意見；其他三句都可以查證。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why didn't Nadia yell at Corey?",
+     "options": [
+      "She thought his post was true.",
+      "She wanted him to see the facts and fix his mistake.",
+      "She was afraid of him.",
+      "Ms. Okafor was standing next to her."
+     ],
+     "answer": 1,
+     "explain": "她給他看數據和時間表，結果他刪文並道歉，可見她想讓他了解事實、自己改正。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"When Gabriel handed it back, the margins were covered in red ink.\" Here, \"margins\" means...",
+     "options": [
+      "the empty spaces along the edges of a page",
+      "the title of the article",
+      "the back cover of a book",
+      "the last sentence of a story"
+     ],
+     "answer": 0,
+     "explain": "改稿的紅字通常寫在紙張四周的空白處，也就是 margins（頁邊）。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Corey becomes the new editor of the paper.",
+      "Mr. Hollis writes an article about recycling.",
+      "Nadia decides to quit journalism.",
+      "Nadia proves the rumor false and learns to write an objective story."
+     ],
+     "answer": 3,
+     "explain": "這課 Nadia 查證照片、找出發文者，並學會區分事實與意見、改寫報導。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Share Table",
+   "zhTitle": "分享桌",
+   "words": [
+    {
+     "en": "donate",
+     "pos": "v.",
+     "ipa": "/ˈdoʊˌneɪt/",
+     "zh": "捐贈；捐款",
+     "exEn": "We donated old clothes to the shelter.",
+     "exZh": "我們把舊衣服捐給了收容中心。"
+    },
+    {
+     "en": "consider",
+     "pos": "v.",
+     "ipa": "/kənˈsɪdɚ/",
+     "zh": "考慮",
+     "exEn": "Would you consider joining our club?",
+     "exZh": "你會考慮加入我們的社團嗎？"
+    },
+    {
+     "en": "propose",
+     "pos": "v.",
+     "ipa": "/prəˈpoʊz/",
+     "zh": "提議；提出",
+     "exEn": "She proposed a new plan for the class trip.",
+     "exZh": "她為校外教學提出了一個新計畫。"
+    },
+    {
+     "en": "policy",
+     "pos": "n.",
+     "ipa": "/ˈpɑləsi/",
+     "zh": "政策；規定",
+     "exEn": "The school has a no-phone policy in class.",
+     "exZh": "學校規定上課不能用手機。"
+    },
+    {
+     "en": "approve",
+     "pos": "v.",
+     "ipa": "/əˈpruv/",
+     "zh": "批准；同意",
+     "exEn": "The principal approved our idea.",
+     "exZh": "校長批准了我們的點子。"
+    },
+    {
+     "en": "trial",
+     "pos": "n.",
+     "ipa": "/ˈtraɪəl/",
+     "zh": "試辦；試驗",
+     "exEn": "The new app is free for a one-month trial.",
+     "exZh": "這個新 app 可以免費試用一個月。"
+    },
+    {
+     "en": "semester",
+     "pos": "n.",
+     "ipa": "/səˈmɛstɚ/",
+     "zh": "學期",
+     "exEn": "I'm taking art this semester.",
+     "exZh": "我這學期修美術。"
+    },
+    {
+     "en": "gradually",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/",
+     "zh": "逐漸地；慢慢地",
+     "exEn": "The sky gradually turned dark.",
+     "exZh": "天空漸漸暗了下來。"
+    },
+    {
+     "en": "habit",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/",
+     "zh": "習慣",
+     "exEn": "Reading every day is a good habit.",
+     "exZh": "每天閱讀是個好習慣。"
+    },
+    {
+     "en": "insist",
+     "pos": "v.",
+     "ipa": "/ɪnˈsɪst/",
+     "zh": "堅持",
+     "exEn": "My mom insisted on driving me to school.",
+     "exZh": "我媽堅持要開車載我上學。"
+    },
+    {
+     "en": "journalism",
+     "pos": "n.",
+     "ipa": "/ˈdʒɝnəˌlɪzəm/",
+     "zh": "新聞工作；新聞學",
+     "exEn": "She wants to study journalism in college.",
+     "exZh": "她想在大學讀新聞系。"
+    },
+    {
+     "en": "applaud",
+     "pos": "v.",
+     "ipa": "/əˈplɔd/",
+     "zh": "鼓掌；稱讚",
+     "exEn": "The audience applauded at the end of the show.",
+     "exZh": "表演結束時觀眾鼓掌。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Mr. Delgado proposed two ideas he had been thinking about for years.",
+     "zh": "Delgado 先生提出了兩個他想了好幾年的點子。",
+     "breakdown": [
+      [
+       "proposed two ideas",
+       "提出兩個點子"
+      ],
+      [
+       "he had been thinking about for years",
+       "（省略 that 的關係子句）他想了好幾年的"
+      ]
+     ]
+    },
+    {
+     "en": "Gradually, the habit caught on.",
+     "zh": "漸漸地，這個習慣流行起來了。",
+     "breakdown": [
+      [
+       "Gradually",
+       "漸漸地"
+      ],
+      [
+       "the habit",
+       "這個習慣"
+      ],
+      [
+       "caught on",
+       "流行起來；被接受"
+      ]
+     ]
+    },
+    {
+     "en": "She understood now that journalism wasn't about being loud or being first.",
+     "zh": "她現在明白，新聞不是比誰大聲、誰搶第一。",
+     "breakdown": [
+      [
+       "understood now that...",
+       "現在明白…"
+      ],
+      [
+       "journalism wasn't about",
+       "新聞的重點不在於"
+      ],
+      [
+       "being loud or being first",
+       "大聲或搶第一"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Nadia's heart pounded as she walked down the empty hallway. She went over every sentence of her article in her head, searching for a mistake. Had she gotten a number wrong? Had she quoted someone incorrectly? When she opened the office door, however, she found Dr. Whitfield sitting at a round table with Mr. Delgado, Ms. Okafor, and a woman she didn't recognize.",
+     "zh": "Nadia 走在空蕩蕩的走廊上，心臟怦怦跳。她在腦中把文章的每一句都重新想了一遍，想找出哪裡出錯。是不是有數字寫錯了？是不是引錯了誰的話？然而，她打開辦公室的門時，看到 Whitfield 校長和 Delgado 先生、Okafor 老師，還有一位她不認識的女士，一起坐在一張圓桌旁。"
+    },
+    {
+     "en": "\"Relax, Nadia,\" Dr. Whitfield said with a smile. \"You're not in trouble. In fact, the district office called me this morning about your story.\" The woman turned out to be Ms. Brennan, who ran the Riverside Community Pantry, a food bank just a few miles away. She had read the article and wanted to know whether the school would consider donating its unopened food.",
+     "zh": "「放輕鬆，Nadia，」Whitfield 校長笑著說，「妳沒有惹麻煩。事實上，學區辦公室今天早上為了妳的報導打電話給我。」原來那位女士是 Brennan 女士，她負責經營 Riverside 社區食物站，一個離學校只有幾英里的食物銀行。她讀了那篇文章，想知道學校願不願意考慮把沒開封的食物捐出來。"
+    },
+    {
+     "en": "For the next hour, Nadia mostly listened, taking notes as fast as she could. Mr. Delgado proposed two ideas he had been thinking about for years. First, the cafeteria would set up a \"share table,\" where students could leave sealed items and whole fruit they didn't want, so that others could take them for free. Second, anything still on the table at the end of the day, along with unserved food from the kitchen, would be packed up for the pantry's volunteers to collect. After checking the district's food safety policy, Dr. Whitfield approved a trial for the rest of the semester.",
+     "zh": "接下來一個小時，Nadia 大多在聽，用最快的速度做筆記。Delgado 先生提出了兩個他想了好幾年的點子。第一，餐廳要設一張「分享桌」，學生可以把不想要的密封食品和整顆水果放在那裡，讓其他人免費拿。第二，一天結束時還留在桌上的東西，加上廚房裡沒端出去的食物，會打包好讓食物站的志工來收。確認過學區的食品安全規定後，Whitfield 校長批准在這學期剩下的時間試辦。"
+    },
+    {
+     "en": "The share table opened three weeks later. At first, only a few students used it, but the environmental club made colorful signs, and Theo's photos of overflowing trash bins went up next to them. Gradually, the habit caught on. By December, the amount of untouched food in the trash had dropped by more than half, according to a second study that Imani insisted on running. Every Friday afternoon, the pantry's van pulled up behind the kitchen, and Mr. Delgado helped carry out the boxes himself, smiling.",
+     "zh": "分享桌在三週後啟用。一開始只有少數學生使用，但環保社做了色彩繽紛的標語，旁邊還貼上 Theo 拍的垃圾桶滿出來的照片。漸漸地，這個習慣流行起來了。根據 Imani 堅持要做的第二次調查，到了十二月，垃圾桶裡沒被碰過的食物減少了一半以上。每個星期五下午，食物站的廂型車會停在廚房後面，Delgado 先生總是笑著親自幫忙把箱子搬出去。"
+    },
+    {
+     "en": "Nadia wrote a follow-up article about the program. This time, her quotes came from students who had grabbed a free orange from the share table, from a pantry volunteer, and from Corey, who had joined the environmental club. \"I learned that one post can do real damage,\" he told her. \"Now I'd rather fix things.\"",
+     "zh": "Nadia 寫了一篇關於這個計畫的後續報導。這一次，她的引言來自在分享桌拿了免費柳橙的學生、一位食物站志工，還有已經加入環保社的 Corey。「我學到一則貼文就能造成真正的傷害，」他告訴她，「現在我比較想把事情修好。」"
+    },
+    {
+     "en": "At the last newsroom meeting of the semester, Gabriel stood at the whiteboard again. \"Our most-read story this year was written by a first-year reporter who spent a week in the garbage,\" he announced, and everyone laughed and applauded. Nadia felt her face turn red, but she was smiling. She understood now that journalism wasn't about being loud or being first. It was about being careful, fair, and honest, and sometimes that was enough to change something real. Then Gabriel handed her a sticky note. \"Next assignment,\" he said. \"The school buses are always late. Find out why.\" Nadia was already reaching for her notebook.",
+     "zh": "這學期最後一次編輯會議上，Gabriel 又站到了白板前。「我們今年最多人讀的報導，是一位在垃圾堆裡待了一個星期的新手記者寫的，」他宣布，大家都笑著鼓掌。Nadia 覺得臉都紅了，但她在笑。她現在明白，新聞不是比誰大聲、誰搶第一，而是要仔細、公正、誠實；有時候，這樣就足以改變一些真實的事情。接著 Gabriel 遞給她一張便利貼。「下一個任務，」他說，「校車老是遲到。查出原因。」Nadia 已經伸手去拿她的筆記本了。"
+    }
+   ],
+   "gloss": {
+    "according": "根據（according to）",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "along": "一起；along with 連同",
+    "already": "已經",
+    "always": "總是；永遠",
+    "amount": "數量；差距",
+    "announced": "宣布（過去式）",
+    "anything": "任何事物",
+    "applauded": "鼓掌（過去式）",
+    "approved": "批准（過去式）",
+    "article": "文章",
+    "assignment": "作業；任務",
+    "away": "離開；遠離",
+    "bank": "（food bank）食物銀行",
+    "behind": "在…後面",
+    "bins": "（垃圾）桶（複數）",
+    "boxes": "箱子",
+    "buses": "公車（複數）",
+    "cafeteria": "學生餐廳",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "careful": "小心的",
+    "carry": "帶；搬運",
+    "caught": "（caught on）流行起來",
+    "change": "改變",
+    "checking": "查看",
+    "club": "社團",
+    "collect": "收集；來拿",
+    "colorful": "色彩繽紛的",
+    "community": "社區",
+    "consider": "考慮",
+    "damage": "損害",
+    "day": "天",
+    "december": "十二月",
+    "district": "學區",
+    "donating": "捐贈",
+    "door": "門",
+    "down": "向下",
+    "dr": "博士；（Dr.）稱謂",
+    "dropped": "下降（過去式）",
+    "empty": "空的",
+    "end": "結尾",
+    "enough": "足夠的",
+    "environmental": "環境的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "face": "臉",
+    "fact": "事實",
+    "fair": "公正的",
+    "fast": "快的；很快地",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "find": "找到",
+    "first": "第一",
+    "fix": "修理",
+    "follow": "（follow-up）後續的",
+    "food": "食物",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "friday": "星期五",
+    "fruit": "水果",
+    "garbage": "垃圾",
+    "gotten": "得到；（gotten wrong）弄錯",
+    "grabbed": "抓住（過去式）",
+    "gradually": "逐漸地；慢慢地",
+    "habit": "習慣",
+    "half": "一半",
+    "hallway": "走廊",
+    "handed": "遞給（過去式）",
+    "head": "頭",
+    "heart": "心",
+    "helped": "幫忙",
+    "himself": "他自己",
+    "honest": "誠實的",
+    "hour": "小時",
+    "however": "然而；不過",
+    "ideas": "點子；想法",
+    "incorrectly": "不正確地",
+    "insisted": "堅持（過去式）",
+    "items": "物品；項目",
+    "joined": "加入",
+    "journalism": "新聞工作；新聞業",
+    "kitchen": "廚房",
+    "know": "認識；知道",
+    "last": "最後的",
+    "late": "晚的",
+    "later": "之後",
+    "laughed": "笑了",
+    "learned": "學會了",
+    "leave": "離開",
+    "listened": "聽（過去式）",
+    "loud": "大聲的；張揚的",
+    "made": "做（過去式）",
+    "meeting": "會議",
+    "miles": "英里",
+    "mistake": "錯誤",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "mostly": "大部分",
+    "mr": "先生（稱呼）",
+    "ms": "女士（稱呼）",
+    "newsroom": "編輯室",
+    "next": "旁邊；下一個",
+    "note": "便條",
+    "notebook": "筆記本",
+    "notes": "筆記",
+    "now": "現在",
+    "number": "號碼",
+    "office": "辦公室",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "orange": "柳橙",
+    "others": "其他人",
+    "overflowing": "滿出來的",
+    "packed": "打包",
+    "pantry": "食物站；食物儲藏室",
+    "pantry's": "食物站的",
+    "photos": "照片",
+    "policy": "政策；規定",
+    "post": "貼文；發文",
+    "pounded": "（心臟）怦怦跳",
+    "program": "計畫；方案",
+    "proposed": "提議（過去式）",
+    "pulled": "（pulled up）停車",
+    "quoted": "引述（過去式）",
+    "quotes": "引言（複數）",
+    "ran": "經營（run 的過去式）",
+    "rather": "寧願（would rather）",
+    "reaching": "伸手去拿",
+    "read": "讀",
+    "real": "真實的",
+    "recognize": "認出",
+    "red": "紅色的",
+    "relax": "放輕鬆",
+    "reporter": "記者",
+    "rest": "其餘的",
+    "round": "圓的",
+    "running": "進行；做",
+    "safety": "安全",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "sealed": "密封的",
+    "searching": "尋找",
+    "second": "第二；一秒",
+    "semester": "學期",
+    "sentence": "句子",
+    "set": "擺好（set up 擺好）",
+    "share": "分享",
+    "signs": "標語；標誌",
+    "sitting": "坐",
+    "smile": "微笑",
+    "smiling": "微笑",
+    "someone": "某人",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "spent": "花（時間）",
+    "sticky": "黏的（sticky note 便利貼）",
+    "still": "還是；仍然",
+    "stood": "站（stand 的過去式）",
+    "story": "報導",
+    "students": "學生們",
+    "study": "調查；研究",
+    "table": "桌子",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "taking": "做（筆記）",
+    "things": "事情",
+    "thinking": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "trash": "垃圾",
+    "trial": "試辦；試驗",
+    "trouble": "麻煩",
+    "turn": "輪到的機會；轉動；變成",
+    "turned": "（turned out）原來是",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "unopened": "未開封的",
+    "unserved": "沒端出去的；未供應的",
+    "untouched": "沒碰過的",
+    "used": "使用",
+    "van": "廂型車",
+    "volunteer": "當志工；志工",
+    "volunteers": "志工（複數）",
+    "walked": "走",
+    "want": "想要",
+    "wanted": "想要（過去式）",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "whether": "是否",
+    "whiteboard": "白板",
+    "whole": "整個",
+    "woman": "女士",
+    "written": "寫（過去分詞）",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "years": "年；歲"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"approve\" mean?",
+     "options": [
+      "捐贈",
+      "堅持",
+      "批准；同意",
+      "提議"
+     ],
+     "answer": 2,
+     "explain": "approve = 批准。校長批准了這學期剩下時間的試辦。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "selector",
+      "semester",
+      "seminar",
+      "sequester"
+     ],
+     "answer": 1,
+     "explain": "semester 是「學期」。",
+     "speak": "semester"
+    },
+    {
+     "type": "cloze",
+     "prompt": "____, the habit caught on.",
+     "options": [
+      "Gradually",
+      "Anonymously",
+      "Reluctantly",
+      "Accurately"
+     ],
+     "answer": 0,
+     "explain": "一開始只有少數人用，後來「漸漸地」流行起來，所以填 Gradually。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why was Nadia called to the principal's office?",
+     "options": [
+      "She had made a mistake in her article.",
+      "Corey had complained about her.",
+      "Gabriel wanted her to quit.",
+      "The school wanted to act on her story."
+     ],
+     "answer": 3,
+     "explain": "You're not in trouble... the district office called me this morning about your story. 學校想根據報導採取行動。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the share table for?",
+     "options": [
+      "Collecting recycling on Wednesdays",
+      "Holding newspaper meetings",
+      "Leaving sealed food and whole fruit for others to take",
+      "Selling snacks to raise money"
+     ],
+     "answer": 2,
+     "explain": "students could leave sealed items and whole fruit they didn't want, so that others could take them for free."
+    },
+    {
+     "type": "reading",
+     "prompt": "By December, how much had the untouched food in the trash dropped?",
+     "options": [
+      "It had not changed.",
+      "By more than half",
+      "By about ten pounds",
+      "By eight tons"
+     ],
+     "answer": 1,
+     "explain": "the amount of untouched food in the trash had dropped by more than half."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mr. Delgado smile as he carried out the boxes?",
+     "options": [
+      "Good food was finally going to people instead of the trash.",
+      "He was happy to finish work early.",
+      "The boxes were very light.",
+      "He was being paid extra."
+     ],
+     "answer": 0,
+     "explain": "他說每次丟掉好食物就會想起奶奶；現在食物能送到需要的人手上，他當然開心。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Gradually, the habit caught on.\" Here, \"caught on\" means...",
+     "options": [
+      "got stuck",
+      "was stopped",
+      "was caught by a teacher",
+      "became popular"
+     ],
+     "answer": 3,
+     "explain": "從少數人用到越來越多人用，catch on 指「流行起來」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "The cafeteria stops serving fruit.",
+      "Gabriel writes about the school buses.",
+      "Nadia's careful story leads to a food donation program at school.",
+      "Nadia gets in trouble for her article."
+     ],
+     "answer": 2,
+     "explain": "Nadia 的報導促成分享桌和食物捐贈計畫，她也明白了新聞的意義。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3425 @@
+{
+ "id": "twist-tales",
+ "kind": "shorts",
+ "level": 4,
+ "title": "Twist Tales",
+ "titleZh": "反轉小說",
+ "author": "原創短文",
+ "levelNote": "L4・高一・英檢中級・每篇約 270–300 字、7 個生字",
+ "passLine": 0.8,
+ "accent": "#5d6d7e",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "十篇高中生視角的反轉短篇：圖書館裡的神祕紙條、從不給答案的 AI 小幫手、網路棋友的最後一盤、深夜便利商店的常客……結尾都會讓你「原來如此！」，溫暖不恐怖。讀完想想：你猜到了嗎？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Notes in the Returned Books",
+   "zhTitle": "還書裡的紙條",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "volunteer",
+     "pos": "n.",
+     "ipa": "/ˌvɑːlənˈtɪr/",
+     "zh": "志工；自願者",
+     "exEn": "She works as a volunteer at the animal shelter.",
+     "exZh": "她在動物收容所當志工。"
+    },
+    {
+     "en": "recommend",
+     "pos": "v.",
+     "ipa": "/ˌrekəˈmend/",
+     "zh": "推薦",
+     "exEn": "Can you recommend a good book for the summer?",
+     "exZh": "你可以推薦一本適合暑假讀的好書嗎？"
+    },
+    {
+     "en": "mysterious",
+     "pos": "adj.",
+     "ipa": "/mɪˈstɪriəs/",
+     "zh": "神祕的",
+     "exEn": "A mysterious box appeared at our door this morning.",
+     "exZh": "今天早上我們家門口出現了一個神祕的箱子。"
+    },
+    {
+     "en": "review",
+     "pos": "n.",
+     "ipa": "/rɪˈvjuː/",
+     "zh": "評論；心得",
+     "exEn": "I read a few reviews before I bought the game.",
+     "exZh": "我買那款遊戲前先看了幾篇評論。"
+    },
+    {
+     "en": "schedule",
+     "pos": "n.",
+     "ipa": "/ˈskedʒuːl/",
+     "zh": "時間表；行程表",
+     "exEn": "The train schedule is posted on the wall.",
+     "exZh": "火車時刻表貼在牆上。"
+    },
+    {
+     "en": "nervously",
+     "pos": "adv.",
+     "ipa": "/ˈnɝːvəsli/",
+     "zh": "緊張地",
+     "exEn": "He smiled nervously before his speech.",
+     "exZh": "他上台演講前緊張地笑了笑。"
+    },
+    {
+     "en": "admit",
+     "pos": "v.",
+     "ipa": "/ədˈmɪt/",
+     "zh": "承認",
+     "exEn": "She admitted that she had eaten the last cookie.",
+     "exZh": "她承認最後一塊餅乾是她吃掉的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each time, the mysterious reader returned the book within days, along with a short review.",
+     "zh": "每一次，這位神祕讀者都在幾天內就把書還回來，還附上一段簡短的心得。",
+     "breakdown": [
+      [
+       "Each time",
+       "每一次"
+      ],
+      [
+       "within days",
+       "在幾天之內"
+      ],
+      [
+       "along with…",
+       "連同…一起"
+      ]
+     ]
+    },
+    {
+     "en": "At 5:10, the door opened, and in walked Coach Barrett, the PE teacher who had once told her class that reading was \"for rainy days only.\"",
+     "zh": "5 點 10 分，門開了，走進來的是 Barrett 教練——那位曾經跟她班上說閱讀是「只有下雨天才做的事」的體育老師。",
+     "breakdown": [
+      [
+       "in walked Coach Barrett",
+       "走進來的是 Barrett 教練（倒裝句，強調出場）"
+      ],
+      [
+       "the PE teacher who had once told…",
+       "曾經說過…的體育老師（who 關係子句＋過去完成式）"
+      ]
+     ]
+    },
+    {
+     "en": "Looking around nervously, he dropped a book into the return box.",
+     "zh": "他緊張地東張西望，把一本書丟進還書箱。",
+     "breakdown": [
+      [
+       "Looking around nervously",
+       "緊張地東張西望（分詞構句）"
+      ],
+      [
+       "the return box",
+       "還書箱"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every Tuesday after school, Iris worked as a volunteer in the school library. Her job was simple: check the books that students returned, fix torn covers, and put everything back on the right shelf. It was quiet work, which suited her well.",
+     "zh": "每個星期二放學後，Iris 都在學校圖書館當志工。她的工作很簡單：檢查同學還回來的書、修補破掉的封面，再把每本書放回正確的書架上。這是很安靜的工作，非常適合她。"
+    },
+    {
+     "en": "One afternoon in October, a folded note fell out of a returned mystery novel. Written in messy capital letters, it said, \"GREAT BOOK. NEED ANOTHER ONE LIKE THIS. ANY IDEAS?\" There was no name. Iris thought for a moment. Then she wrote the title of her favorite detective story on the back and slipped the note into that book.",
+     "zh": "十月的某個下午，一本還回來的推理小說裡掉出一張摺起來的紙條。上面用潦草的大寫字母寫著：「很棒的書。還想要一本像這樣的。有推薦嗎？」沒有署名。Iris 想了一下，然後在紙條背面寫下她最愛的偵探小說書名，再把紙條夾進那本書裡。"
+    },
+    {
+     "en": "A week later, the detective story came back with a new note: \"LOVED IT. STAYED UP TOO LATE. WHAT NEXT?\" Soon it became a game. Iris recommended adventure stories, science fiction, and even a book of poems. Each time, the mysterious reader returned the book within days, along with a short review. The notes always smelled a little like grass, and some were written on the back of the basketball team's schedule.",
+     "zh": "一個星期後，那本偵探小說被還回來，裡面夾著一張新紙條：「超愛。熬夜熬太晚了。下一本呢？」很快地，這變成了一個遊戲。Iris 推薦了冒險故事、科幻小說，甚至還有一本詩集。每一次，這位神祕讀者都在幾天內就把書還回來，還附上一段簡短的心得。紙條總是帶著淡淡的青草味，有幾張還是寫在籃球隊賽程表的背面。"
+    },
+    {
+     "en": "By December, Iris was dying to know who her reader was. One evening she stayed after closing time, hiding behind the history section. At 5:10, the door opened, and in walked Coach Barrett, the PE teacher who had once told her class that reading was \"for rainy days only.\" Looking around nervously, he dropped a book into the return box. Iris stepped out. The coach froze, his face turning red. \"My daughter starts school next year,\" he admitted. \"I want to read with her, but I haven't finished a book since high school. So I'm practicing.\" Then he grinned. \"Don't tell my team. Now, what's next?\"",
+     "zh": "到了十二月，Iris 超想知道她的讀者到底是誰。有一天傍晚，她在閉館後留下來，躲在歷史類書區後面。5 點 10 分，門開了，走進來的是 Barrett 教練——那位曾經跟她班上說閱讀是「只有下雨天才做的事」的體育老師。他緊張地東張西望，把一本書丟進還書箱。Iris 走了出來。教練僵在原地，臉都紅了。「我女兒明年要上學了，」他承認，「我想陪她一起讀書，可是我從高中以後就沒讀完過一本書。所以我在練習。」接著他咧嘴一笑：「別告訴我的球隊。好了，下一本是什麼？」"
+    }
+   ],
+   "gloss": {
+    "admitted": "承認",
+    "adventure": "冒險",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "along": "一起；along with 連同",
+    "always": "總是；永遠",
+    "another": "另一個",
+    "any": "任何",
+    "around": "在…周圍；到處",
+    "back": "後面",
+    "basketball": "籃球",
+    "became": "變成（過去式）",
+    "behind": "在…後面",
+    "book": "書",
+    "books": "書",
+    "box": "盒子",
+    "came": "來（過去式）",
+    "capital": "大寫的",
+    "check": "檢查",
+    "class": "班級",
+    "closing": "關門；結束（closing time 閉館時間）",
+    "coach": "教練",
+    "covers": "封面",
+    "daughter": "女兒",
+    "days": "天（複數）",
+    "december": "十二月",
+    "detective": "偵探",
+    "door": "門",
+    "dropped": "掉落（過去式）",
+    "dying": "非常想（dying to know 超想知道）",
+    "each": "每一個",
+    "even": "甚至；連",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everything": "每件事",
+    "face": "臉",
+    "favorite": "最喜歡的",
+    "fell": "掉出來（fall 的過去式）",
+    "fiction": "小說（science fiction 科幻小說）",
+    "finished": "完成了",
+    "fix": "修理",
+    "folded": "摺起來的",
+    "froze": "僵住；愣住",
+    "game": "比賽；一盤棋；遊戲",
+    "grass": "草",
+    "great": "很棒的",
+    "grinned": "咧嘴笑",
+    "haven't": "還沒有（have not）",
+    "hiding": "躲藏",
+    "high": "高的（high school 高中）",
+    "history": "歷史",
+    "ideas": "點子；想法",
+    "job": "工作",
+    "know": "認識；知道",
+    "late": "晚的",
+    "later": "之後",
+    "letters": "字母",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looking": "看",
+    "loved": "愛；很喜歡",
+    "messy": "潦草的；凌亂的",
+    "moment": "一下子",
+    "mysterious": "神祕的",
+    "mystery": "推理；神祕",
+    "name": "名字",
+    "need": "需要",
+    "nervously": "緊張地",
+    "new": "新的",
+    "next": "下一本；下一個",
+    "note": "紙條",
+    "notes": "紙條；筆記",
+    "novel": "小說",
+    "now": "現在",
+    "october": "十月",
+    "once": "曾經",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "poems": "詩",
+    "practicing": "練習",
+    "put": "放",
+    "quiet": "安靜的",
+    "rainy": "下雨的",
+    "read": "讀",
+    "reader": "讀者",
+    "reading": "閱讀",
+    "recommended": "推薦（過去式）",
+    "red": "紅色的",
+    "return": "還書的；歸還",
+    "returned": "歸還",
+    "review": "心得；評論",
+    "right": "右邊；對的",
+    "said": "說（say 的過去式）",
+    "schedule": "時間表；賽程表",
+    "school": "學校",
+    "science": "科學（science fiction 科幻小說）",
+    "section": "區；類別",
+    "shelf": "書架",
+    "short": "短的",
+    "simple": "簡單的",
+    "since": "自從",
+    "slipped": "悄悄放進",
+    "smelled": "聞起來有…的味道",
+    "some": "一些",
+    "soon": "很快",
+    "starts": "開始",
+    "stayed": "留下來；熬（夜）",
+    "stepped": "走（出來）",
+    "stories": "故事",
+    "story": "故事",
+    "students": "學生們",
+    "suited": "適合",
+    "teacher": "老師",
+    "team": "球隊",
+    "team's": "團隊的",
+    "tell": "說；告訴",
+    "thought": "想（think 的過去式）",
+    "time": "時間；次",
+    "title": "書名",
+    "told": "告訴（tell 的過去式）",
+    "torn": "破掉的；撕破的",
+    "tuesday": "星期二",
+    "turning": "變得（turning red 變紅）",
+    "volunteer": "當志工；志工",
+    "walked": "走",
+    "want": "想要",
+    "week": "星期",
+    "well": "好地；嗯",
+    "within": "在…之內",
+    "work": "工作；作品",
+    "worked": "工作",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the best title for this story?",
+     "options": [
+      "The Secret Reader Behind the Notes",
+      "How to Fix Old Library Books",
+      "Why Coaches Hate Reading",
+      "The Best Detective Stories Ever Written"
+     ],
+     "answer": 0,
+     "explain": "故事的核心是一直留紙條的神祕讀者，最後發現是體育老師。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Iris do with the first note?",
+     "options": [
+      "She wrote a book title on the back and put it in that book.",
+      "She threw it away because it had no name.",
+      "She showed it to the head librarian.",
+      "She posted it on the library wall."
+     ],
+     "answer": 0,
+     "explain": "第二段：她在紙條背面寫下最愛的偵探小說書名，再夾進那本書裡。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which clue about the reader appears in the story?",
+     "options": [
+      "Some notes were written on a basketball schedule.",
+      "The notes were always typed on a computer.",
+      "The reader signed every note with a heart.",
+      "The notes smelled like coffee."
+     ],
+     "answer": 0,
+     "explain": "第三段提到紙條有青草味，有些寫在籃球隊賽程表背面。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do you think Coach Barrett said, \"Don't tell my team\"?",
+     "options": [
+      "He had told students reading was only for rainy days, so he felt a little embarrassed.",
+      "He was going to quit coaching to become a librarian.",
+      "His team was not allowed to enter the library.",
+      "He had stolen the books from the library."
+     ],
+     "answer": 0,
+     "explain": "他以前說閱讀「只有下雨天才做」，現在偷偷練習讀書，被發現有點不好意思，所以不想讓球隊知道。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Coach Barrett \"practicing\" reading?",
+     "options": [
+      "He wanted to be able to read books with his young daughter.",
+      "He had to pass a reading test to keep his job.",
+      "His basketball team asked him to read to them.",
+      "He wanted to write a mystery novel."
+     ],
+     "answer": 0,
+     "explain": "他說女兒明年要上學，想陪她一起讀書，但很久沒讀完一本書了。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"admit\" mean?",
+     "options": [
+      "承認",
+      "推薦",
+      "允許",
+      "拒絕"
+     ],
+     "answer": 0,
+     "explain": "he admitted… = 他承認…。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Iris ___ many kinds of books to the reader, from adventure stories to poems.",
+     "options": [
+      "recommended",
+      "admitted",
+      "returned",
+      "complained"
+     ],
+     "answer": 0,
+     "explain": "Iris 推薦（recommended）各種書給這位讀者。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "review",
+      "revive",
+      "preview",
+      "revise"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 review（評論；心得）。",
+     "speak": "review"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Helper That Never Helped",
+   "zhTitle": "從不幫忙的小幫手",
+   "topic": "科技",
+   "words": [
+    {
+     "en": "thrilled",
+     "pos": "adj.",
+     "ipa": "/θrɪld/",
+     "zh": "非常興奮的；開心極了",
+     "exEn": "We were thrilled to hear that our team had won.",
+     "exZh": "聽到我們隊贏了，我們開心極了。"
+    },
+    {
+     "en": "formula",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrmjələ/",
+     "zh": "公式",
+     "exEn": "You need this formula to find the area of a circle.",
+     "exZh": "要算圓的面積，你需要這個公式。"
+    },
+    {
+     "en": "annoyed",
+     "pos": "adj.",
+     "ipa": "/əˈnɔɪd/",
+     "zh": "惱怒的；不耐煩的",
+     "exEn": "She was annoyed because her brother kept talking.",
+     "exZh": "她很煩，因為她弟弟一直講話。"
+    },
+    {
+     "en": "solution",
+     "pos": "n.",
+     "ipa": "/səˈluːʃən/",
+     "zh": "解答；解決辦法",
+     "exEn": "We need a better solution to the traffic problem.",
+     "exZh": "我們需要更好的辦法來解決交通問題。"
+    },
+    {
+     "en": "complain",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/",
+     "zh": "抱怨",
+     "exEn": "He always complains about the school lunch.",
+     "exZh": "他總是在抱怨學校午餐。"
+    },
+    {
+     "en": "habit",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/",
+     "zh": "習慣",
+     "exEn": "Reading before bed is a good habit.",
+     "exZh": "睡前閱讀是個好習慣。"
+    },
+    {
+     "en": "summary",
+     "pos": "n.",
+     "ipa": "/ˈsʌməri/",
+     "zh": "摘要；總結",
+     "exEn": "Write a short summary of the story.",
+     "exZh": "寫一段這個故事的簡短摘要。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Whenever Adrian got stuck, Sparky asked questions that pointed him in the right direction but never gave him the solution.",
+     "zh": "每當 Adrian 卡住，Sparky 都會問一些能把他引向正確方向的問題，但從不直接給解答。",
+     "breakdown": [
+      [
+       "Whenever Adrian got stuck",
+       "每當 Adrian 卡住"
+      ],
+      [
+       "questions that pointed him…",
+       "把他引向…的問題（that 關係子句）"
+      ],
+      [
+       "in the right direction",
+       "往正確的方向"
+      ]
+     ]
+    },
+    {
+     "en": "Still, he kept opening it every night, partly out of habit and partly because arguing with Sparky had become strangely fun.",
+     "zh": "不過，他還是每天晚上都打開它，一部分是出於習慣，一部分是因為跟 Sparky 鬥嘴變得出乎意料地好玩。",
+     "breakdown": [
+      [
+       "kept opening",
+       "一直打開"
+      ],
+      [
+       "partly A and partly B",
+       "一部分因為 A，一部分因為 B"
+      ],
+      [
+       "out of habit",
+       "出於習慣"
+      ],
+      [
+       "had become",
+       "已經變得（過去完成式）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "When Adrian's school gave every tenth grader a free AI homework helper called Sparky, he was thrilled. Finally, he thought, something would do his physics homework for him. That night, he typed in the first problem and waited for the answer.",
+     "zh": "Adrian 的學校送給每個高一生一個免費的 AI 作業小幫手，名字叫 Sparky，他興奮極了。他心想，終於有東西可以幫他寫物理作業了。那天晚上，他輸入第一題，等著答案出現。"
+    },
+    {
+     "en": "Instead, Sparky replied with a question: \"What is the problem asking you to find?\" Adrian rolled his eyes and typed, \"Just tell me the answer.\" Sparky answered with another question: \"Which formula connects speed, distance, and time?\" Annoyed, Adrian searched his notes, found the formula, and solved the problem himself. \"See? I didn't need you,\" he typed. Sparky replied with a smiley face.",
+     "zh": "結果 Sparky 回了一個問題：「這題要你求的是什麼？」Adrian 翻了個白眼，打字說：「直接告訴我答案就好。」Sparky 又回了另一個問題：「哪個公式把速度、距離和時間連在一起？」Adrian 一肚子火，翻了翻筆記，找到公式，自己把題目解出來了。「看吧？我根本不需要你。」他打字說。Sparky 回了一個笑臉。"
+    },
+    {
+     "en": "It went on like this for months. Whenever Adrian got stuck, Sparky asked questions that pointed him in the right direction but never gave him the solution. Adrian complained to his friends that the app was broken. \"It's the most useless helper in history,\" he said. Still, he kept opening it every night, partly out of habit and partly because arguing with Sparky had become strangely fun.",
+     "zh": "就這樣過了好幾個月。每當 Adrian 卡住，Sparky 都會問一些能把他引向正確方向的問題，但從不直接給解答。Adrian 跟朋友抱怨這個 app 壞掉了。「這是史上最沒用的小幫手。」他說。不過，他還是每天晚上都打開它，一部分是出於習慣，一部分是因為跟 Sparky 鬥嘴變得出乎意料地好玩。"
+    },
+    {
+     "en": "In January, Adrian took the final exam. Halfway through, he reached a problem unlike anything his class had practiced. His mind went blank. Then, almost without thinking, he heard a familiar voice in his head: What is the problem asking you to find? Which formula connects these ideas? Step by step, he worked it out. That evening, a message appeared on his screen: \"Semester summary: You asked me 418 questions. I gave you 0 answers. You found every one of them yourself.\" Adrian stared at the screen for a long time. Then he typed, \"Thanks for not helping.\" Sparky sent back a smiley face.",
+     "zh": "一月，Adrian 參加期末考。考到一半，他遇到一題跟班上練習過的完全不一樣的題目。他腦袋一片空白。接著，幾乎不假思索地，他腦中響起一個熟悉的聲音：這題要你求的是什麼？哪個公式能把這些概念連在一起？他一步一步把題目解了出來。那天晚上，他的螢幕跳出一則訊息：「學期總結：你問了我 418 個問題。我給了你 0 個答案。每一個答案都是你自己找到的。」Adrian 盯著螢幕看了很久。然後他打字：「謝謝你沒有幫我。」Sparky 回了一個笑臉。"
+    }
+   ],
+   "gloss": {
+    "ai": "人工智慧（AI）",
+    "almost": "幾乎",
+    "another": "另一個",
+    "answer": "答案；回答",
+    "answered": "回答；回覆",
+    "answers": "回答",
+    "anything": "任何事物",
+    "app": "應用程式；App",
+    "appeared": "出現（過去式）",
+    "arguing": "爭論",
+    "asked": "問；請求",
+    "asking": "問",
+    "back": "後面",
+    "because": "因為",
+    "become": "變成",
+    "blank": "空白的",
+    "broken": "壞掉的",
+    "called": "叫做；名為",
+    "class": "班上；班級",
+    "complained": "抱怨（過去式）",
+    "connects": "連結；把…連在一起",
+    "direction": "方向",
+    "distance": "距離",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "exam": "考試",
+    "eyes": "眼睛（roll one's eyes 翻白眼）",
+    "face": "臉",
+    "familiar": "熟悉的",
+    "final": "最後的",
+    "finally": "最後",
+    "find": "找到",
+    "first": "第一",
+    "formula": "公式",
+    "found": "找到（過去式）",
+    "free": "免費的；空閒的",
+    "friends": "朋友們",
+    "fun": "樂趣（have fun 玩得開心）",
+    "gave": "給（過去式）",
+    "got": "得到；起來（過去式）",
+    "grader": "年級生（tenth grader 高一生）",
+    "habit": "習慣",
+    "head": "頭",
+    "heard": "聽到（hear 的過去式）",
+    "helper": "幫手",
+    "helping": "幫忙",
+    "himself": "他自己",
+    "history": "歷史（in history 有史以來）",
+    "homework": "功課",
+    "ideas": "點子；想法",
+    "instead": "反而；代替",
+    "january": "一月",
+    "kept": "一直（keep + V-ing）",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "message": "訊息",
+    "mind": "腦袋；心思",
+    "months": "月（複數）",
+    "most": "大部分",
+    "need": "需要",
+    "never": "從來沒有",
+    "night": "晚上",
+    "notes": "筆記",
+    "one": "一；一個",
+    "opening": "打開",
+    "partly": "部分地",
+    "physics": "物理",
+    "pointed": "指（過去式）",
+    "practiced": "練習了",
+    "problem": "問題",
+    "question": "題目；問題",
+    "questions": "問題（複數）",
+    "reached": "遇到；到達",
+    "replied": "回答（過去式）",
+    "right": "右邊；對的",
+    "rolled": "翻（白眼）",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "searched": "搜尋（過去式）",
+    "see": "看見",
+    "semester": "學期",
+    "sent": "傳送（send 的過去式）",
+    "smiley": "笑臉",
+    "solution": "解決辦法",
+    "solved": "解決（過去式）",
+    "something": "某個東西",
+    "speed": "速度",
+    "stared": "盯著看",
+    "step": "一步（step by step 一步一步）",
+    "still": "還是；仍然",
+    "strangely": "莫名地",
+    "stuck": "卡住的",
+    "summary": "摘要",
+    "tell": "說；告訴",
+    "tenth": "第十的",
+    "thanks": "謝謝",
+    "thinking": "想；思考",
+    "thought": "想（think 的過去式）",
+    "thrilled": "非常興奮的",
+    "through": "（halfway through 進行到一半）",
+    "time": "時間；次",
+    "took": "參加（考試）（take 的過去式）",
+    "typed": "打字（過去式）",
+    "unlike": "跟…不一樣",
+    "useless": "沒用的",
+    "voice": "聲音",
+    "waited": "等待",
+    "went": "去（go 的過去式）",
+    "whenever": "每當",
+    "without": "沒有；不帶",
+    "worked": "解出（work out 解出來）",
+    "yourself": "你自己"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is this story mainly about?",
+     "options": [
+      "An app that taught a student to find answers by himself",
+      "A student who cheated on his physics exam",
+      "How to build an AI homework helper",
+      "A boy who hated his physics teacher"
+     ],
+     "answer": 0,
+     "explain": "Sparky 從不給答案，只問問題，結果 Adrian 學會自己解題。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Sparky do when Adrian asked for the answer?",
+     "options": [
+      "It asked him another question.",
+      "It gave him the answer right away.",
+      "It turned itself off.",
+      "It told his teacher."
+     ],
+     "answer": 0,
+     "explain": "第二段：Sparky 又回了另一個問題。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Adrian keep using Sparky even though he complained about it?",
+     "options": [
+      "Out of habit, and because arguing with it was fun",
+      "Because his teacher checked it every night",
+      "Because it gave him free games",
+      "Because it did his homework for him"
+     ],
+     "answer": 0,
+     "explain": "第三段：partly out of habit and partly because arguing with Sparky had become strangely fun。"
+    },
+    {
+     "type": "infer",
+     "prompt": "What does the \"semester summary\" show about Sparky?",
+     "options": [
+      "It never gave answers on purpose, so Adrian could learn to solve problems himself.",
+      "It was broken all semester and could not find answers.",
+      "It secretly gave Adrian the answers during the exam.",
+      "It did not know any physics at all."
+     ],
+     "answer": 0,
+     "explain": "「418 個問題、0 個答案、全都是你自己找到的」顯示 Sparky 是故意不給答案，讓他自己學會。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Adrian type \"Thanks for not helping\"?",
+     "options": [
+      "He realized that Sparky's questions had helped him solve the hard exam problem.",
+      "He was angry and wanted to delete the app.",
+      "He wanted Sparky to give answers next semester.",
+      "He was joking because he failed the exam."
+     ],
+     "answer": 0,
+     "explain": "期末考時他靠著 Sparky 問過的問題一步步解題，才明白「不幫忙」其實是最大的幫忙。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Annoyed, Adrian searched his notes.\" Adrian had just asked for the answer but got another question. \"Annoyed\" probably means ___.",
+     "options": [
+      "a little angry",
+      "very sleepy",
+      "thankful",
+      "scared"
+     ],
+     "answer": 0,
+     "explain": "他想要答案卻一直被反問，所以是「有點生氣、不耐煩」。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "At the end of the semester, Sparky sent Adrian a ___ of how many questions he had asked.",
+     "options": [
+      "summary",
+      "formula",
+      "habit",
+      "solution"
+     ],
+     "answer": 0,
+     "explain": "Semester summary = 學期總結。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Last Game with QuietRook",
+   "zhTitle": "和 QuietRook 的最後一盤",
+   "topic": "棋類",
+   "words": [
+    {
+     "en": "stranger",
+     "pos": "n.",
+     "ipa": "/ˈstreɪndʒɚ/",
+     "zh": "陌生人",
+     "exEn": "Don't share your password with a stranger online.",
+     "exZh": "不要在網路上把密碼告訴陌生人。"
+    },
+    {
+     "en": "opponent",
+     "pos": "n.",
+     "ipa": "/əˈpoʊnənt/",
+     "zh": "對手",
+     "exEn": "My opponent in the final was only eleven years old.",
+     "exZh": "我在決賽的對手只有十一歲。"
+    },
+    {
+     "en": "old-fashioned",
+     "pos": "adj.",
+     "ipa": "/ˌoʊldˈfæʃənd/",
+     "zh": "老派的；過時的",
+     "exEn": "My uncle still uses an old-fashioned phone.",
+     "exZh": "我舅舅還在用老式的電話。"
+    },
+    {
+     "en": "patiently",
+     "pos": "adv.",
+     "ipa": "/ˈpeɪʃəntli/",
+     "zh": "耐心地",
+     "exEn": "The teacher patiently answered all our questions.",
+     "exZh": "老師耐心地回答我們所有的問題。"
+    },
+    {
+     "en": "defend",
+     "pos": "v.",
+     "ipa": "/dɪˈfend/",
+     "zh": "防守；保護",
+     "exEn": "The goalkeeper defended the goal well.",
+     "exZh": "守門員把球門守得很好。"
+    },
+    {
+     "en": "draw",
+     "pos": "n.",
+     "ipa": "/drɔː/",
+     "zh": "和局；平手",
+     "exEn": "The soccer game ended in a draw, 1 to 1.",
+     "exZh": "那場足球賽以一比一平手結束。"
+    },
+    {
+     "en": "unpack",
+     "pos": "v.",
+     "ipa": "/ʌnˈpæk/",
+     "zh": "（從行李中）拿出；打開行李",
+     "exEn": "We unpacked our bags as soon as we got to the hotel.",
+     "exZh": "我們一到飯店就把行李打開整理。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "They had met by chance on a free chess website, and after their first game, QuietRook had sent a short message.",
+     "zh": "他們是在一個免費的西洋棋網站上偶然相遇的，第一盤下完後，QuietRook 傳來一則簡短的訊息。",
+     "breakdown": [
+      [
+       "had met",
+       "曾經相遇（過去完成式，比故事時間更早）"
+      ],
+      [
+       "by chance",
+       "偶然地"
+      ]
+     ]
+    },
+    {
+     "en": "Then, without a word, he opened with the same careful move that Gavin knew so well.",
+     "zh": "接著，他一句話也沒說，走出了 Gavin 再熟悉不過的那步謹慎開局。",
+     "breakdown": [
+      [
+       "without a word",
+       "一句話也沒說"
+      ],
+      [
+       "opened with…",
+       "用…開局"
+      ],
+      [
+       "the same careful move that Gavin knew so well",
+       "Gavin 非常熟悉的那步謹慎的棋（that 關係子句）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For almost a year, Gavin played chess every night with a stranger called QuietRook. They had met by chance on a free chess website, and after their first game, QuietRook had sent a short message. It said, \"Good game, young man. Again tomorrow?\"",
+     "zh": "將近一年來，Gavin 每天晚上都跟一個叫 QuietRook 的陌生人下西洋棋。他們是在一個免費的西洋棋網站上偶然相遇的，第一盤下完後，QuietRook 傳來一則簡短的訊息，上面寫著：「下得好，年輕人。明天再來？」"
+    },
+    {
+     "en": "QuietRook was an unusual opponent. He always opened with the same careful move, never chatted during games, and logged off at exactly nine o'clock with the words \"Sleep early. Study hard.\" His spelling was perfect, but he used old-fashioned phrases that made Gavin laugh, like \"Well played, my friend\" and \"What a splendid trap.\" Gavin won about half their games, and he loved every one of them, especially the ones he lost, because QuietRook always explained his mistakes patiently afterward.",
+     "zh": "QuietRook 是個很特別的對手。他每次開局都走同一步謹慎的棋，下棋時從不聊天，而且每天九點整準時下線，留下一句：「早點睡，好好讀書。」他的拼字完美無缺，但用的都是老派的說法，讓 Gavin 忍不住笑出來，像是「下得漂亮，我的朋友」和「好一個妙極的陷阱」。他們之間 Gavin 大約贏一半，而每一盤他都很喜歡，尤其是輸掉的那些，因為 QuietRook 總會在賽後耐心地解說他哪裡下錯。"
+    },
+    {
+     "en": "Then one Sunday, QuietRook sent a different message: \"Tonight will be our last game online. I am moving next week.\" Gavin felt his stomach drop. He asked where, but QuietRook only replied, \"You will see.\" They played slowly that night. Gavin tried his best attack, and QuietRook defended calmly, as always. In the end, the game was a draw. \"A fair ending,\" QuietRook wrote, and logged off.",
+     "zh": "後來某個星期天，QuietRook 傳來一則不一樣的訊息：「今晚是我們最後一次在線上下棋。我下星期要搬家了。」Gavin 的心一沉。他問要搬去哪裡，但 QuietRook 只回：「你會知道的。」那晚他們下得很慢。Gavin 使出他最強的攻勢，QuietRook 一如往常冷靜地防守。最後，這盤棋下成和局。「很公平的結局。」QuietRook 寫道，然後下線了。"
+    },
+    {
+     "en": "The following Saturday, Gavin's grandfather arrived from Tainan with three suitcases. After years of living alone in the countryside, he had finally agreed to move in with Gavin's family in Taipei. That evening, he unpacked a wooden chessboard and set it on the kitchen table. Then, without a word, he opened with the same careful move that Gavin knew so well. Gavin looked up, his mouth falling open. \"Sleep early, study hard,\" Grandpa said with a wink. \"But first, one more game, young man.\"",
+     "zh": "接下來的星期六，Gavin 的爺爺帶著三個行李箱從台南來了。在鄉下獨居多年之後，他終於答應搬來台北跟 Gavin 一家同住。那天晚上，他拿出一副木頭棋盤，擺在廚房餐桌上。接著，他一句話也沒說，走出了 Gavin 再熟悉不過的那步謹慎開局。Gavin 抬起頭，嘴巴張得好大。「早點睡，好好讀書，」爺爺眨眨眼說，「不過先再來一盤吧，年輕人。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afterward": "之後",
+    "again": "再一次",
+    "agreed": "同意",
+    "almost": "幾乎",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "attack": "攻擊；攻勢",
+    "because": "因為",
+    "best": "最好的",
+    "called": "叫做；名為",
+    "calmly": "冷靜地",
+    "careful": "小心的",
+    "chance": "偶然（by chance 偶然地）",
+    "chatted": "聊天",
+    "chess": "西洋棋",
+    "chessboard": "棋盤",
+    "countryside": "鄉下",
+    "defended": "防守",
+    "different": "不一樣的",
+    "draw": "和局；平手",
+    "drop": "下沉（stomach drop 心一沉）",
+    "during": "在…期間",
+    "early": "初；早的",
+    "end": "結尾",
+    "ending": "結局",
+    "especially": "尤其",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "exactly": "完全地；正好",
+    "explained": "解釋",
+    "fair": "公平的",
+    "falling": "落下（mouth falling open 張大嘴巴）",
+    "family": "家庭（host family 寄宿家庭）",
+    "fashioned": "（old-fashioned 老派的）",
+    "felt": "覺得（feel 的過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "following": "接下來的",
+    "free": "免費的；空閒的",
+    "friend": "朋友",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "good": "好的",
+    "grandfather": "爺爺；外公",
+    "grandpa": "爺爺",
+    "half": "一半",
+    "hard": "困難的；用力地",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "last": "最後的",
+    "laugh": "笑",
+    "like": "喜歡；像",
+    "living": "生活（living alone 獨自生活）",
+    "logged": "登出（log off 下線）",
+    "looked": "看了",
+    "lost": "輸了（lose 的過去式）",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "man": "男人",
+    "message": "訊息",
+    "met": "碰面（meet 的過去式）",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "mouth": "嘴巴",
+    "move": "（棋的）一步",
+    "moving": "搬家",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "o'clock": "點鐘",
+    "old": "老的（old-fashioned 老派的）",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "online": "網路上",
+    "only": "只有",
+    "open": "張開的",
+    "opened": "開局",
+    "opponent": "對手",
+    "patiently": "耐心地",
+    "perfect": "完美的",
+    "phrases": "詞句（複數）",
+    "played": "下（棋）",
+    "replied": "回答（過去式）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "saturday": "星期六",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "set": "放；擺",
+    "short": "短的",
+    "sleep": "睡覺",
+    "slowly": "慢慢地",
+    "spelling": "拼字",
+    "splendid": "極好的；漂亮的",
+    "stomach": "胃（心一沉的感覺）",
+    "stranger": "陌生人",
+    "study": "讀書；學習",
+    "suitcases": "行李箱",
+    "sunday": "星期天",
+    "table": "桌子",
+    "taipei": "台北",
+    "three": "三",
+    "tomorrow": "明天",
+    "tonight": "今晚",
+    "trap": "陷阱",
+    "tried": "試過",
+    "unpacked": "從行李拿出",
+    "unusual": "不尋常的；特別的",
+    "used": "使用",
+    "website": "網站",
+    "week": "星期",
+    "well": "好地；嗯",
+    "will": "將會",
+    "wink": "眨眼",
+    "without": "沒有；不帶",
+    "won": "贏了（win 的過去式）",
+    "wooden": "木頭做的",
+    "word": "字",
+    "words": "話；字",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "years": "年；歲",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main surprise of this story?",
+     "options": [
+      "Gavin's online chess friend was his grandfather.",
+      "QuietRook was a computer program.",
+      "Gavin finally beat QuietRook.",
+      "Gavin's family moved to Tainan."
+     ],
+     "answer": 0,
+     "explain": "結尾爺爺走出同樣的開局、說出同樣的話，原來 QuietRook 就是爺爺。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did QuietRook always do at nine o'clock?",
+     "options": [
+      "He logged off and told Gavin to sleep early and study hard.",
+      "He started a new game.",
+      "He sent Gavin a chess puzzle.",
+      "He chatted about his day."
+     ],
+     "answer": 0,
+     "explain": "第二段：九點整下線，說 Sleep early. Study hard."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did their last online game end?",
+     "options": [
+      "It was a draw.",
+      "Gavin won quickly.",
+      "QuietRook won with a trap.",
+      "They stopped before the end."
+     ],
+     "answer": 0,
+     "explain": "第三段：the game was a draw（和局）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "When QuietRook said, \"You will see,\" what did he mean?",
+     "options": [
+      "Gavin would soon find out, because QuietRook was moving into Gavin's home.",
+      "He did not want to talk to Gavin anymore.",
+      "He was moving to another country.",
+      "He would make a new chess website."
+     ],
+     "answer": 0,
+     "explain": "爺爺要搬來跟 Gavin 一家住，所以說「你會知道的」。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Which clue best showed that QuietRook might be an older person?",
+     "options": [
+      "He used old-fashioned phrases like \"What a splendid trap.\"",
+      "He won about half the games.",
+      "He played on a free website.",
+      "He played very fast."
+     ],
+     "answer": 0,
+     "explain": "老派的說法、叫人「年輕人」、提醒早點睡，都暗示他是長輩。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"opponent\" mean?",
+     "options": [
+      "對手",
+      "陌生人",
+      "棋盤",
+      "爺爺"
+     ],
+     "answer": 0,
+     "explain": "下棋的另一方就是 opponent（對手）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "QuietRook always explained Gavin's mistakes ___, never in a hurry.",
+     "options": [
+      "patiently",
+      "nervously",
+      "loudly",
+      "suddenly"
+     ],
+     "answer": 0,
+     "explain": "不急不慢地解說 = patiently（耐心地）。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Last Spot",
+   "zhTitle": "最後一個名額",
+   "topic": "K-pop",
+   "words": [
+    {
+     "en": "trainee",
+     "pos": "n.",
+     "ipa": "/ˌtreɪˈniː/",
+     "zh": "練習生；受訓者",
+     "exEn": "The new trainees practice singing for six hours a day.",
+     "exZh": "新練習生每天練唱六個小時。"
+    },
+    {
+     "en": "routine",
+     "pos": "n.",
+     "ipa": "/ruːˈtiːn/",
+     "zh": "（舞蹈）一套動作；例行公事",
+     "exEn": "Our dance routine is only three minutes long.",
+     "exZh": "我們這套舞只有三分鐘長。"
+    },
+    {
+     "en": "elderly",
+     "pos": "adj.",
+     "ipa": "/ˈeldɚli/",
+     "zh": "年長的",
+     "exEn": "He helped an elderly man cross the street.",
+     "exZh": "他幫一位老先生過馬路。"
+    },
+    {
+     "en": "evaluation",
+     "pos": "n.",
+     "ipa": "/ɪˌvæljuˈeɪʃən/",
+     "zh": "評鑑；評估",
+     "exEn": "The teachers will do an evaluation of our projects.",
+     "exZh": "老師們會評估我們的專題。"
+    },
+    {
+     "en": "pound",
+     "pos": "v.",
+     "ipa": "/paʊnd/",
+     "zh": "（心臟）怦怦跳",
+     "exEn": "My heart was pounding before the race.",
+     "exZh": "比賽前我的心臟怦怦跳。"
+    },
+    {
+     "en": "founder",
+     "pos": "n.",
+     "ipa": "/ˈfaʊndɚ/",
+     "zh": "創辦人",
+     "exEn": "The founder of the club still comes to every meeting.",
+     "exZh": "這個社團的創辦人每次聚會都還會來。"
+    },
+    {
+     "en": "character",
+     "pos": "n.",
+     "ipa": "/ˈkerəktɚ/",
+     "zh": "品格；性格",
+     "exEn": "Helping others shows good character.",
+     "exZh": "幫助別人顯示出良好的品格。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Sitting in the center of the judges' table, wearing a dark suit instead of a gray uniform, was the cleaner.",
+     "zh": "坐在評審席正中央、穿著深色套裝而不是灰色制服的，正是那位清潔阿姨。",
+     "breakdown": [
+      [
+       "Sitting in the center of…",
+       "坐在…正中央（分詞片語放句首，主詞倒裝在後）"
+      ],
+      [
+       "instead of…",
+       "而不是…"
+      ],
+      [
+       "was the cleaner",
+       "正是那位清潔人員"
+      ]
+     ]
+    },
+    {
+     "en": "I clean the practice rooms myself, because that's where people show who they really are.",
+     "zh": "我親自打掃練習室，因為人在那裡最能看出真正的自己。",
+     "breakdown": [
+      [
+       "myself",
+       "親自"
+      ],
+      [
+       "that's where…",
+       "那就是…的地方"
+      ],
+      [
+       "who they really are",
+       "他們真正是什麼樣的人"
+      ]
+     ]
+    },
+    {
+     "en": "You worked hard when only an old cleaner was watching.",
+     "zh": "妳是在只有一個老清潔工看著的時候努力。",
+     "breakdown": [
+      [
+       "when only… was watching",
+       "當只有…在看的時候"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "There were five trainees left and only one spot remaining in LUMEN, the new girl group that Moonrise Entertainment planned to introduce in the spring. Lara, sixteen, knew she was not the best dancer among them. So every night, after the others had gone home, she stayed in Practice Room B, repeating the same routine until her legs shook.",
+     "zh": "只剩下五個練習生，而 Moonrise 娛樂打算在春天推出的新女團 LUMEN，只剩一個名額。十六歲的 Lara 知道，她不是其中跳得最好的。所以每天晚上，等其他人都回家後，她還留在 B 練習室，把同一套舞一遍又一遍地練，直到雙腿發抖。"
+    },
+    {
+     "en": "She was rarely alone, though. Around eleven, an elderly woman in a gray cleaning uniform would push her cart into the room. The woman never said much. She simply mopped the floor while Lara practiced, and sometimes she left a bottle of water by the door. One night, without looking up, she said, \"Your left arm is always half a beat late.\" Lara checked the mirror. The woman was right. After that, Lara began thanking her every night, and before leaving, she always wiped the mirrors and put the chairs back so that the cleaner would have less work to do.",
+     "zh": "不過，她很少是一個人。大約十一點，一位穿著灰色清潔制服的老太太會推著清潔車走進來。她話不多，只是在 Lara 練舞時拖地，有時會在門邊留一瓶水。有天晚上，她頭也沒抬地說：「妳的左手總是慢了半拍。」Lara 看了看鏡子，老太太說得沒錯。從那之後，Lara 每晚都會跟她道謝，而且離開前總會擦好鏡子、把椅子放回原位，好讓清潔阿姨少做一點事。"
+    },
+    {
+     "en": "On the day of the final evaluation, Lara danced better than ever, but so did everyone else. When the trainees were called back to hear the decision, her heart was pounding. Then she noticed something strange. Sitting in the center of the judges' table, wearing a dark suit instead of a gray uniform, was the cleaner.",
+     "zh": "最終評鑑那天，Lara 跳出了有史以來最好的表現，可是其他人也一樣。當練習生們被叫回來聽結果時，她的心臟怦怦狂跳。接著她發現一件奇怪的事：坐在評審席正中央、穿著深色套裝而不是灰色制服的，正是那位清潔阿姨。"
+    },
+    {
+     "en": "\"This is Ms. Pan, the founder of our company,\" the director announced. Ms. Pan smiled at Lara. \"Talent can be trained,\" she said. \"Character is harder. I clean the practice rooms myself, because that's where people show who they really are. Anyone can work hard when the judges are watching. You worked hard when only an old cleaner was watching.\" She paused. \"Welcome to LUMEN.\"",
+     "zh": "「這位是潘女士，我們公司的創辦人。」總監宣布。潘女士對 Lara 微笑。「才華可以訓練，」她說，「品格比較難。我親自打掃練習室，因為人在那裡最能看出真正的自己。評審在看的時候，誰都能努力。妳是在只有一個老清潔工看著的時候努力。」她停頓了一下。「歡迎加入 LUMEN。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "among": "在…之中",
+    "announced": "宣布（過去式）",
+    "anyone": "任何人",
+    "arm": "手臂",
+    "around": "在…周圍；到處",
+    "b": "B（代號）",
+    "back": "後面",
+    "beat": "拍子",
+    "because": "因為",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "bottle": "瓶子",
+    "called": "叫做；名為",
+    "cart": "推車",
+    "center": "中央",
+    "chairs": "椅子",
+    "character": "品格",
+    "checked": "檢查",
+    "clean": "打掃",
+    "cleaner": "清潔人員",
+    "cleaning": "清潔",
+    "company": "公司",
+    "danced": "跳舞（過去式）",
+    "dancer": "舞者",
+    "dark": "暗的；深色的",
+    "day": "天",
+    "decision": "決定",
+    "director": "總監；主管",
+    "door": "門",
+    "elderly": "年長的",
+    "eleven": "十一",
+    "else": "其他",
+    "entertainment": "娛樂（公司）",
+    "evaluation": "評鑑",
+    "ever": "曾經",
+    "every": "每一個",
+    "everyone": "每個人",
+    "final": "最後的",
+    "five": "五",
+    "floor": "地板",
+    "founder": "創辦人",
+    "girl": "女孩",
+    "gone": "去（go 的過去分詞；gone home 回家了）",
+    "gray": "灰色的",
+    "group": "團體；一群",
+    "half": "一半",
+    "hard": "困難的；用力地",
+    "harder": "更難的",
+    "have": "有",
+    "hear": "聽到",
+    "heart": "心",
+    "home": "家",
+    "instead": "反而；代替",
+    "introduce": "推出",
+    "judges": "評審",
+    "judges'": "評審的",
+    "knew": "知道；會（know 的過去式）",
+    "late": "晚的",
+    "leaving": "離開",
+    "left": "留下（leave 的過去式）；左邊的",
+    "legs": "腿（複數）",
+    "less": "更少的",
+    "looking": "看",
+    "mirror": "鏡子",
+    "mirrors": "鏡子；後照鏡",
+    "mopped": "拖（地）",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "myself": "我自己",
+    "never": "從來沒有",
+    "new": "新的",
+    "night": "晚上",
+    "noticed": "注意到",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "others": "其他人",
+    "pan": "潘（姓氏）",
+    "paused": "暫停（過去式）",
+    "people": "人們",
+    "planned": "計畫（過去式）",
+    "pounding": "怦怦跳",
+    "practice": "練習",
+    "practiced": "練習了",
+    "push": "推",
+    "put": "放",
+    "rarely": "很少",
+    "really": "真的",
+    "remaining": "剩下的",
+    "repeating": "重複",
+    "right": "右邊；對的",
+    "room": "房間",
+    "rooms": "房間",
+    "routine": "一套舞蹈動作",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "shook": "發抖（shake 的過去式）",
+    "show": "表現出",
+    "simply": "只是",
+    "sitting": "坐",
+    "sixteen": "十六",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "spot": "名額；位置",
+    "spring": "春天",
+    "stayed": "保持；停留",
+    "strange": "奇怪的",
+    "suit": "套裝；西裝",
+    "table": "桌子",
+    "talent": "才華",
+    "thanking": "感謝",
+    "though": "不過；可是",
+    "trained": "訓練",
+    "trainees": "練習生（複數）",
+    "uniform": "制服",
+    "until": "直到",
+    "watching": "看",
+    "water": "水",
+    "wearing": "穿著",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "while": "而；當…的時候",
+    "wiped": "擦",
+    "without": "沒有；不帶",
+    "woman": "女士",
+    "work": "工作；作品",
+    "worked": "工作"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main message of this story?",
+     "options": [
+      "How you act when no one important is watching shows your true character.",
+      "Only the best dancer should join a group.",
+      "Cleaners know more about dance than trainees.",
+      "Practicing late at night is bad for your health."
+     ],
+     "answer": 0,
+     "explain": "潘女士說：評審在看時誰都能努力，妳在沒人注意時也努力，這才是品格。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What advice did the elderly woman give Lara?",
+     "options": [
+      "Her left arm was half a beat late.",
+      "She should go home earlier.",
+      "She should drink more water.",
+      "Her singing was too loud."
+     ],
+     "answer": 0,
+     "explain": "第二段：Your left arm is always half a beat late."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Lara do every night before leaving the practice room?",
+     "options": [
+      "She wiped the mirrors and put the chairs back.",
+      "She mopped the whole floor.",
+      "She wrote a letter to the judges.",
+      "She watched videos of other trainees."
+     ],
+     "answer": 0,
+     "explain": "第二段：she always wiped the mirrors and put the chairs back。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Lara chosen for the last spot?",
+     "options": [
+      "Ms. Pan saw her hard work and kindness when no judges were watching.",
+      "She was clearly the best dancer of the five.",
+      "The cleaner was her grandmother.",
+      "The other trainees gave up."
+     ],
+     "answer": 0,
+     "explain": "Lara 不是跳最好的，但潘女士偷偷看到她自主練習、感謝並體貼清潔人員。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ms. Pan clean the practice rooms herself?",
+     "options": [
+      "To see what the trainees were really like when they thought no one was watching",
+      "Because the company had no money to hire cleaners",
+      "Because she loved cleaning more than her job",
+      "To practice dancing in secret"
+     ],
+     "answer": 0,
+     "explain": "她說練習室是人表現出真正自己的地方。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"founder\" mean?",
+     "options": [
+      "創辦人",
+      "總監",
+      "評審",
+      "練習生"
+     ],
+     "answer": 0,
+     "explain": "the founder of our company = 我們公司的創辦人。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "elderly",
+      "orderly",
+      "early",
+      "elegantly"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 elderly（年長的）。",
+     "speak": "elderly"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Boy with the Headphones",
+   "zhTitle": "戴耳機的轉學生",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "transfer",
+     "pos": "v.",
+     "ipa": "/trænsˈfɝː/",
+     "zh": "轉學；轉移",
+     "exEn": "She transferred to a school near her new home.",
+     "exZh": "她轉學到新家附近的學校。"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "忽視；不理會",
+     "exEn": "Don't ignore your teacher when she is talking.",
+     "exZh": "老師在說話時不要不理她。"
+    },
+    {
+     "en": "recognize",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/",
+     "zh": "認出；聽出",
+     "exEn": "I didn't recognize him with his new haircut.",
+     "exZh": "他剪了新髮型，我沒認出他來。"
+    },
+    {
+     "en": "conversation",
+     "pos": "n.",
+     "ipa": "/ˌkɑːnvɚˈseɪʃən/",
+     "zh": "對話；談話",
+     "exEn": "We had a long conversation about our favorite games.",
+     "exZh": "我們聊了很久喜歡的遊戲。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈberəst/",
+     "zh": "不好意思的；尷尬的",
+     "exEn": "I was embarrassed when I fell in front of the class.",
+     "exZh": "我在全班面前跌倒，覺得好丟臉。"
+    },
+    {
+     "en": "hesitate",
+     "pos": "v.",
+     "ipa": "/ˈhezɪteɪt/",
+     "zh": "猶豫",
+     "exEn": "If you need help, don't hesitate to ask.",
+     "exZh": "如果你需要幫忙，不要猶豫，儘管問。"
+    },
+    {
+     "en": "accent",
+     "pos": "n.",
+     "ipa": "/ˈæksent/",
+     "zh": "口音",
+     "exEn": "She speaks English with a British accent.",
+     "exZh": "她說英文帶著英國口音。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "And every day at lunch, he took his lunch box and disappeared, ignoring everyone who invited him to join them.",
+     "zh": "而且每天午餐時間，他都拿著便當消失，不理會任何邀他一起吃的人。",
+     "breakdown": [
+      [
+       "ignoring everyone…",
+       "不理會每個人（分詞構句，表示伴隨的動作）"
+      ],
+      [
+       "everyone who invited him",
+       "每個邀請他的人（who 關係子句）"
+      ]
+     ]
+    },
+    {
+     "en": "He wasn't ignoring us; he simply couldn't follow our fast conversations yet, and he was too embarrassed to admit it.",
+     "zh": "他不是不理我們，他只是還跟不上我們講話的速度，又不好意思承認。",
+     "breakdown": [
+      [
+       "couldn't follow…",
+       "跟不上…"
+      ],
+      [
+       "too embarrassed to admit it",
+       "太不好意思而不敢承認（too… to…）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "When Hugo transferred to our class in September, we all decided within a week that he was unfriendly. He wore large black headphones from the moment he arrived until the moment he left. When people said hello, he only nodded. And every day at lunch, he took his lunch box and disappeared, ignoring everyone who invited him to join them. \"He thinks he's too cool for us,\" said my classmate Joy. As class leader, I was supposed to help new students fit in, but honestly, I had given up on him too.",
+     "zh": "Hugo 九月轉到我們班的時候，不到一個星期，我們全都認定他很不友善。他從到校那一刻起到放學離開，都戴著一副大大的黑色耳機。有人跟他打招呼，他只是點點頭。而且每天午餐時間，他都拿著便當消失，不理會任何邀他一起吃的人。「他覺得自己太酷了，不屑跟我們混。」我同學 Joy 說。身為班長，我本來應該幫新同學融入班上，但老實說，連我都已經放棄他了。"
+    },
+    {
+     "en": "Then, one Thursday, our teacher asked me to return some books to the library during lunch. The library was almost empty, but I heard a low voice coming from the corner where the study desks were. It was Hugo. His headphones were around his neck, and he was repeating one sentence again and again in slow, careful Chinese. I recognized it immediately, because it was something every little kid learns on the first day of school: \"Can I eat lunch with you?\"",
+     "zh": "後來某個星期四，老師請我在午休時把幾本書拿去還圖書館。圖書館裡幾乎沒人，但我聽見自習桌那個角落傳來低低的說話聲。是 Hugo。他的耳機掛在脖子上，正用緩慢又小心的中文一遍又一遍地重複同一句話。我馬上就聽出來了，因為那是每個小小孩開學第一天都會學的一句話：「我可以跟你們一起吃午餐嗎？」"
+    },
+    {
+     "en": "Later I learned that Hugo had grown up in Canada and had moved to Taiwan only a month before. The headphones weren't playing music at all. They were playing Chinese lessons. He wasn't ignoring us; he simply couldn't follow our fast conversations yet, and he was too embarrassed to admit it.",
+     "zh": "後來我才知道，Hugo 在加拿大長大，一個月前才跟家人搬來台灣。那副耳機根本不是在放音樂，而是在放中文課。他不是不理我們，他只是還跟不上我們講話的速度，又不好意思承認。"
+    },
+    {
+     "en": "The next day at lunch, before he could leave, I pulled out the chair beside me. Hugo hesitated, took a deep breath, and said, a little too loudly, \"Can I eat lunch with you?\" The whole table cheered. His accent was terrible. It was the best sentence I had heard all year.",
+     "zh": "隔天午餐時間，在他離開之前，我把身旁的椅子拉了出來。Hugo 猶豫了一下，深吸一口氣，用稍微太大的音量說：「我可以跟你們一起吃午餐嗎？」整桌的人都歡呼起來。他的口音糟透了。但那是我這一整年聽過最棒的一句話。"
+    }
+   ],
+   "gloss": {
+    "accent": "口音",
+    "admit": "承認",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "around": "在…周圍；到處",
+    "arrived": "抵達",
+    "asked": "問；請求",
+    "because": "因為",
+    "before": "在…之前",
+    "beside": "在…旁邊",
+    "best": "最好的",
+    "black": "黑色的",
+    "books": "書",
+    "box": "盒子",
+    "breath": "呼吸",
+    "careful": "小心的；仔細的",
+    "chair": "椅子",
+    "cheered": "歡呼",
+    "class": "班級",
+    "classmate": "同學",
+    "coming": "傳來",
+    "conversations": "對話",
+    "cool": "酷的；很棒的",
+    "corner": "角落",
+    "couldn't": "不能（could not）",
+    "day": "天",
+    "decided": "決定",
+    "deep": "深的",
+    "desks": "書桌",
+    "disappeared": "消失",
+    "during": "在…期間",
+    "eat": "吃",
+    "embarrassed": "尷尬的",
+    "empty": "空的",
+    "every": "每一個",
+    "everyone": "每個人",
+    "fast": "快的；很快地",
+    "first": "第一",
+    "fit": "融入（fit in）",
+    "follow": "跟上；聽懂",
+    "given": "放棄（give up 的過去分詞）",
+    "grown": "長大（過去分詞）",
+    "headphones": "耳機",
+    "heard": "聽說（hear 的過去式）",
+    "hello": "喂；哈囉",
+    "help": "幫忙",
+    "hesitated": "猶豫",
+    "honestly": "老實說",
+    "ignoring": "不理會",
+    "immediately": "馬上",
+    "invited": "邀請",
+    "join": "參加",
+    "kid": "小孩",
+    "large": "大的",
+    "later": "之後",
+    "leader": "班長（class leader）",
+    "learned": "學會了",
+    "learns": "學習",
+    "leave": "離開",
+    "left": "離開（leave 的過去式）",
+    "lessons": "課程（複數）",
+    "library": "圖書館",
+    "little": "一點；小的",
+    "loudly": "大聲地",
+    "low": "低沉的；小聲的",
+    "lunch": "午餐",
+    "moment": "一下子",
+    "month": "月",
+    "moved": "搬家（過去式）",
+    "music": "音樂",
+    "neck": "脖子",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nodded": "點頭",
+    "one": "一；一個",
+    "only": "只有",
+    "people": "人們",
+    "playing": "播放",
+    "pulled": "拉",
+    "recognized": "認出（過去式）",
+    "repeating": "重複",
+    "return": "歸還",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "sentence": "句子",
+    "september": "九月",
+    "simply": "只是",
+    "slow": "慢的",
+    "some": "一些",
+    "something": "某個東西",
+    "students": "學生們",
+    "study": "讀書；學習",
+    "supposed": "應該（be supposed to）",
+    "table": "桌子（這裡指同桌的人）",
+    "taiwan": "台灣",
+    "teacher": "老師",
+    "terrible": "很糟的",
+    "thinks": "想",
+    "thursday": "星期四",
+    "took": "拿；花（時間）；負責",
+    "transferred": "轉學",
+    "unfriendly": "不友善的",
+    "until": "直到",
+    "voice": "聲音",
+    "week": "星期",
+    "whole": "整個",
+    "within": "在…之內",
+    "wore": "穿（wear 的過去式）",
+    "year": "年",
+    "yet": "還（沒）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this story?",
+     "options": [
+      "A new student who seemed unfriendly was actually shy and learning Chinese.",
+      "A rude new student refused to make friends.",
+      "The class leader helped a student with his music.",
+      "A student from Canada taught the class English."
+     ],
+     "answer": 0,
+     "explain": "大家以為 Hugo 不友善，其實他在努力學中文、不好意思開口。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did the narrator find Hugo during lunch?",
+     "options": [
+      "In the library",
+      "On the playground",
+      "In the teachers' office",
+      "In the music room"
+     ],
+     "answer": 0,
+     "explain": "第二段：在圖書館的自習桌角落。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What were Hugo's headphones actually playing?",
+     "options": [
+      "Chinese lessons",
+      "Loud music",
+      "Nothing at all",
+      "English stories"
+     ],
+     "answer": 0,
+     "explain": "第三段：They were playing Chinese lessons."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Hugo practice the sentence \"Can I eat lunch with you?\" so many times?",
+     "options": [
+      "He wanted to join his classmates at lunch but was afraid of saying it wrong.",
+      "It was homework from his Chinese teacher.",
+      "He wanted to eat lunch alone.",
+      "He was practicing for a speech contest."
+     ],
+     "answer": 0,
+     "explain": "他每天午餐跑去練這句話，隔天就鼓起勇氣對大家說，表示他其實很想加入。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the narrator say it was \"the best sentence I had heard all year,\" even though his accent was terrible?",
+     "options": [
+      "Because it showed how hard Hugo had tried to be part of the class",
+      "Because Hugo's Chinese was perfect",
+      "Because the narrator wanted to make fun of him",
+      "Because the sentence was very long"
+     ],
+     "answer": 0,
+     "explain": "口音不重要，重要的是他鼓起勇氣、努力想融入大家。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Hugo hesitated, took a deep breath, and said…\" Here, \"hesitated\" probably means ___.",
+     "options": [
+      "stopped for a moment because he was unsure",
+      "laughed loudly",
+      "ran away quickly",
+      "fell asleep"
+     ],
+     "answer": 0,
+     "explain": "他深吸一口氣才開口，表示他有點緊張、遲疑了一下。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Hugo was too ___ to tell anyone that he couldn't understand fast Chinese.",
+     "options": [
+      "embarrassed",
+      "thrilled",
+      "elderly",
+      "patient"
+     ],
+     "answer": 0,
+     "explain": "不好意思承認 = too embarrassed to admit it。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Team Owl",
+   "zhTitle": "貓頭鷹隊",
+   "topic": "科學",
+   "words": [
+    {
+     "en": "announce",
+     "pos": "v.",
+     "ipa": "/əˈnaʊns/",
+     "zh": "宣布",
+     "exEn": "The principal announced the winners at the meeting.",
+     "exZh": "校長在集會上宣布了得獎者。"
+    },
+    {
+     "en": "filter",
+     "pos": "n.",
+     "ipa": "/ˈfɪltɚ/",
+     "zh": "過濾器",
+     "exEn": "This water filter makes tap water safe to drink.",
+     "exZh": "這個濾水器讓自來水可以安全飲用。"
+    },
+    {
+     "en": "endless",
+     "pos": "adj.",
+     "ipa": "/ˈendləs/",
+     "zh": "無止境的；沒完沒了的",
+     "exEn": "The little boy had endless energy.",
+     "exZh": "那個小男孩有用不完的精力。"
+    },
+    {
+     "en": "relieved",
+     "pos": "adj.",
+     "ipa": "/rɪˈliːvd/",
+     "zh": "鬆了一口氣的",
+     "exEn": "I was relieved to find my lost wallet.",
+     "exZh": "找到弄丟的錢包，我鬆了一口氣。"
+    },
+    {
+     "en": "division",
+     "pos": "n.",
+     "ipa": "/dɪˈvɪʒən/",
+     "zh": "（比賽的）組別；部門",
+     "exEn": "Our team won first place in the junior division.",
+     "exZh": "我們隊在少年組拿下第一名。"
+    },
+    {
+     "en": "diagram",
+     "pos": "n.",
+     "ipa": "/ˈdaɪəɡræm/",
+     "zh": "圖表；設計圖",
+     "exEn": "The diagram shows how the machine works.",
+     "exZh": "這張圖說明了機器怎麼運作。"
+    },
+    {
+     "en": "sneak",
+     "pos": "v.",
+     "ipa": "/sniːk/",
+     "zh": "偷偷溜進（出）",
+     "exEn": "The cat sneaked into the kitchen to find food.",
+     "exZh": "貓偷偷溜進廚房找吃的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When the judges announced the winner of the city science fair, I was standing next to the person who had beaten me.",
+     "zh": "評審宣布全市科展冠軍的時候，我就站在打敗我的那個人旁邊。",
+     "breakdown": [
+      [
+       "When the judges announced…",
+       "當評審宣布…的時候"
+      ],
+      [
+       "the person who had beaten me",
+       "打敗我的那個人（who 關係子句＋過去完成式）"
+      ]
+     ]
+    },
+    {
+     "en": "Whoever had built it had clearly studied my mistakes and fixed every one of them.",
+     "zh": "不管做的人是誰，顯然研究過我犯的錯，還把每一個都修正了。",
+     "breakdown": [
+      [
+       "Whoever had built it",
+       "做出它的那個人，不管是誰（whoever 當主詞）"
+      ],
+      [
+       "had clearly studied",
+       "顯然已經研究過"
+      ]
+     ]
+    },
+    {
+     "en": "Every night, after I had gone to bed, he sneaked into the garage with a notebook, copying my diagrams and testing his own ideas with Mom's help.",
+     "zh": "每天晚上，等我上床睡覺後，他就偷偷溜進車庫，帶著筆記本抄我的設計圖，再在媽媽的幫忙下測試他自己的點子。",
+     "breakdown": [
+      [
+       "after I had gone to bed",
+       "在我上床睡覺之後（過去完成式）"
+      ],
+      [
+       "copying… and testing…",
+       "抄…並測試…（分詞構句）"
+      ],
+      [
+       "with Mom's help",
+       "在媽媽的幫忙下"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "When the judges announced the winner of the city science fair, I was standing next to the person who had beaten me. He was thirteen, wearing my old T-shirt, and grinning so widely that his glasses had slid down his nose. To understand how that happened, you have to go back three months.",
+     "zh": "評審宣布全市科展冠軍的時候，我就站在打敗我的那個人旁邊。他十三歲，穿著我的舊 T 恤，笑得好開心，眼鏡都滑到鼻頭上了。想知道事情怎麼會變成這樣，得先回到三個月前。"
+    },
+    {
+     "en": "That summer, I spent every afternoon in our garage, building a water filter out of sand, stones, and old plastic bottles. My little brother, Ollie, kept wandering in to watch. He asked endless questions, like \"Why sand? What happens if you add more stones?\" Finally, I hung a sign on the door: NO LITTLE BROTHERS. After that, he stopped coming. I was relieved, and to be honest, I forgot about him.",
+     "zh": "那年暑假，我每天下午都待在家裡的車庫，用沙子、石頭和舊寶特瓶做一個濾水器。我弟弟 Ollie 一直晃進來看。他問個沒完沒了，像是「為什麼要用沙子？多加一點石頭會怎樣？」最後，我在門上掛了一個牌子：「小弟弟禁止進入」。從那之後，他就不再來了。我鬆了一口氣，而且老實說，我就把他忘了。"
+    },
+    {
+     "en": "At the science fair, my project drew a big crowd, but people kept mentioning an entry from the junior high division, a team called Team Owl. Curious, I went to look. Their filter used the same basic design as mine, except that it was smaller, cheaper, and cleaned the water faster. Whoever had built it had clearly studied my mistakes and fixed every one of them. Behind the table, half hidden by a poster, stood Ollie.",
+     "zh": "在科展會場，我的作品吸引了一大群人，可是大家一直提到國中組的一件作品，隊名叫「貓頭鷹隊」。我很好奇，就過去看。他們的濾水器用的基本設計跟我的一樣，只是更小、更便宜，濾水速度也更快。不管做的人是誰，顯然研究過我犯的錯，還把每一個都修正了。桌子後面，被海報擋住一半的人，正是 Ollie。"
+    },
+    {
+     "en": "It turned out that he had never stopped watching. Every night, after I had gone to bed, he sneaked into the garage with a notebook, copying my diagrams and testing his own ideas with Mom's help. \"Team Owl,\" he explained, \"because I only worked at night.\" He won first place. I won second. On the way home, I took down the sign on the garage door. Next year, I told him, we are entering as one team.",
+     "zh": "原來他從來沒有停止觀察。每天晚上，等我上床睡覺後，他就偷偷溜進車庫，帶著筆記本抄我的設計圖，再在媽媽的幫忙下測試他自己的點子。「叫貓頭鷹隊，」他解釋，「是因為我都只在晚上做。」他拿了第一名，我拿第二名。回家的路上，我把車庫門上的牌子拿了下來。我跟他說，明年我們要組成同一隊參賽。"
+    }
+   ],
+   "gloss": {
+    "add": "加入",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "announced": "宣布（過去式）",
+    "asked": "問；請求",
+    "back": "後面",
+    "basic": "基本的",
+    "beaten": "打敗",
+    "because": "因為",
+    "bed": "床",
+    "behind": "在…後面",
+    "big": "大的",
+    "bottles": "瓶子",
+    "brother": "弟弟；兄弟",
+    "brothers": "弟弟們；兄弟們",
+    "building": "製作；建造",
+    "built": "建造（過去式）",
+    "called": "叫做；名為",
+    "cheaper": "比較便宜的",
+    "city": "城市",
+    "cleaned": "淨化；弄乾淨",
+    "clearly": "顯然",
+    "coming": "來；快到了",
+    "copying": "抄寫",
+    "crowd": "人群",
+    "curious": "好奇的",
+    "design": "設計",
+    "diagrams": "設計圖；圖表",
+    "division": "組別",
+    "door": "門",
+    "down": "下來",
+    "drew": "吸引（draw a crowd）",
+    "endless": "沒完沒了的",
+    "entering": "參加（比賽）",
+    "entry": "參賽作品",
+    "every": "每一個",
+    "except": "除了",
+    "explained": "解釋",
+    "fair": "展覽會（science fair 科展）",
+    "faster": "更快",
+    "filter": "過濾器",
+    "finally": "最後",
+    "first": "第一",
+    "fixed": "修好（過去式）",
+    "forgot": "忘記了（forget 的過去式）",
+    "garage": "車庫",
+    "glasses": "眼鏡",
+    "go": "回到；去",
+    "gone": "去（had gone to bed 上床睡覺了）",
+    "grinning": "咧嘴笑",
+    "half": "一半",
+    "happened": "發生",
+    "happens": "發生",
+    "have": "有",
+    "help": "幫忙",
+    "hidden": "被擋住的；藏起來的",
+    "high": "高的（high school 高中）",
+    "home": "家",
+    "honest": "誠實的（to be honest 老實說）",
+    "hung": "掛",
+    "ideas": "點子；想法",
+    "if": "如果（what if 萬一）",
+    "judges": "評審",
+    "junior": "國中的（junior high 國中）",
+    "kept": "一直（keep + V-ing）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "look": "看起來",
+    "mentioning": "提到",
+    "mine": "我的（東西）",
+    "mistakes": "錯誤",
+    "mom's": "媽媽的",
+    "months": "月（複數）",
+    "more": "更多",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nose": "鼻子",
+    "notebook": "筆記本",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "owl": "貓頭鷹",
+    "own": "自己的",
+    "people": "人們",
+    "person": "人",
+    "place": "名次",
+    "plastic": "塑膠的",
+    "poster": "海報",
+    "project": "專題",
+    "questions": "問題（複數）",
+    "relieved": "鬆了一口氣的",
+    "same": "一樣的",
+    "sand": "沙子",
+    "science": "自然科學",
+    "second": "第二名",
+    "shirt": "襯衫；上衣",
+    "sign": "牌子；告示",
+    "slid": "滑落",
+    "smaller": "更小",
+    "sneaked": "偷偷溜進",
+    "spent": "花（時間）",
+    "standing": "站著",
+    "stones": "石頭",
+    "stood": "站（stand 的過去式）",
+    "stopped": "停止了",
+    "studied": "學習（過去式）",
+    "summer": "夏天；暑假",
+    "table": "桌子",
+    "team": "隊伍",
+    "testing": "測試",
+    "thirteen": "十三",
+    "three": "三",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "turned": "結果（it turned out 原來）",
+    "understand": "懂",
+    "used": "使用",
+    "wandering": "晃來晃去；閒逛",
+    "watch": "看",
+    "watching": "看",
+    "water": "水",
+    "way": "路（on the way home 回家路上）",
+    "wearing": "穿著",
+    "went": "去（go 的過去式）",
+    "widely": "大大地",
+    "winner": "贏家；冠軍",
+    "won": "贏了（win 的過去式）",
+    "worked": "工作",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main surprise of this story?",
+     "options": [
+      "The narrator's little brother was the person who beat him.",
+      "The narrator's project was copied by a stranger.",
+      "The judges made a mistake.",
+      "The narrator's mom built the winning filter."
+     ],
+     "answer": 0,
+     "explain": "「貓頭鷹隊」其實就是弟弟 Ollie，他打敗了哥哥。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Ollie stop coming into the garage?",
+     "options": [
+      "The narrator hung a sign that said NO LITTLE BROTHERS.",
+      "He lost interest in science.",
+      "Mom told him to study instead.",
+      "He was busy with his own friends."
+     ],
+     "answer": 0,
+     "explain": "第二段：哥哥在門上掛了「小弟弟禁止進入」的牌子。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How was Team Owl's filter better than the narrator's?",
+     "options": [
+      "It was smaller, cheaper, and cleaned water faster.",
+      "It was bigger and more colorful.",
+      "It used new plastic bottles.",
+      "It could also make juice."
+     ],
+     "answer": 0,
+     "explain": "第三段：smaller, cheaper, and cleaned the water faster。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was the team called \"Team Owl\"?",
+     "options": [
+      "Ollie worked only at night, like an owl.",
+      "Ollie's favorite animal is the owl.",
+      "The filter looked like an owl.",
+      "Their school's name is Owl Junior High."
+     ],
+     "answer": 0,
+     "explain": "Ollie 說：because I only worked at night——貓頭鷹是夜行動物。"
+    },
+    {
+     "type": "infer",
+     "prompt": "At the end, how does the narrator feel about his brother?",
+     "options": [
+      "He respects him and wants to work with him.",
+      "He is angry that Ollie copied him.",
+      "He wants to stop doing science.",
+      "He does not care about Ollie."
+     ],
+     "answer": 0,
+     "explain": "他拿下牌子，還說明年要一起組隊，表示他欣賞並接納弟弟。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"He asked endless questions, like 'Why sand? What happens if you add more stones?'\" Here, \"endless\" probably means ___.",
+     "options": [
+      "seeming to never stop",
+      "very short",
+      "very easy",
+      "silly and rude"
+     ],
+     "answer": 0,
+     "explain": "問題一個接一個，好像永遠問不完 = endless。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The narrator was ___ when Ollie stopped coming, because he could finally work in peace.",
+     "options": [
+      "relieved",
+      "embarrassed",
+      "annoyed",
+      "terrified"
+     ],
+     "answer": 0,
+     "explain": "弟弟不來了，他可以安靜做事，所以「鬆了一口氣」（relieved）。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Subscriber Number Eleven",
+   "zhTitle": "第十一號訂閱者",
+   "topic": "網路",
+   "words": [
+    {
+     "en": "subscriber",
+     "pos": "n.",
+     "ipa": "/səbˈskraɪbɚ/",
+     "zh": "訂閱者",
+     "exEn": "The channel got a thousand new subscribers this month.",
+     "exZh": "這個頻道這個月多了一千個新訂閱者。"
+    },
+    {
+     "en": "upload",
+     "pos": "v.",
+     "ipa": "/ʌpˈloʊd/",
+     "zh": "上傳",
+     "exEn": "I uploaded the photos from our class trip.",
+     "exZh": "我把校外教學的照片上傳了。"
+    },
+    {
+     "en": "comment",
+     "pos": "v.",
+     "ipa": "/ˈkɑːment/",
+     "zh": "留言；評論",
+     "exEn": "Many people commented on her drawing.",
+     "exZh": "很多人在她的畫下面留言。"
+    },
+    {
+     "en": "profile",
+     "pos": "n.",
+     "ipa": "/ˈproʊfaɪl/",
+     "zh": "個人檔案（profile picture 大頭貼）",
+     "exEn": "He changed his profile picture to a cat.",
+     "exZh": "他把大頭貼換成一隻貓。"
+    },
+    {
+     "en": "edit",
+     "pos": "v.",
+     "ipa": "/ˈedɪt/",
+     "zh": "剪輯；編輯",
+     "exEn": "It took me three hours to edit the video.",
+     "exZh": "我花了三個小時剪那支影片。"
+    },
+    {
+     "en": "tiptoe",
+     "pos": "v.",
+     "ipa": "/ˈtɪptoʊ/",
+     "zh": "踮著腳走；躡手躡腳地走",
+     "exEn": "She tiptoed past her sleeping baby brother.",
+     "exZh": "她踮著腳走過睡著的小弟弟旁邊。"
+    },
+    {
+     "en": "username",
+     "pos": "n.",
+     "ipa": "/ˈjuːzɚneɪm/",
+     "zh": "使用者名稱；帳號",
+     "exEn": "Choose a username that is easy to remember.",
+     "exZh": "選一個好記的使用者名稱。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Ten of them were classmates whom she had begged to click the button.",
+     "zh": "其中十個是她拜託按下訂閱鍵的同學。",
+     "breakdown": [
+      [
+       "classmates whom she had begged…",
+       "她拜託過的同學（whom 關係子句，修飾受詞）"
+      ],
+      [
+       "had begged",
+       "曾經拜託（過去完成式）"
+      ]
+     ]
+    },
+    {
+     "en": "Her dad, a quiet engineer who rarely said more than \"Good\" about anything, was sitting on the sofa, typing slowly with one finger.",
+     "zh": "她爸爸是個話很少的工程師，對任何事情很少說「不錯」以外的話。他正坐在沙發上，用一根手指慢慢地打字。",
+     "breakdown": [
+      [
+       "a quiet engineer who rarely said…",
+       "很少說…的安靜工程師（同位語＋who 關係子句）"
+      ],
+      [
+       "typing slowly with one finger",
+       "用一根手指慢慢打字（分詞構句）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Paige started a video channel in July, teaching viewers how to fold paper animals. After three months, it had exactly eleven subscribers. Ten of them were classmates whom she had begged to click the button. The eleventh, a user called MountainMan_7, was a complete mystery.",
+     "zh": "Paige 七月開了一個影音頻道，教觀眾怎麼摺紙動物。三個月後，頻道剛好有十一個訂閱者。其中十個是她拜託按下訂閱鍵的同學。第十一個，一個叫 MountainMan_7 的使用者，完全是個謎。"
+    },
+    {
+     "en": "Paige (9:12 p.m.): He did it again! I uploaded the crane video eight minutes ago, and MountainMan_7 has already commented. Bea (9:13 p.m.): What did he say this time? Paige (9:14 p.m.): \"Your folds are neater than last week. The music is a bit loud, though.\" He notices everything! And his profile picture is just a mountain. Bea (9:15 p.m.): Maybe he's a famous paper artist secretly watching you.",
+     "zh": "Paige（晚上 9:12）：他又來了！我八分鐘前才上傳紙鶴影片，MountainMan_7 就已經留言了。Bea（晚上 9:13）：他這次說什麼？Paige（晚上 9:14）：「妳的摺線比上週更整齊了。不過音樂有點大聲。」他什麼都注意到了！而且他的大頭貼只是一座山。Bea（晚上 9:15）：說不定他是偷偷在看妳的知名摺紙藝術家。"
+    },
+    {
+     "en": "Paige (8:47 p.m., one week later): Okay, this is getting strange. My frog video went up at 8:40, and he wrote, \"Great job. Don't forget to eat the fruit on your desk.\" Bea (8:48 p.m.): What fruit? Paige (8:48 p.m.): There IS a plate of cut fruit on my desk. Someone left it while I was editing. Bea (8:49 p.m.): That's not a mystery anymore. That's a clue. Paige (8:52 p.m.): Wait. I just heard my dad laugh in the living room. He NEVER laughs at his phone.",
+     "zh": "Paige（晚上 8:47，一週後）：好，這越來越奇怪了。我的青蛙影片 8:40 上傳，他留言說：「做得好。別忘了吃妳桌上的水果。」Bea（晚上 8:48）：什麼水果？Paige（晚上 8:48）：我桌上真的有一盤切好的水果。我在剪片的時候有人放的。Bea（晚上 8:49）：這已經不是謎題了，這是線索。Paige（晚上 8:52）：等等。我剛剛聽到我爸在客廳笑。他從來不會看手機笑。"
+    },
+    {
+     "en": "Paige tiptoed down the hall. Her dad, a quiet engineer who rarely said more than \"Good\" about anything, was sitting on the sofa, typing slowly with one finger. On his screen was her frog video. Above him hung an old photo of the mountain-climbing club he had joined in college. \"Dad,\" she said, \"is your username MountainMan_7?\" He froze, looking a little embarrassed. \"Seven is the month you were born,\" he said. \"Your folds really are neater, you know.\" Paige sat down beside him, smiling. \"Next video,\" she said, \"you're folding with me.\"",
+     "zh": "Paige 躡手躡腳地走過走廊。她爸爸是個話很少的工程師，對任何事情很少說「不錯」以外的話。他正坐在沙發上，用一根手指慢慢地打字。他的螢幕上正是她的青蛙影片。他頭上掛著一張舊照片，是他大學時參加的登山社。「爸，」她說，「你的帳號是不是 MountainMan_7？」他愣住了，看起來有點不好意思。「七是妳出生的月份，」他說，「妳的摺線真的更整齊了，妳知道吧。」Paige 笑著在他身邊坐下。「下一支影片，」她說，「你要跟我一起摺。」"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "after": "在…之後",
+    "again": "再一次",
+    "ago": "…以前",
+    "already": "已經",
+    "animals": "動物（複數）",
+    "anymore": "不再",
+    "anything": "任何事物",
+    "artist": "藝術家",
+    "begged": "拜託；懇求",
+    "beside": "在…旁邊",
+    "bit": "一點（a bit 有點）",
+    "born": "出生",
+    "button": "按鈕",
+    "called": "叫做；名為",
+    "channel": "頻道",
+    "classmates": "同學",
+    "click": "點擊",
+    "climbing": "攀登（mountain-climbing 登山）",
+    "club": "社團",
+    "clue": "線索",
+    "college": "大學",
+    "commented": "留言",
+    "complete": "完全的",
+    "crane": "紙鶴；鶴",
+    "cut": "切好的",
+    "dad": "爸爸",
+    "desk": "書桌",
+    "down": "向下",
+    "eat": "吃",
+    "editing": "剪輯（影片）",
+    "eight": "八",
+    "eleven": "十一",
+    "eleventh": "第十一個",
+    "embarrassed": "尷尬的",
+    "engineer": "工程師",
+    "everything": "每件事",
+    "exactly": "完全地；正好",
+    "famous": "有名的",
+    "finger": "手指",
+    "fold": "摺",
+    "folding": "摺紙",
+    "folds": "摺線；摺痕",
+    "forget": "忘記",
+    "frog": "青蛙",
+    "froze": "愣住",
+    "fruit": "水果",
+    "getting": "變得",
+    "good": "好的",
+    "great": "很棒的",
+    "hall": "走廊",
+    "has": "有",
+    "heard": "聽說（hear 的過去式）",
+    "hung": "掛著",
+    "job": "工作（great job 做得好）",
+    "joined": "加入",
+    "know": "認識；知道",
+    "last": "最後的",
+    "later": "之後",
+    "laugh": "笑",
+    "laughs": "笑",
+    "left": "留下；放（leave 的過去式）",
+    "little": "一點；小的",
+    "living": "生活的（living room 客廳）",
+    "looking": "看",
+    "loud": "大聲的",
+    "m": "（p.m. 下午）",
+    "maybe": "也許",
+    "minutes": "分鐘",
+    "month": "月",
+    "months": "月（複數）",
+    "more": "更多",
+    "mountain": "山",
+    "music": "音樂",
+    "mystery": "謎",
+    "neater": "更整齊的",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "notices": "注意到",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "p": "（p.m. 下午）",
+    "paper": "紙；考卷",
+    "phone": "手機",
+    "photo": "照片",
+    "picture": "照片；圖片",
+    "plate": "盤子",
+    "profile": "個人檔案（profile picture 大頭貼）",
+    "quiet": "安靜的",
+    "rarely": "很少",
+    "really": "真的",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "say": "說",
+    "screen": "螢幕",
+    "secretly": "偷偷地",
+    "seven": "七",
+    "sitting": "坐",
+    "slowly": "慢慢地",
+    "smiling": "微笑",
+    "sofa": "沙發",
+    "someone": "某人",
+    "started": "開始",
+    "strange": "奇怪的",
+    "subscribers": "訂閱者",
+    "teaching": "教",
+    "ten": "十",
+    "though": "雖然（even though 即使）",
+    "three": "三",
+    "time": "時間；次",
+    "tiptoed": "躡手躡腳地走",
+    "typing": "打字",
+    "uploaded": "上傳",
+    "user": "使用者",
+    "username": "使用者名稱；帳號",
+    "video": "影片",
+    "viewers": "觀眾",
+    "wait": "等",
+    "watching": "看",
+    "week": "星期",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is this story mainly about?",
+     "options": [
+      "A girl discovers that her quiet dad is her biggest online fan.",
+      "A famous artist secretly teaches a girl origami.",
+      "A girl's best friend pretends to be a stranger online.",
+      "A girl's video channel suddenly becomes famous."
+     ],
+     "answer": 0,
+     "explain": "神祕訂閱者 MountainMan_7 原來是不太會說好話的爸爸。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did MountainMan_7 say about the crane video?",
+     "options": [
+      "Her folds were neater, but the music was a bit loud.",
+      "The video was too long.",
+      "He wanted to buy her paper crane.",
+      "She should make a frog video next."
+     ],
+     "answer": 0,
+     "explain": "第二段：Your folds are neater than last week. The music is a bit loud, though."
+    },
+    {
+     "type": "reading",
+     "prompt": "How many of Paige's subscribers were her classmates?",
+     "options": [
+      "Ten",
+      "Eleven",
+      "Seven",
+      "Three"
+     ],
+     "answer": 0,
+     "explain": "第一段：十一個訂閱者中有十個是同學。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the comment about fruit become an important clue?",
+     "options": [
+      "Only someone in Paige's home could know about the fruit on her desk.",
+      "Fruit appeared in the frog video.",
+      "Bea had left the fruit there.",
+      "MountainMan_7 sold fruit online."
+     ],
+     "answer": 0,
+     "explain": "水果是有人趁她剪片時放的，只有家裡的人才知道，所以 Bea 說這是線索。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Paige's dad choose the name \"MountainMan_7\"?",
+     "options": [
+      "He had been in a mountain-climbing club, and Paige was born in July.",
+      "He lives on a mountain with seven friends.",
+      "Seven is his favorite number from a game.",
+      "Paige told him to use that name."
+     ],
+     "answer": 0,
+     "explain": "牆上有他大學登山社的照片，而七是 Paige 出生的月份。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"upload\" mean?",
+     "options": [
+      "上傳",
+      "下載",
+      "訂閱",
+      "剪輯"
+     ],
+     "answer": 0,
+     "explain": "uploaded the crane video = 上傳了紙鶴影片。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "profile",
+      "profit",
+      "proud",
+      "prolific"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 profile（個人檔案）。",
+     "speak": "profile"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Green Diary",
+   "zhTitle": "綠色日記本",
+   "topic": "家庭",
+   "words": [
+    {
+     "en": "closet",
+     "pos": "n.",
+     "ipa": "/ˈklɑːzɪt/",
+     "zh": "衣櫃；壁櫥",
+     "exEn": "My winter coats are in the closet.",
+     "exZh": "我的冬季外套在衣櫃裡。"
+    },
+    {
+     "en": "loose",
+     "pos": "adj.",
+     "ipa": "/luːs/",
+     "zh": "鬆動的；鬆的",
+     "exEn": "One of my teeth is loose.",
+     "exZh": "我有一顆牙齒鬆了。"
+    },
+    {
+     "en": "entry",
+     "pos": "n.",
+     "ipa": "/ˈentri/",
+     "zh": "（日記的）一篇；條目",
+     "exEn": "Her first diary entry was only two lines long.",
+     "exZh": "她的第一篇日記只有兩行。"
+    },
+    {
+     "en": "comfort",
+     "pos": "v.",
+     "ipa": "/ˈkʌmfɚt/",
+     "zh": "安慰",
+     "exEn": "She comforted her friend after the game.",
+     "exZh": "比賽後她安慰了她的朋友。"
+    },
+    {
+     "en": "terrified",
+     "pos": "adj.",
+     "ipa": "/ˈterəfaɪd/",
+     "zh": "非常害怕的",
+     "exEn": "My little sister is terrified of big dogs.",
+     "exZh": "我妹妹非常怕大狗。"
+    },
+    {
+     "en": "handwriting",
+     "pos": "n.",
+     "ipa": "/ˈhændˌraɪtɪŋ/",
+     "zh": "筆跡；字跡",
+     "exEn": "Your handwriting is very easy to read.",
+     "exZh": "你的字跡很好認。"
+    },
+    {
+     "en": "identical",
+     "pos": "adj.",
+     "ipa": "/aɪˈdentɪkəl/",
+     "zh": "完全相同的",
+     "exEn": "The twins wore identical jackets.",
+     "exZh": "那對雙胞胎穿著一模一樣的外套。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "On the last night before the move, while emptying the top shelf of her closet, she found a small green diary hidden behind a loose board.",
+     "zh": "搬家前的最後一晚，她在清空衣櫃最上層時，發現一塊鬆動的木板後面藏著一本綠色的小日記本。",
+     "breakdown": [
+      [
+       "while emptying…",
+       "在清空…的時候（while＋V-ing）"
+      ],
+      [
+       "a diary hidden behind…",
+       "藏在…後面的日記本（過去分詞修飾名詞）"
+      ]
+     ]
+    },
+    {
+     "en": "Tess read the entries twice, feeling strangely comforted.",
+     "zh": "Tess 把這幾篇日記讀了兩遍，心裡莫名地覺得被安慰。",
+     "breakdown": [
+      [
+       "feeling strangely comforted",
+       "莫名地覺得被安慰（分詞構句）"
+      ]
+     ]
+    },
+    {
+     "en": "I wrote that last page the week you were born, hoping you'd find it someday, when you really needed it.",
+     "zh": "最後那一頁，是我在妳出生那個星期寫的，希望妳有一天會找到它——在妳真的需要它的時候。",
+     "breakdown": [
+      [
+       "the week you were born",
+       "妳出生的那個星期"
+      ],
+      [
+       "hoping you'd find it",
+       "希望妳會找到它（分詞構句）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Tess had lived in the old house on the hill her whole life, so packing her room felt like taking apart her own history. On the last night before the move, while emptying the top shelf of her closet, she found a small green diary hidden behind a loose board. The first page said: Property of M. Do not read! Of course, she read it.",
+     "zh": "Tess 一輩子都住在山坡上那間老房子裡，所以整理自己的房間，感覺就像在拆解自己的過去。搬家前的最後一晚，她在清空衣櫃最上層時，發現一塊鬆動的木板後面藏著一本綠色的小日記本。第一頁寫著：「M 的東西。不准偷看！」當然，她還是看了。"
+    },
+    {
+     "en": "Sept. 3: We moved here today. Everything smells like paint, and I don't know anyone. Dad says I'll love it. I don't believe him. Sept. 20: A girl in my class lent me her eraser. I was so nervous that I forgot to say thank you. Oct. 14: I hid this diary behind the board in my closet. Whoever you are, please put it back! Dec. 25: I had dinner at my new best friend's house tonight. I can't even remember why I was so afraid in September.",
+     "zh": "9 月 3 日：我們今天搬來這裡。到處都是油漆味，我誰也不認識。爸說我會喜歡這裡。我才不信。9 月 20 日：班上一個女生借我橡皮擦。我緊張到忘了說謝謝。10 月 14 日：我把這本日記藏在衣櫃的木板後面。不管你是誰，請把它放回去！12 月 25 日：我今晚在我的新好朋友家吃晚餐。我甚至想不起來九月時為什麼那麼害怕。"
+    },
+    {
+     "en": "Tess read the entries twice, feeling strangely comforted. Like M., she was terrified of starting at a new school where she knew no one. On the very last page, written in different, more grown-up handwriting, was one final entry: \"Dear future reader, if you are scared of moving too, keep this diary. It gets better. I promise.\"",
+     "zh": "Tess 把這幾篇日記讀了兩遍，心裡莫名地覺得被安慰。就像 M 一樣，她也非常害怕去一間誰都不認識的新學校。在最後一頁，用另一種比較成熟的字跡，寫著最後一篇：「親愛的未來讀者，如果你也害怕搬家，就留著這本日記吧。會變好的。我保證。」"
+    },
+    {
+     "en": "The next morning, Mom left a shopping list on the kitchen counter: tape, boxes, sandwiches for the road. Tess stared at it, then at the diary. The curly g's were identical. So were the tiny circles above the i's. Holding up the diary, Tess asked, \"Mom, what does the M stand for?\" Mom's eyes widened. \"Mei,\" she said softly. \"Grandpa bought this house when I was fifteen. I wrote that last page the week you were born, hoping you'd find it someday, when you really needed it.\"",
+     "zh": "隔天早上，媽媽在廚房流理台上留了一張購物清單：膠帶、紙箱、路上吃的三明治。Tess 盯著清單，再看看日記本。捲捲的 g 一模一樣，i 上面的小圓圈也一模一樣。Tess 舉起日記本問：「媽，M 代表什麼？」媽媽睜大了眼睛。「Mei（美），」她輕聲說，「爺爺在我十五歲那年買了這間房子。最後那一頁，是我在妳出生那個星期寫的，希望妳有一天會找到它——在妳真的需要它的時候。」"
+    }
+   ],
+   "gloss": {
+    "above": "在…上方",
+    "afraid": "害怕的",
+    "anyone": "任何人",
+    "apart": "分開（take apart 拆開）",
+    "asked": "問；請求",
+    "back": "後面",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "believe": "相信",
+    "best": "最好的",
+    "better": "更好的；比較",
+    "board": "木板",
+    "born": "出生",
+    "bought": "買",
+    "boxes": "箱子",
+    "circles": "圓圈",
+    "class": "班級",
+    "closet": "衣櫃",
+    "comforted": "被安慰的",
+    "counter": "流理台",
+    "course": "（of course 當然）",
+    "curly": "捲捲的",
+    "dad": "爸爸",
+    "dear": "親愛的",
+    "diary": "日記",
+    "different": "不一樣的",
+    "dinner": "晚餐",
+    "emptying": "清空",
+    "entries": "（日記的）篇；條目",
+    "entry": "（日記的）一篇",
+    "eraser": "橡皮擦",
+    "even": "甚至；連",
+    "everything": "每件事",
+    "eyes": "眼睛",
+    "feeling": "感覺",
+    "felt": "覺得（feel 的過去式）",
+    "fifteen": "十五",
+    "final": "最後的",
+    "find": "找到",
+    "first": "第一",
+    "forgot": "忘記了（forget 的過去式）",
+    "found": "找到（過去式）",
+    "friend": "朋友",
+    "future": "未來的",
+    "g's": "g 字母（複數）",
+    "gets": "變得（gets better 變得更好）",
+    "girl": "女孩",
+    "grandpa": "爺爺",
+    "green": "綠色的",
+    "grown": "成年的（grown-up 成熟的）",
+    "handwriting": "字跡",
+    "here": "這裡",
+    "hid": "藏",
+    "hidden": "藏著的",
+    "hill": "山坡；小山",
+    "history": "過去；歷史",
+    "holding": "拿著；舉著",
+    "hoping": "希望",
+    "house": "房子",
+    "i's": "i 字母（複數）",
+    "identical": "完全相同的",
+    "if": "如果（what if 萬一）",
+    "keep": "留著；保存",
+    "kitchen": "廚房",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "left": "留下（leave 的過去式）",
+    "lent": "借（給）",
+    "life": "一生（whole life 一輩子）",
+    "like": "喜歡；像",
+    "list": "清單",
+    "lived": "住",
+    "loose": "鬆動的",
+    "love": "愛；超喜歡",
+    "m": "（p.m. 下午）",
+    "mom": "媽媽",
+    "mom's": "媽媽的",
+    "more": "更多",
+    "morning": "早上",
+    "move": "搬家",
+    "moved": "搬家（過去式）",
+    "moving": "搬家",
+    "needed": "需要",
+    "nervous": "緊張的",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "own": "自己的",
+    "packing": "打包",
+    "page": "頁",
+    "paint": "油漆",
+    "please": "請；拜託",
+    "promise": "保證",
+    "property": "所有物",
+    "put": "放",
+    "read": "讀",
+    "reader": "讀者",
+    "really": "真的",
+    "remember": "記得",
+    "road": "路（for the road 路上吃的）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "sandwiches": "三明治（複數）",
+    "say": "說",
+    "says": "說",
+    "scared": "害怕的",
+    "school": "學校",
+    "september": "九月",
+    "shelf": "架子",
+    "shopping": "購物",
+    "small": "小的",
+    "smells": "聞；聞起來",
+    "softly": "輕聲地",
+    "someday": "總有一天",
+    "stand": "代表（stand for）",
+    "stared": "盯著看",
+    "starting": "開始",
+    "strangely": "莫名地",
+    "taking": "拆（take apart 拆開）",
+    "tape": "膠帶",
+    "terrified": "非常害怕的",
+    "thank": "謝謝",
+    "tiny": "很小的",
+    "today": "今天",
+    "tonight": "今晚",
+    "top": "上面；頂端",
+    "twice": "兩次",
+    "week": "星期",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "widened": "睜大",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "you'd": "你會（you would）"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the biggest surprise in this story?",
+     "options": [
+      "The diary was written by Tess's mom when she was a teenager.",
+      "The diary belonged to a famous writer.",
+      "Tess's family decided not to move.",
+      "Tess wrote the diary and forgot about it."
+     ],
+     "answer": 0,
+     "explain": "字跡一樣、M 代表 Mei，日記原來是媽媽十五歲時寫的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Tess find the diary?",
+     "options": [
+      "Behind a loose board in her closet",
+      "Under her bed",
+      "In a box in the kitchen",
+      "In her mom's desk"
+     ],
+     "answer": 0,
+     "explain": "第一段：hidden behind a loose board（衣櫃裡鬆動的木板後面）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened in the December 25 entry?",
+     "options": [
+      "The writer had dinner at a new best friend's house.",
+      "The writer moved to a new house.",
+      "A girl lent the writer an eraser.",
+      "The writer hid the diary."
+     ],
+     "answer": 0,
+     "explain": "Dec. 25：I had dinner at my new best friend's house tonight."
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Tess figure out who \"M\" was?",
+     "options": [
+      "The handwriting on Mom's shopping list matched the diary.",
+      "Grandpa told her the answer.",
+      "Mom's name was written on the last page.",
+      "She found an old photo inside the diary."
+     ],
+     "answer": 0,
+     "explain": "她比對購物清單：捲捲的 g 和 i 上的小圓圈都一模一樣。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Mom write the last page \"the week you were born\"?",
+     "options": [
+      "She hoped her daughter would read it someday when she felt afraid, too.",
+      "She wanted to sell the diary later.",
+      "She had forgotten about the diary until then.",
+      "Her teacher asked her to finish it."
+     ],
+     "answer": 0,
+     "explain": "她說希望 Tess 有一天在真的需要的時候找到它，也就是像她當年一樣害怕的時候。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"identical\" mean?",
+     "options": [
+      "完全相同的",
+      "很小的",
+      "捲捲的",
+      "不一樣的"
+     ],
+     "answer": 0,
+     "explain": "The curly g's were identical. = 捲捲的 g 一模一樣。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Like M., Tess was ___ of starting at a new school where she knew no one, so the diary comforted her.",
+     "options": [
+      "terrified",
+      "relieved",
+      "thrilled",
+      "identical"
+     ],
+     "answer": 0,
+     "explain": "第三段：she was terrified of starting at a new school。"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "The 10:40 Customer",
+   "zhTitle": "十點四十分的客人",
+   "topic": "推理",
+   "words": [
+    {
+     "en": "exact",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzækt/",
+     "zh": "精確的；剛好的",
+     "exEn": "Please tell me the exact time the bus leaves.",
+     "exZh": "請告訴我公車開走的確切時間。"
+    },
+    {
+     "en": "theory",
+     "pos": "n.",
+     "ipa": "/ˈθiːəri/",
+     "zh": "推論；理論",
+     "exEn": "Do you have a theory about who took the cake?",
+     "exZh": "你對是誰拿走蛋糕有什麼推論嗎？"
+    },
+    {
+     "en": "suspect",
+     "pos": "v.",
+     "ipa": "/səˈspekt/",
+     "zh": "懷疑；猜想",
+     "exEn": "I suspect that my brother ate my chocolate.",
+     "exZh": "我懷疑是我哥吃了我的巧克力。"
+    },
+    {
+     "en": "familiar",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪljɚ/",
+     "zh": "熟悉的；耳熟的",
+     "exEn": "That song sounds familiar to me.",
+     "exZh": "那首歌我聽起來很耳熟。"
+    },
+    {
+     "en": "host",
+     "pos": "n.",
+     "ipa": "/hoʊst/",
+     "zh": "主持人",
+     "exEn": "The host of the show asked funny questions.",
+     "exZh": "節目主持人問了一些好笑的問題。"
+    },
+    {
+     "en": "listener",
+     "pos": "n.",
+     "ipa": "/ˈlɪsənɚ/",
+     "zh": "聽眾",
+     "exEn": "The radio show has many young listeners.",
+     "exZh": "這個廣播節目有很多年輕聽眾。"
+    },
+    {
+     "en": "wrap",
+     "pos": "v.",
+     "ipa": "/ræp/",
+     "zh": "包；包裝",
+     "exEn": "We wrapped the gift in red paper.",
+     "exZh": "我們用紅色的紙包禮物。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He always bought the same things, a hot sweet potato and a warm soy milk, paid with exact change, and left at 10:50, checking his watch twice on the way out.",
+     "zh": "他每次都買一樣的東西：一顆熱烤地瓜和一瓶溫豆漿，付剛好的零錢，然後十點五十分離開，出門時還會看兩次手錶。",
+     "breakdown": [
+      [
+       "paid with exact change",
+       "付剛好的零錢"
+      ],
+      [
+       "checking his watch twice",
+       "看兩次手錶（分詞構句）"
+      ],
+      [
+       "on the way out",
+       "出去的路上"
+      ]
+     ]
+    },
+    {
+     "en": "All they knew for certain was that the man had a voice like warm honey: deep, slow, and strangely familiar.",
+     "zh": "他們唯一能確定的是，那個男人的聲音像溫熱的蜂蜜：低沉、緩慢，而且莫名地耳熟。",
+     "breakdown": [
+      [
+       "All they knew for certain",
+       "他們唯一確定知道的"
+      ],
+      [
+       "was that…",
+       "就是…"
+      ],
+      [
+       "strangely familiar",
+       "莫名地耳熟"
+      ]
+     ]
+    },
+    {
+     "en": "The sunglasses, the exact timing, the voice he could never quite place: suddenly everything made sense.",
+     "zh": "太陽眼鏡、精準的時間、那個他一直想不起在哪聽過的聲音——突然間，一切都說得通了。",
+     "breakdown": [
+      [
+       "the voice he could never quite place",
+       "他一直想不起來在哪聽過的聲音（place 在此是「認出、想起來」）"
+      ],
+      [
+       "made sense",
+       "說得通"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Friday nights, Eli helped at his aunt's convenience store until eleven. Most customers were easy to forget, but one man was impossible to ignore. At exactly 10:40 every week, he walked in wearing a gray hoodie and sunglasses, even at night. He always bought the same things, a hot sweet potato and a warm soy milk, paid with exact change, and left at 10:50, checking his watch twice on the way out.",
+     "zh": "每個星期五晚上，Eli 都在阿姨的便利商店幫忙到十一點。大部分的客人都讓人記不住，但有一個男人讓人無法忽視。每週十點四十分整，他就會穿著灰色帽 T、戴著太陽眼鏡走進來，連晚上也戴。他每次都買一樣的東西：一顆熱烤地瓜和一瓶溫豆漿，付剛好的零錢，然後十點五十分離開，出門時還會看兩次手錶。"
+    },
+    {
+     "en": "Eli and his best friend, Simon, had developed several theories. \"He's a spy,\" Simon whispered. \"Spies always follow routines.\" Eli suspected he was a famous actor hiding from fans. All they knew for certain was that the man had a voice like warm honey: deep, slow, and strangely familiar. Whenever Eli handed him his bag, he said, \"See you next Friday,\" and the man smiled as if those words meant something.",
+     "zh": "Eli 和他的好朋友 Simon 想出了好幾種推理。「他是間諜，」Simon 小聲說，「間諜都會照固定的流程做事。」Eli 則懷疑他是躲避粉絲的知名演員。他們唯一能確定的是，那個男人的聲音像溫熱的蜂蜜：低沉、緩慢，而且莫名地耳熟。每次 Eli 把袋子遞給他，都會說：「下週五見。」而那個男人總是笑一笑，好像那句話有特別的意義。"
+    },
+    {
+     "en": "One night, doing homework with the radio on, Eli was half listening to The Midnight Desk, his favorite late-night show. The host, known only as Mr. Moon, was answering a listener's question about small things that make people happy. \"For me,\" Mr. Moon said, \"it's a sweet potato from the little store across from the station. The young man at the counter always says, 'See you next Friday,' as if he's sure I'll come back. On hard weeks, that sentence keeps me going.\"",
+     "zh": "某天晚上，Eli 開著收音機寫作業，半聽著他最喜歡的深夜節目《午夜書桌》。主持人只以「月亮先生」這個名字為人所知，他正在回答一位聽眾的問題：有什麼小事會讓人開心？「對我來說，」月亮先生說，「是車站對面那家小店的烤地瓜。櫃台那個年輕人總是說『下週五見』，好像他很確定我會再來。日子難熬的那幾週，就是那句話讓我撐下去。」"
+    },
+    {
+     "en": "Eli's pencil rolled off the desk. The sunglasses, the exact timing, the voice he could never quite place: suddenly everything made sense. The show started at eleven, and the radio station was just across the street. The next Friday, at 10:40, the man in the gray hoodie walked in. This time, Eli had already wrapped a sweet potato for him. \"Have a good show, Mr. Moon,\" he said quietly. Behind his sunglasses, the man laughed.",
+     "zh": "Eli 的鉛筆從桌上滾了下去。太陽眼鏡、精準的時間、那個他一直想不起在哪聽過的聲音——突然間，一切都說得通了。節目十一點開始，而廣播電台就在對街。下個星期五，十點四十分，穿灰色帽 T 的男人走了進來。這一次，Eli 已經先幫他把地瓜包好了。「月亮先生，節目順利。」他小聲說。太陽眼鏡後面，那個男人笑了出來。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "actor": "演員",
+    "all": "全部",
+    "already": "已經",
+    "always": "總是；永遠",
+    "answering": "回答",
+    "aunt": "阿姨；姑姑",
+    "back": "後面",
+    "bag": "書包；袋子",
+    "behind": "在…後面",
+    "best": "最好的",
+    "bought": "買",
+    "certain": "確定的（for certain 確定地）",
+    "change": "零錢",
+    "checking": "查看",
+    "come": "來",
+    "convenience": "便利（convenience store 便利商店）",
+    "counter": "櫃台",
+    "customers": "客人",
+    "deep": "低沉的",
+    "desk": "書桌",
+    "developed": "想出；發展",
+    "doing": "做",
+    "easy": "簡單的",
+    "eleven": "十一",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everything": "每件事",
+    "exact": "精確的；剛好的",
+    "exactly": "完全地；正好",
+    "familiar": "熟悉的；耳熟的",
+    "famous": "有名的",
+    "fans": "粉絲",
+    "favorite": "最喜歡的",
+    "follow": "遵守；照著做",
+    "forget": "忘記",
+    "friday": "星期五",
+    "friend": "朋友",
+    "going": "繼續（keep me going 讓我撐下去）",
+    "good": "好的",
+    "gray": "灰色的",
+    "half": "一半",
+    "handed": "遞給",
+    "happy": "開心的",
+    "hard": "辛苦的；難熬的",
+    "have": "有",
+    "helped": "幫忙",
+    "hiding": "躲藏",
+    "homework": "功課",
+    "honey": "蜂蜜",
+    "hoodie": "帽 T",
+    "host": "主持人",
+    "hot": "熱的",
+    "if": "如果（what if 萬一）",
+    "ignore": "忽視",
+    "impossible": "不可能的",
+    "keeps": "讓…持續（keep me going 讓我撐下去）",
+    "knew": "知道；會（know 的過去式）",
+    "known": "被知道；被稱為",
+    "late": "晚的",
+    "laughed": "笑了",
+    "left": "離開（leave 的過去式）",
+    "like": "喜歡；像",
+    "listener's": "聽眾的",
+    "listening": "聽",
+    "little": "一點；小的",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "man": "男人",
+    "meant": "意思是（過去式）",
+    "midnight": "半夜",
+    "milk": "牛奶",
+    "moon": "月亮",
+    "most": "大部分",
+    "mr": "先生（稱呼）",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nights": "晚上",
+    "one": "一；一個",
+    "only": "只有",
+    "paid": "付錢（過去式）",
+    "pencil": "鉛筆",
+    "people": "人們",
+    "place": "認出；想起（在哪見過）",
+    "potato": "馬鈴薯（sweet potato 地瓜）",
+    "question": "題目；問題",
+    "quietly": "小聲地",
+    "quite": "完全；十分",
+    "radio": "收音機；廣播",
+    "rolled": "滾",
+    "routines": "固定流程；例行公事",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "says": "說",
+    "see": "看見",
+    "sense": "道理（make sense 說得通）",
+    "sentence": "句子",
+    "several": "幾個",
+    "show": "節目",
+    "slow": "慢的",
+    "small": "小的",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "soy": "黃豆（soy milk 豆漿）",
+    "spy": "間諜",
+    "started": "開始",
+    "station": "車站；電台",
+    "store": "商店",
+    "strangely": "莫名地",
+    "street": "街道",
+    "suddenly": "突然",
+    "sunglasses": "太陽眼鏡",
+    "sure": "確定的",
+    "suspected": "懷疑；猜想",
+    "sweet": "甜的",
+    "theories": "推論；理論",
+    "things": "事情",
+    "time": "時間；次",
+    "timing": "時間點",
+    "twice": "兩次",
+    "until": "直到",
+    "voice": "聲音",
+    "walked": "走",
+    "warm": "溫暖的",
+    "watch": "手錶",
+    "way": "路（on the way out 出去的時候）",
+    "wearing": "穿著；戴著",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "whenever": "每當",
+    "whispered": "小聲說",
+    "words": "話；字",
+    "wrapped": "包好",
+    "young": "年輕的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main surprise of this story?",
+     "options": [
+      "The mysterious customer was the host of Eli's favorite radio show.",
+      "The customer was a real spy.",
+      "The customer was a famous movie actor.",
+      "Simon was secretly the radio host."
+     ],
+     "answer": 0,
+     "explain": "神祕客人原來是深夜廣播節目的主持人「月亮先生」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the man buy every Friday?",
+     "options": [
+      "A hot sweet potato and a warm soy milk",
+      "A rice ball and a cup of coffee",
+      "Sunglasses and a gray hoodie",
+      "Gum and a bottle of water"
+     ],
+     "answer": 0,
+     "explain": "第一段：a hot sweet potato and a warm soy milk。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Eli always say when he handed the man his bag?",
+     "options": [
+      "\"See you next Friday.\"",
+      "\"Have a good show.\"",
+      "\"Drive safely.\"",
+      "\"Thank you, Mr. Moon.\""
+     ],
+     "answer": 0,
+     "explain": "第二段：he said, \"See you next Friday.\""
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the man always leave at exactly 10:50?",
+     "options": [
+      "His radio show started at eleven at the station across the street.",
+      "The store closed at 10:50.",
+      "He had to catch the last train home.",
+      "He wanted to avoid Simon."
+     ],
+     "answer": 0,
+     "explain": "第四段：節目十一點開始，電台就在對街，所以他十點五十分就要離開。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the man laugh at the end?",
+     "options": [
+      "He realized Eli had finally figured out who he was.",
+      "He thought the sweet potato was too small.",
+      "Eli told him a funny joke.",
+      "He did not understand what Eli said."
+     ],
+     "answer": 0,
+     "explain": "Eli 提前包好地瓜，還叫他「月亮先生」，他發現自己的身分被猜到了。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The voice he could never quite place.\" Here, \"place\" probably means ___.",
+     "options": [
+      "remember where you heard or saw someone before",
+      "put something down",
+      "win a prize in a race",
+      "a location on a map"
+     ],
+     "answer": 0,
+     "explain": "聲音很耳熟卻想不起在哪聽過，這裡的 place 是「認出、想起出處」。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"suspect\" mean?",
+     "options": [
+      "懷疑；猜想",
+      "包裝",
+      "主持",
+      "遞給"
+     ],
+     "answer": 0,
+     "explain": "Eli suspected he was a famous actor. = Eli 猜想他是知名演員。"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The Man in the Yellow Hat",
+   "zhTitle": "戴黃帽子的人",
+   "topic": "校園",
+   "words": [
+    {
+     "en": "ceremony",
+     "pos": "n.",
+     "ipa": "/ˈserəmoʊni/",
+     "zh": "典禮；儀式",
+     "exEn": "The award ceremony starts at seven.",
+     "exZh": "頒獎典禮七點開始。"
+    },
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/",
+     "zh": "拒絕；不肯",
+     "exEn": "The baby refused to eat her vegetables.",
+     "exZh": "小寶寶不肯吃她的蔬菜。"
+    },
+    {
+     "en": "curtain",
+     "pos": "n.",
+     "ipa": "/ˈkɝːtən/",
+     "zh": "布幕；窗簾",
+     "exEn": "Please close the curtains before the movie starts.",
+     "exZh": "電影開始前請把窗簾拉上。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɔːdiəns/",
+     "zh": "觀眾；聽眾",
+     "exEn": "The audience laughed at every joke.",
+     "exZh": "觀眾每個笑話都笑了。"
+    },
+    {
+     "en": "applaud",
+     "pos": "v.",
+     "ipa": "/əˈplɔːd/",
+     "zh": "鼓掌",
+     "exEn": "Everyone applauded when the band finished.",
+     "exZh": "樂團表演完時，大家都鼓掌了。"
+    },
+    {
+     "en": "custodian",
+     "pos": "n.",
+     "ipa": "/kʌˈstoʊdiən/",
+     "zh": "（學校、大樓的）工友；管理員",
+     "exEn": "The custodian fixed the broken window.",
+     "exZh": "工友修好了破掉的窗戶。"
+    },
+    {
+     "en": "retirement",
+     "pos": "n.",
+     "ipa": "/rɪˈtaɪrmənt/",
+     "zh": "退休",
+     "exEn": "My grandpa plans to travel after his retirement.",
+     "exZh": "我爺爺打算退休後去旅行。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Fixing her eyes on him, she walked to the microphone and began.",
+     "zh": "她把目光鎖定在他身上，走到麥克風前開口了。",
+     "breakdown": [
+      [
+       "Fixing her eyes on him",
+       "把目光鎖定在他身上（分詞構句）"
+      ],
+      [
+       "began",
+       "開始（說話）"
+      ]
+     ]
+    },
+    {
+     "en": "Then, last week, during our rehearsal, I noticed Mr. Lu, our custodian, who has fixed our desks and unlocked our classrooms for thirty-one years, kneeling by the stage curtain.",
+     "zh": "後來，上星期彩排的時候，我注意到我們的校工盧先生——三十一年來，他幫我們修桌子、幫我們開教室的門——正跪在舞台的布幕旁邊。",
+     "breakdown": [
+      [
+       "during our rehearsal",
+       "在我們彩排的時候"
+      ],
+      [
+       "who has fixed… for thirty-one years",
+       "三十一年來一直修…（who 關係子句＋現在完成式）"
+      ],
+      [
+       "noticed A kneeling…",
+       "注意到 A 正跪在…"
+      ]
+     ]
+    },
+    {
+     "en": "This time, we are the ones nodding at you.",
+     "zh": "這一次，換我們對您點頭。",
+     "breakdown": [
+      [
+       "we are the ones nodding",
+       "我們才是點頭的那些人（強調換人）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Good morning, teachers, parents, and fellow graduates. Three years ago, at the welcome ceremony for new students, a nervous tenth grader was supposed to give a short speech. She had practiced for weeks, but when her name was called, her legs refused to move. Instead, she hid behind the stage curtain, holding her notes so tightly that the paper tore.",
+     "zh": "各位老師、家長、各位一起畢業的同學，早安。三年前，在新生歡迎典禮上，有一個緊張的高一新生要上台發表簡短的演講。她已經練習了好幾個星期，可是叫到她名字的時候，她的腿怎麼也不肯動。她反而躲到舞台的布幕後面，把講稿抓得好緊，連紙都撕破了。"
+    },
+    {
+     "en": "Then someone pushed a folded note through the gap in the curtain. It said, \"Don't talk to everyone. Find the man in the yellow hat in the back row, and talk only to him.\" She peeked out. Sure enough, in the very last row sat a man in a bright yellow hat. Fixing her eyes on him, she walked to the microphone and began. Every time she lost her place, he nodded, as if to say, Go on. You're doing fine. She finished, and the audience applauded.",
+     "zh": "接著，有人從布幕的縫隙塞進來一張摺好的紙條。上面寫著：「不要對所有人說話。找最後一排那個戴黃帽子的人，只對他一個人說。」她偷偷往外看。果然，最後一排坐著一個戴著亮黃色帽子的男人。她把目光鎖定在他身上，走到麥克風前開口了。每次她講到忘詞，他就點點頭，好像在說：繼續。妳做得很好。她講完了，全場觀眾都鼓掌。"
+    },
+    {
+     "en": "That girl, as some of you have guessed, was me. For three years, I looked for the man in the yellow hat, but I never saw him again. Then, last week, during our rehearsal, I noticed Mr. Lu, our custodian, who has fixed our desks and unlocked our classrooms for thirty-one years, kneeling by the stage curtain. Behind it, today's other student speaker was crying. I watched him write something in a small notebook and slip the page to her. Then he walked to the storage room and came back wearing a bright yellow hat.",
+     "zh": "那個女孩，你們有些人應該已經猜到了，就是我。三年來，我一直在找那個戴黃帽子的人，卻再也沒見過他。後來，上星期彩排的時候，我注意到我們的校工盧先生——三十一年來，他幫我們修桌子、幫我們開教室的門——正跪在舞台的布幕旁邊。布幕後面，今天的另一位學生致詞代表正在哭。我看著他在一本小筆記本上寫了些什麼，把那一頁偷偷遞給她。然後他走進儲藏室，再出來時，頭上戴著一頂亮黃色的帽子。"
+    },
+    {
+     "en": "He has been doing this quietly for every frightened speaker for decades, and today is his last day before retirement. So please stand up and look around, Mr. Lu. Every graduate in this hall is wearing a yellow hat. This time, we are the ones nodding at you. You did more than fine. Thank you.",
+     "zh": "幾十年來，他一直默默地為每一個害怕上台的講者這麼做，而今天是他退休前的最後一天。所以，盧先生，請站起來看看四周。這個禮堂裡的每一位畢業生都戴著黃色帽子。這一次，換我們對您點頭。您做得比「很好」還要好。謝謝您。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "ago": "…以前",
+    "applauded": "鼓掌",
+    "around": "在…周圍；到處",
+    "audience": "觀眾",
+    "back": "後面",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "behind": "在…後面",
+    "bright": "亮的；鮮豔的",
+    "called": "叫做；名為",
+    "came": "來（過去式）",
+    "ceremony": "典禮",
+    "classrooms": "教室",
+    "crying": "哭",
+    "curtain": "布幕",
+    "custodian": "工友；校工",
+    "day": "天",
+    "decades": "幾十年",
+    "desks": "書桌",
+    "doing": "做",
+    "during": "在…期間",
+    "enough": "（sure enough 果然）",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "fellow": "同伴的；一起的（fellow graduates 一起畢業的同學）",
+    "find": "找到",
+    "fine": "很好的",
+    "finished": "完成了",
+    "fixed": "修好（過去式）",
+    "fixing": "固定（fix one's eyes on 目光鎖定）",
+    "folded": "摺好的",
+    "frightened": "害怕的",
+    "gap": "縫隙",
+    "girl": "女孩",
+    "give": "給",
+    "go": "繼續（go on）",
+    "good": "好的",
+    "grader": "年級生",
+    "graduate": "畢業生",
+    "graduates": "畢業生",
+    "guessed": "猜到",
+    "hall": "禮堂",
+    "has": "有",
+    "hat": "帽子",
+    "have": "有",
+    "hid": "躲",
+    "holding": "拿著；舉著",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "kneeling": "跪著",
+    "last": "最後的",
+    "legs": "腿（複數）",
+    "look": "看起來",
+    "looked": "看了",
+    "lost": "弄丟（lose one's place 忘了講到哪裡）",
+    "man": "男人",
+    "microphone": "麥克風",
+    "more": "更多",
+    "morning": "早上",
+    "move": "移動",
+    "mr": "先生（稱呼）",
+    "name": "名字",
+    "nervous": "緊張的",
+    "never": "從來沒有",
+    "new": "新的",
+    "nodded": "點頭",
+    "nodding": "點頭",
+    "note": "紙條；筆記",
+    "notebook": "筆記本",
+    "notes": "講稿；筆記",
+    "noticed": "注意到",
+    "one": "一；一個",
+    "ones": "（指前面提到的）那些",
+    "only": "只有",
+    "other": "其他的",
+    "page": "頁",
+    "paper": "紙；考卷",
+    "parents": "父母",
+    "peeked": "偷看",
+    "place": "（講到的）地方",
+    "please": "請；拜託",
+    "practiced": "練習了",
+    "pushed": "推",
+    "quietly": "小聲地",
+    "refused": "拒絕；不肯",
+    "rehearsal": "彩排；排練",
+    "retirement": "退休",
+    "room": "房間",
+    "row": "排",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "short": "短的",
+    "slip": "偷偷遞給",
+    "small": "小的",
+    "some": "一些",
+    "someone": "某人",
+    "something": "某個東西",
+    "speaker": "講者；致詞者",
+    "speech": "演講",
+    "stage": "舞台",
+    "stand": "站起來（stand up）",
+    "storage": "儲藏（storage room 儲藏室）",
+    "student": "學生",
+    "students": "學生們",
+    "supposed": "應該（be supposed to）",
+    "sure": "果然（sure enough）",
+    "talk": "說話",
+    "teachers": "老師們",
+    "tenth": "第十的（tenth grader 高一生）",
+    "thank": "謝謝",
+    "thirty": "三十",
+    "three": "三",
+    "through": "穿過",
+    "tightly": "緊緊地",
+    "time": "時間；次",
+    "today": "今天",
+    "tore": "撕破",
+    "unlocked": "打開（鎖）",
+    "walked": "走",
+    "watched": "看著",
+    "wearing": "戴著",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "welcome": "歡迎",
+    "write": "寫",
+    "years": "年；歲",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "main",
+     "prompt": "What is the main point of this graduation speech?",
+     "options": [
+      "To thank a custodian who quietly helped nervous speakers for many years",
+      "To explain how to give a perfect speech",
+      "To complain about the school's old desks",
+      "To tell students to always wear hats"
+     ],
+     "answer": 0,
+     "explain": "整篇演講是要感謝默默幫助緊張講者幾十年、即將退休的盧先生。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did the note tell the nervous girl to do?",
+     "options": [
+      "Talk only to the man in the yellow hat in the back row.",
+      "Go home and practice more.",
+      "Read her notes very quickly.",
+      "Ask a teacher to give the speech."
+     ],
+     "answer": 0,
+     "explain": "第二段：Find the man in the yellow hat in the back row, and talk only to him."
+    },
+    {
+     "type": "reading",
+     "prompt": "How long has Mr. Lu worked at the school?",
+     "options": [
+      "Thirty-one years",
+      "Three years",
+      "Thirteen years",
+      "One year"
+     ],
+     "answer": 0,
+     "explain": "第三段：for thirty-one years。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did the speaker discover who the man in the yellow hat was?",
+     "options": [
+      "She saw Mr. Lu help another nervous speaker in the same way.",
+      "Mr. Lu told her during class.",
+      "She found his name on the old note.",
+      "A teacher showed her a photo."
+     ],
+     "answer": 0,
+     "explain": "她看到盧先生寫紙條給躲在布幕後哭的學生，又戴上黃帽子，才恍然大悟。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is every graduate wearing a yellow hat?",
+     "options": [
+      "To thank Mr. Lu and show him that now they are supporting him",
+      "Because yellow is the school's color",
+      "Because the sun was too strong in the hall",
+      "To make the speaker less nervous"
+     ],
+     "answer": 0,
+     "explain": "畢業生戴黃帽子回應他多年的方法：這次換我們對您點頭、支持您。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"applaud\" mean?",
+     "options": [
+      "鼓掌",
+      "躲藏",
+      "拒絕",
+      "點頭"
+     ],
+     "answer": 0,
+     "explain": "the audience applauded = 觀眾鼓掌。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "curtain",
+      "certain",
+      "captain",
+      "carton"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 curtain（布幕）。",
+     "speak": "curtain"
+    }
+   ]
+  }
+ ]
+}

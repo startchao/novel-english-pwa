@@ -1,0 +1,3083 @@
+{
+ "id": "startup-summer",
+ "level": 5,
+ "title": "Startup Summer",
+ "titleZh": "新創公司的夏天",
+ "author": "原創分級故事",
+ "levelNote": "L5・高二以上・多益閱讀風格・每課約 470–530 字、12 個生字",
+ "passLine": 0.8,
+ "accent": "#0b6e4f",
+ "quizCount": 7,
+ "hideZhDefault": true,
+ "blurb": "19 歲的大學生 Iris 到台北一家做英文學習 App 的新創公司暑期實習。錄取信、會議紀錄、時程表、預算表、事故紀錄——跟著她從搞不清楚流程，一路撐到產品正式上線。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Welcome to Kitefern",
+   "zhTitle": "歡迎來到 Kitefern",
+   "words": [
+    {
+     "en": "internship",
+     "pos": "n.",
+     "ipa": "/ˈɪntɝːnʃɪp/",
+     "zh": "實習",
+     "exEn": "She did a summer internship at a bank.",
+     "exZh": "她暑假在一家銀行實習。"
+    },
+    {
+     "en": "apply",
+     "pos": "v.",
+     "ipa": "/əˈplaɪ/",
+     "zh": "申請；應徵（apply for）",
+     "exEn": "He applied for three jobs last week.",
+     "exZh": "他上週應徵了三份工作。",
+     "forms": "applied"
+    },
+    {
+     "en": "position",
+     "pos": "n.",
+     "ipa": "/pəˈzɪʃən/",
+     "zh": "職位",
+     "exEn": "The position is open to students.",
+     "exZh": "這個職位開放給學生應徵。"
+    },
+    {
+     "en": "confirm",
+     "pos": "v.",
+     "ipa": "/kənˈfɝːm/",
+     "zh": "確認",
+     "exEn": "Please confirm your order by email.",
+     "exZh": "請以電子郵件確認您的訂單。"
+    },
+    {
+     "en": "attachment",
+     "pos": "n.",
+     "ipa": "/əˈtætʃmənt/",
+     "zh": "（電子郵件的）附件",
+     "exEn": "I forgot to add the attachment.",
+     "exZh": "我忘了加附件。"
+    },
+    {
+     "en": "agreement",
+     "pos": "n.",
+     "ipa": "/əˈɡriːmənt/",
+     "zh": "合約；協議",
+     "exEn": "Both sides signed the agreement.",
+     "exZh": "雙方都簽了合約。"
+    },
+    {
+     "en": "access",
+     "pos": "n.",
+     "ipa": "/ˈækses/",
+     "zh": "使用權限；進入的權利",
+     "exEn": "Only staff have access to this room.",
+     "exZh": "只有員工可以進入這個房間。"
+    },
+    {
+     "en": "track",
+     "pos": "v.",
+     "ipa": "/træk/",
+     "zh": "追蹤（進度）",
+     "exEn": "This app tracks how much water you drink.",
+     "exZh": "這個 App 會記錄你喝了多少水。",
+     "forms": "tracked"
+    },
+    {
+     "en": "accidentally",
+     "pos": "adv.",
+     "ipa": "/ˌæksəˈdentəli/",
+     "zh": "不小心地；意外地",
+     "exEn": "I accidentally deleted the file.",
+     "exZh": "我不小心把檔案刪掉了。"
+    },
+    {
+     "en": "feedback",
+     "pos": "n.",
+     "ipa": "/ˈfiːdbæk/",
+     "zh": "回饋意見",
+     "exEn": "Thanks for your helpful feedback.",
+     "exZh": "謝謝你有幫助的意見。"
+    },
+    {
+     "en": "deadline",
+     "pos": "n.",
+     "ipa": "/ˈdedlaɪn/",
+     "zh": "截止期限",
+     "exEn": "The deadline for the project is Monday.",
+     "exZh": "這個專案的截止日是星期一。"
+    },
+    {
+     "en": "client",
+     "pos": "n.",
+     "ipa": "/ˈklaɪənt/",
+     "zh": "客戶",
+     "exEn": "She is meeting a client this afternoon.",
+     "exZh": "她今天下午要跟一位客戶見面。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Please confirm that you accept this offer by replying to this email no later than Wednesday, July 1.",
+     "zh": "請在七月一日星期三之前回覆這封信，確認您接受這份錄取。",
+     "breakdown": [
+      [
+       "Please confirm that…",
+       "請確認……"
+      ],
+      [
+       "you accept this offer",
+       "您接受這份錄取"
+      ],
+      [
+       "by replying to this email",
+       "用回覆這封信的方式"
+      ],
+      [
+       "no later than Wednesday, July 1",
+       "不晚於七月一日星期三"
+      ]
+     ]
+    },
+    {
+     "en": "Your internship agreement is included as an attachment.",
+     "zh": "您的實習合約已附在附件中。",
+     "breakdown": [
+      [
+       "Your internship agreement",
+       "您的實習合約"
+      ],
+      [
+       "is included",
+       "已包含在內"
+      ],
+      [
+       "as an attachment",
+       "作為附件"
+      ]
+     ]
+    },
+    {
+     "en": "All tasks were tracked on an online board, and each intern would receive access to the board, the team chat, and the shared drive on the first morning.",
+     "zh": "所有工作都在一個線上看板上追蹤，每位實習生會在第一天早上拿到看板、團隊聊天室和共用雲端硬碟的權限。",
+     "breakdown": [
+      [
+       "All tasks were tracked",
+       "所有工作都被追蹤"
+      ],
+      [
+       "on an online board",
+       "在一個線上看板上"
+      ],
+      [
+       "would receive access to…",
+       "會拿到……的使用權限"
+      ],
+      [
+       "on the first morning",
+       "在第一天早上"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Iris Huang was nineteen and had just finished her first year at university, where she studied business. Most of her classmates planned to spend the summer working part-time or traveling, but Iris wanted to see how a real company worked from the inside. She had applied for six internships and had been turned down by four. The fifth company never replied. In late June, after two interviews and a very long week of waiting, she found this email in her inbox.",
+     "zh": "黃 Iris 今年十九歲，剛念完大學一年級，主修商管。她大部分同學打算暑假去打工或旅行，但 Iris 想從內部看看一家真正的公司是怎麼運作的。她投了六個實習，被拒絕了四個，第五家公司一直沒有回音。六月底，經過兩次面試和漫長的一週等待，她在收件匣裡看到了這封信。"
+    },
+    {
+     "en": "Subject: Summer Internship Offer – Product Assistant. From: Wendy Shao, CEO, Kitefern Labs. \"Dear Ms. Huang, Thank you for your interest in Kitefern Labs, the team behind the English-learning app TalkKite. We are pleased to offer you a ten-week internship in the position of Product Assistant, beginning on Monday, July 6. You will report to Julian Peng, our Product Manager. Please confirm that you accept this offer by replying to this email no later than Wednesday, July 1. Your internship agreement is included as an attachment. Kindly sign it and bring it with you on your first day. We look forward to welcoming you to the team.\"",
+     "zh": "主旨：暑期實習錄取通知－產品助理。寄件人：Kitefern Labs 執行長 邵 Wendy。「親愛的黃小姐：感謝您對 Kitefern Labs 的興趣，我們是英文學習 App『TalkKite』背後的團隊。我們很高興錄取您擔任產品助理，進行為期十週的實習，自七月六日星期一開始。您將直屬於我們的產品經理 彭 Julian。請在七月一日星期三之前回覆這封信，確認您接受這份錄取。您的實習合約已附在附件中，請簽名後於上班第一天帶來。我們期待歡迎您加入團隊。」"
+    },
+    {
+     "en": "A second attachment, titled \"Your First Week,\" explained how the team worked. Every morning at 9:30, everyone met for a ten-minute stand-up meeting, where each person said what they had finished the day before and what they planned to do next. All tasks were tracked on an online board, and each intern would receive access to the board, the team chat, and the shared drive on the first morning. At the bottom of the page, in bold letters, was one more line: \"When you are not sure, ask. Nobody here knows everything.\"",
+     "zh": "第二個附件的標題是「你的第一週」，說明了團隊的工作方式。每天早上九點半，所有人會開一場十分鐘的站立會議，每個人說說前一天完成了什麼、接下來打算做什麼。所有工作都記錄在一個線上看板上追蹤進度，每位實習生會在第一天早上拿到看板、團隊聊天室和共用雲端硬碟的權限。頁面最下面還有一行粗體字：「不確定的時候就問。這裡沒有人什麼都懂。」"
+    },
+    {
+     "en": "On Monday, Iris arrived at 8:40 and waited for twenty minutes outside a locked door. Nobody had mentioned that the office did not open until nine. When the stand-up meeting began, eleven people stood in a circle and talked quickly about \"tickets,\" \"builds,\" and \"the sprint.\" Iris understood perhaps half of it. When her turn came, she said, \"Hi, I'm Iris, and today I plan to... find out what a sprint is.\" Everyone laughed, but kindly. Later that morning, she accidentally posted a question in the company-wide chat instead of sending it to Julian, and Wendy answered it before he did.",
+     "zh": "星期一，Iris 八點四十分就到了，在一扇鎖著的門外等了二十分鐘。沒有人提過辦公室要到九點才開門。站立會議開始時，十一個人站成一圈，飛快地講著「工單」、「建置版本」和「衝刺週期」。Iris 大概只聽懂一半。輪到她時，她說：「嗨，我是 Iris，今天我打算……搞清楚衝刺週期是什麼。」大家都笑了，但笑得很友善。那天稍晚，她不小心把一個問題發到了全公司的聊天室，而不是私訊給 Julian，結果 Wendy 比 Julian 還先回答了她。"
+    },
+    {
+     "en": "At five o'clock, Julian pulled a chair over to her desk. \"Not a bad first day,\" he said with a smile. \"Now, here's your first real task. Next Tuesday, twelve junior high students are coming here to try the new version of TalkKite. You'll run the test, collect their feedback, and write a report.\" He paused. \"The deadline is Friday. Our biggest client, Harborview Language Academy, is waiting to see the results, so the report needs to be good.\" Iris wrote \"Friday\" on a sticky note and stuck it to her screen. She had never written a business report in her life, and she had no idea how to run a user test.",
+     "zh": "五點的時候，Julian 拉了一張椅子坐到她桌邊。「第一天表現不錯嘛。」他笑著說。「好，這是妳第一個真正的任務。下星期二，會有十二個國中生來這裡試用新版的 TalkKite。妳負責主持測試、收集他們的意見，然後寫一份報告。」他停了一下。「截止日是星期五。我們最大的客戶 Harborview 語言學院正等著看結果，所以報告要寫得好。」Iris 在便利貼上寫下「星期五」，貼在螢幕上。她這輩子從來沒寫過商業報告，也完全不知道使用者測試要怎麼做。"
+    }
+   ],
+   "gloss": {
+    "academy": "學院；（語言）學校",
+    "accept": "接受",
+    "access": "使用權限",
+    "accidentally": "不小心地",
+    "after": "在…之後",
+    "agreement": "合約；協議",
+    "all": "全部",
+    "answered": "回答；回覆",
+    "app": "應用程式；App",
+    "applied": "申請；報名（過去式）",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "assistant": "助理",
+    "attachment": "附件",
+    "bad": "壞的；不好的",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "beginning": "從…開始",
+    "behind": "在…後面",
+    "biggest": "最大的",
+    "board": "看板（記錄工作進度）",
+    "bold": "粗體的",
+    "bottom": "底部",
+    "bring": "帶來",
+    "builds": "（軟體的）建置版本",
+    "business": "商業；商管",
+    "came": "來（過去式）",
+    "ceo": "執行長",
+    "chair": "椅子",
+    "chat": "聊天",
+    "circle": "圓圈",
+    "classmates": "同學",
+    "client": "客戶",
+    "collect": "收集",
+    "coming": "來；快到了",
+    "company": "公司",
+    "confirm": "確認",
+    "day": "天",
+    "deadline": "截止期限",
+    "dear": "親愛的",
+    "desk": "書桌",
+    "door": "門",
+    "down": "（turn down 拒絕）",
+    "drive": "雲端硬碟（shared drive 共用硬碟）",
+    "each": "每一個",
+    "eleven": "十一",
+    "email": "電子郵件",
+    "english": "英文",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "explained": "解釋",
+    "feedback": "回饋意見",
+    "fifth": "第五",
+    "find": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "forward": "（look forward to 期待）",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friday": "星期五",
+    "good": "好的",
+    "half": "一半",
+    "harborview": "Harborview（虛構的補習班名稱）",
+    "here": "這裡",
+    "here's": "這是（here is）",
+    "hi": "嗨",
+    "high": "（junior high 國中）",
+    "huang": "黃（姓氏）",
+    "idea": "點子",
+    "inbox": "收件匣",
+    "included": "包括（過去式）",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "interest": "興趣",
+    "intern": "實習生",
+    "internship": "實習",
+    "internships": "實習（複數）",
+    "interviews": "面試（複數）",
+    "iris": "Iris（人名）",
+    "julian": "Julian（人名）",
+    "july": "七月",
+    "june": "六月",
+    "junior": "（junior high 國中）",
+    "kindly": "敬請（書信用語）",
+    "kitefern": "Kitefern（虛構的公司名）",
+    "knows": "知道",
+    "labs": "實驗室（公司名的一部分）",
+    "language": "語言",
+    "late": "晚的",
+    "later": "之後",
+    "laughed": "笑了",
+    "learning": "學習",
+    "letters": "字（bold letters 粗體字）",
+    "life": "生活；人生",
+    "line": "一行字",
+    "locked": "鎖著的",
+    "long": "長的；很久",
+    "look": "（look forward to 期待）",
+    "manager": "經理",
+    "meeting": "會議",
+    "mentioned": "提到",
+    "met": "碰面（meet 的過去式）",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "ms": "女士（稱呼）",
+    "needs": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nine": "九",
+    "nineteen": "十九",
+    "nobody": "沒有人",
+    "note": "（sticky note 便利貼）",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "offer": "錄取；提供（工作）",
+    "office": "辦公室",
+    "one": "一；一個",
+    "online": "網路上",
+    "open": "打開",
+    "outside": "在…外面",
+    "page": "頁",
+    "part": "部分（part-time 兼職）",
+    "paused": "暫停（過去式）",
+    "peng": "彭（姓氏）",
+    "people": "人們",
+    "perhaps": "也許；大概",
+    "person": "人",
+    "plan": "計畫",
+    "planned": "計畫（過去式）",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "position": "職位",
+    "posted": "發布（過去式）",
+    "product": "產品",
+    "pulled": "拉（過去式）",
+    "question": "題目；問題",
+    "quickly": "很快地",
+    "real": "真的",
+    "receive": "收到",
+    "replied": "回答（過去式）",
+    "replying": "回覆",
+    "report": "（report to 直屬於）；報告",
+    "results": "結果（複數）",
+    "run": "主持；進行",
+    "said": "說（say 的過去式）",
+    "screen": "螢幕；銀幕",
+    "second": "第二個",
+    "see": "看見",
+    "sending": "寄；傳送",
+    "shao": "邵（姓氏）",
+    "shared": "分享（過去式）",
+    "sign": "簽名",
+    "six": "六",
+    "smile": "微笑",
+    "spend": "度過；花（時間）",
+    "sprint": "衝刺週期（軟體團隊的短期工作週期）",
+    "stand": "（stand-up meeting 站立會議）",
+    "sticky": "黏的（sticky note 便利貼）",
+    "stood": "站（stand 的過去式）",
+    "stuck": "貼上（stick 的過去式）",
+    "students": "學生們",
+    "studied": "學習（過去式）",
+    "subject": "主旨",
+    "summer": "夏天；暑假",
+    "sure": "確定的",
+    "talked": "講話",
+    "talkkite": "TalkKite（虛構的 App 名稱）",
+    "task": "任務",
+    "tasks": "任務（複數）",
+    "team": "團隊",
+    "ten": "十",
+    "test": "測試",
+    "thank": "謝謝",
+    "tickets": "工單（待處理的工作項目）",
+    "time": "時間；次",
+    "titled": "標題為…的",
+    "today": "今天",
+    "tracked": "追蹤（過去分詞）",
+    "traveling": "旅行",
+    "try": "試",
+    "tuesday": "星期二",
+    "turn": "輪到的機會；轉動；變成",
+    "turned": "（turned down 被拒絕）",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "university": "大學",
+    "until": "直到",
+    "user": "使用者",
+    "version": "版本",
+    "waited": "等待",
+    "waiting": "等待",
+    "wanted": "想要（過去式）",
+    "wednesday": "星期三",
+    "week": "星期",
+    "welcoming": "歡迎",
+    "wendy": "Wendy（人名）",
+    "wide": "（company-wide 全公司的）",
+    "will": "將會",
+    "worked": "工作",
+    "working": "工作；上班",
+    "write": "寫",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）",
+    "year": "年",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"attachment\" mean?",
+     "options": [
+      "附件",
+      "合約",
+      "截止日",
+      "權限"
+     ],
+     "answer": 0,
+     "explain": "attachment = 電子郵件的附件。信中說 agreement is included as an attachment（合約放在附件裡）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "attachment",
+      "achievement",
+      "attendant",
+      "adjustment"
+     ],
+     "answer": 0,
+     "explain": "attachment /əˈtætʃmənt/ 是「附件」。其他三個字拼法相近，但發音不同。",
+     "speak": "attachment"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Please ____ that you accept this offer by replying to this email.",
+     "options": [
+      "confirm",
+      "collect",
+      "complain",
+      "consider"
+     ],
+     "answer": 0,
+     "explain": "confirm that… = 確認……。回信「確認」接受錄取最合理。"
+    },
+    {
+     "type": "reading",
+     "prompt": "By what date did Iris have to reply to the offer?",
+     "options": [
+      "Wednesday, July 1",
+      "Monday, July 6",
+      "Friday of her first week",
+      "Next Tuesday"
+     ],
+     "answer": 0,
+     "explain": "信中寫 no later than Wednesday, July 1（不晚於七月一日星期三）。七月六日是她上班的第一天。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What happened at 8:40 on Iris's first day?",
+     "options": [
+      "She waited outside a locked door.",
+      "She joined the stand-up meeting.",
+      "She met the client.",
+      "She signed the agreement in the office."
+     ],
+     "answer": 0,
+     "explain": "Iris arrived at 8:40 and waited for twenty minutes outside a locked door——辦公室九點才開門。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is Iris's first real task?",
+     "options": [
+      "To run a user test and write a report",
+      "To answer questions in the company chat",
+      "To design a new home screen",
+      "To visit Harborview Language Academy"
+     ],
+     "answer": 0,
+     "explain": "Julian 說 You'll run the test, collect their feedback, and write a report."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did everyone laugh \"but kindly\" at the stand-up meeting?",
+     "options": [
+      "They found Iris's honest answer funny, not foolish.",
+      "They thought Iris was rude.",
+      "Iris told a planned joke.",
+      "They did not hear her clearly."
+     ],
+     "answer": 0,
+     "explain": "Iris 老實說她今天要搞清楚 sprint 是什麼，大家覺得好笑但沒有惡意，符合指南上「不確定就問」的精神。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"She had applied for six internships and had been turned down by four.\" What does \"turned down\" mean here?",
+     "options": [
+      "rejected",
+      "hired",
+      "called",
+      "moved"
+     ],
+     "answer": 0,
+     "explain": "turn down = 拒絕。下一句 The fifth company never replied，可見那四家是拒絕了她。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "Iris getting an internship offer and having a confusing first day",
+      "How to write a business report",
+      "Why Kitefern's app has problems",
+      "Iris choosing a university"
+     ],
+     "answer": 0,
+     "explain": "這課講 Iris 收到實習錄取信、讀了入職說明，以及第一天手忙腳亂的經過，最後拿到第一個任務。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Twelve Testers",
+   "zhTitle": "十二位測試者",
+   "words": [
+    {
+     "en": "participant",
+     "pos": "n.",
+     "ipa": "/pɑːrˈtɪsəpənt/",
+     "zh": "參加者；受試者",
+     "exEn": "Each participant will get a free T-shirt.",
+     "exZh": "每位參加者都會拿到一件免費 T 恤。",
+     "forms": "participants"
+    },
+    {
+     "en": "survey",
+     "pos": "n.",
+     "ipa": "/ˈsɝːveɪ/",
+     "zh": "問卷調查",
+     "exEn": "Please fill out this short survey.",
+     "exZh": "請填寫這份簡短的問卷。"
+    },
+    {
+     "en": "session",
+     "pos": "n.",
+     "ipa": "/ˈseʃən/",
+     "zh": "（一段）活動時間；場次",
+     "exEn": "The training session lasts two hours.",
+     "exZh": "這場訓練課程為時兩小時。"
+    },
+    {
+     "en": "tutorial",
+     "pos": "n.",
+     "ipa": "/tuːˈtɔːriəl/",
+     "zh": "教學導覽；教學影片",
+     "exEn": "I learned the game from an online tutorial.",
+     "exZh": "我是看網路教學學會這個遊戲的。"
+    },
+    {
+     "en": "stare",
+     "pos": "v.",
+     "ipa": "/ster/",
+     "zh": "盯著看（stare at）",
+     "exEn": "He stared at the math problem for ten minutes.",
+     "exZh": "他盯著那題數學看了十分鐘。",
+     "forms": "stared"
+    },
+    {
+     "en": "average",
+     "pos": "adj.",
+     "ipa": "/ˈævərɪdʒ/",
+     "zh": "平均的",
+     "exEn": "The average price is about NT$300.",
+     "exZh": "平均價格大約新台幣三百元。"
+    },
+    {
+     "en": "rating",
+     "pos": "n.",
+     "ipa": "/ˈreɪtɪŋ/",
+     "zh": "評分",
+     "exEn": "The restaurant has a rating of 4.5 stars.",
+     "exZh": "這家餐廳的評分是 4.5 顆星。"
+    },
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑːment/",
+     "zh": "意見；評語",
+     "exEn": "Do you have any comments on my draft?",
+     "exZh": "你對我的草稿有什麼意見嗎？",
+     "forms": "comments"
+    },
+    {
+     "en": "uncomfortable",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkʌmftɚbəl/",
+     "zh": "不自在的；不舒服的",
+     "exEn": "Loud arguments make me uncomfortable.",
+     "exZh": "大聲吵架會讓我覺得不自在。"
+    },
+    {
+     "en": "submit",
+     "pos": "v.",
+     "ipa": "/səbˈmɪt/",
+     "zh": "提交；繳交",
+     "exEn": "Submit your homework before Friday.",
+     "exZh": "星期五前繳交作業。",
+     "forms": "submitted"
+    },
+    {
+     "en": "estimate",
+     "pos": "v.",
+     "ipa": "/ˈestəmeɪt/",
+     "zh": "估計",
+     "exEn": "We estimate that the trip will take three hours.",
+     "exZh": "我們估計這趟路要三個小時。",
+     "forms": "estimated"
+    },
+    {
+     "en": "announce",
+     "pos": "v.",
+     "ipa": "/əˈnaʊns/",
+     "zh": "宣布",
+     "exEn": "The school announced the new rules today.",
+     "exZh": "學校今天宣布了新規定。",
+     "forms": "announced"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Iris had prepared a short survey for the end of the session.",
+     "zh": "Iris 準備了一份簡短的問卷，在測試結束時填寫。",
+     "breakdown": [
+      [
+       "had prepared",
+       "已經準備好（過去完成式）"
+      ],
+      [
+       "a short survey",
+       "一份簡短的問卷"
+      ],
+      [
+       "for the end of the session",
+       "給這場測試的最後"
+      ]
+     ]
+    },
+    {
+     "en": "Bad news early is cheap. Bad news late is expensive.",
+     "zh": "壞消息早點知道很便宜，晚點知道就很貴。",
+     "breakdown": [
+      [
+       "Bad news early",
+       "早點出現的壞消息"
+      ],
+      [
+       "is cheap",
+       "代價很小"
+      ],
+      [
+       "Bad news late",
+       "晚點才出現的壞消息"
+      ],
+      [
+       "is expensive",
+       "代價很大"
+      ]
+     ]
+    },
+    {
+     "en": "They've already announced it to fifteen hundred students and their parents.",
+     "zh": "他們已經向一千五百個學生和家長宣布了。",
+     "breakdown": [
+      [
+       "They've already announced it",
+       "他們已經宣布了（現在完成式）"
+      ],
+      [
+       "to fifteen hundred students",
+       "向一千五百個學生"
+      ],
+      [
+       "and their parents",
+       "和他們的家長"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The twelve students arrived on Tuesday afternoon with a teacher from a nearby junior high school. Before they started, Iris explained that there were no wrong answers. \"We're testing the app, not you,\" she said, which made a few of them relax. Each participant received a tablet with the new version of TalkKite and was asked to use it for twenty minutes while Iris and Lena Hsieh, the team's designer, watched and took notes. Iris had prepared a short survey for the end of the session. She expected a few small problems. She did not expect what actually happened.",
+     "zh": "星期二下午，十二個學生跟著附近一所國中的老師來了。開始之前，Iris 先說明這裡沒有錯的答案。「我們測試的是 App，不是你們。」她說，有幾個學生聽了就放鬆下來。每位受試者拿到一台裝了新版 TalkKite 的平板，要用二十分鐘，Iris 和團隊的設計師 謝 Lena 在旁邊觀察、做筆記。Iris 準備了一份簡短的問卷，在測試結束時填寫。她預期會有幾個小問題，卻沒料到實際發生的事。"
+    },
+    {
+     "en": "The app began with a four-minute tutorial. Within the first minute, seven students had tapped \"Skip.\" Afterward, many of them stared at the home screen, which had nine different buttons, and did not know where to begin. One girl asked, \"Is this the lesson, or is this the menu?\" Another raised her hand to ask whether the points meant anything. A boy finished one lesson, looked at his score, and quietly opened a drawing app instead. By the end of the twenty minutes, only three students were still using TalkKite. Lena wrote something in her notebook and underlined it twice.",
+     "zh": "App 一開始是四分鐘的教學導覽。第一分鐘內，就有七個學生按了「略過」。接著，很多人盯著有九個不同按鈕的主畫面，不知道該從哪裡開始。一個女生問：「這是課程，還是選單？」另一個女生舉手問那些點數到底有沒有意義。一個男生做完一課，看了看分數，就默默打開一個畫畫 App。二十分鐘結束時，只剩三個學生還在用 TalkKite。Lena 在筆記本上寫了些什麼，還畫了兩條底線。"
+    },
+    {
+     "en": "That evening, Iris typed up the results. TalkKite User Test – Survey Summary. Participants: 12 (ages 13–15). Average rating: 2.1 out of 5. Average time spent on the tutorial: 38 seconds (full length: 4 minutes). \"Would you use this app every day?\" Yes: 2. Maybe: 3. No: 7. Most common comments: \"too many buttons\" (8 students), \"the lessons feel like homework\" (6 students), \"I didn't know what to do after the first lesson\" (5 students). Average time before quitting: 6 minutes. Positive comment (3 students): \"The short story in Lesson 3 was fun.\"",
+     "zh": "那天晚上，Iris 把結果打成文件。TalkKite 使用者測試－問卷摘要。受試者：12 人（13–15 歲）。平均評分：5 分中 2.1 分。教學導覽平均觀看時間：38 秒（全長 4 分鐘）。「你會每天使用這個 App 嗎？」會：2 人；也許：3 人；不會：7 人。最常見的意見：「按鈕太多」（8 人）、「課程感覺像在寫作業」（6 人）、「做完第一課後不知道要做什麼」（5 人）。平均放棄前使用時間：6 分鐘。正面意見（3 人）：「第 3 課的短篇故事很好玩。」"
+    },
+    {
+     "en": "Iris read the numbers again and felt uncomfortable. Everyone at Kitefern had worked hard on this version, and her report would make it look bad. She tried rewriting a few sentences to sound softer, then asked Julian for advice. \"Don't make it sound better than it is,\" he said. \"Bad news early is cheap. Bad news late is expensive.\" So Iris kept the report honest. It had three sections: what happened, what the students said, and what the team could change first. She added her notes and a few quotes from the students, and she submitted it on Thursday night, a day before the deadline.",
+     "zh": "Iris 又看了一遍這些數字，心裡很不舒服。Kitefern 的每個人都為這個版本努力了很久，而她的報告會讓它看起來很糟。她試著把幾個句子改得委婉一點，然後去問 Julian 的意見。「不要把它講得比實際好。」他說。「壞消息早點知道很便宜，晚點知道就很貴。」所以 Iris 讓報告保持誠實。報告分三個部分：發生了什麼、學生說了什麼，以及團隊可以先改哪些地方。她加上自己的筆記和幾句學生說的話，在星期四晚上交出去，比截止日早了一天。"
+    },
+    {
+     "en": "On Friday morning, the team read the report together. For a long moment, nobody spoke. Lena looked at the floor, and Julian rubbed his eyes. Then Bruno Tseng, the lead developer, leaned back in his chair. \"If we fix all of this properly, we'll need at least three more weeks,\" he estimated. Julian shook his head. \"Harborview's launch date is August 20. They've already announced it to fifteen hundred students and their parents.\" Wendy turned to Iris. \"Then someone has to tell Harborview,\" she said, \"and I'd like you to help write that email.\"",
+     "zh": "星期五早上，團隊一起看這份報告。有好一陣子，沒有人說話。Lena 盯著地板，Julian 揉了揉眼睛。接著，首席工程師 曾 Bruno 往椅背一靠。「如果要把這些全部好好修完，我們至少還需要三個星期。」他估計。Julian 搖搖頭。「Harborview 的上線日是八月二十日，他們已經向一千五百個學生和家長宣布了。」Wendy 轉向 Iris。「那就得有人去告訴 Harborview。」她說，「我希望妳來幫忙寫那封信。」"
+    }
+   ],
+   "gloss": {
+    "actually": "其實；真的",
+    "added": "補充；加上",
+    "advice": "建議",
+    "after": "在…之後",
+    "afternoon": "下午",
+    "afterward": "之後",
+    "again": "再一次",
+    "ages": "年齡（複數）",
+    "all": "全部",
+    "already": "已經",
+    "announced": "宣布（過去式）",
+    "another": "另一個",
+    "answers": "回答",
+    "anything": "任何事物",
+    "app": "應用程式；App",
+    "arrived": "抵達",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "august": "八月",
+    "average": "平均的",
+    "back": "向後",
+    "bad": "壞的；不好的",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "begin": "開始",
+    "better": "更好的；比較",
+    "boy": "男孩",
+    "bruno": "Bruno（人名）",
+    "buttons": "按鈕（複數）",
+    "chair": "椅子",
+    "change": "改變",
+    "cheap": "便宜的",
+    "comment": "意見",
+    "comments": "意見（複數）",
+    "common": "常見的",
+    "date": "日期",
+    "day": "天",
+    "deadline": "截止期限",
+    "designer": "設計師",
+    "developer": "（軟體）開發人員；工程師",
+    "different": "不一樣的",
+    "drawing": "圖畫",
+    "each": "每一個",
+    "early": "早",
+    "email": "電子郵件",
+    "end": "結尾",
+    "estimated": "估計（過去式）",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "everyone": "每個人",
+    "expect": "預期",
+    "expected": "預期",
+    "expensive": "昂貴的",
+    "explained": "解釋",
+    "eyes": "眼睛",
+    "feel": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "finished": "完成了",
+    "first": "第一",
+    "fix": "修理",
+    "floor": "地板",
+    "four": "四",
+    "friday": "星期五",
+    "full": "完整的",
+    "fun": "好玩的",
+    "girl": "女孩",
+    "hand": "手",
+    "happened": "發生",
+    "harborview": "Harborview（虛構的補習班名稱）",
+    "harborview's": "Harborview 的",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "head": "頭",
+    "help": "幫忙",
+    "high": "（junior high 國中）",
+    "home": "家",
+    "homework": "功課",
+    "honest": "誠實的",
+    "hsieh": "謝（姓氏）",
+    "hundred": "百",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "iris": "Iris（人名）",
+    "julian": "Julian（人名）",
+    "junior": "（junior high 國中）",
+    "kept": "保存；持續（keep 的過去式）",
+    "kitefern": "Kitefern（虛構的公司名）",
+    "know": "認識；知道",
+    "late": "晚的",
+    "launch": "上線；推出",
+    "lead": "首席的；帶頭的",
+    "leaned": "靠過去",
+    "least": "至少（at least）",
+    "lena": "Lena（人名）",
+    "length": "長度",
+    "lesson": "（一）課",
+    "lessons": "課（複數）",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "made": "使（made them relax 讓他們放鬆）",
+    "make": "做；製作",
+    "many": "很多",
+    "maybe": "也許",
+    "meant": "意思是（過去式）",
+    "menu": "菜單",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "moment": "一下子",
+    "more": "更多",
+    "morning": "早上",
+    "most": "大部分",
+    "nearby": "附近的",
+    "need": "需要",
+    "new": "新的",
+    "news": "消息",
+    "night": "晚上",
+    "nine": "九",
+    "nobody": "沒有人",
+    "notebook": "筆記本",
+    "notes": "筆記",
+    "numbers": "數字",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "parents": "父母",
+    "participant": "參加者",
+    "participants": "參加者（複數）",
+    "points": "點數",
+    "positive": "正面的",
+    "prepared": "使準備好",
+    "problems": "問題（複數）",
+    "properly": "好好地；正確地",
+    "quietly": "小聲地",
+    "quitting": "放棄；不再使用",
+    "quotes": "引述的話（複數）",
+    "raised": "舉起",
+    "rating": "評分",
+    "read": "讀",
+    "received": "收到",
+    "relax": "放鬆",
+    "report": "報告",
+    "results": "結果（複數）",
+    "rewriting": "重寫",
+    "rubbed": "揉（過去式）",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "score": "比分；得分",
+    "screen": "螢幕；銀幕",
+    "seconds": "秒",
+    "sections": "部分（複數）",
+    "sentences": "句子（複數）",
+    "session": "（測試的）一場；一段時間",
+    "seven": "七",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "skip": "略過",
+    "small": "小的",
+    "softer": "比較委婉的",
+    "someone": "某人",
+    "something": "某個東西",
+    "sound": "聽起來",
+    "spent": "花（時間）",
+    "spoke": "說話（speak 的過去式）",
+    "stared": "盯著看（過去式）",
+    "started": "開始",
+    "still": "還是；仍然",
+    "story": "故事",
+    "students": "學生們",
+    "submitted": "投件；提交（過去式）",
+    "summary": "摘要",
+    "survey": "調查",
+    "tablet": "平板電腦",
+    "talkkite": "TalkKite（虛構的 App 名稱）",
+    "tapped": "點按（過去式）",
+    "teacher": "老師",
+    "team": "團隊",
+    "team's": "團隊的",
+    "tell": "說；告訴",
+    "test": "考試；測試",
+    "testing": "測試",
+    "they've": "他們已經（they have）",
+    "three": "三",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "together": "一起",
+    "took": "（take notes 做筆記）",
+    "tried": "試過",
+    "tseng": "曾（姓氏）",
+    "tuesday": "星期二",
+    "turned": "轉向（過去式）",
+    "tutorial": "教學導覽",
+    "twelve": "十二",
+    "twenty": "二十",
+    "twice": "兩次",
+    "typed": "打字（過去式）",
+    "uncomfortable": "不舒服的；不自在的",
+    "underlined": "畫底線（過去式）",
+    "use": "使用",
+    "user": "使用者",
+    "using": "使用",
+    "version": "版本",
+    "watched": "看著",
+    "we'll": "我們會（we will）",
+    "weeks": "星期（複數）",
+    "wendy": "Wendy（人名）",
+    "whether": "是否",
+    "while": "而；當…的時候",
+    "within": "在…之內",
+    "worked": "工作",
+    "write": "寫",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"survey\" mean?",
+     "options": [
+      "問卷調查",
+      "教學導覽",
+      "評分",
+      "截止日"
+     ],
+     "answer": 0,
+     "explain": "survey = 問卷調查。Iris prepared a short survey for the end of the session."
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "survey",
+      "surgery",
+      "service",
+      "surface"
+     ],
+     "answer": 0,
+     "explain": "survey /ˈsɝːveɪ/ 是「問卷調查」。",
+     "speak": "survey"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She ____ the report on Thursday night, a day before the deadline.",
+     "options": [
+      "submitted",
+      "skipped",
+      "stared",
+      "estimated"
+     ],
+     "answer": 0,
+     "explain": "submit = 提交、繳交。報告是「交出去」。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did the students spend on the tutorial on average?",
+     "options": [
+      "38 seconds",
+      "4 minutes",
+      "6 minutes",
+      "20 minutes"
+     ],
+     "answer": 0,
+     "explain": "問卷摘要寫 Average time spent on the tutorial: 38 seconds (full length: 4 minutes)。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the most common comment?",
+     "options": [
+      "\"too many buttons\"",
+      "\"the lessons feel like homework\"",
+      "\"The short story in Lesson 3 was fun.\"",
+      "\"I didn't know what to do after the first lesson\""
+     ],
+     "answer": 0,
+     "explain": "\"too many buttons\" 有 8 個學生提到，是最多的。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What advice did Julian give Iris about the report?",
+     "options": [
+      "Not to make the results sound better than they are",
+      "To remove the students' quotes",
+      "To wait until next week",
+      "To show it only to Wendy"
+     ],
+     "answer": 0,
+     "explain": "Julian 說 \"Don't make it sound better than it is.\"——要誠實。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Julian shake his head after Bruno's estimate?",
+     "options": [
+      "Three more weeks would go past Harborview's launch date.",
+      "He thought Bruno was lazy.",
+      "He wanted to start over completely.",
+      "He disagreed with the survey."
+     ],
+     "answer": 0,
+     "explain": "上線日是八月二十日，而且已經向家長宣布，多三週會趕不上，所以他搖頭。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Bad news early is cheap. Bad news late is expensive.\" What does Julian mean?",
+     "options": [
+      "Problems are easier to fix when you find them early.",
+      "Good reports cost a lot of money.",
+      "News websites are expensive.",
+      "You should never share bad news."
+     ],
+     "answer": 0,
+     "explain": "這裡的 cheap / expensive 指「代價」：越早發現問題，修正的代價越小。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "The user test went badly, and Iris reported the results honestly.",
+      "The students loved the new app.",
+      "Iris learned how to design buttons.",
+      "Bruno finished the app early."
+     ],
+     "answer": 0,
+     "explain": "測試結果很差（平均 2.1 分），Iris 照實寫報告，團隊因此面臨延誤。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "A New Timeline",
+   "zhTitle": "新的時程表",
+   "words": [
+    {
+     "en": "minutes",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/",
+     "zh": "會議紀錄（the minutes）",
+     "exEn": "Who will take the minutes today?",
+     "exZh": "今天誰負責寫會議紀錄？"
+    },
+    {
+     "en": "attendee",
+     "pos": "n.",
+     "ipa": "/əˌtenˈdiː/",
+     "zh": "出席者",
+     "exEn": "All attendees will receive a name card.",
+     "exZh": "所有出席者都會拿到名牌。",
+     "forms": "attendees"
+    },
+    {
+     "en": "agenda",
+     "pos": "n.",
+     "ipa": "/əˈdʒendə/",
+     "zh": "議程",
+     "exEn": "The first item on the agenda is the budget.",
+     "exZh": "議程上的第一項是預算。"
+    },
+    {
+     "en": "feature",
+     "pos": "n.",
+     "ipa": "/ˈfiːtʃɚ/",
+     "zh": "功能；特色",
+     "exEn": "This phone has a new camera feature.",
+     "exZh": "這支手機有一個新的相機功能。"
+    },
+    {
+     "en": "postpone",
+     "pos": "v.",
+     "ipa": "/poʊstˈpoʊn/",
+     "zh": "延後；延期",
+     "exEn": "The game was postponed because of rain.",
+     "exZh": "比賽因為下雨延期了。",
+     "forms": "postponed, postponing"
+    },
+    {
+     "en": "draft",
+     "pos": "n.",
+     "ipa": "/dræft/",
+     "zh": "草稿",
+     "exEn": "This is only the first draft.",
+     "exZh": "這只是初稿。"
+    },
+    {
+     "en": "revised",
+     "pos": "adj.",
+     "ipa": "/rɪˈvaɪzd/",
+     "zh": "修訂過的",
+     "exEn": "Please read the revised schedule.",
+     "exZh": "請看修訂後的時程表。"
+    },
+    {
+     "en": "timeline",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmlaɪn/",
+     "zh": "時程表；時間軸",
+     "exEn": "The project timeline is very tight.",
+     "exZh": "這個專案的時程很趕。"
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ipa": "/əˈpɑːlədʒaɪz/",
+     "zh": "道歉",
+     "exEn": "I apologize for being late.",
+     "exZh": "我為遲到道歉。"
+    },
+    {
+     "en": "regarding",
+     "pos": "prep.",
+     "ipa": "/rɪˈɡɑːrdɪŋ/",
+     "zh": "關於",
+     "exEn": "I have a question regarding my order.",
+     "exZh": "我有一個關於我訂單的問題。"
+    },
+    {
+     "en": "propose",
+     "pos": "v.",
+     "ipa": "/prəˈpoʊz/",
+     "zh": "提議",
+     "exEn": "She proposed a new plan at the meeting.",
+     "exZh": "她在會議上提出了一個新計畫。"
+    },
+    {
+     "en": "inconvenience",
+     "pos": "n.",
+     "ipa": "/ˌɪnkənˈviːniəns/",
+     "zh": "不便",
+     "exEn": "We are sorry for the inconvenience.",
+     "exZh": "造成不便，我們深感抱歉。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The launch for Harborview will be postponed by two weeks, if the client agrees.",
+     "zh": "Harborview 的上線將延後兩週，前提是客戶同意。",
+     "breakdown": [
+      [
+       "The launch for Harborview",
+       "Harborview 的上線"
+      ],
+      [
+       "will be postponed",
+       "將被延後"
+      ],
+      [
+       "by two weeks",
+       "（延後的幅度）兩週"
+      ],
+      [
+       "if the client agrees",
+       "如果客戶同意"
+      ]
+     ]
+    },
+    {
+     "en": "I am writing regarding the launch schedule for the Harborview version of TalkKite.",
+     "zh": "我寫這封信是關於 Harborview 版 TalkKite 的上線時程。",
+     "breakdown": [
+      [
+       "I am writing regarding…",
+       "我來信是關於……（商業書信常見開頭）"
+      ],
+      [
+       "the launch schedule",
+       "上線時程"
+      ],
+      [
+       "the Harborview version",
+       "Harborview 版本"
+      ]
+     ]
+    },
+    {
+     "en": "We apologize for any inconvenience this may cause.",
+     "zh": "若造成任何不便，敬請見諒。",
+     "breakdown": [
+      [
+       "We apologize for…",
+       "我們為……道歉"
+      ],
+      [
+       "any inconvenience",
+       "任何不便"
+      ],
+      [
+       "this may cause",
+       "這件事可能造成的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday, the team held a long meeting. At one point, Bruno and Lena disagreed about how many buttons the home screen really needed, and Wendy had to stop the discussion twice. Iris was asked to take the minutes. She had never done it before, so she asked Julian what to write. \"Not everything people say,\" he told her. \"Just who came, what we decided, and who will do what by when.\" When she was finished, the document looked like this. Meeting Minutes – Monday, July 20. Attendees: Wendy Shao (CEO), Julian Peng (Product), Bruno Tseng (Engineering), Lena Hsieh (Design), Iris Huang (Intern). Agenda: Response to the user test results.",
+     "zh": "星期一，團隊開了一場很長的會。有一度，Bruno 和 Lena 為了主畫面到底需要幾個按鈕而意見不合，Wendy 還得兩次打斷討論。Iris 被指派寫會議紀錄。她從來沒寫過，所以去問 Julian 要寫什麼。「不是大家說的每句話都要寫。」他告訴她。「只要寫誰出席、我們決定了什麼，還有誰要在什麼時候之前做什麼。」她寫完後，文件長這樣。會議紀錄－七月二十日星期一。出席者：邵 Wendy（執行長）、彭 Julian（產品）、曾 Bruno（工程）、謝 Lena（設計）、黃 Iris（實習生）。議程：針對使用者測試結果的因應。"
+    },
+    {
+     "en": "Decisions: (1) The tutorial will be shortened from four minutes to less than one minute. (2) The home screen will be redesigned with three main buttons instead of nine. (3) The planned chat feature will be removed from this version so that the team can focus on these changes. (4) The launch for Harborview will be postponed by two weeks, if the client agrees. Action item: Julian and Iris will draft an email to the client by Tuesday at noon, with a revised timeline attached.",
+     "zh": "決議：(1) 教學導覽從四分鐘縮短到一分鐘以內。(2) 主畫面重新設計，從九個按鈕改成三個主要按鈕。(3) 原定的聊天功能從這個版本移除，讓團隊能專心處理這些修改。(4) Harborview 的上線延後兩週，前提是客戶同意。待辦事項：Julian 和 Iris 在星期二中午前擬好給客戶的信，並附上修訂後的時程表。"
+    },
+    {
+     "en": "The revised timeline was simple. July 31: New home screen and short tutorial completed. August 11: Second user test. August 25: Final version sent to Harborview for review. September 3: Official launch (originally August 20). Bruno looked at the dates and sighed. \"Tight, but possible,\" he said, \"as long as nothing else goes wrong.\" Iris wrote the first draft of the email that night. When Julian read it the next morning, he counted the word \"sorry\" five times. \"Apologize once,\" he said, \"and then explain the plan. Clients want to know what happens next.\"",
+     "zh": "修訂後的時程表很簡單。七月三十一日：完成新主畫面和簡短教學導覽。八月十一日：第二次使用者測試。八月二十五日：最終版本交給 Harborview 審閱。九月三日：正式上線（原定八月二十日）。Bruno 看著這些日期嘆了口氣。「很趕，但做得到。」他說，「只要別再出其他狀況。」Iris 當天晚上寫好了信的初稿。隔天早上 Julian 讀的時候，數到「抱歉」這個字出現了五次。「道歉一次就好，」他說，「然後說明計畫。客戶想知道接下來會怎樣。」"
+    },
+    {
+     "en": "The final version was shorter and clearer. \"Dear Mr. Liao, I am writing regarding the launch schedule for the Harborview version of TalkKite. Our recent user test showed that several parts of the app were confusing for students. To make sure that your students have the best possible experience, we would like to propose postponing the launch from August 20 to September 3. We have already started making improvements, and a second user test is scheduled for August 11. Please see the attached timeline for details. We apologize for any inconvenience this may cause. Best regards, Julian Peng and Iris Huang.\"",
+     "zh": "最後的版本更短也更清楚。「親愛的廖先生：我寫這封信是關於 Harborview 版 TalkKite 的上線時程。我們最近的使用者測試顯示，App 有好幾個部分讓學生感到困惑。為了確保貴校學生能有最好的使用體驗，我們想提議將上線日從八月二十日延後到九月三日。我們已經開始進行改善，第二次使用者測試預定在八月十一日舉行。詳細內容請參閱附件中的時程表。若造成任何不便，敬請見諒。敬祝順心，彭 Julian、黃 Iris 敬上。」"
+    },
+    {
+     "en": "Gordon Liao, Director of Programs at Harborview Language Academy, replied within an hour. He was not pleased. Harborview had already printed flyers with the August 20 date and sent them home with every student. \"I can't accept this by email,\" he wrote. \"Let's talk tomorrow at 10 a.m. And I'd like to hear directly from the person who ran the user test.\" Julian read the reply over her shoulder. \"That's normal,\" he said. \"He's upset, but he didn't say no.\" Iris read the last sentence three more times. Then she realized that the person who ran the user test was her.",
+     "zh": "Harborview 語言學院的課程總監 廖 Gordon 不到一小時就回信了。他不太高興。Harborview 已經印好寫著八月二十日的傳單，讓每個學生帶回家了。「我沒辦法用 email 就接受這件事。」他寫道。「我們明天早上十點談一談。還有，我想直接聽聽主持使用者測試的那個人怎麼說。」Julian 從她肩膀後面看了回信。「這很正常，」他說，「他是不高興，但他沒有拒絕。」Iris 又把最後一句讀了三遍。然後她才意識到，主持使用者測試的那個人，就是她自己。"
+    }
+   ],
+   "gloss": {
+    "academy": "學院；（語言）學校",
+    "accept": "接受；錄取",
+    "action": "行動",
+    "agenda": "議程",
+    "agrees": "同意",
+    "already": "已經",
+    "any": "任何",
+    "apologize": "道歉",
+    "app": "應用程式；App",
+    "asked": "問；請求",
+    "attached": "附上（過去式）",
+    "attendees": "出席者（複數）",
+    "august": "八月",
+    "before": "在…之前",
+    "best": "最好的",
+    "bruno": "Bruno（人名）",
+    "buttons": "按鈕（複數）",
+    "came": "來（過去式）",
+    "cause": "造成",
+    "ceo": "執行長",
+    "changes": "改變",
+    "chat": "聊天",
+    "clearer": "比較清楚的",
+    "client": "客戶",
+    "clients": "客戶（複數）",
+    "completed": "完成",
+    "confusing": "令人困惑的",
+    "counted": "數（過去式）",
+    "date": "日期",
+    "dates": "日期",
+    "dear": "親愛的",
+    "decided": "決定",
+    "decisions": "決議（複數）",
+    "design": "設計",
+    "details": "細節（複數）",
+    "directly": "直接地",
+    "director": "總監；主任",
+    "disagreed": "不同意",
+    "discussion": "討論",
+    "document": "文件",
+    "done": "完成了",
+    "draft": "草稿；擬稿",
+    "else": "其他",
+    "email": "電子郵件",
+    "engineering": "工程",
+    "every": "每一個",
+    "everything": "每件事",
+    "experience": "經驗；經歷",
+    "explain": "解釋",
+    "feature": "功能",
+    "final": "最後的",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "flyers": "傳單（複數）",
+    "focus": "專心；集中",
+    "four": "四",
+    "goes": "去；通往",
+    "gordon": "Gordon（人名）",
+    "happens": "發生",
+    "harborview": "Harborview（虛構的補習班名稱）",
+    "have": "有",
+    "hear": "聽到",
+    "held": "舉行（hold 的過去式）",
+    "home": "家",
+    "hour": "小時",
+    "hsieh": "謝（姓氏）",
+    "huang": "黃（姓氏）",
+    "if": "如果（what if 萬一）",
+    "improvements": "改善（複數）",
+    "inconvenience": "不便",
+    "instead": "反而；代替",
+    "intern": "實習生",
+    "iris": "Iris（人名）",
+    "item": "（action item 待辦事項）",
+    "julian": "Julian（人名）",
+    "july": "七月",
+    "know": "認識；知道",
+    "language": "語言",
+    "last": "最後的",
+    "launch": "上線；推出",
+    "lena": "Lena（人名）",
+    "less": "更少的",
+    "liao": "廖（姓氏）",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looked": "看了",
+    "m": "（a.m. 上午／p.m. 下午）",
+    "main": "主要的",
+    "make": "做；製作",
+    "making": "製作",
+    "many": "很多",
+    "meeting": "會議",
+    "minute": "分鐘",
+    "minutes": "分鐘；（the minutes）會議紀錄",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "needed": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nine": "九",
+    "noon": "中午",
+    "normal": "正常的",
+    "nothing": "沒有東西",
+    "official": "官方的",
+    "once": "一次",
+    "one": "一；一個",
+    "originally": "原本",
+    "parts": "部分（複數）",
+    "peng": "彭（姓氏）",
+    "people": "人們",
+    "person": "人",
+    "plan": "計畫",
+    "planned": "計畫（過去式）",
+    "please": "請；拜託",
+    "pleased": "高興的",
+    "point": "（at one point 有一度）",
+    "possible": "可能的",
+    "postponed": "延後（過去分詞）",
+    "postponing": "延後",
+    "printed": "印好的",
+    "product": "產品",
+    "programs": "課程；計畫（複數）",
+    "propose": "提議",
+    "ran": "跑（run 的過去式）",
+    "read": "讀",
+    "realized": "發現；意識到",
+    "really": "真的",
+    "recent": "最近的",
+    "redesigned": "重新設計",
+    "regarding": "關於",
+    "regards": "問候；Best regards 敬祝順心",
+    "removed": "移除",
+    "replied": "回答（過去式）",
+    "reply": "回信",
+    "response": "回應；因應",
+    "results": "結果（複數）",
+    "review": "審閱",
+    "revised": "修訂過的",
+    "run": "主持",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "schedule": "時程",
+    "scheduled": "預定（過去分詞）",
+    "screen": "螢幕；銀幕",
+    "second": "第二；一秒",
+    "see": "看見",
+    "sent": "傳送（send 的過去式）",
+    "sentence": "句子",
+    "september": "九月",
+    "several": "幾個",
+    "shao": "邵（姓氏）",
+    "short": "短的",
+    "shortened": "縮短",
+    "shorter": "較短的",
+    "shoulder": "肩膀",
+    "showed": "給…看",
+    "sighed": "嘆氣（過去式）",
+    "simple": "簡單的",
+    "sorry": "抱歉",
+    "started": "開始",
+    "stop": "打斷；停止",
+    "student": "學生",
+    "students": "學生們",
+    "sure": "（make sure 確保）",
+    "take": "（take the minutes 寫會議紀錄）",
+    "talk": "說話",
+    "talkkite": "TalkKite（虛構的 App 名稱）",
+    "team": "團隊",
+    "test": "考試；測試",
+    "three": "三",
+    "tight": "（時間）很趕的",
+    "timeline": "時程表",
+    "times": "次",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "tseng": "曾（姓氏）",
+    "tuesday": "星期二",
+    "tutorial": "教學導覽",
+    "twice": "兩次",
+    "two": "二",
+    "upset": "難過的；心煩的",
+    "user": "使用者",
+    "version": "版本",
+    "want": "想要",
+    "weeks": "星期（複數）",
+    "wendy": "Wendy（人名）",
+    "will": "將會",
+    "within": "在…之內",
+    "word": "字",
+    "write": "寫",
+    "writing": "寫",
+    "wrong": "錯的；不對勁",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"postpone\" mean?",
+     "options": [
+      "延後",
+      "取消",
+      "提早",
+      "確認"
+     ],
+     "answer": 0,
+     "explain": "postpone = 延後。上線從八月二十日延到九月三日。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "postpone",
+      "postcard",
+      "posture",
+      "purpose"
+     ],
+     "answer": 0,
+     "explain": "postpone /poʊstˈpoʊn/ 是「延後」。",
+     "speak": "postpone"
+    },
+    {
+     "type": "cloze",
+     "prompt": "We ____ for any inconvenience this may cause.",
+     "options": [
+      "apologize",
+      "propose",
+      "agree",
+      "review"
+     ],
+     "answer": 0,
+     "explain": "apologize for… = 為……道歉，是商業書信的固定說法。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Julian say should go into the minutes?",
+     "options": [
+      "Who came, what was decided, and who will do what by when",
+      "Everything people say",
+      "Only the CEO's opinions",
+      "The user test survey"
+     ],
+     "answer": 0,
+     "explain": "Julian 說 Just who came, what we decided, and who will do what by when."
+    },
+    {
+     "type": "reading",
+     "prompt": "Which feature will be removed from this version?",
+     "options": [
+      "The chat feature",
+      "The tutorial",
+      "The home screen",
+      "The story in Lesson 3"
+     ],
+     "answer": 0,
+     "explain": "決議 (3)：The planned chat feature will be removed from this version."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was wrong with Iris's first draft?",
+     "options": [
+      "It said \"sorry\" too many times.",
+      "It had the wrong date.",
+      "It was sent to the wrong person.",
+      "It was too short."
+     ],
+     "answer": 0,
+     "explain": "Julian 數到 \"sorry\" 出現了五次，要她道歉一次就好。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was Gordon unhappy about the new date?",
+     "options": [
+      "Harborview had already told families about August 20.",
+      "He wanted the app even later.",
+      "He did not like the second user test.",
+      "He had never heard of TalkKite."
+     ],
+     "answer": 0,
+     "explain": "Harborview 已經印好寫著八月二十日的傳單發給每個學生，改期很麻煩。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Tight, but possible,\" Bruno said. What does \"tight\" mean here?",
+     "options": [
+      "There is very little extra time.",
+      "The office is too small.",
+      "The clothes are too small.",
+      "The plan is very safe."
+     ],
+     "answer": 0,
+     "explain": "tight 在這裡指時間「很趕」，後面說 as long as nothing else goes wrong，表示沒有多餘時間。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "The team decides to postpone the launch and asks the client",
+      "Iris writes her first story",
+      "The server breaks down",
+      "Students test the app again"
+     ],
+     "answer": 0,
+     "explain": "團隊開會決定延後上線、修訂時程，並寫信請客戶同意，結果客戶要求通話。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Iris's Idea",
+   "zhTitle": "Iris 的點子",
+   "words": [
+    {
+     "en": "straightforward",
+     "pos": "adj.",
+     "ipa": "/ˌstreɪtˈfɔːrwɚd/",
+     "zh": "坦白的；直截了當的",
+     "exEn": "Thanks for your straightforward answer.",
+     "exZh": "謝謝你坦白的回答。"
+    },
+    {
+     "en": "condition",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃən/",
+     "zh": "條件（on one condition 有一個條件）",
+     "exEn": "You can go, on one condition: be home by ten.",
+     "exZh": "你可以去，但有一個條件：十點前到家。"
+    },
+    {
+     "en": "proposal",
+     "pos": "n.",
+     "ipa": "/prəˈpoʊzəl/",
+     "zh": "提案；企劃書",
+     "exEn": "The manager accepted our proposal.",
+     "exZh": "經理接受了我們的提案。"
+    },
+    {
+     "en": "purpose",
+     "pos": "n.",
+     "ipa": "/ˈpɝːpəs/",
+     "zh": "目的",
+     "exEn": "What is the purpose of this meeting?",
+     "exZh": "這場會議的目的是什麼？"
+    },
+    {
+     "en": "preview",
+     "pos": "n.",
+     "ipa": "/ˈpriːvjuː/",
+     "zh": "搶先版；預覽",
+     "exEn": "We watched a preview of the new show.",
+     "exZh": "我們看了新節目的搶先預告。"
+    },
+    {
+     "en": "unlock",
+     "pos": "v.",
+     "ipa": "/ʌnˈlɑːk/",
+     "zh": "解鎖",
+     "exEn": "Finish this level to unlock a new map.",
+     "exZh": "破完這關就能解鎖新地圖。"
+    },
+    {
+     "en": "benefit",
+     "pos": "n.",
+     "ipa": "/ˈbenəfɪt/",
+     "zh": "好處；效益",
+     "exEn": "Reading every day has many benefits.",
+     "exZh": "每天閱讀有很多好處。",
+     "forms": "benefits"
+    },
+    {
+     "en": "budget",
+     "pos": "n.",
+     "ipa": "/ˈbʌdʒɪt/",
+     "zh": "預算",
+     "exEn": "Our budget for the party is NT$2,000.",
+     "exZh": "我們這次派對的預算是新台幣兩千元。"
+    },
+    {
+     "en": "illustration",
+     "pos": "n.",
+     "ipa": "/ˌɪləˈstreɪʃən/",
+     "zh": "插圖",
+     "exEn": "The book has beautiful illustrations.",
+     "exZh": "這本書有很漂亮的插圖。",
+     "forms": "illustrations"
+    },
+    {
+     "en": "remaining",
+     "pos": "adj.",
+     "ipa": "/rɪˈmeɪnɪŋ/",
+     "zh": "剩下的",
+     "exEn": "The remaining cookies are for you.",
+     "exZh": "剩下的餅乾給你。"
+    },
+    {
+     "en": "approve",
+     "pos": "v.",
+     "ipa": "/əˈpruːv/",
+     "zh": "核准；批准",
+     "exEn": "The teacher approved our project idea.",
+     "exZh": "老師核准了我們的專題構想。",
+     "forms": "approved"
+    },
+    {
+     "en": "responsible",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɑːnsəbəl/",
+     "zh": "負責的（be responsible for）",
+     "exEn": "Who is responsible for the class website?",
+     "exZh": "誰負責班級網站？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Gordon agreed to the new date on one condition.",
+     "zh": "Gordon 同意新日期，但有一個條件。",
+     "breakdown": [
+      [
+       "agreed to the new date",
+       "同意新日期"
+      ],
+      [
+       "on one condition",
+       "有一個條件"
+      ]
+     ]
+    },
+    {
+     "en": "This amount is within the remaining marketing budget for the quarter, which is NT$150,000.",
+     "zh": "此金額在本季剩餘的行銷預算（新台幣 150,000 元）之內。",
+     "breakdown": [
+      [
+       "This amount",
+       "這筆金額"
+      ],
+      [
+       "is within…",
+       "在……之內"
+      ],
+      [
+       "the remaining marketing budget",
+       "剩下的行銷預算"
+      ],
+      [
+       "for the quarter",
+       "本季的"
+      ],
+      [
+       "which is NT$150,000",
+       "也就是新台幣十五萬元"
+      ]
+     ]
+    },
+    {
+     "en": "Iris was sure she had made a mistake by sending the proposal at all.",
+     "zh": "Iris 很確定自己根本不該寄出那份提案。",
+     "breakdown": [
+      [
+       "was sure",
+       "很確定"
+      ],
+      [
+       "had made a mistake",
+       "犯了一個錯"
+      ],
+      [
+       "by sending the proposal",
+       "因為寄出提案"
+      ],
+      [
+       "at all",
+       "（強調）根本"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Iris prepared for the call as if it were a final exam. She wrote down every number from the survey and practiced her explanation with Lena twice. Julian told her to keep her answers short and never to guess. \"If you don't know something, say you'll find out,\" he said. At ten o'clock, Gordon Liao's face appeared on the screen. He listened without smiling while Iris described the test: the long tutorial, the nine buttons, the students who quit after six minutes. When she finished, he was quiet for a moment. \"Thank you,\" he finally said. \"That was very straightforward. I'd rather hear this now than from angry parents in August.\"",
+     "zh": "Iris 把這通電話當成期末考一樣準備。她把問卷上每個數字都寫下來，還跟 Lena 練習說明了兩次。Julian 叫她回答要簡短，而且絕對不要用猜的。「如果有不知道的事，就說妳會去查清楚。」他說。十點整，廖 Gordon 的臉出現在螢幕上。Iris 描述測試的情形時，他一直沒有笑：很長的教學導覽、九個按鈕、六分鐘就放棄的學生。她說完後，他沉默了一下。「謝謝妳，」他終於開口，「說得非常坦白。我寧願現在聽到這些，也不要八月時從生氣的家長那裡聽到。」"
+    },
+    {
+     "en": "Gordon agreed to the new date on one condition. \"Our students are expecting something on August 20,\" he explained. \"It doesn't have to be the whole app, but they need something.\" Iris looked at Julian, and Julian looked at the ceiling. Nobody had an answer yet. After the call, Iris kept thinking about the survey. She remembered the three students who had stayed until the end. All of them had mentioned the story in Lesson 3, and one had asked what happened to the characters next. That evening, she wrote a one-page proposal and sent it to Wendy and Julian before she could change her mind.",
+     "zh": "Gordon 同意新日期，但有一個條件。「我們的學生在八月二十日那天期待看到一些東西，」他解釋，「不一定要是整個 App，但總要有點東西。」Iris 看向 Julian，Julian 看向天花板。還沒有人想出答案。通話結束後，Iris 一直想著那份問卷。她想起那三個撐到最後的學生，他們全都提到了第 3 課的故事，其中一個還問角色們後來怎麼了。那天晚上，她寫了一頁的提案，趁自己還沒改變心意之前，就寄給了 Wendy 和 Julian。"
+    },
+    {
+     "en": "Proposal – TalkKite Story Mode Preview. Purpose: To give Harborview students something useful and fun on August 20, before the full launch. Target Users: About 1,500 Harborview students, ages 12 to 16. Idea: A free preview called Story Mode. Each day, students read one three-minute chapter of an original story, answer two questions, and unlock the next chapter. Benefits: Students build a daily reading habit, and Harborview keeps its promise to families. Story Mode can also become part of the full app in September.",
+     "zh": "提案－TalkKite「故事模式」搶先版。目的：在正式上線前，於八月二十日給 Harborview 的學生一個實用又好玩的東西。目標使用者：約 1,500 名 Harborview 學生，12 至 16 歲。構想：推出名為「故事模式」的免費搶先版。學生每天讀一篇三分鐘的原創故事章節，回答兩個問題，就能解鎖下一章。效益：學生養成每天閱讀的習慣，Harborview 也能對家長兌現承諾。故事模式九月時還可以成為完整 App 的一部分。"
+    },
+    {
+     "en": "Estimated Budget: Writing ten story chapters: NT$40,000. Simple illustrations: NT$30,000. Extra development time (five days): NT$50,000. Total: NT$120,000. Note: This amount is within the remaining marketing budget for the quarter, which is NT$150,000. Schedule: Chapter 1 ready by August 14; preview opens August 20. Prepared by: Iris Huang, Product Assistant.",
+     "zh": "預估預算：撰寫十個故事章節：新台幣 40,000 元。簡單插圖：新台幣 30,000 元。額外開發時間（五天）：新台幣 50,000 元。合計：新台幣 120,000 元。備註：此金額在本季剩餘的行銷預算（新台幣 150,000 元）之內。時程：第 1 章於八月十四日前完成；搶先版八月二十日開放。提案人：產品助理 黃 Iris。"
+    },
+    {
+     "en": "The next morning, Wendy called Iris into the small meeting room. Iris was sure she had made a mistake by sending the proposal at all. Instead, Wendy put it on the table and tapped it. \"Approved,\" she said. \"Gordon loved the idea when I mentioned it to him this morning. But you're responsible for the stories, and the first chapter has to be ready in two weeks.\" Iris nodded so hard that her glasses slipped. She spent the rest of the morning making a list of story ideas, each one more exciting than the last. Later that day, Bruno stopped by her desk with a worried look. \"Story Mode is great,\" he said quietly. \"But I just checked something. On launch day, fifteen hundred students will log in at the same time. Our server has never handled more than three hundred.\"",
+     "zh": "隔天早上，Wendy 把 Iris 叫進小會議室。Iris 很確定自己根本不該寄出那份提案。沒想到，Wendy 把提案放在桌上，用手指敲了敲。「核准了。」她說。「我今天早上跟 Gordon 提了這個點子，他很喜歡。不過故事由妳負責，而且第一章兩週內就要完成。」Iris 用力點頭，點到眼鏡都滑下來了。那天早上剩下的時間，她都在列故事點子，一個比一個精彩。那天稍晚，Bruno 一臉擔心地走到她桌邊。「故事模式很棒，」他小聲說，「可是我剛查了一件事。上線那天，會有一千五百個學生同時登入。我們的伺服器從來沒有應付過超過三百人。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "ages": "年齡（複數）",
+    "agreed": "同意",
+    "all": "全部",
+    "amount": "金額",
+    "angry": "生氣的",
+    "answer": "答案；回答",
+    "answers": "回答",
+    "app": "應用程式；App",
+    "appeared": "出現（過去式）",
+    "approved": "批准（過去式）",
+    "asked": "問；請求",
+    "assistant": "助理",
+    "august": "八月",
+    "become": "變成",
+    "before": "在…之前",
+    "benefits": "效益；好處（複數）",
+    "bruno": "Bruno（人名）",
+    "budget": "預算",
+    "build": "養成",
+    "buttons": "按鈕（複數）",
+    "call": "通話",
+    "called": "叫做；名為",
+    "ceiling": "天花板",
+    "change": "改變",
+    "chapter": "（書的）章",
+    "chapters": "章（複數）",
+    "characters": "角色（複數）",
+    "checked": "檢查",
+    "condition": "條件",
+    "daily": "日常的",
+    "date": "日期",
+    "day": "天",
+    "days": "天（複數）",
+    "described": "描述",
+    "desk": "書桌",
+    "development": "開發",
+    "down": "（write down 寫下）",
+    "each": "每一個",
+    "end": "結尾",
+    "estimated": "預估的",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "exam": "考試",
+    "exciting": "令人興奮的",
+    "expecting": "期待",
+    "explained": "解釋",
+    "explanation": "解釋",
+    "extra": "額外的",
+    "face": "臉",
+    "families": "家庭",
+    "fifteen": "十五",
+    "final": "最後的",
+    "finally": "最後",
+    "find": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "five": "五",
+    "free": "免費的；空閒的",
+    "full": "完整的",
+    "fun": "好玩的",
+    "give": "給",
+    "glasses": "眼鏡",
+    "gordon": "Gordon（人名）",
+    "great": "很棒的",
+    "guess": "猜測；猜",
+    "habit": "習慣",
+    "handled": "應付；處理（過去分詞）",
+    "happened": "發生",
+    "harborview": "Harborview（虛構的補習班名稱）",
+    "hard": "困難的；用力地",
+    "has": "有",
+    "have": "有",
+    "hear": "聽到",
+    "huang": "黃（姓氏）",
+    "hundred": "百",
+    "idea": "點子",
+    "ideas": "點子；想法",
+    "if": "如果（what if 萬一）",
+    "illustrations": "插圖（複數）",
+    "instead": "反而；代替",
+    "iris": "Iris（人名）",
+    "julian": "Julian（人名）",
+    "keep": "保持",
+    "keeps": "持續",
+    "kept": "保存；持續（keep 的過去式）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "later": "之後",
+    "launch": "上線；推出",
+    "lena": "Lena（人名）",
+    "lesson": "課",
+    "liao's": "廖先生的",
+    "list": "清單",
+    "listened": "聽（過去式）",
+    "log": "登入（log in）；紀錄",
+    "long": "長的；很久",
+    "look": "看起來",
+    "looked": "看了",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "making": "製作",
+    "marketing": "行銷",
+    "meeting": "會議",
+    "mentioned": "提到",
+    "mind": "心意（change one's mind 改變心意）",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "mode": "模式",
+    "moment": "一下子",
+    "more": "更多",
+    "morning": "早上",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nine": "九",
+    "nobody": "沒有人",
+    "nodded": "點頭",
+    "note": "備註",
+    "now": "現在",
+    "nt": "新台幣（NT$）",
+    "number": "數字",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "opens": "開放",
+    "original": "原創的；原本的",
+    "page": "頁",
+    "parents": "父母",
+    "part": "部分；一段",
+    "practiced": "練習了",
+    "prepared": "使準備好",
+    "preview": "搶先版；預覽",
+    "product": "產品",
+    "promise": "答應",
+    "proposal": "提案",
+    "purpose": "目的；on purpose 故意地",
+    "put": "放",
+    "quarter": "季（一年的四分之一）",
+    "questions": "問題（複數）",
+    "quiet": "安靜的",
+    "quietly": "小聲地",
+    "quit": "放棄；不再使用（過去式）",
+    "rather": "寧願（would rather）",
+    "read": "讀",
+    "reading": "閱讀",
+    "ready": "準備好的",
+    "remaining": "剩下的",
+    "remembered": "想起；記得",
+    "responsible": "負責任的",
+    "rest": "其餘的部分",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "say": "說",
+    "schedule": "時程",
+    "screen": "螢幕；銀幕",
+    "sending": "寄出",
+    "sent": "傳送（send 的過去式）",
+    "september": "九月",
+    "server": "伺服器",
+    "short": "短的",
+    "simple": "簡單的",
+    "six": "六",
+    "slipped": "滑落（過去式）",
+    "small": "小的",
+    "smiling": "微笑",
+    "something": "某個東西",
+    "spent": "花（時間）",
+    "stayed": "保持；停留",
+    "stopped": "停止了",
+    "stories": "故事",
+    "story": "故事",
+    "straightforward": "坦白的；直接的",
+    "students": "學生們",
+    "sure": "確定的",
+    "survey": "調查",
+    "table": "桌子",
+    "talkkite": "TalkKite（虛構的 App 名稱）",
+    "tapped": "輕敲（過去式）",
+    "target": "目標",
+    "ten": "十",
+    "test": "考試；測試",
+    "thank": "謝謝",
+    "thinking": "想；思考",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "total": "總計",
+    "tutorial": "教學導覽",
+    "twice": "兩次",
+    "two": "二",
+    "unlock": "解鎖",
+    "until": "直到",
+    "useful": "有用的",
+    "users": "使用者（複數）",
+    "weeks": "星期（複數）",
+    "wendy": "Wendy（人名）",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "will": "將會",
+    "within": "在…之內",
+    "without": "沒有；不帶",
+    "worried": "擔心的",
+    "writing": "寫",
+    "wrote": "寫（write 的過去式）",
+    "yet": "（not yet 還沒）",
+    "you'll": "你將會（you will）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"budget\" mean?",
+     "options": [
+      "預算",
+      "插圖",
+      "條件",
+      "提案"
+     ],
+     "answer": 0,
+     "explain": "budget = 預算。提案裡列出 Estimated Budget（預估預算）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "budget",
+      "bucket",
+      "badge",
+      "gadget"
+     ],
+     "answer": 0,
+     "explain": "budget /ˈbʌdʒɪt/ 是「預算」。",
+     "speak": "budget"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Students read one chapter, answer two questions, and ____ the next chapter.",
+     "options": [
+      "unlock",
+      "approve",
+      "estimate",
+      "apologize"
+     ],
+     "answer": 0,
+     "explain": "unlock = 解鎖。回答問題後「解鎖」下一章。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Gordon's condition for accepting the new date?",
+     "options": [
+      "His students needed something on August 20.",
+      "Kitefern had to lower its price.",
+      "Iris had to visit Harborview.",
+      "The app had to have nine buttons."
+     ],
+     "answer": 0,
+     "explain": "Gordon 說 Our students are expecting something on August 20… they need something."
+    },
+    {
+     "type": "reading",
+     "prompt": "How much money is left in the marketing budget for the quarter before Story Mode?",
+     "options": [
+      "NT$150,000",
+      "NT$120,000",
+      "NT$40,000",
+      "NT$30,000"
+     ],
+     "answer": 0,
+     "explain": "備註寫 the remaining marketing budget for the quarter, which is NT$150,000。NT$120,000 是 Story Mode 的總花費。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Iris get the idea for Story Mode?",
+     "options": [
+      "From the survey, where students said the short story was fun",
+      "From Gordon's email",
+      "From a book she read",
+      "From Bruno"
+     ],
+     "answer": 0,
+     "explain": "她想起問卷裡唯一的正面意見，以及三個學生都提到第 3 課的故事。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Iris send the proposal \"before she could change her mind\"?",
+     "options": [
+      "She was afraid she might lose her courage.",
+      "The deadline was that night.",
+      "Wendy asked for it urgently.",
+      "She wanted to go to sleep."
+     ],
+     "answer": 0,
+     "explain": "她是實習生，對自己的點子沒把握，所以趁還沒退縮之前趕快寄出。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"That was very straightforward.\" What does Gordon mean?",
+     "options": [
+      "Iris explained the problems clearly and honestly.",
+      "Iris spoke too fast.",
+      "The call was very short.",
+      "The app was easy to use."
+     ],
+     "answer": 0,
+     "explain": "straightforward = 坦白直接。後面說他寧願現在聽到真相。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "Iris's Story Mode idea is approved, but a new problem appears.",
+      "Gordon cancels the project.",
+      "Iris learns to draw illustrations.",
+      "The team celebrates the launch."
+     ],
+     "answer": 0,
+     "explain": "Iris 的提案被核准，但結尾 Bruno 發現伺服器可能撐不住上線日的人數。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Night Before",
+   "zhTitle": "發表會前一晚",
+   "words": [
+    {
+     "en": "simulate",
+     "pos": "v.",
+     "ipa": "/ˈsɪmjəleɪt/",
+     "zh": "模擬",
+     "exEn": "The game simulates driving a real bus.",
+     "exZh": "這個遊戲模擬駕駛一輛真的公車。"
+    },
+    {
+     "en": "freeze",
+     "pos": "v.",
+     "ipa": "/friːz/",
+     "zh": "（電腦）當機；凍結",
+     "exEn": "My phone froze in the middle of a call.",
+     "exZh": "我的手機在講電話講到一半時當機了。",
+     "forms": "frozen, froze"
+    },
+    {
+     "en": "incident",
+     "pos": "n.",
+     "ipa": "/ˈɪnsɪdənt/",
+     "zh": "事故；事件",
+     "exEn": "Please report any incident to the manager.",
+     "exZh": "發生任何事故請向經理報告。"
+    },
+    {
+     "en": "failure",
+     "pos": "n.",
+     "ipa": "/ˈfeɪljɚ/",
+     "zh": "失敗；故障",
+     "exEn": "A power failure stopped the train.",
+     "exZh": "一次停電讓火車停了下來。",
+     "forms": "failures"
+    },
+    {
+     "en": "respond",
+     "pos": "v.",
+     "ipa": "/rɪˈspɑːnd/",
+     "zh": "回應；反應",
+     "exEn": "The website is not responding.",
+     "exZh": "這個網站沒有回應。",
+     "forms": "responding"
+    },
+    {
+     "en": "cause",
+     "pos": "n.",
+     "ipa": "/kɑːz/",
+     "zh": "原因",
+     "exEn": "Nobody knows the cause of the fire.",
+     "exZh": "沒有人知道起火的原因。"
+    },
+    {
+     "en": "notify",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtəfaɪ/",
+     "zh": "通知",
+     "exEn": "We will notify you when your order ships.",
+     "exZh": "您的訂單出貨時，我們會通知您。",
+     "forms": "notified"
+    },
+    {
+     "en": "request",
+     "pos": "n.",
+     "ipa": "/rɪˈkwest/",
+     "zh": "請求；要求",
+     "exEn": "The hotel agreed to our request for a late checkout.",
+     "exZh": "飯店同意了我們晚點退房的要求。"
+    },
+    {
+     "en": "backup",
+     "pos": "adj.",
+     "ipa": "/ˈbækʌp/",
+     "zh": "備用的（backup plan 備案）",
+     "exEn": "Always have a backup plan.",
+     "exZh": "一定要準備一個備案。"
+    },
+    {
+     "en": "option",
+     "pos": "n.",
+     "ipa": "/ˈɑːpʃən/",
+     "zh": "選擇；方案",
+     "exEn": "We have two options: walk or take a taxi.",
+     "exZh": "我們有兩個選擇：走路或搭計程車。",
+     "forms": "options"
+    },
+    {
+     "en": "exhausted",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɑːstɪd/",
+     "zh": "筋疲力盡的",
+     "exEn": "After the race, I was exhausted.",
+     "exZh": "比賽完，我累壞了。"
+    },
+    {
+     "en": "present",
+     "pos": "v.",
+     "ipa": "/prɪˈzent/",
+     "zh": "介紹；上台報告",
+     "exEn": "Each group will present its project on Friday.",
+     "exZh": "每組星期五要上台報告專題。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "At 9 p.m., Bruno ran one final load test, using software to simulate fifteen hundred students logging in at once.",
+     "zh": "晚上九點，Bruno 進行最後一次負載測試，用軟體模擬一千五百個學生同時登入。",
+     "breakdown": [
+      [
+       "ran one final load test",
+       "進行最後一次負載測試"
+      ],
+      [
+       "using software",
+       "使用軟體（分詞構句）"
+      ],
+      [
+       "to simulate…",
+       "來模擬……"
+      ],
+      [
+       "logging in at once",
+       "同時登入"
+      ]
+     ]
+    },
+    {
+     "en": "At 11:30 p.m., Iris sent a short email to Gordon Liao explaining both options, so that he would not be surprised in the morning.",
+     "zh": "晚上十一點半，Iris 寄了一封簡短的 email 給廖 Gordon，說明這兩個方案，讓他早上不會措手不及。",
+     "breakdown": [
+      [
+       "explaining both options",
+       "說明兩個方案"
+      ],
+      [
+       "so that…",
+       "以便；好讓……"
+      ],
+      [
+       "would not be surprised",
+       "不會嚇一跳"
+      ]
+     ]
+    },
+    {
+     "en": "He wants the person who came up with Story Mode to present it on stage tomorrow, in front of three hundred students.",
+     "zh": "他希望想出故事模式的那個人，明天上台在三百個學生面前介紹它。",
+     "breakdown": [
+      [
+       "wants the person… to present it",
+       "希望那個人來介紹它"
+      ],
+      [
+       "who came up with Story Mode",
+       "想出故事模式的（關係子句）"
+      ],
+      [
+       "on stage",
+       "在台上"
+      ],
+      [
+       "in front of…",
+       "在……面前"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "By the evening of September 2, everything seemed ready. The Story Mode preview had been a success, the new home screen had passed the second user test, and three hundred students were expected at Harborview's main branch the next morning, with twelve hundred more joining online. Harborview had sent the final schedule that afternoon: doors would open at 9:30, Gordon would press a big button at 10:15 to launch the app, and Iris would help Julian at the demo table at the back of the hall. At 9 p.m., Bruno ran one final load test, using software to simulate fifteen hundred students logging in at once. Iris was still at her desk, checking the slides for the launch event.",
+     "zh": "到了九月二日晚上，一切看起來都準備好了。故事模式搶先版很成功，新主畫面也通過了第二次使用者測試，隔天早上預計有三百個學生到 Harborview 總部，另外還有一千二百人會在線上參加。Harborview 下午寄來了最終流程：九點半開放入場，Gordon 十點十五分按下一個大按鈕讓 App 上線，Iris 則在會場後方的展示桌協助 Julian。晚上九點，Bruno 進行最後一次負載測試，用軟體模擬一千五百個學生同時登入。Iris 還坐在桌前，檢查發表會要用的投影片。"
+    },
+    {
+     "en": "At 9:26, Bruno stood up so quickly that his chair rolled across the floor. The app had frozen. Iris hurried over and read the incident log on his screen. Incident Log – September 2. 9:12 p.m.: Load test started. 9:26 p.m.: Login failures began at about 1,100 users. 9:31 p.m.: Server stopped responding. 9:40 p.m.: Cause unknown. All engineers notified.",
+     "zh": "九點二十六分，Bruno 猛地站起來，椅子都滑到地板另一頭去了。App 當掉了。Iris 趕緊走過去，看著他螢幕上的事故紀錄。事故紀錄－九月二日。晚上 9:12：負載測試開始。9:26：使用者約 1,100 人時開始出現登入失敗。9:31：伺服器停止回應。9:40：原因不明，已通知所有工程師。"
+    },
+    {
+     "en": "For the next hour, the engineers searched for the cause. They checked the database, the network, and the new Story Mode code, but everything looked normal. Iris could not help with the code, so she kept reading her notes from the first user test, hoping something would be useful. Then she found it. Several students had tapped \"Back\" again and again, and each time the app had asked them to log in again. \"Bruno,\" she said, \"what happens to the server if every tap on the Back button creates a new login request?\" Bruno stared at her, then at his screen. \"It counts the same student three or four times,\" he said slowly. \"That's it.\"",
+     "zh": "接下來一個小時，工程師們拚命找原因。他們檢查了資料庫、網路和新的故事模式程式碼，但一切看起來都很正常。Iris 幫不上程式的忙，所以她一直翻看第一次使用者測試時的筆記，希望能找到有用的東西。然後她找到了。有好幾個學生一直按「返回」，而每按一次，App 就要他們重新登入。「Bruno，」她說，「如果每按一次「返回」鍵都會產生一個新的登入請求，伺服器會怎樣？」Bruno 盯著她，又盯著螢幕。「它會把同一個學生算成三、四次。」他慢慢地說，「就是這個。」"
+    },
+    {
+     "en": "While the engineers worked on a fix, Wendy asked Iris to help prepare a backup plan. If the problem could not be solved, students in the hall would log in first, and online students would join fifteen minutes later in smaller groups. At 11:30 p.m., Iris sent a short email to Gordon Liao explaining both options, so that he would not be surprised in the morning. Wendy read it before it was sent and changed only one word. Then the log continued. 12:55 a.m.: Fix applied. 1:20 a.m.: Second load test started. 1:34 a.m.: 1,500 users, no failures. 1:41 a.m.: 2,000 users, no failures.",
+     "zh": "工程師們在修問題的時候，Wendy 請 Iris 幫忙準備一個備案：如果問題解決不了，就讓會場裡的學生先登入，線上的學生十五分鐘後再分成小組陸續加入。晚上十一點半，Iris 寄了一封簡短的 email 給廖 Gordon，說明這兩個方案，讓他早上不會措手不及。Wendy 在信寄出前讀過，只改了一個字。接著，紀錄繼續往下寫。凌晨 12:55：已套用修正。1:20：第二次負載測試開始。1:34：1,500 名使用者，無失敗。1:41：2,000 名使用者，無失敗。"
+    },
+    {
+     "en": "When the last line appeared, the office filled with tired cheers. Lena handed out cold dumplings that nobody had eaten at dinner, and Bruno shook Iris's hand very seriously. \"You found the bug,\" he said. \"I'm putting your name in the log.\" Iris felt exhausted and wide awake at the same time. Before she left, Wendy stopped her at the door. \"Go home and sleep,\" she said. \"Be back by nine. Gordon sent one more request tonight. He wants the person who came up with Story Mode to present it on stage tomorrow, in front of three hundred students.\"",
+     "zh": "最後一行出現時，辦公室裡響起了疲憊的歡呼聲。Lena 把晚餐時沒人吃的冷掉的水餃拿出來分，Bruno 則非常鄭重地跟 Iris 握手。「是妳找到這個 bug 的，」他說，「我要把妳的名字寫進紀錄裡。」Iris 覺得自己累壞了，卻又清醒得不得了。她要離開時，Wendy 在門口叫住她。「回家睡覺吧。」她說。「九點前回來。Gordon 今晚又提了一個要求。他希望想出故事模式的那個人，明天上台在三百個學生面前介紹它。」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "afternoon": "下午",
+    "again": "再一次",
+    "all": "全部",
+    "app": "應用程式；App",
+    "appeared": "出現（過去式）",
+    "applied": "套用（過去分詞）",
+    "asked": "問；請求",
+    "awake": "醒著的",
+    "back": "返回（Back 鍵）",
+    "backup": "備用的（backup plan 備案）",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "big": "大的",
+    "both": "兩個都",
+    "branch": "分校；分部（main branch 總部）",
+    "bruno": "Bruno（人名）",
+    "bug": "（程式的）錯誤；蟲",
+    "button": "按鈕",
+    "came": "（come up with 想出）",
+    "cause": "原因",
+    "chair": "椅子",
+    "changed": "改變（過去式）",
+    "checked": "檢查",
+    "checking": "查看",
+    "cheers": "歡呼聲",
+    "code": "程式碼；寫程式",
+    "cold": "冰冷的",
+    "continued": "繼續（過去式）",
+    "counts": "計算",
+    "creates": "產生",
+    "database": "資料庫",
+    "demo": "展示；示範",
+    "desk": "書桌",
+    "dinner": "晚餐",
+    "door": "門",
+    "doors": "門",
+    "dumplings": "水餃（複數）",
+    "each": "每一個",
+    "eaten": "吃（eat 的過去分詞）",
+    "email": "電子郵件",
+    "engineers": "工程師（複數）",
+    "evening": "傍晚；晚上",
+    "event": "活動",
+    "every": "每一個",
+    "everything": "每件事",
+    "exhausted": "筋疲力盡的",
+    "expected": "預計（會來）",
+    "explaining": "解釋",
+    "failures": "失敗（複數）",
+    "felt": "覺得（feel 的過去式）",
+    "fifteen": "十五",
+    "filled": "充滿；擠滿",
+    "final": "最後的",
+    "first": "第一",
+    "fix": "修理",
+    "floor": "地板",
+    "found": "找到（過去式）",
+    "four": "四",
+    "front": "前面",
+    "frozen": "當機；凍結（freeze 的過去分詞）",
+    "go": "去；圍棋（Go）",
+    "gordon": "Gordon（人名）",
+    "groups": "團體；組",
+    "hall": "大廳",
+    "hand": "手",
+    "handed": "遞給（過去式）",
+    "happens": "發生",
+    "harborview": "Harborview（虛構的補習班名稱）",
+    "harborview's": "Harborview 的",
+    "help": "幫忙",
+    "home": "家",
+    "hoping": "希望",
+    "hour": "小時",
+    "hundred": "百",
+    "hurried": "趕緊（過去式）",
+    "if": "如果（what if 萬一）",
+    "incident": "事故；事件",
+    "iris": "Iris（人名）",
+    "iris's": "Iris 的",
+    "join": "參加",
+    "joining": "加入",
+    "julian": "Julian（人名）",
+    "kept": "保存；持續（keep 的過去式）",
+    "last": "最後的",
+    "later": "之後",
+    "launch": "發表；上線",
+    "left": "離開（leave 的過去式）",
+    "lena": "Lena（人名）",
+    "liao": "廖（姓氏）",
+    "line": "一行（字）",
+    "load": "負載（load test 負載測試）",
+    "log": "登入（log in）；紀錄",
+    "logging": "（log in 登入）",
+    "login": "登入",
+    "looked": "看了",
+    "m": "（a.m. 上午／p.m. 下午）",
+    "main": "主要的",
+    "minutes": "分鐘",
+    "mode": "模式",
+    "more": "更多",
+    "morning": "早上",
+    "name": "名字",
+    "network": "網路",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "nine": "九",
+    "nobody": "沒有人",
+    "normal": "正常的",
+    "notes": "筆記",
+    "notified": "通知（過去分詞）",
+    "office": "辦公室",
+    "once": "一次",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "open": "打開",
+    "options": "方案；選項（複數）",
+    "p": "（p.m. 下午）",
+    "passed": "通過",
+    "person": "人",
+    "plan": "計畫",
+    "prepare": "準備",
+    "present": "介紹；上台展示",
+    "press": "按",
+    "preview": "搶先版；預覽",
+    "problem": "問題",
+    "putting": "放",
+    "quickly": "很快地",
+    "ran": "跑（run 的過去式）",
+    "read": "讀",
+    "reading": "閱讀",
+    "ready": "準備好的",
+    "request": "請求；要求",
+    "responding": "回應",
+    "rolled": "滑動（過去式）",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "schedule": "流程；時程表",
+    "screen": "螢幕；銀幕",
+    "searched": "搜尋（過去式）",
+    "second": "第二；一秒",
+    "seemed": "似乎",
+    "sent": "傳送（send 的過去式）",
+    "september": "九月",
+    "seriously": "認真地",
+    "server": "伺服器",
+    "several": "幾個",
+    "shook": "搖（shake 的過去式）",
+    "short": "短的",
+    "simulate": "模擬",
+    "sleep": "睡覺",
+    "slides": "投影片（複數）",
+    "slowly": "慢慢地",
+    "smaller": "更小",
+    "software": "軟體",
+    "solved": "解決（過去式）",
+    "something": "某個東西",
+    "stage": "舞台",
+    "stared": "盯著看（過去式）",
+    "started": "開始",
+    "still": "還是；仍然",
+    "stood": "站（stand 的過去式）",
+    "stopped": "停止了",
+    "story": "故事",
+    "student": "學生",
+    "students": "學生們",
+    "success": "成功",
+    "surprised": "驚訝的",
+    "table": "桌子",
+    "tap": "點按",
+    "tapped": "點按（過去式）",
+    "test": "考試；測試",
+    "three": "三",
+    "time": "時間；次",
+    "times": "次",
+    "tired": "累的",
+    "tomorrow": "明天",
+    "tonight": "今晚",
+    "twelve": "十二",
+    "unknown": "不明的；未知的",
+    "useful": "有用的",
+    "user": "使用者",
+    "users": "使用者（複數）",
+    "using": "使用",
+    "wants": "想要",
+    "wendy": "Wendy（人名）",
+    "while": "而；當…的時候",
+    "wide": "（wide awake 完全清醒）",
+    "word": "字",
+    "worked": "工作"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"exhausted\" mean?",
+     "options": [
+      "筋疲力盡的",
+      "興奮的",
+      "驚訝的",
+      "擔心的"
+     ],
+     "answer": 0,
+     "explain": "exhausted = 筋疲力盡的。Iris 熬到凌晨，felt exhausted and wide awake at the same time。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "incident",
+      "accident",
+      "innocent",
+      "insistent"
+     ],
+     "answer": 0,
+     "explain": "incident /ˈɪnsɪdənt/ 是「事故；事件」。",
+     "speak": "incident"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Bruno used software to ____ fifteen hundred students logging in at once.",
+     "options": [
+      "simulate",
+      "notify",
+      "present",
+      "respond"
+     ],
+     "answer": 0,
+     "explain": "simulate = 模擬。負載測試是用軟體「模擬」大量使用者。"
+    },
+    {
+     "type": "reading",
+     "prompt": "At about how many users did login failures begin?",
+     "options": [
+      "About 1,100",
+      "About 300",
+      "About 1,500",
+      "About 2,000"
+     ],
+     "answer": 0,
+     "explain": "事故紀錄：Login failures began at about 1,100 users."
+    },
+    {
+     "type": "reading",
+     "prompt": "What caused the problem?",
+     "options": [
+      "Each tap on the Back button created a new login request.",
+      "The database was full.",
+      "The Story Mode code was broken.",
+      "The network cable was cut."
+     ],
+     "answer": 0,
+     "explain": "Iris 發現學生一直按返回，每次都要重新登入，伺服器把同一個學生算了三、四次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the backup plan?",
+     "options": [
+      "Students in the hall would log in first, and online students would join later in groups.",
+      "The launch would be postponed again.",
+      "Only 300 students would use the app.",
+      "Students would use paper instead."
+     ],
+     "answer": 0,
+     "explain": "students in the hall would log in first, and online students would join fifteen minutes later in smaller groups."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Iris email Gordon at 11:30 p.m.?",
+     "options": [
+      "So he would know the situation and not be surprised the next morning",
+      "To cancel the launch",
+      "To ask him to fix the server",
+      "To complain about Bruno"
+     ],
+     "answer": 0,
+     "explain": "文中寫 so that he would not be surprised in the morning——先讓客戶知道狀況。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Iris felt exhausted and wide awake at the same time.\" What does \"wide awake\" mean?",
+     "options": [
+      "completely awake",
+      "half asleep",
+      "very hungry",
+      "very bored"
+     ],
+     "answer": 0,
+     "explain": "wide awake = 完全清醒。她很累，但因為興奮又睡不著。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mainly about?",
+     "options": [
+      "The server problem the night before the launch and how the team fixed it",
+      "Iris's presentation on stage",
+      "Why Gordon was angry",
+      "How to write a reference letter"
+     ],
+     "answer": 0,
+     "explain": "發表會前一晚負載測試失敗，Iris 從測試筆記找到原因，團隊修好了問題。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Launch Day",
+   "zhTitle": "上線日",
+   "words": [
+    {
+     "en": "demonstrate",
+     "pos": "v.",
+     "ipa": "/ˈdemənstreɪt/",
+     "zh": "示範；展示",
+     "exEn": "The coach demonstrated the new move.",
+     "exZh": "教練示範了新動作。"
+    },
+    {
+     "en": "audience",
+     "pos": "n.",
+     "ipa": "/ˈɑːdiəns/",
+     "zh": "觀眾；聽眾",
+     "exEn": "The audience clapped for a long time.",
+     "exZh": "觀眾鼓掌了好久。"
+    },
+    {
+     "en": "officially",
+     "pos": "adv.",
+     "ipa": "/əˈfɪʃəli/",
+     "zh": "正式地",
+     "exEn": "The new library officially opens tomorrow.",
+     "exZh": "新圖書館明天正式開幕。"
+    },
+    {
+     "en": "launch",
+     "pos": "v.",
+     "ipa": "/lɑːntʃ/",
+     "zh": "推出；（產品）上線",
+     "exEn": "The company will launch a new game next month.",
+     "exZh": "這家公司下個月要推出一款新遊戲。",
+     "forms": "launched"
+    },
+    {
+     "en": "especially",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/",
+     "zh": "尤其；特別是",
+     "exEn": "I love fruit, especially mangoes.",
+     "exZh": "我喜歡水果，尤其是芒果。"
+    },
+    {
+     "en": "envelope",
+     "pos": "n.",
+     "ipa": "/ˈenvəloʊp/",
+     "zh": "信封",
+     "exEn": "Put the card in the envelope.",
+     "exZh": "把卡片放進信封裡。"
+    },
+    {
+     "en": "recommend",
+     "pos": "v.",
+     "ipa": "/ˌrekəˈmend/",
+     "zh": "推薦",
+     "exEn": "Can you recommend a good book?",
+     "exZh": "你可以推薦一本好書嗎？"
+    },
+    {
+     "en": "communicate",
+     "pos": "v.",
+     "ipa": "/kəˈmjuːnɪkeɪt/",
+     "zh": "溝通；傳達",
+     "exEn": "Good teams communicate clearly.",
+     "exZh": "好的團隊會清楚地溝通。"
+    },
+    {
+     "en": "organized",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrɡənaɪzd/",
+     "zh": "有條理的",
+     "exEn": "My sister is very organized; her desk is always neat.",
+     "exZh": "我姊姊做事很有條理，她的書桌總是很整齊。"
+    },
+    {
+     "en": "pressure",
+     "pos": "n.",
+     "ipa": "/ˈpreʃɚ/",
+     "zh": "壓力",
+     "exEn": "He stays calm under pressure.",
+     "exZh": "他在壓力下依然保持冷靜。"
+    },
+    {
+     "en": "hesitation",
+     "pos": "n.",
+     "ipa": "/ˌhezɪˈteɪʃən/",
+     "zh": "猶豫（without hesitation 毫不猶豫）",
+     "exEn": "She said yes without hesitation.",
+     "exZh": "她毫不猶豫地答應了。"
+    },
+    {
+     "en": "sincerely",
+     "pos": "adv.",
+     "ipa": "/sɪnˈsɪrli/",
+     "zh": "（書信結尾）敬上；真誠地",
+     "exEn": "I sincerely hope you feel better soon.",
+     "exZh": "我真心希望你早日康復。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I am pleased to recommend Ms. Iris Huang, who worked as a Product Assistant at Kitefern Labs from July to September.",
+     "zh": "我很榮幸推薦黃 Iris 小姐，她於七月至九月在 Kitefern Labs 擔任產品助理。",
+     "breakdown": [
+      [
+       "I am pleased to recommend…",
+       "我很榮幸推薦……（推薦信常見開頭）"
+      ],
+      [
+       "who worked as…",
+       "她擔任過……（關係子句）"
+      ],
+      [
+       "from July to September",
+       "從七月到九月"
+      ]
+     ]
+    },
+    {
+     "en": "She is honest, organized, and calm under pressure.",
+     "zh": "她誠實、做事有條理，在壓力下依然冷靜。",
+     "breakdown": [
+      [
+       "honest",
+       "誠實的"
+      ],
+      [
+       "organized",
+       "有條理的"
+      ],
+      [
+       "calm under pressure",
+       "在壓力下保持冷靜"
+      ]
+     ]
+    },
+    {
+     "en": "I recommend her without hesitation.",
+     "zh": "我毫無保留地推薦她。",
+     "breakdown": [
+      [
+       "I recommend her",
+       "我推薦她"
+      ],
+      [
+       "without hesitation",
+       "毫不猶豫地"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Iris slept for four hours. The plan had changed overnight. Instead of standing at the demo table, she would be the first person the students saw. At 7 a.m., she practiced the demo once in her bedroom in front of her mother, who asked several surprisingly good questions. At 9:45, she stood behind a curtain in Harborview's main hall, holding a tablet and listening to three hundred students talk at once. Her hands were cold. Julian gave her a thumbs-up from the side of the stage. \"Just show them what you showed us,\" he whispered. \"You already know this better than anyone.\"",
+     "zh": "Iris 只睡了四個小時。計畫一夜之間變了，她不再是站在展示桌旁，而是學生們第一個看到的人。早上七點，她在房間裡對著媽媽練習了一次展示，媽媽還問了好幾個出乎意料的好問題。九點四十五分，她站在 Harborview 大禮堂的布幕後面，手裡拿著平板，聽著三百個學生同時講話。她的手冰冰的。Julian 在舞台側邊對她比了個讚。「把妳給我們看過的東西給他們看就好，」他小聲說，「這個妳比誰都熟。」"
+    },
+    {
+     "en": "She walked out, connected the tablet to the big screen, and began to demonstrate Story Mode. She showed the audience the first chapter, in which a girl finds a strange map inside a library book. When she asked, \"Who wants to know what's on the map?\" hundreds of hands went up. One boy in the front row shouted, \"Is it a treasure map?\" and everyone laughed, including Iris. At 10:15, Gordon pressed a large button on the stage, and TalkKite officially launched. Iris watched the number of users on Bruno's laptop climb past one thousand. Nothing froze.",
+     "zh": "她走上台，把平板接上大螢幕，開始示範故事模式。她讓觀眾看第一章：一個女孩在圖書館的書裡發現了一張奇怪的地圖。當她問：「誰想知道地圖上有什麼？」好幾百隻手舉了起來。前排一個男生大喊：「是藏寶圖嗎？」大家都笑了，連 Iris 也笑了。十點十五分，Gordon 按下台上的大按鈕，TalkKite 正式上線。Iris 看著 Bruno 筆電上的使用者人數衝過一千人。什麼都沒當掉。"
+    },
+    {
+     "en": "Two days later, Julian shared a report with the whole company. Launch Report – First 48 Hours. Students who logged in: 1,463. Average session length: 14 minutes. Students who finished the first chapter of Story Mode: 82 percent. Average rating: 4.4 out of 5. Most common comment: \"I want the next chapter now.\" Below the report, Gordon had added a message: \"Our parents' group chat has never been this happy. Thank you to the whole team, and especially to Iris.\" Lena printed the report and put it on the office wall, right next to the old survey summary with its rating of 2.1.",
+     "zh": "兩天後，Julian 跟全公司分享了一份報告。上線報告－最初 48 小時。登入學生數：1,463 人。平均使用時間：14 分鐘。讀完故事模式第一章的學生：82%。平均評分：5 分中 4.4 分。最常見的意見：「我現在就想看下一章。」報告下方，Gordon 加了一段話：「我們的家長群組從來沒有這麼開心過。謝謝整個團隊，特別是 Iris。」Lena 把報告印出來貼在辦公室牆上，就在那份評分 2.1 的舊問卷摘要旁邊。"
+    },
+    {
+     "en": "Iris's internship ended the following Friday. On her last afternoon, Julian handed her an envelope. \"I wrote most of it at 2 a.m. on the night of the server problem,\" he admitted, \"while we were waiting for the second load test.\" Inside was a reference letter. \"To Whom It May Concern: I am pleased to recommend Ms. Iris Huang, who worked as a Product Assistant at Kitefern Labs from July to September. Iris ran our user testing, helped us communicate a difficult schedule change to our largest client, and proposed Story Mode, which has become the most popular feature of our app. She is honest, organized, and calm under pressure. I recommend her without hesitation. Sincerely, Julian Peng, Product Manager.\"",
+     "zh": "Iris 的實習在下一個星期五結束。最後一天下午，Julian 遞給她一個信封。「這封信大部分是我在伺服器出問題那天晚上、凌晨兩點寫的，」他坦白說，「就在我們等第二次負載測試的時候。」信封裡是一封推薦信。「敬啟者：我很榮幸推薦黃 Iris 小姐，她於七月至九月在 Kitefern Labs 擔任產品助理。Iris 主持了我們的使用者測試，協助我們向最大客戶溝通一項困難的時程變更，並提出了故事模式——它已成為我們 App 最受歡迎的功能。她誠實、做事有條理，在壓力下依然冷靜。我毫無保留地推薦她。產品經理 彭 Julian 敬上。」"
+    },
+    {
+     "en": "Iris read the letter twice on the MRT ride home. When she got off the train, she found one more email in her inbox, this time from Wendy. \"We would like to offer you a part-time position during the school year, writing new chapters for Story Mode. There is no need to answer today. But the students keep asking what's on the map.\" Iris smiled. She already knew her answer, and she already knew what was on the map.",
+     "zh": "Iris 在搭捷運回家的路上把信讀了兩遍。下車時，她發現收件匣裡又多了一封信，這次是 Wendy 寄來的。「我們想提供妳學期中的兼職職位，為故事模式撰寫新的章節。不用今天就回覆。不過，學生們一直在問地圖上到底有什麼。」Iris 笑了。她已經知道自己的答案，也早就知道地圖上有什麼了。"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "admitted": "承認",
+    "afternoon": "下午",
+    "already": "已經",
+    "answer": "答案；回答",
+    "anyone": "任何人",
+    "app": "應用程式；App",
+    "asked": "問；請求",
+    "asking": "問",
+    "assistant": "助理",
+    "audience": "觀眾",
+    "average": "平均的",
+    "become": "變成",
+    "bedroom": "臥室",
+    "began": "開始（begin 的過去式）",
+    "behind": "在…後面",
+    "below": "在…下面",
+    "better": "更好的；比較",
+    "big": "大的",
+    "book": "書",
+    "boy": "男孩",
+    "bruno's": "Bruno 的",
+    "button": "按鈕",
+    "calm": "冷靜的",
+    "change": "改變",
+    "changed": "改變（過去式）",
+    "chapter": "（書的）章",
+    "chapters": "章（複數）",
+    "chat": "聊天",
+    "client": "客戶",
+    "climb": "攀升",
+    "cold": "冰冷的",
+    "comment": "評論；評語",
+    "common": "常見的",
+    "communicate": "溝通",
+    "company": "公司",
+    "concern": "（To Whom It May Concern 敬啟者）",
+    "connected": "連上（過去式）",
+    "curtain": "布幕",
+    "days": "天（複數）",
+    "demo": "示範；展示",
+    "demonstrate": "示範；展示",
+    "difficult": "困難的",
+    "during": "在…期間",
+    "email": "電子郵件",
+    "ended": "結束",
+    "envelope": "信封",
+    "especially": "尤其",
+    "everyone": "每個人",
+    "feature": "功能",
+    "finds": "找到",
+    "finished": "完成了",
+    "first": "第一",
+    "following": "接下來的",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friday": "星期五",
+    "front": "前面",
+    "froze": "僵住（freeze 的過去式）",
+    "gave": "給（過去式）",
+    "girl": "女孩",
+    "good": "好的",
+    "gordon": "Gordon（人名）",
+    "got": "（got off 下車）",
+    "group": "團體；一群",
+    "hall": "大廳",
+    "handed": "遞給（過去式）",
+    "hands": "手（複數）",
+    "happy": "開心的",
+    "harborview's": "Harborview 的",
+    "has": "有",
+    "helped": "幫忙",
+    "hesitation": "猶豫",
+    "holding": "拿著；舉著",
+    "home": "家",
+    "honest": "誠實的",
+    "hours": "小時（複數）",
+    "huang": "黃（姓氏）",
+    "hundred": "百",
+    "hundreds": "好幾百",
+    "inbox": "收件匣",
+    "including": "包括",
+    "inside": "在裡面",
+    "instead": "反而；代替",
+    "internship": "實習",
+    "iris": "Iris（人名）",
+    "iris's": "Iris 的",
+    "julian": "Julian（人名）",
+    "july": "七月",
+    "keep": "一直（keep + V-ing）；保留",
+    "kitefern": "Kitefern（虛構的公司名）",
+    "knew": "知道；會（know 的過去式）",
+    "know": "認識；知道",
+    "labs": "實驗室（公司名的一部分）",
+    "laptop": "筆電",
+    "large": "大的",
+    "largest": "最大的",
+    "last": "最後的",
+    "later": "之後",
+    "laughed": "笑了",
+    "launch": "上線",
+    "launched": "上線；推出（過去式）",
+    "lena": "Lena（人名）",
+    "length": "長度",
+    "letter": "信",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "listening": "聽",
+    "load": "負載（load test 負載測試）",
+    "logged": "（logged in 登入過）",
+    "m": "（a.m. 上午／p.m. 下午）",
+    "main": "主要的",
+    "manager": "經理",
+    "map": "地圖",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "mode": "模式",
+    "more": "更多",
+    "most": "大部分",
+    "mother": "母親",
+    "mrt": "捷運",
+    "ms": "女士（稱呼）",
+    "need": "需要",
+    "never": "從來沒有",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "nothing": "沒有東西",
+    "now": "現在",
+    "number": "數字",
+    "offer": "提供（職位）",
+    "office": "辦公室",
+    "officially": "正式地",
+    "old": "舊的；老的",
+    "once": "一次",
+    "one": "一；一個",
+    "organized": "有條理的",
+    "overnight": "一夜之間",
+    "parents'": "家長的",
+    "part": "部分；一段",
+    "past": "超過",
+    "peng": "彭（姓氏）",
+    "percent": "百分之…",
+    "person": "人",
+    "plan": "計畫",
+    "pleased": "高興的",
+    "popular": "受歡迎的",
+    "position": "職位",
+    "practiced": "練習了",
+    "pressed": "按下（過去式）",
+    "pressure": "壓力",
+    "printed": "印好的",
+    "problem": "問題",
+    "product": "產品",
+    "proposed": "提議（過去式）",
+    "put": "放",
+    "questions": "問題（複數）",
+    "ran": "跑（run 的過去式）",
+    "rating": "評分",
+    "read": "讀",
+    "recommend": "建議；推薦",
+    "reference": "（reference letter 推薦信）",
+    "report": "報告",
+    "ride": "搭乘（交通工具）",
+    "right": "（right next to 就在…旁邊）",
+    "row": "排",
+    "saw": "看到了（see 的過去式）",
+    "schedule": "時程",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "second": "第二；一秒",
+    "september": "九月",
+    "server": "伺服器",
+    "session": "（一次的）使用時段",
+    "several": "幾個",
+    "shared": "分享（過去式）",
+    "shouted": "大喊",
+    "show": "給…看",
+    "showed": "給…看",
+    "side": "旁邊",
+    "sincerely": "真誠地；（書信結尾）敬上",
+    "slept": "睡了（sleep 的過去式）",
+    "smiled": "微笑",
+    "stage": "舞台",
+    "standing": "站著",
+    "stood": "站（stand 的過去式）",
+    "story": "故事",
+    "strange": "奇怪的",
+    "students": "學生們",
+    "summary": "摘要",
+    "surprisingly": "出人意料地",
+    "survey": "調查",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "talk": "說話",
+    "talkkite": "TalkKite（虛構的 App 名稱）",
+    "team": "團隊",
+    "test": "考試；測試",
+    "testing": "測試",
+    "thank": "謝謝",
+    "thousand": "一千",
+    "three": "三",
+    "thumbs": "大拇指（thumbs-up 比讚）",
+    "time": "時間；次",
+    "today": "今天",
+    "train": "列車",
+    "treasure": "寶藏",
+    "twice": "兩次",
+    "two": "二",
+    "under": "在…下面",
+    "user": "使用者",
+    "users": "使用者（複數）",
+    "waiting": "等待",
+    "walked": "走",
+    "wall": "牆",
+    "want": "想要",
+    "wants": "想要",
+    "watched": "看著",
+    "wendy": "Wendy（人名）",
+    "went": "去（go 的過去式）",
+    "while": "而；當…的時候",
+    "whispered": "小聲說",
+    "whole": "整個",
+    "whom": "誰（who 的受格）",
+    "without": "沒有；不帶",
+    "worked": "工作",
+    "writing": "寫",
+    "wrote": "寫（write 的過去式）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"recommend\" mean?",
+     "options": [
+      "推薦",
+      "溝通",
+      "示範",
+      "承認"
+     ],
+     "answer": 0,
+     "explain": "recommend = 推薦。reference letter（推薦信）裡寫 I am pleased to recommend Ms. Iris Huang。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "envelope",
+      "antelope",
+      "develop",
+      "telescope"
+     ],
+     "answer": 0,
+     "explain": "envelope /ˈenvəloʊp/ 是「信封」。",
+     "speak": "envelope"
+    },
+    {
+     "type": "cloze",
+     "prompt": "She walked out and began to ____ Story Mode on the big screen.",
+     "options": [
+      "demonstrate",
+      "whisper",
+      "hesitate",
+      "communicate"
+     ],
+     "answer": 0,
+     "explain": "demonstrate = 示範、展示。她在大螢幕上示範故事模式。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What percentage of students finished the first chapter of Story Mode?",
+     "options": [
+      "82 percent",
+      "44 percent",
+      "14 percent",
+      "48 percent"
+     ],
+     "answer": 0,
+     "explain": "上線報告：Students who finished the first chapter of Story Mode: 82 percent."
+    },
+    {
+     "type": "reading",
+     "prompt": "When did Julian write most of the reference letter?",
+     "options": [
+      "At 2 a.m. on the night of the server problem",
+      "On Iris's first day",
+      "On the morning of the launch",
+      "After Iris's last day"
+     ],
+     "answer": 0,
+     "explain": "Julian 說 I wrote most of it at 2 a.m. on the night of the server problem."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Wendy offer Iris at the end?",
+     "options": [
+      "A part-time position writing new Story Mode chapters",
+      "A trip to Harborview",
+      "A full-time job as a developer",
+      "A longer summer internship"
+     ],
+     "answer": 0,
+     "explain": "Wendy 的信：a part-time position during the school year, writing new chapters for Story Mode."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Lena put the new report next to the old survey summary?",
+     "options": [
+      "To show how much the app had improved",
+      "Because there was no other space",
+      "To make Iris feel bad",
+      "Because Gordon asked her to"
+     ],
+     "answer": 0,
+     "explain": "舊問卷評分 2.1，新報告 4.4，並排貼出來就能看出進步多少。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"I recommend her without hesitation.\" What does \"without hesitation\" mean?",
+     "options": [
+      "with no doubt at all",
+      "after a long time",
+      "very quietly",
+      "only a little"
+     ],
+     "answer": 0,
+     "explain": "hesitation = 猶豫；without hesitation = 毫不猶豫，表示非常肯定地推薦。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this lesson?",
+     "options": [
+      "The app launches successfully, and Iris receives a reference letter and a new offer.",
+      "The server freezes again.",
+      "Iris decides to quit university.",
+      "Gordon postpones the launch."
+     ],
+     "answer": 0,
+     "explain": "發表會成功、數據亮眼，Iris 拿到推薦信，還收到兼職邀請。"
+    }
+   ]
+  }
+ ]
+}
