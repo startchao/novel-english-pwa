@@ -421,7 +421,7 @@
   /* ---------- 首頁：今天 ---------- */
   function navHtml(active) {
     var due = srsDue().length;
-    var h = '<nav class="bottom-nav" aria-label="主選單">';
+    var h = '<nav class="top-nav" aria-label="主選單">';
     NAV.forEach(function (n) {
       h += '<button type="button" class="nav-item' + (n.id === active ? " on" : "") + '" data-action="nav" data-to="' + n.id + '"' +
         (n.id === active ? ' aria-current="page"' : "") + '><span class="ni">' + n.icon +
@@ -434,9 +434,10 @@
     var t = today();
     var st = streak();
     var html = '<header class="greet"><div><p class="hello">' + greeting() + (p.name ? "，" + esc(p.name) : "") + '！</p>' +
-      '<p class="lvl-line">挑戰等級 <b>' + levelInfo(profileLevel()).name + '</b></p></div>' +
+      '<p class="lvl-line">' + esc(levelInfo(profileLevel()).note) + '</p></div>' +
       '<div class="chips"><span class="chip flame' + (goalMet(t) ? " lit" : "") + '" title="連續天數">🔥 ' + st + '</span>' +
       '<span class="chip star" title="挑戰星星">⭐ ' + totalStars() + "</span></div></header>";
+    html += levelSwitch();
 
     var adv = levelAdvice();
     if (adv) {
@@ -502,14 +503,20 @@
     var due = srsDue().length, all = Object.keys(store.srs).length;
     html += '<button type="button" class="review-card" data-action="review"><span class="n font-display">' + due + "</span>" +
       '<span class="t">生詞本：今天要複習的字<small>' + (all ? "生詞本共 " + all + " 個字" : "讀文章時點字，按「放進生詞本」，字就會出現在這裡") + "</small></span><span>→</span></button>";
-    var recId = recommendedId();
-    if (recId && (!last || last.book !== recId)) {
-      var rb = BOOKS[recId];
-      html += '<button type="button" class="continue-card" data-action="open-book" data-book="' + esc(rb.id) + '">' + thumb(rb) +
-        '<span class="book-main"><span class="small dim">推薦你讀</span><span class="t font-display">' + esc(rb.title) + "</span>" +
-        '<span class="z">' + esc(rb.titleZh) + "・難度 " + starsHtml(bookStars(rb.id)) + "</span></span><span class=\"go\">→</span></button>";
-    }
+    html += '<div class="level-head"><h2 class="font-display">' + esc(levelInfo(profileLevel()).name) + ' 的書</h2><span>由上往下是建議閱讀順序</span></div>' +
+      bookListHtml(profileLevel()) +
+      '<button type="button" class="pill wide" data-action="nav" data-to="shelf">看其他等級的書 →</button>';
     return html;
+  }
+  // 首頁上方的等級切換，選錯了隨時可以換
+  function levelSwitch() {
+    var cur = profileLevel();
+    var h = '<div class="lv-switch"><span class="lbl">挑戰等級</span><div class="lv-chips">';
+    LEVELS.forEach(function (x) {
+      h += '<button type="button" class="lv-chip' + (x.n === cur ? " on" : "") + '" style="--lc:' + x.color + '" data-action="set-level" data-lv="' + x.n + '"' +
+        (x.n === cur ? ' aria-pressed="true"' : ' aria-pressed="false"') + ">L" + x.n + "</button>";
+    });
+    return h + "</div></div>";
   }
   function bookStars(id) { var c = catEntry(id); return c && c.stars ? c.stars : 1; }
   function thumb(b) {
@@ -531,8 +538,16 @@
     html += "</div>" + '<section class="lv-info" style="--lc:' + info.color + '"><h2 class="font-display">' + info.name + "</h2><p>" + esc(info.note) + "・適合" + esc(info.who) + "</p>" +
       '<p class="legend">由上往下是建議閱讀順序。難度 ★☆☆ 是這一級裡比較容易的，★★★ 是這一級裡比較難的。' +
       (lv === profileLevel() ? "" : "") + "</p></section>";
+    html += bookListHtml(lv);
+    html += '<section class="tip-card"><h2 class="font-display">把這個網站加到手機主畫面</h2>' +
+      "<p>iPhone：用 Safari 開啟，點「分享」，選「加入主畫面」。<br />Android：用 Chrome 開啟，點右上角「⋮」，選「加到主畫面」。</p></section>";
+    return html;
+  }
+
+  function bookListHtml(lv) {
+    var html = "";
     var books = levelBooks(lv);
-    if (!books.length) return html + '<p class="empty-level">新故事準備中</p>';
+    if (!books.length) return '<p class="empty-level">新故事準備中</p>';
     var recId = recommendedId();
     html += '<ol class="book-list">';
     books.forEach(function (c, i) {
@@ -554,8 +569,6 @@
         '<span class="bar"><i style="width:' + pct + '%"></i></span><span class="small dim">已讀 ' + rd + " / " + b.lessons.length + "</span></span></button></li>";
     });
     html += "</ol>";
-    html += '<section class="tip-card"><h2 class="font-display">把這個網站加到手機主畫面</h2>' +
-      "<p>iPhone：用 Safari 開啟，點「分享」，選「加入主畫面」。<br />Android：用 Chrome 開啟，點右上角「⋮」，選「加到主畫面」。</p></section>";
     return html;
   }
 
@@ -599,7 +612,8 @@
         '<span class="ob-sample font-display">' + esc(x.sample) + "</span></button>";
     });
     html += '</div><button type="button" class="cta-btn wide" data-action="ob-save"' + (lv ? "" : " disabled") + ">" + (lv ? "開始！" : "先選一個等級") + "</button>" +
-      (p.level ? '<button type="button" class="pill" data-action="nav" data-to="me">取消</button>' : "") + "</section>";
+      (p.level ? '<button type="button" class="pill wide" data-action="nav" data-to="home">取消，回到今天</button>'
+        : '<button type="button" class="pill wide" data-action="ob-skip">先逛逛，之後再選（先用 L1）</button>') + "</section>";
     return html;
   }
 
@@ -1147,7 +1161,7 @@
     else if (view === "me") { html = renderMe(); nav = "me"; }
     else if (view === "progress") { html = renderProgress(); nav = "me"; }
     else if (view === "onboard") html = renderOnboard();
-    app.innerHTML = html + (nav ? navHtml(nav) : "");
+    app.innerHTML = (nav ? navHtml(nav) : "") + html;
     document.body.classList.toggle("has-nav", !!nav);
     renderSheet();
     if (scrollTop) window.scrollTo(0, 0);
@@ -1205,13 +1219,16 @@
       case "set-level":
         var nl = parseInt(el.getAttribute("data-lv"), 10);
         if (nl > profileLevel()) store.profile.leveledUp = true;
-        store.profile.level = nl; shelfLevel = 0; saveStore(); render(true); break;
+        store.profile.level = nl; shelfLevel = 0; saveStore(); render(false); break;
       case "snooze-advice": store.profile.adviceSnooze = addDays(today(), 7); saveStore(); render(false); break;
       case "onboard": view = "onboard"; obLevel = 0; render(true); break;
       case "ob-level":
         var nin = document.getElementById("nameInput");
         if (nin) store.profile.name = nin.value.trim().slice(0, 12);
-        obLevel = parseInt(el.getAttribute("data-lv"), 10); render(false); break;
+        obLevel = parseInt(el.getAttribute("data-lv"), 10); render(false);
+        var sv = document.querySelector('[data-action="ob-save"]');
+        try { if (sv && sv.scrollIntoView) sv.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
+        break;
       case "ob-save":
         var ni = document.getElementById("nameInput");
         var lvv = obLevel || store.profile.level;
@@ -1221,6 +1238,7 @@
           store.profile.level = lvv; obLevel = 0; shelfLevel = 0; saveStore(); view = "home"; render(true);
         }
         break;
+      case "ob-skip": store.profile.level = 1; saveStore(); view = "home"; render(true); break;
       case "close-badges": newBadges = []; renderSheet(); break;
       case "open-book":
         bookId = el.getAttribute("data-book"); lessonN = null; view = "book";
