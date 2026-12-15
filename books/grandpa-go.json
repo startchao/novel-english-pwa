@@ -1,0 +1,1873 @@
+{
+ "id": "grandpa-go",
+ "level": 1,
+ "title": "Grandpa's Go Board",
+ "titleZh": "爺爺的圍棋盤",
+ "author": "原創故事",
+ "levelNote": "L1・國一入門・每課約 210–240 字、6 個生字",
+ "passLine": 0.8,
+ "accent": "#b5895a",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "暑假被送到鄉下爺爺家的柏文，平板只剩一格訊號。爺爺搬出一塊木頭棋盤：黑白棋子，竟然跟他最愛的策略遊戲好像！兩週後的社區圍棋賽，搭檔不能講話，祖孫倆要怎麼靠棋子「對話」？",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Only One Bar",
+   "zhTitle": "訊號只剩一格",
+   "words": [
+    {
+     "en": "vacation",
+     "pos": "n.",
+     "ipa": "/veɪˈkeɪʃən/",
+     "zh": "假期",
+     "exEn": "We go to the beach every summer vacation.",
+     "exZh": "我們每年暑假都會去海邊。"
+    },
+    {
+     "en": "strategy",
+     "pos": "n.",
+     "ipa": "/ˈstrætədʒi/",
+     "zh": "策略",
+     "exEn": "Do you have a strategy for the test?",
+     "exZh": "你對這次考試有什麼策略嗎？"
+    },
+    {
+     "en": "field",
+     "pos": "n.",
+     "ipa": "/fild/",
+     "zh": "田地",
+     "exEn": "The farmer works in the field all day.",
+     "exZh": "那位農夫整天在田裡工作。"
+    },
+    {
+     "en": "signal",
+     "pos": "n.",
+     "ipa": "/ˈsɪɡnəl/",
+     "zh": "（手機、網路的）訊號",
+     "exEn": "My phone has no signal in the mountains.",
+     "exZh": "我的手機在山上沒有訊號。"
+    },
+    {
+     "en": "board",
+     "pos": "n.",
+     "ipa": "/bɔrd/",
+     "zh": "棋盤；板子",
+     "exEn": "Put the board on the table, please.",
+     "exZh": "請把棋盤放到桌上。"
+    },
+    {
+     "en": "stone",
+     "pos": "n.",
+     "ipa": "/stoʊn/",
+     "zh": "石頭；（圍棋的）棋子",
+     "exEn": "He finds a smooth stone by the river.",
+     "exZh": "他在河邊找到一顆光滑的石頭。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "There is only one bar of signal.",
+     "zh": "訊號只剩一格。",
+     "breakdown": [
+      [
+       "there is",
+       "有"
+      ],
+      [
+       "only one bar",
+       "只有一格"
+      ],
+      [
+       "of signal",
+       "訊號的"
+      ]
+     ]
+    },
+    {
+     "en": "It is older than any computer.",
+     "zh": "它比任何一台電腦都還要老。",
+     "breakdown": [
+      [
+       "older than",
+       "比……老"
+      ],
+      [
+       "any computer",
+       "任何一台電腦"
+      ]
+     ]
+    },
+    {
+     "en": "He is playing Tile Kingdom, his favorite strategy game.",
+     "zh": "他在玩《磚塊王國》，這是他最愛的策略遊戲。",
+     "breakdown": [
+      [
+       "is playing",
+       "正在玩"
+      ],
+      [
+       "his favorite",
+       "他最喜歡的"
+      ],
+      [
+       "strategy game",
+       "策略遊戲"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "It is the first day of summer vacation. Bowen is thirteen, and he is in the back seat of Mom's car. His eyes are on his tablet. He is playing Tile Kingdom, his favorite strategy game. In the game, he builds walls and takes land on a big map. He is very good at it.",
+     "zh": "今天是暑假的第一天。柏文十三歲，他坐在媽媽車子的後座，眼睛一直盯著平板。他在玩《磚塊王國》，這是他最愛的策略遊戲。在遊戲裡，他要蓋城牆，在一張大地圖上搶地盤。他玩得超厲害。"
+    },
+    {
+     "en": "Mom stops the car in front of an old brick house. There are rice fields everywhere. \"Here we are,\" she says. \"You can stay with Grandpa for two weeks.\" Mom has to work in Taipei this summer. Bowen gets out of the car and looks at his tablet again. There is only one bar of signal.",
+     "zh": "媽媽把車停在一間老磚房前面。四周到處都是稻田。「到囉，」她說，「你可以在爺爺家住兩個禮拜。」媽媽這個暑假要在台北上班。柏文下了車，又看了一眼平板。訊號只剩一格。"
+    },
+    {
+     "en": "Grandpa comes out with a big smile. \"Bowen! You are so tall now!\" Inside, the house is cool and quiet. There is no Wi-Fi. There is a fan, an old TV, and many plants. Bowen sits on the sofa. \"What do I do here all day?\" he asks.",
+     "zh": "爺爺笑咪咪地走出來。「柏文！你長這麼高了！」屋子裡又涼又安靜。沒有 Wi-Fi，只有一台電風扇、一台舊電視，還有很多盆栽。柏文坐在沙發上。「我每天在這裡要幹嘛啊？」他問。"
+    },
+    {
+     "en": "Mom drives away after lunch. That evening, Grandpa puts a wooden board on the table. It has many black lines. Next to it, there are two small bowls. One bowl has black stones, and the other has white stones. \"This is Go,\" says Grandpa. \"It is older than any computer. Do you want to learn?\" Bowen looks at his tablet. The signal is gone. \"Okay,\" he says. \"Just one game.\"",
+     "zh": "媽媽吃完午餐就開車走了。那天晚上，爺爺把一塊木頭棋盤放到桌上，上面有很多黑色的線。棋盤旁邊有兩個小碗，一個碗裡裝黑色的棋子，另一個裝白色的棋子。「這是圍棋，」爺爺說，「它比任何一台電腦都還要老。你想學嗎？」柏文看看平板，訊號整個沒了。「好啦，」他說，「只下一盤喔。」"
+    },
+    {
+     "en": "Grandpa laughs. \"Everyone says that,\" he says.",
+     "zh": "爺爺哈哈大笑。「每個人都這樣說，」他說。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "any": "任何",
+    "asks": "問",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bar": "（訊號的）一格",
+    "big": "大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "bowl": "碗；棋罐",
+    "bowls": "碗",
+    "brick": "磚塊",
+    "builds": "蓋；建造",
+    "car": "車",
+    "comes": "來",
+    "computer": "電腦",
+    "cool": "涼爽的",
+    "day": "天",
+    "drives": "開車",
+    "evening": "傍晚；晚上",
+    "everyone": "每個人",
+    "everywhere": "到處",
+    "eyes": "眼睛",
+    "fan": "電風扇",
+    "favorite": "最喜歡的",
+    "fields": "田地（rice fields 稻田）",
+    "first": "第一",
+    "front": "前面",
+    "game": "比賽；一盤棋；遊戲",
+    "gets": "（gets out of 下車）",
+    "go": "圍棋（Go）；去",
+    "gone": "進行；不見了（go 的過去分詞）",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "has": "有",
+    "here": "這裡",
+    "house": "房子",
+    "inside": "在裡面",
+    "land": "土地；地盤",
+    "laughs": "笑",
+    "learn": "學習",
+    "lines": "線（複數）",
+    "looks": "看；看起來",
+    "lunch": "午餐",
+    "many": "很多",
+    "map": "地圖",
+    "mom": "媽媽",
+    "mom's": "媽媽的",
+    "next": "旁邊；下一個",
+    "now": "現在",
+    "okay": "好的",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "plants": "植物；盆栽",
+    "playing": "玩；下（棋）",
+    "puts": "放",
+    "quiet": "安靜的",
+    "rice": "稻米（rice fields 稻田）",
+    "says": "說",
+    "seat": "座位",
+    "signal": "訊號",
+    "sits": "坐",
+    "small": "小的",
+    "smile": "微笑",
+    "sofa": "沙發",
+    "stay": "住；待",
+    "stones": "棋子（複數）",
+    "stops": "停止",
+    "strategy": "策略",
+    "summer": "夏天；暑假",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "taipei": "台北",
+    "takes": "佔領；拿",
+    "tall": "高的",
+    "thirteen": "十三",
+    "two": "二",
+    "vacation": "假期（summer vacation 暑假）",
+    "walls": "牆；城牆",
+    "want": "想要",
+    "weeks": "星期（複數）",
+    "white": "白色的",
+    "wooden": "木頭做的",
+    "work": "工作；作品"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"signal\" mean?",
+     "options": [
+      "電池",
+      "地圖",
+      "螢幕",
+      "訊號"
+     ],
+     "answer": 3,
+     "explain": "signal = 訊號。爺爺家只有一格訊號，所以平板很難上網。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "simple",
+      "sandal",
+      "signal",
+      "single"
+     ],
+     "answer": 2,
+     "explain": "signal 是「訊號」。single 是單一的，simple 是簡單的，sandal 是涼鞋。",
+     "speak": "signal"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Grandpa puts a wooden ____ on the table.",
+     "options": [
+      "tablet",
+      "board",
+      "map",
+      "fan"
+     ],
+     "answer": 1,
+     "explain": "爺爺把一塊木頭棋盤（board）放在桌上，上面有很多黑色的線。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long will Bowen stay with Grandpa?",
+     "options": [
+      "Two weeks",
+      "Two days",
+      "All summer",
+      "One month"
+     ],
+     "answer": 0,
+     "explain": "\"You can stay with Grandpa for two weeks.\"（你可以在爺爺家住兩個禮拜。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is in the two small bowls?",
+     "options": [
+      "Rice and tea",
+      "Watermelon and candy",
+      "Pens and paper",
+      "Black stones and white stones"
+     ],
+     "answer": 3,
+     "explain": "一個碗裝黑色棋子，另一個碗裝白色棋子。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Grandpa laugh when Bowen says \"Just one game\"?",
+     "options": [
+      "He does not like Go.",
+      "He wants to play on the tablet.",
+      "He thinks Bowen will want to play more games.",
+      "He thinks Bowen is very rude."
+     ],
+     "answer": 2,
+     "explain": "爺爺說「每個人都這樣說」，意思是大家說只玩一盤，最後都會想再玩，所以他覺得柏文也會愛上圍棋。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Grandpa buys a new computer.",
+      "Bowen comes to Grandpa's house and sees a Go board.",
+      "Bowen wins a game of Tile Kingdom.",
+      "Mom and Bowen go to Taipei."
+     ],
+     "answer": 1,
+     "explain": "這課講柏文來到鄉下爺爺家，沒有網路，爺爺拿出圍棋棋盤要教他。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Black and White",
+   "zhTitle": "黑與白",
+   "words": [
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/rul/",
+     "zh": "規則",
+     "exEn": "Please read the rules before you start.",
+     "exZh": "開始之前請先讀規則。"
+    },
+    {
+     "en": "turn",
+     "pos": "n.",
+     "ipa": "/tɝn/",
+     "zh": "輪流；輪到的機會",
+     "exEn": "It is your turn now.",
+     "exZh": "現在輪到你了。"
+    },
+    {
+     "en": "surround",
+     "pos": "v.",
+     "ipa": "/səˈraʊnd/",
+     "zh": "包圍；圍住",
+     "exEn": "Tall trees surround the small house.",
+     "exZh": "高高的樹圍繞著那間小房子。"
+    },
+    {
+     "en": "capture",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃɚ/",
+     "zh": "（棋）吃掉；抓住",
+     "exEn": "In chess, you can capture the other player's pieces.",
+     "exZh": "下西洋棋時，你可以吃掉對方的棋子。"
+    },
+    {
+     "en": "space",
+     "pos": "n.",
+     "ipa": "/speɪs/",
+     "zh": "空間；地盤",
+     "exEn": "There is not much space in my room.",
+     "exZh": "我的房間沒有很多空間。"
+    },
+    {
+     "en": "point",
+     "pos": "n.",
+     "ipa": "/pɔɪnt/",
+     "zh": "點；（比賽的）分數",
+     "exEn": "Our team wins by two points.",
+     "exZh": "我們隊贏了兩分。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We take turns.",
+     "zh": "我們輪流下。",
+     "breakdown": [
+      [
+       "take turns",
+       "輪流"
+      ]
+     ]
+    },
+    {
+     "en": "If you surround my stones, you capture them.",
+     "zh": "如果你把我的棋子圍起來，就可以吃掉它們。",
+     "breakdown": [
+      [
+       "if",
+       "如果"
+      ],
+      [
+       "surround my stones",
+       "圍住我的棋子"
+      ],
+      [
+       "capture them",
+       "吃掉它們"
+      ]
+     ]
+    },
+    {
+     "en": "At the end, the player with more space wins.",
+     "zh": "到最後，地盤比較大的人就贏了。",
+     "breakdown": [
+      [
+       "at the end",
+       "到最後"
+      ],
+      [
+       "the player with more space",
+       "地盤比較大的玩家"
+      ],
+      [
+       "wins",
+       "贏"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The next morning, Bowen wakes up early. A rooster is crowing outside. He checks his tablet. Still one bar. He sighs and walks to the kitchen. Grandpa is already at the table with the Go board.",
+     "zh": "隔天早上，柏文很早就醒了。外面有一隻公雞在啼叫。他看了一下平板，還是只有一格。他嘆了一口氣，走進廚房。爺爺已經坐在桌邊，圍棋棋盤也擺好了。"
+    },
+    {
+     "en": "\"First, the rules,\" says Grandpa. \"You play black, and I play white. We take turns. You put one stone on the board, and then I put one stone. Stones go on the points where two lines meet, not in the boxes.\" Bowen nods. That sounds easy.",
+     "zh": "「先講規則，」爺爺說，「你下黑棋，我下白棋。我們輪流下。你放一顆棋子在棋盤上，然後換我放一顆。棋子要下在兩條線交叉的點上，不是下在格子裡。」柏文點點頭。聽起來很簡單嘛。"
+    },
+    {
+     "en": "\"Here is the important part,\" Grandpa says. \"If you surround my stones, you capture them. You take them off the board. At the end, the player with more space wins.\" He moves his hand over the board. \"Space is like land. Who has more land?\"",
+     "zh": "「這是最重要的部分，」爺爺說，「如果你把我的棋子圍起來，就可以吃掉它們，把它們從棋盤上拿走。到最後，地盤比較大的人就贏了。」他把手在棋盤上方移動。「地盤就像土地一樣。看誰的土地多？」"
+    },
+    {
+     "en": "They start. Bowen puts his stones in a long line across the middle. Grandpa's white stones move quietly around them. Soon, four black stones have no open points. Grandpa picks them up one by one. \"Captured,\" he says with a smile. Then it happens again, and again. After twenty minutes, the board is mostly white.",
+     "zh": "他們開始下了。柏文把棋子排成一長條，橫過棋盤中間。爺爺的白棋悄悄地繞到它們旁邊。沒多久，四顆黑棋旁邊已經沒有空的點了。爺爺一顆一顆把它們撿起來。「被吃掉囉，」他笑著說。接著又發生一次，再一次。二十分鐘後，棋盤上幾乎全是白棋。"
+    },
+    {
+     "en": "Bowen's face is red. In Tile Kingdom, he never loses this fast. \"One more game,\" he says. Grandpa raises one finger. \"First, eat your breakfast. Then I will tell you a secret about corners.\"",
+     "zh": "柏文的臉都紅了。玩《磚塊王國》的時候，他從來沒有輸得這麼快過。「再一盤，」他說。爺爺舉起一根手指。「先吃早餐。吃完我再告訴你一個關於角落的祕密。」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "again": "再一次",
+    "already": "已經",
+    "around": "在…周圍；到處",
+    "bar": "（訊號的）一格",
+    "black": "黑色的",
+    "board": "棋盤",
+    "boxes": "格子（複數）",
+    "breakfast": "早餐",
+    "capture": "（圍棋）吃掉",
+    "captured": "被吃掉了",
+    "checks": "檢查",
+    "corners": "角（複數）",
+    "crowing": "（公雞）啼叫",
+    "early": "早",
+    "easy": "簡單的",
+    "eat": "吃",
+    "end": "結尾",
+    "face": "臉",
+    "fast": "快的；很快地",
+    "finger": "手指",
+    "first": "第一",
+    "four": "四",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "圍棋（Go）；（棋子）放在",
+    "grandpa": "爺爺",
+    "hand": "手",
+    "happens": "發生",
+    "has": "有",
+    "have": "有",
+    "here": "這裡",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "kitchen": "廚房",
+    "land": "土地；地盤",
+    "like": "喜歡；像",
+    "line": "一排；一條線",
+    "lines": "線（複數）",
+    "long": "長的；很久",
+    "loses": "輸",
+    "meet": "交會；碰在一起",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "more": "更多",
+    "morning": "早上",
+    "mostly": "大部分",
+    "move": "移動",
+    "moves": "移動",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "nods": "點頭",
+    "one": "一；一個",
+    "open": "打開",
+    "outside": "在…外面",
+    "part": "部分；一段",
+    "picks": "（picks up 撿起）",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "points": "（棋盤上線的交叉）點",
+    "put": "放",
+    "puts": "放",
+    "quietly": "悄悄地",
+    "raises": "抬起；挑起",
+    "red": "紅色的",
+    "rooster": "公雞",
+    "rules": "規則",
+    "says": "說",
+    "secret": "祕密",
+    "sighs": "嘆氣",
+    "smile": "微笑",
+    "soon": "很快",
+    "sounds": "聽起來",
+    "space": "地盤；空間",
+    "start": "開始",
+    "still": "還是；仍然",
+    "stone": "棋子",
+    "stones": "棋子（複數）",
+    "surround": "包圍；圍住",
+    "table": "桌子",
+    "tablet": "平板電腦",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "tell": "說；告訴",
+    "turns": "輪流（take turns）",
+    "twenty": "二十",
+    "two": "二",
+    "wakes": "醒來",
+    "walks": "走",
+    "white": "白色的",
+    "will": "將會",
+    "wins": "贏"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"surround\" mean?",
+     "options": [
+      "拿起",
+      "數數",
+      "圍住",
+      "跳過"
+     ],
+     "answer": 2,
+     "explain": "surround = 圍住、包圍。把對方的棋子圍起來就可以吃掉。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pasture",
+      "capture",
+      "captain",
+      "picture"
+     ],
+     "answer": 1,
+     "explain": "capture 是「吃掉；抓住」。captain 是隊長，picture 是圖片，pasture 是牧場。",
+     "speak": "capture"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Stones go on the ____ where two lines meet.",
+     "options": [
+      "points",
+      "boxes",
+      "bowls",
+      "walls"
+     ],
+     "answer": 0,
+     "explain": "棋子要下在兩條線交叉的點（points）上，不是格子裡。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which color does Bowen play?",
+     "options": [
+      "White",
+      "Red",
+      "Both colors",
+      "Black"
+     ],
+     "answer": 3,
+     "explain": "\"You play black, and I play white.\" 柏文下黑棋。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Grandpa do with the captured stones?",
+     "options": [
+      "He puts them in the middle.",
+      "He paints them white.",
+      "He takes them off the board.",
+      "He gives them back to Bowen."
+     ],
+     "answer": 2,
+     "explain": "被吃掉的棋子要從棋盤上拿走，爺爺一顆一顆把它們撿起來。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why is Bowen's face red?",
+     "options": [
+      "He eats something spicy.",
+      "He is upset because he loses so fast.",
+      "He is very hot from the sun.",
+      "He is sick."
+     ],
+     "answer": 1,
+     "explain": "他玩《磚塊王國》從沒輸這麼快，所以覺得不甘心、不好意思，臉才會紅。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Grandpa teaches Bowen the rules, and Bowen loses his first game.",
+      "Bowen teaches Grandpa a tablet game.",
+      "Bowen finds Wi-Fi in the kitchen.",
+      "Grandpa and Bowen cook breakfast."
+     ],
+     "answer": 0,
+     "explain": "這課爺爺教柏文圍棋規則，柏文第一盤就輸得很慘。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Just Like My Game",
+   "zhTitle": "跟我的遊戲好像",
+   "words": [
+    {
+     "en": "corner",
+     "pos": "n.",
+     "ipa": "/ˈkɔrnɚ/",
+     "zh": "角落",
+     "exEn": "The cat sleeps in the corner of the room.",
+     "exZh": "那隻貓睡在房間的角落。"
+    },
+    {
+     "en": "edge",
+     "pos": "n.",
+     "ipa": "/ɛdʒ/",
+     "zh": "邊緣",
+     "exEn": "Don't stand too close to the edge.",
+     "exZh": "不要站得太靠近邊緣。"
+    },
+    {
+     "en": "shape",
+     "pos": "n.",
+     "ipa": "/ʃeɪp/",
+     "zh": "形狀",
+     "exEn": "This cookie has the shape of a star.",
+     "exZh": "這塊餅乾是星星的形狀。"
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "ipa": "/prəˈtɛkt/",
+     "zh": "保護；守住",
+     "exEn": "A helmet protects your head.",
+     "exZh": "安全帽可以保護你的頭。"
+    },
+    {
+     "en": "poster",
+     "pos": "n.",
+     "ipa": "/ˈpoʊstɚ/",
+     "zh": "海報",
+     "exEn": "There is a big poster on the classroom wall.",
+     "exZh": "教室的牆上有一張大海報。"
+    },
+    {
+     "en": "contest",
+     "pos": "n.",
+     "ipa": "/ˈkɑntɛst/",
+     "zh": "比賽",
+     "exEn": "She wins first place in the singing contest.",
+     "exZh": "她在歌唱比賽拿到第一名。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The edge of the board is like a wall.",
+     "zh": "棋盤的邊就像一道牆。",
+     "breakdown": [
+      [
+       "the edge of the board",
+       "棋盤的邊"
+      ],
+      [
+       "is like",
+       "就像"
+      ],
+      [
+       "a wall",
+       "一道牆"
+      ]
+     ]
+    },
+    {
+     "en": "Bowen still loses, but only by a few points.",
+     "zh": "柏文還是輸了，但只輸幾目。",
+     "breakdown": [
+      [
+       "still",
+       "還是"
+      ],
+      [
+       "loses",
+       "輸"
+      ],
+      [
+       "only by a few points",
+       "只差幾分（目）"
+      ]
+     ]
+    },
+    {
+     "en": "Now you think like a Go player.",
+     "zh": "你現在像個下圍棋的人了。",
+     "breakdown": [
+      [
+       "think like",
+       "像……一樣思考"
+      ],
+      [
+       "a Go player",
+       "下圍棋的人"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "After breakfast, Grandpa puts four stones in the four corners. \"Corners are the easiest places to build,\" he says. \"The edge of the board is like a wall. In a corner, you already have two walls.\" Bowen stares at the board. Something about this feels very familiar.",
+     "zh": "吃完早餐，爺爺在四個角落各放了一顆棋子。「角落是最容易圍地的地方，」他說，「棋盤的邊就像一道牆。在角落，你已經有兩道牆了。」柏文盯著棋盤。這種感覺好熟悉。"
+    },
+    {
+     "en": "\"Wait,\" he says. He opens Tile Kingdom on his tablet. The game is slow, but the map comes up. \"Look, Grandpa. In my game, I always start in a corner too. I build walls first. Then I grow into the middle.\" Grandpa puts on his glasses and looks closely. \"Hmm. Your game is a little like Go,\" he says. \"But Go is much older. Maybe your game copies us!\"",
+     "zh": "「等一下，」他說。他在平板上打開《磚塊王國》。遊戲跑得很慢，但地圖還是跑出來了。「爺爺你看。在我的遊戲裡，我也都是從角落開始。我先蓋牆，然後再往中間擴張。」爺爺戴上眼鏡，靠近仔細看。「嗯，你的遊戲有一點像圍棋，」他說，「不過圍棋老多了。說不定是你的遊戲抄我們的！」"
+    },
+    {
+     "en": "They play again. This time, Bowen does not rush to the middle. He takes a corner and makes a strong shape. When the white stones come close, Bowen protects his land. The game is much longer. Bowen still loses, but only by a few points. Grandpa nods slowly. \"Good. Now you think like a Go player.\"",
+     "zh": "他們又下了一盤。這一次，柏文沒有急著衝到中間。他先佔一個角，排出一個很穩的形狀。白棋靠近的時候，柏文就守住自己的地盤。這盤棋下得久多了。柏文還是輸了，但只輸幾目。爺爺慢慢地點頭。「很好。你現在像個下圍棋的人了。」"
+    },
+    {
+     "en": "In the afternoon, they ride bikes to the market for a watermelon. On the wall of the old temple, there is a red poster. Grandpa stops his bike and reads it out loud. \"Summer Go Contest. Saturday, August 10. Teams of two: one player over sixty, one player under fifteen.\" He turns and looks at Bowen. His eyes are shining.",
+     "zh": "下午，他們騎腳踏車去市場買西瓜。老廟的牆上貼著一張紅色的海報。爺爺停下腳踏車，大聲唸出來：「夏日圍棋賽。八月十日星期六。兩人一隊：一位六十歲以上，一位十五歲以下。」他轉過頭看著柏文，眼睛閃閃發亮。"
+    },
+    {
+     "en": "Bowen holds the watermelon tightly. \"Grandpa, I just learned yesterday!\"",
+     "zh": "柏文緊緊抱著西瓜。「爺爺，我昨天才剛學耶！」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "already": "已經",
+    "always": "總是；永遠",
+    "august": "八月",
+    "bike": "腳踏車",
+    "bikes": "腳踏車（複數）",
+    "board": "棋盤",
+    "breakfast": "早餐",
+    "build": "蓋；（圍棋）圍地",
+    "close": "近的；接近的",
+    "closely": "仔細地",
+    "come": "來",
+    "comes": "來",
+    "contest": "比賽",
+    "copies": "抄襲；模仿",
+    "corner": "角落",
+    "corners": "角（複數）",
+    "easiest": "最簡單的",
+    "edge": "邊緣",
+    "eyes": "眼睛",
+    "familiar": "熟悉的",
+    "feels": "覺得",
+    "few": "一些；少數",
+    "fifteen": "十五",
+    "first": "第一",
+    "four": "四",
+    "game": "比賽；一盤棋；遊戲",
+    "glasses": "眼鏡",
+    "go": "圍棋（Go）",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "grow": "擴張；長大",
+    "have": "有",
+    "holds": "拿著",
+    "land": "土地；地盤",
+    "learned": "學會了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "longer": "更久的",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "loses": "輸",
+    "loud": "（out loud 大聲地）",
+    "makes": "做",
+    "map": "地圖",
+    "market": "市場",
+    "maybe": "也許",
+    "middle": "中間",
+    "much": "很多",
+    "nods": "點頭",
+    "now": "現在",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "only": "只有",
+    "opens": "打開",
+    "places": "地方（複數）",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "points": "（圍棋的）目；分數",
+    "poster": "海報",
+    "protects": "保護；守住",
+    "puts": "放",
+    "reads": "讀",
+    "red": "紅色的",
+    "ride": "騎",
+    "rush": "衝；急著去",
+    "saturday": "星期六",
+    "says": "說",
+    "shape": "形狀；（棋的）棋形",
+    "shining": "閃閃發亮",
+    "sixty": "六十",
+    "slow": "慢的",
+    "slowly": "慢慢地",
+    "something": "某個東西",
+    "stares": "盯著看",
+    "start": "開始",
+    "still": "還是；仍然",
+    "stones": "棋子（複數）",
+    "stops": "停止",
+    "strong": "強的；穩固的",
+    "summer": "夏天；暑假",
+    "tablet": "平板電腦",
+    "takes": "佔（takes a corner 佔一個角）",
+    "teams": "隊；組",
+    "temple": "廟",
+    "think": "想；思考",
+    "tightly": "緊緊地",
+    "time": "時間；次",
+    "turns": "輪流（take turns）；轉動",
+    "two": "二",
+    "under": "在…下面",
+    "wait": "等",
+    "wall": "牆",
+    "walls": "牆",
+    "watermelon": "西瓜",
+    "white": "白色的",
+    "yesterday": "昨天"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"protect\" mean?",
+     "options": [
+      "打開",
+      "保護",
+      "放棄",
+      "蓋房子"
+     ],
+     "answer": 1,
+     "explain": "protect = 保護、守住。白棋靠近時，柏文守住自己的地盤。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "corner",
+      "cover",
+      "caller",
+      "cooler"
+     ],
+     "answer": 0,
+     "explain": "corner 是「角落」。cover 是蓋子，caller 是打電話的人，cooler 是冰桶。",
+     "speak": "corner"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Corners are the ____ places to build.",
+     "options": [
+      "smallest",
+      "hardest",
+      "slowest",
+      "easiest"
+     ],
+     "answer": 3,
+     "explain": "爺爺說角落是最容易（easiest）圍地的地方，因為已經有兩道牆。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What do Bowen and Grandpa buy at the market?",
+     "options": [
+      "Some tea",
+      "A poster",
+      "A watermelon",
+      "A new board"
+     ],
+     "answer": 2,
+     "explain": "They ride bikes to the market for a watermelon.（他們騎腳踏車去市場買西瓜。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who can be on a team in the contest?",
+     "options": [
+      "Only people from Taipei",
+      "One player over sixty and one player under fifteen",
+      "Two players under fifteen",
+      "Two players over sixty"
+     ],
+     "answer": 1,
+     "explain": "海報寫：兩人一隊，一位六十歲以上，一位十五歲以下。"
+    },
+    {
+     "type": "guess",
+     "prompt": "Something about this feels very \"familiar.\" What does \"familiar\" mean here?",
+     "options": [
+      "熟悉的",
+      "危險的",
+      "無聊的",
+      "便宜的"
+     ],
+     "answer": 0,
+     "explain": "柏文發現圍棋跟他的遊戲很像，好像以前看過，所以 familiar 是「熟悉的」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Bowen beats Grandpa for the first time.",
+      "Grandpa learns to play Tile Kingdom.",
+      "Bowen loses his tablet at the market.",
+      "Bowen sees that Go is like his game, and Grandpa finds a contest."
+     ],
+     "answer": 3,
+     "explain": "這課柏文發現圍棋跟他的策略遊戲很像，最後爺爺看到圍棋比賽的海報。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Stones That Talk",
+   "zhTitle": "會說話的棋子",
+   "words": [
+    {
+     "en": "puzzle",
+     "pos": "n.",
+     "ipa": "/ˈpʌzəl/",
+     "zh": "謎題；（棋的）題目",
+     "exEn": "This puzzle is too hard for me.",
+     "exZh": "這個謎題對我來說太難了。"
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/",
+     "zh": "錯誤",
+     "exEn": "Everyone makes mistakes sometimes.",
+     "exZh": "每個人有時候都會犯錯。"
+    },
+    {
+     "en": "battery",
+     "pos": "n.",
+     "ipa": "/ˈbætəri/",
+     "zh": "電池",
+     "exEn": "My phone battery is almost dead.",
+     "exZh": "我的手機快沒電了。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到；發現",
+     "exEn": "Did you notice his new shoes?",
+     "exZh": "你有注意到他的新鞋嗎？"
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ipa": "/ˈnɝvəs/",
+     "zh": "緊張的",
+     "exEn": "I feel nervous before a big test.",
+     "exZh": "大考前我會覺得很緊張。"
+    },
+    {
+     "en": "partner",
+     "pos": "n.",
+     "ipa": "/ˈpɑrtnɚ/",
+     "zh": "搭檔；夥伴",
+     "exEn": "Find a partner and practice together.",
+     "exZh": "找一個搭檔一起練習。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He does not notice until the next morning.",
+     "zh": "他一直到隔天早上才發現。",
+     "breakdown": [
+      [
+       "does not notice",
+       "沒有注意到"
+      ],
+      [
+       "until",
+       "直到"
+      ],
+      [
+       "the next morning",
+       "隔天早上"
+      ]
+     ]
+    },
+    {
+     "en": "Every evening, they look at their games again and find their mistakes.",
+     "zh": "每天晚上，他們把下過的棋再看一遍，找出自己的錯誤。",
+     "breakdown": [
+      [
+       "every evening",
+       "每天晚上"
+      ],
+      [
+       "look at ... again",
+       "再看一遍"
+      ],
+      [
+       "find their mistakes",
+       "找出他們的錯誤"
+      ]
+     ]
+    },
+    {
+     "en": "Partners cannot talk during the game.",
+     "zh": "搭檔在比賽中不能講話。",
+     "breakdown": [
+      [
+       "partners",
+       "搭檔"
+      ],
+      [
+       "cannot talk",
+       "不能講話"
+      ],
+      [
+       "during the game",
+       "在比賽中"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Grandpa signs them up the next day. The contest is in twelve days, so Grandpa makes a plan. Every morning, they play two games. Every afternoon, Bowen does Go puzzles from an old book. Every evening, they look at their games again and find their mistakes.",
+     "zh": "隔天，爺爺就幫他們報名了。比賽在十二天後，所以爺爺訂了一個計畫。每天早上，他們下兩盤棋。每天下午，柏文做一本舊書裡的圍棋題目。每天晚上，他們把下過的棋再看一遍，找出自己的錯誤。"
+    },
+    {
+     "en": "At first, Bowen still plays Tile Kingdom at night. But slowly, something changes. One evening, his tablet battery dies. He does not notice until the next morning. He is too busy with a puzzle about a group of white stones.",
+     "zh": "一開始，柏文晚上還是會玩《磚塊王國》。但是慢慢地，有些事情改變了。有一天晚上，他的平板沒電了。他一直到隔天早上才發現。因為他忙著解一題關於一群白棋的題目。"
+    },
+    {
+     "en": "Grandpa's friend Mr. Tsai lives down the road. He often comes over for tea and watches them play. Mr. Tsai is a strong player. His granddaughter, Tingyu, is also in the contest. \"Tingyu goes to a Go school in Tainan,\" he says. \"She plays very fast.\" Bowen feels a little nervous. Grandpa only laughs. \"Fast is not always good,\" he says.",
+     "zh": "爺爺的朋友蔡伯伯住在同一條路上。他常常過來喝茶，看他們下棋。蔡伯伯是個很強的棋手。他的孫女婷羽也要參加比賽。「婷羽在台南上圍棋教室，」他說，「她下得很快。」柏文覺得有點緊張。爺爺只是笑笑。「快不一定好，」他說。"
+    },
+    {
+     "en": "That night, Grandpa explains a special rule. In this contest, the two players on a team take turns with the same color. \"First I play a black stone, then the other team plays, and then you play a black stone,\" he says. \"And one more thing. Partners cannot talk during the game. Not one word.\" Bowen's mouth falls open. \"Then how do I know your plan?\"",
+     "zh": "那天晚上，爺爺解釋了一條特別的規則。在這場比賽裡，同一隊的兩個人要輪流下同一種顏色。「先是我下一顆黑棋，接著對方下，然後換你下一顆黑棋，」他說，「還有一件事。搭檔在比賽中不能講話，一個字都不行。」柏文的嘴巴張得大大的。「那我要怎麼知道你的計畫？」"
+    },
+    {
+     "en": "Grandpa taps the board. \"Watch my stones. They will talk to you.\"",
+     "zh": "爺爺輕輕敲了敲棋盤。「看我的棋子。它們會跟你說話。」"
+    }
+   ],
+   "gloss": {
+    "afternoon": "下午",
+    "again": "再一次",
+    "always": "總是；永遠",
+    "battery": "電池",
+    "black": "黑色的",
+    "board": "棋盤",
+    "book": "書",
+    "busy": "忙碌的",
+    "cannot": "不能",
+    "changes": "改變",
+    "color": "顏色",
+    "comes": "來",
+    "contest": "比賽",
+    "day": "天",
+    "days": "天（複數）",
+    "dies": "（電池）沒電",
+    "down": "（down the road 在同一條路上）",
+    "during": "在…期間",
+    "evening": "傍晚；晚上",
+    "every": "每一個",
+    "explains": "解釋",
+    "falls": "（falls open 張開）",
+    "fast": "快的；很快地",
+    "feels": "覺得",
+    "find": "找到",
+    "first": "第一",
+    "friend": "朋友",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "go": "圍棋（Go）",
+    "goes": "去；通往",
+    "good": "好的",
+    "granddaughter": "孫女",
+    "grandpa": "爺爺",
+    "group": "（棋的）一群",
+    "know": "認識；知道",
+    "laughs": "笑",
+    "little": "一點；小的",
+    "lives": "住",
+    "look": "看起來",
+    "makes": "做",
+    "mistakes": "錯誤",
+    "more": "更多",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "mr": "先生（稱呼）",
+    "nervous": "緊張的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "notice": "注意到",
+    "often": "常常",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "other": "其他的",
+    "plan": "計畫",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "plays": "玩；下（棋）",
+    "puzzle": "題目；謎題",
+    "puzzles": "（圍棋的）題目；謎題",
+    "road": "路",
+    "rule": "規則",
+    "same": "一樣的",
+    "says": "說",
+    "school": "學校",
+    "signs": "（signs up 幫……報名）",
+    "slowly": "慢慢地",
+    "something": "某個東西",
+    "special": "特別的",
+    "still": "還是；仍然",
+    "stone": "棋子",
+    "stones": "棋子（複數）",
+    "strong": "強的；厲害的",
+    "tablet": "平板電腦",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "talk": "說話",
+    "taps": "輕敲",
+    "tea": "茶",
+    "team": "隊伍",
+    "thing": "事情；東西",
+    "turns": "輪流（take turns）；轉動",
+    "twelve": "十二",
+    "two": "二",
+    "until": "直到",
+    "watch": "看",
+    "watches": "看；注意",
+    "white": "白色的",
+    "will": "將會",
+    "word": "字"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"nervous\" mean?",
+     "options": [
+      "緊張的",
+      "生氣的",
+      "開心的",
+      "想睡的"
+     ],
+     "answer": 0,
+     "explain": "nervous = 緊張的。聽到婷羽很強、下很快，柏文有點緊張。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "puddle",
+      "purple",
+      "pulse",
+      "puzzle"
+     ],
+     "answer": 3,
+     "explain": "puzzle 是「謎題」。puddle 是水坑，purple 是紫色，pulse 是脈搏。",
+     "speak": "puzzle"
+    },
+    {
+     "type": "cloze",
+     "prompt": "One evening, his tablet ____ dies.",
+     "options": [
+      "partner",
+      "poster",
+      "battery",
+      "puzzle"
+     ],
+     "answer": 2,
+     "explain": "平板的電池（battery）沒電了，說 battery dies。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Bowen do every afternoon?",
+     "options": [
+      "He drinks tea with Mr. Tsai.",
+      "He does Go puzzles from an old book.",
+      "He plays Tile Kingdom.",
+      "He swims in the river."
+     ],
+     "answer": 1,
+     "explain": "Every afternoon, Bowen does Go puzzles from an old book.（每天下午做舊書裡的圍棋題目。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who is Tingyu?",
+     "options": [
+      "Mr. Tsai's granddaughter",
+      "Bowen's sister",
+      "Grandpa's teacher",
+      "A girl from Bowen's class"
+     ],
+     "answer": 0,
+     "explain": "His granddaughter, Tingyu, is also in the contest.（蔡伯伯的孫女婷羽也要參賽。）"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why does Bowen not notice that his battery is dead?",
+     "options": [
+      "He is sleeping all day.",
+      "Grandpa hides the tablet.",
+      "He has a new phone.",
+      "He is more interested in Go now."
+     ],
+     "answer": 3,
+     "explain": "他忙著解圍棋題目，已經不太在意平板了，代表他開始喜歡圍棋。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Mr. Tsai teaches Bowen to play fast.",
+      "Bowen breaks his tablet.",
+      "Bowen practices hard and learns a special contest rule.",
+      "Bowen and Grandpa go to Tainan."
+     ],
+     "answer": 2,
+     "explain": "這課講柏文每天認真練習、開始迷上圍棋，還知道比賽中搭檔不能講話。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Big Day",
+   "zhTitle": "比賽日",
+   "words": [
+    {
+     "en": "tent",
+     "pos": "n.",
+     "ipa": "/tɛnt/",
+     "zh": "帳篷",
+     "exEn": "We sleep in a tent when we go camping.",
+     "exZh": "我們去露營的時候睡在帳篷裡。"
+    },
+    {
+     "en": "crowd",
+     "pos": "v.",
+     "ipa": "/kraʊd/",
+     "zh": "擠；聚集",
+     "exEn": "Fans crowd around the singer.",
+     "exZh": "粉絲們擠在歌手的周圍。"
+    },
+    {
+     "en": "final",
+     "pos": "n.",
+     "ipa": "/ˈfaɪnəl/",
+     "zh": "決賽",
+     "exEn": "Our class team is in the final!",
+     "exZh": "我們班的隊伍打進決賽了！"
+    },
+    {
+     "en": "bow",
+     "pos": "v.",
+     "ipa": "/baʊ/",
+     "zh": "鞠躬",
+     "exEn": "The students bow to the teacher.",
+     "exZh": "學生們向老師鞠躬。"
+    },
+    {
+     "en": "politely",
+     "pos": "adv.",
+     "ipa": "/pəˈlaɪtli/",
+     "zh": "有禮貌地",
+     "exEn": "He asks for help politely.",
+     "exZh": "他很有禮貌地請人幫忙。"
+    },
+    {
+     "en": "cut",
+     "pos": "v.",
+     "ipa": "/kʌt/",
+     "zh": "切；切斷",
+     "exEn": "Please cut the cake into eight pieces.",
+     "exZh": "請把蛋糕切成八塊。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He is thirteen, after all.",
+     "zh": "畢竟，他已經十三歲了。",
+     "breakdown": [
+      [
+       "after all",
+       "畢竟"
+      ]
+     ]
+    },
+    {
+     "en": "People crowd around the last table.",
+     "zh": "大家擠在最後一張桌子旁邊圍觀。",
+     "breakdown": [
+      [
+       "crowd around",
+       "擠在……周圍"
+      ],
+      [
+       "the last table",
+       "最後一張桌子"
+      ]
+     ]
+    },
+    {
+     "en": "Now Tingyu can cut his group in two.",
+     "zh": "現在婷羽可以把他的棋切成兩半。",
+     "breakdown": [
+      [
+       "cut ... in two",
+       "把……切成兩半"
+      ],
+      [
+       "his group",
+       "他的那群棋"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday morning, the temple square is full of people. There are ten tables under a big tent. Old men wave paper fans. Little kids run between the tables. Bowen holds Grandpa's hand for a second, and then he lets go. He is thirteen, after all.",
+     "zh": "星期六早上，廟前廣場擠滿了人。一個大帳篷底下擺了十張桌子。老先生們搧著紙扇，小朋友在桌子之間跑來跑去。柏文握了一下爺爺的手，然後就放開了。畢竟，他已經十三歲了。"
+    },
+    {
+     "en": "The first game is against a grandma and her little grandson. Bowen and Grandpa win easily. The second game is harder. The other team is a quiet man and a girl with glasses. But Bowen remembers the corners. He watches Grandpa's stones and follows the plan. They win again, by six points.",
+     "zh": "第一盤的對手是一位奶奶和她的小孫子。柏文和爺爺輕鬆就贏了。第二盤比較難。對手是一位安靜的先生和一個戴眼鏡的女生。可是柏文記得角落的重要。他看著爺爺的棋子，照著計畫下。他們又贏了，贏了六目。"
+    },
+    {
+     "en": "Now it is the final. People crowd around the last table. On the other side sit Mr. Tsai and Tingyu. Tingyu bows politely. Then she plays very fast, just like Mr. Tsai said. Click, click, click. Her stones are sharp and smart.",
+     "zh": "現在是決賽了。大家擠在最後一張桌子旁邊圍觀。對面坐的是蔡伯伯和婷羽。婷羽很有禮貌地鞠了個躬。接著她下得非常快，就像蔡伯伯說的那樣。喀、喀、喀。她的每一步都又銳利又聰明。"
+    },
+    {
+     "en": "The game is close for a long time. Then Bowen sees a white group in the middle. He thinks he can capture it, so he puts his stone down quickly. A second later, his stomach drops. It is a mistake! Now Tingyu can cut his group in two. He looks up at Grandpa. Grandpa cannot say anything. He only looks at the board and sits very still.",
+     "zh": "這盤棋很長一段時間都難分高下。後來，柏文看到中間有一群白棋。他以為自己可以吃掉它，就很快地把棋子放下去。過了一秒，他的心一沉。下錯了！現在婷羽可以把他的棋切成兩半。他抬頭看爺爺。爺爺什麼都不能說，只是看著棋盤，一動也不動地坐著。"
+    },
+    {
+     "en": "Then, slowly, Grandpa picks up a black stone.",
+     "zh": "接著，爺爺慢慢地拿起一顆黑棋。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "anything": "任何事物",
+    "around": "在…周圍；到處",
+    "between": "在…之間",
+    "big": "大的",
+    "black": "黑色的",
+    "board": "棋盤",
+    "bows": "鞠躬",
+    "cannot": "不能",
+    "capture": "（圍棋）吃掉",
+    "click": "喀（聲音）",
+    "close": "勢均力敵的；差不多的",
+    "corners": "角（複數）",
+    "crowd": "擠；聚集",
+    "cut": "切斷；切開",
+    "down": "（puts down 放下）",
+    "drops": "往下掉",
+    "easily": "容易地",
+    "fans": "扇子（複數）",
+    "fast": "快的；很快地",
+    "final": "決賽",
+    "first": "第一",
+    "follows": "跟著；照著",
+    "full": "滿的",
+    "game": "比賽；一盤棋；遊戲",
+    "girl": "女孩",
+    "glasses": "眼鏡",
+    "go": "（let go 放手）",
+    "grandma": "奶奶；外婆",
+    "grandpa": "爺爺",
+    "grandson": "孫子",
+    "group": "（棋的）一群",
+    "hand": "手",
+    "harder": "更難的",
+    "holds": "拿著",
+    "kids": "小孩（複數）",
+    "last": "最後的",
+    "later": "之後",
+    "lets": "讓（lets go 放開）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "man": "男人",
+    "men": "男人（man 的複數）",
+    "middle": "中間",
+    "mistake": "錯誤",
+    "morning": "早上",
+    "mr": "先生（稱呼）",
+    "now": "現在",
+    "old": "舊的；老的",
+    "only": "只有",
+    "other": "其他的",
+    "paper": "紙；考卷",
+    "people": "人們",
+    "picks": "（picks up 拿起）",
+    "plan": "計畫",
+    "plays": "玩；下（棋）",
+    "points": "（圍棋的）目；分數",
+    "politely": "有禮貌地",
+    "puts": "放",
+    "quickly": "很快地",
+    "quiet": "安靜的",
+    "remembers": "記得",
+    "run": "跑",
+    "said": "說（say 的過去式）",
+    "saturday": "星期六",
+    "say": "說",
+    "second": "一秒",
+    "sees": "看到",
+    "sharp": "銳利的",
+    "side": "那一邊",
+    "sit": "坐",
+    "sits": "坐",
+    "six": "六",
+    "slowly": "慢慢地",
+    "smart": "聰明的",
+    "square": "廣場",
+    "still": "不動的；靜止的",
+    "stomach": "胃（his stomach drops 心一沉）",
+    "stone": "棋子",
+    "stones": "棋子（複數）",
+    "table": "桌子",
+    "tables": "桌子",
+    "team": "隊伍",
+    "temple": "廟",
+    "ten": "十",
+    "tent": "帳篷",
+    "thinks": "想",
+    "thirteen": "十三",
+    "time": "時間；次",
+    "two": "二",
+    "under": "在…下面",
+    "watches": "看；注意",
+    "wave": "揮動；搧",
+    "white": "白色的",
+    "win": "贏"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"final\" mean in this lesson?",
+     "options": [
+      "第一盤",
+      "休息時間",
+      "最後一顆棋",
+      "決賽"
+     ],
+     "answer": 3,
+     "explain": "Now it is the final. 這裡的 final 是名詞「決賽」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "crown",
+      "crow",
+      "crowd",
+      "cloud"
+     ],
+     "answer": 2,
+     "explain": "crowd 是「擠；人群」。cloud 是雲，crown 是皇冠，crow 是烏鴉。",
+     "speak": "crowd"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Tingyu bows ____ before the game.",
+     "options": [
+      "sadly",
+      "politely",
+      "angrily",
+      "loudly"
+     ],
+     "answer": 1,
+     "explain": "婷羽很有禮貌地（politely）鞠躬。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How many points do they win the second game by?",
+     "options": [
+      "Six",
+      "One",
+      "Ten",
+      "Two"
+     ],
+     "answer": 0,
+     "explain": "They win again, by six points.（他們又贏了，贏六目。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What mistake does Bowen make?",
+     "options": [
+      "He forgets to bow.",
+      "He talks to Grandpa.",
+      "He plays a white stone.",
+      "He tries to capture a white group too quickly."
+     ],
+     "answer": 3,
+     "explain": "他以為能吃掉中間的白棋，下得太快，結果反而讓自己的棋可能被切斷。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why can't Grandpa tell Bowen what to do?",
+     "options": [
+      "Grandpa does not see the mistake.",
+      "Grandpa is angry with Bowen.",
+      "Partners cannot talk during the game.",
+      "Grandpa is asleep."
+     ],
+     "answer": 2,
+     "explain": "比賽規則是搭檔不能講話，所以爺爺只能用棋子「說話」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "The contest is canceled because of rain.",
+      "Bowen and Grandpa reach the final, but Bowen makes a mistake.",
+      "Bowen and Grandpa lose their first game.",
+      "Tingyu helps Bowen in the game."
+     ],
+     "answer": 1,
+     "explain": "這課柏文和爺爺一路贏進決賽，可是柏文在決賽下錯一步。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "One Last Stone",
+   "zhTitle": "最後一顆棋子",
+   "words": [
+    {
+     "en": "strange",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/",
+     "zh": "奇怪的",
+     "exEn": "I hear a strange sound at night.",
+     "exZh": "我晚上聽到一個奇怪的聲音。"
+    },
+    {
+     "en": "attack",
+     "pos": "v.",
+     "ipa": "/əˈtæk/",
+     "zh": "（棋）攻擊",
+     "exEn": "In the game, you can attack the other team's castle.",
+     "exZh": "在遊戲裡，你可以攻擊對方的城堡。"
+    },
+    {
+     "en": "trade",
+     "pos": "n.",
+     "ipa": "/treɪd/",
+     "zh": "交換",
+     "exEn": "Let's make a trade: my apple for your banana.",
+     "exZh": "我們來交換吧：我的蘋果換你的香蕉。"
+    },
+    {
+     "en": "silent",
+     "pos": "adj.",
+     "ipa": "/ˈsaɪlənt/",
+     "zh": "安靜無聲的",
+     "exEn": "The library is silent.",
+     "exZh": "圖書館裡很安靜。"
+    },
+    {
+     "en": "judge",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/",
+     "zh": "裁判；評審",
+     "exEn": "The judge gives her ten points.",
+     "exZh": "評審給她十分。"
+    },
+    {
+     "en": "count",
+     "pos": "v.",
+     "ipa": "/kaʊnt/",
+     "zh": "數；計算",
+     "exEn": "Can you count to ten in English?",
+     "exZh": "你會用英文從一數到十嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "At first, Bowen does not understand.",
+     "zh": "一開始，柏文看不懂。",
+     "breakdown": [
+      [
+       "at first",
+       "一開始"
+      ],
+      [
+       "does not understand",
+       "看不懂；不明白"
+      ]
+     ]
+    },
+    {
+     "en": "But Bowen feels like they are talking all the time, with black stones.",
+     "zh": "但柏文覺得他們一直都在對話，用黑色的棋子。",
+     "breakdown": [
+      [
+       "feels like",
+       "覺得好像"
+      ],
+      [
+       "all the time",
+       "一直"
+      ],
+      [
+       "with black stones",
+       "用黑色的棋子"
+      ]
+     ]
+    },
+    {
+     "en": "Mr. Tsai and Tingyu win, by only one point.",
+     "zh": "蔡伯伯和婷羽贏了，只贏一目。",
+     "breakdown": [
+      [
+       "win",
+       "贏"
+      ],
+      [
+       "by only one point",
+       "只差一分（一目）"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Grandpa does not try to save Bowen's group. Instead, his stone goes to a strange place, far away on the right side. At first, Bowen does not understand. Then he sees it. If Tingyu cuts his group, Grandpa's stone can attack her white stones in the corner. It is a trade.",
+     "zh": "爺爺沒有去救柏文的那群棋。他把棋子下在一個很奇怪的地方，遠遠的右邊。一開始，柏文看不懂。接著他看出來了。如果婷羽把他的棋切斷，爺爺那顆棋就可以攻擊她角落的白棋。這是一個交換。"
+    },
+    {
+     "en": "Tingyu sees it too. She stops playing fast and thinks for a long time. The crowd is silent. In the end, she protects her corner, and Bowen's group is safe. He can breathe again.",
+     "zh": "婷羽也看出來了。她不再下得那麼快，想了好久。圍觀的人都安靜無聲。最後，她選擇守住自己的角，柏文的那群棋就安全了。他終於可以好好喘口氣了。"
+    },
+    {
+     "en": "The game goes on for another hour. Bowen does not talk, and Grandpa does not talk. But Bowen feels like they are talking all the time, with black stones. When the last stone is down, the judge counts the points. Mr. Tsai and Tingyu win, by only one point.",
+     "zh": "這盤棋又下了一個小時。柏文沒講話，爺爺也沒講話。但柏文覺得他們一直都在對話，用黑色的棋子。最後一顆棋子落下後，裁判開始數目。蔡伯伯和婷羽贏了，只贏一目。"
+    },
+    {
+     "en": "Bowen looks down. \"Sorry, Grandpa. My mistake...\" But Grandpa is smiling. \"Second place in your first contest,\" he says. \"And you understand my stones without one word.\" Tingyu walks over. \"You are really good,\" she says. \"Do you play online? Maybe we can play again.\" Bowen laughs. \"I only have one bar of signal here.\"",
+     "zh": "柏文低下頭。「對不起，爺爺。都是我下錯……」可是爺爺在笑。「第一次比賽就拿第二名，」他說，「而且你不用一句話，就看懂了我的棋。」婷羽走了過來。「你真的很厲害，」她說，「你有在網路上下棋嗎？也許我們可以再下一盤。」柏文笑了出來。「我在這裡只有一格訊號耶。」"
+    },
+    {
+     "en": "That night, Mom calls. \"Are you bored? Do you want to come home early?\" Bowen looks at Grandpa. He is setting up the board again. \"No way,\" says Bowen. \"Can I stay one more week? Grandpa and I need to practice for next summer!\"",
+     "zh": "那天晚上，媽媽打電話來。「你會無聊嗎？想不想早點回家？」柏文看著爺爺，爺爺又在把棋盤擺好了。「才不要，」柏文說，「我可以再多住一個禮拜嗎？我跟爺爺要為明年夏天練習！」"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "all": "全部",
+    "another": "另一個",
+    "attack": "（圍棋）攻擊",
+    "away": "離開；遠離",
+    "bar": "（訊號的）一格",
+    "black": "黑色的",
+    "board": "棋盤",
+    "bored": "無聊的",
+    "breathe": "呼吸",
+    "calls": "打電話",
+    "come": "來",
+    "contest": "比賽",
+    "corner": "角落",
+    "counts": "數；計算",
+    "crowd": "人群；圍觀的人",
+    "cuts": "切斷",
+    "down": "（is down 落下）",
+    "early": "早",
+    "end": "結尾",
+    "far": "遠的",
+    "fast": "快的；很快地",
+    "feels": "覺得",
+    "first": "第一",
+    "game": "比賽；一盤棋；遊戲",
+    "go": "（goes on 繼續）",
+    "goes": "（goes on 繼續；goes to 下到）",
+    "good": "好的",
+    "grandpa": "爺爺",
+    "group": "（棋的）一群",
+    "have": "有",
+    "here": "這裡",
+    "home": "家",
+    "hour": "小時",
+    "if": "如果（what if 萬一）",
+    "instead": "反而；代替",
+    "judge": "裁判",
+    "last": "最後的",
+    "laughs": "笑",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looks": "看；看起來",
+    "maybe": "也許",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "more": "更多",
+    "mr": "先生（稱呼）",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "one": "一；一個",
+    "online": "在網路上",
+    "only": "只有",
+    "place": "名次",
+    "play": "玩；下（棋）",
+    "playing": "玩；下（棋）",
+    "point": "（圍棋的）目；分數",
+    "points": "（圍棋的）目；分數",
+    "practice": "練習",
+    "protects": "保護；守住",
+    "really": "真的",
+    "right": "右邊；對的",
+    "safe": "安全的；保住的",
+    "save": "救",
+    "says": "說",
+    "second": "第二的",
+    "sees": "看到",
+    "setting": "（setting up 擺好）",
+    "side": "一邊",
+    "signal": "訊號",
+    "silent": "安靜的；沉默的",
+    "smiling": "微笑",
+    "sorry": "抱歉",
+    "stay": "住；待",
+    "stone": "棋子",
+    "stones": "棋子（複數）",
+    "stops": "停止",
+    "strange": "奇怪的",
+    "summer": "夏天；暑假",
+    "talk": "說話",
+    "talking": "說話",
+    "thinks": "想",
+    "time": "時間；次",
+    "trade": "交換",
+    "try": "試",
+    "understand": "懂",
+    "walks": "走",
+    "want": "想要",
+    "way": "（No way! 才不要！）",
+    "week": "星期",
+    "white": "白色的",
+    "win": "贏",
+    "without": "沒有；不帶",
+    "word": "字"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"trade\" mean in this lesson?",
+     "options": [
+      "錯誤",
+      "禮物",
+      "交換",
+      "比賽"
+     ],
+     "answer": 2,
+     "explain": "爺爺讓對方吃柏文的棋，自己就去攻擊對方的角，這就是一個交換（trade）。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "budget",
+      "judge",
+      "fudge",
+      "nudge"
+     ],
+     "answer": 1,
+     "explain": "judge 是「裁判」。fudge 是軟糖，nudge 是輕推，budget 是預算。",
+     "speak": "judge"
+    },
+    {
+     "type": "cloze",
+     "prompt": "When the last stone is down, the judge ____ the points.",
+     "options": [
+      "counts",
+      "eats",
+      "paints",
+      "hides"
+     ],
+     "answer": 0,
+     "explain": "比賽結束後，裁判會數（counts）雙方的目數。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who wins the final?",
+     "options": [
+      "Bowen and Grandpa",
+      "Nobody",
+      "The girl with glasses",
+      "Mr. Tsai and Tingyu"
+     ],
+     "answer": 3,
+     "explain": "Mr. Tsai and Tingyu win, by only one point.（蔡伯伯和婷羽只贏一目。）"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Bowen ask Mom at the end?",
+     "options": [
+      "If she can come to the contest",
+      "If he can go home early",
+      "If he can stay one more week",
+      "If she can buy him a new game"
+     ],
+     "answer": 2,
+     "explain": "Can I stay one more week?（我可以再多住一個禮拜嗎？）"
+    },
+    {
+     "type": "infer",
+     "prompt": "How does Grandpa feel after the final?",
+     "options": [
+      "Bored",
+      "Happy and proud of Bowen",
+      "Angry at Bowen",
+      "Sad and tired"
+     ],
+     "answer": 1,
+     "explain": "爺爺在笑，還說第一次比賽就拿第二名，而且柏文不用講話就看懂他的棋，代表他很開心、以柏文為傲。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this lesson mostly about?",
+     "options": [
+      "Bowen and Grandpa lose by a little, but Bowen now loves Go.",
+      "Bowen wins the contest alone.",
+      "Tingyu stops playing Go.",
+      "Grandpa goes back to Taipei with Mom."
+     ],
+     "answer": 0,
+     "explain": "這課柏文和爺爺在決賽只輸一目，但柏文愛上了圍棋，還想多留下來練習。"
+    }
+   ]
+  }
+ ]
+}

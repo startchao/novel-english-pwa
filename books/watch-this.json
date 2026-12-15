@@ -1,0 +1,2170 @@
+{
+ "id": "watch-this",
+ "kind": "shorts",
+ "level": 2,
+ "title": "Watch This!",
+ "titleZh": "影片大小事",
+ "author": "原創短文",
+ "levelNote": "L2・國一下・英檢初級・每篇約 160–185 字、5 個生字",
+ "passLine": 0.8,
+ "accent": "#e0533d",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "開箱出糗、三十秒料理的真相、遊戲攻略、小說介紹影片、幫媽媽做生日影片……八篇跟網路影片有關的小故事和短文，還教你分辨假影片、在留言區好好說話。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Open It Carefully!",
+   "zhTitle": "開箱大出糗",
+   "topic": "影片",
+   "words": [
+    {
+     "en": "unbox",
+     "pos": "v.",
+     "ipa": "/ʌnˈbɑks/",
+     "zh": "開箱；從盒子裡拿出",
+     "exEn": "Let's unbox the new printer together.",
+     "exZh": "我們一起把新印表機開箱吧。"
+    },
+    {
+     "en": "subscriber",
+     "pos": "n.",
+     "ipa": "/səbˈskraɪbɚ/",
+     "zh": "（頻道的）訂閱者",
+     "exEn": "The cooking channel has a thousand subscribers.",
+     "exZh": "那個料理頻道有一千個訂閱者。"
+    },
+    {
+     "en": "tape",
+     "pos": "n.",
+     "ipa": "/teɪp/",
+     "zh": "膠帶",
+     "exEn": "I need some tape to close this box.",
+     "exZh": "我需要一些膠帶把這個箱子封起來。"
+    },
+    {
+     "en": "scissors",
+     "pos": "n.",
+     "ipa": "/ˈsɪzɚz/",
+     "zh": "剪刀",
+     "exEn": "Please use the scissors carefully.",
+     "exZh": "請小心使用剪刀。"
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbærəst/",
+     "zh": "尷尬的；難為情的",
+     "exEn": "I was embarrassed when I fell in front of the class.",
+     "exZh": "我在全班面前跌倒時很尷尬。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He pulled and pulled, but it did not open.",
+     "zh": "他拉了又拉，但就是打不開。",
+     "breakdown": [
+      [
+       "pulled and pulled",
+       "拉了又拉"
+      ],
+      [
+       "did not open",
+       "打不開"
+      ]
+     ]
+    },
+    {
+     "en": "When he finally cut the tape, the box was upside down.",
+     "zh": "等他終於把膠帶剪開，盒子卻是上下顛倒的。",
+     "breakdown": [
+      [
+       "When he finally...",
+       "當他終於…時"
+      ],
+      [
+       "upside down",
+       "上下顛倒"
+      ]
+     ]
+    },
+    {
+     "en": "Jonah was embarrassed, but he posted the video anyway.",
+     "zh": "Jonah 很尷尬，但他還是把影片上傳了。",
+     "breakdown": [
+      [
+       "was embarrassed",
+       "覺得尷尬"
+      ],
+      [
+       "anyway",
+       "還是；不管怎樣"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Jonah had a small video channel called Jonah Opens It on FlickBox. He had only twelve subscribers, and most of them were his family. One day, his uncle sent him new headphones. \"This is perfect,\" Jonah said. \"I will unbox them on camera!\"",
+     "zh": "Jonah 在 FlickBox 上有一個小小的影片頻道，叫做「Jonah 來開箱」。他只有十二個訂閱者，而且大部分都是自己的家人。有一天，他叔叔寄了一副新耳機給他。「太完美了，」Jonah 說，「我要拍開箱影片！」"
+    },
+    {
+     "en": "He put his phone on a stack of books and pressed the red button. \"Hi, everyone! Today I have a big surprise,\" he said with a smile. But the box had too much tape on it. He pulled and pulled, but it did not open. Then he got some scissors from the kitchen.",
+     "zh": "他把手機放在一疊書上，按下紅色按鈕。「嗨，大家好！今天我有一個大驚喜，」他笑著說。可是盒子上的膠帶貼太多了。他拉了又拉，但就是打不開。於是他去廚房拿了一把剪刀。"
+    },
+    {
+     "en": "When he finally cut the tape, the box was upside down. The headphones fell out and slid under the sofa. Jonah got down on the floor to find them, and his dog ran into the video and licked his face.",
+     "zh": "等他終於把膠帶剪開，盒子卻是上下顛倒的。耳機掉了出來，滑進沙發底下。Jonah 趴到地上去找，結果他的狗衝進畫面，舔了他一臉。"
+    },
+    {
+     "en": "Jonah was embarrassed, but he posted the video anyway. The next day, it had more than three hundred views. People wrote, \"Best unboxing ever!\" and \"Your dog needs its own channel.\" Now Jonah has forty subscribers, and his dog is the star.",
+     "zh": "Jonah 很尷尬，但他還是把影片上傳了。隔天，影片的觀看次數超過三百次。大家留言說：「史上最棒的開箱！」還有「你的狗應該有自己的頻道。」現在 Jonah 有四十個訂閱者，而他的狗成了明星。"
+    }
+   ],
+   "gloss": {
+    "anyway": "反正；無論如何",
+    "best": "最好的",
+    "big": "大的",
+    "books": "書",
+    "box": "盒子",
+    "button": "按鈕",
+    "called": "叫做；名為",
+    "camera": "鏡頭；相機",
+    "channel": "頻道",
+    "cut": "剪開",
+    "day": "天",
+    "dog": "狗",
+    "down": "向下",
+    "embarrassed": "尷尬的",
+    "ever": "曾經",
+    "everyone": "每個人",
+    "face": "臉",
+    "family": "家庭（host family 寄宿家庭）",
+    "fell": "跌倒（過去式）",
+    "finally": "最後",
+    "find": "找到",
+    "flickbox": "FlickBox（虛構的影片平台）",
+    "floor": "地板",
+    "forty": "四十",
+    "got": "得到；起來（過去式）",
+    "has": "有",
+    "have": "有",
+    "headphones": "耳機",
+    "hi": "嗨",
+    "hundred": "百",
+    "kitchen": "廚房",
+    "licked": "舔",
+    "more": "更多",
+    "most": "大部分",
+    "much": "很多",
+    "needs": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開",
+    "opens": "打開",
+    "own": "自己的",
+    "people": "人們",
+    "perfect": "完美的",
+    "phone": "手機",
+    "posted": "上傳；張貼",
+    "pressed": "按下（過去式）",
+    "pulled": "拉",
+    "put": "放",
+    "ran": "跑（run 的過去式）",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "scissors": "剪刀",
+    "sent": "傳送（send 的過去式）",
+    "slid": "滑（slide 的過去式）",
+    "small": "小的",
+    "smile": "微笑",
+    "sofa": "沙發",
+    "some": "一些",
+    "stack": "一疊",
+    "star": "星星",
+    "subscribers": "訂閱者",
+    "surprise": "驚喜；意外",
+    "tape": "膠帶",
+    "three": "三",
+    "today": "今天",
+    "twelve": "十二",
+    "unbox": "開箱",
+    "unboxing": "開箱",
+    "uncle": "叔叔；伯伯；舅舅",
+    "under": "在…下面",
+    "upside": "（upside down）上下顛倒",
+    "video": "影片",
+    "views": "觀看次數",
+    "will": "將會",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"embarrassed\" mean?",
+     "options": [
+      "尷尬的",
+      "生氣的",
+      "興奮的",
+      "無聊的"
+     ],
+     "answer": 0,
+     "explain": "embarrassed 是「尷尬的」。開箱出糗讓 Jonah 覺得很難為情。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "tape",
+      "type",
+      "tap",
+      "top"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 tape（膠帶）。",
+     "speak": "tape"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Then he got some ____ from the kitchen to cut the tape.",
+     "options": [
+      "scissors",
+      "subscribers",
+      "headphones",
+      "books"
+     ],
+     "answer": 0,
+     "explain": "要剪膠帶，所以去拿「剪刀」scissors。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did the headphones go?",
+     "options": [
+      "Under the sofa",
+      "Into the kitchen",
+      "Into the dog's bed",
+      "Back into the box"
+     ],
+     "answer": 0,
+     "explain": "文中說 The headphones fell out and slid under the sofa（耳機滑進沙發底下）。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the video get more views than usual?",
+     "options": [
+      "People thought the funny mistakes and the dog were fun to watch.",
+      "The headphones were very expensive.",
+      "Jonah's uncle shared it on TV.",
+      "Jonah explained the headphones very well."
+     ],
+     "answer": 0,
+     "explain": "留言都在說「最棒的開箱」「狗應該有自己的頻道」，可見大家是覺得出糗和狗狗很好笑。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story mostly about?",
+     "options": [
+      "An unboxing video that went wrong but became popular",
+      "How to choose good headphones",
+      "Why Jonah's dog likes the sofa",
+      "How to start a channel with no subscribers"
+     ],
+     "answer": 0,
+     "explain": "整篇講 Jonah 開箱出糗，影片反而變受歡迎。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Thirty Seconds? No Way!",
+   "zhTitle": "三十秒料理？才怪！",
+   "topic": "料理",
+   "words": [
+    {
+     "en": "recipe",
+     "pos": "n.",
+     "ipa": "/ˈrɛsəpi/",
+     "zh": "食譜",
+     "exEn": "This cake recipe needs three eggs.",
+     "exZh": "這個蛋糕食譜需要三顆蛋。"
+    },
+    {
+     "en": "slice",
+     "pos": "v.",
+     "ipa": "/slaɪs/",
+     "zh": "把…切成薄片",
+     "exEn": "Can you slice the bread for me?",
+     "exZh": "你可以幫我把麵包切片嗎？"
+    },
+    {
+     "en": "flip",
+     "pos": "v.",
+     "ipa": "/flɪp/",
+     "zh": "翻（面）；快速翻轉",
+     "exEn": "Flip the pancake when you see bubbles.",
+     "exZh": "看到泡泡的時候就把鬆餅翻面。"
+    },
+    {
+     "en": "mess",
+     "pos": "n.",
+     "ipa": "/mɛs/",
+     "zh": "亂七八糟；一團亂",
+     "exEn": "My little brother's room is always a mess.",
+     "exZh": "我弟弟的房間總是一團亂。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到；發現",
+     "exEn": "Did you notice the new sign at the door?",
+     "exZh": "你有注意到門口那個新招牌嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When she tried to flip the egg, it landed half in the pan and half on the stove.",
+     "zh": "她想把蛋翻面的時候，蛋一半掉在鍋裡、一半掉在爐子上。",
+     "breakdown": [
+      [
+       "When she tried to...",
+       "當她試著…時"
+      ],
+      [
+       "half in..., half on...",
+       "一半在…，一半在…"
+      ]
+     ]
+    },
+    {
+     "en": "The video was sped up, and there were many cuts.",
+     "zh": "影片有加快速度，而且剪掉了很多段。",
+     "breakdown": [
+      [
+       "was sped up",
+       "被加速"
+      ],
+      [
+       "cuts",
+       "剪接（剪掉的地方）"
+      ]
+     ]
+    },
+    {
+     "en": "Grandma loved it and said it was better than any cooking show.",
+     "zh": "奶奶很喜歡，還說這比任何料理節目都好看。",
+     "breakdown": [
+      [
+       "better than any...",
+       "比任何…都好"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Talia loved short cooking videos. On her favorite channel, Quick Bites, a cook made a whole meal in thirty seconds. \"That looks so easy,\" Talia said. \"I can do that, too.\" On Sunday morning, she decided to make an egg sandwich and film it for her grandma.",
+     "zh": "Talia 很愛看短短的料理影片。在她最喜歡的頻道「快快吃」上，廚師三十秒就做出一整餐。「看起來好簡單喔，」Talia 說，「我也做得到。」星期天早上，她決定做一個蛋三明治，並拍下來給奶奶看。"
+    },
+    {
+     "en": "The recipe had only four steps: slice the tomato, fry an egg, toast the bread, and put everything together. But the tomato was soft, and Talia's slices looked like soup. When she tried to flip the egg, it landed half in the pan and half on the stove.",
+     "zh": "食譜只有四個步驟：把番茄切片、煎一顆蛋、烤吐司，再把全部疊在一起。可是番茄太軟了，Talia 切出來的片看起來像湯一樣。她想把蛋翻面的時候，蛋一半掉在鍋裡、一半掉在爐子上。"
+    },
+    {
+     "en": "Her little brother came in and laughed. \"Why is the kitchen such a mess?\" he asked. Talia looked at the clock. She started twenty minutes ago, and her sandwich still wasn't ready.",
+     "zh": "她弟弟走進來，大笑起來。「廚房怎麼這麼亂？」他問。Talia 看了看時鐘。她已經開始二十分鐘了，三明治卻還沒做好。"
+    },
+    {
+     "en": "Later, she watched the Quick Bites video again more carefully. This time she noticed something. The video was sped up, and there were many cuts. \"So it's not really thirty seconds,\" she said. She sent her grandma the real twenty-minute video. Grandma loved it and said it was better than any cooking show.",
+     "zh": "後來，她又更仔細地看了一次「快快吃」的影片。這次她發現了一件事：影片有加快速度，而且剪掉了很多段。「所以根本不是真的三十秒嘛，」她說。她把真正二十分鐘的影片傳給奶奶。奶奶很喜歡，還說這比任何料理節目都好看。"
+    }
+   ],
+   "gloss": {
+    "again": "再一次",
+    "ago": "…以前",
+    "any": "任何",
+    "asked": "問；請求",
+    "better": "更好的；比較",
+    "bites": "一口；小點心（頻道名的一部分）",
+    "bread": "麵包；吐司",
+    "brother": "兄弟（host brother 寄宿家庭的弟弟）",
+    "came": "來（過去式）",
+    "carefully": "小心地",
+    "channel": "頻道",
+    "clock": "時鐘",
+    "cook": "廚師；烹煮",
+    "cooking": "烹飪",
+    "cuts": "剪接（剪掉的片段）",
+    "decided": "決定",
+    "easy": "簡單的",
+    "egg": "蛋",
+    "everything": "每件事",
+    "favorite": "最喜歡的",
+    "film": "拍攝",
+    "flip": "翻面",
+    "four": "四",
+    "fry": "煎；炸",
+    "grandma": "奶奶；外婆",
+    "half": "一半",
+    "kitchen": "廚房",
+    "landed": "落下；掉到",
+    "later": "之後",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looked": "看了",
+    "looks": "看；看起來",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "many": "很多",
+    "meal": "一餐",
+    "mess": "一團亂",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "more": "更多",
+    "morning": "早上",
+    "noticed": "注意到",
+    "only": "只有",
+    "pan": "平底鍋",
+    "put": "放",
+    "ready": "準備好的",
+    "real": "真的",
+    "really": "真的",
+    "recipe": "食譜",
+    "said": "說（say 的過去式）",
+    "sandwich": "三明治",
+    "seconds": "秒",
+    "sent": "傳送（send 的過去式）",
+    "short": "短的",
+    "show": "節目",
+    "slice": "切片",
+    "slices": "薄片",
+    "soft": "輕柔的",
+    "something": "某個東西",
+    "soup": "湯",
+    "sped": "加快（speed 的過去分詞）",
+    "started": "開始",
+    "steps": "步驟；舞步",
+    "still": "還是；仍然",
+    "stove": "爐子",
+    "such": "像是（such as）",
+    "sunday": "星期天",
+    "thirty": "三十",
+    "time": "時間；次",
+    "toast": "烤（吐司）",
+    "together": "一起",
+    "tomato": "番茄",
+    "tried": "試過",
+    "twenty": "二十",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "watched": "看著",
+    "whole": "整個"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"recipe\" mean?",
+     "options": [
+      "食譜",
+      "餐廳",
+      "菜單",
+      "廚師"
+     ],
+     "answer": 0,
+     "explain": "recipe 是「食譜」，告訴你做菜的步驟。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "flip",
+      "flap",
+      "clip",
+      "slip"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 flip（翻面）。",
+     "speak": "flip"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Why is the kitchen such a ____?\" he asked.",
+     "options": [
+      "mess",
+      "recipe",
+      "slice",
+      "show"
+     ],
+     "answer": 0,
+     "explain": "廚房亂七八糟，用 mess（一團亂）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long did Talia's sandwich really take?",
+     "options": [
+      "About twenty minutes",
+      "Thirty seconds",
+      "Five minutes",
+      "Two hours"
+     ],
+     "answer": 0,
+     "explain": "文中說 She started twenty minutes ago，最後傳的是 the real twenty-minute video。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The video was sped up.\" What does \"sped up\" probably mean here?",
+     "options": [
+      "Made to play faster",
+      "Made longer and slower",
+      "Made louder",
+      "Made darker"
+     ],
+     "answer": 0,
+     "explain": "三十秒做完一餐是因為影片被「加快速度」了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What did Talia learn in this story?",
+     "options": [
+      "Short cooking videos often look faster than real cooking.",
+      "Tomatoes are better than eggs.",
+      "Her grandma can't cook.",
+      "Cooking shows are always boring."
+     ],
+     "answer": 0,
+     "explain": "Talia 發現影片是加速、剪接過的，真的做菜沒那麼快。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Just One More",
+   "zhTitle": "再看一支就好",
+   "topic": "生活",
+   "words": [
+    {
+     "en": "autoplay",
+     "pos": "n.",
+     "ipa": "/ˈɔtoʊˌpleɪ/",
+     "zh": "自動播放",
+     "exEn": "I turned off autoplay so I can choose my next video.",
+     "exZh": "我把自動播放關掉，這樣才能自己選下一支影片。"
+    },
+    {
+     "en": "scroll",
+     "pos": "v.",
+     "ipa": "/skroʊl/",
+     "zh": "（在螢幕上）滑動、捲動",
+     "exEn": "She scrolled down to read the comments.",
+     "exZh": "她往下滑去看留言。"
+    },
+    {
+     "en": "realize",
+     "pos": "v.",
+     "ipa": "/ˈriəˌlaɪz/",
+     "zh": "意識到；發現",
+     "exEn": "I didn't realize it was so late.",
+     "exZh": "我沒發現已經這麼晚了。"
+    },
+    {
+     "en": "headache",
+     "pos": "n.",
+     "ipa": "/ˈhɛdˌeɪk/",
+     "zh": "頭痛",
+     "exEn": "The loud music gave me a headache.",
+     "exZh": "那吵鬧的音樂讓我頭痛。"
+    },
+    {
+     "en": "stretch",
+     "pos": "v.",
+     "ipa": "/strɛtʃ/",
+     "zh": "伸展；伸懶腰",
+     "exEn": "Stand up and stretch your arms.",
+     "exZh": "站起來，伸展一下手臂。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Each video was only a few minutes long, so it never felt like a lot.",
+     "zh": "每支影片都只有幾分鐘，所以感覺從來都不多。",
+     "breakdown": [
+      [
+       "a few minutes long",
+       "幾分鐘長"
+      ],
+      [
+       "felt like a lot",
+       "感覺很多"
+      ]
+     ]
+    },
+    {
+     "en": "He realized he had watched for almost five hours.",
+     "zh": "他這才發現自己已經看了快五個小時。",
+     "breakdown": [
+      [
+       "realized",
+       "意識到"
+      ],
+      [
+       "had watched",
+       "（在那之前）已經看了"
+      ]
+     ]
+    },
+    {
+     "en": "\"Videos are fun,\" he told Dad, \"but I don't want to lose a whole Saturday again.\"",
+     "zh": "「影片很好玩，」他跟爸爸說，「但我不想再浪費掉一整個星期六了。」",
+     "breakdown": [
+      [
+       "lose a whole Saturday",
+       "失去一整個星期六"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Saturday morning, Rex finished his breakfast and picked up his tablet. \"I'll watch one video,\" he said. \"Then I'll go to the park with Dad.\" The video was about a funny parrot. When it ended, autoplay started the next one, a video about giant sandcastles.",
+     "zh": "星期六早上，Rex 吃完早餐，拿起了平板。「我只看一支影片，」他說，「然後就跟爸爸去公園。」那支影片是在講一隻搞笑的鸚鵡。影片結束時，自動播放開始了下一支：一支介紹巨大沙堡的影片。"
+    },
+    {
+     "en": "Rex kept watching. After the sandcastles, there was a chess puzzle, then a cooking fail, then a boy who built a robot out of boxes. Each video was only a few minutes long, so it never felt like a lot. He just kept scrolling.",
+     "zh": "Rex 一直看下去。沙堡之後是一題西洋棋謎題，接著是一支料理失敗影片，然後是一個用紙箱做機器人的男孩。每支影片都只有幾分鐘，所以感覺從來都不多。他就這樣一直往下滑。"
+    },
+    {
+     "en": "Suddenly, Dad knocked on his door. \"Are you ready? It's almost three o'clock!\" Rex looked at the window. The sun was in a different place. He realized he had watched for almost five hours. His eyes were dry, his neck hurt, and he had a small headache.",
+     "zh": "突然，爸爸敲了他的房門。「準備好了嗎？快三點了！」Rex 看向窗外，太陽已經跑到別的位置了。他這才發現自己已經看了快五個小時。他的眼睛很乾、脖子很痠，頭也有點痛。"
+    },
+    {
+     "en": "They still went to the park. Rex ran, stretched, and played catch until dinner. That night, he turned off autoplay and set a timer for one hour. \"Videos are fun,\" he told Dad, \"but I don't want to lose a whole Saturday again.\"",
+     "zh": "他們還是去了公園。Rex 跑步、伸展，還玩傳接球一直玩到晚餐時間。那天晚上，他把自動播放關掉，並設了一個一小時的計時器。「影片很好玩，」他跟爸爸說，「但我不想再浪費掉一整個星期六了。」"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "again": "再一次",
+    "almost": "幾乎",
+    "autoplay": "自動播放",
+    "boxes": "箱子",
+    "boy": "男孩",
+    "breakfast": "早餐",
+    "built": "建造（過去式）",
+    "catch": "傳接球遊戲",
+    "chess": "西洋棋",
+    "cooking": "烹飪",
+    "dad": "爸爸",
+    "different": "不一樣的",
+    "dinner": "晚餐",
+    "door": "門",
+    "dry": "弄乾；乾的",
+    "each": "每一個",
+    "ended": "結束",
+    "eyes": "眼睛",
+    "fail": "失敗（的片段）",
+    "felt": "覺得（feel 的過去式）",
+    "few": "一些；少數",
+    "finished": "完成了",
+    "five": "五",
+    "fun": "樂趣（have fun 玩得開心）",
+    "funny": "好笑的",
+    "giant": "巨大的",
+    "go": "去；圍棋（Go）",
+    "headache": "頭痛",
+    "hour": "小時",
+    "hours": "小時（複數）",
+    "hurt": "痛；受傷",
+    "kept": "保存；持續（keep 的過去式）",
+    "knocked": "敲",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lose": "浪費；失去",
+    "lot": "很多（a lot of）",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "neck": "脖子",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "o'clock": "點鐘",
+    "one": "一；一個",
+    "only": "只有",
+    "park": "公園",
+    "parrot": "鸚鵡",
+    "picked": "學會（pick up）；挑選",
+    "place": "名次；地方",
+    "played": "播放；玩",
+    "puzzle": "謎題",
+    "ran": "跑（run 的過去式）",
+    "ready": "準備好的",
+    "realized": "發現；意識到",
+    "robot": "機器人",
+    "said": "說（say 的過去式）",
+    "sandcastles": "沙堡",
+    "saturday": "星期六",
+    "scrolling": "滑動；捲動",
+    "set": "擺好（set up 擺好）",
+    "small": "小的",
+    "started": "開始",
+    "still": "還是；仍然",
+    "stretched": "伸展",
+    "suddenly": "突然",
+    "sun": "太陽",
+    "tablet": "平板電腦",
+    "three": "三",
+    "timer": "計時器",
+    "told": "告訴（tell 的過去式）",
+    "turned": "轉；變成",
+    "until": "直到",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "want": "想要",
+    "watch": "看",
+    "watched": "看著",
+    "watching": "看",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "window": "窗戶"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"headache\" mean?",
+     "options": [
+      "頭痛",
+      "肚子痛",
+      "牙痛",
+      "背痛"
+     ],
+     "answer": 0,
+     "explain": "headache 是「頭痛」。Rex 看太久，有點頭痛。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "scroll",
+      "stroll",
+      "school",
+      "scold"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 scroll（滑動、捲動）。",
+     "speak": "scroll"
+    },
+    {
+     "type": "cloze",
+     "prompt": "That night, he turned off ____ and set a timer for one hour.",
+     "options": [
+      "autoplay",
+      "headache",
+      "sandcastles",
+      "breakfast"
+     ],
+     "answer": 0,
+     "explain": "他關掉的是「自動播放」autoplay，才不會一直看下去。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What time was it when Dad knocked on the door?",
+     "options": [
+      "Almost three o'clock",
+      "Almost nine o'clock",
+      "Almost noon",
+      "Almost midnight"
+     ],
+     "answer": 0,
+     "explain": "爸爸說 It's almost three o'clock!"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Rex watch for so long?",
+     "options": [
+      "Autoplay kept starting new short videos, so he didn't notice the time.",
+      "His dad told him to watch videos all day.",
+      "It was raining, so he couldn't go out.",
+      "He was making his own video."
+     ],
+     "answer": 0,
+     "explain": "自動播放一直接下一支，每支又短，他就沒發現時間過了。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this story?",
+     "options": [
+      "Watching \"just one more\" video can take away a whole day.",
+      "Parrots are the funniest animals.",
+      "Rex wants to build a robot.",
+      "Parks are closed on Saturdays."
+     ],
+     "answer": 0,
+     "explain": "整篇講 Rex「再看一支就好」結果看掉大半天，最後學會設時間。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Level 12 Made Easy",
+   "zhTitle": "第十二關攻略",
+   "topic": "遊戲",
+   "words": [
+    {
+     "en": "guide",
+     "pos": "n.",
+     "ipa": "/ɡaɪd/",
+     "zh": "指南；攻略",
+     "exEn": "This guide shows the best places to eat in town.",
+     "exZh": "這本指南介紹鎮上最好吃的地方。"
+    },
+    {
+     "en": "trap",
+     "pos": "n.",
+     "ipa": "/træp/",
+     "zh": "陷阱",
+     "exEn": "The mouse walked right into the trap.",
+     "exZh": "那隻老鼠直接走進了陷阱。"
+    },
+    {
+     "en": "tip",
+     "pos": "n.",
+     "ipa": "/tɪp/",
+     "zh": "小祕訣；提示",
+     "exEn": "Here is a tip: drink water before you run.",
+     "exZh": "給你一個小祕訣：跑步前先喝水。"
+    },
+    {
+     "en": "pause",
+     "pos": "v.",
+     "ipa": "/pɔz/",
+     "zh": "暫停",
+     "exEn": "Can you pause the movie? I need to get a snack.",
+     "exZh": "你可以把電影暫停嗎？我要去拿點心。"
+    },
+    {
+     "en": "patient",
+     "pos": "adj.",
+     "ipa": "/ˈpeɪʃənt/",
+     "zh": "有耐心的",
+     "exEn": "Our coach is very patient with new players.",
+     "exZh": "我們教練對新球員很有耐心。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Every time, her little knight fell into the same trap near the end.",
+     "zh": "每一次，她的小騎士都會在快到終點時掉進同一個陷阱。",
+     "breakdown": [
+      [
+       "Every time",
+       "每一次"
+      ],
+      [
+       "fell into the same trap",
+       "掉進同一個陷阱"
+      ]
+     ]
+    },
+    {
+     "en": "When something important happened, she would pause the video and draw a red circle on the screen.",
+     "zh": "每當有重要的事發生，她就會把影片暫停，在螢幕上畫一個紅圈。",
+     "breakdown": [
+      [
+       "When something important happened",
+       "當重要的事發生時"
+      ],
+      [
+       "would pause",
+       "（過去習慣）會暫停"
+      ]
+     ]
+    },
+    {
+     "en": "Making the video took longer than beating the level, but she learned something.",
+     "zh": "做影片花的時間比破關還久，但她學到了一件事。",
+     "breakdown": [
+      [
+       "took longer than...",
+       "比…花更久"
+      ],
+      [
+       "beating the level",
+       "破關"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Dana was stuck on Level 12 of Castle Hop. She tried it more than fifty times. Every time, her little knight fell into the same trap near the end. Finally, she found a way to beat it. Then she had an idea: \"I should make a guide for other players.\"",
+     "zh": "Dana 卡在遊戲《城堡跳跳》的第十二關。她試了超過五十次。每一次，她的小騎士都會在快到終點時掉進同一個陷阱。最後，她終於找到破關的方法。接著她想到一個點子：「我應該幫其他玩家做一個攻略。」"
+    },
+    {
+     "en": "She recorded her screen while she played and talked about each part of the level. \"Tip number one: don't run on the ice bridge. Walk slowly. Tip number two: wait for the bird to fly away before you jump.\" When something important happened, she would pause the video and draw a red circle on the screen.",
+     "zh": "她一邊玩一邊錄螢幕，把這一關的每個部分都講解一遍。「第一個祕訣：不要在冰橋上跑，要慢慢走。第二個祕訣：等鳥飛走再跳。」每當有重要的事發生，她就會把影片暫停，在螢幕上畫一個紅圈。"
+    },
+    {
+     "en": "Her first try was too long. It was twenty minutes, and she talked too fast. Her cousin watched it and said, \"I got bored after five minutes.\" So Dana cut it down to four minutes and spoke more slowly.",
+     "zh": "她第一次做的版本太長了。影片有二十分鐘，而且她講話太快。她表哥看了之後說：「我看五分鐘就無聊了。」所以 Dana 把影片剪成四分鐘，講話也放慢了。"
+    },
+    {
+     "en": "A week later, she got a message from a boy in another city. \"I was going to quit, but your guide helped me. Thank you!\" Dana smiled. Making the video took longer than beating the level, but she learned something. You have to be patient, in games and in making videos.",
+     "zh": "一個星期後，她收到另一個城市一個男生的訊息：「我本來要放棄了，但你的攻略幫了我。謝謝你！」Dana 笑了。做影片花的時間比破關還久，但她學到了一件事。不管是玩遊戲還是做影片，都要有耐心。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "another": "另一個",
+    "away": "離開；遠離",
+    "beat": "打敗；破（關）",
+    "beating": "打敗；破（關）",
+    "before": "在…之前",
+    "bird": "鳥",
+    "bored": "無聊的",
+    "boy": "男孩",
+    "bridge": "橋",
+    "circle": "圓圈",
+    "city": "城市",
+    "cousin": "表（堂）兄弟姊妹",
+    "cut": "剪（影片）；縮短",
+    "down": "向下",
+    "draw": "畫",
+    "each": "每一個",
+    "end": "結尾",
+    "every": "每一個",
+    "fast": "快的；很快地",
+    "fell": "跌倒（過去式）",
+    "fifty": "五十",
+    "finally": "最後",
+    "first": "第一",
+    "five": "五",
+    "fly": "飛",
+    "found": "找到（過去式）",
+    "four": "四",
+    "games": "遊戲",
+    "going": "去；進行",
+    "got": "得到；起來（過去式）",
+    "guide": "嚮導；引導",
+    "happened": "發生",
+    "have": "有",
+    "helped": "幫忙",
+    "hop": "跳（遊戲名的一部分）",
+    "ice": "冰",
+    "idea": "點子",
+    "important": "重要的",
+    "jump": "跳",
+    "knight": "騎士",
+    "later": "之後",
+    "learned": "學會了",
+    "level": "（遊戲的）關卡",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "longer": "更久的",
+    "make": "做；製作",
+    "making": "製作",
+    "message": "訊息",
+    "minutes": "分鐘",
+    "more": "更多",
+    "near": "近的",
+    "number": "號碼",
+    "one": "一；一個",
+    "other": "其他的",
+    "part": "部分；一段",
+    "patient": "有耐心的",
+    "pause": "暫停",
+    "played": "播放；玩",
+    "players": "選手（複數）",
+    "quit": "放棄",
+    "recorded": "錄下",
+    "red": "紅色的",
+    "run": "跑",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "screen": "螢幕；銀幕",
+    "should": "應該",
+    "slowly": "慢慢地",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "spoke": "說話（speak 的過去式）",
+    "stuck": "卡住的",
+    "tablet": "平板電腦",
+    "talked": "講話",
+    "thank": "謝謝",
+    "time": "時間；次",
+    "times": "次",
+    "tip": "祕訣；提示",
+    "took": "拿；花（時間）；負責",
+    "trap": "陷阱",
+    "tried": "試過",
+    "try": "試",
+    "twenty": "二十",
+    "two": "二",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "wait": "等",
+    "walk": "走路",
+    "watched": "看著",
+    "way": "方式（by the way 對了）",
+    "week": "星期",
+    "while": "而；當…的時候"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"patient\" mean in this story?",
+     "options": [
+      "有耐心的",
+      "生病的",
+      "聰明的",
+      "快速的"
+     ],
+     "answer": 0,
+     "explain": "patient 在這裡是形容詞「有耐心的」。（當名詞時是「病人」，但這裡不是。）"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "pause",
+      "pose",
+      "pass",
+      "pace"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 pause（暫停）。",
+     "speak": "pause"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"Tip number one: don't run on the ice ____.\"",
+     "options": [
+      "bridge",
+      "trap",
+      "guide",
+      "screen"
+     ],
+     "answer": 0,
+     "explain": "原文是 don't run on the ice bridge（不要在冰橋上跑）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Dana make her video shorter?",
+     "options": [
+      "Her cousin got bored after five minutes.",
+      "Her tablet ran out of space.",
+      "The game told her to.",
+      "She forgot part of the level."
+     ],
+     "answer": 0,
+     "explain": "表哥說 I got bored after five minutes，所以她把影片剪成四分鐘。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did the boy from another city probably feel after watching the guide?",
+     "options": [
+      "Thankful",
+      "Angry",
+      "Scared",
+      "Sleepy"
+     ],
+     "answer": 0,
+     "explain": "他說 your guide helped me. Thank you!，所以很感謝。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story mostly about?",
+     "options": [
+      "A girl who made a helpful game guide video",
+      "A girl who never beat Level 12",
+      "How to build an ice bridge",
+      "Why games are bad for kids"
+     ],
+     "answer": 0,
+     "explain": "整篇是 Dana 破關後做攻略影片、修改、幫到別人的故事。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "My Book Trailer",
+   "zhTitle": "我的小說介紹影片",
+   "topic": "閱讀",
+   "words": [
+    {
+     "en": "trailer",
+     "pos": "n.",
+     "ipa": "/ˈtreɪlɚ/",
+     "zh": "預告片",
+     "exEn": "The trailer for the new movie looks exciting.",
+     "exZh": "那部新電影的預告片看起來很刺激。"
+    },
+    {
+     "en": "plot",
+     "pos": "n.",
+     "ipa": "/plɑt/",
+     "zh": "（故事的）情節",
+     "exEn": "The plot of this book is hard to follow.",
+     "exZh": "這本書的情節很難跟上。"
+    },
+    {
+     "en": "spoiler",
+     "pos": "n.",
+     "ipa": "/ˈspɔɪlɚ/",
+     "zh": "劇透；暴雷",
+     "exEn": "Don't read the comments. They have spoilers!",
+     "exZh": "不要看留言，裡面有雷！"
+    },
+    {
+     "en": "scene",
+     "pos": "n.",
+     "ipa": "/sin/",
+     "zh": "（電影、故事的）一幕；場景",
+     "exEn": "My favorite scene is when the dog finds its way home.",
+     "exZh": "我最喜歡的一幕是狗狗找到回家的路。"
+    },
+    {
+     "en": "curious",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊriəs/",
+     "zh": "好奇的",
+     "exEn": "The box made everyone curious.",
+     "exZh": "那個盒子讓每個人都很好奇。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He made a book trailer, a short video like a movie preview.",
+     "zh": "他做了一支小說介紹影片，就是一種像電影預告的短影片。",
+     "breakdown": [
+      [
+       "book trailer",
+       "書籍預告片；小說介紹影片"
+      ],
+      [
+       "like a movie preview",
+       "像電影預告"
+      ]
+     ]
+    },
+    {
+     "en": "A good trailer makes people curious.",
+     "zh": "好的預告片會讓人感到好奇。",
+     "breakdown": [
+      [
+       "makes people curious",
+       "讓人好奇"
+      ]
+     ]
+    },
+    {
+     "en": "After school, three classmates went to the library and asked for The Lighthouse Code.",
+     "zh": "放學後，有三個同學去圖書館借《燈塔密碼》。",
+     "breakdown": [
+      [
+       "asked for",
+       "要求借；要"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Every month, Pablo's English teacher asked the class to share a book. Most students wrote a report, but this time Pablo wanted to try something new. He made a book trailer, a short video like a movie preview. His book was a mystery novel called The Lighthouse Code.",
+     "zh": "每個月，Pablo 的英文老師都會請全班分享一本書。大部分同學都寫心得報告，但這次 Pablo 想試試新的方式。他做了一支小說介紹影片，就是一種像電影預告的短影片。他選的書是一本推理小說，叫做《燈塔密碼》。"
+    },
+    {
+     "en": "First, he wrote a short plan. He wanted to show the main idea of the plot but not the ending. \"No spoilers,\" he told himself. A good trailer makes people curious. It doesn't tell them everything.",
+     "zh": "首先，他寫了一份簡短的計畫。他想呈現故事情節的大概，但不透露結局。「不能暴雷，」他告訴自己。好的預告片會讓人感到好奇，而不是把一切都說出來。"
+    },
+    {
+     "en": "Next, he filmed three short scenes. In one scene, his hand opened an old map. In another, a flashlight moved across a dark wall. He used the sound of waves in the background, and he spoke in a deep, slow voice: \"One island. One locked door. One secret code.\"",
+     "zh": "接著，他拍了三個短短的場景。其中一幕，是他的手打開一張舊地圖。另一幕，是手電筒的光掃過一面黑暗的牆。他用海浪聲當背景音，再用低沉、緩慢的聲音說：「一座島。一扇鎖住的門。一組祕密密碼。」"
+    },
+    {
+     "en": "On Friday, he played the video for the class. When it ended, the room was quiet for a second. Then everyone clapped. After school, three classmates went to the library and asked for The Lighthouse Code. By Monday, there was a waiting list.",
+     "zh": "星期五，他在班上播放這支影片。影片結束時，教室安靜了一秒鐘，接著大家都拍起手來。放學後，有三個同學去圖書館借《燈塔密碼》。到了星期一，這本書已經有人排隊等著借了。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "another": "另一個",
+    "asked": "問；請求",
+    "background": "背景",
+    "book": "書",
+    "called": "叫做；名為",
+    "clapped": "拍手",
+    "class": "班級",
+    "classmates": "同學",
+    "code": "密碼",
+    "curious": "好奇的",
+    "dark": "暗的；深色的",
+    "deep": "深的",
+    "door": "門",
+    "ended": "結束",
+    "ending": "結局",
+    "english": "英文",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "filmed": "拍攝",
+    "first": "第一",
+    "flashlight": "手電筒",
+    "friday": "星期五",
+    "good": "好的",
+    "hand": "手",
+    "himself": "他自己",
+    "idea": "點子",
+    "island": "島",
+    "library": "圖書館",
+    "lighthouse": "燈塔",
+    "like": "喜歡；像",
+    "list": "名單",
+    "locked": "鎖住的",
+    "made": "做（過去式）",
+    "main": "主要的",
+    "makes": "做",
+    "map": "地圖",
+    "monday": "星期一",
+    "month": "月",
+    "most": "大部分",
+    "moved": "移動了",
+    "movie": "電影",
+    "mystery": "推理；懸疑",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "novel": "小說",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "people": "人們",
+    "plan": "計畫",
+    "played": "播放；玩",
+    "plot": "情節",
+    "preview": "預告",
+    "quiet": "安靜的",
+    "report": "報告",
+    "room": "房間",
+    "scene": "場景；一幕",
+    "scenes": "場景；（一）幕",
+    "school": "學校",
+    "second": "第二；一秒",
+    "secret": "祕密",
+    "share": "分享",
+    "short": "短的",
+    "show": "表演給…看",
+    "slow": "慢的",
+    "something": "某個東西",
+    "sound": "聲音",
+    "spoilers": "劇透；暴雷",
+    "spoke": "說話（speak 的過去式）",
+    "students": "學生們",
+    "teacher": "老師",
+    "tell": "說；告訴",
+    "three": "三",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "trailer": "預告片",
+    "try": "試",
+    "used": "使用",
+    "video": "影片",
+    "voice": "聲音",
+    "waiting": "等待",
+    "wall": "牆",
+    "wanted": "想要（過去式）",
+    "waves": "海浪",
+    "went": "去（go 的過去式）",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"spoiler\" mean?",
+     "options": [
+      "劇透；暴雷",
+      "預告片",
+      "作者",
+      "圖書館"
+     ],
+     "answer": 0,
+     "explain": "spoiler 是先說出結局或重要情節，也就是「暴雷」。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "plot",
+      "plate",
+      "pilot",
+      "plug"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 plot（情節）。",
+     "speak": "plot"
+    },
+    {
+     "type": "cloze",
+     "prompt": "A good trailer makes people ____. It doesn't tell them everything.",
+     "options": [
+      "curious",
+      "bored",
+      "angry",
+      "tired"
+     ],
+     "answer": 0,
+     "explain": "預告片要讓人「好奇」curious，才會想去看書。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which sound did Pablo use in the background?",
+     "options": [
+      "The sound of waves",
+      "The sound of rain",
+      "Piano music",
+      "A dog barking"
+     ],
+     "answer": 0,
+     "explain": "文中說 He used the sound of waves in the background。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was there a waiting list for the book by Monday?",
+     "options": [
+      "Pablo's trailer made many classmates want to read it.",
+      "The library lost the book.",
+      "The teacher told everyone to read it.",
+      "The book was very cheap."
+     ],
+     "answer": 0,
+     "explain": "同學看了影片都很好奇，紛紛去借，所以要排隊。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this story mostly about?",
+     "options": [
+      "How Pablo made a book trailer that got classmates excited",
+      "How to find a secret island",
+      "Why Pablo doesn't like book reports",
+      "The ending of The Lighthouse Code"
+     ],
+     "answer": 0,
+     "explain": "整篇講 Pablo 怎麼做小說介紹影片，以及大家的反應。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "A Video for Mom",
+   "zhTitle": "給媽媽的生日影片",
+   "topic": "家庭",
+   "words": [
+    {
+     "en": "secret",
+     "pos": "adj.",
+     "ipa": "/ˈsikrɪt/",
+     "zh": "祕密的",
+     "exEn": "We have a secret plan for Dad's party.",
+     "exZh": "我們為爸爸的派對準備了一個祕密計畫。"
+    },
+    {
+     "en": "message",
+     "pos": "n.",
+     "ipa": "/ˈmɛsɪdʒ/",
+     "zh": "訊息；留言",
+     "exEn": "I left a message for my teacher.",
+     "exZh": "我留了一則訊息給老師。"
+    },
+    {
+     "en": "record",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔrd/",
+     "zh": "錄（音、影）",
+     "exEn": "Let's record our song and send it to Grandma.",
+     "exZh": "我們把歌錄下來傳給奶奶吧。"
+    },
+    {
+     "en": "tear",
+     "pos": "n.",
+     "ipa": "/tɪr/",
+     "zh": "眼淚",
+     "exEn": "A tear ran down her face.",
+     "exZh": "一滴眼淚從她臉上流下來。"
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ipa": "/praʊd/",
+     "zh": "感到驕傲的；自豪的",
+     "exEn": "My parents were proud of my hard work.",
+     "exZh": "我爸媽為我的努力感到驕傲。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He didn't have much money, but he was good with videos.",
+     "zh": "他沒有很多錢，但他很會做影片。",
+     "breakdown": [
+      [
+       "was good with...",
+       "擅長…"
+      ]
+     ]
+    },
+    {
+     "en": "The hardest part was keeping the secret.",
+     "zh": "最難的部分是保守祕密。",
+     "breakdown": [
+      [
+       "The hardest part",
+       "最難的部分"
+      ],
+      [
+       "keeping the secret",
+       "保守祕密"
+      ]
+     ]
+    },
+    {
+     "en": "Some gifts don't cost money. They just take time and love.",
+     "zh": "有些禮物不用花錢，只需要時間和愛。",
+     "breakdown": [
+      [
+       "cost money",
+       "花錢"
+      ],
+      [
+       "take time",
+       "需要時間"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Mom's fortieth birthday was coming, and Bao wanted to give her something special. He didn't have much money, but he was good with videos. So he and his older sister Lan made a secret plan: a birthday video full of messages from people who loved Mom.",
+     "zh": "媽媽的四十歲生日快到了，Bao 想送她一份特別的禮物。他沒有很多錢，但他很會做影片。所以他和姊姊 Lan 擬了一個祕密計畫：做一支生日影片，裡面滿滿都是愛媽媽的人給她的留言。"
+    },
+    {
+     "en": "For two weeks, they worked quietly. Lan called Grandpa, and Bao asked Mom's best friend and her coworkers to record short messages. Grandpa told a story about Mom as a little girl who climbed a tree and couldn't get down. Bao also found old family photos and added soft piano music.",
+     "zh": "整整兩個星期，他們都在偷偷進行。Lan 打電話給外公，Bao 則請媽媽最好的朋友和她的同事錄短短的留言。外公講了一個媽媽小時候的故事：她爬上一棵樹，結果下不來。Bao 還找出家裡的舊照片，配上輕柔的鋼琴音樂。"
+    },
+    {
+     "en": "The hardest part was keeping the secret. One evening, Mom walked into Bao's room while he was working. He quickly closed his laptop and said, \"Uh, homework!\" Mom gave him a strange look, but she didn't ask more.",
+     "zh": "最難的部分是保守祕密。有一天晚上，Bao 正在做影片時，媽媽走進了他的房間。他趕快把筆電闔上，說：「呃，在寫作業！」媽媽用奇怪的眼神看了他一眼，但沒有多問。"
+    },
+    {
+     "en": "On her birthday, they played the video on the TV after dinner. Mom laughed at Grandpa's story, and then her eyes filled with tears. \"These are happy tears,\" she said and hugged them both. \"This is the best gift I've ever gotten.\" Bao felt proud. Some gifts don't cost money. They just take time and love.",
+     "zh": "生日那天，他們在晚餐後用電視播放這支影片。媽媽聽了外公的故事哈哈大笑，接著眼眶就充滿了淚水。「這是開心的眼淚，」她說，然後抱住了他們兩個。「這是我收過最棒的禮物。」Bao 覺得很驕傲。有些禮物不用花錢，只需要時間和愛。"
+    }
+   ],
+   "gloss": {
+    "added": "補充；加上",
+    "after": "在…之後",
+    "ask": "問；要求",
+    "asked": "問；請求",
+    "best": "最好的",
+    "birthday": "生日",
+    "both": "兩個都",
+    "called": "叫做；名為",
+    "climbed": "爬",
+    "closed": "閉上；關上",
+    "coming": "來；快到了",
+    "cost": "花費（過去式）",
+    "couldn't": "不能（could not）",
+    "coworkers": "同事",
+    "dinner": "晚餐",
+    "down": "向下",
+    "evening": "傍晚；晚上",
+    "ever": "曾經",
+    "eyes": "眼睛",
+    "family": "家庭（host family 寄宿家庭）",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "充滿",
+    "fortieth": "第四十的",
+    "found": "找到（過去式）",
+    "friend": "朋友",
+    "full": "滿的",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "gift": "禮物",
+    "gifts": "禮物",
+    "girl": "女孩",
+    "give": "給",
+    "good": "好的",
+    "gotten": "得到（get 的過去分詞）",
+    "grandpa": "外公；爺爺",
+    "happy": "開心的",
+    "hardest": "最難的",
+    "have": "有",
+    "homework": "功課",
+    "hugged": "擁抱",
+    "keeping": "保守（祕密）",
+    "laptop": "筆記型電腦",
+    "laughed": "笑了",
+    "little": "一點；小的",
+    "look": "看起來",
+    "love": "愛；超喜歡",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "messages": "訊息；留言",
+    "mom": "媽媽",
+    "mom's": "媽媽的",
+    "money": "錢",
+    "more": "更多",
+    "much": "很多",
+    "music": "音樂",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "part": "部分；一段",
+    "people": "人們",
+    "photos": "照片",
+    "piano": "鋼琴",
+    "plan": "計畫",
+    "played": "播放；玩",
+    "proud": "以…為榮",
+    "quickly": "很快地",
+    "quietly": "安靜地；悄悄地",
+    "record": "錄（影、音）",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "secret": "祕密",
+    "short": "短的",
+    "sister": "姊妹",
+    "soft": "輕柔的",
+    "some": "一些",
+    "something": "某個東西",
+    "special": "特別的",
+    "story": "故事",
+    "strange": "奇怪的",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "tears": "眼淚",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "tree": "樹",
+    "two": "二",
+    "uh": "呃",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "walked": "走",
+    "wanted": "想要（過去式）",
+    "weeks": "星期（複數）",
+    "while": "而；當…的時候",
+    "worked": "工作",
+    "working": "運作"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"proud\" mean?",
+     "options": [
+      "感到驕傲的",
+      "感到害怕的",
+      "感到害羞的",
+      "感到生氣的"
+     ],
+     "answer": 0,
+     "explain": "proud 是「感到驕傲的」。Bao 的禮物讓媽媽很感動，他覺得很驕傲。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "record",
+      "regard",
+      "reward",
+      "recall"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 record（錄影、錄音）。",
+     "speak": "record"
+    },
+    {
+     "type": "cloze",
+     "prompt": "\"These are happy ____,\" she said and hugged them both.",
+     "options": [
+      "tears",
+      "messages",
+      "photos",
+      "gifts"
+     ],
+     "answer": 0,
+     "explain": "媽媽眼眶充滿淚水，說這是開心的「眼淚」tears。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Grandpa talk about in his message?",
+     "options": [
+      "Mom climbing a tree as a little girl",
+      "Mom's first job",
+      "Bao's homework",
+      "A trip to the beach"
+     ],
+     "answer": 0,
+     "explain": "文中說外公講了媽媽小時候爬樹下不來的故事。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Bao say \"Uh, homework!\" when Mom came in?",
+     "options": [
+      "He didn't want her to find out about the video.",
+      "He really was doing his homework.",
+      "He wanted her to help him.",
+      "He was angry at her."
+     ],
+     "answer": 0,
+     "explain": "他要保守祕密，所以趕快闔上筆電、假裝在寫作業。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main message of this story?",
+     "options": [
+      "A gift made with time and love can be very special.",
+      "Birthday videos are expensive to make.",
+      "Grandpa is good at climbing trees.",
+      "It's wrong to keep secrets from parents."
+     ],
+     "answer": 0,
+     "explain": "最後一句點出主旨：有些禮物不花錢，只需要時間和愛。"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Kind Words in the Comments",
+   "zhTitle": "留言區的禮貌",
+   "topic": "網路禮儀",
+   "words": [
+    {
+     "en": "comment",
+     "pos": "n.",
+     "ipa": "/ˈkɑmɛnt/",
+     "zh": "留言；評論",
+     "exEn": "She left a nice comment under my photo.",
+     "exZh": "她在我的照片下留了一則很好的留言。"
+    },
+    {
+     "en": "rude",
+     "pos": "adj.",
+     "ipa": "/rud/",
+     "zh": "沒禮貌的；粗魯的",
+     "exEn": "It's rude to talk while others are talking.",
+     "exZh": "別人講話時插嘴是沒禮貌的。"
+    },
+    {
+     "en": "polite",
+     "pos": "adj.",
+     "ipa": "/pəˈlaɪt/",
+     "zh": "有禮貌的",
+     "exEn": "He is always polite to his neighbors.",
+     "exZh": "他對鄰居總是很有禮貌。"
+    },
+    {
+     "en": "creator",
+     "pos": "n.",
+     "ipa": "/kriˈeɪtɚ/",
+     "zh": "創作者",
+     "exEn": "The creator of this game is only nineteen.",
+     "exZh": "這款遊戲的創作者才十九歲。"
+    },
+    {
+     "en": "specific",
+     "pos": "adj.",
+     "ipa": "/spɪˈsɪfɪk/",
+     "zh": "具體的；明確的",
+     "exEn": "Can you give me a more specific answer?",
+     "exZh": "你可以給我一個更具體的答案嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Here is a simple rule: if you would not say it to someone's face, don't type it.",
+     "zh": "這裡有一個簡單的規則：如果你不會當面對人說，就不要打出來。",
+     "breakdown": [
+      [
+       "say it to someone's face",
+       "當面對人說"
+      ],
+      [
+       "don't type it",
+       "不要打出來"
+      ]
+     ]
+    },
+    {
+     "en": "But you can be honest and polite at the same time.",
+     "zh": "但你可以同時誠實又有禮貌。",
+     "breakdown": [
+      [
+       "at the same time",
+       "同時"
+      ]
+     ]
+    },
+    {
+     "en": "One kind comment can make a creator's whole day better, so why not leave one today?",
+     "zh": "一則友善的留言就能讓創作者一整天都更開心，那今天何不留一則呢？",
+     "breakdown": [
+      [
+       "make ... better",
+       "讓…更好"
+      ],
+      [
+       "why not...?",
+       "何不…？"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Under almost every online video, there is a comment section. It is a place to say what you think. It can be friendly and helpful, but it can also be mean. Remember that a real person made the video, and a real person will read your words.",
+     "zh": "幾乎每一支網路影片下面都有留言區。那是一個說出你想法的地方。留言區可以很友善、很有幫助，但也可能很刻薄。要記得：影片是真人做的，你的話也會被真人讀到。"
+    },
+    {
+     "en": "Here is a simple rule: if you would not say it to someone's face, don't type it. \"This is boring\" is rude and doesn't help anyone. But you can be honest and polite at the same time. For example, \"The music was a little loud, so it was hard to hear you\" tells the creator how to do better.",
+     "zh": "這裡有一個簡單的規則：如果你不會當面對人說，就不要打出來。「好無聊」很沒禮貌，也幫不了任何人。但你可以同時誠實又有禮貌。例如「音樂有點大聲，所以聽不太清楚你說話」，就能告訴創作者怎麼做得更好。"
+    },
+    {
+     "en": "It is also good to be specific when you say something nice. \"Nice video\" is fine, but \"I loved the part with the slow-motion rain\" means more. It shows that you really watched. And if you want to give an idea, start with \"Maybe you could...\" instead of \"You should...\"",
+     "zh": "稱讚別人的時候，具體一點也很好。「影片很讚」不錯，但「我超愛慢動作下雨的那一段」更有意義，因為這表示你真的有認真看。如果你想給點子，可以用「也許你可以……」開頭，而不是「你應該……」。"
+    },
+    {
+     "en": "Finally, you don't have to answer every mean comment. If someone is rude to you, it is OK to ignore them or report the comment. One kind comment can make a creator's whole day better, so why not leave one today?",
+     "zh": "最後，你不需要回應每一則惡意留言。如果有人對你沒禮貌，你可以不理他們，或是檢舉那則留言。一則友善的留言就能讓創作者一整天都更開心，那今天何不留一則呢？"
+    }
+   ],
+   "gloss": {
+    "almost": "幾乎",
+    "answer": "答案；回答",
+    "anyone": "任何人",
+    "better": "更好的；比較",
+    "boring": "無聊的",
+    "comment": "評論；評語",
+    "creator": "創作者",
+    "creator's": "創作者的",
+    "day": "天",
+    "every": "每一個",
+    "example": "例子",
+    "face": "臉；（當面）",
+    "finally": "最後",
+    "fine": "沒問題的；好的",
+    "friendly": "友善的",
+    "give": "給",
+    "good": "好的",
+    "hard": "困難的；用力地",
+    "have": "有",
+    "hear": "聽到",
+    "help": "幫忙",
+    "helpful": "有幫助的",
+    "here": "這裡",
+    "honest": "誠實的",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "ignore": "忽視；不理會",
+    "instead": "反而；代替",
+    "kind": "善良的；親切的",
+    "leave": "留下（留言）",
+    "little": "一點；小的",
+    "loud": "大聲的",
+    "loved": "愛；很喜歡",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "maybe": "也許",
+    "mean": "刻薄的；壞心的",
+    "means": "意思是",
+    "more": "更多",
+    "motion": "動作",
+    "music": "音樂",
+    "nice": "好的；友善的",
+    "one": "一；一個",
+    "online": "網路上的",
+    "part": "部分；一段",
+    "person": "人",
+    "place": "名次；地方",
+    "polite": "有禮貌的",
+    "rain": "雨",
+    "read": "讀",
+    "real": "真的",
+    "really": "真的",
+    "remember": "記得",
+    "report": "檢舉",
+    "rude": "無禮的；粗魯的",
+    "rule": "規則",
+    "same": "一樣的",
+    "say": "說",
+    "section": "區；部分",
+    "should": "應該",
+    "shows": "顯示；畫出",
+    "simple": "簡單的",
+    "slow": "慢的",
+    "someone": "某人",
+    "something": "某個東西",
+    "specific": "具體的",
+    "start": "開始",
+    "tells": "說",
+    "think": "想；思考",
+    "time": "時間；次",
+    "today": "今天",
+    "type": "打字",
+    "under": "在…下面",
+    "video": "影片",
+    "want": "想要",
+    "watched": "看著",
+    "whole": "整個",
+    "will": "將會",
+    "words": "話；字"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"polite\" mean?",
+     "options": [
+      "有禮貌的",
+      "有名的",
+      "有趣的",
+      "有錢的"
+     ],
+     "answer": 0,
+     "explain": "polite 是「有禮貌的」，和 rude（沒禮貌的）相反。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "rude",
+      "ride",
+      "rode",
+      "rule"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 rude（沒禮貌的）。",
+     "speak": "rude"
+    },
+    {
+     "type": "cloze",
+     "prompt": "It is also good to be ____ when you say something nice, like \"I loved the part with the slow-motion rain.\"",
+     "options": [
+      "specific",
+      "rude",
+      "boring",
+      "quiet"
+     ],
+     "answer": 0,
+     "explain": "說出具體哪一段，就是「具體的」specific。"
+    },
+    {
+     "type": "reading",
+     "prompt": "According to the text, what can you do if someone is rude to you?",
+     "options": [
+      "Ignore them or report the comment",
+      "Write a mean comment back",
+      "Delete your video",
+      "Stop watching videos forever"
+     ],
+     "answer": 0,
+     "explain": "文中說 it is OK to ignore them or report the comment。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"It can be friendly and helpful, but it can also be mean.\" What does \"mean\" probably mean here?",
+     "options": [
+      "Unkind",
+      "Funny",
+      "Short",
+      "Correct"
+     ],
+     "answer": 0,
+     "explain": "和 friendly and helpful 相對，所以 mean 在這裡是「刻薄、不友善」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this text?",
+     "options": [
+      "We should leave honest but kind comments online.",
+      "Comment sections should be closed.",
+      "Creators never read comments.",
+      "Long comments are always better."
+     ],
+     "answer": 0,
+     "explain": "整篇在說留言要誠實但有禮貌、具體，並傳遞善意。"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Is This Video Real?",
+   "zhTitle": "這支影片是真的嗎？",
+   "topic": "媒體識讀",
+   "words": [
+    {
+     "en": "fake",
+     "pos": "adj.",
+     "ipa": "/feɪk/",
+     "zh": "假的；偽造的",
+     "exEn": "That bag looks real, but it's fake.",
+     "exZh": "那個包包看起來像真的，但其實是假的。"
+    },
+    {
+     "en": "edit",
+     "pos": "v.",
+     "ipa": "/ˈɛdɪt/",
+     "zh": "編輯；剪輯",
+     "exEn": "I need to edit this video before I post it.",
+     "exZh": "我要先把這支影片剪輯好再上傳。"
+    },
+    {
+     "en": "shadow",
+     "pos": "n.",
+     "ipa": "/ˈʃædoʊ/",
+     "zh": "影子",
+     "exEn": "My shadow is very long in the evening.",
+     "exZh": "傍晚時我的影子很長。"
+    },
+    {
+     "en": "source",
+     "pos": "n.",
+     "ipa": "/sɔrs/",
+     "zh": "來源；出處",
+     "exEn": "What is the source of this news?",
+     "exZh": "這則新聞的來源是哪裡？"
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "ipa": "/ʃɛr/",
+     "zh": "分享；轉傳",
+     "exEn": "She shared the photo with her friends.",
+     "exZh": "她把照片分享給朋友們。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Today it is easy to edit a video on a phone, so we need to watch carefully.",
+     "zh": "現在用手機剪輯影片很容易，所以我們要仔細看。",
+     "breakdown": [
+      [
+       "it is easy to...",
+       "…很容易"
+      ],
+      [
+       "watch carefully",
+       "仔細看"
+      ]
+     ]
+    },
+    {
+     "en": "If no one else is talking about it, be careful.",
+     "zh": "如果沒有其他人在談論這件事，就要小心。",
+     "breakdown": [
+      [
+       "no one else",
+       "沒有其他人"
+      ],
+      [
+       "be careful",
+       "要小心"
+      ]
+     ]
+    },
+    {
+     "en": "A few seconds of thinking can stop a lie from spreading.",
+     "zh": "幾秒鐘的思考就能阻止謊言散播出去。",
+     "breakdown": [
+      [
+       "stop ... from ...ing",
+       "阻止…做…"
+      ],
+      [
+       "spreading",
+       "散播"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Have you ever seen a video of a dog that talks like a person or a fish that walks on land? Some videos are real, but some are fake. Today it is easy to edit a video on a phone, so we need to watch carefully. Here are a few simple ways to check.",
+     "zh": "你有沒有看過一支影片，裡面有一隻像人一樣說話的狗，或是一條會在陸地上走路的魚？有些影片是真的，但有些是假的。現在用手機剪輯影片很容易，所以我們要仔細看。這裡有幾個簡單的檢查方法。"
+    },
+    {
+     "en": "First, look at the details. In a fake video, shadows sometimes go the wrong way, or a person's hands look strange. The sound may not match the mouth, too. If something looks a little \"wrong,\" stop and watch it again.",
+     "zh": "第一，注意細節。在假影片裡，影子有時候方向不對，或是人的手看起來怪怪的。聲音也可能跟嘴型對不上。如果有什麼東西看起來有點「怪」，就停下來再看一次。"
+    },
+    {
+     "en": "Second, find the source. Who posted the video first? Is it a news station you know, or an account with no name and no other posts? You can also search for the same story. If no one else is talking about it, be careful.",
+     "zh": "第二，找出來源。最早是誰上傳這支影片的？是你知道的新聞台，還是一個沒有名字、也沒有其他貼文的帳號？你也可以搜尋同一件事。如果沒有其他人在談論這件事，就要小心。"
+    },
+    {
+     "en": "Third, think before you share. Some videos are made to make you angry or scared because angry people click and share more. If you are not sure a video is real, don't send it to your friends. A few seconds of thinking can stop a lie from spreading.",
+     "zh": "第三，轉傳之前先想一想。有些影片是故意做來讓你生氣或害怕的，因為生氣的人比較會點擊和轉傳。如果你不確定一支影片是不是真的，就不要傳給朋友。幾秒鐘的思考就能阻止謊言散播出去。"
+    }
+   ],
+   "gloss": {
+    "account": "帳號",
+    "again": "再一次",
+    "angry": "生氣的",
+    "because": "因為",
+    "before": "在…之前",
+    "careful": "小心的",
+    "carefully": "小心地",
+    "check": "檢查",
+    "click": "點擊",
+    "details": "細節",
+    "dog": "狗",
+    "easy": "簡單的",
+    "edit": "剪輯；編輯",
+    "else": "其他",
+    "ever": "曾經",
+    "fake": "假的",
+    "few": "一些；少數",
+    "find": "找到",
+    "first": "第一",
+    "fish": "魚",
+    "friends": "朋友們",
+    "go": "去；圍棋（Go）",
+    "hands": "手（複數）",
+    "have": "有",
+    "here": "這裡",
+    "if": "如果（what if 萬一）",
+    "know": "認識；知道",
+    "land": "陸地",
+    "lie": "謊言",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "look": "看起來",
+    "looks": "看；看起來",
+    "made": "做（過去式）",
+    "make": "做；製作",
+    "match": "相符；對得上",
+    "more": "更多",
+    "mouth": "嘴巴",
+    "name": "名字",
+    "need": "需要",
+    "news": "消息",
+    "one": "一；一個",
+    "other": "其他的",
+    "people": "人們",
+    "person": "人",
+    "phone": "手機",
+    "posted": "上傳；張貼",
+    "posts": "貼文",
+    "real": "真的",
+    "same": "一樣的",
+    "scared": "害怕的",
+    "search": "搜尋",
+    "second": "第二；一秒",
+    "seconds": "秒",
+    "seen": "看過（see 的過去分詞）",
+    "send": "傳送",
+    "shadows": "影子",
+    "share": "分享",
+    "simple": "簡單的",
+    "some": "一些",
+    "something": "某個東西",
+    "sometimes": "有時候",
+    "sound": "聲音",
+    "source": "來源",
+    "spreading": "散播",
+    "station": "（電視、廣播）台",
+    "stop": "停止；阻止",
+    "story": "故事",
+    "strange": "奇怪的",
+    "sure": "當然好",
+    "talking": "說話",
+    "talks": "說話；談論",
+    "think": "想；思考",
+    "thinking": "想；思考",
+    "third": "第三",
+    "today": "今天",
+    "video": "影片",
+    "videos": "影片（複數）",
+    "walks": "走",
+    "watch": "看",
+    "way": "方式（by the way 對了）",
+    "ways": "方法（複數）",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"source\" mean?",
+     "options": [
+      "來源；出處",
+      "影子",
+      "細節",
+      "帳號"
+     ],
+     "answer": 0,
+     "explain": "source 是「來源、出處」，也就是最早是誰發布的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "shadow",
+      "shallow",
+      "shower",
+      "meadow"
+     ],
+     "answer": 0,
+     "explain": "聽到的是 shadow（影子）。",
+     "speak": "shadow"
+    },
+    {
+     "type": "cloze",
+     "prompt": "If you are not sure a video is real, don't ____ it with your friends.",
+     "options": [
+      "share",
+      "edit",
+      "match",
+      "watch"
+     ],
+     "answer": 0,
+     "explain": "不確定是真的，就不要「分享、轉傳」share。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Which is NOT a sign of a fake video in the text?",
+     "options": [
+      "The video is very short.",
+      "Shadows go the wrong way.",
+      "A person's hands look strange.",
+      "The sound doesn't match the mouth."
+     ],
+     "answer": 0,
+     "explain": "文中提到影子方向不對、手很怪、聲音對不上嘴型，但沒說影片很短就是假的。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why do some people make videos that make viewers angry?",
+     "options": [
+      "Because angry people click and share more",
+      "Because angry videos are easier to edit",
+      "Because news stations ask them to",
+      "Because angry videos are always true"
+     ],
+     "answer": 0,
+     "explain": "文中說 angry people click and share more，所以有人故意做讓人生氣的影片。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this text mostly about?",
+     "options": [
+      "Simple ways to tell if a video might be fake",
+      "How to make a dog talk in a video",
+      "Why news stations are always right",
+      "How to edit videos on a phone"
+     ],
+     "answer": 0,
+     "explain": "整篇介紹三個分辨假影片的方法：看細節、找來源、轉傳前先想。"
+    }
+   ]
+  }
+ ]
+}

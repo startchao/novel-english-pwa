@@ -1,0 +1,2117 @@
+{
+ "id": "spirit-week",
+ "level": 2,
+ "title": "Spirit Week",
+ "titleZh": "精神週大作戰",
+ "author": "原創故事",
+ "levelNote": "L2・國一下・英檢初級・每課約 260–290 字、8 個生字",
+ "passLine": 0.8,
+ "accent": "#2e8b57",
+ "quizCount": 5,
+ "hideZhDefault": true,
+ "blurb": "從台中搬到美國俄亥俄州才三個星期的 Yi-Jun，在睡衣日穿得整整齊齊走進學校——全校只有她沒穿睡衣！雙胞胎日、年代日、校色日一天一天過去，她和新朋友要在星期五的加油大會上跳 K-pop，還得拿麥克風用英文對全校講話……",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Pajama Day Surprise",
+   "zhTitle": "睡衣日大驚喜",
+   "words": [
+    {
+     "en": "pajamas",
+     "pos": "n.",
+     "ipa": "/pəˈdʒɑːməz/",
+     "zh": "睡衣（褲）",
+     "exEn": "I put on my pajamas and went to bed.",
+     "exZh": "我換上睡衣去睡覺。"
+    },
+    {
+     "en": "slippers",
+     "pos": "n.",
+     "ipa": "/ˈslɪpɚz/",
+     "zh": "拖鞋；室內鞋（複數）",
+     "exEn": "Please wear slippers in the house.",
+     "exZh": "在家裡請穿拖鞋。"
+    },
+    {
+     "en": "neat",
+     "pos": "adj.",
+     "ipa": "/niːt/",
+     "zh": "整齊的；乾淨俐落的",
+     "exEn": "Her desk is always clean and neat.",
+     "exZh": "她的書桌總是又乾淨又整齊。"
+    },
+    {
+     "en": "locker",
+     "pos": "n.",
+     "ipa": "/ˈlɑːkɚ/",
+     "zh": "置物櫃",
+     "exEn": "I keep my books in my locker.",
+     "exZh": "我把書放在置物櫃裡。"
+    },
+    {
+     "en": "announcement",
+     "pos": "n.",
+     "ipa": "/əˈnaʊnsmənt/",
+     "zh": "公告；廣播通知",
+     "exEn": "The principal made an announcement about the field trip.",
+     "exZh": "校長宣布了校外教學的消息。"
+    },
+    {
+     "en": "theme",
+     "pos": "n.",
+     "ipa": "/θiːm/",
+     "zh": "主題",
+     "exEn": "The theme of the party was the ocean.",
+     "exZh": "那場派對的主題是海洋。"
+    },
+    {
+     "en": "compete",
+     "pos": "v.",
+     "ipa": "/kəmˈpiːt/",
+     "zh": "比賽；競爭",
+     "exEn": "Ten schools will compete in the contest.",
+     "exZh": "十所學校會在這場比賽中競爭。"
+    },
+    {
+     "en": "grade",
+     "pos": "n.",
+     "ipa": "/ɡreɪd/",
+     "zh": "年級",
+     "exEn": "My sister is in the ninth grade.",
+     "exZh": "我姊姊念九年級。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Did I miss something?",
+     "zh": "我是錯過了什麼嗎？",
+     "breakdown": [
+      [
+       "Did I...?",
+       "我是不是……？"
+      ],
+      [
+       "miss something",
+       "錯過某件事"
+      ]
+     ]
+    },
+    {
+     "en": "Every day has a theme.",
+     "zh": "每天都有一個主題。",
+     "breakdown": [
+      [
+       "Every day",
+       "每一天"
+      ],
+      [
+       "has a theme",
+       "有一個主題"
+      ]
+     ]
+    },
+    {
+     "en": "Before I could answer, the bell rang.",
+     "zh": "我還來不及回答，鐘聲就響了。",
+     "breakdown": [
+      [
+       "Before I could answer",
+       "在我能回答之前；還來不及回答"
+      ],
+      [
+       "the bell rang",
+       "鐘聲響了"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Monday morning, I walked into Cedar Hills High School in my best white shirt and new jeans. It was only my third week in Ohio. Back in Taichung, my mom always said, \"Look neat on the first day of the week.\" So I looked very neat. Then I saw the hallway. A tall boy was wearing blue pajamas with clouds on them. Two girls had fuzzy slippers shaped like sharks. Even the vice principal had a sleeping cap on his head! I stopped and held my backpack tightly. Did I miss something?",
+     "zh": "星期一早上，我穿著最好的白襯衫和新牛仔褲走進雪松丘高中。那是我來俄亥俄州的第三個星期。以前在台中，我媽總是說：「一星期的第一天要穿得整齊。」所以我穿得非常整齊。然後我看到了走廊。一個高個子男生穿著印滿雲朵的藍色睡衣，兩個女生穿著做成鯊魚造型的毛毛拖鞋，連副校長頭上都戴著一頂睡帽！我停下腳步，緊緊抓住書包。我是錯過了什麼嗎？"
+    },
+    {
+     "en": "At my locker, a girl in a purple llama costume smiled at me. Her name was Kayla, and she sat behind me in history class. \"Yi-Jun! Didn't you hear the announcement?\" she asked. I shook my head. The morning announcements came out of the speakers every day, but the voice always talked so fast. I usually understood only \"Good morning, Falcons!\" and \"Have a great day!\"",
+     "zh": "在我的置物櫃旁，一個穿著紫色羊駝裝的女生對我微笑。她叫 Kayla，歷史課坐在我後面。「Yi-Jun！你沒聽到廣播嗎？」她問。我搖搖頭。每天早上的廣播都會從喇叭傳出來，可是那個聲音總是講得好快。我通常只聽得懂「早安，獵鷹們！」和「祝大家有美好的一天！」"
+    },
+    {
+     "en": "\"It's Spirit Week!\" Kayla said. \"Every day has a theme. Today is Pajama Day. Tomorrow is Twin Day, then Decade Day, then School Colors Day. On Friday, we have a huge pep rally in the gym.\" She told me that all four grades compete for points. You get points for dressing up and even more points at the pep rally. \"We're freshmen, so everyone thinks we'll lose,\" she said. \"Freshmen always lose.\"",
+     "zh": "「現在是精神週啊！」Kayla 說。「每天都有一個主題。今天是睡衣日，明天是雙胞胎日，接著是年代日，然後是校色日。星期五我們會在體育館辦一場超大的加油大會。」她告訴我，四個年級會比賽搶分數。打扮可以得分，在加油大會上還能拿到更多分。「我們是一年級，所以大家都覺得我們會輸，」她說。「一年級每次都輸。」"
+    },
+    {
+     "en": "Then she saw my phone. My wallpaper was a photo of BLOOM8, my favorite K-pop group, in their bright red stage outfits. Kayla's eyes got big. \"Wait. You like BLOOM8? Can you dance like them?\" Before I could answer, the bell rang. But I had a feeling that Kayla was not going to forget that question.",
+     "zh": "接著她看到了我的手機。我的桌布是我最喜歡的 K-pop 團體 BLOOM8 穿著亮紅色舞台裝的照片。Kayla 的眼睛睜得好大。「等一下，你喜歡 BLOOM8？你會跳他們的舞嗎？」我還來不及回答，鐘聲就響了。可是我有一種感覺：Kayla 不會忘記這個問題的。"
+    }
+   ],
+   "gloss": {
+    "all": "全部",
+    "always": "總是；永遠",
+    "announcement": "公告",
+    "announcements": "廣播；公告（複數）",
+    "answer": "答案；回答",
+    "asked": "問；請求",
+    "back": "後面",
+    "backpack": "背包；書包",
+    "before": "在…之前",
+    "behind": "在…後面",
+    "bell": "鐘",
+    "best": "最好的",
+    "big": "大的",
+    "blue": "藍色的",
+    "boy": "男孩",
+    "bright": "明亮的",
+    "came": "來（過去式）",
+    "cap": "（無邊）帽子",
+    "class": "班級",
+    "clouds": "雲",
+    "colors": "顏色（School Colors 校色）",
+    "compete": "競爭",
+    "costume": "（節日）服裝；戲服",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "decade": "年代；十年",
+    "dressing": "打扮（dress up 的 -ing 形）",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "eyes": "眼睛",
+    "fast": "快的；很快地",
+    "favorite": "最喜歡的",
+    "feeling": "感覺",
+    "first": "第一",
+    "forget": "忘記",
+    "four": "四",
+    "freshmen": "一年級生（freshman 的複數）",
+    "friday": "星期五",
+    "fuzzy": "毛茸茸的",
+    "get": "得到",
+    "girl": "女孩",
+    "girls": "女生",
+    "going": "去；進行",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "grades": "年級（複數）",
+    "great": "很棒的",
+    "group": "團體；一群",
+    "gym": "體育館；健身房",
+    "hallway": "走廊",
+    "has": "有",
+    "have": "有",
+    "head": "頭",
+    "hear": "聽到",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "high": "高的（high school 高中）",
+    "history": "歷史",
+    "huge": "巨大的",
+    "jeans": "牛仔褲",
+    "k": "K（K-pop 韓國流行音樂）",
+    "like": "喜歡；像",
+    "llama": "羊駝",
+    "locker": "置物櫃",
+    "look": "看起來",
+    "looked": "看了",
+    "lose": "輸",
+    "miss": "想念",
+    "mom": "媽媽",
+    "monday": "星期一",
+    "more": "更多",
+    "morning": "早上",
+    "name": "名字",
+    "neat": "整齊的",
+    "new": "新的",
+    "only": "只有",
+    "outfits": "服裝；一套衣服（複數）",
+    "pajama": "睡衣（Pajama Day 睡衣日）",
+    "pajamas": "睡衣",
+    "pep": "活力（pep rally 加油大會）",
+    "phone": "手機",
+    "photo": "照片",
+    "points": "分數；指向",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "principal": "校長",
+    "purple": "紫色的",
+    "question": "題目；問題",
+    "rally": "集會（pep rally 加油大會）",
+    "rang": "響（過去式）",
+    "red": "紅色的",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "school": "學校",
+    "shaped": "做成……形狀的",
+    "sharks": "鯊魚（複數）",
+    "shirt": "襯衫；上衣",
+    "shook": "搖（shake 的過去式）",
+    "sleeping": "睡覺",
+    "slippers": "拖鞋（複數）",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "speakers": "喇叭（複數）",
+    "spirit": "精神（Spirit Week 精神週）",
+    "stage": "舞台",
+    "stopped": "停止了",
+    "talked": "講話",
+    "tall": "高的",
+    "theme": "主題",
+    "thinks": "想",
+    "third": "第三",
+    "tightly": "緊緊地",
+    "today": "今天",
+    "told": "告訴（tell 的過去式）",
+    "tomorrow": "明天",
+    "twin": "雙胞胎",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "usually": "通常",
+    "vice": "副的（vice principal 副校長）",
+    "voice": "聲音",
+    "wait": "等",
+    "walked": "走",
+    "wallpaper": "（手機）桌布",
+    "we'll": "我們會（we will）",
+    "wearing": "穿著",
+    "week": "星期",
+    "white": "白色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"slippers\" mean?",
+     "options": [
+      "襪子",
+      "拖鞋",
+      "帽子",
+      "睡衣"
+     ],
+     "answer": 1,
+     "explain": "slippers 是「拖鞋」。走廊上兩個女生穿著鯊魚造型的毛毛拖鞋。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "locket",
+      "looker",
+      "locker",
+      "rocker"
+     ],
+     "answer": 2,
+     "explain": "locker 是「置物櫃」，Yi-Jun 在置物櫃旁遇到 Kayla。",
+     "speak": "locker"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why didn't Yi-Jun know about Pajama Day?",
+     "options": [
+      "She was sick last week.",
+      "She did not understand the fast morning announcements.",
+      "Kayla told her the wrong day.",
+      "She forgot to read her email."
+     ],
+     "answer": 1,
+     "explain": "Yi-Jun 說早上的廣播講得太快，她通常只聽得懂「早安」和「祝大家有美好的一天」，所以沒聽到睡衣日的消息。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What is the theme on Thursday?",
+     "options": [
+      "Twin Day",
+      "Decade Day",
+      "School Colors Day",
+      "Pajama Day"
+     ],
+     "answer": 2,
+     "explain": "順序是：週一睡衣日、週二雙胞胎日、週三年代日、週四校色日，週五加油大會。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "All four grades ___ for points during Spirit Week.",
+     "options": [
+      "compete",
+      "complete",
+      "compare",
+      "collect"
+     ],
+     "answer": 0,
+     "explain": "compete for points 是「比賽搶分數」。complete 是完成，compare 是比較，都不合句意。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Kayla's eyes get big when she saw Yi-Jun's phone?",
+     "options": [
+      "She saw a message from a teacher.",
+      "She also wanted a new phone.",
+      "She hoped Yi-Jun could dance for the freshmen.",
+      "She thought the photo was funny."
+     ],
+     "answer": 2,
+     "explain": "Kayla 剛說一年級每次都輸，看到 BLOOM8 的照片就問「你會跳他們的舞嗎？」——她想到可以請 Yi-Jun 幫一年級表演。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Yi-Jun learns about Spirit Week on a surprising first day.",
+      "Yi-Jun buys new pajamas for school.",
+      "Kayla teaches Yi-Jun a K-pop dance.",
+      "The freshmen win a pep rally."
+     ],
+     "answer": 0,
+     "explain": "這一課主要是 Yi-Jun 在睡衣日穿得整整齊齊，才從 Kayla 那裡知道精神週是什麼。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Two of a Kind",
+   "zhTitle": "雙胞胎日",
+   "words": [
+    {
+     "en": "twin",
+     "pos": "n.",
+     "ipa": "/twɪn/",
+     "zh": "雙胞胎之一",
+     "exEn": "My twin and I have the same birthday, of course.",
+     "exZh": "我和我的雙胞胎兄弟當然是同一天生日。"
+    },
+    {
+     "en": "match",
+     "pos": "v.",
+     "ipa": "/mætʃ/",
+     "zh": "搭配；相配；一樣",
+     "exEn": "Your shoes match your bag.",
+     "exZh": "你的鞋子和包包很搭。"
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ipa": "/ˈɑːnɪst/",
+     "zh": "誠實的；說實話的",
+     "exEn": "To be honest, I did not finish the book.",
+     "exZh": "老實說，我沒有讀完那本書。"
+    },
+    {
+     "en": "festival",
+     "pos": "n.",
+     "ipa": "/ˈfɛstəvəl/",
+     "zh": "節慶；（學校）慶典",
+     "exEn": "Our town has a food festival every fall.",
+     "exZh": "我們鎮上每年秋天都有美食節。"
+    },
+    {
+     "en": "orchestra",
+     "pos": "n.",
+     "ipa": "/ˈɔːrkɪstrə/",
+     "zh": "管弦樂團",
+     "exEn": "She plays the violin in the city orchestra.",
+     "exZh": "她在市立管弦樂團拉小提琴。"
+    },
+    {
+     "en": "row",
+     "pos": "n.",
+     "ipa": "/roʊ/",
+     "zh": "一排；一列",
+     "exEn": "We sat in the front row of the theater.",
+     "exZh": "我們坐在戲院的第一排。"
+    },
+    {
+     "en": "rule",
+     "pos": "n.",
+     "ipa": "/ruːl/",
+     "zh": "規則",
+     "exEn": "The first rule of the game is easy.",
+     "exZh": "這個遊戲的第一條規則很簡單。"
+    },
+    {
+     "en": "robot",
+     "pos": "n.",
+     "ipa": "/ˈroʊbɑːt/",
+     "zh": "機器人",
+     "exEn": "The robot can clean the floor by itself.",
+     "exZh": "這個機器人可以自己掃地。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Wow, I can't tell you two apart!",
+     "zh": "哇，我分不出你們兩個耶！",
+     "breakdown": [
+      [
+       "can't tell ... apart",
+       "分不出……的差別"
+      ],
+      [
+       "you two",
+       "你們兩個"
+      ]
+     ]
+    },
+    {
+     "en": "This time I was honest.",
+     "zh": "這次我老實說了。",
+     "breakdown": [
+      [
+       "This time",
+       "這一次"
+      ],
+      [
+       "was honest",
+       "很誠實；說實話"
+      ]
+     ]
+    },
+    {
+     "en": "Gabe moved like a friendly robot, but he didn't give up.",
+     "zh": "Gabe 跳起來像一個友善的機器人，可是他沒有放棄。",
+     "breakdown": [
+      [
+       "moved like...",
+       "動起來像……"
+      ],
+      [
+       "didn't give up",
+       "沒有放棄"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Tuesday, Kayla and I were twins. We both wore yellow hoodies, black pants, and white sneakers. Kayla even put her hair in two braids so it could match mine. In the hallway, a teacher laughed and said, \"Wow, I can't tell you two apart!\" Kayla is much taller than me, and her hair is red, so it was a joke. Still, I felt warm inside. It was the first time I matched with anyone in America.",
+     "zh": "星期二，Kayla 和我是雙胞胎。我們都穿黃色連帽衫、黑色長褲和白色運動鞋。Kayla 甚至把頭髮綁成兩條辮子，好跟我的搭配。在走廊上，一位老師笑著說：「哇，我分不出你們兩個耶！」Kayla 比我高很多，頭髮又是紅色的，所以那是在開玩笑。不過我心裡還是暖暖的。這是我第一次在美國跟別人穿成一對。"
+    },
+    {
+     "en": "At lunch, Kayla asked her question again. This time I was honest. \"In Taiwan, I was in my school's dance club for two years,\" I said. \"We did K-pop covers at every school festival.\" Kayla almost dropped her chocolate milk. \"That's perfect! Each grade can do one act at the pep rally, and nobody in our grade signed up yet. Let's do a BLOOM8 dance!\"",
+     "zh": "午餐時，Kayla 又問了一次那個問題。這次我老實說了。「在台灣，我參加學校的舞蹈社兩年了，」我說。「每次校慶我們都會翻跳 K-pop。」Kayla 差點把巧克力牛奶掉到地上。「太完美了！加油大會上每個年級可以表演一個節目，我們年級還沒有人報名。我們來跳 BLOOM8 的舞吧！」"
+    },
+    {
+     "en": "We needed more people, so Kayla found two friends from her middle school. Marisol played the cello in the school orchestra, but she also took dance classes every weekend. Gabe was quiet and always had headphones around his neck. \"I can't dance very well,\" he said, \"but I'm good with music apps.\" Kayla gave him a high five. \"Then you're our music guy. And you're in the back row.\"",
+     "zh": "我們需要更多人，所以 Kayla 找了兩個她國中時的朋友。Marisol 在學校管弦樂團拉大提琴，不過她每個週末也去上舞蹈課。Gabe 很安靜，脖子上總是掛著耳機。「我跳舞跳得不太好，」他說，「可是我很會用音樂 app。」Kayla 跟他擊掌。「那你就是我們的音樂負責人。還有，你站最後一排。」"
+    },
+    {
+     "en": "After school, the four of us met in a corner of the gym. We picked BLOOM8's newest song, \"Paper Rocket,\" because it was fast and fun. I showed them the first eight counts. Marisol learned them right away. Gabe moved like a friendly robot, but he didn't give up. Then Gabe checked the rules on his phone, and his face fell. \"Uh-oh,\" he said. \"Every act can only be two minutes long. Our song is almost four minutes.\"",
+     "zh": "放學後，我們四個在體育館的一個角落集合。我們選了 BLOOM8 最新的歌〈Paper Rocket〉，因為它又快又好玩。我示範了前八拍。Marisol 馬上就學會了。Gabe 跳起來像一個友善的機器人，可是他沒有放棄。接著 Gabe 用手機查了比賽規則，臉一下子垮了下來。「糟了，」他說。「每個節目只能兩分鐘。我們的歌差不多有四分鐘。」"
+    }
+   ],
+   "gloss": {
+    "act": "節目；表演",
+    "after": "在…之後",
+    "again": "再一次",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "america": "美國",
+    "anyone": "任何人",
+    "apart": "分開地（tell apart 分辨）",
+    "apps": "應用程式（複數）",
+    "around": "在…周圍；到處",
+    "asked": "問；請求",
+    "away": "離開；遠離",
+    "back": "後面",
+    "because": "因為",
+    "black": "黑色的",
+    "both": "兩個都",
+    "braids": "辮子（複數）",
+    "cello": "大提琴",
+    "checked": "檢查",
+    "chocolate": "巧克力",
+    "classes": "課（複數）",
+    "club": "社團",
+    "corner": "角落",
+    "counts": "拍（數拍子；複數）",
+    "covers": "翻唱；翻跳（複數）",
+    "dance": "舞蹈；跳舞",
+    "dropped": "掉落（過去式）",
+    "each": "每一個",
+    "eight": "八",
+    "even": "甚至；連",
+    "every": "每一個",
+    "face": "臉",
+    "fast": "快的；很快地",
+    "fell": "（臉）垮下來（face fell 臉色一沉）",
+    "felt": "覺得（feel 的過去式）",
+    "festival": "慶典；校慶",
+    "first": "第一",
+    "five": "五",
+    "found": "找到（過去式）",
+    "four": "四",
+    "friendly": "友善的",
+    "friends": "朋友們",
+    "fun": "樂趣（have fun 玩得開心）",
+    "gave": "給（過去式）",
+    "give": "給",
+    "good": "好的",
+    "grade": "年級",
+    "guy": "人；傢伙",
+    "gym": "體育館；健身房",
+    "hair": "頭髮",
+    "hallway": "走廊",
+    "headphones": "耳機",
+    "high": "高的（high school 高中）",
+    "honest": "誠實的",
+    "hoodies": "連帽衫（複數）",
+    "inside": "在裡面",
+    "joke": "玩笑",
+    "k": "K（K-pop 韓國流行音樂）",
+    "laughed": "笑了",
+    "learned": "學會了",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "lunch": "午餐",
+    "match": "搭配；一樣",
+    "matched": "穿成一樣；搭配（過去式）",
+    "met": "碰面（meet 的過去式）",
+    "middle": "中間",
+    "milk": "牛奶",
+    "mine": "我的（東西）",
+    "minutes": "分鐘",
+    "more": "更多",
+    "moved": "移動了",
+    "much": "很多",
+    "music": "音樂",
+    "neck": "脖子",
+    "needed": "需要",
+    "newest": "最新的",
+    "nobody": "沒有人",
+    "oh": "喔（Uh-oh 糟了）",
+    "one": "一；一個",
+    "only": "只有",
+    "orchestra": "管弦樂團",
+    "pants": "長褲",
+    "paper": "紙；考卷",
+    "people": "人們",
+    "pep": "活力（pep rally 加油大會）",
+    "perfect": "完美的",
+    "phone": "手機",
+    "picked": "學會（pick up）；挑選",
+    "played": "播放；玩",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "put": "放",
+    "question": "題目；問題",
+    "quiet": "安靜的",
+    "rally": "大會；集會",
+    "red": "紅色的",
+    "right": "馬上（right away）；對的",
+    "robot": "機器人",
+    "row": "排",
+    "rules": "規則",
+    "s": "的（BLOOM8's = BLOOM8 的）",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "school's": "學校的",
+    "showed": "給…看",
+    "signed": "簽名（過去式）",
+    "sneakers": "運動鞋（複數）",
+    "song": "歌",
+    "still": "還是；仍然",
+    "taiwan": "台灣",
+    "taller": "比較高的",
+    "teacher": "老師",
+    "tell": "說；告訴",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "tuesday": "星期二",
+    "twins": "雙胞胎（複數）",
+    "two": "二",
+    "uh": "呃（Uh-oh 糟了）",
+    "warm": "溫暖的",
+    "weekend": "週末",
+    "well": "好地；嗯",
+    "white": "白色的",
+    "wore": "穿（wear 的過去式）",
+    "wow": "哇",
+    "years": "年；歲",
+    "yellow": "黃色的",
+    "yet": "然而；卻"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"honest\" mean?",
+     "options": [
+      "誠實的",
+      "害羞的",
+      "有名的",
+      "生氣的"
+     ],
+     "answer": 0,
+     "explain": "honest 是「誠實的」。這次 Yi-Jun 說了實話：她在台灣參加過舞蹈社。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "match",
+      "march",
+      "much",
+      "mask"
+     ],
+     "answer": 0,
+     "explain": "match 是「搭配；一樣」，Kayla 把頭髮綁成辮子跟 Yi-Jun 搭配。",
+     "speak": "match"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does Marisol play in the school orchestra?",
+     "options": [
+      "The violin",
+      "The drums",
+      "The cello",
+      "The piano"
+     ],
+     "answer": 2,
+     "explain": "本文說 Marisol played the cello in the school orchestra。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did they pick the song \"Paper Rocket\"?",
+     "options": [
+      "It was short.",
+      "It was fast and fun.",
+      "Gabe wrote it.",
+      "It was the only song they knew."
+     ],
+     "answer": 1,
+     "explain": "本文說 because it was fast and fun。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"Gabe checked the rules on his phone, and his face fell.\" What does \"his face fell\" mean here?",
+     "options": [
+      "He fell on the floor.",
+      "He suddenly looked worried.",
+      "He started to laugh.",
+      "He dropped his phone."
+     ],
+     "answer": 1,
+     "explain": "his face fell 是「臉一下子垮下來」，表示突然失望或擔心，因為他發現歌太長了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why was the teacher's comment a joke?",
+     "options": [
+      "They really looked the same.",
+      "They did not look alike at all, so it was a joke.",
+      "The teacher was their friend's mom.",
+      "The teacher said it in Chinese."
+     ],
+     "answer": 1,
+     "explain": "Kayla 比 Yi-Jun 高很多，頭髮又是紅色，所以老師說分不出來是在開玩笑。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Yi-Jun joins the school orchestra.",
+      "Yi-Jun and Kayla start a dance team and find a problem.",
+      "Gabe teaches everyone a robot dance.",
+      "Kayla buys yellow hoodies for the team."
+     ],
+     "answer": 1,
+     "explain": "這一課 Yi-Jun 說出自己會跳舞，大家組成四人舞團，最後卻發現歌曲太長的問題。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Back to the Eighties",
+   "zhTitle": "回到八〇年代",
+   "words": [
+    {
+     "en": "decade",
+     "pos": "n.",
+     "ipa": "/ˈdɛkeɪd/",
+     "zh": "十年；年代",
+     "exEn": "The city changed a lot in the last decade.",
+     "exZh": "這座城市在過去十年改變很多。"
+    },
+    {
+     "en": "cassette",
+     "pos": "n.",
+     "ipa": "/kəˈsɛt/",
+     "zh": "卡帶；錄音帶",
+     "exEn": "My dad still has a box of old cassettes.",
+     "exZh": "我爸爸還留著一盒舊卡帶。"
+    },
+    {
+     "en": "giant",
+     "pos": "adj.",
+     "ipa": "/ˈdʒaɪənt/",
+     "zh": "巨大的",
+     "exEn": "There is a giant tree in the park.",
+     "exZh": "公園裡有一棵巨大的樹。"
+    },
+    {
+     "en": "explain",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/",
+     "zh": "解釋；說明",
+     "exEn": "Can you explain this math problem to me?",
+     "exZh": "你可以跟我解釋這題數學嗎？"
+    },
+    {
+     "en": "chorus",
+     "pos": "n.",
+     "ipa": "/ˈkɔːrəs/",
+     "zh": "（歌曲的）副歌",
+     "exEn": "Everyone sang the chorus together.",
+     "exZh": "大家一起唱副歌。"
+    },
+    {
+     "en": "version",
+     "pos": "n.",
+     "ipa": "/ˈvɝːʒən/",
+     "zh": "版本",
+     "exEn": "I like the new version of the game.",
+     "exZh": "我喜歡這個遊戲的新版本。"
+    },
+    {
+     "en": "director",
+     "pos": "n.",
+     "ipa": "/dəˈrɛktɚ/",
+     "zh": "主任；負責人；導演",
+     "exEn": "The director of the museum gave us a tour.",
+     "exZh": "博物館館長帶我們參觀。"
+    },
+    {
+     "en": "introduce",
+     "pos": "v.",
+     "ipa": "/ˌɪntrəˈduːs/",
+     "zh": "介紹",
+     "exEn": "Let me introduce my friend to you.",
+     "exZh": "讓我把我的朋友介紹給你。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Kayla's mom lent me a bright pink jacket from the eighties.",
+     "zh": "Kayla 的媽媽借我一件八〇年代的亮粉紅色外套。",
+     "breakdown": [
+      [
+       "lent me...",
+       "借給我……（lend 的過去式）"
+      ],
+      [
+       "from the eighties",
+       "八〇年代的"
+      ]
+     ]
+    },
+    {
+     "en": "Finally we decided to keep the first verse, the chorus, and the dance break at the end.",
+     "zh": "最後我們決定留下第一段主歌、副歌，還有結尾的舞蹈段落。",
+     "breakdown": [
+      [
+       "decided to keep",
+       "決定保留"
+      ],
+      [
+       "the dance break",
+       "（歌曲中的）舞蹈段落"
+      ]
+     ]
+    },
+    {
+     "en": "That was a different story.",
+     "zh": "那就是另一回事了。",
+     "breakdown": [
+      [
+       "a different story",
+       "另一回事；完全不同的情況"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Wednesday was Decade Day. Students dressed like people from an older decade, like the seventies or the nineties. I didn't have any old clothes, so Kayla's mom lent me a bright pink jacket from the eighties. It had huge shoulders. Kayla wore giant glasses and a headband. Our math teacher wore a T-shirt with a cassette tape on it. Then he had to explain to the class what a cassette tape was.",
+     "zh": "星期三是年代日。學生要打扮成以前某個年代的人，像是七〇年代或九〇年代。我沒有任何舊衣服，所以 Kayla 的媽媽借我一件八〇年代的亮粉紅色外套。它的肩膀超大。Kayla 戴了超大眼鏡和髮帶。我們的數學老師穿了一件印著卡帶的 T 恤，然後他還得跟全班解釋卡帶是什麼。"
+    },
+    {
+     "en": "At lunch, we ate tater tots, little fried potato balls that I loved right away. Gabe opened his laptop. \"I can cut the song,\" he said. \"But which parts should we keep?\" We listened to it again and again. I wrote the times of the best parts on a small card. Finally we decided to keep the first verse, the chorus, and the dance break at the end. Gabe cut the parts and joined them together. The new version was one minute and fifty-eight seconds. Perfect.",
+     "zh": "午餐時，我們吃了炸薯球，那種小小的炸馬鈴薯球我一吃就愛上了。Gabe 打開他的筆電。「我可以剪這首歌，」他說。「可是我們要留哪幾段？」我們聽了一遍又一遍。我把最棒的幾段的時間寫在一張小卡片上。最後我們決定留下第一段主歌、副歌，還有結尾的舞蹈段落。Gabe 把這幾段剪下來接在一起。新版本長一分五十八秒。完美。"
+    },
+    {
+     "en": "After school, we went to the activities office to sign up. Ms. Dunn, the activities director, wore a dress with big flowers on it. She read our form and smiled. \"A K-pop dance from the freshmen? I love it,\" she said. Then she tapped the paper. \"One more thing. Before each act, one team member has to introduce it on the microphone. In front of the whole school.\"",
+     "zh": "放學後，我們去活動辦公室報名。活動組長 Dunn 老師穿著一件印著大花朵的洋裝。她看了我們的報名表，笑了起來。「一年級要跳 K-pop？我好喜歡，」她說。接著她敲了敲那張紙。「還有一件事。每個節目開始前，要有一位隊員拿麥克風介紹。在全校面前。」"
+    },
+    {
+     "en": "Kayla, Marisol, and Gabe all turned and looked at me. \"You're our leader, Yi-Jun,\" Kayla said. \"You taught us everything.\" My face got hot. I could dance in front of a thousand people. But speaking English into a microphone? That was a different story. I wanted to say no. Instead, I heard my own voice say, \"Okay. I'll do it.\"",
+     "zh": "Kayla、Marisol 和 Gabe 全都轉過頭來看著我。「Yi-Jun，你是我們的隊長，」Kayla 說。「所有動作都是你教的。」我的臉一下子熱了起來。在一千個人面前跳舞，我做得到。可是對著麥克風講英文？那就是另一回事了。我很想說不要。結果，我卻聽到自己的聲音說：「好，我來。」"
+    }
+   ],
+   "gloss": {
+    "act": "節目；表演",
+    "activities": "活動（複數）",
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "any": "任何",
+    "ate": "吃（eat 的過去式）",
+    "away": "離開；遠離",
+    "balls": "球（複數）",
+    "before": "在…之前",
+    "best": "最好的",
+    "big": "大的",
+    "break": "（歌曲中的）段落（dance break 舞蹈段落）",
+    "bright": "明亮的",
+    "card": "卡片",
+    "cassette": "卡帶",
+    "chorus": "副歌",
+    "class": "班級",
+    "clothes": "衣服",
+    "cut": "剪（音樂）",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "decade": "十年；年代",
+    "decided": "決定",
+    "different": "不一樣的",
+    "director": "主任；負責人",
+    "dress": "洋裝；禮服",
+    "dressed": "打扮",
+    "each": "每一個",
+    "eight": "八",
+    "eighties": "八〇年代",
+    "end": "結尾",
+    "english": "英文",
+    "everything": "每件事",
+    "explain": "解釋",
+    "face": "臉",
+    "fifty": "五十",
+    "finally": "最後",
+    "first": "第一",
+    "flowers": "花（複數）",
+    "form": "表單",
+    "freshmen": "一年級生（freshman 的複數）",
+    "fried": "炸的",
+    "front": "前面",
+    "giant": "巨大的",
+    "glasses": "眼鏡",
+    "got": "得到；起來（過去式）",
+    "has": "有",
+    "have": "有",
+    "headband": "髮帶",
+    "heard": "聽說（hear 的過去式）",
+    "hot": "熱的",
+    "huge": "巨大的",
+    "instead": "反而；代替",
+    "introduce": "介紹",
+    "jacket": "外套",
+    "joined": "接起來；連接（過去式）",
+    "k": "K（K-pop 韓國流行音樂）",
+    "keep": "一直（keep + V-ing）；保留",
+    "laptop": "筆記型電腦",
+    "leader": "領導者",
+    "lent": "借（出）（lend 的過去式）",
+    "like": "喜歡；像",
+    "listened": "聽（過去式）",
+    "little": "一點；小的",
+    "looked": "看了",
+    "love": "愛；超喜歡",
+    "loved": "愛；很喜歡",
+    "lunch": "午餐",
+    "math": "數學",
+    "member": "成員；社員",
+    "microphone": "麥克風",
+    "minute": "分鐘",
+    "mom": "媽媽",
+    "more": "更多",
+    "ms": "女士（稱呼）",
+    "new": "新的",
+    "nineties": "九〇年代",
+    "office": "辦公室",
+    "okay": "好；沒問題",
+    "old": "舊的；老的",
+    "older": "更年長的",
+    "one": "一；一個",
+    "opened": "打開了",
+    "own": "自己的",
+    "paper": "紙；考卷",
+    "parts": "部分（複數）",
+    "people": "人們",
+    "perfect": "完美的",
+    "pink": "粉紅色的",
+    "pop": "流行音樂（K-pop 韓國流行音樂）",
+    "potato": "馬鈴薯",
+    "read": "讀",
+    "right": "馬上（right away）；對的",
+    "s": "的（BLOOM8's = BLOOM8 的）",
+    "said": "說（say 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "seconds": "秒",
+    "seventies": "七〇年代",
+    "shirt": "襯衫；上衣",
+    "should": "應該",
+    "shoulders": "肩膀（複數）",
+    "sign": "牌子；標誌；報名（sign up）",
+    "small": "小的",
+    "smiled": "微笑",
+    "song": "歌",
+    "speaking": "說（speaking up 勇敢說出想法）",
+    "story": "情況；一回事（a different story 另一回事）",
+    "students": "學生們",
+    "tape": "（錄音）帶（cassette tape 卡帶）",
+    "tapped": "輕敲（過去式）",
+    "tater": "馬鈴薯（口語；tater tots 炸薯球）",
+    "taught": "教了（teach 的過去式）",
+    "teacher": "老師",
+    "team": "隊伍",
+    "thing": "事情；東西",
+    "thousand": "一千",
+    "times": "時間（複數）；次數",
+    "together": "一起",
+    "tots": "小東西（tater tots 炸薯球）",
+    "turned": "轉；變成",
+    "verse": "主歌",
+    "version": "版本",
+    "voice": "聲音",
+    "wanted": "想要（過去式）",
+    "wednesday": "星期三",
+    "went": "去（go 的過去式）",
+    "whole": "整個",
+    "wore": "穿（wear 的過去式）",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"cassette\" mean?",
+     "options": [
+      "卡帶",
+      "外套",
+      "眼鏡",
+      "筆電"
+     ],
+     "answer": 0,
+     "explain": "cassette 是「卡帶」，是以前用來聽音樂的東西。數學老師穿了一件印著卡帶的 T 恤。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "decide",
+      "decade",
+      "decode",
+      "delay"
+     ],
+     "answer": 1,
+     "explain": "decade 是「十年；年代」，Decade Day 就是年代日。",
+     "speak": "decade"
+    },
+    {
+     "type": "reading",
+     "prompt": "How long was the new version of the song?",
+     "options": [
+      "Almost four minutes",
+      "Exactly two minutes",
+      "One minute and fifty-eight seconds",
+      "One minute and thirty seconds"
+     ],
+     "answer": 2,
+     "explain": "本文說 The new version was one minute and fifty-eight seconds，剛好在兩分鐘以內。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Yi-Jun write on a small card?",
+     "options": [
+      "Her speech",
+      "The times of the best parts of the song",
+      "Her phone number",
+      "The names of BLOOM8 members"
+     ],
+     "answer": 1,
+     "explain": "本文說 I wrote the times of the best parts on a small card。這張卡片之後會很重要。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did the math teacher have to explain what a cassette tape was?",
+     "options": [
+      "Students today do not use cassette tapes.",
+      "He wanted to sell his tapes.",
+      "It was part of the math test.",
+      "Yi-Jun asked him a question."
+     ],
+     "answer": 0,
+     "explain": "卡帶是很久以前的東西，現在的高中生大多沒用過，所以老師得解釋。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Before each act, one team member has to ___ it on the microphone.",
+     "options": [
+      "introduce",
+      "invite",
+      "include",
+      "invent"
+     ],
+     "answer": 0,
+     "explain": "introduce 是「介紹」。Dunn 老師說每個節目前要有人用麥克風介紹。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Yi-Jun buys clothes from the eighties.",
+      "The team fixes the song, but Yi-Jun must give a speech.",
+      "Ms. Dunn says the freshmen cannot dance.",
+      "Gabe teaches the class about cassette tapes."
+     ],
+     "answer": 1,
+     "explain": "這一課大家把歌剪成兩分鐘，報名時卻得知要有人用麥克風介紹，結果由 Yi-Jun 負責。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Green and Gold",
+   "zhTitle": "綠色和金色的一天",
+   "words": [
+    {
+     "en": "council",
+     "pos": "n.",
+     "ipa": "/ˈkaʊnsəl/",
+     "zh": "會；委員會（student council 學生會）",
+     "exEn": "The student council planned the school dance.",
+     "exZh": "學生會籌畫了學校舞會。"
+    },
+    {
+     "en": "cheek",
+     "pos": "n.",
+     "ipa": "/tʃiːk/",
+     "zh": "臉頰",
+     "exEn": "The baby has soft, round cheeks.",
+     "exZh": "那個寶寶的臉頰又軟又圓。"
+    },
+    {
+     "en": "speech",
+     "pos": "n.",
+     "ipa": "/spiːtʃ/",
+     "zh": "演講；講話",
+     "exEn": "She gave a short speech at the party.",
+     "exZh": "她在派對上講了一段簡短的話。"
+    },
+    {
+     "en": "rehearsal",
+     "pos": "n.",
+     "ipa": "/rɪˈhɝːsəl/",
+     "zh": "彩排；排練",
+     "exEn": "We have a rehearsal for the play tonight.",
+     "exZh": "我們今晚要為話劇彩排。"
+    },
+    {
+     "en": "bleachers",
+     "pos": "n.",
+     "ipa": "/ˈbliːtʃɚz/",
+     "zh": "（體育館、球場的）看台",
+     "exEn": "The fans sat on the bleachers and cheered.",
+     "exZh": "球迷坐在看台上歡呼。"
+    },
+    {
+     "en": "sharp",
+     "pos": "adj.",
+     "ipa": "/ʃɑːrp/",
+     "zh": "（動作）俐落的；尖的",
+     "exEn": "The dancers made sharp, quick moves.",
+     "exZh": "舞者做出俐落又快速的動作。"
+    },
+    {
+     "en": "shine",
+     "pos": "v.",
+     "ipa": "/ʃaɪn/",
+     "zh": "發光；表現出色",
+     "exEn": "The stars shine at night.",
+     "exZh": "星星在夜晚發光。"
+    },
+    {
+     "en": "buzz",
+     "pos": "v.",
+     "ipa": "/bʌz/",
+     "zh": "（手機）震動；嗡嗡響",
+     "exEn": "My phone buzzed during class.",
+     "exZh": "上課時我的手機震動了。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "But this time I understood every word, because I was listening very carefully.",
+     "zh": "不過這一次，我聽懂了每一個字，因為我聽得非常仔細。",
+     "breakdown": [
+      [
+       "this time",
+       "這一次"
+      ],
+      [
+       "was listening very carefully",
+       "非常仔細地聽著"
+      ]
+     ]
+    },
+    {
+     "en": "Talk like you're calling your dog in a big park.",
+     "zh": "就像你在一個大公園裡叫你的狗那樣講。",
+     "breakdown": [
+      [
+       "Talk like...",
+       "講話要像……"
+      ],
+      [
+       "you're calling your dog",
+       "你在叫你的狗"
+      ]
+     ]
+    },
+    {
+     "en": "When the music stopped, Ms. Dunn gave us two thumbs up.",
+     "zh": "音樂停下來的時候，Dunn 老師對我們比了兩個讚。",
+     "breakdown": [
+      [
+       "When the music stopped",
+       "當音樂停下來時"
+      ],
+      [
+       "gave us two thumbs up",
+       "對我們比兩個讚"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Thursday, the whole school turned green and gold. It was School Colors Day. Students from the student council stood by the front doors and painted little gold falcons on our cheeks. The morning announcements gave the points so far. The seniors were in first place. The freshmen were in last place, of course. But this time I understood every word, because I was listening very carefully. I had a speech to give.",
+     "zh": "星期四，整間學校都變成了綠色和金色。那天是校色日。學生會的學生站在大門旁邊，在我們臉頰上畫小小的金色獵鷹。早上的廣播報告了目前的分數。四年級排第一，一年級理所當然排最後。不過這一次，我聽懂了每一個字，因為我聽得非常仔細——我有一段話要上台講。"
+    },
+    {
+     "en": "At lunch, I wrote my speech on an index card. It was only three sentences, but I read it again and again. Kayla took me to a quiet corner of the library to practice. My voice was very soft. \"Louder,\" she said. \"And slower. Talk like you're calling your dog in a big park.\" I laughed, but I tried it. \"HELLO, CEDAR HILLS!\" The librarian looked up, and we both hid behind a bookshelf.",
+     "zh": "午餐時，我把要講的話寫在一張索引卡上。雖然只有三句，我還是讀了一遍又一遍。Kayla 帶我到圖書館一個安靜的角落練習。我的聲音很小。「大聲一點，」她說。「還要慢一點。就像你在一個大公園裡叫你的狗那樣講。」我笑了出來，但還是照做了。「哈囉，雪松丘！」圖書館員抬起頭，我們兩個趕快躲到書架後面。"
+    },
+    {
+     "en": "After school, we had a rehearsal in the gym. The marching band was practicing on one side, and the cheerleaders were practicing on the other. We danced in front of the empty bleachers. Marisol's turns were sharp and clean. Gabe was much better now. He said he practiced in front of his bedroom mirror for two hours. When the music stopped, Ms. Dunn gave us two thumbs up. \"Tomorrow, you're going to shine,\" she said.",
+     "zh": "放學後，我們在體育館彩排。行進樂隊在一邊練習，啦啦隊在另一邊練習。我們在空蕩蕩的看台前面跳舞。Marisol 的轉圈又俐落又乾淨。Gabe 現在進步很多。他說他在房間的鏡子前面練了兩個小時。音樂停下來的時候，Dunn 老師對我們比了兩個讚。「明天你們一定會大放光彩，」她說。"
+    },
+    {
+     "en": "That night, I was doing my homework when my phone buzzed. It was a message from Gabe in our group chat. \"Bad news,\" he wrote. \"My laptop just died, and it won't turn on. The two-minute song is inside it.\" \"I didn't save it anywhere else. I'm so sorry.\" I stared at the screen. The pep rally was tomorrow afternoon.",
+     "zh": "那天晚上，我正在寫功課，手機震動了一下。是 Gabe 在我們群組傳的訊息。「壞消息，」他寫。「我的筆電剛剛壞了，開不了機。那首兩分鐘的歌在裡面。」接著他又寫：「我沒有存在其他地方。真的很抱歉。」我盯著螢幕。加油大會就是明天下午了。"
+    }
+   ],
+   "gloss": {
+    "after": "在…之後",
+    "afternoon": "下午",
+    "again": "再一次",
+    "announcements": "廣播；公告（複數）",
+    "anywhere": "任何地方",
+    "bad": "壞的；不好的",
+    "band": "樂隊",
+    "because": "因為",
+    "bedroom": "臥室",
+    "behind": "在…後面",
+    "better": "更好的；比較",
+    "big": "大的",
+    "bleachers": "看台",
+    "bookshelf": "書架",
+    "both": "兩個都",
+    "buzzed": "震動（過去式）",
+    "calling": "打電話",
+    "card": "卡片",
+    "carefully": "小心地",
+    "chat": "聊天（group chat 群組）",
+    "cheeks": "臉頰",
+    "cheerleaders": "啦啦隊員（複數）",
+    "clean": "（動作）乾淨俐落的",
+    "colors": "顏色",
+    "corner": "角落",
+    "council": "會；委員會（student council 學生會）",
+    "course": "（of course 當然）",
+    "danced": "跳舞（過去式）",
+    "day": "天",
+    "died": "（電器）壞掉；沒電（過去式）",
+    "dog": "狗",
+    "doing": "做",
+    "doors": "門",
+    "else": "其他",
+    "empty": "空的",
+    "every": "每一個",
+    "falcons": "獵鷹（複數）；Falcons 是學校的隊名",
+    "far": "遠的",
+    "first": "第一",
+    "freshmen": "一年級生（freshman 的複數）",
+    "front": "前面",
+    "gave": "給（過去式）",
+    "give": "給",
+    "going": "去；進行",
+    "gold": "金色的",
+    "green": "綠色的",
+    "group": "團體；一群",
+    "gym": "體育館；健身房",
+    "hello": "喂；哈囉",
+    "hid": "躲（hide 的過去式）",
+    "homework": "功課",
+    "hours": "小時（複數）",
+    "index": "索引（index card 索引卡）",
+    "inside": "在裡面",
+    "laptop": "筆記型電腦",
+    "last": "最後的",
+    "laughed": "笑了",
+    "librarian": "圖書館員",
+    "library": "圖書館",
+    "like": "喜歡；像",
+    "listening": "聽",
+    "little": "一點；小的",
+    "looked": "看了",
+    "louder": "更大聲",
+    "lunch": "午餐",
+    "marching": "行進的（marching band 行進樂隊）",
+    "message": "訊息",
+    "minute": "分鐘",
+    "mirror": "鏡子",
+    "morning": "早上",
+    "ms": "女士（稱呼）",
+    "much": "很多",
+    "music": "音樂",
+    "news": "消息",
+    "night": "晚上",
+    "now": "現在",
+    "one": "一；一個",
+    "only": "只有",
+    "other": "其他的",
+    "painted": "畫（過去式）",
+    "park": "公園",
+    "pep": "活力（pep rally 加油大會）",
+    "phone": "手機",
+    "place": "名次；地方",
+    "points": "分數；指向",
+    "practice": "練習",
+    "practiced": "練習了",
+    "practicing": "練習",
+    "quiet": "安靜的",
+    "rally": "大會；集會",
+    "read": "讀",
+    "rehearsal": "彩排",
+    "said": "說（say 的過去式）",
+    "save": "儲存",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "seniors": "（高中）四年級生；畢業班學生",
+    "sentences": "句子（複數）",
+    "sharp": "俐落的",
+    "shine": "表現出色；發光",
+    "side": "陣營；一方",
+    "slower": "更慢",
+    "soft": "輕柔的",
+    "song": "歌",
+    "sorry": "抱歉",
+    "speech": "演講；要上台講的話",
+    "stared": "盯著看（過去式）",
+    "stood": "站（stand 的過去式）",
+    "stopped": "停止了",
+    "student": "學生",
+    "students": "學生們",
+    "talk": "說話",
+    "three": "三",
+    "thumbs": "大拇指（two thumbs up 比兩個讚）",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "tomorrow": "明天",
+    "took": "拿；花（時間）；負責",
+    "tried": "試過",
+    "turn": "輪到的機會；轉動；變成",
+    "turned": "轉；變成",
+    "turns": "轉圈（複數）",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "voice": "聲音",
+    "whole": "整個",
+    "word": "字",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"rehearsal\" mean?",
+     "options": [
+      "考試",
+      "彩排",
+      "休息",
+      "午餐"
+     ],
+     "answer": 1,
+     "explain": "rehearsal 是「彩排」。放學後他們在體育館彩排。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "cheap",
+      "chick",
+      "cheek",
+      "check"
+     ],
+     "answer": 2,
+     "explain": "cheek 是「臉頰」。學生會在大家的臉頰上畫金色獵鷹。",
+     "speak": "cheek"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did Kayla take Yi-Jun to practice her speech?",
+     "options": [
+      "To the gym",
+      "To a quiet corner of the library",
+      "To a big park",
+      "To the activities office"
+     ],
+     "answer": 1,
+     "explain": "本文說 Kayla took me to a quiet corner of the library to practice。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was Gabe's bad news?",
+     "options": [
+      "He was sick and could not come.",
+      "He lost his phone.",
+      "His laptop died, and the song was inside it.",
+      "Ms. Dunn canceled their act."
+     ],
+     "answer": 2,
+     "explain": "Gabe 說他的筆電壞了開不了機，兩分鐘的歌在裡面，而且沒存在別的地方。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"The librarian looked up, and we both hid behind a bookshelf.\" Why did they hide?",
+     "options": [
+      "They were playing a game.",
+      "They were too loud in the library.",
+      "They wanted to find a book.",
+      "They were afraid of the dog."
+     ],
+     "answer": 1,
+     "explain": "Yi-Jun 在圖書館大喊「HELLO, CEDAR HILLS!」，圖書館要安靜，所以館員抬頭時她們不好意思地躲起來。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Students from the student ___ painted little gold falcons on our cheeks.",
+     "options": [
+      "council",
+      "counter",
+      "cousin",
+      "country"
+     ],
+     "answer": 0,
+     "explain": "student council 是「學生會」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "The team gets ready, but then the music file is lost.",
+      "Yi-Jun paints falcons for the school.",
+      "The marching band joins the dance team.",
+      "The freshmen move to first place."
+     ],
+     "answer": 0,
+     "explain": "這一課大家練習演講、彩排都很順利，結尾卻發現存著音樂的筆電壞了。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Two Minutes to Save",
+   "zhTitle": "搶救兩分鐘",
+   "words": [
+    {
+     "en": "exact",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzækt/",
+     "zh": "確切的；精確的",
+     "exEn": "What is the exact time now?",
+     "exZh": "現在確切的時間是幾點？"
+    },
+    {
+     "en": "genius",
+     "pos": "n.",
+     "ipa": "/ˈdʒiːniəs/",
+     "zh": "天才",
+     "exEn": "You fixed it in one minute? You are a genius!",
+     "exZh": "你一分鐘就修好了？你是天才！"
+    },
+    {
+     "en": "save",
+     "pos": "v.",
+     "ipa": "/seɪv/",
+     "zh": "儲存（檔案）；拯救",
+     "exEn": "Don't forget to save your work.",
+     "exZh": "別忘了儲存你的作業。"
+    },
+    {
+     "en": "drum",
+     "pos": "n.",
+     "ipa": "/drʌm/",
+     "zh": "鼓",
+     "exEn": "He plays the drums in a band.",
+     "exZh": "他在樂團裡打鼓。"
+    },
+    {
+     "en": "race",
+     "pos": "n.",
+     "ipa": "/reɪs/",
+     "zh": "賽跑；比賽",
+     "exEn": "Who won the race?",
+     "exZh": "誰贏了那場賽跑？"
+    },
+    {
+     "en": "beat",
+     "pos": "v.",
+     "ipa": "/biːt/",
+     "zh": "打敗；贏過",
+     "exEn": "Our team beat them by two points.",
+     "exZh": "我們隊贏了他們兩分。"
+    },
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "ipa": "/ˈtɛrəbəl/",
+     "zh": "可怕的；糟糕的",
+     "exEn": "The weather was terrible yesterday.",
+     "exZh": "昨天的天氣糟透了。"
+    },
+    {
+     "en": "blank",
+     "pos": "adj.",
+     "ipa": "/blæŋk/",
+     "zh": "空白的",
+     "exEn": "Write your name on the blank line.",
+     "exZh": "在空白線上寫下你的名字。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "We just need to cut it again.",
+     "zh": "我們只要再剪一次就好。",
+     "breakdown": [
+      [
+       "just need to",
+       "只需要"
+      ],
+      [
+       "cut it again",
+       "再剪一次"
+      ]
+     ]
+    },
+    {
+     "en": "We were still last, but only by a little.",
+     "zh": "我們還是最後一名，不過只差一點點。",
+     "breakdown": [
+      [
+       "still last",
+       "仍然最後一名"
+      ],
+      [
+       "by a little",
+       "差一點點"
+      ]
+     ]
+    },
+    {
+     "en": "My mind went completely blank.",
+     "zh": "我的腦袋一片空白。",
+     "breakdown": [
+      [
+       "My mind went blank",
+       "腦袋一片空白"
+      ],
+      [
+       "completely",
+       "完全地"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "On Friday, we met in the library at seven in the morning, before the first bell. Gabe looked tired. \"I tried to fix my laptop all night,\" he said. \"It's no use.\" Marisol sat down next to him. \"It's okay,\" she said. \"We still have the whole song. We just need to cut it again.\" Gabe shook his head. \"But I don't remember the exact times.\"",
+     "zh": "星期五，我們早上七點、第一聲鐘響之前就在圖書館集合。Gabe 看起來很累。「我整晚都在修我的筆電，」他說。「沒用。」Marisol 在他旁邊坐下。「沒關係，」她說。「我們還有整首歌，只要再剪一次就好。」Gabe 搖搖頭。「可是我不記得確切的時間了。」"
+    },
+    {
+     "en": "Then I remembered something. I opened my backpack and took out the small card from Wednesday. On it, I had written the start and end time of every part we kept. Gabe's mouth fell open. \"You wrote it down? Yi-Jun, you're a genius!\" He sat at a library computer and opened a free music app. Twenty minutes later, the new version was ready. This time, we saved it in four different places.",
+     "zh": "接著我想起一件事。我打開書包，拿出星期三那張小卡片。上面寫著我們保留的每一段的開始和結束時間。Gabe 嘴巴張得好大。「你有寫下來？Yi-Jun，你是天才！」他坐到圖書館的電腦前，打開一個免費的音樂 app。二十分鐘後，新版本就做好了。這一次，我們把它存在四個不同的地方。"
+    },
+    {
+     "en": "At two o'clock, the whole school filled the gym. Each grade sat in its own part of the bleachers. The band played loud drums, and the noise shook the floor. First, there were games. The teachers ran a funny race with spoons and eggs, and the seniors beat the juniors in tug-of-war. Then the points went up on the big screen. We were still last, but only by a little.",
+     "zh": "兩點鐘，全校擠滿了體育館。每個年級坐在看台上自己的區域。樂隊大聲打鼓，聲音震得地板都在晃。一開始是遊戲。老師們跑了一場好笑的湯匙運蛋接力，四年級在拔河比賽中打敗了三年級。接著分數出現在大螢幕上。我們還是最後一名，不過只差一點點。"
+    },
+    {
+     "en": "Finally, Ms. Dunn picked up the microphone. \"And now, our last act of the day. Please welcome the freshman class!\" My legs felt like noodles, but I walked to the middle of the floor. A thousand faces looked down at me. I lifted the microphone, and it made a terrible, high squeal. Everyone covered their ears. My index card slipped out of my hand and slid under the bleachers. My mind went completely blank.",
+     "zh": "最後，Dunn 老師拿起了麥克風。「接下來是今天的最後一個節目。請歡迎一年級！」我的腿軟得像麵條，但我還是走到了場地中央。一千張臉從上面看著我。我舉起麥克風，它發出一聲刺耳的尖鳴。大家都摀住了耳朵。我的索引卡從手中滑落，溜到看台底下去了。我的腦袋一片空白。"
+    }
+   ],
+   "gloss": {
+    "act": "節目；表演",
+    "again": "再一次",
+    "all": "全部",
+    "app": "應用程式；App",
+    "backpack": "背包；書包",
+    "band": "樂隊",
+    "beat": "打敗",
+    "before": "在…之前",
+    "bell": "鐘",
+    "big": "大的",
+    "blank": "空白的",
+    "bleachers": "看台",
+    "card": "卡片",
+    "class": "班級",
+    "completely": "完全地",
+    "computer": "電腦",
+    "covered": "摀住（過去式）",
+    "cut": "剪（音樂）",
+    "day": "天",
+    "different": "不一樣的",
+    "down": "向下",
+    "drive": "隨身碟（USB drive）",
+    "drums": "鼓（複數）",
+    "each": "每一個",
+    "ears": "耳朵",
+    "eggs": "蛋（複數）",
+    "end": "結尾",
+    "every": "每一個",
+    "everyone": "每個人",
+    "exact": "確切的",
+    "faces": "臉；表情（複數）",
+    "fell": "掉下；（嘴巴）張大（mouth fell open 嘴巴張得好大）",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "擠滿；充滿（過去式）",
+    "finally": "最後",
+    "first": "第一",
+    "fix": "修理",
+    "floor": "地板",
+    "four": "四",
+    "free": "免費的；空閒的",
+    "freshman": "一年級的（freshman class 一年級）",
+    "friday": "星期五",
+    "funny": "好笑的",
+    "games": "遊戲",
+    "genius": "天才",
+    "grade": "年級",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "have": "有",
+    "head": "頭",
+    "high": "高的（high school 高中）",
+    "index": "索引（index card 索引卡）",
+    "juniors": "（高中）三年級生",
+    "kept": "保存；持續（keep 的過去式）",
+    "laptop": "筆記型電腦",
+    "last": "最後的",
+    "later": "之後",
+    "legs": "腿（複數）",
+    "library": "圖書館",
+    "lifted": "舉起（過去式）",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "looked": "看了",
+    "loud": "大聲的",
+    "made": "做（過去式）",
+    "met": "碰面（meet 的過去式）",
+    "microphone": "麥克風",
+    "middle": "中間",
+    "mind": "腦袋；心思",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "ms": "女士（稱呼）",
+    "music": "音樂",
+    "need": "需要",
+    "new": "新的",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "noise": "吵鬧聲",
+    "noodles": "麵條（複數）",
+    "now": "現在",
+    "o'clock": "點鐘",
+    "okay": "好的",
+    "only": "只有",
+    "open": "打開",
+    "opened": "打開了",
+    "own": "自己的",
+    "part": "部分；一段",
+    "picked": "學會（pick up）；挑選",
+    "places": "地方（複數）",
+    "played": "播放；玩",
+    "please": "請；拜託",
+    "points": "分數；指向",
+    "race": "賽跑",
+    "ran": "跑（run 的過去式）",
+    "ready": "準備好的",
+    "remember": "記得",
+    "remembered": "想起；記得",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saved": "儲存（過去式）",
+    "school": "學校",
+    "screen": "螢幕；銀幕",
+    "seniors": "（高中）四年級生；畢業班學生",
+    "seven": "七",
+    "shook": "震動；搖（shake 的過去式）",
+    "slid": "滑（slide 的過去式）",
+    "slipped": "滑落（過去式）",
+    "small": "小的",
+    "something": "某個東西",
+    "song": "歌",
+    "spoons": "湯匙（複數）",
+    "squeal": "尖銳的叫聲",
+    "start": "開始",
+    "still": "還是；仍然",
+    "teachers": "老師們",
+    "terrible": "很糟的",
+    "thousand": "一千",
+    "time": "時間；次",
+    "times": "時間（複數）；次數",
+    "tired": "累的",
+    "took": "拿；花（時間）；負責",
+    "tried": "試過",
+    "tug": "拉（tug-of-war 拔河）",
+    "twenty": "二十",
+    "two": "二",
+    "under": "在…下面",
+    "usb": "USB",
+    "use": "用處（It's no use. 沒用。）",
+    "version": "版本",
+    "walked": "走",
+    "war": "戰爭（tug-of-war 拔河）",
+    "wednesday": "星期三",
+    "welcome": "歡迎（You're welcome 不客氣）",
+    "went": "去；變得（went blank 變得空白）",
+    "whole": "整個",
+    "written": "寫（過去分詞）",
+    "wrote": "寫（write 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"genius\" mean?",
+     "options": [
+      "天才",
+      "老師",
+      "機器",
+      "笨蛋"
+     ],
+     "answer": 0,
+     "explain": "genius 是「天才」。Gabe 看到 Yi-Jun 寫下的時間，大叫她是天才。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "blink",
+      "black",
+      "blank",
+      "bank"
+     ],
+     "answer": 2,
+     "explain": "blank 是「空白的」。My mind went blank 是「腦袋一片空白」。",
+     "speak": "blank"
+    },
+    {
+     "type": "reading",
+     "prompt": "How did the team make the song again?",
+     "options": [
+      "They bought a new laptop.",
+      "Yi-Jun's card had the start and end times of each part.",
+      "Ms. Dunn sent them the file.",
+      "Marisol played the song on her cello."
+     ],
+     "answer": 1,
+     "explain": "Yi-Jun 星期三在卡片上寫下每一段的開始和結束時間，Gabe 照著重新剪了一次。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Who beat the juniors in tug-of-war?",
+     "options": [
+      "The freshmen",
+      "The teachers",
+      "The seniors",
+      "The band"
+     ],
+     "answer": 2,
+     "explain": "本文說 the seniors beat the juniors in tug-of-war。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did they save the new song in four different places?",
+     "options": [
+      "They did not want to lose it again.",
+      "Ms. Dunn told them to.",
+      "The file was very big.",
+      "Each member wanted a different song."
+     ],
+     "answer": 0,
+     "explain": "前一天的檔案只存在 Gabe 的筆電裡，筆電壞了就沒了，所以這次存在四個地方，以免再弄丟。"
+    },
+    {
+     "type": "guess",
+     "prompt": "\"My legs felt like noodles.\" How did Yi-Jun feel?",
+     "options": [
+      "Hungry",
+      "Very nervous",
+      "Very sleepy",
+      "Angry"
+     ],
+     "answer": 1,
+     "explain": "腿軟得像麵條，表示非常緊張。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "The team saves the song, but Yi-Jun has trouble at the microphone.",
+      "The teachers win a funny race.",
+      "Gabe fixes his laptop at home.",
+      "Yi-Jun gives a perfect speech."
+     ],
+     "answer": 0,
+     "explain": "這一課 Yi-Jun 的卡片救回了歌曲，但上台時麥克風尖叫、卡片掉了，她腦袋一片空白。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Jia You, Falcons!",
+   "zhTitle": "加油，獵鷹！",
+   "words": [
+    {
+     "en": "silent",
+     "pos": "adj.",
+     "ipa": "/ˈsaɪlənt/",
+     "zh": "安靜的；無聲的",
+     "exEn": "The room was silent during the test.",
+     "exZh": "考試時教室裡一片安靜。"
+    },
+    {
+     "en": "breath",
+     "pos": "n.",
+     "ipa": "/brɛθ/",
+     "zh": "呼吸；一口氣",
+     "exEn": "Take a deep breath and relax.",
+     "exZh": "深呼吸，放輕鬆。"
+    },
+    {
+     "en": "cheer",
+     "pos": "v.",
+     "ipa": "/tʃɪr/",
+     "zh": "加油；歡呼",
+     "exEn": "We cheered for our team.",
+     "exZh": "我們為我們的隊伍加油。"
+    },
+    {
+     "en": "section",
+     "pos": "n.",
+     "ipa": "/ˈsɛkʃən/",
+     "zh": "區域；部分",
+     "exEn": "Our seats are in the blue section.",
+     "exZh": "我們的座位在藍色區。"
+    },
+    {
+     "en": "joy",
+     "pos": "n.",
+     "ipa": "/dʒɔɪ/",
+     "zh": "喜悅；高興",
+     "exEn": "The kids jumped with joy.",
+     "exZh": "孩子們開心得跳了起來。"
+    },
+    {
+     "en": "pose",
+     "pos": "n.",
+     "ipa": "/poʊz/",
+     "zh": "姿勢",
+     "exEn": "She held her pose for the photo.",
+     "exZh": "她為了拍照保持姿勢不動。"
+    },
+    {
+     "en": "roar",
+     "pos": "v.",
+     "ipa": "/rɔːr/",
+     "zh": "（群眾）爆出歡呼；吼叫",
+     "exEn": "The crowd roared when the team scored.",
+     "exZh": "球隊得分時觀眾爆出歡呼。"
+    },
+    {
+     "en": "mind",
+     "pos": "v.",
+     "ipa": "/maɪnd/",
+     "zh": "介意",
+     "exEn": "Do you mind if I sit here?",
+     "exZh": "你介意我坐這裡嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "I took a deep breath and forgot about the card.",
+     "zh": "我深吸一口氣，不再想那張卡片。",
+     "breakdown": [
+      [
+       "took a deep breath",
+       "深吸一口氣"
+      ],
+      [
+       "forgot about...",
+       "忘掉……；不再想……"
+      ]
+     ]
+    },
+    {
+     "en": "I didn't need my card anymore.",
+     "zh": "我再也不需要那張卡片了。",
+     "breakdown": [
+      [
+       "didn't need...anymore",
+       "不再需要……"
+      ]
+     ]
+    },
+    {
+     "en": "The speaker said my name a little wrong, but I didn't mind.",
+     "zh": "廣播把我的名字念得有一點不標準，可是我一點也不在意。",
+     "breakdown": [
+      [
+       "a little wrong",
+       "有一點不對"
+      ],
+      [
+       "didn't mind",
+       "不介意"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For a moment, the gym was silent. Then I saw Kayla near the back of the floor. Without a sound, her mouth made two big words: \"Loud. Slow.\" I took a deep breath and forgot about the card. \"Hello, Cedar Hills!\" I said, and my voice filled the room. \"My name is Yi-Jun. I moved here from Taiwan three weeks ago. On my first day of Spirit Week, I was the only person who wasn't wearing pajamas.\"",
+     "zh": "有那麼一下子，體育館裡一片安靜。接著，我看到 Kayla 站在場地後面。她沒有出聲，只用嘴形比出兩個大大的字：「大聲。慢慢講。」我深吸一口氣，不再想那張卡片。「哈囉，雪松丘！」我說，我的聲音傳遍了整個體育館。「我叫 Yi-Jun。我三個星期前從台灣搬來這裡。精神週的第一天，全校只有我一個人沒穿睡衣。」"
+    },
+    {
+     "en": "Everyone laughed, and suddenly I felt better. \"In Taiwan, when we cheer for someone, we shout 'jia you!' It means 'You can do it!' Can you say it with us?\" For a second, nobody answered. Then the freshman section shouted, \"JIA YOU!\" The seniors laughed and shouted it even louder. Soon the whole gym was shouting it. I didn't need my card anymore. I gave the microphone back to Ms. Dunn, and the music started.",
+     "zh": "大家都笑了，我突然覺得好多了。「在台灣，我們幫別人打氣的時候，會大喊『加油！』意思是『你做得到！』你們可以跟我們一起喊嗎？」有一秒鐘沒有人回應。接著一年級的區域大喊：「加油！」四年級的學生笑了，喊得更大聲。很快地，整個體育館都在喊。我再也不需要那張卡片了。我把麥克風還給 Dunn 老師，音樂開始了。"
+    },
+    {
+     "en": "The next two minutes went by like a dream. Marisol's turns were perfect. When Gabe did his robot move in the back row, the students in the bleachers screamed with joy. By the chorus, people were clapping to the beat. We finished in our final pose, and the gym roared. When the last points went up, the freshman class was in second place. Kayla grabbed my arm. \"Second place!\" she cried. \"Freshmen never get second place!\"",
+     "zh": "接下來的兩分鐘就像一場夢。Marisol 的轉圈完美無缺。Gabe 在最後一排做出機器人動作時，看台上的學生開心得尖叫起來。到了副歌，大家都跟著節拍拍手。我們以最後的定格姿勢結束，整個體育館爆出歡呼。最後的分數出來時，一年級拿到第二名。Kayla 抓住我的手臂。「第二名耶！」她大叫。「一年級從來沒拿過第二名！」"
+    },
+    {
+     "en": "On Monday morning, I walked into school in a normal T-shirt and jeans. In the hallway, three students I didn't know said, \"Jia you, Yi-Jun!\" Then the morning announcements came on. \"Special thanks to the freshman dance team,\" the voice said, \"and to Yi-Jun.\" The speaker said my name a little wrong, but I didn't mind. This time, I understood every word.",
+     "zh": "星期一早上，我穿著普通的 T 恤和牛仔褲走進學校。在走廊上，三個我不認識的學生對我說：「加油，Yi-Jun！」接著早上的廣播開始了。「特別感謝一年級舞蹈隊，」那個聲音說，「還有 Yi-Jun。」廣播把我的名字念得有一點不標準，可是我一點也不在意。這一次，我聽懂了每一個字。"
+    }
+   ],
+   "gloss": {
+    "ago": "…以前",
+    "announcements": "廣播；公告（複數）",
+    "answered": "回答；回覆",
+    "anymore": "不再",
+    "arm": "手臂",
+    "back": "後面",
+    "beat": "節拍",
+    "better": "更好的；比較",
+    "big": "大的",
+    "bleachers": "看台",
+    "breath": "呼吸",
+    "came": "來（過去式）",
+    "card": "卡片",
+    "cheer": "加油；歡呼",
+    "chorus": "副歌",
+    "clapping": "拍手",
+    "class": "班級",
+    "cried": "哭了",
+    "dance": "舞蹈；跳舞",
+    "day": "天",
+    "deep": "深的",
+    "dream": "夢",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "充滿；擠滿",
+    "final": "最後的",
+    "finished": "完成了",
+    "first": "第一",
+    "floor": "地板",
+    "forgot": "忘記了（forget 的過去式）",
+    "freshman": "一年級的（freshman class 一年級）",
+    "gave": "給（過去式）",
+    "get": "得到",
+    "grabbed": "抓住（過去式）",
+    "gym": "體育館；健身房",
+    "hallway": "走廊",
+    "hello": "喂；哈囉",
+    "here": "這裡",
+    "jeans": "牛仔褲",
+    "jia": "加（jia you 加油）",
+    "joy": "喜悅",
+    "know": "認識；知道",
+    "last": "最後的",
+    "laughed": "笑了",
+    "like": "喜歡；像",
+    "little": "一點；小的",
+    "loud": "大聲的",
+    "louder": "更大聲",
+    "made": "做（過去式）",
+    "means": "意思是",
+    "microphone": "麥克風",
+    "mind": "介意",
+    "minutes": "分鐘",
+    "moment": "一下子",
+    "monday": "星期一",
+    "morning": "早上",
+    "mouth": "嘴巴",
+    "move": "移動",
+    "moved": "移動了",
+    "ms": "女士（稱呼）",
+    "music": "音樂",
+    "name": "名字",
+    "near": "近的",
+    "need": "需要",
+    "never": "從來沒有",
+    "next": "旁邊；下一個",
+    "nobody": "沒有人",
+    "normal": "普通的；一般的",
+    "only": "只有",
+    "pajamas": "睡衣",
+    "people": "人們",
+    "perfect": "完美的",
+    "person": "人",
+    "place": "名次；地方",
+    "points": "分數；指向",
+    "pose": "姿勢",
+    "roared": "爆出歡呼（過去式）",
+    "robot": "機器人",
+    "room": "房間",
+    "row": "排",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "say": "說",
+    "school": "學校",
+    "screamed": "尖叫（過去式）",
+    "second": "第二；一秒",
+    "section": "章節；一節",
+    "seniors": "（高中）四年級生；畢業班學生",
+    "shirt": "襯衫；上衣",
+    "shout": "大喊",
+    "shouted": "大喊",
+    "shouting": "大喊",
+    "silent": "安靜的；沉默的",
+    "slow": "慢的",
+    "someone": "某人",
+    "soon": "很快",
+    "sound": "聲音",
+    "speaker": "說話的人；廣播的人",
+    "special": "特別的",
+    "spirit": "精神（Spirit Week 精神週）",
+    "started": "開始",
+    "students": "學生們",
+    "suddenly": "突然",
+    "taiwan": "台灣",
+    "team": "隊伍",
+    "thanks": "謝謝",
+    "three": "三",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "turns": "輪流（take turns）；轉動",
+    "two": "二",
+    "understood": "聽懂（understand 的過去式）",
+    "voice": "聲音",
+    "walked": "走",
+    "wearing": "穿著",
+    "week": "星期",
+    "weeks": "星期（複數）",
+    "went": "去；過去（went by 過去了）",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "word": "字",
+    "words": "話；字",
+    "wrong": "錯的；不對勁"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"pose\" mean?",
+     "options": [
+      "衣服",
+      "姿勢",
+      "音樂",
+      "分數"
+     ],
+     "answer": 1,
+     "explain": "pose 是「姿勢」。final pose 就是舞蹈最後的定格姿勢。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "options": [
+      "roar",
+      "rear",
+      "roof",
+      "road"
+     ],
+     "answer": 0,
+     "explain": "roar 是「爆出歡呼；吼叫」。表演結束時整個體育館爆出歡呼。",
+     "speak": "roar"
+    },
+    {
+     "type": "reading",
+     "prompt": "What does \"jia you\" mean, according to Yi-Jun?",
+     "options": [
+      "Good morning!",
+      "You can do it!",
+      "Thank you!",
+      "Be quiet!"
+     ],
+     "answer": 1,
+     "explain": "Yi-Jun 說 It means \"You can do it!\""
+    },
+    {
+     "type": "reading",
+     "prompt": "What place did the freshman class get?",
+     "options": [
+      "First place",
+      "Second place",
+      "Third place",
+      "Last place"
+     ],
+     "answer": 1,
+     "explain": "本文說 the freshman class was in second place，Kayla 說一年級從來沒拿過第二名。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How did Kayla help Yi-Jun when her mind went blank?",
+     "options": [
+      "She gave her a new card.",
+      "She took the microphone.",
+      "She silently reminded her to speak loud and slow.",
+      "She started the music early."
+     ],
+     "answer": 2,
+     "explain": "Kayla 用嘴形比出 \"Loud. Slow.\"，提醒 Yi-Jun 前一天在圖書館練習的方法。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "By the chorus, people were clapping to the ___.",
+     "options": [
+      "beat",
+      "bean",
+      "bear",
+      "beach"
+     ],
+     "answer": 0,
+     "explain": "clap to the beat 是「跟著節拍拍手」。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mainly about?",
+     "options": [
+      "Yi-Jun forgets her speech and leaves the gym.",
+      "Yi-Jun speaks from her heart, and the dance is a big success.",
+      "The seniors teach the school a new cheer.",
+      "Gabe wins a prize for his robot move."
+     ],
+     "answer": 1,
+     "explain": "Yi-Jun 沒有卡片，靠自己說出心裡的話，教全校喊「加油」，舞蹈大成功，一年級拿到第二名。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2532 @@
+{
+ "id": "blitz-tournament",
+ "level": 3,
+ "title": "Beat the Clock",
+ "titleZh": "快棋決勝三分鐘",
+ "author": "原創故事",
+ "levelNote": "L3・國二到國三・每課約 350–400 字、10 個生字",
+ "passLine": 0.8,
+ "accent": "#b5462e",
+ "quizCount": 6,
+ "hideZhDefault": true,
+ "blurb": "線上快棋積分差一點就破 1500 的 Eric，一輸棋就暴怒。學校派他參加校際快棋錦標賽，三分鐘一盤的比賽裡，他要學的不只是下得快，還有冷靜、團隊，和爺爺說的「看全局」。",
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Fifteen Hundred",
+   "zhTitle": "一千五百分",
+   "words": [
+    {
+     "en": "rating",
+     "pos": "n.",
+     "ipa": "/ˈreɪtɪŋ/",
+     "zh": "積分；評分",
+     "exEn": "My rating went up after the weekend.",
+     "exZh": "週末過後我的積分上升了。"
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ipa": "/ˈwɪspɚ/",
+     "zh": "小聲說",
+     "exEn": "She whispered the answer to her friend.",
+     "exZh": "她小聲把答案告訴朋友。"
+    },
+    {
+     "en": "opponent",
+     "pos": "n.",
+     "ipa": "/əˈpoʊnənt/",
+     "zh": "對手",
+     "exEn": "My opponent played very fast.",
+     "exZh": "我的對手下得很快。"
+    },
+    {
+     "en": "slam",
+     "pos": "v.",
+     "ipa": "/slæm/",
+     "zh": "用力關上；重重摔",
+     "exEn": "Please don't slam the door.",
+     "exZh": "請不要用力甩門。"
+    },
+    {
+     "en": "awake",
+     "pos": "adj.",
+     "ipa": "/əˈweɪk/",
+     "zh": "醒著的",
+     "exEn": "I was still awake at midnight.",
+     "exZh": "我半夜還醒著。"
+    },
+    {
+     "en": "advisor",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪzɚ/",
+     "zh": "（社團）指導老師",
+     "exEn": "Our club advisor is a math teacher.",
+     "exZh": "我們社團的指導老師是數學老師。"
+    },
+    {
+     "en": "tournament",
+     "pos": "n.",
+     "ipa": "/ˈtɝːnəmənt/",
+     "zh": "錦標賽",
+     "exEn": "Our school will hold a tennis tournament.",
+     "exZh": "我們學校要舉辦網球錦標賽。"
+    },
+    {
+     "en": "total",
+     "pos": "n.",
+     "ipa": "/ˈtoʊtəl/",
+     "zh": "總數；總和",
+     "exEn": "The total is twenty dollars.",
+     "exZh": "總共是二十美元。"
+    },
+    {
+     "en": "captain",
+     "pos": "n.",
+     "ipa": "/ˈkæptən/",
+     "zh": "隊長",
+     "exEn": "She is the captain of the soccer team.",
+     "exZh": "她是足球隊的隊長。"
+    },
+    {
+     "en": "prove",
+     "pos": "v.",
+     "ipa": "/pruːv/",
+     "zh": "證明",
+     "exEn": "He wanted to prove that he was right.",
+     "exZh": "他想證明自己是對的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He needed just thirteen more points to reach 1,500 in online blitz, where each player gets only three minutes for the whole game.",
+     "zh": "他只差十三分就能在線上快棋達到 1500 分，在快棋裡，每位棋手整盤棋只有三分鐘。",
+     "breakdown": [
+      [
+       "needed just thirteen more points",
+       "只差十三分"
+      ],
+      [
+       "to reach 1,500",
+       "就能達到 1500"
+      ],
+      [
+       "where each player gets only three minutes",
+       "在那裡每位棋手只有三分鐘"
+      ]
+     ]
+    },
+    {
+     "en": "He lay awake for a long time, playing the mistake again and again in his head.",
+     "zh": "他醒著躺了很久，腦中一遍又一遍重播那個失誤。",
+     "breakdown": [
+      [
+       "lay awake",
+       "醒著躺著"
+      ],
+      [
+       "for a long time",
+       "很久"
+      ],
+      [
+       "playing the mistake again and again",
+       "一再重播那個錯誤"
+      ]
+     ]
+    },
+    {
+     "en": "This was his chance to prove his rating was real.",
+     "zh": "這是他證明自己積分不是假的的機會。",
+     "breakdown": [
+      [
+       "This was his chance",
+       "這是他的機會"
+      ],
+      [
+       "to prove",
+       "去證明"
+      ],
+      [
+       "his rating was real",
+       "他的積分是真的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Eric Chiu stared at the number in the corner of his iPad: 1,487. He needed just thirteen more points to reach 1,500 in online blitz, where each player gets only three minutes for the whole game. It was almost eleven o'clock, and his mom had already told him twice to go to bed. His eyes were tired, but his fingers were ready. \"One more game,\" he whispered. \"Just one.\"",
+     "zh": "Eric Chiu 盯著 iPad 角落的數字：1487。他只差十三分就能在線上快棋達到 1500 分，在快棋裡，每位棋手整盤棋只有三分鐘。那時快十一點了，媽媽已經叫他去睡覺兩次。他的眼睛很累，手指卻蓄勢待發。「再一盤，」他小聲說，「就一盤。」"
+    },
+    {
+     "en": "The game started well. Eric attacked fast and won a knight in the first minute. Then, with twenty seconds left, he moved his queen without checking, and his opponent took it. His clock ran out while he was still staring at the board. The number changed to 1,479. He slammed the cover of the iPad shut so hard that the sound filled the dark room. His little sister called from next door, \"Are you okay?\" \"I'm fine!\" he shouted, but he was not fine at all. He lay awake for a long time, playing the mistake again and again in his head.",
+     "zh": "那盤開局很好。Eric 進攻很快，第一分鐘就吃掉對方一隻騎士。接著，在只剩二十秒時，他沒檢查就移動了皇后，結果被對手吃掉。他還盯著棋盤時，時間就用完了。數字變成 1479。他用力把 iPad 保護蓋甩上，聲音大到響遍整個黑漆漆的房間。隔壁的妹妹喊：「你還好嗎？」「我很好！」他大吼，可是他一點也不好。他醒著躺了很久，腦中一遍又一遍重播那個失誤。"
+    },
+    {
+     "en": "The next afternoon, Ms. Lowell, the chess club's advisor, held up a bright yellow flyer. \"Big news,\" she said. \"Five middle schools are holding a blitz tournament next month. Each school sends a team of three players and one substitute, and every game is three minutes per side.\" Everyone started talking at once. Ms. Lowell explained that the team's score was the total of all three boards, so every single game counted.",
+     "zh": "隔天下午，西洋棋社的指導老師 Lowell 老師舉起一張亮黃色的傳單。「大消息，」她說，「五所國中下個月要辦快棋錦標賽。每所學校派三位選手和一位候補，每盤棋每人三分鐘。」大家一下子全都講起話來。Lowell 老師解釋，隊伍的分數是三個棋盤的總和，所以每一盤都算數。"
+    },
+    {
+     "en": "She chose Rhea Kapoor, the calm team captain who never seemed to hurry, and Teddy Brooks, who told jokes even in the middle of hard games. A sixth grader named Nico would be the substitute. Then she looked at Eric. \"And our fastest player,\" she said. Eric grinned. This was his chance to prove his rating was real.",
+     "zh": "她選了 Rhea Kapoor，那位冷靜、好像從來不急的隊長；還有 Teddy Brooks，就算下到很難的棋也會講笑話。一位叫 Nico 的六年級生當候補。接著她看向 Eric。「還有我們下得最快的棋手，」她說。Eric 咧嘴笑了。這是他證明自己積分不是假的的機會。"
+    },
+    {
+     "en": "That night, he found the list of players online. Next to the name of a boy from Lakeside Middle School was an online blitz rating of 1,900. His name was Cody Rivers, and Eric's very first game would be against him. Eric stared at the screen until his eyes hurt.",
+     "zh": "那天晚上，他在網路上找到選手名單。湖畔國中一個男生的名字旁邊，寫著線上快棋積分 1900。他叫 Cody Rivers，而 Eric 的第一盤棋，對手就是他。Eric 盯著螢幕，直到眼睛都痛了。"
+    }
+   ],
+   "gloss": {
+    "advisor": "指導老師",
+    "afternoon": "下午",
+    "again": "再一次",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "almost": "幾乎",
+    "already": "已經",
+    "attacked": "進攻",
+    "awake": "醒著的",
+    "bed": "床",
+    "big": "大的",
+    "blitz": "快棋",
+    "board": "棋盤；桌次（board one 第一桌）",
+    "boards": "棋盤；桌次（board one 第一桌）",
+    "boy": "男孩",
+    "bright": "明亮的",
+    "called": "叫做；名為",
+    "calm": "冷靜的",
+    "captain": "隊長；社長",
+    "chance": "機會",
+    "changed": "改變（過去式）",
+    "checking": "查看",
+    "chess": "西洋棋",
+    "chose": "選擇（choose 的過去式）",
+    "clock": "時鐘",
+    "club's": "社團的",
+    "corner": "角落",
+    "counted": "算數",
+    "cover": "保護蓋",
+    "dark": "暗的；深色的",
+    "door": "門",
+    "each": "每一個",
+    "eleven": "十一",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "explained": "解釋",
+    "eyes": "眼睛",
+    "fast": "快的；很快地",
+    "fastest": "最快的",
+    "filled": "充滿；擠滿",
+    "fine": "沒問題的；好的",
+    "fingers": "手指（複數）",
+    "first": "第一",
+    "five": "五",
+    "flyer": "傳單",
+    "found": "找到（過去式）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gets": "得到",
+    "go": "去；圍棋（Go）",
+    "grader": "年級生（seventh grader 七年級生）",
+    "grinned": "咧嘴笑",
+    "hard": "困難的；用力地",
+    "head": "頭",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "holding": "拿著；舉著",
+    "hurry": "趕快；匆忙",
+    "hurt": "痛；受傷",
+    "ipad": "iPad 平板",
+    "jokes": "笑話",
+    "knight": "騎士（西洋棋的棋子）",
+    "lay": "躺（lie 的過去式）",
+    "left": "剩下；左邊；離開",
+    "list": "名單",
+    "little": "一點；小的",
+    "long": "長的；很久",
+    "looked": "看了",
+    "middle": "中間",
+    "minute": "分鐘",
+    "minutes": "分鐘",
+    "mistake": "錯誤",
+    "mom": "媽媽",
+    "month": "月",
+    "more": "更多",
+    "moved": "移動了",
+    "ms": "女士（稱呼）",
+    "name": "名字",
+    "named": "名叫",
+    "needed": "需要",
+    "never": "從來沒有",
+    "news": "消息",
+    "next": "旁邊；下一個",
+    "night": "晚上",
+    "number": "號碼",
+    "o'clock": "點鐘",
+    "okay": "好的",
+    "once": "一次",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opponent": "對手",
+    "per": "每",
+    "player": "選手；下棋的人",
+    "players": "選手（複數）",
+    "playing": "玩；下（棋）",
+    "points": "分數；指向",
+    "prove": "證明",
+    "queen": "女王；（西洋棋的）皇后",
+    "ran": "跑（run 的過去式）",
+    "rating": "評分",
+    "reach": "抵達",
+    "ready": "準備好的",
+    "real": "真的",
+    "rivers": "河流",
+    "room": "房間",
+    "said": "說（say 的過去式）",
+    "school": "學校",
+    "schools": "學校（複數）",
+    "score": "比分；得分",
+    "screen": "螢幕；銀幕",
+    "seconds": "秒",
+    "seemed": "似乎",
+    "sends": "傳送",
+    "shouted": "大喊",
+    "shut": "關上的；（slam ... shut）用力甩上",
+    "side": "邊；一方",
+    "single": "單一的；not a single 一個也沒有",
+    "sister": "姊妹",
+    "sixth": "第六的（sixth grader 六年級生）",
+    "slammed": "用力甩上",
+    "sound": "聲音",
+    "stared": "盯著看",
+    "staring": "盯著看",
+    "started": "開始",
+    "still": "還是；仍然",
+    "substitute": "候補選手",
+    "talking": "說話",
+    "team": "隊伍",
+    "team's": "團隊的",
+    "thirteen": "十三",
+    "three": "三",
+    "time": "時間；次",
+    "tired": "累的",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "total": "總數",
+    "tournament": "比賽；錦標賽",
+    "twenty": "二十",
+    "twice": "兩次",
+    "until": "直到",
+    "well": "好地；嗯",
+    "while": "而；當…的時候",
+    "whispered": "小聲說",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "won": "贏了（win 的過去式）",
+    "yellow": "黃色的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"opponent\" mean?",
+     "options": [
+      "對手",
+      "隊友",
+      "裁判",
+      "觀眾"
+     ],
+     "answer": 0,
+     "explain": "opponent 是比賽中跟你對抗的人，也就是對手。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"advisor\" mean?",
+     "options": [
+      "指導老師",
+      "校長",
+      "家長",
+      "選手"
+     ],
+     "answer": 0,
+     "explain": "Ms. Lowell 是西洋棋社的 advisor，也就是社團指導老師。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"prove\" mean?",
+     "options": [
+      "證明",
+      "放棄",
+      "忘記",
+      "擔心"
+     ],
+     "answer": 0,
+     "explain": "prove 是證明。Eric 想證明自己的積分是真的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "speak": "rating",
+     "options": [
+      "rating",
+      "ratting",
+      "rattling",
+      "raining"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 rating（積分）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "The team's score was the ______ of all three boards.",
+     "options": [
+      "total",
+      "captain",
+      "flyer",
+      "rating"
+     ],
+     "answer": 0,
+     "explain": "三個棋盤加起來是總和，所以用 total。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much time does each player get in an online blitz game in this story?",
+     "options": [
+      "Three minutes for the whole game",
+      "Three minutes for each move",
+      "Ten minutes for the whole game",
+      "One minute for each move"
+     ],
+     "answer": 0,
+     "explain": "文章說：each player gets only three minutes for the whole game."
+    },
+    {
+     "type": "reading",
+     "prompt": "How did Eric lose his last online game?",
+     "options": [
+      "His clock ran out after he lost his queen",
+      "He lost his knight in the first minute",
+      "His sister turned off the iPad",
+      "His opponent left the game"
+     ],
+     "answer": 0,
+     "explain": "他沒檢查就動了皇后被吃掉，然後還在盯著棋盤時時間用完了。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Eric say \"I'm fine!\" to his sister?",
+     "options": [
+      "He was upset but didn't want to talk about it",
+      "He had just won an important game",
+      "He wanted her to play chess with him",
+      "He didn't hear her question clearly"
+     ],
+     "answer": 0,
+     "explain": "文章接著說 he was not fine at all，可見他其實很生氣，只是不想講。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is this chapter mostly about?",
+     "options": [
+      "Eric cares a lot about his rating, and he gets a chance to play in a tournament",
+      "Eric teaches his little sister how to play chess",
+      "Eric becomes the captain of the chess club",
+      "Eric beats Cody Rivers in an online game"
+     ],
+     "answer": 0,
+     "explain": "這課講 Eric 很在意線上積分、輸了會生氣，以及他被選進快棋錦標賽隊伍。"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Practice Doesn't Count",
+   "zhTitle": "練習不算數",
+   "words": [
+    {
+     "en": "habit",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/",
+     "zh": "習慣",
+     "exEn": "Reading before bed is a good habit.",
+     "exZh": "睡前閱讀是好習慣。"
+    },
+    {
+     "en": "annoy",
+     "pos": "v.",
+     "ipa": "/əˈnɔɪ/",
+     "zh": "惹惱；使煩",
+     "exEn": "The loud music annoyed my dad.",
+     "exZh": "大聲的音樂讓我爸很煩。"
+    },
+    {
+     "en": "trap",
+     "pos": "n.",
+     "ipa": "/træp/",
+     "zh": "陷阱",
+     "exEn": "The easy question was a trap.",
+     "exZh": "那題簡單的題目是個陷阱。"
+    },
+    {
+     "en": "sweep",
+     "pos": "v.",
+     "ipa": "/swiːp/",
+     "zh": "掃；揮掃（過去式 swept）",
+     "exEn": "He swept the books off the desk.",
+     "exZh": "他把書從桌上掃了下去。",
+     "forms": "swept"
+    },
+    {
+     "en": "talented",
+     "pos": "adj.",
+     "ipa": "/ˈtæləntɪd/",
+     "zh": "有天分的",
+     "exEn": "She is a talented singer.",
+     "exZh": "她是很有天分的歌手。"
+    },
+    {
+     "en": "behavior",
+     "pos": "n.",
+     "ipa": "/bɪˈheɪvjɚ/",
+     "zh": "行為；舉止",
+     "exEn": "Good behavior is important in class.",
+     "exZh": "在課堂上守規矩很重要。"
+    },
+    {
+     "en": "refuse",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/",
+     "zh": "拒絕",
+     "exEn": "He refused to eat the vegetables.",
+     "exZh": "他拒絕吃蔬菜。"
+    },
+    {
+     "en": "mumble",
+     "pos": "v.",
+     "ipa": "/ˈmʌmbəl/",
+     "zh": "含糊地說；咕噥",
+     "exEn": "Don't mumble. Speak clearly.",
+     "exZh": "不要含糊不清，說清楚一點。"
+    },
+    {
+     "en": "complain",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/",
+     "zh": "抱怨",
+     "exEn": "My brother always complains about homework.",
+     "exZh": "我弟總是抱怨功課。"
+    },
+    {
+     "en": "beginner",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɚ/",
+     "zh": "初學者",
+     "exEn": "This class is for beginners.",
+     "exZh": "這堂課是給初學者的。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "After each move, you had to press your button to start your opponent's clock.",
+     "zh": "每走一步，你都要按下自己的按鈕，讓對手的時鐘開始走。",
+     "breakdown": [
+      [
+       "After each move",
+       "每走一步之後"
+      ],
+      [
+       "you had to press your button",
+       "你必須按你的按鈕"
+      ],
+      [
+       "to start your opponent's clock",
+       "來啟動對手的時鐘"
+      ]
+     ]
+    },
+    {
+     "en": "If you throw pieces or refuse to shake hands, you can be asked to leave.",
+     "zh": "如果你丟棋子或拒絕握手，可能會被請出場。",
+     "breakdown": [
+      [
+       "If you throw pieces",
+       "如果你丟棋子"
+      ],
+      [
+       "or refuse to shake hands",
+       "或拒絕握手"
+      ],
+      [
+       "you can be asked to leave",
+       "你可能被要求離開"
+      ]
+     ]
+    },
+    {
+     "en": "He had no idea how soon he would need those words.",
+     "zh": "他完全不知道，自己很快就會用上那些話。",
+     "breakdown": [
+      [
+       "He had no idea",
+       "他完全不知道"
+      ],
+      [
+       "how soon",
+       "多快"
+      ],
+      [
+       "he would need those words",
+       "他會需要那些話"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "For the next two weeks, the team practiced every Tuesday and Thursday after school. Ms. Lowell brought real chess clocks, the kind with two buttons on top. After each move, you had to press your button to start your opponent's clock. Eric hated them at first. On his iPad, he could move with one quick tap, but here he had to move a piece and hit the clock with the same hand. Twice, he forgot to press it and lost on time.",
+     "zh": "接下來兩個星期，隊伍每週二和週四放學後都練習。Lowell 老師帶來真正的棋鐘，就是上面有兩個按鈕的那種。每走一步，你都要按下自己的按鈕，讓對手的時鐘開始走。Eric 一開始很討厭棋鐘。在 iPad 上他輕點一下就能走棋，但在這裡，他得用同一隻手移動棋子再拍棋鐘。有兩次，他忘了按，結果超時輸掉。"
+    },
+    {
+     "en": "Rhea had a habit that annoyed him. After every practice game, she wanted to talk about it. \"Let's look at the moment it changed,\" she would say, setting the pieces back up. Teddy always joined in, but Eric usually shook his head. \"Practice doesn't count,\" he said. \"I'd rather play real games online.\" Then he would pull out his iPad and play alone in the corner.",
+     "zh": "Rhea 有個習慣讓他很煩。每下完一盤練習賽，她都想討論。「我們來看看局勢是在哪一刻改變的，」她會一邊說一邊把棋子擺回去。Teddy 總是加入，可是 Eric 通常搖頭。「練習又不算數，」他說，「我寧願在網路上下真正的棋。」然後他就拿出 iPad，一個人在角落下棋。"
+    },
+    {
+     "en": "On Thursday, Eric played Teddy in a practice game and lost. Teddy had set a simple trap, and Eric walked right into it. Eric's face turned hot. He swept his hand across the board, and pieces rolled onto the floor. The room went quiet. Teddy picked up a white bishop and held it out to him without a word.",
+     "zh": "星期四，Eric 跟 Teddy 下練習賽，結果輸了。Teddy 設了一個簡單的陷阱，Eric 就直接走了進去。Eric 的臉一下子發燙。他用手往棋盤上一掃，棋子滾到地上。整間教室安靜下來。Teddy 撿起一個白色的主教，一句話也沒說地遞給他。"
+    },
+    {
+     "en": "Ms. Lowell asked Eric to stay after the others left. \"You're one of the most talented players I've ever coached,\" she said. \"But at a tournament, there are rules about behavior. If you throw pieces or refuse to shake hands, you can be asked to leave. And then the whole team plays with one empty chair.\" Eric stared at his shoes. \"It won't happen again,\" he mumbled.",
+     "zh": "其他人離開後，Lowell 老師請 Eric 留下來。「你是我教過最有天分的棋手之一，」她說，「可是在錦標賽上，對行為是有規定的。如果你丟棋子或拒絕握手，可能會被請出場。那整個隊伍就得少一張椅子比賽。」Eric 盯著自己的鞋子。「不會再發生了，」他含糊地說。"
+    },
+    {
+     "en": "That weekend, he had a video call with his grandpa in Taichung, who had taught him to play Go when he was six. Eric complained about losing to a cheap trap. His grandpa laughed softly. \"In Go, beginners fight hard for one small corner,\" he said. \"Then they lose the whole board. Strong players look at everything first.\" Eric nodded, but he didn't really understand. Chess wasn't Go, was it? He had no idea how soon he would need those words.",
+     "zh": "那個週末，他跟住在台中的爺爺視訊。爺爺在他六歲時教他下圍棋。Eric 抱怨自己輸給一個很爛的陷阱。爺爺輕輕笑了。「下圍棋時，初學者會拚命搶一個小角落，」他說，「結果整盤棋都輸掉。厲害的棋手會先看全局。」Eric 點點頭，但其實不太懂。西洋棋又不是圍棋，對吧？他完全不知道，自己很快就會用上那些話。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "again": "再一次",
+    "alone": "獨自",
+    "always": "總是；永遠",
+    "annoyed": "惹惱",
+    "asked": "問；請求",
+    "back": "後面",
+    "beginners": "初學者",
+    "behavior": "行為；舉止",
+    "bishop": "（西洋棋）主教",
+    "board": "棋盤；桌次（board one 第一桌）",
+    "brought": "帶來（bring 的過去式）",
+    "button": "按鈕",
+    "buttons": "按鈕",
+    "call": "叫；打電話",
+    "chair": "椅子",
+    "changed": "改變（過去式）",
+    "cheap": "（這裡）很爛的、取巧的",
+    "chess": "西洋棋",
+    "clock": "時鐘",
+    "clocks": "時鐘；棋鐘",
+    "coached": "教過；指導過",
+    "complained": "抱怨（過去式）",
+    "corner": "角落",
+    "count": "數；拍子",
+    "each": "每一個",
+    "empty": "空的",
+    "ever": "曾經",
+    "every": "每一個",
+    "everything": "每件事",
+    "face": "臉",
+    "fight": "爭吵；打架",
+    "first": "第一",
+    "floor": "地板",
+    "forgot": "忘記了（forget 的過去式）",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "go": "去；圍棋（Go）",
+    "grandpa": "爺爺",
+    "habit": "習慣",
+    "hand": "手",
+    "hands": "手（複數）",
+    "happen": "發生",
+    "hard": "困難的；用力地",
+    "hated": "討厭（過去式）",
+    "head": "頭",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "here": "這裡",
+    "hit": "拍；打",
+    "hot": "熱的",
+    "idea": "點子",
+    "if": "如果（what if 萬一）",
+    "ipad": "iPad 平板",
+    "joined": "加入",
+    "kind": "善良的；親切的",
+    "laughed": "笑了",
+    "leave": "離開",
+    "left": "剩下；左邊；離開",
+    "look": "看起來",
+    "lose": "輸",
+    "losing": "輸；落後",
+    "lost": "輸了（lose 的過去式）",
+    "moment": "一下子",
+    "most": "大部分",
+    "move": "一步棋；走棋",
+    "ms": "女士（稱呼）",
+    "mumbled": "含糊地說",
+    "need": "需要",
+    "next": "旁邊；下一個",
+    "nodded": "點頭",
+    "one": "一；一個",
+    "online": "網路上",
+    "onto": "到…上面",
+    "opponent": "對手",
+    "others": "其他人",
+    "picked": "學會（pick up）；挑選",
+    "piece": "棋子",
+    "pieces": "棋子",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "players": "選手（複數）",
+    "plays": "玩；下（棋）",
+    "practice": "練習",
+    "practiced": "練習了",
+    "press": "按",
+    "pull": "拉；吸",
+    "quick": "快速的",
+    "quiet": "安靜的",
+    "rather": "寧願（would rather）",
+    "real": "真的",
+    "really": "真的",
+    "refuse": "拒絕",
+    "right": "右邊；對的",
+    "rolled": "擲了",
+    "room": "房間",
+    "rules": "規則",
+    "said": "說（say 的過去式）",
+    "same": "一樣的",
+    "say": "說",
+    "school": "學校",
+    "set": "擺好（set up 擺好）",
+    "setting": "擺放（set the pieces up 擺好棋子）",
+    "shake": "搖；握（手）",
+    "shoes": "鞋子",
+    "shook": "搖（shake 的過去式）",
+    "simple": "簡單的",
+    "six": "六",
+    "small": "小的",
+    "softly": "輕聲地",
+    "soon": "很快",
+    "stared": "盯著看",
+    "start": "開始",
+    "stay": "住；待",
+    "strong": "強烈的",
+    "swept": "掃（sweep 的過去式）",
+    "talented": "有天分的",
+    "talk": "說話",
+    "tap": "輕點",
+    "taught": "教了（teach 的過去式）",
+    "team": "隊伍",
+    "throw": "丟",
+    "thursday": "星期四",
+    "time": "時間；次",
+    "top": "上面；頂端",
+    "tournament": "比賽；錦標賽",
+    "trap": "陷阱",
+    "tuesday": "星期二",
+    "turned": "轉；變成",
+    "twice": "兩次",
+    "two": "二",
+    "understand": "懂",
+    "usually": "通常",
+    "video": "影片",
+    "walked": "走（walked into 走進、掉進）",
+    "wanted": "想要（過去式）",
+    "weekend": "週末",
+    "weeks": "星期（複數）",
+    "went": "去（go 的過去式）",
+    "white": "白色的",
+    "whole": "整個",
+    "without": "沒有；不帶",
+    "word": "字",
+    "words": "話；字"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"habit\" mean?",
+     "options": [
+      "習慣",
+      "陷阱",
+      "規則",
+      "比賽"
+     ],
+     "answer": 0,
+     "explain": "habit 是習慣。Rhea 有每盤棋後都要討論的習慣。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"refuse\" mean?",
+     "options": [
+      "拒絕",
+      "答應",
+      "記得",
+      "練習"
+     ],
+     "answer": 0,
+     "explain": "refuse 是拒絕，refuse to shake hands 就是拒絕握手。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"beginner\" mean?",
+     "options": [
+      "初學者",
+      "裁判",
+      "高手",
+      "隊長"
+     ],
+     "answer": 0,
+     "explain": "beginner 是剛開始學的人，也就是初學者。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "speak": "trap",
+     "options": [
+      "trap",
+      "tarp",
+      "tramp",
+      "strap"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 trap（陷阱）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "You're one of the most ______ players I've ever coached.",
+     "options": [
+      "talented",
+      "annoyed",
+      "quiet",
+      "empty"
+     ],
+     "answer": 0,
+     "explain": "老師在稱讚 Eric 很有天分，用 talented。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Eric do after he lost to Teddy?",
+     "options": [
+      "He swept the pieces off the board",
+      "He asked Teddy to play again",
+      "He shook Teddy's hand and smiled",
+      "He talked about the game with Rhea"
+     ],
+     "answer": 0,
+     "explain": "文章說：He swept his hand across the board, and pieces rolled onto the floor."
+    },
+    {
+     "type": "reading",
+     "prompt": "According to Eric's grandpa, what do beginners in Go do?",
+     "options": [
+      "They fight hard for one small corner",
+      "They look at the whole board first",
+      "They play very slowly",
+      "They never make mistakes"
+     ],
+     "answer": 0,
+     "explain": "爺爺說：beginners fight hard for one small corner."
+    },
+    {
+     "type": "guess",
+     "prompt": "\"It won't happen again,\" he mumbled. What does \"mumbled\" most likely mean here?",
+     "options": [
+      "Said quietly and not clearly",
+      "Shouted angrily",
+      "Sang happily",
+      "Asked a question"
+     ],
+     "answer": 0,
+     "explain": "Eric 盯著鞋子、很不好意思，所以是小聲、含糊地說。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this chapter?",
+     "options": [
+      "Eric's anger and pride start to cause problems, and his grandpa gives him advice",
+      "Eric learns to use a chess clock and wins every practice game",
+      "Teddy and Rhea decide to leave the team",
+      "Eric's grandpa teaches him to play chess"
+     ],
+     "answer": 0,
+     "explain": "這課講 Eric 不肯檢討、輸了掃棋子被老師提醒，以及爺爺「看全局」的建議。"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Round One",
+   "zhTitle": "第一輪",
+   "words": [
+    {
+     "en": "referee",
+     "pos": "n.",
+     "ipa": "/ˌrɛfəˈriː/",
+     "zh": "裁判",
+     "exEn": "The referee stopped the game.",
+     "exZh": "裁判讓比賽暫停。"
+    },
+    {
+     "en": "stomach",
+     "pos": "n.",
+     "ipa": "/ˈstʌmək/",
+     "zh": "胃；肚子",
+     "exEn": "My stomach hurts when I'm nervous.",
+     "exZh": "我緊張的時候肚子會痛。"
+    },
+    {
+     "en": "basket",
+     "pos": "n.",
+     "ipa": "/ˈbæskɪt/",
+     "zh": "籃子",
+     "exEn": "Put your phone in the basket.",
+     "exZh": "把你的手機放進籃子裡。"
+    },
+    {
+     "en": "match",
+     "pos": "n.",
+     "ipa": "/mætʃ/",
+     "zh": "比賽；對戰",
+     "exEn": "Our team won the first match.",
+     "exZh": "我們隊贏了第一場比賽。"
+    },
+    {
+     "en": "calmly",
+     "pos": "adv.",
+     "ipa": "/ˈkɑːmli/",
+     "zh": "冷靜地",
+     "exEn": "She answered the question calmly.",
+     "exZh": "她冷靜地回答問題。"
+    },
+    {
+     "en": "edge",
+     "pos": "n.",
+     "ipa": "/ɛdʒ/",
+     "zh": "邊緣",
+     "exEn": "Don't sit on the edge of the table.",
+     "exZh": "不要坐在桌子邊緣。"
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "ipa": "/ˈnoʊtɪs/",
+     "zh": "注意到",
+     "exEn": "Did you notice the new sign?",
+     "exZh": "你有注意到新的告示嗎？"
+    },
+    {
+     "en": "danger",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒɚ/",
+     "zh": "危險",
+     "exEn": "The sign warns people of danger.",
+     "exZh": "這個告示提醒人們有危險。"
+    },
+    {
+     "en": "passenger",
+     "pos": "n.",
+     "ipa": "/ˈpæsəndʒɚ/",
+     "zh": "乘客",
+     "exEn": "There were ten passengers on the bus.",
+     "exZh": "公車上有十位乘客。"
+    },
+    {
+     "en": "serious",
+     "pos": "adj.",
+     "ipa": "/ˈsɪriəs/",
+     "zh": "嚴肅的；認真的",
+     "exEn": "Dad looked serious when he read the letter.",
+     "exZh": "爸爸讀那封信時表情很嚴肅。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "He moved before Cody had even taken his hand off the clock.",
+     "zh": "Cody 的手甚至還沒離開棋鐘，他就已經走棋了。",
+     "breakdown": [
+      [
+       "He moved",
+       "他走了棋"
+      ],
+      [
+       "before Cody had even taken",
+       "在 Cody 甚至還沒拿開之前"
+      ],
+      [
+       "his hand off the clock",
+       "他放在棋鐘上的手"
+      ]
+     ]
+    },
+    {
+     "en": "Eric didn't notice the danger until it was too late.",
+     "zh": "Eric 一直到太遲了才注意到危險。",
+     "breakdown": [
+      [
+       "didn't notice the danger",
+       "沒注意到危險"
+      ],
+      [
+       "until it was too late",
+       "直到太遲"
+      ]
+     ]
+    },
+    {
+     "en": "You play like you're racing your own clock, not me.",
+     "zh": "你下棋的樣子，像是在跟自己的時鐘比賽，而不是跟我。",
+     "breakdown": [
+      [
+       "You play like",
+       "你下棋像是"
+      ],
+      [
+       "you're racing your own clock",
+       "你在跟自己的時鐘賽跑"
+      ],
+      [
+       "not me",
+       "不是跟我"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "The tournament was held in the gym of Lakeside Middle School on a cold Saturday morning. Long tables filled the room, and every board had a chess clock beside it. Parents waited behind a rope at the back, and a referee in a gray sweater walked between the tables. Eric's stomach felt tight. He kept reaching into his pocket for his phone, then remembered that all phones had to stay in a basket at the door.",
+     "zh": "錦標賽在一個寒冷的星期六早上，於湖畔國中的體育館舉行。長桌擺滿整個場地，每個棋盤旁邊都有一個棋鐘。家長們在後面的繩子後方等待，一位穿灰色毛衣的裁判在桌子間走來走去。Eric 的胃緊緊的。他一直把手伸進口袋找手機，然後才想起所有手機都得放在門口的籃子裡。"
+    },
+    {
+     "en": "The first match was Ridgeview against Lakeside. Rhea sat at board two, Teddy at board three, and Eric at board one, across from Cody Rivers. Cody was tall and quiet, with a pencil behind his ear. He held out his hand. \"Good luck,\" he said. Eric shook it quickly and looked away. Teddy whispered a joke about the referee's sweater, but Eric couldn't laugh.",
+     "zh": "第一場對戰是山脊國中對湖畔國中。Rhea 坐第二桌，Teddy 坐第三桌，Eric 坐第一桌，對面是 Cody Rivers。Cody 個子高、話不多，耳朵上夾著一支鉛筆。他伸出手。「祝你好運，」他說。Eric 很快握了一下，就把眼睛轉開。Teddy 小聲講了個跟裁判毛衣有關的笑話，可是 Eric 笑不出來。"
+    },
+    {
+     "en": "When the referee said \"Begin,\" Eric played faster than ever. He moved before Cody had even taken his hand off the clock. For a while, it seemed to work. Cody had to think, and his time dropped below two minutes. Then Cody calmly moved a rook to the edge of the board. Eric didn't notice the danger until it was too late. Three moves later, his king was trapped. \"Checkmate,\" Cody said gently.",
+     "zh": "裁判一說「開始」，Eric 就下得比以往都快。Cody 的手甚至還沒離開棋鐘，他就已經走棋了。有一陣子，這招好像有用。Cody 得想棋，他的時間掉到兩分鐘以下。接著 Cody 冷靜地把一個城堡移到棋盤邊緣。Eric 一直到太遲了才注意到危險。三步之後，他的國王被困住了。「將死，」Cody 輕聲說。"
+    },
+    {
+     "en": "Eric's hands were shaking. He wanted to slam the clock, just like he had slammed his iPad cover. Instead, he remembered the empty chair Ms. Lowell had described. He took a deep breath, shook Cody's hand, and walked straight to the water fountain so no one could see his face.",
+     "zh": "Eric 的手在發抖。他想用力拍棋鐘，就像他甩上 iPad 保護蓋那樣。但他想起 Lowell 老師說的那張空椅子。他深吸一口氣，跟 Cody 握手，然後直接走到飲水機那裡，免得別人看到他的表情。"
+    },
+    {
+     "en": "When he came back, Rhea and Teddy were grinning. Both of them had won! Ridgeview had beaten Lakeside two games to one. Teddy gave Eric a high five, but Eric felt like a passenger who had done nothing to help the bus get there. As he sat down, Cody walked past and said something that surprised him. \"You play like you're racing your own clock, not me.\" Before Eric could reply, Ms. Lowell called him over. Her face was serious. \"Eric,\" she said, \"I'm making a change for round two.\"",
+     "zh": "他回來時，Rhea 和 Teddy 都在笑。他們兩個都贏了！山脊國中以二比一打敗了湖畔國中。Teddy 跟 Eric 擊掌，可是 Eric 覺得自己像個乘客，對公車開到目的地一點幫助也沒有。他坐下時，Cody 走過來，說了一句讓他很意外的話：「你下棋的樣子，像是在跟自己的時鐘比賽，而不是跟我。」Eric 還來不及回答，Lowell 老師就叫他過去。她的表情很嚴肅。「Eric，」她說，「第二輪我要做個調整。」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "against": "對抗；跟…對戰",
+    "all": "全部",
+    "away": "離開；遠離",
+    "back": "後面",
+    "basket": "籃框",
+    "beaten": "打敗（beat 的過去分詞）",
+    "before": "在…之前",
+    "begin": "開始",
+    "behind": "在…後面",
+    "below": "在…下面",
+    "beside": "在……旁邊",
+    "between": "在…之間",
+    "board": "棋盤；桌次（board one 第一桌）",
+    "both": "兩個都",
+    "breath": "呼吸",
+    "bus": "公車",
+    "called": "叫做；名為",
+    "calmly": "冷靜地",
+    "came": "來（過去式）",
+    "chair": "椅子",
+    "change": "改變",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "clock": "時鐘",
+    "cold": "冰冷的",
+    "couldn't": "不能（could not）",
+    "cover": "保護蓋",
+    "danger": "危險",
+    "deep": "深的",
+    "described": "描述",
+    "done": "完成了",
+    "door": "門",
+    "down": "向下",
+    "dropped": "掉落（過去式）",
+    "ear": "耳朵",
+    "edge": "邊緣",
+    "empty": "空的",
+    "even": "甚至；連",
+    "ever": "曾經",
+    "every": "每一個",
+    "face": "臉",
+    "faster": "更快",
+    "felt": "覺得（feel 的過去式）",
+    "filled": "充滿；擠滿",
+    "first": "第一",
+    "five": "五",
+    "fountain": "噴水器；飲水機",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "gently": "溫和地；輕聲地",
+    "get": "得到",
+    "good": "好的",
+    "gray": "灰色的",
+    "grinning": "咧嘴笑",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "hands": "手（複數）",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "help": "幫忙",
+    "high": "高的（high school 高中）",
+    "instead": "反而；代替",
+    "ipad": "iPad 平板",
+    "joke": "玩笑",
+    "kept": "保存；持續（keep 的過去式）",
+    "king": "國王（西洋棋的棋子）",
+    "late": "晚的",
+    "later": "之後",
+    "laugh": "笑",
+    "like": "喜歡；像",
+    "long": "長的；很久",
+    "looked": "看了",
+    "luck": "運氣",
+    "making": "製作",
+    "match": "（隊伍間的）對戰",
+    "middle": "中間",
+    "minutes": "分鐘",
+    "morning": "早上",
+    "moved": "移動了",
+    "moves": "棋步；走棋",
+    "ms": "女士（稱呼）",
+    "nothing": "沒有東西",
+    "notice": "注意到",
+    "one": "一；一個",
+    "own": "自己的",
+    "parents": "父母",
+    "passenger": "乘客",
+    "past": "經過",
+    "pencil": "鉛筆",
+    "phone": "手機",
+    "phones": "手機",
+    "play": "玩；下（棋）",
+    "played": "播放；玩",
+    "pocket": "口袋",
+    "quickly": "很快地",
+    "quiet": "安靜的",
+    "racing": "賽跑；比快",
+    "reaching": "伸手（拿）",
+    "referee": "裁判",
+    "referee's": "裁判的",
+    "remembered": "想起；記得",
+    "reply": "回覆",
+    "rivers": "河流",
+    "rook": "城堡（西洋棋的棋子）",
+    "room": "房間",
+    "rope": "繩子",
+    "round": "（比賽的）一輪",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saturday": "星期六",
+    "school": "學校",
+    "see": "看見",
+    "seemed": "似乎",
+    "serious": "嚴肅的",
+    "shaking": "發抖",
+    "shook": "搖（shake 的過去式）",
+    "slam": "用力拍；用力關",
+    "slammed": "用力甩上",
+    "something": "某個東西",
+    "stay": "住；待",
+    "stomach": "胃",
+    "straight": "正的；直的",
+    "surprised": "驚訝的",
+    "sweater": "毛衣",
+    "tables": "桌子",
+    "taken": "搭乘（take 的過去分詞）",
+    "tall": "高的",
+    "think": "想；思考",
+    "three": "三",
+    "tight": "緊緊的",
+    "time": "時間；次",
+    "took": "拿；花（時間）；負責",
+    "tournament": "比賽；錦標賽",
+    "trapped": "被困住",
+    "two": "二",
+    "until": "直到",
+    "waited": "等待",
+    "walked": "走（walked into 走進、掉進）",
+    "wanted": "想要（過去式）",
+    "water": "水",
+    "while": "而；當…的時候",
+    "whispered": "小聲說",
+    "won": "贏了（win 的過去式）",
+    "work": "工作；作品"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"referee\" mean?",
+     "options": [
+      "裁判",
+      "選手",
+      "教練",
+      "家長"
+     ],
+     "answer": 0,
+     "explain": "referee 是在比賽中管理規則的人，也就是裁判。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"calmly\" mean?",
+     "options": [
+      "冷靜地",
+      "生氣地",
+      "很快地",
+      "大聲地"
+     ],
+     "answer": 0,
+     "explain": "calmly 是冷靜地。Cody 冷靜地移動城堡。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"serious\" mean?",
+     "options": [
+      "嚴肅的",
+      "開心的",
+      "累的",
+      "吵的"
+     ],
+     "answer": 0,
+     "explain": "老師叫 Eric 過去時表情很 serious，也就是很嚴肅。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "speak": "edge",
+     "options": [
+      "edge",
+      "egg",
+      "hedge",
+      "ledge"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 edge（邊緣）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Eric didn't ______ the danger until it was too late.",
+     "options": [
+      "notice",
+      "prove",
+      "refuse",
+      "whisper"
+     ],
+     "answer": 0,
+     "explain": "他直到太遲才「注意到」危險，用 notice。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Where did all the phones have to stay?",
+     "options": [
+      "In a basket at the door",
+      "In the players' pockets",
+      "On the referee's table",
+      "In the parents' bags"
+     ],
+     "answer": 0,
+     "explain": "文章說：all phones had to stay in a basket at the door."
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the result of the first match?",
+     "options": [
+      "Ridgeview won two games to one",
+      "Lakeside won two games to one",
+      "Every game was a draw",
+      "Eric won, but his teammates lost"
+     ],
+     "answer": 0,
+     "explain": "Rhea 和 Teddy 都贏了，所以山脊國中二比一獲勝。"
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Eric feel like a passenger?",
+     "options": [
+      "His team won, but he had lost his own game",
+      "He came to the tournament by bus",
+      "He didn't want to play chess anymore",
+      "Cody had given him a ride"
+     ],
+     "answer": 0,
+     "explain": "他輸了自己那盤，隊友卻贏了，所以他覺得自己沒出力，像坐車的乘客。"
+    },
+    {
+     "type": "main",
+     "prompt": "What happens in this chapter?",
+     "options": [
+      "Eric loses to Cody but controls his anger, and his team still wins",
+      "Eric beats Cody with a fast attack",
+      "Eric is asked to leave the tournament for bad behavior",
+      "Cody refuses to shake hands with Eric"
+     ],
+     "answer": 0,
+     "explain": "Eric 輸給 Cody，但忍住脾氣握了手，而隊伍仍然二比一獲勝。"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The View from the Bench",
+   "zhTitle": "從場邊看",
+   "words": [
+    {
+     "en": "argue",
+     "pos": "v.",
+     "ipa": "/ˈɑːrɡjuː/",
+     "zh": "爭論；頂嘴",
+     "exEn": "Please don't argue with your sister.",
+     "exZh": "請不要跟你妹妹吵。"
+    },
+    {
+     "en": "punishment",
+     "pos": "n.",
+     "ipa": "/ˈpʌnɪʃmənt/",
+     "zh": "懲罰",
+     "exEn": "Cleaning the room was his punishment.",
+     "exZh": "打掃房間是他的懲罰。"
+    },
+    {
+     "en": "terrified",
+     "pos": "adj.",
+     "ipa": "/ˈtɛrəfaɪd/",
+     "zh": "非常害怕的",
+     "exEn": "She was terrified of the big dog.",
+     "exZh": "她很怕那隻大狗。"
+    },
+    {
+     "en": "obvious",
+     "pos": "adj.",
+     "ipa": "/ˈɑːbviəs/",
+     "zh": "明顯的",
+     "exEn": "The answer was obvious.",
+     "exZh": "答案很明顯。"
+    },
+    {
+     "en": "scold",
+     "pos": "v.",
+     "ipa": "/skoʊld/",
+     "zh": "責罵",
+     "exEn": "Mom scolded me for coming home late.",
+     "exZh": "我太晚回家，媽媽罵了我。"
+    },
+    {
+     "en": "enemy",
+     "pos": "n.",
+     "ipa": "/ˈɛnəmi/",
+     "zh": "敵人",
+     "exEn": "A cat and a mouse are enemies.",
+     "exZh": "貓和老鼠是敵人。"
+    },
+    {
+     "en": "shrug",
+     "pos": "v.",
+     "ipa": "/ʃrʌɡ/",
+     "zh": "聳肩",
+     "exEn": "He shrugged and said, \"I don't know.\"",
+     "exZh": "他聳聳肩說：「我不知道。」"
+    },
+    {
+     "en": "panic",
+     "pos": "v.",
+     "ipa": "/ˈpænɪk/",
+     "zh": "驚慌",
+     "exEn": "Don't panic. We still have time.",
+     "exZh": "別慌，我們還有時間。"
+    },
+    {
+     "en": "draw",
+     "pos": "n.",
+     "ipa": "/drɔː/",
+     "zh": "和局；平手",
+     "exEn": "The game ended in a draw.",
+     "exZh": "那盤棋以和局結束。"
+    },
+    {
+     "en": "completely",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/",
+     "zh": "完全地",
+     "exEn": "I completely forgot my homework.",
+     "exZh": "我完全忘了寫功課。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "This isn't a punishment.",
+     "zh": "這不是懲罰。",
+     "breakdown": [
+      [
+       "This isn't",
+       "這不是"
+      ],
+      [
+       "a punishment",
+       "一個懲罰"
+      ]
+     ]
+    },
+    {
+     "en": "From the outside, things looked completely different.",
+     "zh": "從外面看，一切看起來完全不一樣。",
+     "breakdown": [
+      [
+       "From the outside",
+       "從外面"
+      ],
+      [
+       "things looked",
+       "事情看起來"
+      ],
+      [
+       "completely different",
+       "完全不同"
+      ]
+     ]
+    },
+    {
+     "en": "Your real opponent is the voice in your head that panics.",
+     "zh": "你真正的對手，是你腦中那個會慌張的聲音。",
+     "breakdown": [
+      [
+       "Your real opponent",
+       "你真正的對手"
+      ],
+      [
+       "is the voice in your head",
+       "是你腦中的聲音"
+      ],
+      [
+       "that panics",
+       "那個會慌張的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "\"You're sitting out this round,\" Ms. Lowell said. \"Nico will play board one.\" Eric opened his mouth to argue, but she raised one hand. \"This isn't a punishment. I want you to watch. Just watch, and tell me what you see.\" Eric dropped into a folding chair behind the rope with the parents. He felt as if everyone in the gym was staring at him.",
+     "zh": "「這一輪你先休息，」Lowell 老師說，「Nico 會下第一桌。」Eric 張嘴想反駁，但她舉起一隻手。「這不是懲罰。我要你看。好好看，然後告訴我你看到了什麼。」Eric 一屁股坐進繩子後面、家長區的一張折疊椅。他覺得好像整個體育館的人都在盯著他看。"
+    },
+    {
+     "en": "At first, he only watched Nico, who looked terrified to be on board one. But slowly, Eric's eyes began to move across all three boards. From the outside, things looked completely different. He could see that Teddy's opponent kept looking at the clock instead of the pieces. He could see that Rhea always took a slow breath before every important move, even with only thirty seconds left. Nobody in the room seemed to notice these small things, but from where Eric sat, they were obvious.",
+     "zh": "一開始，他只看 Nico，Nico 坐在第一桌看起來嚇壞了。但慢慢地，Eric 的眼睛開始掃過三個棋盤。從外面看，一切看起來完全不一樣。他看得出 Teddy 的對手一直在看時鐘，而不是看棋子。他看得出 Rhea 每走一步重要的棋之前，總會慢慢吸一口氣，就算只剩三十秒也一樣。場上好像沒人注意到這些小事，但從 Eric 坐的地方看，這些都很明顯。"
+    },
+    {
+     "en": "Across the gym, Cody wasn't playing this round either. He was sitting beside a younger Lakeside player who had just lost. Cody wasn't scolding him. He was setting the pieces back up, pointing at the board, and nodding. The younger boy actually smiled. Eric frowned. Wasn't Cody supposed to be his enemy?",
+     "zh": "體育館另一頭，Cody 這一輪也沒上場。他坐在一位剛輸棋的湖畔國中學弟旁邊。Cody 沒有罵他，而是把棋子擺回去、指著棋盤、一邊點頭。那個學弟竟然笑了。Eric 皺起眉頭。Cody 不是應該是他的敵人嗎？"
+    },
+    {
+     "en": "During the break, Eric found Cody at the snack table. \"That thing you said earlier,\" Eric started. \"What did you mean?\" Cody shrugged. \"Last year, I cared only about my rating. Every loss felt like the end of the world. I even cried in the bathroom at my first tournament. Then my coach told me that the clock is not your enemy, and neither is the person across the board. Your real opponent is the voice in your head that panics.\"",
+     "zh": "休息時間，Eric 在點心桌找到 Cody。「你剛才說的那句話，」Eric 開口，「是什麼意思？」Cody 聳聳肩。「去年我只在乎我的積分。每輸一盤都像世界末日。我第一次參加錦標賽，還躲在廁所哭。後來我的教練跟我說，時鐘不是你的敵人，坐在棋盤對面的人也不是。你真正的對手，是你腦中那個會慌張的聲音。」"
+    },
+    {
+     "en": "Ridgeview's second round ended in a tie, one and a half points to one and a half. Nico had lost, but Rhea had won, and Teddy had fought hard for a draw. Ms. Lowell looked at the scoreboard and then at Eric. \"We need to win round three to reach the final,\" she said. \"So, what did you see?\" Eric thought for a moment. Then he told her everything. When he finished, she smiled for the first time all day. \"You're back in,\" she said. \"Board one.\"",
+     "zh": "山脊國中第二輪以一點五比一點五打平。Nico 輸了，但 Rhea 贏了，Teddy 也拚到一盤和局。Lowell 老師看看記分板，再看看 Eric。「我們第三輪要贏才能進決賽，」她說，「所以，你看到了什麼？」Eric 想了一下，然後把看到的全都告訴她。他說完時，老師露出了今天第一個笑容。「你回來上場，」她說，「第一桌。」"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "actually": "其實；真的",
+    "all": "全部",
+    "always": "總是；永遠",
+    "argue": "爭論",
+    "back": "後面",
+    "bathroom": "浴室",
+    "before": "在…之前",
+    "began": "開始（begin 的過去式）",
+    "behind": "在…後面",
+    "beside": "在……旁邊",
+    "board": "棋盤；桌次（board one 第一桌）",
+    "boards": "棋盤；桌次（board one 第一桌）",
+    "boy": "男孩",
+    "break": "休息（lunch break 午休）",
+    "breath": "呼吸",
+    "cared": "在乎",
+    "chair": "椅子",
+    "clock": "時鐘",
+    "coach": "教練",
+    "completely": "完全地",
+    "cried": "哭了",
+    "day": "天",
+    "different": "不一樣的",
+    "draw": "和局",
+    "dropped": "掉落（過去式）",
+    "during": "在…期間",
+    "earlier": "較早的",
+    "either": "也（不）",
+    "end": "結尾",
+    "ended": "結束",
+    "enemy": "敵人",
+    "even": "甚至；連",
+    "every": "每一個",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "eyes": "眼睛",
+    "felt": "覺得（feel 的過去式）",
+    "final": "決賽",
+    "finished": "完成了",
+    "first": "第一",
+    "folding": "可折疊的",
+    "fought": "奮戰（fight 的過去式）",
+    "found": "找到（過去式）",
+    "frowned": "皺眉",
+    "gym": "體育館；健身房",
+    "half": "一半",
+    "hand": "手",
+    "hard": "困難的；用力地",
+    "head": "頭",
+    "if": "如果（what if 萬一）",
+    "important": "重要的",
+    "instead": "反而；代替",
+    "kept": "保存；持續（keep 的過去式）",
+    "last": "最後的",
+    "left": "剩下；左邊；離開",
+    "like": "喜歡；像",
+    "looked": "看了",
+    "looking": "看",
+    "loss": "輸；敗",
+    "lost": "輸了（lose 的過去式）",
+    "mean": "刻薄的；惡劣的",
+    "moment": "一下子",
+    "mouth": "嘴巴",
+    "move": "一步棋；走棋",
+    "ms": "女士（稱呼）",
+    "need": "需要",
+    "neither": "兩者都不",
+    "nobody": "沒有人",
+    "nodding": "點頭",
+    "notice": "注意到",
+    "obvious": "顯而易見的",
+    "one": "一；一個",
+    "only": "只有",
+    "opened": "打開了",
+    "opponent": "對手",
+    "outside": "在…外面",
+    "panics": "驚慌",
+    "parents": "父母",
+    "person": "人",
+    "pieces": "棋子",
+    "play": "玩；下（棋）",
+    "player": "選手；下棋的人",
+    "playing": "玩；下（棋）",
+    "pointing": "指著",
+    "points": "分數；指向",
+    "punishment": "懲罰",
+    "raised": "舉起",
+    "rating": "評分",
+    "reach": "抵達",
+    "real": "真的",
+    "room": "房間",
+    "rope": "繩子",
+    "round": "（比賽的）一輪",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "scolding": "責罵",
+    "scoreboard": "記分板",
+    "second": "第二；一秒",
+    "seconds": "秒",
+    "see": "看見",
+    "seemed": "似乎",
+    "setting": "擺放（set the pieces back up 把棋子擺回去）",
+    "shrugged": "聳肩（過去式）",
+    "sitting": "坐（sitting out 這輪不上場）",
+    "slow": "慢的",
+    "slowly": "慢慢地",
+    "small": "小的",
+    "smiled": "微笑",
+    "snack": "點心",
+    "staring": "盯著看",
+    "started": "開始",
+    "supposed": "應該（be supposed to）",
+    "table": "桌子",
+    "tell": "說；告訴",
+    "terrified": "非常害怕的",
+    "thing": "事情；東西",
+    "things": "事情",
+    "thirty": "三十",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "tie": "平手",
+    "time": "時間；次",
+    "told": "告訴（tell 的過去式）",
+    "took": "拿；花（時間）；負責",
+    "tournament": "比賽；錦標賽",
+    "voice": "聲音",
+    "want": "想要",
+    "watch": "看",
+    "watched": "看著",
+    "will": "將會",
+    "win": "贏",
+    "won": "贏了（win 的過去式）",
+    "world": "世界",
+    "year": "年",
+    "younger": "較年輕的"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"punishment\" mean?",
+     "options": [
+      "懲罰",
+      "獎品",
+      "練習",
+      "休息"
+     ],
+     "answer": 0,
+     "explain": "punishment 是懲罰。老師說讓 Eric 休息不是懲罰。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"obvious\" mean?",
+     "options": [
+      "明顯的",
+      "奇怪的",
+      "困難的",
+      "安靜的"
+     ],
+     "answer": 0,
+     "explain": "obvious 是很明顯、一看就知道的。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"enemy\" mean?",
+     "options": [
+      "敵人",
+      "朋友",
+      "老師",
+      "鄰居"
+     ],
+     "answer": 0,
+     "explain": "enemy 是敵人。Eric 原本以為 Cody 是他的敵人。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "speak": "scold",
+     "options": [
+      "scold",
+      "scald",
+      "scroll",
+      "skull"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 scold（責罵）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Teddy had fought hard for a ______, so the game ended with no winner.",
+     "options": [
+      "draw",
+      "trap",
+      "match",
+      "rating"
+     ],
+     "answer": 0,
+     "explain": "沒有輸贏的棋局叫 draw（和局）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Eric notice about Rhea?",
+     "options": [
+      "She took a slow breath before every important move",
+      "She kept looking at the clock",
+      "She played faster than everyone",
+      "She talked to her opponent"
+     ],
+     "answer": 0,
+     "explain": "文章說：Rhea always took a slow breath before every important move."
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Cody's coach tell him?",
+     "options": [
+      "His real opponent is the voice in his head that panics",
+      "He should care more about his rating",
+      "The clock is his biggest enemy",
+      "He should never play in tournaments"
+     ],
+     "answer": 0,
+     "explain": "Cody 的教練說：Your real opponent is the voice in your head that panics."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Ms. Lowell put Eric back on board one?",
+     "options": [
+      "Eric had watched carefully and learned something important",
+      "Nico was too tired to play again",
+      "Cody asked her to let Eric play",
+      "Eric argued until she agreed"
+     ],
+     "answer": 0,
+     "explain": "Eric 把觀察到的全部告訴老師，老師才笑著讓他回第一桌，表示他學到了東西。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this chapter?",
+     "options": [
+      "By watching from outside, Eric learns new things about the game and about Cody",
+      "Eric is punished and leaves the tournament",
+      "Nico wins the most important game of the day",
+      "Cody tells Eric that ratings are everything"
+     ],
+     "answer": 0,
+     "explain": "這課講 Eric 在場邊觀察，看到全局，也重新認識了 Cody。"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Whole Board",
+   "zhTitle": "看全局",
+   "words": [
+    {
+     "en": "unprotected",
+     "pos": "adj.",
+     "ipa": "/ˌʌnprəˈtɛktɪd/",
+     "zh": "沒有保護的",
+     "exEn": "Don't leave your bike unprotected.",
+     "exZh": "別把腳踏車放著不上鎖。"
+    },
+    {
+     "en": "automatically",
+     "pos": "adv.",
+     "ipa": "/ˌɔːtəˈmætɪkli/",
+     "zh": "自動地；不假思索地",
+     "exEn": "The door opens automatically.",
+     "exZh": "這扇門會自動打開。"
+    },
+    {
+     "en": "grab",
+     "pos": "v.",
+     "ipa": "/ɡræb/",
+     "zh": "抓；搶",
+     "exEn": "He grabbed his bag and ran out.",
+     "exZh": "他抓起書包就跑出去。"
+    },
+    {
+     "en": "crowded",
+     "pos": "adj.",
+     "ipa": "/ˈkraʊdɪd/",
+     "zh": "擁擠的",
+     "exEn": "The train was very crowded.",
+     "exZh": "火車上很擠。"
+    },
+    {
+     "en": "bait",
+     "pos": "n.",
+     "ipa": "/beɪt/",
+     "zh": "誘餌",
+     "exEn": "The cheese was bait for the mouse.",
+     "exZh": "那塊起司是抓老鼠的誘餌。"
+    },
+    {
+     "en": "defender",
+     "pos": "n.",
+     "ipa": "/dɪˈfɛndɚ/",
+     "zh": "防守者",
+     "exEn": "The king had only one defender.",
+     "exZh": "國王只剩一個防守的棋子。"
+    },
+    {
+     "en": "ignore",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːr/",
+     "zh": "忽略；不理會",
+     "exEn": "Just ignore the noise and keep reading.",
+     "exZh": "別管那個噪音，繼續讀。"
+    },
+    {
+     "en": "widen",
+     "pos": "v.",
+     "ipa": "/ˈwaɪdən/",
+     "zh": "睜大；變寬",
+     "exEn": "Her eyes widened in surprise.",
+     "exZh": "她驚訝地睜大眼睛。"
+    },
+    {
+     "en": "messy",
+     "pos": "adj.",
+     "ipa": "/ˈmɛsi/",
+     "zh": "雜亂的；混亂的",
+     "exEn": "My desk is always messy.",
+     "exZh": "我的書桌總是很亂。"
+    },
+    {
+     "en": "balanced",
+     "pos": "adj.",
+     "ipa": "/ˈbælənst/",
+     "zh": "平衡的；勢均力敵的",
+     "exEn": "The two teams were well balanced.",
+     "exZh": "兩隊實力很平均。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Maribel's pieces were all crowded on the left side, waiting for him to take the bait.",
+     "zh": "Maribel 的棋子全擠在左邊，等著他上鉤。",
+     "breakdown": [
+      [
+       "were all crowded on the left side",
+       "全擠在左邊"
+      ],
+      [
+       "waiting for him",
+       "等著他"
+      ],
+      [
+       "to take the bait",
+       "去吃誘餌（上鉤）"
+      ]
+     ]
+    },
+    {
+     "en": "He ignored the pawn and moved his queen and a knight toward her king.",
+     "zh": "他不理那個兵，把皇后和一個騎士往她的國王移過去。",
+     "breakdown": [
+      [
+       "He ignored the pawn",
+       "他不理那個兵"
+      ],
+      [
+       "and moved his queen and a knight",
+       "並移動皇后和一個騎士"
+      ],
+      [
+       "toward her king",
+       "朝她的國王"
+      ]
+     ]
+    },
+    {
+     "en": "For the first ninety seconds, the game was perfectly balanced.",
+     "zh": "前九十秒，這盤棋完全勢均力敵。",
+     "breakdown": [
+      [
+       "For the first ninety seconds",
+       "在前九十秒"
+      ],
+      [
+       "the game was",
+       "這盤棋是"
+      ],
+      [
+       "perfectly balanced",
+       "完全平衡的"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Eric's opponent in round three was a girl from Pine Valley named Maribel, who wore a headband with tiny chess pieces on it. She played fast, almost as fast as Eric. In the first minute, she left a pawn unprotected on the left side of the board. Eric's hand reached for it automatically. A free pawn! Online, he always grabbed free pawns.",
+     "zh": "Eric 第三輪的對手是松谷國中一個叫 Maribel 的女生，她戴著一個上面有小小棋子的髮箍。她下得很快，幾乎跟 Eric 一樣快。第一分鐘，她就把一個兵放在棋盤左邊、沒有保護。Eric 的手不假思索地伸了過去。白吃一個兵！在網路上，他總是會把白送的兵吃掉。"
+    },
+    {
+     "en": "Then he stopped. He thought of his grandpa's voice: beginners fight for one corner and lose the whole board. He lifted his hand away and took a slow breath, the way Rhea did. Instead of staring at the pawn, he looked at everything. Maribel's pieces were all crowded on the left side, waiting for him to take the bait. On the right side, her king had only one defender. Eric realized the pawn was a trap, and the real chance was somewhere else.",
+     "zh": "接著他停住了。他想起爺爺的聲音：初學者搶一個角落，結果輸掉整盤棋。他把手收回來，像 Rhea 那樣慢慢吸一口氣。他不再盯著那個兵，而是看整個棋盤。Maribel 的棋子全擠在左邊，等著他上鉤。在右邊，她的國王只剩一個防守的棋子。Eric 發現那個兵是陷阱，真正的機會在別的地方。"
+    },
+    {
+     "en": "He ignored the pawn and moved his queen and a knight toward her king. Maribel's eyes widened. She rushed her pieces back, but they were too far away. With fifty seconds left on his clock, Eric played the final move. \"Checkmate,\" he said quietly. Then he did something he had never done after an online win: he asked to see where Maribel had planned to go. She showed him a clever idea he had completely missed, and they both laughed.",
+     "zh": "他不理那個兵，把皇后和一個騎士往她的國王移過去。Maribel 睜大眼睛。她急著把棋子調回來，但距離太遠了。在他的棋鐘還剩五十秒時，Eric 走出最後一步。「將死，」他輕聲說。接著他做了一件他在線上贏棋後從來沒做過的事：他請 Maribel 讓他看看她原本打算怎麼下。她給他看了一個他完全沒想到的妙招，兩個人都笑了。"
+    },
+    {
+     "en": "Rhea won too, but Teddy lost in a long, messy endgame. Before, Eric would have been annoyed. Now he patted Teddy's shoulder. \"You saved our team's score last round,\" he said. \"We've got this.\" Ridgeview had won two to one, and they were in the final.",
+     "zh": "Rhea 也贏了，但 Teddy 在一場又長又亂的殘局裡輸了。以前的 Eric 一定會很不爽。現在他拍拍 Teddy 的肩膀。「上一輪是你救了我們隊的分數，」他說，「我們沒問題的。」山脊國中以二比一獲勝，打進了決賽。"
+    },
+    {
+     "en": "Their opponent was Lakeside, who had won every match since losing to Ridgeview that morning. Eric sat down across from Cody once again. This time, he shook his hand properly and said, \"Good luck.\" Cody smiled. The referee started the clocks, and the gym fell silent. For the first ninety seconds, the game was perfectly balanced. Then Cody played a move that Eric had not expected at all. Eric looked up at the clocks. He had forty seconds. Cody had more than a minute. And Eric was a whole knight behind.",
+     "zh": "他們的對手是湖畔國中，他們從早上輸給山脊國中之後，每一場都贏。Eric 再一次坐到 Cody 對面。這一次，他好好地跟他握手，說：「祝你好運。」Cody 笑了。裁判啟動棋鐘，體育館安靜下來。前九十秒，這盤棋完全勢均力敵。接著 Cody 走了一步 Eric 完全沒料到的棋。Eric 抬頭看棋鐘。他剩四十秒。Cody 還有一分多鐘。而且 Eric 少了整整一個騎士。"
+    }
+   ],
+   "gloss": {
+    "across": "橫越；穿過",
+    "after": "在…之後",
+    "again": "再一次",
+    "all": "全部",
+    "almost": "幾乎",
+    "always": "總是；永遠",
+    "annoyed": "不爽的；被惹惱的",
+    "asked": "問；請求",
+    "automatically": "自動地",
+    "away": "離開；遠離",
+    "back": "後面",
+    "bait": "誘餌",
+    "balanced": "勢均力敵的",
+    "before": "在…之前",
+    "beginners": "初學者",
+    "behind": "在…後面",
+    "board": "棋盤；桌次（board one 第一桌）",
+    "both": "兩個都",
+    "breath": "呼吸",
+    "chance": "機會",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "clever": "聰明的；巧妙的",
+    "clock": "時鐘",
+    "clocks": "棋鐘",
+    "completely": "完全地",
+    "corner": "角落",
+    "crowded": "擁擠的",
+    "defender": "防守者",
+    "done": "完成了",
+    "down": "向下",
+    "else": "其他",
+    "endgame": "殘局",
+    "every": "每一個",
+    "everything": "每件事",
+    "expected": "期望；應該",
+    "eyes": "眼睛",
+    "far": "遠的",
+    "fast": "快的；很快地",
+    "fell": "變得（fell silent 安靜下來）",
+    "fifty": "五十",
+    "fight": "爭吵；打架",
+    "final": "決賽",
+    "first": "第一",
+    "forty": "四十",
+    "free": "免費的；空閒的",
+    "game": "比賽；一盤棋；遊戲",
+    "girl": "女孩",
+    "go": "去；圍棋（Go）",
+    "good": "好的",
+    "got": "得到；起來（過去式）",
+    "grabbed": "抓住（過去式）",
+    "grandpa": "爺爺",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "have": "有",
+    "headband": "髮箍",
+    "idea": "點子",
+    "ignored": "不理會",
+    "instead": "反而；代替",
+    "king": "國王（西洋棋的棋子）",
+    "knight": "騎士（西洋棋的棋子）",
+    "last": "最後的",
+    "laughed": "笑了",
+    "left": "剩下；左邊；離開",
+    "lifted": "抬起；拿開",
+    "long": "長的；很久",
+    "looked": "看了",
+    "lose": "輸",
+    "losing": "輸；落後",
+    "lost": "輸了（lose 的過去式）",
+    "luck": "運氣",
+    "match": "（隊伍間的）對戰",
+    "messy": "雜亂的",
+    "minute": "分鐘",
+    "missed": "想念（過去式）",
+    "more": "更多",
+    "morning": "早上",
+    "move": "一步棋；走棋",
+    "moved": "移動了",
+    "named": "名叫",
+    "never": "從來沒有",
+    "ninety": "九十",
+    "now": "現在",
+    "once": "一次",
+    "one": "一；一個",
+    "online": "網路上",
+    "only": "只有",
+    "opponent": "對手",
+    "patted": "輕拍",
+    "pawn": "小兵（西洋棋的棋子）",
+    "pawns": "小兵（複數）",
+    "perfectly": "完美地",
+    "pieces": "棋子",
+    "planned": "計畫（過去式）",
+    "played": "播放；玩",
+    "properly": "好好地；正式地",
+    "queen": "女王；（西洋棋的）皇后",
+    "quietly": "小聲地",
+    "reached": "伸手（拿）",
+    "real": "真的",
+    "realized": "發現；意識到",
+    "referee": "裁判",
+    "right": "右邊；對的",
+    "round": "（比賽的）一輪",
+    "rushed": "衝；趕",
+    "said": "說（say 的過去式）",
+    "sat": "坐（sit 的過去式）",
+    "saved": "儲存（過去式）",
+    "score": "比分；得分",
+    "seconds": "秒",
+    "see": "看見",
+    "shook": "搖（shake 的過去式）",
+    "shoulder": "肩膀",
+    "showed": "給…看",
+    "side": "邊；一方",
+    "silent": "安靜的；沉默的",
+    "since": "自從",
+    "slow": "慢的",
+    "smiled": "微笑",
+    "something": "某個東西",
+    "somewhere": "某個地方",
+    "staring": "盯著看",
+    "started": "開始",
+    "stopped": "停止了",
+    "take": "拿；吃掉（棋子）；花（時間）",
+    "team's": "團隊的",
+    "thought": "想（think 的過去式）",
+    "three": "三",
+    "time": "時間；次",
+    "tiny": "很小的",
+    "took": "拿；花（時間）；負責",
+    "toward": "朝向",
+    "trap": "陷阱",
+    "two": "二",
+    "unprotected": "沒有保護的",
+    "voice": "聲音",
+    "waiting": "等待",
+    "way": "方式（by the way 對了）",
+    "whole": "整個",
+    "widened": "睜大",
+    "win": "贏",
+    "won": "贏了（win 的過去式）",
+    "wore": "穿（wear 的過去式）"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"bait\" mean?",
+     "options": [
+      "誘餌",
+      "獎品",
+      "棋盤",
+      "時鐘"
+     ],
+     "answer": 0,
+     "explain": "bait 是用來引誘別人上鉤的東西，也就是誘餌。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"ignore\" mean?",
+     "options": [
+      "忽略；不理會",
+      "抓住",
+      "記得",
+      "保護"
+     ],
+     "answer": 0,
+     "explain": "ignore 是不理會。Eric 不理那個兵。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"crowded\" mean?",
+     "options": [
+      "擁擠的",
+      "空的",
+      "安靜的",
+      "乾淨的"
+     ],
+     "answer": 0,
+     "explain": "crowded 是擠在一起、擁擠的。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "speak": "grab",
+     "options": [
+      "grab",
+      "garb",
+      "grub",
+      "grape"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 grab（抓）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Teddy lost in a long, ______ endgame.",
+     "options": [
+      "messy",
+      "obvious",
+      "talented",
+      "crowded"
+     ],
+     "answer": 0,
+     "explain": "又長又亂的殘局，用 messy（雜亂的）。"
+    },
+    {
+     "type": "reading",
+     "prompt": "Why did Eric decide not to take the free pawn?",
+     "options": [
+      "He saw that it was a trap and the real chance was near her king",
+      "He had no time left on his clock",
+      "Ms. Lowell told him not to",
+      "He didn't see the pawn"
+     ],
+     "answer": 0,
+     "explain": "他看全局後發現那個兵是陷阱，真正的機會在對方國王那邊。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What did Eric do after he won against Maribel?",
+     "options": [
+      "He asked to see what she had planned",
+      "He left the table quickly",
+      "He checked his online rating",
+      "He told her she played badly"
+     ],
+     "answer": 0,
+     "explain": "他請 Maribel 讓他看她原本的計畫。"
+    },
+    {
+     "type": "infer",
+     "prompt": "How has Eric changed in this chapter?",
+     "options": [
+      "He thinks about the whole board and supports his teammates",
+      "He plays even faster than before",
+      "He no longer wants to win",
+      "He refuses to talk to his opponents"
+     ],
+     "answer": 0,
+     "explain": "他用爺爺的話看全局、贏棋後跟對手討論，還鼓勵輸棋的 Teddy。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this chapter?",
+     "options": [
+      "Eric uses the idea of looking at the whole board to win, and his team reaches the final",
+      "Eric loses to Maribel because he took the bait",
+      "Teddy wins the match for Ridgeview",
+      "Cody and Eric become teammates"
+     ],
+     "answer": 0,
+     "explain": "這課講 Eric 用「看全局」贏棋、球隊進決賽，結尾在決賽陷入困境。"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Forty Seconds",
+   "zhTitle": "最後四十秒",
+   "words": [
+    {
+     "en": "pound",
+     "pos": "v.",
+     "ipa": "/paʊnd/",
+     "zh": "（心臟）怦怦跳；重擊",
+     "exEn": "My heart was pounding before the test.",
+     "exZh": "考試前我的心怦怦跳。"
+    },
+    {
+     "en": "force",
+     "pos": "v.",
+     "ipa": "/fɔːrs/",
+     "zh": "強迫",
+     "exEn": "I forced myself to get up early.",
+     "exZh": "我強迫自己早起。"
+    },
+    {
+     "en": "path",
+     "pos": "n.",
+     "ipa": "/pæθ/",
+     "zh": "路；路線",
+     "exEn": "There is a path through the forest.",
+     "exZh": "有一條小路穿過森林。"
+    },
+    {
+     "en": "depend",
+     "pos": "v.",
+     "ipa": "/dɪˈpɛnd/",
+     "zh": "取決於；依靠",
+     "exEn": "Our plan depends on the weather.",
+     "exZh": "我們的計畫要看天氣。"
+    },
+    {
+     "en": "strangely",
+     "pos": "adv.",
+     "ipa": "/ˈstreɪndʒli/",
+     "zh": "奇怪地；說也奇怪",
+     "exEn": "Strangely, the room was empty.",
+     "exZh": "說也奇怪，房間是空的。"
+    },
+    {
+     "en": "block",
+     "pos": "v.",
+     "ipa": "/blɑːk/",
+     "zh": "擋住",
+     "exEn": "A big truck blocked the road.",
+     "exZh": "一輛大卡車擋住了路。"
+    },
+    {
+     "en": "escape",
+     "pos": "n.",
+     "ipa": "/ɪˈskeɪp/",
+     "zh": "逃脫；逃走",
+     "exEn": "The mouse made a quick escape.",
+     "exZh": "老鼠很快就逃走了。"
+    },
+    {
+     "en": "explode",
+     "pos": "v.",
+     "ipa": "/ɪkˈsploʊd/",
+     "zh": "爆發；爆炸",
+     "exEn": "The crowd exploded with cheers.",
+     "exZh": "群眾爆出歡呼聲。"
+    },
+    {
+     "en": "firmly",
+     "pos": "adv.",
+     "ipa": "/ˈfɝːmli/",
+     "zh": "堅定地；用力地",
+     "exEn": "He held the rope firmly.",
+     "exZh": "他緊緊抓住繩子。"
+    },
+    {
+     "en": "trophy",
+     "pos": "n.",
+     "ipa": "/ˈtroʊfi/",
+     "zh": "獎盃",
+     "exEn": "Our team won a big trophy.",
+     "exZh": "我們隊贏得一座大獎盃。"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Being a knight behind did not matter if he could reach Cody's king.",
+     "zh": "如果他能攻到 Cody 的國王，少一個騎士也沒關係。",
+     "breakdown": [
+      [
+       "Being a knight behind",
+       "少一個騎士"
+      ],
+      [
+       "did not matter",
+       "不要緊"
+      ],
+      [
+       "if he could reach Cody's king",
+       "如果他能攻到 Cody 的國王"
+      ]
+     ]
+    },
+    {
+     "en": "Everything depended on board one.",
+     "zh": "一切都看第一桌了。",
+     "breakdown": [
+      [
+       "Everything",
+       "一切"
+      ],
+      [
+       "depended on",
+       "取決於"
+      ],
+      [
+       "board one",
+       "第一桌"
+      ]
+     ]
+    },
+    {
+     "en": "He saw it then, the move that he would have missed a month ago, because it was on the far side of the board.",
+     "zh": "就在那時他看到了，那一步一個月前的他一定會錯過，因為它在棋盤的另一頭。",
+     "breakdown": [
+      [
+       "He saw it then",
+       "他那時看到了"
+      ],
+      [
+       "the move that he would have missed a month ago",
+       "一個月前他會錯過的那一步"
+      ],
+      [
+       "because it was on the far side of the board",
+       "因為它在棋盤的另一頭"
+      ]
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "en": "Forty seconds. A knight behind. The old Eric would have panicked, moved too fast, and lost. His heart was pounding, but he forced himself to breathe. The voice in his head shouted, \"You're going to lose in front of everyone!\" Eric remembered what Cody had said about that voice, and he decided not to listen to it.",
+     "zh": "四十秒。少一個騎士。以前的 Eric 一定會慌張、下太快，然後輸掉。他的心怦怦跳，但他強迫自己呼吸。他腦中的聲音大喊：「你要在大家面前輸了！」Eric 想起 Cody 說過關於那個聲音的話，他決定不去聽它。"
+    },
+    {
+     "en": "He looked at the whole board, just as he had in round three. Being a knight behind did not matter if he could reach Cody's king. Cody's pieces were strong, but most of them were on the queen's side, far from home. Eric's rook and queen had an open path. He gave up a pawn to open one more line, and Cody took it. Twenty seconds. Out of the corner of his eye, Eric saw that the other two games had already finished. Rhea had won. Teddy had lost. The match was tied, one to one. Everything depended on board one.",
+     "zh": "他像第三輪那樣看整個棋盤。如果他能攻到 Cody 的國王，少一個騎士也沒關係。Cody 的棋子很強，但大部分都在后翼，離自己的國王很遠。Eric 的城堡和皇后有一條暢通的路。他犧牲一個兵，再打開一條線，Cody 吃了。剩二十秒。Eric 用眼角餘光看到另外兩盤已經下完。Rhea 贏了，Teddy 輸了。比數一比一平手。一切都看第一桌了。"
+    },
+    {
+     "en": "Eric could feel the whole team watching him, but strangely, he did not feel alone. He felt as if they were all sitting at the board with him. Twelve seconds. Eric moved his rook to the last row. \"Check.\" Cody blocked with his bishop. Eric brought his queen forward. Cody had only one escape square, and he took it. Eric's clock showed four seconds.",
+     "zh": "Eric 感覺得到全隊都在看他，但說也奇怪，他並不覺得孤單。他覺得大家好像都跟他一起坐在棋盤前。剩十二秒。Eric 把城堡移到最後一排。「將軍。」Cody 用主教擋住。Eric 把皇后往前推。Cody 只剩一個可以逃的格子，他走了過去。Eric 的棋鐘顯示四秒。"
+    },
+    {
+     "en": "He saw it then, the move that he would have missed a month ago, because it was on the far side of the board. He moved his only knight into the corner. Checkmate. The clock showed one second. The gym exploded with noise. Teddy jumped so high that he nearly knocked over a chair, and Rhea hugged Ms. Lowell. Eric turned to Cody and held out his hand. Cody shook it firmly. \"That was the best game I've played all year,\" Cody said, \"even though I lost it.\" Eric grinned. \"Can we look at it together? I want to know what you were planning.\" They set up the pieces and replayed the game, move by move, while the trophy waited on the table.",
+     "zh": "就在那時他看到了，那一步一個月前的他一定會錯過，因為它在棋盤的另一頭。他把唯一的騎士移到角落。將死。棋鐘顯示一秒。整個體育館爆出歡呼聲。Teddy 跳得好高，差點撞倒一張椅子，Rhea 抱住了 Lowell 老師。Eric 轉向 Cody，伸出手。Cody 用力地握住。「那是我今年下過最棒的一盤，」Cody 說，「雖然我輸了。」Eric 笑了。「我們可以一起看看這盤嗎？我想知道你原本在計畫什麼。」他們把棋子擺好，一步一步重下這盤棋，而獎盃就在桌上等著。"
+    },
+    {
+     "en": "That night, Eric opened his chess app and played one game. He lost. He looked at his rating, shrugged, and closed the app. Then he sent a message to his grandpa in Taichung: \"I won the final. You were right. Look at the whole board first.\"",
+     "zh": "那天晚上，Eric 打開西洋棋 app 下了一盤。他輸了。他看看自己的積分，聳聳肩，把 app 關掉。然後他傳訊息給台中的爺爺：「我贏了決賽。你說得對。要先看全局。」"
+    }
+   ],
+   "gloss": {
+    "ago": "…以前",
+    "all": "全部",
+    "alone": "獨自",
+    "already": "已經",
+    "app": "應用程式",
+    "because": "因為",
+    "behind": "在…後面",
+    "best": "最好的",
+    "bishop": "（西洋棋）主教",
+    "blocked": "擋住",
+    "board": "棋盤；桌次（board one 第一桌）",
+    "breathe": "呼吸",
+    "brought": "帶來（bring 的過去式）",
+    "chair": "椅子",
+    "check": "將軍",
+    "checkmate": "將死（西洋棋獲勝）",
+    "chess": "西洋棋",
+    "clock": "時鐘",
+    "closed": "閉上；關上",
+    "corner": "角落",
+    "decided": "決定",
+    "depended": "取決於",
+    "escape": "逃脫",
+    "even": "甚至；連",
+    "everyone": "每個人",
+    "everything": "每件事",
+    "exploded": "爆發",
+    "eye": "眼睛（out of the corner of his eye 用眼角餘光）",
+    "far": "遠的",
+    "fast": "快的；很快地",
+    "feel": "覺得",
+    "felt": "覺得（feel 的過去式）",
+    "final": "決賽",
+    "finished": "完成了",
+    "firmly": "用力地；堅定地",
+    "first": "第一",
+    "forced": "強迫",
+    "forty": "四十",
+    "forward": "向前",
+    "four": "四",
+    "front": "前面",
+    "game": "比賽；一盤棋；遊戲",
+    "games": "遊戲",
+    "gave": "給（過去式）",
+    "going": "去；進行",
+    "grandpa": "爺爺",
+    "grinned": "咧嘴笑",
+    "gym": "體育館；健身房",
+    "hand": "手",
+    "have": "有",
+    "head": "頭",
+    "heart": "心",
+    "held": "抓著；持有；舉辦（hold 的過去式）",
+    "high": "高的（high school 高中）",
+    "himself": "他自己",
+    "home": "家",
+    "hugged": "擁抱（過去式）",
+    "if": "如果（what if 萬一）",
+    "jumped": "跳了一下",
+    "king": "國王（西洋棋的棋子）",
+    "knight": "騎士（西洋棋的棋子）",
+    "knocked": "敲（門）",
+    "know": "認識；知道",
+    "last": "最後的",
+    "line": "（棋盤上的）一條線",
+    "listen": "聽",
+    "look": "看起來",
+    "looked": "看了",
+    "lose": "輸",
+    "lost": "輸了（lose 的過去式）",
+    "match": "（隊伍間的）對戰",
+    "matter": "要緊；有關係",
+    "message": "訊息",
+    "missed": "想念（過去式）",
+    "month": "月",
+    "more": "更多",
+    "most": "大部分",
+    "move": "一步棋；走棋",
+    "moved": "移動了",
+    "ms": "女士（稱呼）",
+    "nearly": "將近",
+    "night": "晚上",
+    "noise": "吵鬧聲",
+    "old": "舊的；老的",
+    "one": "一；一個",
+    "only": "只有",
+    "open": "打開；暢通的",
+    "opened": "打開了",
+    "other": "其他的",
+    "panicked": "驚慌",
+    "path": "路；路線",
+    "pawn": "小兵（西洋棋的棋子）",
+    "pieces": "棋子",
+    "planning": "計畫",
+    "played": "播放；玩",
+    "pounding": "（心臟）砰砰跳",
+    "queen": "女王；（西洋棋的）皇后",
+    "rating": "評分",
+    "reach": "抵達",
+    "remembered": "想起；記得",
+    "replayed": "重下；重新播放",
+    "right": "右邊；對的",
+    "rook": "城堡（西洋棋的棋子）",
+    "round": "（比賽的）一輪",
+    "row": "（棋盤上的）一排",
+    "said": "說（say 的過去式）",
+    "saw": "看到了（see 的過去式）",
+    "second": "第二；一秒",
+    "seconds": "秒",
+    "sent": "傳送（send 的過去式）",
+    "set": "擺好（set up 擺好）",
+    "shook": "搖（shake 的過去式）",
+    "shouted": "大喊",
+    "showed": "給…看",
+    "shrugged": "聳肩（過去式）",
+    "side": "邊；一方",
+    "sitting": "坐（sitting out 這輪不上場）",
+    "square": "（棋盤上的）格子",
+    "strangely": "莫名地",
+    "strong": "強烈的",
+    "table": "桌子",
+    "team": "隊伍",
+    "though": "雖然（even though 即使）",
+    "three": "三",
+    "tied": "打平",
+    "together": "一起",
+    "took": "拿；花（時間）；負責",
+    "trophy": "獎盃",
+    "turned": "轉；變成",
+    "twelve": "十二",
+    "twenty": "二十",
+    "two": "二",
+    "voice": "聲音",
+    "waited": "等待",
+    "want": "想要",
+    "watching": "看",
+    "while": "而；當…的時候",
+    "whole": "整個",
+    "won": "贏了（win 的過去式）",
+    "year": "年"
+   },
+   "quiz": [
+    {
+     "type": "meaning",
+     "prompt": "What does \"escape\" mean?",
+     "options": [
+      "逃脫",
+      "攻擊",
+      "陷阱",
+      "比賽"
+     ],
+     "answer": 0,
+     "explain": "escape 是逃走。Cody 的國王只剩一個能逃的格子。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"trophy\" mean?",
+     "options": [
+      "獎盃",
+      "棋盤",
+      "時鐘",
+      "傳單"
+     ],
+     "answer": 0,
+     "explain": "trophy 是比賽贏了得到的獎盃。"
+    },
+    {
+     "type": "meaning",
+     "prompt": "What does \"depend\" mean?",
+     "options": [
+      "取決於",
+      "放棄",
+      "擋住",
+      "抱怨"
+     ],
+     "answer": 0,
+     "explain": "depend on 是取決於。比賽結果全看第一桌。"
+    },
+    {
+     "type": "listen",
+     "prompt": "Listen. Which word do you hear?",
+     "speak": "path",
+     "options": [
+      "path",
+      "pass",
+      "patch",
+      "bath"
+     ],
+     "answer": 0,
+     "explain": "你聽到的是 path（路線）。"
+    },
+    {
+     "type": "cloze",
+     "prompt": "Cody shook Eric's hand ______ and said it was his best game all year.",
+     "options": [
+      "firmly",
+      "strangely",
+      "automatically",
+      "calmly"
+     ],
+     "answer": 0,
+     "explain": "用力地握手，用 firmly。"
+    },
+    {
+     "type": "reading",
+     "prompt": "What was the score before Eric's game ended?",
+     "options": [
+      "One to one",
+      "Two to zero for Lakeside",
+      "Two to zero for Ridgeview",
+      "One and a half to one and a half"
+     ],
+     "answer": 0,
+     "explain": "Rhea 贏、Teddy 輸，所以是一比一平手。"
+    },
+    {
+     "type": "reading",
+     "prompt": "How much time was left on Eric's clock when he checkmated Cody?",
+     "options": [
+      "One second",
+      "Four seconds",
+      "Twelve seconds",
+      "Twenty seconds"
+     ],
+     "answer": 0,
+     "explain": "文章說：Checkmate. The clock showed one second."
+    },
+    {
+     "type": "infer",
+     "prompt": "Why did Eric just shrug when he lost an online game that night?",
+     "options": [
+      "He no longer felt that his rating was the most important thing",
+      "He was too tired to care about anything",
+      "His grandpa told him to stop playing online",
+      "He knew his rating would go up the next day"
+     ],
+     "answer": 0,
+     "explain": "經過這場比賽，他學會冷靜和看全局，不再把線上積分看得那麼重。"
+    },
+    {
+     "type": "main",
+     "prompt": "What is the main idea of this chapter?",
+     "options": [
+      "Eric stays calm, looks at the whole board, and wins the final for his team",
+      "Eric panics and loses the final to Cody",
+      "Teddy wins the last game of the tournament",
+      "Eric decides to quit chess and play Go"
+     ],
+     "answer": 0,
+     "explain": "這課講 Eric 在只剩幾秒時保持冷靜、看全局，最後將死 Cody 幫隊伍奪冠。"
+    }
+   ]
+  }
+ ]
+}

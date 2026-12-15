@@ -22,51 +22,65 @@
    "file": "books/what-am-i.json"
   },
   {
-   "id": "max-comes-home",
+   "id": "after-school",
    "level": 1,
    "order": 4,
+   "stars": 1,
+   "file": "books/after-school.json"
+  },
+  {
+   "id": "max-comes-home",
+   "level": 1,
+   "order": 5,
    "stars": 1,
    "file": "books/max-comes-home.json"
   },
   {
    "id": "class-pet",
    "level": 1,
-   "order": 5,
+   "order": 6,
    "stars": 1,
    "file": "books/class-pet.json"
   },
   {
    "id": "new-kid-7b",
    "level": 1,
-   "order": 6,
+   "order": 7,
    "stars": 2,
    "file": "books/new-kid-7b.json"
   },
   {
    "id": "super-sister",
    "level": 1,
-   "order": 7,
+   "order": 8,
    "stars": 2,
    "file": "books/super-sister.json"
   },
   {
    "id": "pip-and-me",
    "level": 1,
-   "order": 8,
+   "order": 9,
    "stars": 2,
    "file": "books/pip-and-me.json"
   },
   {
    "id": "kai-next-move",
    "level": 1,
-   "order": 9,
+   "order": 10,
    "stars": 2,
    "file": "books/kai-next-move.json"
   },
   {
+   "id": "grandpa-go",
+   "level": 1,
+   "order": 11,
+   "stars": 2,
+   "file": "books/grandpa-go.json"
+  },
+  {
    "id": "leo-channel",
    "level": 1,
-   "order": 10,
+   "order": 12,
    "stars": 2,
    "file": "books/leo-channel.json"
   },
@@ -113,30 +127,44 @@
    "file": "books/exchange-week.json"
   },
   {
-   "id": "story-bites",
+   "id": "spirit-week",
    "level": 2,
    "order": 7,
+   "stars": 2,
+   "file": "books/spirit-week.json"
+  },
+  {
+   "id": "story-bites",
+   "level": 2,
+   "order": 8,
    "stars": 2,
    "file": "books/story-bites.json"
   },
   {
+   "id": "watch-this",
+   "level": 2,
+   "order": 9,
+   "stars": 2,
+   "file": "books/watch-this.json"
+  },
+  {
    "id": "cooking-showdown",
    "level": 2,
-   "order": 8,
+   "order": 10,
    "stars": 3,
    "file": "books/cooking-showdown.json"
   },
   {
    "id": "did-you-know",
    "level": 2,
-   "order": 9,
+   "order": 11,
    "stars": 3,
    "file": "books/did-you-know.json"
   },
   {
    "id": "kid-reviews",
    "level": 2,
-   "order": 10,
+   "order": 12,
    "stars": 3,
    "file": "books/kid-reviews.json"
   },
@@ -183,37 +211,51 @@
    "file": "books/speedrun.json"
   },
   {
-   "id": "dance-cover-club",
+   "id": "blitz-tournament",
    "level": 3,
    "order": 7,
+   "stars": 2,
+   "file": "books/blitz-tournament.json"
+  },
+  {
+   "id": "dance-cover-club",
+   "level": 3,
+   "order": 8,
    "stars": 3,
    "file": "books/dance-cover-club.json"
   },
   {
    "id": "ask-alex",
    "level": 3,
-   "order": 8,
+   "order": 9,
    "stars": 3,
    "file": "books/ask-alex.json"
   },
   {
+   "id": "hallway-stories",
+   "level": 3,
+   "order": 10,
+   "stars": 3,
+   "file": "books/hallway-stories.json"
+  },
+  {
    "id": "teen-life-usa",
    "level": 3,
-   "order": 9,
+   "order": 11,
    "stars": 3,
    "file": "books/teen-life-usa.json"
   },
   {
    "id": "hello-lincoln-high",
    "level": 3,
-   "order": 10,
+   "order": 12,
    "stars": 3,
    "file": "books/hello-lincoln-high.json"
   },
   {
    "id": "book-trailers",
    "level": 3,
-   "order": 11,
+   "order": 13,
    "stars": 3,
    "file": "books/book-trailers.json"
   },
