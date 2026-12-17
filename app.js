@@ -196,14 +196,59 @@
   }
   function lesson() { return bookId && lessonN != null ? findLesson(book(), lessonN) : null; }
 
+  /* ---------- 朗讀聲音 ---------- */
+  var BAD_VOICE = /eloquence|speech\.synthesis\.voice|\b(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i;
+  var GOOD_VOICE = /\b(ava|samantha|allison|susan|zoe|evan|nathan|tom|joelle|noelle|nicky|aaron|daniel|serena|kate|karen|moira|aria|jenny|guy|libby|sonia|ryan)\b/i;
+  function voiceScore(v) {
+    var n = (v.name + " " + v.voiceURI).toLowerCase(), sc = 0;
+    if (/premium/.test(n)) sc += 40;
+    if (/enhanced/.test(n)) sc += 30;
+    if (/natural|neural|online/.test(n)) sc += 25;
+    if (/google/.test(n)) sc += 15;
+    if (GOOD_VOICE.test(n)) sc += 10;
+    if (/^en[-_]us/i.test(v.lang)) sc += 6; else if (/^en[-_](gb|au|ca|ie|nz)/i.test(v.lang)) sc += 3;
+    if (/compact/.test(n)) sc -= 2;
+    return sc;
+  }
+  function englishVoices() {
+    if (!("speechSynthesis" in window)) return [];
+    var seen = {};
+    return window.speechSynthesis.getVoices().filter(function (v) {
+      if (!/^en/i.test(v.lang) || BAD_VOICE.test(v.name + " " + v.voiceURI)) return false;
+      var k = v.name + "|" + v.lang; if (seen[k]) return false; seen[k] = true; return true;
+    }).sort(function (a, b) { return voiceScore(b) - voiceScore(a); });
+  }
+  function pickVoice() {
+    var list = englishVoices(), want = store.profile.voice;
+    if (want) for (var i = 0; i < list.length; i++) if (list[i].voiceURI === want || list[i].name === want) return list[i];
+    return list[0] || null;
+  }
+  function speechRate() { var r = parseFloat(store.profile.rate); return r >= 0.6 && r <= 1.2 ? r : 0.9; }
+  if ("speechSynthesis" in window) {
+    try {
+      window.speechSynthesis.getVoices();
+      window.speechSynthesis.addEventListener("voiceschanged", function () { if (view === "me") render(false); });
+    } catch (e) {}
+  }
+  function splitSentences(text) {
+    // 只在句尾標點後面接大寫字或引號開頭時切開，"Can you?" he asked. 不會被拆開
+    var t = String(text), out = [], start = 0, re = /[.!?]+["\u201d')]*\s+(?=["\u201c(]?[A-Z])/g, m;
+    while ((m = re.exec(t))) { if (/\b(Mr|Mrs|Ms|Dr|St|Jr|vs)$/.test(t.slice(start, m.index))) continue; out.push(t.slice(start, m.index + m[0].length).trim()); start = m.index + m[0].length; }
+    out.push(t.slice(start).trim());
+    return out.filter(Boolean);
+  }
   function speak(text) {
     if (!("speechSynthesis" in window)) return;
     try {
-      window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(text);
-      u.lang = "en-US";
-      u.rate = 0.92;
-      window.speechSynthesis.speak(u);
+      var syn = window.speechSynthesis, v = pickVoice(), rate = speechRate();
+      syn.cancel();
+      splitSentences(text).forEach(function (s) {
+        var u = new SpeechSynthesisUtterance(s);
+        if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-US";
+        u.rate = rate;
+        u.pitch = 1;
+        syn.speak(u);
+      });
     } catch (e) {}
   }
   function esc(s) {
@@ -573,6 +618,23 @@
   }
 
   /* ---------- 我的：徽章、紀錄、設定 ---------- */
+  function voiceCard() {
+    var list = englishVoices(), cur = pickVoice(), rate = speechRate();
+    var html = '<section class="tip-card"><h2 class="font-display">朗讀聲音</h2>';
+    if (!list.length) return html + "<p>這台裝置沒有提供英文朗讀聲音。</p></section>";
+    html += '<p>選一個聽起來最自然的聲音，按「試聽」比較看看。</p><div class="voice-list">';
+    list.slice(0, 10).forEach(function (v, i) {
+      var on = cur && v.voiceURI === cur.voiceURI && v.name === cur.name;
+      html += '<button type="button" class="voice-opt' + (on ? " on" : "") + '" data-action="set-voice" data-vi="' + i + '">' +
+        '<span class="vn">' + esc(v.name.replace(/\s*\(.*?\)\s*/g, " ").trim()) + (i === 0 ? ' <em>推薦</em>' : "") + '</span><span class="vl">' + esc(v.lang) + "</span></button>";
+    });
+    html += '</div><p class="ob-q">速度</p><div class="lv-chips">';
+    [[0.75, "慢一點"], [0.9, "剛好"], [1, "正常"]].forEach(function (r) {
+      html += '<button type="button" class="lv-chip' + (Math.abs(rate - r[0]) < 0.01 ? " on" : "") + '" data-action="set-rate" data-r="' + r[0] + '">' + r[1] + "</button>";
+    });
+    html += '</div><button type="button" class="pill" data-action="voice-test">▶ 試聽</button></section>';
+    return html;
+  }
   function renderMe() {
     var p = store.profile;
     var html = '<div class="top-bar"><h1 class="font-display">' + (p.name ? esc(p.name) + " 的紀錄" : "我的紀錄") + "</h1></div>";
@@ -592,6 +654,7 @@
     html += '<section class="tip-card"><h2 class="font-display">挑戰等級：' + levelInfo(profileLevel()).name + "</h2>" +
       "<p>今日挑戰會從這一級的短文和故事出題。答得很穩時，首頁會建議你升級。</p>" +
       '<button type="button" class="pill" data-action="onboard">改名字或等級</button></section>';
+    html += voiceCard();
     html += '<section class="tip-card"><h2 class="font-display">進度備份</h2><p>換手機或清除瀏覽器資料前，先複製進度代碼存起來。</p>' +
       '<button type="button" class="pill" data-action="progress">進度備份與還原</button></section>';
     return html;
@@ -1256,6 +1319,12 @@
       case "tab": tab = el.getAttribute("data-tab"); selected = null; render(false); break;
       case "speak": var t = SPEAKS[parseInt(el.getAttribute("data-i"), 10)]; if (t) speak(t); break;
       case "speak-word": if (selected) speak(selected.wd.en); break;
+      case "set-voice":
+        var vv = englishVoices()[parseInt(el.getAttribute("data-vi"), 10)];
+        if (vv) { store.profile.voice = vv.voiceURI || vv.name; saveStore(); render(false); speak("Hi! This is how I sound. Let's read a story together."); }
+        break;
+      case "set-rate": store.profile.rate = parseFloat(el.getAttribute("data-r")); saveStore(); render(false); speak("This is my reading speed."); break;
+      case "voice-test": speak("Bowen looked at the old Go board. \"Can you teach me?\" he asked. Grandpa smiled and picked up a black stone."); break;
       case "status":
         if (l) {
           var w = el.getAttribute("data-word");
