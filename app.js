@@ -61,7 +61,7 @@
   /* ---------- 儲存 ---------- */
   function emptyStore() {
     return { words: {}, quizzes: {}, srs: {}, days: {}, readLessons: {}, profile: {}, badges: {},
-      challenge: { days: {}, hist: [] } };
+      challenge: { days: {}, hist: [] }, sync: {} };
   }
   function loadStore() {
     var s = emptyStore();
@@ -84,6 +84,49 @@
   }
   var store = normalize(loadStore());
   function saveStore() { try { window.localStorage.setItem(LS_KEY, JSON.stringify(store)); } catch (e) {} }
+
+  /* ---------- 家長連結：把讀了哪一篇送到家長看的紀錄 ---------- */
+  var LOG_API = "https://br-fragrant-king-bitjpsxh-readlog.compute.c-5.ap-southeast-1.aws.neon.tech";
+  var syncBusy = false;
+  function syncState() { if (!store.sync || typeof store.sync !== "object") store.sync = {}; if (!Array.isArray(store.sync.queue)) store.sync.queue = []; return store.sync; }
+  function logEvent(ev) {
+    var sy = syncState();
+    if (!sy.code) return;
+    ev.at = new Date().toISOString();
+    sy.queue.push(ev);
+    if (sy.queue.length > 200) sy.queue = sy.queue.slice(-200);
+    saveStore();
+    flushLog();
+  }
+  function flushLog() {
+    var sy = syncState();
+    if (syncBusy || !sy.code || !sy.queue.length || !window.fetch) return;
+    if (navigator.onLine === false) return;
+    syncBusy = true;
+    var batch = sy.queue.slice(0, 20);
+    fetch(LOG_API + "/log", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: sy.code, events: batch }) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { st: r.status, d: d }; }); })
+      .then(function (x) {
+        var s2 = syncState();
+        if (x.st === 200) { s2.queue = s2.queue.slice(batch.length); s2.kid = x.d.kid || s2.kid; s2.bad = false; s2.last = new Date().toISOString(); }
+        else if (x.st === 401) s2.bad = true;
+        saveStore();
+        syncBusy = false;
+        if (x.st === 200 && s2.queue.length) flushLog();
+      })
+      .catch(function () { syncBusy = false; });
+  }
+  function linkDevice(code) {
+    code = String(code || "").trim().toUpperCase().replace(/\s+/g, "");
+    if (!code) return Promise.resolve("請輸入代碼");
+    return fetch(LOG_API + "/log", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: code, events: [] }) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) {
+        if (r.status !== 200) return d.error || "連結失敗";
+        var sy = syncState(); sy.code = code; sy.kid = d.kid; sy.bad = false; saveStore(); return "";
+      }); })
+      .catch(function () { return "連不上網路，請稍後再試"; });
+  }
+  window.addEventListener("online", function () { flushLog(); });
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function dayStr(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
@@ -163,6 +206,8 @@
     };
     dayRec(today()).quizzes++;
     saveStore();
+    var lq = lesson();
+    logEvent({ kind: "quiz", book: bookId, lesson: lessonN, title: lq ? lq.title : "", score: score, total: total });
   }
 
   /* ---------- 狀態 ---------- */
@@ -188,6 +233,7 @@
   var rvFlipped = false;
   var rvDone = 0;
   var ioMsg = "";
+  var linkMsg = "";
 
   function book() { return BOOKS[bookId]; }
   function findLesson(b, n) {
@@ -594,6 +640,18 @@
       '<button type="button" class="pill" data-action="onboard">改名字或等級</button></section>';
     html += '<section class="tip-card"><h2 class="font-display">進度備份</h2><p>換手機或清除瀏覽器資料前，先複製進度代碼存起來。</p>' +
       '<button type="button" class="pill" data-action="progress">進度備份與還原</button></section>';
+    var sy = syncState();
+    html += '<section class="tip-card"><h2 class="font-display">家長連結</h2>';
+    if (sy.code && !sy.bad) {
+      html += "<p>已連結為「" + esc(sy.kid || "") + "」。每讀完一篇，爸媽就看得到。" + (sy.queue.length ? "（還有 " + sy.queue.length + " 筆等連上網路再送）" : "") + "</p>" +
+        '<button type="button" class="pill" data-action="unlink-parent">取消連結</button>';
+    } else {
+      html += "<p>" + (sy.bad ? "這個代碼已經不能用了，請跟爸媽拿新的代碼。" : "輸入爸媽給你的 8 碼代碼，讀完的篇數會傳給爸媽看。") + "</p>" +
+        '<input id="linkCode" class="link-input" maxlength="12" autocomplete="off" autocapitalize="characters" placeholder="例如 AB3K9QXZ" />' +
+        '<button type="button" class="pill primary" data-action="link-parent">連結</button>' +
+        (linkMsg ? '<p class="link-msg">' + esc(linkMsg) + "</p>" : "");
+    }
+    html += "</section>";
     return html;
   }
 
@@ -687,6 +745,7 @@
       r.read += lessonWordCount(l);
       r.lessons++;
       saveStore();
+      logEvent({ kind: "read", book: bookId, lesson: l.n, title: l.title, words: lessonWordCount(l) });
     }
   }
   function renderChallenge() {
@@ -1244,6 +1303,14 @@
           store.profile.level = lvv; obLevel = 0; shelfLevel = 0; saveStore(); view = "home"; render(true);
         }
         break;
+      case "link-parent":
+        var lc = document.getElementById("linkCode");
+        linkMsg = "連結中…"; var lcv = lc ? lc.value : ""; render(false);
+        linkDevice(lcv).then(function (err) { linkMsg = err || ""; render(false); if (!err) flushLog(); });
+        break;
+      case "unlink-parent":
+        if (window.confirm("取消後，讀書紀錄就不會再傳給爸媽。確定嗎？")) { store.sync = {}; saveStore(); render(false); }
+        break;
       case "ob-skip": store.profile.level = 1; saveStore(); view = "home"; render(true); break;
       case "close-badges": newBadges = []; renderSheet(); break;
       case "open-book":
@@ -1372,6 +1439,7 @@
   }).then(function () {
     migrateReview();
     render(false);
+    flushLog();
   }).catch(function () {
     document.getElementById("app").innerHTML = '<p style="padding:2rem 0;text-align:center">書本資料載入失敗，請連上網路後重新整理。</p>';
   });

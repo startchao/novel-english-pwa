@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>家長看紀錄・英文故事區</title>
+    <link rel="icon" href="icon.svg" />
+    <style>
+      :root { color-scheme: light dark; --bg: #fbf7ef; --surface: #fffdf8; --text: #26221c; --dim: #7a7264; --border: #e8dfce; --green: #3e9b7a; --red: #d64545; --accent: #e8622c; }
+      @media (prefers-color-scheme: dark) { :root { --bg: #171410; --surface: #221e18; --text: #f1ebe0; --dim: #a59d8e; --border: #3a342a; } }
+      * { box-sizing: border-box; margin: 0; }
+      body { background: var(--bg); color: var(--text); font-family: "Noto Sans TC", system-ui, -apple-system, sans-serif; line-height: 1.6; padding: 1rem 1rem 3rem; max-width: 40rem; margin: 0 auto; }
+      h1 { font-size: 1.35rem; margin: 0.5rem 0 1rem; }
+      h2 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+      .card { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; padding: 1rem; margin-bottom: 0.9rem; }
+      .dim { color: var(--dim); font-size: 0.88rem; }
+      input { width: 100%; padding: 0.6rem 0.8rem; border: 1.5px solid var(--border); border-radius: 0.6rem; background: var(--bg); color: var(--text); font-size: 1rem; margin: 0.35rem 0; }
+      button { border: 1.5px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 0.45rem 1.05rem; font-weight: 700; font-size: 0.92rem; min-height: 2.5rem; margin-top: 0.4rem; cursor: pointer; }
+      button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+      button.small { min-height: 2rem; padding: 0.2rem 0.8rem; font-size: 0.82rem; margin: 0; }
+      .err { color: var(--red); margin-top: 0.3rem; }
+      .today { font-size: 1.1rem; font-weight: 700; }
+      .today.yes { color: var(--green); }
+      .today.no { color: var(--red); }
+      .stats { display: flex; gap: 1.2rem; margin: 0.4rem 0 0.6rem; }
+      .stats b { font-size: 1.3rem; display: block; }
+      .dots { display: flex; gap: 4px; margin: 0.3rem 0 0.7rem; }
+      .dot { flex: 1; text-align: center; font-size: 0.68rem; color: var(--dim); }
+      .dot i { display: block; height: 1.4rem; border-radius: 0.35rem; background: var(--border); margin-bottom: 2px; }
+      .dot.on i { background: var(--green); }
+      ul { list-style: none; padding: 0; }
+      li { padding: 0.45rem 0; border-top: 1px solid var(--border); font-size: 0.92rem; }
+      .code { font-size: 1.6rem; font-weight: 800; letter-spacing: 0.18em; margin: 0.4rem 0; }
+      .row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.4rem 0; border-top: 1px solid var(--border); }
+      label.chk { display: flex; gap: 0.4rem; align-items: center; font-size: 0.88rem; color: var(--dim); }
+      label.chk input { width: auto; margin: 0; }
+    </style>
+  </head>
+  <body>
+    <h1>家長看紀錄</h1>
+    <div id="app"><p class="dim">載入中…</p></div>
+    <script>
+    (function () {
+      "use strict";
+      var API = "https://br-fragrant-king-bitjpsxh-readlog.compute.c-5.ap-southeast-1.aws.neon.tech";
+      var KEY = "parent-code";
+      var app = document.getElementById("app");
+      var code = "";
+      try { code = localStorage.getItem(KEY) || ""; } catch (e) {}
+      var titles = {}, files = {}, newCode = null, msg = "";
+      var WD = ["日", "一", "二", "三", "四", "五", "六"];
+
+      function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+      function api(path, method, body) {
+        var h = { "Content-Type": "application/json" };
+        if (code) h["X-Parent-Code"] = code;
+        return fetch(API + path, { method: method || "GET", headers: h, body: body ? JSON.stringify(body) : undefined })
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { d._st = r.status; return d; }); });
+      }
+      // 台北日期
+      var fmt = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" });
+      var fmtT = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false });
+      function parseAt(s) { return new Date(String(s).replace(" ", "T").replace(/\+00$/, "Z")); }
+      function day(d) { return fmt.format(d); }
+      function daysBack(n) { var out = []; for (var i = n - 1; i >= 0; i--) out.push(new Date(Date.now() - i * 864e5)); return out; }
+
+      function viewSetup() {
+        app.innerHTML = '<div class="card"><h2>第一次使用：設定家長密語</h2><p class="dim">只有知道這組密語的人能看紀錄。至少 6 個字，請記好，忘了要請 Claude 重設。</p>' +
+          '<input id="p1" type="password" autocomplete="new-password" placeholder="家長密語" /><input id="p2" type="password" autocomplete="new-password" placeholder="再輸入一次" />' +
+          '<button class="primary" id="go">設定</button><p class="err">' + esc(msg) + "</p></div>";
+        document.getElementById("go").onclick = function () {
+          var a = document.getElementById("p1").value, b = document.getElementById("p2").value;
+          if (a.length < 6) { msg = "至少要 6 個字"; return viewSetup(); }
+          if (a !== b) { msg = "兩次輸入不一樣"; return viewSetup(); }
+          api("/setup", "POST", { parent: a }).then(function (d) {
+            if (d._st !== 200) { msg = d.error || "設定失敗"; return start(); }
+            code = a; try { localStorage.setItem(KEY, a); } catch (e) {} msg = ""; load();
+          }).catch(function () { msg = "連不上網路"; viewSetup(); });
+        };
+      }
+      function viewLogin() {
+        app.innerHTML = '<div class="card"><h2>輸入家長密語</h2><input id="p1" type="password" autocomplete="current-password" placeholder="家長密語" />' +
+          '<label class="chk"><input id="rem" type="checkbox" checked /> 在這台手機記住</label>' +
+          '<button class="primary" id="go">看紀錄</button><p class="err">' + esc(msg) + "</p></div>";
+        document.getElementById("go").onclick = function () {
+          code = document.getElementById("p1").value;
+          var rem = document.getElementById("rem").checked;
+          try { if (rem) localStorage.setItem(KEY, code); else localStorage.removeItem(KEY); } catch (e) {}
+          msg = ""; load();
+        };
+      }
+      function bookTitles(ids) {
+        var need = ids.filter(function (id) { return !titles[id] && files[id]; });
+        return Promise.all(need.map(function (id) {
+          return fetch(files[id]).then(function (r) { return r.json(); }).then(function (b) { titles[id] = b.title || id; }).catch(function () { titles[id] = id; });
+        }));
+      }
+      function load() {
+        Promise.all([api("/parent/records?days=60"), api("/parent/kids")]).then(function (res) {
+          var rec = res[0], kids = res[1];
+          if (rec._st === 401) { code = ""; try { localStorage.removeItem(KEY); } catch (e) {} msg = "家長密語不對"; return viewLogin(); }
+          if (rec._st !== 200) { msg = rec.error || "讀取失敗"; return viewLogin(); }
+          var evs = rec.events || [];
+          var ids = {}; evs.forEach(function (e) { ids[e.book] = 1; });
+          return bookTitles(Object.keys(ids)).then(function () { render(evs, kids.devices || []); });
+        }).catch(function () { app.innerHTML = '<div class="card"><p class="err">連不上網路，請稍後再試。</p></div>'; });
+      }
+      function render(evs, devices) {
+        var byKid = {};
+        devices.forEach(function (d) { byKid[d.kid] = byKid[d.kid] || []; });
+        evs.forEach(function (e) { (byKid[e.kid] = byKid[e.kid] || []).push(e); });
+        var td = day(new Date());
+        var week = daysBack(7).map(day);
+        var html = "";
+        var names = Object.keys(byKid);
+        if (!names.length) html += '<div class="card"><p>還沒有孩子的裝置。先在下面新增，拿到代碼後到孩子的英文故事區「我的 → 家長連結」輸入。</p></div>';
+        names.forEach(function (k) {
+          var list = byKid[k];
+          var reads = list.filter(function (e) { return e.kind === "read"; });
+          var readDays = {};
+          reads.forEach(function (e) { var d = day(parseAt(e.at)); readDays[d] = (readDays[d] || 0) + 1; });
+          var todayN = readDays[td] || 0;
+          var streak = 0, cur = new Date();
+          if (!readDays[td]) cur = new Date(Date.now() - 864e5);
+          while (readDays[day(cur)]) { streak++; cur = new Date(cur.getTime() - 864e5); }
+          var weekN = week.reduce(function (s, d) { return s + (readDays[d] || 0); }, 0);
+          html += '<div class="card"><h2>' + esc(k) + "</h2>" +
+            '<p class="today ' + (todayN ? "yes" : "no") + '">' + (todayN ? "✓ 今天讀了 " + todayN + " 篇" : "✗ 今天還沒讀") + "</p>" +
+            '<div class="stats"><div><b>' + streak + '</b><span class="dim">連續天數</span></div><div><b>' + weekN + '</b><span class="dim">近 7 天篇數</span></div><div><b>' + Object.keys(readDays).length + '</b><span class="dim">近 60 天有讀的天數</span></div></div>' +
+            '<div class="dots">' + daysBack(14).map(function (d) { var s = day(d); return '<div class="dot' + (readDays[s] ? " on" : "") + '"><i></i>' + WD[new Date(s + "T12:00:00+08:00").getUTCDay()] + "</div>"; }).join("") + "</div>";
+          html += "<ul>" + list.slice(0, 12).map(function (e) {
+            var t = fmtT.format(parseAt(e.at));
+            var what = esc(titles[e.book] || e.book) + (e.title ? "・" + esc(e.title) : "");
+            return "<li><span class=\"dim\">" + esc(t) + "</span>　" + (e.kind === "quiz" ? "📝 測驗 " + esc(e.score) + "/" + esc(e.total) + "　" : "📖 ") + what + "</li>";
+          }).join("") + (list.length ? "" : '<li class="dim">還沒有紀錄</li>') + "</ul></div>";
+        });
+        html += '<div class="card"><h2>孩子的裝置</h2>';
+        devices.forEach(function (d) {
+          html += '<div class="row"><span>' + esc(d.kid) + ' <span class="dim">' + (d.last_seen ? "最近連線 " + esc(fmtT.format(parseAt(d.last_seen))) : "還沒連線") + "</span></span>" +
+            '<button class="small" data-rm="' + esc(d.id) + '" data-kid="' + esc(d.kid) + '">移除</button></div>';
+        });
+        if (newCode) html += '<div class="row" style="display:block"><p>給「' + esc(newCode.kid) + '」的代碼（只顯示這一次）：</p><p class="code">' + esc(newCode.code) + '</p><p class="dim">在孩子的裝置打開英文故事區 → 我的 → 家長連結，輸入這組代碼。</p></div>';
+        html += '<input id="kidName" maxlength="12" placeholder="孩子的暱稱，例如 姐姐" /><button class="primary" id="addKid">新增裝置，產生代碼</button><p class="err">' + esc(msg) + "</p></div>";
+        html += '<p class="dim"><button class="small" id="logout">登出這台手機</button></p>';
+        app.innerHTML = html;
+        document.getElementById("addKid").onclick = function () {
+          var n = document.getElementById("kidName").value.trim();
+          if (!n) { msg = "請輸入暱稱"; return render(evs, devices); }
+          api("/parent/kids/add", "POST", { kid: n }).then(function (d) {
+            if (d._st !== 200) { msg = d.error || "新增失敗"; return render(evs, devices); }
+            newCode = { kid: d.kid, code: d.code }; msg = ""; load();
+          });
+        };
+        Array.prototype.forEach.call(document.querySelectorAll("[data-rm]"), function (b) {
+          b.onclick = function () {
+            if (!confirm("移除「" + b.getAttribute("data-kid") + "」這台裝置？之後它的紀錄就不會再送進來（舊紀錄保留）。")) return;
+            api("/parent/kids/remove", "POST", { id: b.getAttribute("data-rm") }).then(function () { newCode = null; load(); });
+          };
+        });
+        document.getElementById("logout").onclick = function () { code = ""; try { localStorage.removeItem(KEY); } catch (e) {} viewLogin(); };
+      }
+      function start() {
+        fetch("books/catalog.json").then(function (r) { return r.json(); }).then(function (c) { (c.books || []).forEach(function (b) { files[b.id] = b.file; }); }).catch(function () {})
+          .then(function () { return api("/status"); })
+          .then(function (s) { if (!s.setup) viewSetup(); else if (code) load(); else viewLogin(); })
+          .catch(function () { app.innerHTML = '<div class="card"><p class="err">連不上網路，請稍後再試。</p></div>'; });
+      }
+      start();
+    })();
+    </script>
+  </body>
+</html>
